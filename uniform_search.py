@@ -19,49 +19,12 @@ Part II (n=3): same pipeline for <3,3,3>: goal in 729-dim tensor space,
 
 import itertools, random, sys, time
 
-pop = getattr(int, "bit_count", None) or (lambda x: bin(x).count("1"))
+from gadget_universe import build_universe, forms, pop
 
 
 # ---------------------------------------------------------------- universes
-
-def forms(entries, cap=2):
-    out = []
-    for s in range(1, cap + 1):
-        out.extend(itertools.combinations(entries, s))
-    return [frozenset(f) for f in out]
-
-
-def build_universe(n, cap=2):
-    EA = [(i, j) for i in range(n) for j in range(n)]
-    EB = [(j, k) for j in range(n) for k in range(n)]
-    EC = [(i, k) for i in range(n) for k in range(n)]
-    FA, FB, FC = forms(EA, cap), forms(EB, cap), forms(EC, cap)
-    naive, gadgets = [], []
-    for fa in FA:
-        for fb in FB:
-            for fc in FC:
-                gadgets.append((fa, fb, fc))
-                if len(fa) == len(fb) == len(fc) == 1:
-                    (i, j), (jj, k), (ii, kk) = next(iter(fa)), next(iter(fb)), next(iter(fc))
-                    if j == jj and i == ii and k == kk:
-                        naive.append(len(gadgets) - 1)
-    N2 = n * n
-    def pos(a, b, c):
-        ia, ib, ic = a[0] * n + a[1], b[0] * n + b[1], c[0] * n + c[1]
-        return ia * N2 * N2 + ib * N2 + ic
-    masks = []
-    for fa, fb, fc in gadgets:
-        m = 0
-        for a in fa:
-            for b in fb:
-                for c in fc:
-                    m ^= 1 << pos(a, b, c)
-        masks.append(m)
-    goal = 0
-    for g in naive:
-        goal ^= masks[g]
-    assert len(naive) == n ** 3, (len(naive), n ** 3)
-    return gadgets, masks, goal, naive, FA, FB, FC
+# (build_universe / forms / pop now live in gadget_universe.py; re-exported
+#  here for backward compatibility with any `from uniform_search import ...`.)
 
 
 def bit_lists(masks, dim):

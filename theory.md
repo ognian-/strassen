@@ -339,26 +339,32 @@ enumerate short syzygies by meet-in-the-middle on $\varepsilon(g)\triangle\varep
 | weight-3 syzygies | 3 000 | **[Comp]** |
 | weight-4 syzygies | 31 500 | **[Comp]** |
 | $\mathrm{span}(\text{wt}\le 4)$ | $936 = \dim S$ | **[Comp]** |
-| $\mathrm{rank}(\mathrm{im}\,\varepsilon)$, $\dim\ker\varepsilon^{\*}$ | $64$, $0$ | **[Comp]** |
+| $\mathrm{rank}(\mathrm{im}\,\varepsilon)$, $\dim\ker\varepsilon^{*}$ | $64$, $0$ | **[Comp]** |
 
 **Injectivity.** $\varepsilon$ is injective on rank-1 gadgets: each maps to a
 box product $\mathrm{supp}(\alpha)\times\mathrm{supp}(\beta)\times\mathrm{supp}(\gamma)$,
 determined by its three 1-D marginals. Hence *no pair of gadgets is ever a
-syzygy*; every interaction needs closure terms. (E.g. the M3/M5 diagonal
-sharing of §5 closes to a **weight-8** syzygy, $2$ Strassen $+\,6$ naive
-cells — not weight 4.) $\mathrm{rank}(\mathrm{im}\,\varepsilon)=64=\dim T$
-moreover gives $\ker\varepsilon^{\*}=0$: U₂ is *sufficient* — every target,
+syzygy*; every interaction needs closure terms. (The minimal syzygy containing
+the M3/M5 pair of §5 has **weight 5** — $2$ Strassen $+\,3$ support-2 gadgets;
+wt-3/wt-4 closure are impossible, wt-5 exists. The earlier-cited "weight 8" is
+only the *singleton* closure: $2$ naive-goal $+\,4$ off-goal singletons, not
+"6 naive cells".) $\mathrm{rank}(\mathrm{im}\,\varepsilon)=64=\dim T$
+moreover gives $\ker\varepsilon^{*}=0$: U₂ is *sufficient* — every target,
 in particular the goal, is reachable — so there is no harmonic obstruction to
 reachability in this universe.
 
 **Cancellation weight.** For gadgets $g,g'$ with masks $m,m'$,
 $$\omega(g,g') = \tfrac12\bigl(|m|+|m'|-|m\triangle m'|\bigr) = |m\cap m'|,$$
-the number of shared geometric faces (cancelled cells). Because both supports
-are box products, $\omega\in\{1,2,4\}$. The graph $\Gamma_{\mathrm{canc}}$ on
-all pairs with $\omega\ge1$ has 97 056 edges (mean degree 194); the
-short-syzygy skeleton $\Gamma_{\mathrm{syz}}$ (pairs co-occurring in a
-wt-3/4 syzygy) is connected on all 1000 gadgets, each belonging to exactly
-135 short syzygies.
+the number of shared geometric faces. Because both supports are box products,
+$\omega\in\{1,2,4\}$. *GF(2) caveat:* $\omega$ counts shared *support* cells;
+over GF(2) "shared" and "cancelling" coincide, but over $\mathbb{Z}$ a shared
+face is a legal cancellation only with opposite relative signs — the move graph
+is faithful mod 2, and the $\mathbb{Z}$-side must add a sign-match bit per edge.
+The graph $\Gamma_{\mathrm{canc}}$ on all pairs with $\omega\ge1$ has 97 056
+edges (mean degree 194); the short-syzygy skeleton $\Gamma_{\mathrm{syz}}$
+(pairs co-occurring in a wt-3/4 syzygy) is connected on all 1000 gadgets, each
+belonging to exactly 135 short syzygies. The 34 500 short syzygies are
+persisted as toggle vectors (`u2_syzygies_w4.json`) for the guided beam.
 
 **Structure recovery (acceptance test).** Restricted to the 15 known points,
 $\Gamma_{\mathrm{canc}}$ recovers Strassen's face-cancellation structure
@@ -392,5 +398,8 @@ See `plan-1.md` for the Tools A/B/C pipeline this motivates.
 | `hub_uniform.py` | the uniform 3-cell model; hub-collapse; 7/18 accounting |
 | `uniform_search.py` | guided residual search in support-capped universes (n=2, n=3) |
 | `syzygy_graph.py` | cancellation-weighted short-syzygy move graph; wheel $W_7$; structure-recovery test |
-| `verify_review.py` | ground-truth reproduction of the §9.3 table + $\ker\varepsilon^{\*}$ |
+| `verify_review.py` | ground-truth reproduction of the §9.3 table + $\ker\varepsilon^{*}$ |
+| `gadget_universe.py` | shared universe construction + dedup'd short-syzygy enumeration + persistence |
+| `verify_closure.py` | minimal-closure search settling the {M3,M5} weight-5 fact |
+| `u2_syzygies_w4.json` | persisted 34 500 short-syzygy toggle vectors (wt-3/4) for Step 5 |
 | `plan-1.md` | refined search-guidance plan (post-review): Tools A/B/C |

@@ -77,6 +77,12 @@ one shared face). Build the weighted graph $\Gamma$ on $U$ with edge weights
 $\omega$; restrict attention to edges that close to a short syzygy with few
 extra gadgets.
 
+**GF(2) caveat.** $\omega$ counts shared *support* cells. Over GF(2) "shared"
+and "cancelling" coincide; over $\mathbb{Z}$ a shared face is a legal
+cancellation only with opposite relative signs. The move graph is faithful
+mod 2; before the $\mathbb{Z}$-side (`gadget_group.py`) uses it, each edge must
+carry a sign-match bit.
+
 **Calibration (review correction 2, [Comp]).** Short syzygies span $S$:
 
 | datum | value | status |
@@ -90,9 +96,12 @@ extra gadgets.
 So short syzygies give the **move set**, never the **destination**: $d^{*}$ is in
 their span but is not itself short, and no weight-$\le4$ edge points at
 Strassen. Tool A is a principled candidate-move generator, not a goal-directed
-heuristic. (Correction on record: the M3/M5 closure is a **weight-8** syzygy,
-$2$ Strassen $+\;6$ naive cells — not weight-4 with 2 naive cells as one draft
-had. **[Comp]**)
+heuristic. (Correction on record: the minimal syzygy containing the pair
+{M3,M5} has **weight 5** — $2$ Strassen $+\,3$ support-2 gadgets (wt-3 and
+wt-4 closure are impossible; wt-5 exists, verified) — not weight 4 as one draft
+had, and not weight 8. The earlier "weight 8" figure is merely the *singleton*
+closure, and its six extra cells are $2$ naive-goal $+\,4$ off-goal singletons,
+not "6 naive cells". **[Comp]** `verify_closure.py`)
 
 ### 3.2 Tool B — sufficiency certificate + LLL-reduced syzygy basis
 
