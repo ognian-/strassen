@@ -20,7 +20,7 @@ import itertools, random, os
 from collections import Counter
 from gadget_universe import (
     build_universe, enumerate_short_syzygies, syzygy_toggle_vectors,
-    gf2_rank, pairs_by_xor, save_syzygies, pop,
+    gf2_rank, gadget_span_rank, pairs_by_xor, save_syzygies, pop,
 )
 from uniform_search import strassen_keys
 
@@ -54,14 +54,7 @@ w3_sets, w4_sets = syz[3], syz[4]
 injective = len(set(masks)) == N
 syz_vecs = syzygy_toggle_vectors(w3_sets) + syzygy_toggle_vectors(w4_sets)
 span_short = gf2_rank(syz_vecs)
-coord_rows = []
-for e in range(DIMT):
-    r = 0
-    for g in range(N):
-        if (masks[g] >> e) & 1:
-            r |= 1 << g
-    coord_rows.append(r)
-rank_span = gf2_rank(coord_rows)
+rank_span = gadget_span_rank(masks, DIMT)
 ker_dim = N - rank_span
 
 print("\n--- (A) ground-truth agreement with plan-1.md sec.3.1 (deduplicated) ---")

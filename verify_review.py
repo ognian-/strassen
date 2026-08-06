@@ -17,7 +17,7 @@ Claims reproduced:
 """
 from gadget_universe import (
     build_universe, enumerate_short_syzygies, syzygy_toggle_vectors,
-    gf2_rank, pop,
+    gf2_rank, gadget_span_rank, pop,
 )
 
 gadgets, masks, goal, naive, FA, FB, FC = build_universe(2, cap=2)
@@ -37,14 +37,7 @@ print(f"(a3) weight-4 syzygies = {len(syz[4])}   (plan: 31500)")
 # (a4) span of short syzygies vs full kernel dim
 syz_vecs = syzygy_toggle_vectors(syz[3]) + syzygy_toggle_vectors(syz[4])
 span_short = gf2_rank(syz_vecs)
-coord_rows = []
-for e in range(DIMT):
-    r = 0
-    for g in range(N):
-        if (masks[g] >> e) & 1:
-            r |= 1 << g
-    coord_rows.append(r)
-rank_span = gf2_rank(coord_rows)
+rank_span = gadget_span_rank(masks, DIMT)
 ker_dim = N - rank_span
 print(f"(a4) rank(gadget span) = {rank_span}/{DIMT}; full kernel dim = {ker_dim}")
 print(f"     span(wt<=4 syzygies) = {span_short}  (plan: {ker_dim}, i.e. full)  ->  "

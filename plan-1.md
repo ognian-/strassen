@@ -6,7 +6,7 @@ Status of the three original facets:
 | facet | original | verdict | what survives |
 |---|---|---|---|
 | (a) short-syzygy graph | syzygy-graded interactions | **adopt** (move generator) | cancellation-weighted syzygy move graph |
-| (b) Hodge on relative complex | Laplacian-graded residual | **retract** | sufficiency certificate + LLL-reduced syzygy basis |
+| (b) Hodge on relative complex | Laplacian-graded residual | **retract** | sufficiency instrument + short-syzygy move-atom basis |
 | (c) graded Hopf bialgebra | μ = direct sum, Δ = Kronecker | **retract** | operadic DP over composition trees (widened operad) |
 
 Everything marked **[Comp]** is machine-verified in this directory (see §6).
@@ -36,7 +36,7 @@ operational reframing** and **two tools**:
 >
 > - **Tool A (move graph):** toggle *short* syzygies, weighted by shared-face
 >   (cancellation) count — the geometry-importing move generator.
-> - **Tool B (move atoms):** an LLL-reduced basis of $S$ — short, coordinated
+> - **Tool B (move atoms):** a short-syzygy move-atom basis of $S$ — sparse,
 >   basis vectors to move along, plus a one-Gaussian sufficiency certificate.
 > - **Tool C (composition):** operadic DP (substitution + parallel, widened to
 >   restriction/degeneration) for composite sizes, with cached optima.
@@ -103,16 +103,18 @@ had, and not weight 8. The earlier "weight 8" figure is merely the *singleton*
 closure, and its six extra cells are $2$ naive-goal $+\,4$ off-goal singletons,
 not "6 naive cells". **[Comp]** `verify_closure.py`)
 
-### 3.2 Tool B — sufficiency certificate + LLL-reduced syzygy basis
+### 3.2 Tool B — sufficiency instrument + short-syzygy move-atom basis
 
-**Sufficiency certificate.** For universe $U$ and goal $\Phi\in T$: compute
-$r=\mathrm{rank}(\varepsilon(U))$ over GF(2) (one Gaussian elimination on the
-$|U|\times\dim T$ matrix). If $r=\dim T$, every target — in particular $\Phi$ —
-is reachable: $U$ is *sufficient*. The dual obstruction
-$\ker\varepsilon^{*}=(\mathrm{im}\,\varepsilon)^{\perp}$ has dimension $\dim T-r$;
-in U₂ this is $64-64=0$ **[Comp]**. This is the cheap precondition that should
-gate every capped-universe search before any beam runs. (For U₃ the current
-"flatten-rank = 9" is the weak form; the full certificate is the strong form.)
+**Sufficiency as an instrument.** For universe $U$ and goal $\Phi\in T$:
+$r=\mathrm{rank}(\varepsilon(U))$ over GF(2). As a binary gate this is
+nil-value — it always passes for the full $U_n$ because the singleton gadgets
+are the standard basis of $GF(2)^{\dim T}$, so $\ker\varepsilon^{*}=0$
+($64\!-\!64=0$ in U₂, $729\!-\!729=0$ in U₃) **[Comp]**. Its real use is as an
+**instrument**: a restriction scan of $r$ as $U$ is cut by class, which surfaces
+structure (e.g. non-singletons span only the even-parity subspace, dim
+$\dim T\!-\!1$; the goal is singleton-free reachable iff $n$ is even). See
+Step 2 for the curve. (Distinct from the flatten rank: sufficiency is universe
+adequacy, flatten is a tensor-rank lower bound.)
 
 **Note on the geometric boundary (correction, do not skip).** It is *not* true
 that $\varepsilon=\pi_{\gamma}\circ\partial_{3}$: the boundary of a distributivity
@@ -125,17 +127,17 @@ sidesteps this entirely by working with $\varepsilon$ as a bare linear map and
 its kernel; no geometric boundary is invoked. This is why B survives the
 collapse of the Hodge narrative.
 
-**LLL-reduced basis of $S$.** Compute any basis of $S=\ker\varepsilon$ (dim 936
-in U₂) and reduce it:
-- over $\mathbb{Z}$ (the rational model of `gadget_group.py`): genuine LLL on the
-  lattice, yielding short integer syzygy vectors;
-- over GF(2): a minimum-weight / information-set basis (greedy weight reduction),
-  yielding sparse basis syzygies.
-
-These reduced basis vectors are the **move atoms**: adding a basis syzygy is a
-structured, low-weight local move. This is lattice-basis reduction, *not* Hodge
-theory — the review's naming is correct. **[Open]** whether an LLL-reduced basis
-accelerates the beam in practice; that is the empirical question Step 3 tests.
+**Short-syzygy move-atom basis of $S$.** The move atoms are a sparse basis of
+$S=\ker\varepsilon$. Conceptually this is lattice-basis reduction (the review's
+correction from Hodge), but at dim 936 with ~1000-bit coordinates a full
+$\mathbb{Z}$-LLL is infeasible ($O(d^5\log^3 B)$, hours / numerical blowup).
+Step 1 supplies the practical realization: the 34 500 short syzygies (wt $\le4$)
+span all of $S$, so a **GF(2) greedy minimum-weight independent selection** from
+them yields a sparse move-atom basis directly — cheap, and sparse by
+construction. (A $\mathbb{Z}$-side basis, if ever wanted, is scoped to a small
+slice like $\mathrm{span}\{d^{*}\text{+orbit}\}$, not the full null-space; the
+search is GF(2).) **[Open]** whether this basis accelerates the beam in
+practice; that is the empirical question Step 3 tests.
 
 ### 3.3 Tool C — operadic DP over composition trees (widened operad)
 
@@ -206,25 +208,74 @@ rank = 64, $\ker\varepsilon^{*}=0$. Any later step must agree with these.
    goal-covering gadgets; record the degree distribution and the position of
    the 8 naive and 7 Strassen gadgets in it.
 
-### Step 2 — sufficiency certificate `sufficiency.py`
-1. Routine `rank_span(masks, dimT)` = GF(2) Gaussian elimination
-   (`rows_gf2_rank` from `verify_review.py`).
-2. Gate every capped-universe search: assert `rank_span == dimT` before beaming.
-3. For U₃: compute the *full* certificate (not just the A-flatten rank 9) and
-   record the reachable/unreachable split of $\Phi$.
+### Step 2 — sufficiency as an instrument `sufficiency.py`  (DONE, reframed)
+Routine `gadget_span_rank` / `sufficiency_certificate` / `gadget_span_basis` /
+`reduce_vec` live in the shared `gadget_universe.py` GF(2)-LA module (folded in
+per review: the rank routine was triplicated as `coord_rows + gf2_rank`).
 
-### Step 3 — LLL-reduced syzygy basis `syzygy_basis.py`
-1. Compute a basis of $\ker\varepsilon$ from the reduced coordinate matrix
-   (the `kbasis` construction in `gadget_group.py` generalises).
-2. **GF(2):** greedily reduce to a minimum-weight basis (information-set style).
-   **$\mathbb{Z}$:** run LLL on the rational null-space (use `gadget_group.py`'s
-   `rref_q` to get the kernel over $\mathbb{Q}$, then LLL).
-3. Record the weight distribution of the reduced basis; the shortest vectors are
-   the move atoms.
-4. **Validate:** does a beam that toggles reduced-basis syzygies (plus wt-3/4
-   syzygies from Step 1) reach weight 7 from naive faster than the bit-adjacency
-   beam in `uniform_search.py`? Report best-of-$N$-restarts size and time. A
-   negative result is still worth recording (it calibrates Tool A/B's value).
+**Reframing (per review): as a binary GATE the certificate is nil-value** — it
+always passes for the full $U_n$ because the singleton gadgets are the standard
+basis of $GF(2)^{\dim T}$. Its real use is as an **INSTRUMENT** measuring how
+much of $T$ each restricted subclass reaches. The deliverable is a *restriction
+scan*, a curve with content.
+
+Binary check **[Comp]** (stated once, then set aside): U₂ rank 64/64, U₃
+729/729; $\ker\varepsilon^{*}=0$ in both (review b3, generalised); A-flatten
+rank recomputed inline = 4 (U₂), 9 (U₃) — *not* the sufficiency rank.
+
+Restriction scan **[Comp]** (rank(im ε) as U₂ is cut by class):
+
+| restriction | count | rank | % of $T$ |
+|---|---|---|---|
+| full U₂ | 1000 | 64 | 100% |
+| singletons (1,1,1) | 64 | 64 | 100% |
+| non-singleton | 936 | 63 | 98% |
+| wires (one side=2) | 288 | 63 | 98% |
+| two-sided (two=2) | 432 | 54 | 84% |
+| full (2,2,2) | 216 | 27 | 42% |
+| goal-covering | 448 | 64 | 100% |
+| Strassen orbit (28) | 28 | 25 | 39% |
+
+$\mathrm{rank}(\text{singletons}+\text{class})=64$ for every class, so
+non-singletons are **span-redundant**: their value is cost/syzygy, not
+representational coverage.
+
+**Structural finding the scan surfaces [Comp].** Every non-singleton gadget has
+even weight (2/4/8), so non-singletons span exactly the **even-parity subspace**
+of $GF(2)^{\dim T}$ (dim $\dim T-1$): U₂ dim 63, U₃ dim 728. The goal is
+singleton-free reachable **iff $n$ is even** (goal weight $=n^3$): U₂ (wt 8,
+even) yes; **U₃ (wt 27, odd) no**, residual weight 1. Hence for odd $n$ any
+GF(2) algorithm must include an odd number of odd-weight (singleton) gadgets to
+match the goal's parity — a concrete constraint. The binary gate bites only on
+restricted subspaces (demo: drop all gadgets covering one goal cell → U₂ rank
+$64\to63$, goal residual nonzero → fires).
+
+### Step 3 — short-syzygy move-atom basis `syzygy_basis.py`
+
+*Design rectified per review:* the original "$\mathbb{Z}$: run LLL on the
+rational null-space" is **infeasible** — $\ker\varepsilon$ is 936-dimensional
+with ~1000-bit coordinates; pure-Python LLL (Fraction-based Gram–Schmidt) is
+$O(d^5\log^3 B)$ and would run for hours or blow up numerically. Step 1 already
+proved the replacement: short syzygies (wt $\le4$) span the full 936-dim
+kernel, and the 34 500 of them are persisted in `u2_syzygies_w4.json`.
+
+1. **GF(2) move-atom basis (primary):** greedy minimum-weight independent
+   selection from the persisted short syzygies — sort by weight, add a syzygy
+   to the basis iff it is independent of those chosen, until rank 936. Cheap,
+   sparse by construction, and exactly the move atoms Step 5 toggles. Reuse
+   `gadget_universe.gf2_rank` / a running basis.
+2. **$\mathbb{Z}/\mathbb{Q}$ branch: DROPPED** for the full kernel (infeasible
+   as above). If a rational-side basis is ever wanted, scope LLL to a *small
+   faithful slice* — e.g. $\mathrm{span}\{d^{*},\ \text{cube-orbit of }d^{*}\}$
+   (a few dozen vectors) via `gadget_group.py`'s `rref_q` — not the 936-dim
+   null-space. The search (Step 5) is GF(2), so the GF(2) basis is the one that
+   matters.
+3. Record the weight distribution of the GF(2) basis (expected: dominated by
+   wt-3/wt-4); the shortest vectors are the move atoms.
+4. **Validate:** does a beam that toggles these move-atom syzygies (plus the
+   wt-3/4 syzygies from Step 1) reach weight 7 from naive faster than the
+   bit-adjacency beam in `uniform_search.py`? Report best-of-$N$-restarts size
+   and time. A negative result is still worth recording (calibrates Tool B).
 
 ### Step 4 — operadic DP `operad_dp.py`
 1. Reuse `compose(outer, inner, base)` from `hub_composition.py` (Kronecker).
@@ -251,7 +302,7 @@ weight 7 from naive *without* being shown Strassen.
 
 - Tool A is a **move generator**, not a destination heuristic. No short syzygy
   points at Strassen; reaching weight 7 requires *combining* syzygies.
-- Tool B's LLL basis may or may not beat blind pursuit — that is the
+- Tool B's short-syzygy basis may or may not beat blind pursuit — that is the
   **[Open]** empirical question of Step 3.
 - Tool C helps **composite** $N$ via Kronecker; for prime $n$ (the actual hard
   case, U₃) only the not-yet-formalised restriction/degeneration operad could
@@ -269,12 +320,15 @@ weight 7 from naive *without* being shown Strassen.
 | file | content | status |
 |---|---|---|
 | `verify_review.py` | ground-truth reproduction of §3.1 table + $\ker\varepsilon^{*}$ | **done** |
-| `syzygy_graph.py` | Step 1: cancellation-weighted short-syzygy move graph | todo |
-| `sufficiency.py` | Step 2: rank-span sufficiency certificate | todo |
-| `syzygy_basis.py` | Step 3: GF(2)/$\mathbb{Z}$ reduced kernel basis | todo |
+| `syzygy_graph.py` | Step 1: cancellation-weighted short-syzygy move graph; wheel W₇ | **done** |
+| `sufficiency.py` | Step 2: rank-span sufficiency certificate (U₂ 64, U₃ 729) | **done** |
+| `gadget_universe.py` | shared universe construction + GF(2) LA + syzygy enumeration/persistence | **done** |
+| `verify_closure.py` | minimal-closure search settling the {M3,M5} weight-5 fact | **done** |
+| `u2_syzygies_w4.json` | persisted 34 500 short-syzygy toggle vectors for Step 5 | **done** |
+| `syzygy_basis.py` | Step 3: GF(2) short-syzygy move-atom basis (greedy from persisted syzygies) | todo |
 | `operad_dp.py` | Step 4: Kronecker DP with cached optima | todo |
 | `guided_beam.py` | Step 5: coset-walk beam integrating A+B | todo |
-| `theory.md` §7/§9 | record Tools A–C, the retractions, and the §3.1 table | todo |
+| `theory.md` §7/§9 | record Tools A–C, the retractions, and the §3.1/§9.3 tables | partial |
 
 Recommended order: **Step 1 first** (cheapest, highest information return,
 geometry-aligned). It alone answers whether the short-syzygy skeleton recovers

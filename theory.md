@@ -322,8 +322,20 @@ Winograd 1971); the optimal decomposition is unique up to the isotropy group
 **Universe U₃ (n=3):** 45 forms/side → 91 125 multiplicative gadgets; naive 27.
 
 - coarse GF(2) flatten-rank check = 9 (weak); true window 19 ≤ R ≤ 23.
+- **sufficiency as an instrument [Comp]** (`sufficiency.py`): as a binary gate
+  the certificate is nil-value (it always passes — the singleton gadgets are
+  the standard basis of $GF(2)^{\dim T}$, so $\ker\varepsilon^{*}=0$: U₂ rank
+  64/64, U₃ 729/729, syzygy dim = 91 125 − 729 = **90 396** exact). Its real use
+  is a *restriction scan* of $\mathrm{rank}(\mathrm{im}\,\varepsilon)$ as $U$ is
+  cut by class. Structural finding it surfaces: every non-singleton gadget has
+  even weight (2/4/8), so non-singletons span exactly the **even-parity
+  subspace** (dim $\dim T\!-\!1$: U₂ 63, U₃ 728); the goal (weight $n^3$) is
+  singleton-free reachable **iff $n$ is even** (U₂ wt 8 → yes; **U₃ wt 27 → no**,
+  residual wt 1), so for odd $n$ any GF(2) algorithm needs an odd number of
+  odd-weight (singleton) gadgets. Distinction held: sufficiency (span rank) is
+  *not* the flatten rank (tensor-rank lower bound; A-flatten recomputed = 4/9).
 - guided beam (41 rounds, ~4 min): **no improvement over naive (27) found**.
-  Interpretation: the coset at this scale (kernel dim ~ 9×10⁴) dwarfs naive
+  Interpretation: the coset at this scale (kernel dim = 90 396) dwarfs naive
   heuristics; compressions toward Laderman's 23 need structural priors
   (geometry/type guidance), as Part I's failure data already suggests.
   Not a statement about the true rank.
@@ -399,7 +411,8 @@ See `plan-1.md` for the Tools A/B/C pipeline this motivates.
 | `uniform_search.py` | guided residual search in support-capped universes (n=2, n=3) |
 | `syzygy_graph.py` | cancellation-weighted short-syzygy move graph; wheel $W_7$; structure-recovery test |
 | `verify_review.py` | ground-truth reproduction of the §9.3 table + $\ker\varepsilon^{*}$ |
-| `gadget_universe.py` | shared universe construction + dedup'd short-syzygy enumeration + persistence |
+| `gadget_universe.py` | shared universe construction + GF(2) LA + dedup'd short-syzygy enumeration + persistence |
+| `sufficiency.py` | Step 2: sufficiency as an instrument (restriction scan; even-parity finding) |
 | `verify_closure.py` | minimal-closure search settling the {M3,M5} weight-5 fact |
 | `u2_syzygies_w4.json` | persisted 34 500 short-syzygy toggle vectors (wt-3/4) for Step 5 |
 | `plan-1.md` | refined search-guidance plan (post-review): Tools A/B/C |

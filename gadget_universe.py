@@ -83,6 +83,57 @@ def gf2_rank(vecs):
     return len(basis)
 
 
+def gadget_span_basis(masks, dimT):
+    """Reduced GF(2) basis (dict highest-bit -> vector) of im eps = span{eps(g)},
+    capped at dimT vectors. Canonical Step-2 routine; replaces the triplicated
+    `coord_rows + gf2_rank` block. Column rank = row rank, so reducing the masks
+    directly yields rank(im eps)."""
+    basis = {}
+    for m in masks:
+        x = m
+        while x:
+            hb = x.bit_length() - 1
+            if hb in basis:
+                x ^= basis[hb]
+            else:
+                basis[hb] = x
+                if len(basis) == dimT:
+                    return basis
+                break
+    return basis
+
+
+def reduce_vec(target, basis):
+    """Reduce a bit-packed vector against a GF(2) basis; residual is 0 iff the
+    vector lies in the span (reachability / membership test for Steps 2/3/5)."""
+    x = target
+    while x:
+        hb = x.bit_length() - 1
+        if hb in basis:
+            x ^= basis[hb]
+        else:
+            break
+    return x
+
+
+def gadget_span_rank(masks, dimT):
+    """rank(im eps) = dim span{eps(g)}, capped at dimT."""
+    return len(gadget_span_basis(masks, dimT))
+
+
+def sufficiency_certificate(masks, dimT):
+    """Universe-sufficiency certificate (plan-1.md Step 2 / Tool B).
+
+    Returns (rank_im_eps, syzygy_dim, ker_eps_star_dim, sufficient) where
+        rank_im_eps    = dim span{eps(g)}            = dim im eps
+        syzygy_dim     = |U| - rank_im_eps            = dim ker eps
+        ker_eps_star_dim = dimT - rank_im_eps         = dim (im eps)^perp
+        sufficient     = (rank_im_eps == dimT)        iff every target is reachable.
+    """
+    r = gadget_span_rank(masks, dimT)
+    return r, len(masks) - r, dimT - r, r == dimT
+
+
 def pairs_by_xor(masks):
     """xor-value -> list of unordered index pairs (a,b), a<b, masks[a]^masks[b]==xor."""
     pbx = {}
@@ -156,14 +207,7 @@ if __name__ == "__main__":
     injective = len(set(masks)) == N
     syz_vecs = syzygy_toggle_vectors(syz[3]) + syzygy_toggle_vectors(syz[4])
     span_short = gf2_rank(syz_vecs)
-    coord_rows = []
-    for e in range(64):
-        r = 0
-        for g in range(N):
-            if (masks[g] >> e) & 1:
-                r |= 1 << g
-        coord_rows.append(r)
-    rank_span = gf2_rank(coord_rows)
+    rank_span = gadget_span_rank(masks, 64)
     print(f"|U|={N}  injective={injective}  wt-3={len(syz[3])}  wt-4={len(syz[4])}")
     print(f"span(wt<=4)={span_short}  dim S={N-rank_span}  full={span_short==N-rank_span}")
     print(f"rank(im eps)={rank_span}/64  dim ker eps*={64-rank_span}")
