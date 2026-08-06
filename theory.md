@@ -1,0 +1,323 @@
+# A Gadget Calculus for Bilinear Matrix Multiplication
+
+Working notes, consolidated. Everything marked **[Comp]** is machine-verified by
+the scripts in this directory (see §10). Everything marked **[Lit]** is a known
+result in the tensor-rank literature. Everything marked **[Open]** is not known.
+
+---
+
+## 1. Objects
+
+### 1.1 The problem
+
+For $C = AB$ with $A, B \in M_n(R)$, $C_{ik} = \sum_j A_{ij}B_{jk}$, we study
+decompositions (bilinear algorithms)
+
+$$
+\langle n,n,n\rangle \;=\; \sum_{g=1}^{r} \alpha_g \otimes \beta_g \otimes \gamma_g,
+\qquad
+\alpha \in A^*,\ \beta \in B^*,\ \gamma \in C^*,
+$$
+
+of the matrix-multiplication tensor into rank-1 terms. The minimal $r$ is the
+tensor rank $R(\langle n,n,n\rangle)$, equal to the multiplicative complexity of
+$n\times n$ matrix multiplication.
+
+### 1.2 Cells and valuation
+
+Place the $2n^2$ entries of $A$ and $B$ as labeled 0-cells (vertices), colored
+A (white) / B (black).
+
+| cell | meaning | value carried |
+|---|---|---|
+| 0-cell | scalar (entry, or auxiliary value) | its scalar |
+| 1-cell, bichromatic | **product** of endpoint values | $a\cdot b$ |
+| 1-cell, monochromatic | **wire**: oriented sum/difference | $a \pm b$ |
+| 2-cell | signed sum of boundary 1-cell values | $\sum \pm\, e$ |
+| 3-cell | **gadget** ("distributivity ball") | one multiplication |
+
+Auxiliary 0-cells: **identity/zero cells** (value 0, free cones), **hubs**
+(temporary vertices representing collapsed gadgets, §6), **poles** (value
+$1/\varepsilon$, border rank, §6.3).
+
+### 1.3 The naive configuration **[Comp]**
+
+Layer $j$ (inner index) consists of the $n$ entries $A_{ij}$ and $B_{jk}$ and
+**all $n^2$ product edges between them**: the layer is the complete bipartite
+graph $K_{n,n}$. The naive complex is the disjoint union of the $n$ layers,
+plus apex cones.
+
+- $n^3$ product edges total; edge $\{A_{ij}, B_{jk}\}$ is labeled $C_{ik}$.
+- Each output $C_{ik}$ is the **$n$-fan**: one edge from each layer ("one
+  triangle from each loop"), and the $n^2$ fans partition the edges exactly
+  once.
+- The coincidence $K_{2,2} = C_4$ (i.e. $2n^2 = n^3 \iff n=2$) makes the
+  two 2×2 layers squares — the rims of opposite cube faces. For $n \ge 3$ the
+  layers are strictly denser: $K_{3,3}$ = hexagon + its 3 diameters.
+- Topological growth: $K_{n,n}$ is planar only for... only $K_{2,2}$ is planar;
+  $K_{3,3}$ is Kuratowski's nonplanar graph, embedding on the torus with
+  $V-E+F = 6-9+3 = 0$ and **three hexagonal faces**. In general
+  $\mathrm{genus}(K_{n,n}) = \lceil (n-2)^2/4 \rceil$ (Ringel).
+
+---
+
+## 2. Gadgets as 3-cells
+
+A gadget $(\alpha,\beta,\gamma)$ with supports $S_A, S_B, S_C$ is realized
+geometrically as a **distributivity ball**: a 3-ball whose boundary sphere has
+
+- an **expanded hemisphere**: the $K_{|S_A|,|S_B|}$ product 1-cells (with
+  $\gamma$-labels), i.e. the naive-style triangles through identity apexes;
+- a **contracted hemisphere**: the single super-edge between the sum-vertices —
+  one multiplication.
+
+The ball asserts: *expanded view* and *contracted view* bound the same cell —
+that is precisely the distributive law.
+
+### 2.1 Type taxonomy
+
+Gadgets are classified by support sizes $(|\alpha|,|\beta|,|\gamma|)$ up to
+permutation:
+
+- type $(1,1,1)$: a naive product edge;
+- type $(2,1,1)$: $a(b{+}c)$ — closes to a triangle (the wire edge is free);
+- type $(2,2,\cdot)$: $(a{+}b)(c{+}d)$ — the square loop $K_{2,2}$, whose
+  two wire diagonals complete it to $K_4 = \partial\Delta^3$, a tetrahedron
+  boundary;
+- $\gamma$-support $>1$: one multiplication reused by several outputs.
+
+**[Comp]** Strassen's seven gadgets are: one $(2,2,2)$, two $(2,2,1)$, two
+$(2,1,2)$, two $(1,2,2)$.
+
+### 2.2 The 2×2 geometry **[Comp]**
+
+With top rim $A_{11} - B_{11} - A_{21} - B_{12}$ and bottom rim $A_{12} - B_{21}
+- A_{22} - B_{22}$ opposite faces of the unit cube:
+
+- naive = the 8 rim edges; 12 cube edges = 8 rims + 4 verticals
+  (monochromatic, unused by naive);
+- Strassen uses **all 12 edges**: the 4 V-gadgets are triangles whose third
+  sides are exactly the 4 verticals:
+  - M3, M5 triangulate the side face $x = 0$ along diagonal $A_{11}B_{22}$;
+  - M2, M4 triangulate the side face $x = 1$ along diagonal $B_{11}A_{22}$;
+- M6 = signed top rim, M7 = signed bottom rim (wires: the two face-diagonal
+  pairs);
+- **M1 is the interior rectangular slice $y{+}z = 1$ through the cube center**;
+  its wires are two *space* diagonals crossing at the center — hence
+  $\mathrm{M1} = \operatorname{tr} A \cdot \operatorname{tr} B$. Its diagonal
+  edges are exactly the two shared triangulation diagonals;
+- the 10 wire-edges of Strassen = 4 verticals + 4 face diagonals + 2 space
+  diagonals = the 10 pre-additions of the classical count.
+
+### 2.3 Signs are orientations
+
+Signed chains lift to unsigned chains on the **orientation double cover**
+(duplicate vertices, mirror-crossed edges); the twisted (local-coefficient)
+homology of the base = ordinary equivariant homology of the cover. Signs never
+obstruct homological machinery — they dictate *which* coefficients to use.
+
+---
+
+## 3. The uniform model (refined form) 
+
+**Fiat:** adjoin a distinguished constant coordinate $1$ to each side
+(homogenization; the "identity/repair" cells of the geometric model). A
+**universal gadget** is a triple of linear forms over the augmented spaces.
+Everything is a 3-cell:
+
+| old layered language | uniform gadget | multiplicative cost |
+|---|---|---|
+| naive product edge | $(\text{singleton},\text{singleton},\text{singleton})$ | 1 |
+| sum wire producing hub $h$ | **linear gadget** $(\alpha, 1, h)$ | 0 |
+| reusable edge in $u$ outputs | type $(1,1,u)$ | 1 |
+| full gadget | $(\alpha,\beta,\gamma)$, all nonconstant on $A,B$ | 1 |
+
+- **Hubs** are typed: an A-side hub is produced by a linear gadget out of
+  A-entries and may only feed A-side forms. A hub must cancel in the final
+  sum (**hub-closure**).
+- **Correctness:** $\varepsilon(x) = \langle n,n,n\rangle$ **and** zero
+  residual hub/constant components, where $\varepsilon$ is termwise expansion
+  of rank-1 gadgets into tensors.
+- **Two filtrations on one group:** rank = minimal number of multiplicative
+  gadgets; arithmetic cost additionally counts linear gadgets and output-feed
+  incidences $-1$ per output entry. Strassen reads off as 7 multiplicative +
+  10 wire-adds + 8 output-adds = the classical 7/18 **[Comp]**.
+- Naive = $n^3$ gadgets of type $(1,1,1)$.
+- 0-cells (raw values) remain ground data: they are faces, not 3-cells.
+
+---
+
+## 4. The abelian group of gadgets, syzygies, cosets
+
+Let $U$ be a universe of admissible gadgets (e.g. support-capped forms).
+
+- $G = \mathbb{Z}\langle U\rangle$, free abelian group on gadgets;
+- $\varepsilon : G \to R^{n^2 \times n^2 \times n^2}$ the expansion
+  homomorphism (over $\mathrm{GF}(2)$: gadget = 64/729-bit mask; $\varepsilon$
+  = XOR);
+- $S = \ker\varepsilon$: **syzygies = null algorithms**;
+- solutions $= \varepsilon^{-1}(\text{goal}) = \text{naive} + S$: an **affine
+  coset** (not a subgroup; the identity of $G$ computes the zero map);
+- rank = minimal Hamming weight in the coset: a **coset-leader** problem —
+  this is why tensor rank is hard, made visible;
+- relations among gadget points: the cone/stellar moves generate them; over
+  the base ring, tensor space = $G$ modulo the distributivity relations
+  (universal property of $\otimes$) — so group completion kills cost; cost
+  must be carried as a norm.
+
+**[Comp, §9]** For $\langle 2,2,2\rangle$ over $\mathbb{Q}$: the 15 points
+(8 naive + 7 Strassen) are each internally independent, and
+$\mathrm{rank}(15\text{ pts}) = 14$: there is exactly **one** relation,
+
+$$
+d^* \;=\; \textstyle\sum \mathrm{Strassen} - \sum \mathrm{naive} \;\in\; S,
+$$
+
+and span(naive) $\cap$ span(Strassen) = the 1-dimensional line through the
+goal tensor. So "Strassen = naive + one closed syzygy" is a literal theorem.
+
+---
+
+## 5. Moves, completeness, and the role of topology
+
+- **Moves:** expand (add identity/hub cells), collapse (undo them), slide a
+  gadget face across a distributivity ball.
+- **Completeness:** cone complexes are contractible, hence simply connected,
+  hence $\mathrm{Wh}(\pi_1) = 0$: every homotopy equivalence between
+  configurations is *simple* — realizable by elementary expansions/collapses.
+  The move set is exhaustive in principle.
+- **Validity is chain equality, not homeomorphism.** Same complex + different
+  signs/labels = different tensor. Homeomorphism is the shadow of the legal
+  moves.
+- **Mayer–Vietoris = the gluing rule:** gadgets glue along shared labeled
+  faces; interface monomials cancel with opposite orientations (the canonical
+  example: M3/M5 share diagonal $A_{11}B_{22}$ and $C_{12} = \mathrm{M3+M5}$
+  cancels it) **[Comp]**.
+- **Discrete Morse theory = the collapse engine**, but meaningful only in
+  *relative* form (pairs against the naive core) or under restricted legal
+  moves: all absolute complexes are contractible, so unrestricted Morse
+  inequalities are vacuous.
+
+---
+
+## 6. Composition and recursion: hubs as higher hubs
+
+- Composition = plug a hub into a parent gadget = **Kronecker product** of
+  forms; cost multiplies; parallel union = direct sum, cost adds.
+  **[Comp]** $\mathrm{Strassen}^{\otimes 2}$ = 49 gadgets $=\langle4,4,4\rangle$;
+  $\mathrm{Strassen}^{\otimes 3}$ = 343 gadgets $=\langle8,8,8\rangle$;
+  expansion term counts $32^k$ collapse to $8^k$ goal terms (factor 4 of
+  cancellation per level). This recursion *is* the bound
+  $\omega \le \log_2 7$: hub towers are the geometric content of the matrix
+  multiplication exponent.
+- A Kronecker product of linear forms is a linear form: composed gadgets are
+  still rank-1, so hubs **compress the language, not the algebra**.
+- Hubs inside product slots (values into multiplications) raise degrees and
+  leave the bilinear world; the **Alder–Strassen theorem** guarantees no
+  exact-division-free circuit beats bilinear rank anyway **[Lit]**.
+- **Poles**: a hub of value $1/\varepsilon$ degenerates closures → **border
+  rank**. The homogenized/projective model is precisely the home of border
+  rank **[Lit]**.
+- **Direct sums are subtle**: Strassen's direct-sum conjecture (additivity of
+  rank under parallel composition) is false (Shitov 2019 **[Lit]**): gadgets
+  can telescope across disjoint problems. A geometric account of this is a
+  concrete open target.
+
+---
+
+## 7. Search guidance (the pipeline this document sanctions)
+
+Given goal mask $\Phi$ and universe $U$ with $\varepsilon$-masks:
+
+1. **Residual fitness:** $R(x) = \varepsilon(x)\,\triangle\,\Phi$
+   (GF(2): XOR; over $\mathbb{Z}$: coefficientwise difference). Exact, linear,
+   cheap.
+2. **M-V locality:** candidate moves = gadgets whose masks share monomials
+   with the current residual (bit-adjacency lists).
+3. **Expand/collapse moves:** allow uphill steps (adding temporary structure)
+   within a capped beam; this is the discrete-Morse expansion phase.
+4. **Support filtration / persistence signature:** define $R_r(T)$ =
+   minimal filling cost using forms of support $\le r$. Compute the curve
+   $r \mapsto R_r$: for $\langle2,2,2\rangle$, $R_1 = 8$, $R_2 = 7$.
+
+---
+
+## 8. Known vs. open
+
+**[Lit]** $R(\langle 2,2,2\rangle) = 7$ over any field (Hopcroft–Kerr 1971;
+Winograd 1971); the optimal decomposition is unique up to the isotropy group
+(de Groote 1978); for 3×3, $19 \le R \le 23$ (Bläser, Laderman).
+
+**[Open / program]** 
+- A topological or chain-level *new proof* of the lower bound 7 (relative
+  invariants, persistence signature).
+- Geometric placement of Laderman's 23 gadgets (n=3 layer tori + wiring).
+- A gadget-complex mechanism explaining Shitov-type subadditivity.
+- Restricted-class lower bounds via support filtration: $R_r$ as a clean
+  computable stratification.
+
+---
+
+## 9. Computed facts
+
+### 9.1 Structure (earlier scripts)
+
+| fact | status |
+|---|---|
+| naive 2×2 = two rims; fans pair at apex | **[Comp]** `strassen_cube.py` |
+| Strassen = 3 square loops + 4 triangles; M1 = tr A·tr B slice; faces x=0,1 triangulated | **[Comp]** `strassen_cube.py` |
+| tensor identity (all 64 coefficients) | **[Comp]** `strassen_cube.py` |
+| unique relation $d^*$ = ΣStrassen − Σnaive; intersection line = goal | **[Comp]** `gadget_group.py` |
+| 16/48 cube symmetries preserve labeled naive set; Strassen orbit = 4 (28 points) | **[Comp]** `gadget_group.py` |
+| GF(2) coset in 36-gadget universe: min weight 7, all 4 minimal = orbit | **[Comp]** `gadget_group.py` |
+| K_{n,n} layers, chord/diameter structure, fan partition, genus table | **[Comp]** `matrix_complex.py` |
+| composition = Kronecker: 7², 7³ verified; 7/18 cost accounting | **[Comp]** `hub_composition.py`, `hub_uniform.py` |
+
+### 9.2 Uniform-model search (`uniform_search.py`, GF(2), support cap 2)
+
+**Universe U₂ (n=2):** all gadgets with form supports ≤ 2 (10 forms/side →
+1000 multiplicative gadgets, naive 8 included; 448 goal-covering).
+
+- rank(gadget span) = 64, **kernel (syzygy) dimension 936**: the full coset
+  has 2^936 elements — exhaustive coset enumeration is hopeless, quantifying
+  why "rank = coset leader" is a genuinely hard problem.
+- **Failure data (heuristic guidance):** blind residual-pursuit (~850 beam/
+  anneal restarts) and single-correct-gadget-seeded runs (70) found *no*
+  weight-7 solution: the XOR-residual landscape has no usable gradient
+  toward optimal coset leaders. Guidance must supply structure, not fitness.
+- **Exact enumeration of tight-cover solutions** (coverage-parity argument:
+  8 goal monomials each need odd incidence; tight weight-6 → profiles
+  (3,1⁵),(2,2,1⁴), weight-7 → (2,1⁶); off-goal junk XOR = 0 solved by
+  meet-in-the-middle; ~21 s):
+  - weight 6: **0 solutions**;
+  - weight 7: **exactly 4 solutions**;
+  - **all 4 are precisely the cube-symmetry orbit of Strassen**, 0 sporadic.
+
+  ⇒ Computational theorem in U₂: *every minimal tight-cover GF(2)
+  bilinear algorithm for ⟨2,2,2⟩ is a cube transform of Strassen* — a
+  machine-verified de Groote-type uniqueness, and simultaneously rank ≥ 7
+  within this class. Caveats: tight-cover only (no double-cover
+  cancellations); weight ≤ 5 profiles not exhausted; support cap 2;
+  classical: R = 7 over arbitrary fields [Hopcroft–Kerr/Winograd].
+
+**Universe U₃ (n=3):** 45 forms/side → 91 125 multiplicative gadgets; naive 27.
+
+- coarse GF(2) flatten-rank check = 9 (weak); true window 19 ≤ R ≤ 23.
+- guided beam (41 rounds, ~4 min): **no improvement over naive (27) found**.
+  Interpretation: the coset at this scale (kernel dim ~ 9×10⁴) dwarfs naive
+  heuristics; compressions toward Laderman's 23 need structural priors
+  (geometry/type guidance), as Part I's failure data already suggests.
+  Not a statement about the true rank.
+
+---
+
+## 10. Files
+
+| file | content |
+|---|---|
+| `strassen_cube.py` | geometry of the 2×2 cube; gadget classification; cancellation demo |
+| `gadget_group.py` | the gadget group over ℚ and GF(2); relation uniqueness; orbit; coset enumeration |
+| `matrix_complex.py` | general-n naive complexes ($K_{n,n}$ layers, fans, genus) |
+| `hub_composition.py` | gadgets-as-hubs; Strassen^2, Strassen^3 verification |
+| `hub_uniform.py` | the uniform 3-cell model; hub-collapse; 7/18 accounting |
+| `uniform_search.py` | guided residual search in support-capped universes (n=2, n=3) |
