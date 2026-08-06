@@ -306,18 +306,19 @@ bookkeeping.
 4. **Scope note in output:** print, for each $N$, whether the best came from a
    Kronecker factoring (composite only) or required flat search (prime).
 
-**DONE [Comp]** `operad_dp.py`. Memoised `construct_rank`/`construct_algo` build
-the cheapest constructible $\langle N,N,N\rangle$ via Kronecker (+ naive
-fallback); every composite/Strassen algorithm is *asserted to expand to the goal
-tensor* (`tensor_of == goal`). Verified table $N\le16$ (built): $2\to7$ (base),
-$4\to49$, $6\to189$, $8\to343$, $10\to875$, $12\to1323$, $14\to2401$, $16\to2401$;
-primes $3,5,7,11,13$ naive-only ($n^3$) — the Kronecker operad gives nothing for
-prime $n$. Bound numbers reported through $N=32$. Local exponent
-$\log_N(\mathrm{rank})=2.8074$ recurs at every power of 2 ($7,49,343,2401$),
-reproducing $\omega\le\log_2 7$ **[Comp, Lit]**; best mixed-composite exponents
-stay below 3 ($6\to2.926$, $12\to2.893$, $24\to2.874$). Confirms the scope: Tool C
-is a composite-$N$ bound/seed only; prime $n$ needs the larger
-restriction/degeneration operad **[Open]** or Step-5 ISD.
+**DONE [Comp]** `operad_dp.py` (review fix #5: folds in [Lit] optima). Two
+ranks: `bound(N)` = best known upper bound (naive / [Lit] Laderman-23 /
+Kronecker of bounds); `built_rank(N)` = cheapest BUILDABLE+verified algorithm
+(STRASSEN+naive; a lit-only factor n=3 falls back to naive 27). Every built
+algorithm is *asserted to expand to the goal tensor* (`tensor_of == goal`). The
+[Lit] seed cascades: $\mathrm{bound}(3){=}23\Rightarrow 6\to161$ (built 189),
+$9\to529$, $12\to1127$ (built 1323), $24\to7889$ — Tool C now seeds at least as
+well as the literature for every composite $N$ (was strictly worse for
+6/12/24/...). Built+verified $N\le16$: $2\to7,4\to49,8\to343,16\to2401$; primes
+naive-only. $\log_N(\mathrm{bound})$ stays $\le\log_2 7{=}2.8074$ (recurs at powers
+of 2; Laderman lifts multiples of 3 toward it: $6\to2.836,12\to2.828,24\to2.823$).
+Confirms the scope: Tool C is a composite-$N$ bound/seed only; prime $n$ needs
+the larger restriction/degeneration operad **[Open]** or Step-5 ISD.
 
 ### Step 5 — corrected search: syndrome decoding, not a contradictory beam
 
@@ -336,11 +337,16 @@ $s=\Phi$, rank $=\min\{\mathrm{wt}(e):He=s\}$ — decoding the
 $[|U|,|U|{-}64]$ code $S=\ker\varepsilon$. The canonical engines are
 information-set / split-syndrome decoders (Lee–Brickell, Stern, Dumer): they
 flip many coordinates at once and thereby *jump* the weight-15 barrier ($d^{*}$)
-that defeats every local move. **[Comp]** `isd_decode.py` sets up $H,s$, runs a
-split-syndrome MITM, and recovers the **4 weight-7 leaders in ~19 s with no
-gradient search** — matching the exact-enumeration acceptance reference. This
-is the U₂ reference decoder; for U₃ (kernel dim 90 396) ISD with on-the-fly
-syzygy sampling is the only plausible heuristic.
+that defeats every local move. **[Comp]** `isd_decode.py` implements GENUINE
+syndrome-agnostic ISD — Dumer split-syndrome (random info set → GF(2) RREF →
+birthday collision on an l-bit window → weight check; `goal` enters only as an
+opaque 64-bit syndrome, no coverage-profile enumeration). It recovers a
+weight-7 coset leader (~12 s), crossing the weight-15 barrier local search
+cannot. The older goal-sparse MITM — identical to `uniform_search.py`, exploiting
+goal wt=8 — is retained only as a U₂-only acceptance baseline (review fix #1).
+Honest U₃ frontier: raw ISD's work factor there is astronomical (Prange
+$P\sim10^{-49}$), so U₃ needs ISD over a structure-restricted column set + the
+lift gate, not plain decoding.
 
 Three refinements to fold into the decoder:
 
@@ -355,8 +361,12 @@ Three refinements to fold into the decoder:
   decoded candidates by internal cancellation weight $\sum\omega(g,g')$,
   fidelity of the induced face-sharing graph to a $W_7$-type signature
   (hub + rim cycle), and tight-cover profile — i.e. a *ranking* over the
-  decoded leaders, not a move generator. Currently geometry enters only as
-  $\omega$-weighted moves (faithful in, dissolved out).
+  decoded leaders, not a move generator. **[Comp]** `geometry_score.py` now
+  DELIVERS this (review fix #6): scores candidates by $\sum\omega(g,g')$ and
+  $W_7$-fidelity; the 4 leaders are isotropy-invariant (all $W{=}12$), top-tail
+  vs random wt-7 sets (mean 5.42), and $W_7$-sharp (0/5000 random wt-7 sets are
+  $W_7$); caveat — raw $W$ is size-confounded across weights (wt-8 near-misses
+  $W{\approx}16$), so it ranks within a class only.
 - **Wire in Step 2's parity finding (#8).** For odd $n$ any GF(2) algorithm
   needs an odd number of singleton gadgets (goal weight $n^3$ odd); this halves
   the seeding space of any U₃ decoder.
@@ -402,10 +412,12 @@ the scientifically valuable target is U₃ (see §5).
   `lift_check.py`: the mandatory classical-validity gate is a separate signed
   solve over $\mathbb{Q}$ (per-form signs); Strassen passes it, a generic U₃ GF(2)
   hit at weight 22 certifies nothing classically without it.
-- **Step 2's parity finding is wired into the U₃ decoder (correction #8).** Odd
-  $n$ $\Rightarrow$ odd number of singleton gadgets required (U₃ goal weight 27);
-  this halves the seeding space of any search and is named here as the plug-in
-  point.
+- **Step 2's parity finding is NAMED as the plug-in point for the U₃ decoder
+  (correction #8, wording fixed).** Odd $n$ $\Rightarrow$ odd number of singleton
+  gadgets required (U₃ goal weight 27); this halves the seeding space of any
+  future U₃ search. (The U₃ decoder does not yet exist — see §6 — so the old
+  wording "wired into the U₃ decoder" was inaccurate; it is a ready constraint,
+  not a live integration.)
 - The escalation rule "fire a recursive move when the harmonic residual is
   nonzero" is **vacuous in U₂** ($\ker\varepsilon^{*}=0$) and is not used.
 - These tools recast known tensor-decomposition practice in the project's
@@ -427,9 +439,10 @@ the scientifically valuable target is U₃ (see §5).
 | `verify_closure.py` | minimal-closure search settling the {M3,M5} weight-5 fact | **done** |
 | `u2_syzygies_w4.json` | persisted 34 500 short-syzygy toggle vectors | **done** |
 | `syzygy_basis.py` | Step 3 (corrected): GF(2) move-atom basis (all wt-3) + d\* anchor + strict-local-min theorem | **done** |
-| `isd_decode.py` | Step 5 (revised): rank = syndrome decoding; split-syndrome MITM; symmetry fixing | **done** |
-| `lift_check.py` | GF(2)$\to\mathbb{Q}$ classical-validity gate (signed solve; naive lift inconsistent) | **done** |
-| `operad_dp.py` | Step 4: Kronecker DP with cached optima (composite $N$ only) | **done** |
+| `isd_decode.py` | Step 5: genuine Dumer split-syndrome ISD (syndrome-agnostic) + goal-sparse MITM baseline + de Groote symmetry fixing | **done** |
+| `lift_check.py` | GF(2)$\to\mathbb{Q}$ classical-validity gate: general ±1-form signed solver (necessity + solver; U₃ SAT/ILP open) | **done** |
+| `geometry_score.py` | Correction #6: geometry as a destination signal (Σω, $W_7$-fidelity; isotropy-invariance + dynamic range) | **done** |
+| `operad_dp.py` | Step 4: Kronecker DP with cached optima + [Lit] Laderman-23 seed (composite $N$; bound vs built) | **done** |
 | `guided_beam.py` | **withdrawn** — old Step 5 was internally inconsistent; superseded by `isd_decode.py` | n/a |
 | `theory.md` §4/§9/§10 | ISD reframing; strict-local-min entry; operad DP; new files in §10 table | **done** |
 

@@ -2,34 +2,34 @@
 """
 operad_dp.py -- Plan 1, Step 4: operadic DP over composition trees (Tool C).
 
-Composition already lives in an operad/PROP, verified [Comp] in
-hub_composition.py: substitution of hubs into parents (Kronecker product,
-MULTIPLICATIVE cost) and parallel union (direct sum, ADDITIVE cost). The natural
-search use is dynamic programming over composition trees with cached optima:
-for composite N = n*m, seed  rank(N) <= rank(n) * rank(m)  from cached small-n
-optima. This is exactly how tensor-power algorithms are assembled and is the
-operational content of the bound omega <= log2(7) [Lit, Comp].
+Composition lives in an operad/PROP, verified [Comp] in hub_composition.py:
+substitution of hubs into parents (Kronecker product, MULTIPLICATIVE cost) and
+parallel union (direct sum, ADDITIVE cost). The natural search use is DP over
+composition trees with cached optima: for composite N = n*m, seed
+rank(N) <= rank(n)*rank(m) from cached small-n optima.
 
-SCOPE (plan-1.md Step 4 / Tool C; theory.md sec.6):
-  * This covers the SUBSTITUTION (Kronecker) operad only -> COMPOSITE N.
-  * It contributes nothing for PRIME n. For prime and arbitrary sizes the larger
-    tensor-decomposition operad -- which also contains tensor RESTRICTIONS and
-    DEGENERATIONS (border rank; Coppersmith-Winograd apparatus) -- is what bites,
-    and those are precisely the moves that escape the Kronecker operad [Lit].
-    Casting restriction/degeneration in the project's gadget language is itself
-    an [Open] target. Until then Tool C is a composite-N bound/seed tool only.
+Two ranks are tracked separately (review fix #5 -- fold in known [Lit] optima):
+  * bound(N)      -- best KNOWN upper bound: naive / [Lit] optimum (Laderman 23
+                     for n=3) / Kronecker of bounds. This is the seed/bound Tool
+                     C exists to supply; lit-seeded entries are NOT built here.
+  * built_rank(N) -- cheapest ALGORITHMICALLY CONSTRUCTIBLE + verified algorithm
+                     (STRASSEN base + naive); Kronecker composes BUILT factors
+                     only, so a lit-only factor (n=3) falls back to its naive
+                     built cost (27). Every built entry is asserted to expand to
+                     the goal tensor <N,N,N>.
 
-What this file does (all machine-verified):
-  * construct_rank(N)  -- cheapest ALGORITHMICALLY CONSTRUCTIBLE <N,N,N> via the
-    Kronecker operad (+ naive fallback), memoised.
-  * construct_algo(N)  -- the actual gadget list; for every composite/Strassen N
-    built it is ASSERTED to expand to the goal tensor <N,N,N> (tensor_of==goal),
-    so every "rank" reported here is backed by a real verified algorithm.
-  * a bound/seed table for small N, each entry tagged Kronecker (composite) vs
-    naive (prime -> flat search / Step-5 ISD required), with the local exponent
-    log_N(rank) and the literature optimum alongside.
+Net effect of the lit seed: rank(3)=23 (not 27) cascades -- 6 -> 7*23 = 161
+(vs 189), 12 -> 23*49 = 1127 (vs 1323), 24 -> 23*343 = 7889 (vs 9261). Tool C now
+seeds at least as well as the literature for every composite N, instead of
+strictly worse for 6/12/24/....
+
+SCOPE (plan-1.md Step 4 / Tool C; theory.md sec.6): Kronecker (substitution)
+operad only -> COMPOSITE N. Contributes nothing for PRIME n beyond the cached
+[Lit] optimum; the larger restriction/degeneration operad (border rank;
+Coppersmith-Winograd) is what bites prime/arbitrary sizes, and casting those
+moves in gadget language is [Open].
 """
-import contextlib, io, sys
+import contextlib, io, math
 from functools import lru_cache
 
 # hub_composition.py verifies its base cases at IMPORT time (no __main__ guard);
@@ -38,8 +38,9 @@ with contextlib.redirect_stdout(io.StringIO()):
     from hub_composition import STRASSEN, goal, tensor_of, compose
 
 # ---- literature-known optima (NOT instantiated algorithmically here) --------
-# These are upper bounds on the TRUE rank [Lit]; used only as a reference column.
-# n=2: Hopcroft-Kerr/Winograd (optimal, == STRASSEN). n=3: Laderman (23 gadgets).
+# [Lit] upper bounds on the TRUE rank, used as cached seeds for the DP.
+#   n=2: Hopcroft-Kerr/Winograd (optimal, == STRASSEN).
+#   n=3: Laderman 1971 (23 gadgets).
 RANK_LIT = {2: 7, 3: 23}
 
 
@@ -60,125 +61,142 @@ def is_prime(n):
     return True
 
 
-# ---- constructible rank DP (Kronecker substitution operad + naive) -----------
-# We can actually BUILD and VERIFY these algorithms (compose from the STRASSEN
-# base; naive singleton base for any n). cost = gadget count = multiplicative
-# complexity; compose multiplies counts, so rank multiplies under Kronecker.
-
+# ---- bound(N): best known upper bound (naive / [Lit] / Kronecker of bounds) --
 @lru_cache(maxsize=None)
-def construct_rank(N):
-    """(cost, source, factor) for the cheapest constructible <N,N,N>.
-    source in {'strassen' (N==2 base), 'kronecker', 'naive'}; factor=(n,m) or None.
-    Picks Kronecker only when it strictly beats naive."""
+def bound(N):
+    """(cost, source, factor) for the best KNOWN upper bound on rank(<N,N,N>).
+    source in {'strassen' (==lit for n=2), 'lit', 'kronecker', 'naive'}."""
     if N == 2:
         return (7, 'strassen', None)
-    best = None
+    best = (N ** 3, 'naive', None)
+    if N in RANK_LIT and RANK_LIT[N] < best[0]:
+        best = (RANK_LIT[N], 'lit', None)
     for m in range(2, N):
         if N % m:
             continue
         n = N // m
-        cn, _, _ = construct_rank(n)
-        cm, _, _ = construct_rank(m)
-        c = cn * cm
-        if best is None or c < best[0]:
+        c = bound(n)[0] * bound(m)[0]
+        if c < best[0]:
             best = (c, 'kronecker', (n, m))
-    naive = (N ** 3, 'naive', None)
-    return best if (best is not None and best[0] < naive[0]) else naive
+    return best
+
+
+# ---- built_rank(N): cheapest BUILDABLE + verified algorithm -----------------
+# STRASSEN base + naive; Kronecker composes BUILT factors. A lit-only factor
+# (n=3) is NOT built here, so it contributes its naive built cost (27), making
+# built_rank >= bound (equality iff no lit factor is on the optimal path).
+@lru_cache(maxsize=None)
+def built_rank(N):
+    """(cost, source, factor) for the cheapest constructible+verifiable algorithm."""
+    if N == 2:
+        return (7, 'strassen', None)
+    best = (N ** 3, 'naive', None)
+    for m in range(2, N):
+        if N % m:
+            continue
+        n = N // m
+        c = built_rank(n)[0] * built_rank(m)[0]
+        if c < best[0]:
+            best = (c, 'kronecker', (n, m))
+    return best
 
 
 @lru_cache(maxsize=None)
-def construct_algo(N):
-    """Build the gadget list achieving construct_rank(N)."""
-    cost, src, fac = construct_rank(N)
+def build_algo(N):
+    """Build the gadget list achieving built_rank(N) (strassen / naive / kron)."""
+    cost, src, fac = built_rank(N)
     if src == 'strassen':
         return [tuple(d) for d in STRASSEN]
     if src == 'naive':
         return naive_algo(N)
     n, m = fac
-    return compose(construct_algo(n), construct_algo(m), base=m)
+    return compose(build_algo(n), build_algo(m), base=m)
 
 
-# ---- verification: every built composite algorithm computes <N,N,N> ---------
 def verify(N):
-    """Build algo(N), assert it expands exactly to goal(N); return (#gadgets, ok)."""
-    algo = construct_algo(N)
+    """Build the BUILT algorithm for N, assert it expands to goal(N)."""
+    algo = build_algo(N)
     T, _ = tensor_of(algo)
     return len(algo), T == goal(N)
 
 
-print("=" * 76)
+print("=" * 78)
 print("STEP 4: operadic DP over composition trees (Tool C) -- Kronecker, composite N")
-print("=" * 76)
-print("composition = Kronecker product of forms; multiplicative cost MULTIPLIES.")
-print("rank(N) <= rank(n)*rank(m) for N = n*m. Base: <2,2,2>=STRASSEN (rank 7).\n")
+print("=" * 78)
+print("Two ranks: bound(N) = best known (naive/[Lit]/Kronecker); built_rank(N) =\n"
+      "cheapest BUILDABLE+verified (STRASSEN+naive; lit factor n=3 -> naive 27).\n")
 
-# ---- bound/seed table --------------------------------------------------------
-import math
+N_VERIFY, N_TABLE = 16, 32
 
-N_VERIFY = 16                 # full tensor verification up to here (Strassen^4)
-N_TABLE = 32                  # rank numbers reported (no tensor build) up to here
-
-print(f"{'N':>3} {'prime':>5} {'rank':>7} {'source':>10} {'factor':>8} "
-      f"{'naive N^3':>10} {'local w':>8} {'Lit ub':>7} {'verified':>9}")
-print("-" * 76)
+print(f"{'N':>3} {'prime':>5} {'bound':>7} {'source':>12} {'factor':>7} "
+      f"{'naive':>7} {'log_N':>7} {'Lit':>4} {'built@bound':>11}")
+print("-" * 78)
 for N in range(2, N_TABLE + 1):
-    cost, src, fac = construct_rank(N)
-    local_w = math.log(cost) / math.log(N) if N > 1 else float('nan')
+    bcost, bsrc, bfac = bound(N)
+    brcost, _, _ = built_rank(N)
+    lw = math.log(bcost) / math.log(N)
     lit = RANK_LIT.get(N, "-")
-    prime = is_prime(N)
-    if N <= N_VERIFY:
-        ng, ok = verify(N)
-        vstr = f"{ng}g,ok" if ok else f"{ng}g,FAIL"
-    else:
-        vstr = "(nb)"        # numbers only, not built
-    facstr = f"{fac[0]}x{fac[1]}" if fac else "-"
-    print(f"{N:>3} {'Y' if prime else 'n':>5} {cost:>7} {src:>10} {facstr:>8} "
-          f"{N**3:>10} {local_w:>8.4f} {str(lit):>7} {vstr:>9}")
+    at = "YES" if brcost == bcost else f"no({brcost})"
+    facstr = f"{bfac[0]}x{bfac[1]}" if bfac else "-"
+    print(f"{N:>3} {'Y' if is_prime(N) else 'n':>5} {bcost:>7} {bsrc:>12} {facstr:>7} "
+          f"{N**3:>7} {lw:>7.4f} {str(lit):>4} {at:>11}")
+print("-" * 78)
+print("built@bound: YES = bound is constructible+verified here; no(X) = bound is\n"
+      "  [Lit]-seeded (not built); X is the buildable fallback rank (verified).\n")
 
-print("-" * 76)
-print("legend: source = how the constructible optimum is reached (strassen base,")
-print("  kronecker n*m, or naive); local w = log_N(rank); verified = built + asserted")
-print("  to expand to <N,N,N>; (nb) = numbers-only (tensor not built for N>16).\n")
-
-# ---- explicit verification log for the composite/Strassen entries ------------
-print("--- verification log (composite & Strassen N built and checked) ---")
+# ---- verification log (built algorithms asserted to compute <N,N,N>) --------
+print("--- verification log (built algorithms; tensor_of == goal) ---")
 for N in range(2, N_VERIFY + 1):
-    cost, src, fac = construct_rank(N)
-    if src == 'naive' and N != 2:
-        continue
+    bcost, bsrc, bfac = bound(N)
+    brcost, brsrc, brfac = built_rank(N)
     ng, ok = verify(N)
-    tag = "OK" if ok else "FAIL"
-    note = ""
-    if src == 'kronecker':
-        note = f"  = <{fac[0]},{fac[0]},{fac[0]}> o <{fac[1]},{fac[1]},{fac[1]}> " \
-               f"({construct_rank(fac[0])[0]}*{construct_rank(fac[1])[0]})"
-    elif src == 'strassen':
-        note = "  = STRASSEN base [Lit, optimal]"
-    print(f"  <{N},{N},{N}>: rank {cost} ({ng} gadgets)  source={src}  [{tag}]{note}")
-    assert ok, f"constructed algorithm for N={N} does NOT compute <{N},{N},{N}>!"
+    assert ok, f"built algorithm for N={N} does NOT compute <{N},{N},{N}>!"
+    def tag(src, fac):
+        return src if fac is None else f"{src}({fac[0]}x{fac[1]})"
+    lit_note = ""
+    if brcost != bcost:
+        lit_note = (f"  [bound {bcost} is LIT-seeded via {tag(bsrc, bfac)}; "
+                    f"buildable fallback rank {brcost} ({tag(brsrc, brfac)}) VERIFIED]")
+    else:
+        lit_note = f"  [bound {bcost} built+verified: {tag(brsrc, brfac)}]"
+    print(f"  <{N},{N},{N}>: built rank {brcost} ({ng} gadgets, OK){lit_note}")
+print("-> every built algorithm expands exactly to the goal tensor.")
 
-print("-> every composite/Strassen entry is a verified real algorithm (tensor_of==goal).")
+# ---- lit-seed upgrade summary (review fix #5) -------------------------------
+print("\n--- [Lit] seed upgrade (review fix #5): rank(3)=23 cascades ---")
+upgrades = []
+for N in range(2, N_TABLE + 1):
+    bcost = bound(N)[0]
+    brcost = built_rank(N)[0]
+    if bcost < brcost:
+        upgrades.append((N, bcost, brcost, brcost - bcost))
+print(f"{'N':>3} {'bound(lit-seeded)':>18} {'built(no lit)':>15} {'improvement':>12}")
+for N, bc, brc, d in upgrades:
+    print(f"{N:>3} {bc:>18} {brc:>15} {d:>12}")
+print("=> Tool C now seeds at least as well as the literature for every composite N")
+print("   (was strictly worse for 6/12/24/... when rank(3)=27 was used).")
 
-# ---- scope notes -------------------------------------------------------------
+# ---- scope notes ------------------------------------------------------------
 print("\n--- SCOPE (plan-1.md Step 4) ---")
 primes = [N for N in range(2, N_TABLE + 1) if is_prime(N)]
 print(f"PRIME N in range: {primes}")
-print("  For prime n the Kronecker operad gives NOTHING beyond naive (no nontrivial")
-print("  factoring); the only constructible algorithm here is naive (rank n^3).")
+print("  Kronecker gives nothing for prime n beyond the cached [Lit] optimum (n=3 -> 23).")
 print("  Real improvement for prime n needs the larger tensor-decomposition operad")
-print("  (restriction + degeneration / border rank; Coppersmith-Winograd) [Lit],")
-print("  whose gadget-language formulation is [Open]. Flat search for prime n is")
-print("  the Step-5 ISD decoder's job (syndrome decoding of S = ker eps).")
-print("\nCOMPOSITE N: the DP yields a concrete bound/seed. Best local exponents")
-best = min((math.log(construct_rank(N)[0]) / math.log(N), N, construct_rank(N)[0])
-           for N in range(2, N_TABLE + 1) if construct_rank(N)[1] != 'naive')
-print(f"  reachable here: log_N(rank) = {best[0]:.4f} at N={best[1]} "
-      f"(rank {best[2]}) -- the Strassen-tower value log2(7)=2.8074 recurs at every")
-print("  power of 2 (7, 49, 343, 2401, ...), reproducing omega <= log2(7) [Comp, Lit].")
+print("  (restriction + degeneration / border rank; Coppersmith-Winograd) [Lit], whose")
+print("  gadget-language formulation is [Open]. Flat search for prime n is the Step-5")
+print("  ISD decoder's job (syndrome decoding of S = ker eps).")
+print("\nCOMPOSITE N: best local exponents reachable (bound, incl. [Lit] seed):")
+best = min((math.log(bound(N)[0]) / math.log(N), N, bound(N)[0])
+           for N in range(2, N_TABLE + 1))
+print(f"  log_N(rank) = {best[0]:.4f} at N={best[1]} (rank {best[2]}); the Strassen-tower")
+print("  value log2(7)=2.8074 recurs at every power of 2; the Laderman seed lifts")
+print("  multiples of 3 toward it (e.g. 6->2.836, 12->2.828, 24->2.823). Reproduces")
+print("  omega <= log2(7) [Comp, Lit] and seeds toward it for 2^a 3^b sizes.")
 
 print("\n--- VERDICT ---")
-print("Tool C is a composite-N bound/seed generator: it memoises small-n optima and")
-print("multiplies them under Kronecker composition (verified). It is NOT a search for")
-print("prime n, and it does not capture restriction/degeneration. Combined with Tools")
-print("A/B (move graph + basis) and Step-5 ISD, it seeds composite instances; prime")
-print("instances must be attacked by decoding + (eventually) the larger operad.")
+print("Tool C is a composite-N bound/seed generator. bound(N) now folds in [Lit]")
+print("optima (Laderman 23) so it never reports worse than known; built_rank(N) is the")
+print("machine-verified constructible algorithm. It is NOT a search for prime n and")
+print("does not capture restriction/degeneration [Open]. Combined with Tools A/B and")
+print("Step-5 ISD it seeds composite instances; prime instances need decoding + the")
+print("larger operad.")

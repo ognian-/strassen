@@ -181,8 +181,14 @@ decoding the $[|U|,|U|{-}64]$ code $S=\ker\varepsilon$. The right engines are
 information-set / split-syndrome decoders (Lee–Brickell, Stern, Dumer): they flip
 many coordinates at once and thereby jump the weight-15 barrier ($d^{*}$) that
 defeats every local/beam move (§9.4). Local search is the wrong tool for a
-coset-leader problem; decoding is the right one, and it is the only heuristic
-that plausibly scales toward $U_3$'s 90 396-dimensional kernel.
+coset-leader problem; decoding is the right framework. **[Comp]** `isd_decode.py`
+implements genuine syndrome-agnostic ISD (Dumer split-syndrome: random info set
+→ GF(2) RREF → birthday collision on an l-bit window → weight check; `goal`
+enters only as an opaque 64-bit syndrome, no goal-sparsity), recovering a
+weight-7 coset leader of $U_2$ (~12 s) — the older goal-sparse MITM is retained
+only as a U₂-only baseline. Honest frontier: raw ISD's work factor for $U_3$ is
+astronomical (Prange $P\sim10^{-49}$), so $U_3$ needs ISD over a
+structure-restricted column set + the lift gate, not plain decoding.
 
 **[Comp, §9]** For $\langle 2,2,2\rangle$ over $\mathbb{Q}$: the 15 points
 (8 naive + 7 Strassen) are each internally independent, and
@@ -229,12 +235,13 @@ goal tensor. So "Strassen = naive + one closed syzygy" is a literal theorem.
   cancellation per level). This recursion *is* the bound
   $\omega \le \log_2 7$: hub towers are the geometric content of the matrix
   multiplication exponent. **[Comp]** `operad_dp.py` turns this into a memoised
-  DP: the cheapest *constructible* $\langle N,N,N\rangle$ via Kronecker is built
-  and asserted to expand to the goal tensor for every $N\le16$ ($4\to49$,
-  $6\to189$, $8\to343$, $12\to1323$, $16\to2401$; $\log_N(\mathrm{rank})=2.8074$
-  recurs at powers of 2); primes ($3,5,7,\dots$) are naive-only — the Kronecker
-  operad contributes nothing there, which is exactly why restriction /
-  degeneration **[Open]** is needed for prime sizes.
+  DP: `bound(N)` folds in [Lit] optima (Laderman 23 for n=3) so it never reports
+  worse than known — $6\to161,12\to1127,24\to7889$; `built_rank(N)` is the
+  machine-verified constructible algorithm ($4\to49,8\to343,16\to2401$; a lit-only
+  factor n=3 falls back to naive 27). $\log_N(\mathrm{bound})\le\log_2 7$ recurs at
+  powers of 2; primes ($3,5,7,\dots$) are naive-only beyond the cached [Lit]
+  optimum — which is exactly why restriction / degeneration **[Open]** is needed
+  for prime sizes.
 - A Kronecker product of linear forms is a linear form: composed gadgets are
   still rank-1, so hubs **compress the language, not the algebra**.
 - Hubs inside product slots (values into multiplications) raise degrees and
@@ -367,6 +374,7 @@ enumerate short syzygies by meet-in-the-middle on $\varepsilon(g)\triangle\varep
 | weight-3 syzygies | 3 000 | **[Comp]** |
 | weight-4 syzygies | 31 500 | **[Comp]** |
 | $\mathrm{span}(\text{wt}\le 4)$ | $936 = \dim S$ | **[Comp]** |
+| $\mathrm{span}(\text{wt-3 alone})$ | $936$ (wt-4 syzygies redundant) | **[Comp]** `syzygy_basis.py` |
 | $\mathrm{rank}(\mathrm{im}\,\varepsilon)$, $\dim\ker\varepsilon^{*}$ | $64$, $0$ | **[Comp]** |
 
 **Injectivity.** $\varepsilon$ is injective on rank-1 gadgets: each maps to a
@@ -421,9 +429,9 @@ the beam was internally inconsistent and is replaced by syndrome decoding.
 | GF(2) move-atom basis: greedy from persisted short syzygies; rank 936, **entirely weight-3** (no wt-4 needed) | **[Comp]** `syzygy_basis.py` |
 | $d^{*}$ (wt 15) reduces to 0 on the basis; needs **25** of 936 basis vectors; reconstruction matches | **[Comp]** `syzygy_basis.py` |
 | **Strict-local-minimum theorem:** naive is a strict local min of the short-syzygy-toggle neighbourhood (every toggle increases weight); full-width beam W=128, all 34 500 toggles, 12 depths — stuck at wt 8, closest Hamming to Strassen = 7 | **[Comp]** `syzygy_basis.py` |
-| rank = syndrome decoding; split-syndrome MITM recovers the 4 weight-7 leaders in ~19 s, no gradient search | **[Comp]** `isd_decode.py` |
-| Symmetry fixing: the 4 leaders each carry a distinct (2,2,2) in one isotropy orbit; fixing M1 WLOG reduces to a unique weight-6 completion | **[Comp]** `isd_decode.py` |
-| GF(2)$\to\mathbb{Q}$ lift gate: naive uniform-sign lift is **inconsistent**; signed lift (per-form signs) reproduces the classical identity (64/64, 8 nonzero) | **[Comp]** `lift_check.py` |
+| rank = syndrome decoding; GENUINE Dumer split-syndrome ISD (random info set + GF(2) RREF + window collision; syndrome-agnostic, no goal-sparsity) recovers a weight-7 leader (~12 s); goal-sparse MITM retained only as a U₂-only baseline | **[Comp]** `isd_decode.py` |
+| Symmetry fixing: WLOG = de Groote 1978 uniqueness-up-to-isotropy **[Lit]**; fixing M1, $s'=s\oplus\varepsilon(M1)$ decoded INDEPENDENTLY for a weight-6 completer (not filtered from the already-decoded leaders) | **[Comp]** `isd_decode.py` |
+| GF(2)$\to\mathbb{Q}$ lift gate: naive uniform-sign lift is **inconsistent**; a general ±1-form signed SOLVER finds Strassen's signs from the support alone ($\lambda{=}[1,1,1,{-}1,{-}1,{-}1,1]$, identity verified over $\mathbb{Z}$); U₃ SAT/ILP instantiation open | **[Comp]** `lift_check.py` |
 
 **Operational consequences.** (i) The old Step 3.4 "does the basis accelerate
 the beam?" is a **[Comp] theorem with a predetermined negative answer**, not
@@ -436,6 +444,23 @@ $\mathbb{Q}$, mandatory for any $U_3$ hit. (iv) Geometry must enter as a
 profile), not merely as $\omega$-weighted moves.
 
 ---
+
+### 9.5 Geometry as a destination signal (`geometry_score.py`, correction #6)
+
+Turning geometry from a move weight into a RANKING over candidates:
+
+| datum | value | status |
+|---|---|---|
+| internal weight $W(\text{Strassen 7})=\sum_{g<g'}\omega(g,g')$ | 12 | **[Comp]** |
+| $W$ of the 4 leaders (isotropy orbit) | all 12 (isotropy-invariant) | **[Comp]** |
+| random wt-7 set: mean $W$ / $P(W\ge 12)$ | 5.42 / 5.7% | **[Comp]** |
+| $W_7$-fidelity: leaders all wheel $W_7$; random wt-7 sets 0/5000 | sharp signal | **[Comp]** |
+| caveat: raw $W$ is size-confounded (wt-8 near-misses $W\approx16>12$) | within-class only | **[Comp]** |
+
+So geometry is a usable *destination* signal: isotropy-invariant on the optima,
+top-tail within a weight class, and $W_7$-sharp — but raw $W$ ranks within a
+fixed weight only (Hamming weight stays the cross-class objective). Executes the
+plan's §3.4 priority; review fix #6.
 
 ## 10. Files
 
@@ -454,7 +479,8 @@ profile), not merely as $\omega$-weighted moves.
 | `verify_closure.py` | minimal-closure search settling the {M3,M5} weight-5 fact |
 | `u2_syzygies_w4.json` | persisted 34 500 short-syzygy toggle vectors (wt-3/4) for Step 5 |
 | `syzygy_basis.py` | Step 3 (corrected): GF(2) move-atom basis (all wt-3) + $d^{*}$ anchor + strict-local-min theorem |
-| `isd_decode.py` | Step 5 (revised): rank = syndrome decoding; split-syndrome MITM; symmetry fixing |
-| `lift_check.py` | GF(2)$\to\mathbb{Q}$ classical-validity gate (signed solve; naive lift inconsistent) |
-| `operad_dp.py` | Step 4: Kronecker DP with cached optima; builds+verifies composite-$N$ algorithms |
+| `isd_decode.py` | Step 5: genuine Dumer split-syndrome ISD (syndrome-agnostic) + goal-sparse MITM baseline + de Groote symmetry fixing |
+| `lift_check.py` | GF(2)$\to\mathbb{Q}$ classical-validity gate: general ±1-form signed solver (necessity + solver; U₃ SAT/ILP open) |
+| `geometry_score.py` | Correction #6: geometry as a destination signal (Σω internal weight, $W_7$-fidelity; isotropy-invariance, dynamic range) |
+| `operad_dp.py` | Step 4: Kronecker DP with cached optima + [Lit] seed; builds+verifies composite-$N$ algorithms (bound vs built) |
 | `plan-1.md` | refined search-guidance plan (post-review): Tools A/B/C, corrected for the decoding reframing |
