@@ -174,6 +174,16 @@ Let $U$ be a universe of admissible gadgets (e.g. support-capped forms).
   (universal property of $\otimes$) — so group completion kills cost; cost
   must be carried as a norm.
 
+**Coset-leader = bounded-weight decoding (correction, [Comp] `isd_decode.py`).**
+Make the line above literal: with parity-check $H$ ($64\times|U|$, columns
+$\varepsilon(g)$) and syndrome $s=\Phi$, rank $=\min\{\mathrm{wt}(e):He=s\}$ —
+decoding the $[|U|,|U|{-}64]$ code $S=\ker\varepsilon$. The right engines are
+information-set / split-syndrome decoders (Lee–Brickell, Stern, Dumer): they flip
+many coordinates at once and thereby jump the weight-15 barrier ($d^{*}$) that
+defeats every local/beam move (§9.4). Local search is the wrong tool for a
+coset-leader problem; decoding is the right one, and it is the only heuristic
+that plausibly scales toward $U_3$'s 90 396-dimensional kernel.
+
 **[Comp, §9]** For $\langle 2,2,2\rangle$ over $\mathbb{Q}$: the 15 points
 (8 naive + 7 Strassen) are each internally independent, and
 $\mathrm{rank}(15\text{ pts}) = 14$: there is exactly **one** relation,
@@ -395,7 +405,29 @@ at it. This is the operational content of $d^*$ (weight 15, in the span of
 short syzygies but not itself short): **the short-syzygy graph is a move
 generator, not a destination heuristic.** It upgrades §7 step 2
 (bit-adjacency) but must be combined with the residual fitness, not replace it.
-See `plan-1.md` for the Tools A/B/C pipeline this motivates.
+The post-review pipeline this motivates is corrected in `plan-1.md` (Step 5):
+the beam was internally inconsistent and is replaced by syndrome decoding.
+
+### 9.4 Corrected search facts (`syzygy_basis.py`, `isd_decode.py`, `lift_check.py`)
+
+| fact | status |
+|---|---|
+| GF(2) move-atom basis: greedy from persisted short syzygies; rank 936, **entirely weight-3** (no wt-4 needed) | **[Comp]** `syzygy_basis.py` |
+| $d^{*}$ (wt 15) reduces to 0 on the basis; needs **25** of 936 basis vectors; reconstruction matches | **[Comp]** `syzygy_basis.py` |
+| **Strict-local-minimum theorem:** naive is a strict local min of the short-syzygy-toggle neighbourhood (every toggle increases weight); full-width beam W=128, all 34 500 toggles, 12 depths — stuck at wt 8, closest Hamming to Strassen = 7 | **[Comp]** `syzygy_basis.py` |
+| rank = syndrome decoding; split-syndrome MITM recovers the 4 weight-7 leaders in ~19 s, no gradient search | **[Comp]** `isd_decode.py` |
+| Symmetry fixing: the 4 leaders each carry a distinct (2,2,2) in one isotropy orbit; fixing M1 WLOG reduces to a unique weight-6 completion | **[Comp]** `isd_decode.py` |
+| GF(2)$\to\mathbb{Q}$ lift gate: naive uniform-sign lift is **inconsistent**; signed lift (per-form signs) reproduces the classical identity (64/64, 8 nonzero) | **[Comp]** `lift_check.py` |
+
+**Operational consequences.** (i) The old Step 3.4 "does the basis accelerate
+the beam?" is a **[Comp] theorem with a predetermined negative answer**, not
+[Open]. (ii) The old Step 5 beam ordering was **contradictory** ("toggle
+syzygies" keeps residual $\equiv0$; "residual-weight ordering" needs it to
+vary) and is withdrawn in favour of the decoder. (iii) A GF(2) solution is only
+**support**; the classical-validity gate is a separate signed solve over
+$\mathbb{Q}$, mandatory for any $U_3$ hit. (iv) Geometry must enter as a
+*destination* signal (internal cancellation weight, $W_7$-fidelity, tight-cover
+profile), not merely as $\omega$-weighted moves.
 
 ---
 
@@ -415,4 +447,7 @@ See `plan-1.md` for the Tools A/B/C pipeline this motivates.
 | `sufficiency.py` | Step 2: sufficiency as an instrument (restriction scan; even-parity finding) |
 | `verify_closure.py` | minimal-closure search settling the {M3,M5} weight-5 fact |
 | `u2_syzygies_w4.json` | persisted 34 500 short-syzygy toggle vectors (wt-3/4) for Step 5 |
-| `plan-1.md` | refined search-guidance plan (post-review): Tools A/B/C |
+| `syzygy_basis.py` | Step 3 (corrected): GF(2) move-atom basis (all wt-3) + $d^{*}$ anchor + strict-local-min theorem |
+| `isd_decode.py` | Step 5 (revised): rank = syndrome decoding; split-syndrome MITM; symmetry fixing |
+| `lift_check.py` | GF(2)$\to\mathbb{Q}$ classical-validity gate (signed solve; naive lift inconsistent) |
+| `plan-1.md` | refined search-guidance plan (post-review): Tools A/B/C, corrected for the decoding reframing |

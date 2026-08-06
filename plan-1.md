@@ -250,7 +250,7 @@ match the goal's parity — a concrete constraint. The binary gate bites only on
 restricted subspaces (demo: drop all gadgets covering one goal cell → U₂ rank
 $64\to63$, goal residual nonzero → fires).
 
-### Step 3 — short-syzygy move-atom basis `syzygy_basis.py`
+### Step 3 — short-syzygy move-atom basis `syzygy_basis.py`  (DONE, corrected)
 
 *Design rectified per review:* the original "$\mathbb{Z}$: run LLL on the
 rational null-space" is **infeasible** — $\ker\varepsilon$ is 936-dimensional
@@ -261,21 +261,41 @@ kernel, and the 34 500 of them are persisted in `u2_syzygies_w4.json`.
 
 1. **GF(2) move-atom basis (primary):** greedy minimum-weight independent
    selection from the persisted short syzygies — sort by weight, add a syzygy
-   to the basis iff it is independent of those chosen, until rank 936. Cheap,
-   sparse by construction, and exactly the move atoms Step 5 toggles. Reuse
-   `gadget_universe.gf2_rank` / a running basis.
+   to the basis iff it is independent of those chosen, until rank 936. **[Comp]**
+   `syzygy_basis.py`: rank = 936, and the basis is **entirely weight-3** (the
+   3 000 wt-3 syzygies already over-span $S$; no wt-4 vector is needed) — the
+   sparsest possible move-atom basis.
 2. **$\mathbb{Z}/\mathbb{Q}$ branch: DROPPED** for the full kernel (infeasible
    as above). If a rational-side basis is ever wanted, scope LLL to a *small
    faithful slice* — e.g. $\mathrm{span}\{d^{*},\ \text{cube-orbit of }d^{*}\}$
    (a few dozen vectors) via `gadget_group.py`'s `rref_q` — not the 936-dim
-   null-space. The search (Step 5) is GF(2), so the GF(2) basis is the one that
-   matters.
-3. Record the weight distribution of the GF(2) basis (expected: dominated by
-   wt-3/wt-4); the shortest vectors are the move atoms.
-4. **Validate:** does a beam that toggles these move-atom syzygies (plus the
-   wt-3/4 syzygies from Step 1) reach weight 7 from naive faster than the
-   bit-adjacency beam in `uniform_search.py`? Report best-of-$N$-restarts size
-   and time. A negative result is still worth recording (calibrates Tool B).
+   null-space.
+3. **d\* ground-truth anchor (correction #3).** $d^{*}=\Sigma\mathrm{Strassen}\,\ominus\,\Sigma\mathrm{naive}$
+   (weight 15) reduces to 0 on the basis and needs **25** of the 936 basis
+   vectors to represent; reconstruction matches. This ties Step 3 to the one
+   known deep syzygy and is the nontrivial acceptance test the original plan
+   lacked. **[Comp]** `syzygy_basis.py`.
+4. **"Does the basis accelerate the beam?" — NO LONGER [Open]; it is a
+   [Comp] theorem with a predetermined negative answer (correction #1).**
+   Naive is a **strict local minimum** of the short-syzygy-toggle
+   neighbourhood: naive = 8 singletons, the 7 Strassen gadgets are all
+   non-singleton, they share 0 gadgets (so $d^{*}$ has weight 15), and no
+   wt-3/4 syzygy contains $\ge2$ naive members (injectivity + singleton
+   independence). Hence every short-syzygy toggle from naive strictly
+   *increases* weight; the only route to weight 7 climbs toward wt $\approx15$
+   before descending — the barrier local/beam search cannot cross. A
+   deterministic full-width beam (W = 128, all 34 500 toggles, 12 depths)
+   confirms it: stuck at weight 8, closest Hamming distance to Strassen = 7
+   (shares $\le4$ gadgets). **[Comp]** `syzygy_basis.py`. Item 4 is therefore a
+   *calibration only*; it does **not** gate Step 5.
+
+**Reframed role of the basis (correction #2).** For *toggling*, any spanning
+set of short syzygies works; independence is a property a beam never exploits.
+The basis's marginal value over the raw syzygy list is nil as a beam
+accelerant. Its justified use is as **structure fed to decoding-style search**
+(Step 5 revised): a sparse coordinate system in which information-set /
+split-syndrome decoders operate. Without that reframing Step 3 is 936 rows of
+bookkeeping.
 
 ### Step 4 — operadic DP `operad_dp.py`
 1. Reuse `compose(outer, inner, base)` from `hub_composition.py` (Kronecker).
@@ -286,32 +306,100 @@ kernel, and the 34 500 of them are persisted in `u2_syzygies_w4.json`.
 4. **Scope note in output:** print, for each $N$, whether the best came from a
    Kronecker factoring (composite only) or required flat search (prime).
 
-### Step 5 — integrated beam `guided_beam.py`
-Wire Tools A + B into the `beam_search` of `uniform_search.py`:
-- candidate generation = syzygy-neighbour set (Step 1) ∪ reduced-basis toggles (Step 3);
-- replace the kick/expand sampler with coset-walk moves (toggle a short syzygy);
-- keep the (residual-weight, size) beam ordering — there is no better scalar
-  available, by the diagnosis.
-Acceptance: matches the exact-enumeration result of `uniform_search.py` part1
-(weight-6 = 0, weight-7 = 4, all 4 in the cube-orbit) and, ideally, reaches
-weight 7 from naive *without* being shown Strassen.
+### Step 5 — corrected search: syndrome decoding, not a contradictory beam
+
+**The old Step 5 was internally inconsistent (correction #5) and is withdrawn.**
+It specified "toggle syzygies" (a coset walk, on which the residual is
+identically 0) *and* "keep the (residual-weight, size) beam ordering" (which
+requires the residual to vary). Those are two different searches — coset walk
+vs residual pursuit — and `uniform_search.py` already showed residual pursuit
+fails (§9.2). Step 3.4 above now shows the coset-walk beam fails too (naive is a
+strict local min). Neither reading of the old Step 5 reaches weight 7.
+
+**Replacement (corrections #4, #6, #7): rank search = bounded-weight syndrome
+decoding.** §4 of theory.md states rank = coset-leader problem; make it literal.
+With parity-check $H$ (64×$|U|$, columns $\varepsilon(g)$) and syndrome
+$s=\Phi$, rank $=\min\{\mathrm{wt}(e):He=s\}$ — decoding the
+$[|U|,|U|{-}64]$ code $S=\ker\varepsilon$. The canonical engines are
+information-set / split-syndrome decoders (Lee–Brickell, Stern, Dumer): they
+flip many coordinates at once and thereby *jump* the weight-15 barrier ($d^{*}$)
+that defeats every local move. **[Comp]** `isd_decode.py` sets up $H,s$, runs a
+split-syndrome MITM, and recovers the **4 weight-7 leaders in ~19 s with no
+gradient search** — matching the exact-enumeration acceptance reference. This
+is the U₂ reference decoder; for U₃ (kernel dim 90 396) ISD with on-the-fly
+syzygy sampling is the only plausible heuristic.
+
+Three refinements to fold into the decoder:
+
+- **Symmetry fixing (#7).** The 4 leaders each carry a distinct (2,2,2) gadget
+  in one isotropy orbit; fixing a canonical M1 WLOG selects a unique
+  representative and reduces the target to a weight-6 coset leader for
+  $s' = s\oplus\varepsilon(\mathrm{M1})$. Free, standard in the decoding
+  literature, compounds with further isotropy fixing.
+- **Geometry as a destination signal, not just moves (#6).** Bare Hamming weight
+  is the one signal §9.3 proved non-predictive (Strassen is only top-tail
+  cancellation-rich, $P=5.9\%$). If geometry is the program's bet (§3.4), score
+  decoded candidates by internal cancellation weight $\sum\omega(g,g')$,
+  fidelity of the induced face-sharing graph to a $W_7$-type signature
+  (hub + rim cycle), and tight-cover profile — i.e. a *ranking* over the
+  decoded leaders, not a move generator. Currently geometry enters only as
+  $\omega$-weighted moves (faithful in, dissolved out).
+- **Wire in Step 2's parity finding (#8).** For odd $n$ any GF(2) algorithm
+  needs an odd number of singleton gadgets (goal weight $n^3$ odd); this halves
+  the seeding space of any U₃ decoder.
+
+**Acceptance (redefined, correction #9).** U₂ is *calibration-only*:
+`uniform_search.py` part1 already returns the exact answer (wt-6 = 0, wt-7 = 4,
+all orbit) in seconds, so rediscovering 7 in U₂ proves nothing about guidance
+unless measured blindfolded (hide Strassen; metric = time-to-first-7 and
+scaling) — and even then it calibrates, it does not discover. The decoder's job
+in U₂ is to *validate the method* (it crosses the barrier local search cannot);
+the scientifically valuable target is U₃ (see §5).
 
 ---
 
 ## 5. Scope, caveats, and explicit non-claims
 
 - Tool A is a **move generator**, not a destination heuristic. No short syzygy
-  points at Strassen; reaching weight 7 requires *combining* syzygies.
-- Tool B's short-syzygy basis may or may not beat blind pursuit — that is the
-  **[Open]** empirical question of Step 3.
-- Tool C helps **composite** $N$ via Kronecker; for prime $n$ (the actual hard
-  case, U₃) only the not-yet-formalised restriction/degeneration operad could
-  help.
+  points at Strassen; reaching weight 7 requires *combining* syzygies. Step 3.4
+  now makes the stronger statement that naive is a **strict local minimum** of
+  the short-syzygy neighbourhood, so no local/beam search with these moves
+  reaches weight 7 at all — the [Open] of the old Step 3 is a **[Comp] theorem
+  with a predetermined negative answer** (correction #1).
+- **Step 5's old beam ordering was contradictory (correction #5) and is
+  withdrawn.** "Toggle syzygies" keeps the residual $\equiv0$; "residual-weight
+  ordering" needs it to vary. The replacement is **syndrome decoding**
+  (Step 5 revised), which crosses the weight-15 barrier by construction.
+- **U₂ is calibration-only (correction #9).** `uniform_search.py` part1 returns
+  the exact answer (wt-6 = 0, wt-7 = 4, all orbit) in seconds. A guided method
+  that rediscovers 7 in U₂ proves nothing about guidance unless measured
+  blindfolded, and even then it calibrates rather than discovers. Success in U₂
+  is redefined to *method validation* (does the decoder cross the barrier),
+  not to rediscovery.
+- **The valuable case is U₃, and the corrected plan finally reaches toward it
+  (correction #10).** Kernel dim 90 396; beam search is hopeless there. ISD with
+  on-the-fly syzygy sampling is the only plausible heuristic (success = beat 23
+  or reproduce 23 with structure). Tool C (operadic DP) covers only composite $N$;
+  the not-yet-formalised restriction/degeneration operad is what could bite prime
+  $n$.
+- **GF(2) results need a lift check before they mean anything over $\mathbb{Q}$
+  (correction #11).** All search is mod 2; a GF(2) solution gives only the
+  *support*, and the naive uniform-sign lift is **inconsistent** (Strassen's M5
+  is $-1$ at C11, $+1$ at C12 — irreducible to one scalar). **[Comp]**
+  `lift_check.py`: the mandatory classical-validity gate is a separate signed
+  solve over $\mathbb{Q}$ (per-form signs); Strassen passes it, a generic U₃ GF(2)
+  hit at weight 22 certifies nothing classically without it.
+- **Step 2's parity finding is wired into the U₃ decoder (correction #8).** Odd
+  $n$ $\Rightarrow$ odd number of singleton gadgets required (U₃ goal weight 27);
+  this halves the seeding space of any search and is named here as the plug-in
+  point.
 - The escalation rule "fire a recursive move when the harmonic residual is
   nonzero" is **vacuous in U₂** ($\ker\varepsilon^{*}=0$) and is not used.
 - These tools recast known tensor-decomposition practice in the project's
-  vocabulary. New capability, if any, must come from the **geometry** — Tool A's
-  cancellation weights are the bridge.
+  vocabulary. New capability, if any, must come from the **geometry** — and
+  geometry must enter as a *destination* signal (internal cancellation weight,
+  $W_7$-fidelity, tight-cover profile), not merely as $\omega$-weighted moves
+  (correction #6).
 
 ---
 
@@ -324,12 +412,15 @@ weight 7 from naive *without* being shown Strassen.
 | `sufficiency.py` | Step 2: rank-span sufficiency certificate (U₂ 64, U₃ 729) | **done** |
 | `gadget_universe.py` | shared universe construction + GF(2) LA + syzygy enumeration/persistence | **done** |
 | `verify_closure.py` | minimal-closure search settling the {M3,M5} weight-5 fact | **done** |
-| `u2_syzygies_w4.json` | persisted 34 500 short-syzygy toggle vectors for Step 5 | **done** |
-| `syzygy_basis.py` | Step 3: GF(2) short-syzygy move-atom basis (greedy from persisted syzygies) | todo |
-| `operad_dp.py` | Step 4: Kronecker DP with cached optima | todo |
-| `guided_beam.py` | Step 5: coset-walk beam integrating A+B | todo |
-| `theory.md` §7/§9 | record Tools A–C, the retractions, and the §3.1/§9.3 tables | partial |
+| `u2_syzygies_w4.json` | persisted 34 500 short-syzygy toggle vectors | **done** |
+| `syzygy_basis.py` | Step 3 (corrected): GF(2) move-atom basis (all wt-3) + d\* anchor + strict-local-min theorem | **done** |
+| `isd_decode.py` | Step 5 (revised): rank = syndrome decoding; split-syndrome MITM; symmetry fixing | **done** |
+| `lift_check.py` | GF(2)$\to\mathbb{Q}$ classical-validity gate (signed solve; naive lift inconsistent) | **done** |
+| `operad_dp.py` | Step 4: Kronecker DP with cached optima (composite $N$ only) | todo |
+| `guided_beam.py` | **withdrawn** — old Step 5 was internally inconsistent; superseded by `isd_decode.py` | n/a |
+| `theory.md` §4/§9/§10 | ISD reframing; strict-local-min entry; new files in §10 table | partial |
 
 Recommended order: **Step 1 first** (cheapest, highest information return,
-geometry-aligned). It alone answers whether the short-syzygy skeleton recovers
-Strassen's face-cancellation structure without being told it.
+geometry-aligned); then the corrected Step 3 and the ISD decoder (both done).
+The open front is **U₃** (ISD with on-the-fly syzygy sampling + the lift gate) and
+**Tool C / the restriction-degeneration operad** for prime sizes.
