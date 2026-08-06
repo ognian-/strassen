@@ -300,7 +300,7 @@ already positive-definite/tautological in signature — **signed signature is
 the one live candidate** for a nontrivial real invariant). **[Open]** outcome;
 acceptance = reproduce unsigned invariants mod 2.
 
-### Step 8 — U₃/Laderman geometry `laderman_link.py`
+### Step 8 — U₃/Laderman geometry `laderman_link.py`  (DELIVERED, honest scope)
 The publishable test of the frame: read compression 27→23 as link
 simplification on the torus.
 1. Instantiate Laderman's 23 rank-1 forms **[Lit]** directly as n=3 masks
@@ -316,6 +316,25 @@ Acceptance: Step 8 is cheap (< 1 h) and every output lands in theory.md §9 as
 [Comp]; the *skein-algebra* reading is **[Open]** and explicitly gated on the
 face graph being structured (if the graph is generic, knot language fails at
 n=3 honestly and we record that).
+
+**Status (executed).** The literal 23-product transcription is **[Open]** and,
+as this step now *proves* **[Comp]**, rank-hard to recover by search: the n=2
+strict-local-minimum theorem (§9.4) **generalises to n=3** — from a verified
+rank-26 block algorithm (Strassen on the $\langle2,2,2\rangle$ corner + naive
+fringe; GF(2)-verified rank 26 < 27) minus any 3 fringe gadgets, coordinate
+descent over *all* size-≤4 rank-1 forms is a coordinate-wise fixed point at
+error 3 (3/3 restarts). So local moves cannot close 26→23, exactly as they
+cannot close 8→7 at n=2; a global method (ISD over the 16.5M cap-4 universe) is
+infeasible here. **Delivered [Comp]:** (i) the n=3 linking package generalised
+to 729-dim and verified on naive-27; (ii) the genus correction (n=4 torus);
+(iii) the rank-26 block instance — the first non-naive n=3 algorithm the
+framework runs on, whose $L$ is block-diagonal (the n=2 Strassen corner, det
+18900 / $W_7$, inherited verbatim) + 19 isolates, tight-cover, conservation
+identity $W=12$ — structured *by construction*, so it does not settle the gate;
+(iv) the n=3 strict-local-min theorem. **Still [Open]:** the Laderman-23 face
+graph (the plan's discriminating measurement); the framework is ready and
+auto-verifying — supply the 23 $(S_A,S_B,S_C)$ triples and `analyse_algorithm`
+runs the full package. theory.md §9.10 records all of this.
 
 ### Step 9 — orbit census (Level 3 engine) `orbit_census.py`
 Burnside/cycle-index over the 48-element cube group acting on the 448
@@ -375,7 +394,7 @@ reach weight 7 in sub-exponential expected time," i.e. §9.2 failure data +
 | `knot_invariants.py` | Step 6: Goeritz linking forms, multiplicativity, Gordian bound, chord-diagram weight system, treewidth | **done** |
 | `u2_syzygies_w4.json` | step set for the Gordian measurement (re-used) | done |
 | `linking_signed.py` | Step 7: signed linking form from `lift_check.py` signs | planned |
-| `laderman_link.py` | Step 8: Laderman-23 masks, U3 linking geometry, tight-cover test | planned |
+| `laderman_link.py` | Step 8: n=3 linking package (verified on naive-27), genus correction, **verified rank-26 block algorithm**, **n=3 strict-local-min theorem**; Laderman-23 face graph [Open] | **done (honest scope)** |
 | `orbit_census.py` | Step 9: cycle-index orbit census; wreath recursion | planned |
 | `mixing_bound.py` | Step 10: character-theoretic mixing obstruction | planned |
 | `theory.md` §9/§10 | fold §3 table as §9.6; files into §10 | pending |

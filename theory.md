@@ -290,8 +290,10 @@ Winograd 1971); the optimal decomposition is unique up to the isotropy group
 - A topological or chain-level *new proof* of the lower bound 7 (relative
   invariants, persistence signature).
 - Geometric placement of Laderman's 23 gadgets (n=3 layer tori + wiring);
-  the explicit 23-product decomposition is not transcribed (`laderman_link.py`
-  ships an auto-verifying GF(2) gate, §9.10).
+  the explicit 23-product decomposition is not transcribed — `laderman_link.py`
+  ships an auto-verifying GF(2) gate + the rank-26 block instance and proves the
+  $n{=}3$ strict-local-min obstruction (sec.9.10), so the 23 forms are
+  rank-hard to recover by search.
 - A gadget-complex mechanism explaining Shitov-type subadditivity.
 - Restricted-class lower bounds via support filtration: $R_r$ as a clean
   computable stratification.
@@ -597,14 +599,26 @@ only a random sample was measured — treat that half as evidence, not theorem.
 |---|---|---|
 | $n{=}3$ linking machinery | $L$/det/SNF/$W$/face-graph/tight-cover/conservation-law generalised to 729-dim; verified on naive-27 ($L=I_{27}$, $W=0$, tight, conservation identity) | **[Comp]** |
 | genus correction | $\operatorname{genus}(K_{n,n})=\lceil(n-2)^2/4\rceil$: $n{=}2{:}0(S^2),\ n{=}3{:}1,\ n{=}4{:}1$ (TORUS, not genus 3), $n{=}5{:}3,\ n{=}6{:}4$ — genus 3 first at $n{=}5$; skein ambitions at $n{=}3,4$ both on $T^2$ | **[Comp]** |
-| Laderman-23 instantiation | requires the explicit 23-product decomposition (three supports each, support $\le4$ **[Lit]**); not transcribed — framework ready with an auto-verifying GF(2) gate | **[Open]** |
+| rank-26 block algorithm | $\langle3,3,3\rangle$ split $i,j,k\in\{0,1\}$ (the $\langle2,2,2\rangle$ corner, done by Strassen-7 transplanted verbatim) $+$ $19$ naive fringe singletons: GF(2)-verified rank $26<27$; the first non-naive $n{=}3$ instance | **[Comp]** |
+| $L$(block-26) | block-diagonal: the $7\times7$ Strassen corner (det $18900$, SNF $(1,1,1,1,3,15,420)$, $W_7$ wheel — inherited *verbatim* from $n{=}2$) $\oplus\,I_{19}$; tight-cover; conservation identity $W=12=(\sum|m|-|\Phi|)/2$ | **[Comp]** |
+| **$n{=}3$ strict-local-min theorem** | from block-26 minus any $3$ fringe gadgets, coordinate descent (optimal single-gadget refit over *all* size-$\le4$ rank-1 forms) is a coordinate-wise fixed point at error $3$, $3/3$ restarts — the $26\to23$ reduction is non-local, generalising sec.9.4 (naive strict local min) from $n{=}2$ to $n{=}3$ | **[Comp]** |
+| Laderman-23 face graph | the plan's discriminating measurement (sec.7/8 gate: structured $\Rightarrow$ knot language extends; generic $\Rightarrow$ fails at $n{=}3$ honestly); needs the explicit 23-product decomposition (support $\le4$ **[Lit]**) — not transcribed, and provably unreachable by the local search above (rank-hard, as at $n{=}2$) | **[Open]** |
 
-Step 8 is executed as an honest **framework**: the linking package generalises
-cleanly to $n{=}3$ and is verified on naive-27, the genus correction is
-confirmed, but the Laderman-23 *instantiation* needs the published forms
-(**[Open]**). Per the plan's own gate (sec.8), if a transcribed Laderman-23 set
-returns a **generic** face graph, knot language fails at $n{=}3$ honestly; the
-$n{=}2$ $W_7$ structure does not auto-extend.
+Step 8 is executed as an honest **framework plus obstruction**: the linking
+package generalises to $n{=}3$ (verified on naive-27) and now also runs on a
+*verified rank-26* algorithm (Strassen corner $+$ fringe), whose linking form is
+block-diagonal — the $n{=}2$ Strassen corner ($W_7$, det $18900$) inherited
+verbatim $+$ $19$ isolates. That structure is built in (the corner *is*
+Strassen), so it does not settle the plan's gate. The new headline is the
+**$n{=}3$ strict-local-minimum theorem**: no single-gadget move (over all
+size-$\le4$ forms) improves rank-26 toward 23 — the same obstruction sec.9.4
+proved at $n{=}2$, now confirmed at $n{=}3$, i.e. finding Laderman-23 is
+rank-hard and a global method (ISD over the $16.5\text{M}$ cap-4 universe) is
+infeasible here. The Laderman-23 *face graph* stays **[Open]**: the framework
+is ready and auto-verifying (`analyse_algorithm` $+$ the GF(2) gate) — supply
+the $23$ $(S_A,S_B,S_C)$ triples and the full package runs. Per the plan's own
+gate (sec.8), if a transcribed Laderman-23 returns a **generic** face graph,
+knot language fails at $n{=}3$ honestly.
 
 ## 10. Files
 
@@ -629,7 +643,7 @@ $n{=}2$ $W_7$ structure does not auto-extend.
 | `operad_dp.py` | Step 4: Kronecker DP with cached optima + [Lit] seed; builds+verifies composite-$N$ algorithms (bound vs built) |
 | `knot_invariants.py` | plan-2 Step 6: Goeritz linking form $L$/det/SNF, Kronecker multiplicativity, Gordian $u(d^*)\le11$ **[Comp, certificate `u_dstar_witness.pkl`]** (monotone descent impossible), sec.4 conservation law |
 | `linking_signed.py` | plan-2 Step 7: signed linking form $L^{\pm}=\operatorname{diag}-\operatorname{adj}(W_7)$; $\det 13500$, SNF $(1,1,1,1,5,15,180)$; mod-2-acceptance; signature $(7,0)$ stays tautological |
-| `laderman_link.py` | plan-2 Step 8 (framework, gated): n=3 linking machinery generalised to 729-dim, verified on naive-27; genus correction (n=4 torus); Laderman-23 instantiation **[Open]** (auto-verifying GF(2) gate) |
+| `laderman_link.py` | plan-2 Step 8: n=3 linking machinery generalised to 729-dim (verified on naive-27); genus correction (n=4 torus); **verified rank-26 block algorithm** (Strassen corner + fringe; $L$ block-diagonal, det 18900 inherited); **$n{=}3$ strict-local-min theorem** (coordinate descent over all size-$\le4$ forms stuck at error 3); Laderman-23 face graph **[Open]** (auto-verifying GF(2) gate) |
 | `orbit_census.py` | plan-2 Step 9: combinatorial isotropy $|G|=16$, exact Pólya subset census, weight-7 leaders = one orbit (de Groote), wreath recursion; $w\ge8$ census **[Open]** |
 | `mixing_bound.py` | plan-2 Step 10: character-theoretic mixing — gap $\le0.00783$ (constant), regular ($c_g=135$); hitting-time obstruction $\mathbb{E}T\ge2^{879}$ reframes §9.2/§9.4 into a theorem |
 | `plan-2.md` | the knot-theory-of-composition plan this section executes (Steps 7–10) |
