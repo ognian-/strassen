@@ -109,6 +109,15 @@ With top rim $A_{11} - B_{11} - A_{21} - B_{12}$ and bottom rim $A_{12} - B_{21}
 - the 10 wire-edges of Strassen = 4 verticals + 4 face diagonals + 2 space
   diagonals = the 10 pre-additions of the classical count.
 
+**Face-sharing graph of the seven gadgets [Comp] (`syzygy_graph.py`).**
+Call two gadgets adjacent when their expanded masks share a product cell (a
+cancelled monomial under XOR). The resulting graph is the **wheel $W_7$**: M1 —
+the interior trace slice — is the hub, adjacent to each of M2–M7, which form
+the rim 6-cycle $M2\!-\!M4\!-\!M7\!-\!M5\!-\!M3\!-\!M6\!-\!M2$. The spokes are
+M1's shared triangulation diagonals; the rim is the two triangulated side
+faces ($x=0,1$) glued along the top/bottom rims. This is the cube's
+combinatorial shadow on the gadget set (§9.3).
+
 ### 2.3 Signs are orientations
 
 Signed chains lift to unsigned chains on the **orientation double cover**
@@ -233,7 +242,13 @@ Given goal mask $\Phi$ and universe $U$ with $\varepsilon$-masks:
    (GF(2): XOR; over $\mathbb{Z}$: coefficientwise difference). Exact, linear,
    cheap.
 2. **M-V locality:** candidate moves = gadgets whose masks share monomials
-   with the current residual (bit-adjacency lists).
+   with the current residual (bit-adjacency lists). *Refinement:* weight each
+   pair by the cancellation count $\omega(g,g')=\tfrac12(|m_g|+|m_{g'}|-|m_g\triangle m_{g'}|)=|m_g\cap m_{g'}|$
+   (shared faces) and restrict to pairs that close to a short syzygy (§9.3).
+   This **cancellation-weighted syzygy move graph** is a principled candidate
+   generator — but it supplies *moves, not a destination*: in U₂ no short
+   syzygy points at Strassen ($d^*$ has weight 15), so it must be combined
+   with the residual fitness above, not replace it **[Comp]**.
 3. **Expand/collapse moves:** allow uphill steps (adding temporary structure)
    within a capped beam; this is the discrete-Morse expansion phase.
 4. **Support filtration / persistence signature:** define $R_r(T)$ =
@@ -272,6 +287,10 @@ Winograd 1971); the optimal decomposition is unique up to the isotropy group
 | GF(2) coset in 36-gadget universe: min weight 7, all 4 minimal = orbit | **[Comp]** `gadget_group.py` |
 | K_{n,n} layers, chord/diameter structure, fan partition, genus table | **[Comp]** `matrix_complex.py` |
 | composition = Kronecker: 7², 7³ verified; 7/18 cost accounting | **[Comp]** `hub_composition.py`, `hub_uniform.py` |
+| $\varepsilon$ injective on U₂ (rank-1 box products ↔ 1-D marginals); wt-2 syzygies = 0 | **[Comp]** `syzygy_graph.py` |
+| wt-3 / wt-4 syzygies = 3 000 / 31 500; span(wt≤4) = full 936-dim kernel | **[Comp]** `syzygy_graph.py` |
+| cancellation weight $\omega$ = shared-face count; values ∈ {1,2,4} | **[Comp]** `syzygy_graph.py` |
+| Strassen face-sharing graph = wheel $W_7$ (M1 hub + rim 6-cycle) | **[Comp]** `syzygy_graph.py` |
 
 ### 9.2 Uniform-model search (`uniform_search.py`, GF(2), support cap 2)
 
@@ -309,6 +328,57 @@ Winograd 1971); the optimal decomposition is unique up to the isotropy group
   (geometry/type guidance), as Part I's failure data already suggests.
   Not a statement about the true rank.
 
+### 9.3 Syzygy-interaction structure (`syzygy_graph.py`, GF(2), support cap 2)
+
+Grade the syzygy group $S=\ker\varepsilon$ (dim 936) by Hamming weight and
+enumerate short syzygies by meet-in-the-middle on $\varepsilon(g)\triangle\varepsilon(g')$:
+
+| datum | value | status |
+|---|---|---|
+| weight-2 syzygies | 0 | **[Comp]** |
+| weight-3 syzygies | 3 000 | **[Comp]** |
+| weight-4 syzygies | 31 500 | **[Comp]** |
+| $\mathrm{span}(\text{wt}\le 4)$ | $936 = \dim S$ | **[Comp]** |
+| $\mathrm{rank}(\mathrm{im}\,\varepsilon)$, $\dim\ker\varepsilon^{\*}$ | $64$, $0$ | **[Comp]** |
+
+**Injectivity.** $\varepsilon$ is injective on rank-1 gadgets: each maps to a
+box product $\mathrm{supp}(\alpha)\times\mathrm{supp}(\beta)\times\mathrm{supp}(\gamma)$,
+determined by its three 1-D marginals. Hence *no pair of gadgets is ever a
+syzygy*; every interaction needs closure terms. (E.g. the M3/M5 diagonal
+sharing of §5 closes to a **weight-8** syzygy, $2$ Strassen $+\,6$ naive
+cells — not weight 4.) $\mathrm{rank}(\mathrm{im}\,\varepsilon)=64=\dim T$
+moreover gives $\ker\varepsilon^{\*}=0$: U₂ is *sufficient* — every target,
+in particular the goal, is reachable — so there is no harmonic obstruction to
+reachability in this universe.
+
+**Cancellation weight.** For gadgets $g,g'$ with masks $m,m'$,
+$$\omega(g,g') = \tfrac12\bigl(|m|+|m'|-|m\triangle m'|\bigr) = |m\cap m'|,$$
+the number of shared geometric faces (cancelled cells). Because both supports
+are box products, $\omega\in\{1,2,4\}$. The graph $\Gamma_{\mathrm{canc}}$ on
+all pairs with $\omega\ge1$ has 97 056 edges (mean degree 194); the
+short-syzygy skeleton $\Gamma_{\mathrm{syz}}$ (pairs co-occurring in a
+wt-3/4 syzygy) is connected on all 1000 gadgets, each belonging to exactly
+135 short syzygies.
+
+**Structure recovery (acceptance test).** Restricted to the 15 known points,
+$\Gamma_{\mathrm{canc}}$ recovers Strassen's face-cancellation structure
+unprompted:
+
+- the Strassen face-sharing graph is the **wheel $W_7$** — M1 (the trace slice)
+  hub, M2–M7 the rim 6-cycle $M2\!-\!M4\!-\!M7\!-\!M5\!-\!M3\!-\!M6\!-\!M2$;
+- the M3/M5 edge is exactly the shared cell $A_{11}B_{22}C_{12}$, the diagonal
+  named in §5;
+- naive↔Strassen are 2 BFS hops apart in $\Gamma_{\mathrm{syz}}$.
+
+But Strassen is only **top-tail** cancellation-rich vs random 7-gadget sets
+(internal weight 12 vs random mean 5.4; $P(\text{random}\ge\text{Strassen})=5.9\%$):
+the skeleton *faithfully records* the structure but does not *singularly point*
+at it. This is the operational content of $d^*$ (weight 15, in the span of
+short syzygies but not itself short): **the short-syzygy graph is a move
+generator, not a destination heuristic.** It upgrades §7 step 2
+(bit-adjacency) but must be combined with the residual fitness, not replace it.
+See `plan-1.md` for the Tools A/B/C pipeline this motivates.
+
 ---
 
 ## 10. Files
@@ -321,3 +391,6 @@ Winograd 1971); the optimal decomposition is unique up to the isotropy group
 | `hub_composition.py` | gadgets-as-hubs; Strassen^2, Strassen^3 verification |
 | `hub_uniform.py` | the uniform 3-cell model; hub-collapse; 7/18 accounting |
 | `uniform_search.py` | guided residual search in support-capped universes (n=2, n=3) |
+| `syzygy_graph.py` | cancellation-weighted short-syzygy move graph; wheel $W_7$; structure-recovery test |
+| `verify_review.py` | ground-truth reproduction of the §9.3 table + $\ker\varepsilon^{\*}$ |
+| `plan-1.md` | refined search-guidance plan (post-review): Tools A/B/C |
