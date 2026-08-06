@@ -1,12 +1,14 @@
 #!/usr/bin/env python3
 """
-mixing_bound.py -- Step 10 (plan-2.md): the Level-5 mixing obstruction.
+mixing_bound.py -- Step 10 (plan-2.md): spectral and stationary-rarity probes.
 
 Plan sec.5/(5): ergodic theory is "obstruction theory for SEARCH, not
 classification." The short-syzygy random walk on the finite abelian group
 F_2^|U| (step set = the 34 500 wt-3/4 syzygies) is a Markov chain; Diaconis
 theory says its eigenvalues are CHARACTER AVERAGES over the step set. This
-script computes them and turns sec.9.2/9.4's failure data into a theorem.
+script computes exact weight-1 modes, sampled modes, and a stationary-measure
+bound. The latter has a Kac recurrence interpretation, not an arbitrary-start
+first-hitting interpretation.
 
 The walk: state x in F_2^N (N=1000); step = XOR a uniform short syzygy.
 It preserves the syndrome eps(x) (steps are syzygies), so it decomposes into
@@ -14,14 +16,12 @@ the 2^64 cosets of S=ker(eps); on the goal coset C it is ergodic (steps span S,
 dim 936). Characters chi_a(x)=(-1)^{pop(a&x)} have eigenvalue
         lambda_a = (1/M) sum_{s in steps} (-1)^{pop(a & s)},   M = |steps| = 34500.
 
-KEY REFRAME (honest, vs the plan's 'torpid mixing' expectation): the computation
-shows the walk is NOT torpidly mixing -- its spectral gap is constant (~0.008,
-set by weight-1 characters) and it mixes to the UNIFORM distribution on the coset
-in ~1/gap steps. The obstruction is that the uniform coset element has weight
-~N/2 = 500, so the weight-7 algorithms are MEASURE ZERO: the expected HITTING
-time of the rank-7 set is exponential in codim(S). This is a stronger and cleaner
-statement than 'slow mixing' -- and it is exactly why ISD (which targets low
-weight directly) is the right engine and local moves are not.
+KEY REFRAME: weight-1 characters give an upper bound on the spectral gap and
+therefore a lower bound on relaxation time; sampled characters do not prove a
+matching mixing bound. Independently, low-weight states have extremely small
+stationary measure. Kac's formula then bounds their mean recurrence interval
+when conditioned on a stationary visit. It does not bound first hitting from
+the naive state, an arbitrary state, or an unconditioned stationary start.
 """
 import itertools, math, random, time
 from gadget_universe import build_universe, pop, load_syzygies, syzygy_toggle_vectors
@@ -60,10 +60,12 @@ lam1 = [1 - 2 * c / M for c in cg]   # weight-1 eigenvalues (<1 for c>0)
 maxlam1 = max(l for c, l in zip(cg, lam1) if c > 0)
 gmax = next(g for g in range(N) if cg[g] > 0 and abs(lam1[g] - maxlam1) < 1e-12)
 gap_upper = 1 - maxlam1
+relaxation_lower = 1 / gap_upper
 print(f"weight-1 eigenvalue lambda_{{e_g}} = 1 - 2 c_g/M; MAX = {maxlam1:.5f} "
       f"(at gadget g={gmax}, c_g={cg[gmax]})")
 print(f"  -> spectral gap (1-lambda_2) <= {gap_upper:.5f};  relaxation time "
-      f">= {1/gap_upper:.0f} steps (mixing is not instantaneous, but POLYNOMIAL).")
+      f">= {math.floor(relaxation_lower)} steps (raw bound "
+      f"{relaxation_lower:.6f}; no matching mixing-time upper bound is proved).")
 
 # random weight-2 and random-a eigenvalues (typical |lambda| ~ 1/sqrt(M))
 random.seed(1)
@@ -78,8 +80,7 @@ max_abs = max(abs(x) for x in rand_lams)
 print(f"random-character eigenvalues (400 samples): mean|lambda| = {mean_abs:.5f} "
       f"(~1/sqrt(M)={1/math.sqrt(M):.5f}), max|lambda| = {max_abs:.5f}.")
 print("  -> typical eigenvalues are tiny; the spectrum is dominated by the weight-1")
-print("     (local-persistence) modes near 1. The walk mixes in ~1/gap ~ "
-      f"{1/gap_upper:.0f} steps, NOT exponentially.\n")
+print("     modes in this sample. A full spectral maximum and mixing bound remain open.\n")
 
 # ----------------------------------------------------------- B. stationary weight
 # Build a basis of S = ker(eps): RREF the masks (64-bit) to get pivot gadget
@@ -115,7 +116,8 @@ for f in free:
                 xr ^= red[hb]
                 contrib ^= 1 << row_of[hb]
                 changed = True
-    assert xr == 0, "kernel construction failed"
+    if xr != 0:
+        raise RuntimeError("kernel construction failed")
     kbasis.append(contrib)
 print(f"kernel basis of S: {len(kbasis)} vectors (dim S = {N - R}); rank check "
       f"span(steps)={gf2_rank(steps)} == dim S={N - R}.")
@@ -137,37 +139,33 @@ print(f"  -> the uniform coset element has weight ~N/2 = {N//2}; weight-7 algori
 print(f"     live in the extreme LOWER tail. Probability(wt <= 15) in sample: "
       f"{sum(1 for w in weights if w <= 15)}/{len(weights)}.\n")
 
-# ----------------------------------------------------------- C. hitting-time obstruction
-def hitting_log2(r):
-    """log2 lower bound on expected hitting time of {wt <= r} from stationarity:
-       E[T] >= |C| / |{x in C : wt(x) <= r}| >= 2^dimS / sum_{k<=r} C(N,k)
-       (since weight-<=r coset elements are a subset of weight-<=r subsets)."""
+# ----------------------------------------------------------- C. stationary rarity / recurrence
+def recurrence_log2(r):
+    """Lower bound on -log2 stationary mass, hence on log2 mean recurrence.
+
+    The coset's weight-<=r elements are a subset of all weight-<=r subsets.
+    Kac's formula turns the reciprocal stationary-mass bound into a mean return
+    interval when the initial state is distributed as stationarity conditioned
+    on the low-weight set. It is not a general first-hitting-time bound.
+    """
     cnt = sum(math.comb(N, k) for k in range(r + 1))
     return (N - R) - math.log2(cnt), cnt
 
-print("--- C. HITTING-TIME OBSTRUCTION (rigorous; converts sec.9.2/9.4 to a theorem) ---")
+print("--- C. STATIONARY RARITY / KAC RECURRENCE (rigorous) ---")
 for r in (7, 15, 23):
-    lg, cnt = hitting_log2(r)
+    lg, cnt = recurrence_log2(r)
+    safe_exp = math.floor(lg)
     print(f"  weight <= {r:>2}: #subsets <= {cnt:.3e};  stationary measure <= "
-          f"2^{math.log2(cnt)-(N-R):.1f};  E[hitting time] >= 2^{lg:.0f} steps.")
+          f"2^-{safe_exp};  mean recurrence >= 2^{safe_exp} steps "
+          f"(raw log2 reciprocal bound {lg:.6f}).")
 print("  (bound: weight-<=r coset elements subset of weight-<=r subsets of N gadgets.)")
-print("  -> the rank-7 set has stationary measure <= 2^{-879} (r=7): ANY walk that has")
-print("     mixed (~128 steps) is at weight ~500 and cannot hit weight 7 before ~2^879")
-print("     steps. This is the obstruction: local syzygy moves mix the coset RAPIDLY")
-print("     but to the WRONG (weight-500) distribution; low rank is measure-zero.")
+print("  -> for r=7, Kac bounds the return interval conditioned on a stationary visit.")
+print("     It does not bound first hitting from the naive or an arbitrary start.")
 
 print("\n--- VERDICT (Step 10) ---")
-print(f"REFRAME of the plan's 'torpid mixing': the walk is NOT torpidly mixing --")
-print(f"spectral gap ~{gap_upper:.4f} (constant, set by weight-1 chars), mixes in")
-print(f"~{1/gap_upper:.0f} steps. The obstruction is the HITTING time: weight-7 is")
-print(f"measure ~2^{{-879}} in the goal coset, so E[T_hit] >= 2^879. sec.9.2's beam")
-print(f"failures and sec.9.4's strict-local-min are now a THEOREM: local moves cannot")
-print(f"find rank-7 algorithms because they are exponentially rare under the walk's")
-print(f"stationary distribution. ISD (which TARGETS low weight, not samples the coset)")
-print(f"is necessary -- quantified, not just observed. Full mixing-time/TV-coupling")
-print(f"proof and the conductance of structured basins remain [Open]; the hitting-time")
-print("bound above is rigorous FROM A MIXED (stationary) start "
-      "(E_pi[T] >= 1/pi(A)); from the specific naive start it is a")
-print("well-supported heuristic. Also: the 'mixes in ~128 steps' direction is only")
-print("evidence (gap bounded from ABOVE by weight-1 chars; the max over all")
-print("characters was sampled, not computed)")
+print(f"The weight-1 modes prove gap <= {gap_upper:.4f}, hence relaxation >=")
+print(f"{math.floor(relaxation_lower)} steps (raw bound {relaxation_lower:.6f}); sampled modes do not prove a matching mixing time.")
+print("Support counting proves stationary mass(weight<=7) <= 2^{-878}; Kac gives")
+print("a conditioned mean recurrence interval >= 2^878. Arbitrary-start and")
+print("unconditioned stationary first-hitting bounds, full TV mixing, and")
+print("conductance of structured basins remain [Open].")

@@ -302,14 +302,17 @@ Winograd 1971); the optimal decomposition is unique up to the isotropy group
   $n{=}2$: every shared face cancels so $L^{\pm}=\operatorname{diag}-\operatorname{adj}$
   stays positive-definite ($\sigma{=}7$). Escaping the tautological signature
   needs the framed/virtual route (sec.2.2) or $n\ge3$.
-- **Valid-algo orbit census, $w\ge8$ (§9.8).** Coset-Burnside with the 64-bit
-  syndrome constraint is rank-hard; the weight-7 leaders = one orbit is proven,
-  $w\ge8$ orbits open.
+- **Valid-algo orbit census (§9.8).** Coset-Burnside with the 64-bit syndrome
+  constraint is rank-hard. The four enumerated *tight-cover* weight-7 leaders
+  form one orbit; this is not a complete enumeration of all weight-7 coset
+  elements. Complete valid-algorithm orbits remain open.
 - **Conductance of structured basins (§9.9).** The short-syzygy walk's
-  hitting-time obstruction $\mathbb{E}T\ge2^{879}$ from a *mixed (stationary)
-  start* is rigorous; from the specific low-weight start (naive) it is a
-  well-supported heuristic (strict-local-min + restart failures); a full
-  TV-coupling / conductance profile of the low-weight basin remains open.
+  support-counting bound gives stationary mass at most $2^{-878}$ for weight
+  at most 7 (raw reciprocal log₂ bound ≈878.558895), hence by Kac a mean
+  recurrence interval at least $2^{878}$ when
+  conditioned on a stationary visit. It does not bound first hitting from an
+  arbitrary or unconditioned stationary start. A full TV/conductance profile
+  of the low-weight basin remains open.
 
 ---
 
@@ -551,9 +554,10 @@ Classification = orbit enumeration under the combinatorial isotropy.
 |---|---|---|
 | $G$ (acts on the typed $(A,B,C)$ universe) | $|G|=16$ — bipartition-preserving == naive-preserving == goal-preserving coincide (only 16 of the 48 octahedral symmetries type the $A/B/C$ sides consistently) | **[Comp]** |
 | Pólya subset census | exact Burnside orbit counts of weight-$w$ subsets of $1000$ / $448$-goal-covering gadgets, $w=1..14$ | **[Comp]** |
-| weight-7 valid leaders | the 4 coset leaders are **one orbit** under $G$ ($|\mathrm{Stab}|=4$, $|\mathrm{orbit}|\cdot|\mathrm{Stab}|=16=|G|$) — de Groote 1978 uniqueness as an enumeration theorem | **[Comp]** |
+| tight-cover weight-7 leaders | the 4 leaders enumerated by `uniform_search.py` are **one orbit** under $G$ ($|\mathrm{Stab}|=4$, $|\mathrm{orbit}|\cdot|\mathrm{Stab}|=16=|G|$); this does not establish the full coset coefficient $a_7$ | **[Comp]** |
 | valid-algo orbits, $w\ge 8$ | coset-Burnside with the 64-bit syndrome constraint (identity term = # valid weight-$w$ algos, rank-hard) | **[Open]** |
-| wreath recursion | $\mathrm{Strassen}^{\otimes k}$ orbits under $G\wr S_k$ ($|G\wr S_k|=16^k k!$); base $k=1\to$ orbit 4; $k\ge2$ stated | **[Comp]** base / **[Open]** $k\ge2$ |
+| product-action tower | exact $G^k\rtimes S_k$ cycle data and arbitrary-subset orbit counts for $k=1,2,3$, through weight 14, on the 1000- and 448-point domains; no syndrome constraint | **[Comp]** finite census |
+| syndrome-valid tower / asymptotics | valid-algorithm counts, an infinite-level generating function, and Meinardus/Hayman hypotheses | **[Open]** |
 
 The plan's "48-element cube group" overcounts: the full octahedral group is 48,
 but only the 16 preserving the $\{\text{typeA},\text{typeB}\}$ bipartition induce a
@@ -571,27 +575,24 @@ averages):
 |---|---|---|
 | regularity | every gadget lies in **exactly 135** syzygies (regular Cayley graph) | **[Comp]** |
 | weight-1 eigenvalues | $\lambda_{e_g}=1-2\cdot135/34500=0.99217$ for all $g$ | **[Comp]** |
-| spectral gap | $1-\lambda_2\le 0.00783$; relaxation $\ge128$ steps — **constant** (NOT torpid) | **[Comp]** |
-| random-char eigenvalues | mean $|\lambda|\approx0.0041\approx1/\sqrt M$ | **[Comp]** |
-| stationary weight | uniform coset element has weight $\approx N/2=500$ (sample mean 500.2, range $[440,552]$) | **[Comp]** |
-| hitting-time obstruction | weight-$\le r$ coset elements $\le\sum_{k\le r}\binom{N}{k}$; measure $\le$ that$/2^{936}$; $\mathbb{E}[T_{\mathrm{hit}}]\ge2^{936}/\sum$ — $r{=}7{:}\ge2^{879}$, $r{=}15{:}\ge2^{827}$, $r{=}23{:}\ge2^{782}$ | **[Comp]** |
+| spectral gap | $1-\lambda_2\le9/1150\approx0.00782609$; relaxation $\ge1150/9\approx127.778$ steps; no matching gap lower bound or mixing upper bound | **[Comp]** one-sided bound |
+| random-char eigenvalues | mean $|\lambda|\approx0.0041\approx1/\sqrt M$ in 400 deterministic-seed samples | empirical |
+| stationary weight | sampled uniform-coset weights center near $N/2=500$ (2000 deterministic-seed samples: mean 500.2, range $[440,552]$) | empirical |
+| stationary rarity / recurrence | weight-$\le r$ coset elements $\le\sum_{k\le r}\binom{N}{k}$, so stationary mass is at most that$/2^{936}$; Kac then gives conservative mean recurrence intervals (conditioned on a stationary visit) of at least $2^{878},2^{826},2^{781}$ for $r=7,15,23$ (raw log₂ bounds ≈878.558895/826.893504/781.573130) | **[Comp]** |
 
-**Reframe of the plan's "torpid mixing".** The walk is **not** torpidly mixing
-— its gap is constant ($\approx0.008$, set by the weight-1 local-persistence
-modes) and it mixes to the uniform coset distribution in $\sim128$ steps. The
-obstruction is the **hitting time**: that distribution is concentrated at weight
-$\sim500$, so the rank-7 algorithms have stationary measure $\le2^{-879}$ and
-the expected hitting time is $\ge2^{879}$. This converts the §9.2 beam failures
-and the §9.4 strict-local-minimum into a **theorem**: local syzygy moves cannot
-find rank-7 algorithms because they are exponentially rare under the walk's
-stationary measure — which is exactly why ISD (targeting low weight directly,
-not sampling the coset) is the right engine. Full TV-coupling / conductance of
-structured basins **[Open]**; the hitting-time bound is rigorous from a mixed
-start (stationary-start hitting time $\mathbb{E}_\pi[T] \ge 1/\pi$), heuristic
-from the naive start. Also: "$1-\lambda_2 \le 0.00783$" (relaxation $\ge 128$)
-is proved by the weight-1 characters **[Comp]**, but the converse direction
-("mixes in $\sim128$ steps") would require bounding *all* characters, of which
-only a random sample was measured — treat that half as evidence, not theorem.
+**Correct reframe of the plan's "torpid mixing".** Weight-1 characters prove
+only $1-\lambda_2\le9/1150$, hence relaxation time at least
+$1150/9\approx127.778$ steps. They do not prove a matching lower bound on the
+gap or mixing in about 128 steps; the
+remaining-character computation is a sample. Independently, support counting
+proves that the uniform coset measure of weight at most 7 is at most
+$2^{-878}$ conservatively (raw reciprocal log₂ bound ≈878.558895). Kac's
+formula converts this into a mean *return* interval at least $2^{878}$ when
+the chain is conditioned on a stationary visit to that set. It
+does not lower-bound the first hit from the naive state, an arbitrary state, or
+an unconditioned stationary start. Thus stationary rarity is a rigorous
+obstruction to uniform sampling of the lower tail, while claims about every
+local sampler or a particular starting state remain **[Open]**.
 
 ### 9.10 $n{=}3$ framework (`laderman_link.py`, plan-2 Step 8, gated)
 
@@ -620,6 +621,44 @@ the $23$ $(S_A,S_B,S_C)$ triples and the full package runs. Per the plan's own
 gate (sec.8), if a transcribed Laderman-23 returns a **generic** face graph,
 knot language fails at $n{=}3$ honestly.
 
+### 9.11 Fixed-coset duality, certificates, and finite tower (`plan-3.md`)
+
+For a nonzero coset $C=x_0+\ker\varepsilon$ of length $N$, with independent
+syndrome dimension $d$, the exact row-code MacWilliams identity is
+
+$$
+a_w=2^{-d}\sum_{u\in\mathbb F_2^d}
+(-1)^{u\cdot\bar\Phi}K_w(\operatorname{wt}(\bar\varepsilon^*u)),
+\qquad a_0=0,\quad \sum_w a_w=2^{N-d}.
+$$
+
+The plan-3 implementation separates exact identities, partial observations,
+outer relaxations, and syndrome-free subset counts:
+
+| component | executed result | status |
+|---|---|---|
+| exact identity | all coefficients agree with direct coset enumeration on three nontrivial toy universes; the fixed-coset normalizations $a_0=0$ and $\sum a_w=2^{N-d}$ are checked | **[Comp]** |
+| U₂ sparse-input scan | all 43,744 dual inputs of support 1–3 are scanned with exact positive/negative shell counts and 2,834 goal-isotropy orbits; coordinate inputs give dual words of weight 64 | **[Comp]** partial scan |
+| dual distance | the scan proves only $d^\perp\le64$; dense inputs can repeat or improve observed output weights, so shell completeness and the true minimum remain unknown | **[Open]** |
+| fixed-coset outer LP | exact primal/dual/Farkas verifiers pass toy regressions; an exact U₂ primal counter-witness has $a_1>1$ and $L_r=\sum_{w<r}a_w\ge1$ for every $r\ge2$ | **[Comp negative]**: only r=1 certified |
+| origin-rooted moments | a six-bit carry lift gives 1,384 Boolean variables and 64 exact linear equations; the Boolean Lasserre PSD/lower-bound and $G$-averaging proofs close; at level 1, $M_1$ is $1385\times1385$ and degree-0/1/2 moment-orbit counts are 1/118/61,386 | **[Comp]** formulation/checks; numerical blocks/rank bound **[Open]** |
+| finite product-action tower | for $G^k\rtimes S_k$, $k=1,2,3$, exact cycle indices and arbitrary-subset orbit GFs through weight 14 are computed without materializing $U^k$; point-orbit counts are 82/3,403/95,284 on 1000 points and 36/666/8,436 on 448 points | **[Comp]** finite census |
+| tower non-claims | those subset counts omit the syndrome constraint; no infinite-level GF or verified Meinardus/Hayman hypotheses were derived | **[Open]** |
+
+The coordinate-support-one family has output weight 64 for all 64 inputs and
+sign split 56 positive/8 negative, contributing $48K_w(64)$ to the transform.
+This is a restricted input family, not the complete output-weight-64 shell.
+Likewise, the four tight-cover weight-7 solutions already enumerated are not
+known to equal the full coefficient $a_7$.
+
+The linking rate $\rho(A)=\log\det L(A)/r(A)$ is Kronecker-additive and a
+rank-weighted mean under direct sum **[Comp]**. Numerically,
+$\rho(\mathrm{naive})=0$, $\rho(\mathrm{Strassen})\approx1.4067$,
+$\rho(\mathrm{block\text{-}26})\approx0.3787$, and
+$\rho(\mathrm{Strassen}^{\otimes2})\approx2.8134$. It is an
+unsigned-support invariant, not an established asymptotic-spectrum
+separation.
+
 ## 10. Files
 
 | file | content |
@@ -644,7 +683,14 @@ knot language fails at $n{=}3$ honestly.
 | `knot_invariants.py` | plan-2 Step 6: Goeritz linking form $L$/det/SNF, Kronecker multiplicativity, Gordian $u(d^*)\le11$ **[Comp, certificate `u_dstar_witness.pkl`]** (monotone descent impossible), sec.4 conservation law |
 | `linking_signed.py` | plan-2 Step 7: signed linking form $L^{\pm}=\operatorname{diag}-\operatorname{adj}(W_7)$; $\det 13500$, SNF $(1,1,1,1,5,15,180)$; mod-2-acceptance; signature $(7,0)$ stays tautological |
 | `laderman_link.py` | plan-2 Step 8: n=3 linking machinery generalised to 729-dim (verified on naive-27); genus correction (n=4 torus); **verified rank-26 block algorithm** (Strassen corner + fringe; $L$ block-diagonal, det 18900 inherited); **$n{=}3$ strict-local-min theorem** (coordinate descent over all size-$\le4$ forms stuck at error 3); Laderman-23 face graph **[Open]** (auto-verifying GF(2) gate) |
-| `orbit_census.py` | plan-2 Step 9: combinatorial isotropy $|G|=16$, exact Pólya subset census, weight-7 leaders = one orbit (de Groote), wreath recursion; $w\ge8$ census **[Open]** |
-| `mixing_bound.py` | plan-2 Step 10: character-theoretic mixing — gap $\le0.00783$ (constant), regular ($c_g=135$); hitting-time obstruction $\mathbb{E}T\ge2^{879}$ reframes §9.2/§9.4 into a theorem |
+| `gadget_isotropy.py` | shared import-safe, verified 16-element U₂ gadget/tensor action used by the sparse-character and tower censuses |
+| `orbit_census.py` | plan-2 Step 9: exact level-1 Pólya subset census under the shared $|G|=16$ action; four tight-cover weight-7 leaders form one orbit; complete valid-algorithm census **[Open]** |
+| `mixing_bound.py` | plan-2 Step 10: character averages prove gap $\le9/1150$ and relaxation $\ge1150/9$; support counting plus Kac proves a conservative stationary conditioned recurrence interval $\ge2^{878}$ for weight $\le7$, not an arbitrary-start hitting bound |
+| `coset_macwilliams.py` | plan-3 Step 11: exact fixed-coset MacWilliams checks on three toys; complete support-1–3 U₂ input scan and isotropy orbits; $d^\perp\le64$ only |
+| `delsarte_lp.py` | plan-3 Step 12: exact rational primal/dual/Farkas verifiers; U₂ primal counter-witness proves the outer relaxation underdetermined for every r≥2 |
+| `terry_form.md` | plan-3 Step 13: carry-lifted origin-rooted Boolean Lasserre formulation, PSD/lower-bound proof, and symmetry averaging; numerical certificate **[Open]** |
+| `terry_form_check.py` | exact carry equivalence, row action, cycle profiles, and level-1 moment-orbit counts |
+| `tower_meinardus.py` | plan-3 Step 14: exact finite product-action cycle indices and arbitrary-subset orbit GFs for both base domains, k=1..3 and weight≤14; syndrome-valid/asymptotic counts **[Open]** |
+| `plan-3.md` | reviewed fixed-coset duality/certificate/tower program and executed outcomes (Steps 11–14) |
 | `plan-2.md` | the knot-theory-of-composition plan this section executes (Steps 7–10) |
 | `plan-1.md` | refined search-guidance plan (post-review): Tools A/B/C, corrected for the decoding reframing |

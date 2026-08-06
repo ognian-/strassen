@@ -1,20 +1,21 @@
 # Plan 3 — The Rademacher Program: Coset Enumeration by Duality
 
 Working plan, consolidated from the HR/Rademacher brainstorm (discussion
-following plan-2) and **reshaped by the executed Step 8** (`laderman_link.py`,
-plan-2). House conventions unchanged: **[Comp]** machine-verified in this
+following plan-2), reshaped by the executed Step 8 (`laderman_link.py`,
+plan-2), and **corrected by the pre-execution mathematical review** described
+below. House conventions unchanged: **[Comp]** machine-verified in this
 directory, **[Lit]** known result, **[Open]** not known / not yet computed.
 
 Status of the inherited pieces:
 
 | piece | source | status |
 |---|---|---|
-| leading (Hardy–Ramanujan) term of the coset distribution | `mixing_bound.py`: uniform coset weight ≈ 500, measure of {wt ≤ 7} ≤ 2⁻⁸⁷⁹ | **[Comp]** |
+| stationary rarity bound | `mixing_bound.py`: uniform coset weight ≈ 500 empirically; support-counting bound on measure of {wt ≤ 7} has reciprocal log₂ ≈878.558895, hence measure ≤ 2⁻⁸⁷⁸ conservatively | bound **[Comp]**; sampled shape empirical |
 | exact (Rademacher) series | coset MacWilliams identity — classical | **[Lit]**, instantiated here §2 |
 | Kloosterman/syndrome character sums | goal isotropy (16-element group, de Groote shadow) | **[Comp]** group; collapse **[Open]** |
-| first dual shell | coordinate checks all have weight 64 = 4³ | **[Comp]** (this plan, §2.3) |
-| certificate tier (LP/SDP) | Delsarte 1972 LP; Schrijver/Gijswijt SDP | **[Lit]**; **environment: no external solver, see §6.2** |
-| invented-here extras | linking rate ρ (§5), parity splits (§6.3) | **[Comp]** seed facts |
+| coordinate-support-one dual family | 64 coordinate checks all have weight 64 = 4³; completeness as a weight shell is not known | family **[Comp]** `coset_macwilliams.py`; shell completeness **[Open]** (§2.3) |
+| certificate tier (LP/SDP) | Delsarte-inspired outer LP; origin-rooted Boolean moment hierarchy | outer LP is underdetermined beyond r=1 **[Comp negative]**; moment formulation/checks **[Comp]**; numerical SDP/rank certificate **[Open]** |
+| invented-here extras | linking rate ρ (§5), parity splits (Tier 3) | **[Comp]** seed facts |
 
 ---
 
@@ -29,25 +30,27 @@ Step 8 delivered two results that dictate the next engine:
    (3/3 restarts). ISD over the cap-4 U₃ universe is infeasible (length
    16.5M ≫ 1000). Laderman-23 cannot be *found* by any local or raw-decoding
    method available here.
-2. **So classification must shift from search to certificates.** The
+2. **So the next classification attempt shifts from search to certificates.** The
    Rademacher move — *count without enumerating* — is the correct next tool:
    the coset weight distribution is the object (its first nonzero coefficient
-   is the rank; its coefficients are the classification), and the entire
-   Hardy–Ramanujan → Rademacher pattern exists **classically** for coset
-   weight distributions, in the discrete (Hamming-scheme) form. This plan
-   instantiates it.
+   is the rank; its coefficients count solutions by weight, though they do not
+   classify isotropy orbits), and the entire
+   exact Fourier/MacWilliams identity for coset weight distributions is
+   classical and has the same discrete transform anatomy. The Rademacher
+   language in this plan is an organising analogy, not a claim that ordinary
+   Delsarte or Schrijver bounds automatically solve a fixed affine-coset
+   distance problem.
 
 Secondary inputs from Step 8 baked into this plan:
 
 - The rank-26 block instance shows the linking package is a **semiring
   character of algorithms**: block-diagonal under ⊕ (det multiplies, rank
   adds) and Kronecker-multiplicative under ⊗ (§5 quantifies: ρ = log det / r
-  is exactly Kronecker-additive). Counting questions therefore compose
-  predictably across the operad — needed for the tower asymptotics (Step 14).
-- The plan-2 gate (Laderman-23 face graph) stays **[Open]**; plan-3 is
-  deliberately able to produce n=3 *bounds* without ever transcribing the 23
-  forms. (The gate itself remains valuable and open; it is a knot-theory
-  question, not a counting one.)
+  is exactly Kronecker-additive). The corresponding finite product actions are
+  the input to the tower census (Step 14); asymptotics require further proof.
+- The plan-2 gate (Laderman-23 face graph) stays **[Open]**. Plan-3 tests
+  whether certified bounds are possible without transcribing the 23 forms;
+  no n=3 bound is promised before an exact certificate passes verification.
 
 ---
 
@@ -56,19 +59,28 @@ Secondary inputs from Step 8 baked into this plan:
 ### 2.1 Statement
 
 Let U be a gadget universe of length N, ε the GF(2) expansion, S = ker ε,
-Φ the goal syndrome. The goal coset C = naive + S has weight distribution
-(a₀, a₁, …, a_N), and
+and x₀ the nonzero naive incidence vector with goal syndrome Φ = ε(x₀). The
+goal coset C = x₀ + S has weight distribution
+$a_w=|\{x\in C:\operatorname{wt}(x)=w\}|$. Put
+$d=\operatorname{rank}(\operatorname{im}\varepsilon)$. Then the canonical
+row-code form of the identity is
 
 $$
-a_w \;=\; \frac{1}{2^{\dim \varepsilon}} \sum_{u \in \mathbb{F}_2^{\dim \varepsilon}}
-(-1)^{u\cdot \Phi}\; K_w\big(m(u)\big),
-\qquad
-m(u) = \#\{g \in U : \langle u,\varepsilon(g)\rangle = 1\},
+a_w \;=\; \frac{1}{2^d}\sum_{y\in S^\perp}
+(-1)^{x_0\cdot y}\,K_w\big(\operatorname{wt}(y)\big).
 $$
 
 where $K_w(m) = \sum_j (-1)^j \binom{m}{j}\binom{N-m}{w-j}$ is the Krawtchouk
-polynomial (the kernel $[z^w](1+z)^{N-m}(1-z)^m$) and dim ε = rank(im ε)
-(= 64 in U₂, = 729 in U₃; the dual code S⊥ = im ε* lives in F₂^N).
+polynomial (the kernel $[z^w](1+z)^{N-m}(1-z)^m$), and
+$S^\perp=\operatorname{im}\varepsilon^*$ is a d-dimensional row code in
+$\mathbb F_2^N$. After choosing independent syndrome coordinates, one may
+write $y=\bar\varepsilon^*u$, $u\in\mathbb F_2^d$, and replace the sign by
+$(-1)^{u\cdot\bar\Phi}$. In U₂, d = 64; in the full-span U₃ universes,
+d = 729.
+
+Because Φ is nonzero, zero is not in C. Thus
+$a_0=0$ and $\sum_w a_w=|C|=2^{N-d}$; $a_0=1$ is the normalization of a
+linear-code weight/distance distribution and must not be imported here.
 
 Every element of the anatomy of the Rademacher proof is present:
 
@@ -79,90 +91,113 @@ Every element of the anatomy of the Rademacher proof is present:
 | modular S-transformation | MacWilliams involution $z \mapsto \frac{1+z}{1-z}$ type |
 | Kloosterman sum A_k(n) (η-multiplier phases) | character shell sum $\sum_{u:\,m(u)=m} (-1)^{u\cdot\Phi}$ |
 | Bessel/sinh kernel | Krawtchouk polynomial K_w(m) |
-| Hardy–Ramanujan leading saddle | u = 0 term: $2^{-\dim\varepsilon}\binom{N}{w}$ — literally the estimate in `mixing_bound.py` |
-| truncation to k ≤ k₀ | Delsarte LP (Step 12); Schrijver SDP (Tier 2) |
+| Hardy–Ramanujan leading saddle | u = 0 term: $2^{-d}\binom{N}{w}$ — related to, but distinct from, the support-counting bound in `mixing_bound.py` (§3) |
+| truncation to k ≤ k₀ | a proposed outer LP (Step 12); origin-rooted moment SDP (Step 13) |
 | modular curve / multiplier system | Hamming scheme H(N, 2) / goal isotropy |
 | saddle asymptotics of Bessel kernels | Plancherel–Rotach asymptotics of Krawtchouk polynomials [Lit] |
 
-### 2.2 The worked U₂ example (already in the data)
+### 2.2 The U₂ calibration already in the data
 
-Leading saddle: 2⁻⁶⁴·C(1000, 7) ≈ **10.5** expected weight-7 coset elements;
-true value a₇ = **4** **[Comp]**. The entire difference is carried by nonzero-u
-character corrections — the "Kloosterman terms." This is quantitative proof
-that corrections dominate at the classification-relevant coefficients.
+The u=0 contribution at w=7 is 2⁻⁶⁴·C(1000, 7) ≈ **0.010532**. Existing code
+enumerates **4 tight-cover** weight-7 solutions **[Comp]**, not the full
+coefficient a₇: `uniform_search.py` explicitly leaves non-tight multiple-cover
+solutions outside its enumeration. Thus the comparison is a useful scale
+calibration, but it is not yet an exact measurement of the nonzero-character
+correction to a₇.
 
-### 2.3 First dual shell: the coordinate checks (new seed fact) **[Comp]**
+### 2.3 Coordinate-support-one dual family **[Comp]**
 
 For u = e_cell (single tensor coordinate), m(u) counts gadgets whose box
-covers that cell = (forms per side containing a given entry)³:
-4³(=64) in U₂ **[Comp]** — all 64 coordinate checks have weight exactly 64.
-And the sign (−1)^{u·Φ} = −1 exactly on the 8 goal cells: the first shell
-contributions collapse as
+covers that cell = (forms per side containing a given entry)³: 4³=64 in U₂.
+`coset_macwilliams.py` machine-checks all 64 words. The sign
+(−1)^{u·Φ} = −1 exactly on the 8 goal cells, so the contribution from this
+explicitly restricted family is
 
 $$
 \sum_{|u|=1} (-1)^{u\cdot\Phi} K_w(64) = \big(56 - 8\big)\, K_w(64) = 48\, K_w(64),
 $$
 
-an instance of **Salié-type collapse** (character sums over shells collapsing
-to signed counting by goal-membership). Whether this collapse propagates to
-higher dual shells under the 16-element isotropy action is **[Open]** and is
-the key structural question (§6.4).
+This is a restricted-family cancellation, not the complete dual-weight-64
+shell: dense u may have the same output weight m(u), and completeness or
+minimality has not been proved. The sign itself is tautologically determined
+by u·Φ. The nontrivial **[Open]** question is instead whether m(u) and the
+signed aggregate over complete goal-isotropy orbits admit a closed form.
 
 ### 2.4 Complexity conservation (the honesty clause)
 
 Rademacher's series does not make partition counting cheap: it reorganises the
 hardness into exponential sums with symmetry. Identically here: the exact sum
 runs over 2⁶⁴ (U₂) / 2⁷²⁹ (U₃) dual words; m(u) itself = #gadgets with odd
-box-parity, an evaluation-code weight. Two levers exist and only two:
-**(i) truncation + duality** (you don't evaluate the series, you bound the
-coefficient — LP/SDP, the practical tier); **(ii) symmetry collapse**
-(isotropy orbits on dual words; wreath towers). Any claim of exact evaluation
-without one of these is over-claiming; the plan bans it.
+box-parity, an evaluation-code weight. The two levers pursued here are
+**(i) a rigorously outer relaxation**, whose exact optimum can bound a
+coefficient, and **(ii) proved symmetry reduction**. Partial Fourier samples
+alone are neither lever: they become lower bounds on positive/negative
+character counts, not exact shell sums.
 
 ---
 
-## 3. What the leading term already proved
+## 3. What the leading term and stationary bound say
 
-`mixing_bound.py`'s numbers are, in this plan's language, the Hardy–Ramanujan
-term of the problem: stationarity measure of {wt ≤ 7} ≤ 2⁻⁸⁷⁹, expected
-hitting time ≥ 2⁸⁷⁹ from a mixed start, stationary weight ≈ N/2 = 500.
-Interpretation fixed by this plan: **that is the u = 0 saddle alone**, and it
-is the reason *every* sampling-based method fails. The full series' job is the
-lower tail; the search engines' job (ISD, plan-1) was to jump it; the job of
-*this* plan is to bound it without searching.
+Two related estimates must not be conflated. The normalized u=0 contribution
+to cumulative weight ≤r is $2^{-N}\sum_{w\le r}\binom Nw$. In contrast,
+`mixing_bound.py` proves the support-counting upper bound
+
+$$
+\Pr_{x\sim\mathrm{Unif}(C)}[\operatorname{wt}(x)\le r]
+\le 2^{d-N}\sum_{w\le r}\binom Nw,
+$$
+
+which is $2^d$ times the normalized u=0 term. At r=7 its reciprocal has
+log₂ ≈878.558895, so the probability is at most 2⁻⁸⁷⁸ conservatively. Kac's
+recurrence formula therefore gives a mean return interval of at least 2⁸⁷⁸
+between visits when conditioned on a stationary visit to the set;
+it does not by itself lower-bound first-hitting time from an arbitrary or even
+unconditioned stationary start. Samples have weight near N/2=500. Together
+these facts explain why uniform coset sampling misses the lower tail, but they
+are not a theorem about every sampler or about hitting time from the specific
+naive start. This plan tests whether a sound relaxation can bound that lower
+tail without enumerating it.
 
 ---
 
 ## 4. Tier structure
 
-- **Tier 0 — exact identity** (§2): instantiated and probed; its *direct*
-  evaluation is hardness-equivalent to the classification (§2.4). Value:
-  exact bookkeeping, probe experiments (Step 11).
-- **Tier 1 — Delsarte LP** (Step 12): the classical truncation. Variables =
-  unknown coset distribution; constraints = positivity, a₀ = 1, a_w = 0
-  below the tested threshold, Krawtchouk-transform relations with the known
-  dual shells (first shell known exactly, §2.3). A feasible dual solution at
-  threshold r **certifies** coset-leader weight ≥ r. Acceptance headline:
-  certify 7 in U₂ — a *third, analytic* proof of R ≥ 7 within the U₂ GF(2)
-  class (after enumeration [Comp] and Hopcroft–Kerr/Winograd [Lit], which are
-  stronger/global).
-- **Tier 2 — Schrijver SDP** (§6.5): pairs of columns ⇒ block-structured SDP;
-  the literature (Gijswijt/Schrijver/Laurent) sharpens Delsarte precisely the
-  way Rademacher sharpens Hardy–Ramanujan. **Environment-gated**: no
-  numpy/scipy/SDP solver on this box; formulation deliverable only (block
-  reduction under the 16-group specified), numerical tier parked.
+- **Tier 0 — exact identity** (§2): instantiated and probed **[Comp]**; its *direct*
+  evaluation requires all $2^d$ row-code characters (2⁶⁴ in U₂ and 2⁷²⁹ in
+  U₃), so it is infeasible here without a proved reduction. Value: exact
+  bookkeeping and the completed toy/sparse-input probes (Step 11).
+- **Tier 1 — Delsarte-inspired outer LP** (Step 12): introduce complete but
+  unknown positive/negative character counts $P_m,N_m$ at each dual output
+  weight. Observed sparse-u characters give only lower bounds on these counts.
+  Exact normalization, the Krawtchouk transform, and $a_w\ge0$ define an outer
+  relaxation containing the true distribution. Maximizing
+  $\sum_{w<r}a_w$ can certify a lower bound only if an exact rational dual
+  witness proves an optimum below 1 (the true sum is integral). Equivalently,
+  an exact Farkas witness may refute the added constraint
+  $\sum_{w<r}a_w\ge1$. The executed relaxation is underdetermined for every
+  r≥2, including r=7, by an exact primal counter-witness **[Comp negative]**.
+- **Tier 2 — origin-rooted moment SDP** (Step 13): ordinary Schrijver SDP
+  controls pairwise distances internal to a code, whereas this problem asks
+  for distance from a distinguished external origin to a fixed affine coset.
+  The deliverable must therefore derive a two-code/origin-rooted or Lasserre
+  formulation of $\varepsilon x=\Phi$ before applying the 16-element
+  stabilizer. **Environment-gated**: no numerical solver is available;
+  formulation only, and block sizes only when derived without huge orbit
+  enumeration.
 - **Tier 3 — refinement cuts from this repo's own data.** (a) *Parity split*
   **[Comp-provided]**: at odd n, any algorithm needs an odd number of
   odd-weight (singleton) gadgets (theory.md sufficiency scan) — feed as a
   column-class split in a *complete weight enumerator* (multivariable
   MacWilliams [Lit]); (b) profile splits by support type (1,1,1)/(2,1,1)/… —
   the "Farey denominators" of this theory, refining the shells the LP sees.
-- **Tier 4 — towers** (Step 14): the one place the literal circle method is
-  native. Cycle-index plethysm Z(G≀S_k) gives product-type generating
-  functions for tower-level orbit counts; Meinardus-type asymptotics
-  (theorems derived *from* the HR circle method) then apply honestly.
-- **Tier 5 — speculative registrations** (§6.5): ℤ₄ signed-lift hull /
-  Gleason-type ring constraints; Salié-collapse conjecture (§2.3, §6.4).
+- **Tier 4 — finite tower census** (Step 14): tensor gadgets live in a product
+  action on $U^k$, not the ordinary imprimitive action on k disjoint copies of
+  U. Exact k=1,2,3 cycle data and bounded-weight subset-orbit counts are the
+  first deliverable. Meinardus/Hayman asymptotics are conditional on first
+  deriving an infinite-level generating function and proving the theorem's
+  analytic hypotheses; three finite levels cannot establish them.
+- **Tier 5 — speculative registrations** (Step 15): ℤ₄ signed-lift hull /
+  Gleason-type ring constraints; orbit-sum collapse conjecture (§2.3).
 
 ---
 
@@ -198,78 +233,155 @@ det L = 0 (singular L; ρ undefined — pick log of pseudo-determinant).
 constraints: no numpy/scipy/sympy/solvers; pure Python, exact arithmetic
 wherever a claim is [Comp].)*
 
-### Step 11 — identity probes on restricted universes `coset_macwilliams.py`
+**Mandatory review gate.** Execute one step at a time. After its tests pass,
+obtain an independent mathematical/certificate review and an independent
+code/test/performance/integration review. Address blocking findings and
+re-review material corrections before beginning the next step. A step may
+close with a rigorously documented negative result when both reviewers agree
+that the proposed positive deliverable is unsound or underdetermined. The same
+gate applies to this corrected plan before Step 11 and to final integration.
+
+### Step 11 — identity probes on restricted universes `coset_macwilliams.py` **DONE [Comp]**
 
 The 2⁶⁴ dual sum is infeasible in U₂-proper; make it feasible by *design*:
 
-1. **Universes with small dual dimension.** Take sub-universes U′ ⊂ U₂
-   (e.g. 20 gadgets) with d = rank(im ε|>_U′) ≤ 20. Then the coset can be
-   enumerated by brute force (2^{|U′|−d} elements) and the identity (§2) sums
-   over 2^d dual words. Acceptance: identity holds to the last coefficient, on
-   ≥ 3 varied sub-universes — a genuine end-to-end [Comp] of §2.1 in toy size.
-2. **Dual low-shell scan of U₂.** All single u (64 checks: weight 64 exactly,
-   done above), all pairs/triples of coordinates (C(64,≤3) ≈ 44k words): shell
-   map up to |u| ≤ 3, computing m(u) and the signed shell sums
-   $\sum_{m(u)=m}(-1)^{u\cdot\Phi}$. Deliverable: empirical low-shell data for
-   the LP (Step 12 wants dual shells below LP's threshold) and first evidence
-   for/against the Salié-collapse conjecture (does goal-membership alone
-   determine the sign pattern beyond |u| = 1?).
+1. **Universes with small dual dimension.** Choose at least three deterministic
+   sub-universes U′ ⊂ U₂ with a reachable nonzero target $\Phi'=\varepsilon x_0$
+   and nontrivial kernel. Enumerate the $2^{|U'|-d}$ primal coset elements and
+   the $2^d$ *distinct row-code characters* (not redundant ambient tensor
+   coordinates). Acceptance: exact equality of every enumerator coefficient
+   on all three cases, including $a_0=0$ and the normalization in §2.1.
+2. **Partial sparse-character scan of U₂.** Scan every tensor-coordinate u of
+   input support 1, 2, or 3: $\binom{64}{1}+\binom{64}{2}+\binom{64}{3}=43,744$
+   characters. Record m(u), sign, and observed positive/negative counts by m.
+   These are samples selected by input support, not complete output-weight
+   shells. Their only unconditional LP use is as lower bounds
+   $P_m\ge P_m^{obs}$, $N_m\ge N_m^{obs}$. Probe whether m and signed sums are
+   constant or structured on explicitly computed goal-isotropy orbits; do not
+   present the tautological sign $(-1)^{u\cdot\Phi}$ as a conjecture.
 3. **d⊥ estimation** **[Open-facing]**: minimum dual weight in U₂ (≤ 64 by the
-   coordinate checks). Low-shell scan gives upper bounds; a true minimum is
+   coordinate checks). The partial sparse-input scan gives upper bounds; a true minimum is
    bounded-weight decoding on the dual (complexity conservation §2.4) — report
    what is found, no over-claim.
 
-### Step 12 — the Delsarte LP (Tier 1, headline) `delsarte_lp.py`
+### Step 12 — fixed-coset outer LP audit `delsarte_lp.py` **DONE [Comp negative]**
 
-1. Variables: coset distribution candidates a_w ≥ 0; normalization; a_w = 0
-   under trial threshold r; Krawtchouk-transform constraints against the
-   *known* dual shells from Step 11 (signed, via (−1)^{u·Φ}).
-2. Engine: **pure-Python LP**. No external solver exists on this box
-   ([Comp] : none of glpsol/cbc/scipy/pulp/cvxpy present). Design:
-   double-precision revised simplex on the scheme-aggregated system
-   (~N-shells), then **a-posteriori rational certification**: extract the
-   near-optimal dual solution, rationalise to Q, re-verify all constraints
-   exactly with Fractions. Only the rational-verified certificate earns
-   [Comp]; the float run is navigation.
-3. **Acceptance gates, honestly ordered:**
-   - G1 (headline): certify r = 7 in U₂ ⇒ third independent proof of the
-     lower bound, first *analytic* one (certificate = machine-checkable LP
-     dual witness).
-   - G2 (fallback): if LP gives only r′ < 7, record r′ **[Comp]** and quantify
-     the LP–SDP gap; that number is itself new data (how sharp is the
-     truncation at this code size?).
-   - G3 (stretch): U₃ cap-restricted universe with parity split (Tier 3a):
-     any certificate ≥ 19 reproduces Bläser's bound [Lit] in coset language;
-     ≥ 20 would be **new**. Expectation honestly low at LP tier; SDP is the
-     serious tier for U₃.
-4. Deliverable framing: the LP dual witness is to this program what the
-   verbesserte series is to Rademacher — **truncation with a remainder you
-   can sign.** Failure of G1 is informative, not fatal.
+Derivation is a gate before solver implementation. Let $P_m$ and $N_m$ be the
+numbers of y in $S^\perp$ of weight m with sign +1 and -1; the LP may relax
+these integral counts to nonnegative rationals. The true data obey
 
-### Step 13 — Terwilliger/SDP formulation (Tier 2, formulation-only) `terry_form.md`
+$$
+a_w=2^{-d}\sum_m(P_m-N_m)K_w(m),\quad
+P_m,N_m\ge0,\quad P_0=1,\ N_0=0,\quad
+\sum_m(P_m+N_m)=2^d,\quad \sum_m(P_m-N_m)=0,
+$$
 
-Write the Schrijver-tier SDP for the U₂ coset problem, block-reduced by the
-16-element isotropy: orbits on ordered pairs/triples of columns (the
-Bose–Mesner/Terwilliger data of the Hamming scheme intersected with the
-gadget universe). Deliverable = formulation + block sizes + a hand-solvable
-corner if one exists. No numerics claimed (environment §6.5). **[Open]**
+where the last equality is $a_0=0$, equivalently the balance of the nontrivial
+sign character. Also $a_w\ge0$ and $\sum_w a_w=2^{N-d}$. Step 11 supplies
+lower bounds on selected $P_m,N_m$, never equality unless completeness is
+proved. Any additional linear constraint must be proved to hold for the true
+row code.
 
-### Step 14 — tower census asymptotics (HR-native) `tower_meinardus.py`
+1. Validate the proposed outer relaxation against every exactly enumerated
+   Step 11 toy. Tests must show that each true toy distribution is feasible
+   and that every certified r is sound (r is no greater than the directly
+   enumerated toy minimum); the relaxation need not be tight.
+2. For trial r, maximize $L_r=\sum_{w<r}a_w$. Since the true $L_r$ is a
+   nonnegative integer, an **exact rational upper bound below 1** certifies
+   $L_r=0$. The equivalent route adds $L_r\ge1$ and supplies an exact Farkas
+   infeasibility witness. Simply imposing $a_w=0$ and finding feasibility says
+   nothing about the actual coset minimum.
+3. Numerical navigation, if implemented, must use scaled Krawtchouk
+   coordinates and small-instance primal/dual regressions. A standalone exact
+   `Fraction` verifier—not rationalisation by proximity alone—must accept
+   primal feasible points, dual upper-bound witnesses, and Farkas witnesses.
+   Regression tests must also perturb each accepted witness type and confirm
+   rejection of the invalid result.
+4. Gates: G1 attempts r=7 in U₂. A threshold is proved underdetermined by this
+   relaxation only when the exact verifier accepts a primal feasible point
+   with $L_r\ge1$. Record the strongest *found* certified r by default; call it
+   the strongest certified by the relaxation only when an exact primal witness
+   also proves $L_{r+1}\ge1$. If neither witness is found, report only
+   "unresolved by this implementation." U₃ is deferred unless a separate
+   reviewed aggregation makes its 91,125 (cap 2) or 16,581,375 (cap 4)
+   columns realistic. No LP–SDP gap is claimed without two valid bounds.
 
-1. Cycle-index plethysm Z(G≀S_k) for k = 1, 2, 3 (|G| = 16; exact Fraction
-   polynomial dicts — small enough in-house).
-2. Orbit-count GFs for weight ≤ w₀ subsets per level k via substituted cycle
-   indices; verify level-1 counts equal `orbit_census.py` table (**acceptance =
-   exact match**).
-3. If the GF acquires product/Δ-singularity structure, apply Meinardus/Hayman
-   (honest [Lit] conditions checked numerically); otherwise record the growth
-   rate empirically. Deliverable: asymptotic table of essentially-distinct
-   tower algorithms — the HR-shaped statement of this program.
+**Executed outcome.** The standalone exact verifier accepts the true spectra
+of all three Step-11 toys and valid primal/dual/Farkas fixtures, while rejecting
+perturbed fixtures even under `python -O`. For U₂, an exact feasible relaxed
+spectrum uses balanced observed padding H=30,912 and paired signed mass
+M=2⁶³−30,913 at output weights 150/850. It has all 501 even coefficients zero,
+all 500 odd coefficients positive, and $a_1>1$. Hence the relaxation certifies
+only the tautological r=1 bound and is underdetermined for every r≥2, including
+G1's r=7. G1 fails **[Comp]** by primal counter-witness; U₃ remains deferred.
+
+### Step 13 — origin-rooted moment formulation `terry_form.md` **DONE [Comp formulation]**
+
+Derive a distinguished-origin moment relaxation for Boolean incidence vectors
+$x\in\{0,1\}^N$ satisfying the syndrome equations $\varepsilon x=\Phi$ (for
+example, a two-code or Lasserre polynomial formulation with parity constraints).
+State the moment matrices and prove why they are PSD for every feasible x
+before averaging under the 16-element goal stabilizer. Ordinary code
+pairwise-distance data are insufficient because translating a coset preserves
+its internal distances but changes its distance from zero.
+
+Deliverable: a rigorous formulation and its symmetry action. Block/orbit sizes
+are included only where Burnside or representation calculations avoid naive
+enumeration of $1000^3$ ordered triples; a small hand-solvable corner is
+optional. If the PSD or reduction derivation does not close, `terry_form.md`
+must instead identify the exact research blocker. No numerics claimed. **[Open]**
+
+**Executed outcome.** A six-bit carry lift per tensor check converts the parity
+system into 64 linear equations on 1,384 Boolean variables. The Boolean
+Lasserre hierarchy, PSD/lower-bound proof, and stabilizer averaging are
+derived in `terry_form.md`. `terry_form_check.py` verifies the lift, row action,
+and level-1 Burnside data: $M_1$ is 1,385×1,385 and the degree-0/1/2 moment
+orbits number 1/118/61,386. Irreducible PSD blocks, numerics, and rank bounds
+remain **[Open]** exactly as scoped.
+
+### Step 14 — exact finite product-action tower census `tower_meinardus.py` **DONE [Comp]**
+
+1. Extract the 16-element U₂ goal-isotropy builder from the import-time script
+   path into an import-safe, side-effect-free `gadget_isotropy.py`; importing
+   it must emit no output and run no census. Self-tests require $|G|=16$,
+   closure, identity, bijectivity on all 1000 columns, preservation of the goal
+   syndrome, and invariance of the 448 goal-covering columns.
+2. Use both fixed G-invariant base domains from `orbit_census.py`: all 1000 U₂
+   columns and the 448 goal-covering columns. For k=1,2,3, define the product
+   action explicitly by
+   $$
+   ((g_1,\ldots,g_k),\sigma)\cdot(u_1,\ldots,u_k)_i
+     = g_i\bigl(u_{\sigma^{-1}(i)}\bigr).
+   $$
+   This is not the usual imprimitive action on k disjoint copies. Compute its
+   cycle data symbolically from base-permutation cycle data; never materialize
+   $|U|^k$ points.
+3. For each domain and k, compute exact arbitrary-subset orbit generating
+   functions truncated at the nontrivial fixed cutoff $w_0=14$. Verify both
+   k=1 tables exactly against `orbit_census.py`, and verify the product-action
+   cycle formula on small synthetic groups/domains by explicit brute force.
+   These counts are not valid-algorithm counts unless a syndrome constraint is
+   added.
+4. A tower asymptotic is attempted only after deriving an infinite-level
+   generating function or Dirichlet series and proving all hypotheses of a
+   cited theorem. Numerical agreement at k≤3 is not such a proof. Otherwise
+   deliver only the exact finite census and clearly labelled exploratory growth.
+
+**Executed outcome.** `gadget_isotropy.py` is the shared import-safe group
+interface; `orbit_census.py` now consumes it. `tower_meinardus.py` computes the
+full exact cycle-index multiplicity data and arbitrary-subset orbit GFs through
+$w_0=14$ for k=1,2,3 on both fixed domains. The point-orbit counts (w=1) are
+82/3,403/95,284 for the 1000-column tower and 36/666/8,436 for the
+448-column tower. Both k=1 tables match `orbit_census.py`; C₂ and nonabelian S₃
+fixtures independently verify the product-action cycle formula. These finite
+tables are **[Comp]**. Syndrome-valid tower counts, an infinite-level GF, and
+Meinardus/Hayman asymptotics remain **[Open]** and were not claimed.
 
 ### Step 15 — registrations (no code committed)
 
-- **Salié-collapse conjecture** (§2.3/§6.4): goal-isotropy orbit sums
-  factor/evaluate in closed form in U₂; falsifiable by Step 11 scans.
+- **Orbit-sum collapse conjecture** (§2.3): m(u) and complete signed sums over
+  specified goal-isotropy orbits factor/evaluate in closed form in U₂. Step 11
+  can test the sparse-input part but cannot settle unscanned complete shells.
 - **ℤ₄ hull**: signed masks have entries {0, ±1}; whether a ℤ₄-linear hull of
   the signed gadget code supports symmetrized-enumerator duality with modular
   (Gleason-type) constraints. **[Open]**, one paragraph of theory.md if
@@ -279,32 +391,68 @@ corner if one exists. No numerics claimed (environment §6.5). **[Open]**
 
 ---
 
-## 7. Scope and non-claims
+## 7. Mandatory closeout and integration gate
+
+After Steps 11–14 have individually passed both reviews:
+
+1. Reconcile their measured outcomes in `theory.md` and in this plan's status
+   and file tables. Preserve **[Comp]**, **[Lit]**, and **[Open]** literally:
+   partial scans, relaxed optima, exploratory growth, and unclosed formulations
+   do not become **[Comp]** claims.
+2. From a clean Python 3.14 standard-library environment run, at minimum,
+   `python -m py_compile *.py`, `python coset_macwilliams.py`, every delivered
+   Step 12 self-test/verifier command, `python terry_form_check.py`,
+   `python tower_meinardus.py`, and the
+   level-1 comparison with `python orbit_census.py`. Record any intentionally
+   unavailable Step 12/13 numerical command as such rather than skipping an
+   implemented checker.
+3. Obtain one final independent mathematical/certificate review and one final
+   code/test/performance/integration review. Address and re-review all material
+   findings. The program is complete only when both approve with no unresolved
+   correctness blocker.
+
+**Executed closeout.** Python 3.14.6 standard-library integration passed for
+all delivered executables in both normal and `-O` modes; `py_compile`, import
+safety, frozen level-1 comparisons, exact certificate rejection tests, and
+`git diff --check` also passed. The final independent mathematical/certificate
+and code/test/performance/integration reviews both approve with no unresolved
+blocker **[Comp]**. Their audit corrected two inherited numerical displays:
+$2^{-64}\binom{1000}{7}\approx0.010532$, and direction-safe one-sided bounds
+$t_{\mathrm{relax}}\ge1150/9$ and recurrence exponents 878/826/781.
+
+---
+
+## 8. Scope and non-claims
 
 - **All statements are inside the GF(2), support-capped universe** unless
-  tagged [Lit]. A certified "r ≥ 7" from Step 12 is the *U₂ GF(2) coset*
-  statement — already proven stronger ways ([Lit]/[Comp]) — and its value is
-  the *method* (analytic, certificate-shaped), not a new truth at n = 2. The
-  U₃ LP/SDP tier is where new truth could appear (19 ≤ R ≤ 23 window).
-- LP weakness is a real possibility: large-length codes with concentrated dual
-  spectra can have blunt LP bounds; G2's fallback number is legitimate output.
+  tagged [Lit]. Step 12 did not certify r≥7: its U₂ outer relaxation is
+  underdetermined beyond the tautological r=1 bound **[Comp negative]**. No U₃
+  result follows; extension is deferred until a stronger aggregation is proved.
+- The outer LP is vacuous beyond r=1 because sparse-character observations
+  leave most $P_m,N_m$ unknown. This negative result concerns only the
+  relaxation; it is not evidence that the actual lower bound fails.
 - Complexity conservation (§2.4) is a design constraint, not rhetoric: any
-  step needing exact evaluation of the full dual enumerator is equivalent to
-  the original classification and is disallowed as a "solution."
-- Tier 2 numerics are environment-gated (no solver stack); delivering a
-  formulation is honest scope.
-- The knot program (plan-2) and this program touch where they should: ρ (§5)
-  composes correctly across the operad, and the tower census (Step 14) feeds
-  orbit asymptotics back to classification. Neither replaces the other:
-  plan-2 discriminates algorithms; plan-3 bounds how many there are.
+  direct full-dual evaluation needs $2^d$ characters and is infeasible at
+  d=64 or 729 in this environment. No stronger complexity equivalence is
+  claimed without a reduction.
+- Tier 2 numerics are environment-gated (no solver stack). Even a formulation
+  counts as delivered only after the distinguished-origin PSD derivation closes;
+  otherwise the honest deliverable is a precise blocker note.
+- The knot program (plan-2) and this program touch through the composition law
+  for ρ (§5) and the finite tower action. An asymptotic census or a count of
+  valid algorithms remains **[Open]**; the arbitrary-subset census alone does
+  not supply either.
 
-## 8. File plan
+## 9. File plan
 
 | file | content | status |
 |---|---|---|
-| `coset_macwilliams.py` | Step 11: identity verified on restricted universes; dual low-shell scans; d⊥ probes; Salié-collapse evidence | planned |
-| `delsarte_lp.py` | Step 12: pure-python LP + rational a-posteriori certification; G1/G2/G3 gates | planned |
-| `terry_form.md` | Step 13: Schrijver-tier SDP formulation, 16-group block reduction | planned (formulation-only) |
-| `tower_meinardus.py` | Step 14: plethysm cycle indices, orbit GFs, Meinardus asymptotics | planned |
-| `plan-3.md` | this plan | **done** |
-| `theory.md` §9.11/§10 | fold §2.3 seed fact + §5 ρ-facts + Step-G outcomes | pending execution |
+| `coset_macwilliams.py` | Step 11: three exact toy identities; all 43,744 partial sparse characters; 2,834 isotropy orbits; d⊥≤64 only | **done [Comp]; math + engineering reviews approved** |
+| `gadget_isotropy.py` | import-safe, verified 16-element U₂ gadget/tensor action; shared by Steps 11/14 and `orbit_census.py` | **done and integrated [Comp]** |
+| `delsarte_lp.py` | Step 12: exact primal/dual/Farkas verifier; toys pass; U₂ counter-witness proves relaxation underdetermined for every r≥2 | **done [Comp negative]; math + engineering reviews approved** |
+| `terry_form.md` | Step 13: carry-lifted origin-rooted Boolean moment hierarchy; PSD and stabilizer proofs; exact scope boundary | **done [Comp formulation]; math + engineering reviews approved** |
+| `terry_form_check.py` | exact carry equivalence, row-action, cycle-profile, and level-1 orbit checks | **done [Comp]** |
+| `tower_meinardus.py` | Step 14: exact product-action cycle indices and arbitrary-subset GFs, both domains, k=1..3, w≤14; small brute fixtures | **done [Comp]; math + engineering reviews approved** |
+| `orbit_census.py` | level-1 census, now using the shared import-safe isotropy interface | **refactored; outputs preserved [Comp]** |
+| `plan-3.md` | this review-corrected plan | **done; Phase-0 math + engineering reviews approved** |
+| `theory.md` §9.11/§10 | fold §2.3 seed fact + §5 ρ-facts + Steps 11–14 outcomes | **done; final math + engineering reviews approved** |
