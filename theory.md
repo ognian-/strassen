@@ -228,7 +228,13 @@ goal tensor. So "Strassen = naive + one closed syzygy" is a literal theorem.
   expansion term counts $32^k$ collapse to $8^k$ goal terms (factor 4 of
   cancellation per level). This recursion *is* the bound
   $\omega \le \log_2 7$: hub towers are the geometric content of the matrix
-  multiplication exponent.
+  multiplication exponent. **[Comp]** `operad_dp.py` turns this into a memoised
+  DP: the cheapest *constructible* $\langle N,N,N\rangle$ via Kronecker is built
+  and asserted to expand to the goal tensor for every $N\le16$ ($4\to49$,
+  $6\to189$, $8\to343$, $12\to1323$, $16\to2401$; $\log_N(\mathrm{rank})=2.8074$
+  recurs at powers of 2); primes ($3,5,7,\dots$) are naive-only — the Kronecker
+  operad contributes nothing there, which is exactly why restriction /
+  degeneration **[Open]** is needed for prime sizes.
 - A Kronecker product of linear forms is a linear form: composed gadgets are
   still rank-1, so hubs **compress the language, not the algebra**.
 - Hubs inside product slots (values into multiplications) raise degrees and
@@ -450,4 +456,5 @@ profile), not merely as $\omega$-weighted moves.
 | `syzygy_basis.py` | Step 3 (corrected): GF(2) move-atom basis (all wt-3) + $d^{*}$ anchor + strict-local-min theorem |
 | `isd_decode.py` | Step 5 (revised): rank = syndrome decoding; split-syndrome MITM; symmetry fixing |
 | `lift_check.py` | GF(2)$\to\mathbb{Q}$ classical-validity gate (signed solve; naive lift inconsistent) |
+| `operad_dp.py` | Step 4: Kronecker DP with cached optima; builds+verifies composite-$N$ algorithms |
 | `plan-1.md` | refined search-guidance plan (post-review): Tools A/B/C, corrected for the decoding reframing |

@@ -306,6 +306,19 @@ bookkeeping.
 4. **Scope note in output:** print, for each $N$, whether the best came from a
    Kronecker factoring (composite only) or required flat search (prime).
 
+**DONE [Comp]** `operad_dp.py`. Memoised `construct_rank`/`construct_algo` build
+the cheapest constructible $\langle N,N,N\rangle$ via Kronecker (+ naive
+fallback); every composite/Strassen algorithm is *asserted to expand to the goal
+tensor* (`tensor_of == goal`). Verified table $N\le16$ (built): $2\to7$ (base),
+$4\to49$, $6\to189$, $8\to343$, $10\to875$, $12\to1323$, $14\to2401$, $16\to2401$;
+primes $3,5,7,11,13$ naive-only ($n^3$) — the Kronecker operad gives nothing for
+prime $n$. Bound numbers reported through $N=32$. Local exponent
+$\log_N(\mathrm{rank})=2.8074$ recurs at every power of 2 ($7,49,343,2401$),
+reproducing $\omega\le\log_2 7$ **[Comp, Lit]**; best mixed-composite exponents
+stay below 3 ($6\to2.926$, $12\to2.893$, $24\to2.874$). Confirms the scope: Tool C
+is a composite-$N$ bound/seed only; prime $n$ needs the larger
+restriction/degeneration operad **[Open]** or Step-5 ISD.
+
 ### Step 5 — corrected search: syndrome decoding, not a contradictory beam
 
 **The old Step 5 was internally inconsistent (correction #5) and is withdrawn.**
@@ -416,11 +429,13 @@ the scientifically valuable target is U₃ (see §5).
 | `syzygy_basis.py` | Step 3 (corrected): GF(2) move-atom basis (all wt-3) + d\* anchor + strict-local-min theorem | **done** |
 | `isd_decode.py` | Step 5 (revised): rank = syndrome decoding; split-syndrome MITM; symmetry fixing | **done** |
 | `lift_check.py` | GF(2)$\to\mathbb{Q}$ classical-validity gate (signed solve; naive lift inconsistent) | **done** |
-| `operad_dp.py` | Step 4: Kronecker DP with cached optima (composite $N$ only) | todo |
+| `operad_dp.py` | Step 4: Kronecker DP with cached optima (composite $N$ only) | **done** |
 | `guided_beam.py` | **withdrawn** — old Step 5 was internally inconsistent; superseded by `isd_decode.py` | n/a |
-| `theory.md` §4/§9/§10 | ISD reframing; strict-local-min entry; new files in §10 table | partial |
+| `theory.md` §4/§9/§10 | ISD reframing; strict-local-min entry; operad DP; new files in §10 table | **done** |
 
-Recommended order: **Step 1 first** (cheapest, highest information return,
-geometry-aligned); then the corrected Step 3 and the ISD decoder (both done).
-The open front is **U₃** (ISD with on-the-fly syzygy sampling + the lift gate) and
-**Tool C / the restriction-degeneration operad** for prime sizes.
+**Status: Steps 0–5 + the GF(2)$\to\mathbb{Q}$ lift gate are all implemented and
+machine-verified (run end-to-end; every `[Comp]` claim reproduces).** The plan as
+written is *complete*. The remaining open front is **U₃** (ISD with on-the-fly
+syzygy sampling + the lift gate; kernel dim 90 396) and **the
+restriction/degeneration operad** for prime sizes (casting those moves in gadget
+language is `[Open]`); Tool C as built covers composite $N$ only.
