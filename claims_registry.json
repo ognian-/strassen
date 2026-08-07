@@ -1,0 +1,263 @@
+{
+  "schema_version": 1,
+  "scope": "Normative claims carried forward after the historical documents were superseded; prose not represented here is non-live history or a future plan obligation.",
+  "claims": [
+    {
+      "id": "P0-SANDWICH-64",
+      "statement": "The recorded rational sandwich image of Strassen satisfies all 64 Brent coefficients; a one-coefficient mutation does not.",
+      "status": "comp",
+      "context": {
+        "base_ring": "Q", "characteristic": 0, "rank_kind": "exact presentation",
+        "matrix_format": "<2,2,2>", "coefficient_locus": "rational",
+        "support_locus": "unrestricted", "term_locus": "7 nonzero displayed terms",
+        "equivalence_group": "one explicit sandwich witness", "relation_kind": "isotropy_equivalence"
+      },
+      "descent": {"kind": "not_applicable", "scope": "action-soundness fixture"},
+      "artifacts": ["audit1_factor_matroids.py"],
+      "verification": {
+        "normal": "python audit1_factor_matroids.py",
+        "optimized": "python -O audit1_factor_matroids.py",
+        "negative_fixture": {
+          "description": "one transformed A-factor coefficient is incremented and rejected",
+          "command": "python audit1_factor_matroids.py",
+          "expected_output": "dense one-coefficient corruption is rejected"
+        }
+      }
+    },
+    {
+      "id": "P0-CHART-NONDESCENT",
+      "statement": "Support type and the support Gram determinant do not descend along the recorded rational sandwich orbit (determinant 18900 to 0).",
+      "status": "comp_chart",
+      "context": {
+        "base_ring": "Q", "characteristic": 0, "rank_kind": "exact presentation",
+        "matrix_format": "<2,2,2>", "coefficient_locus": "rational",
+        "support_locus": "sparse representative and dense orbit image", "term_locus": "7 nonzero terms",
+        "equivalence_group": "one explicit sandwich witness", "relation_kind": "isotropy_equivalence"
+      },
+      "descent": {"kind": "counterexample", "scope": "the named support statistics are chart-only"},
+      "artifacts": ["audit1_factor_matroids.py", "audit-1-errata.md"],
+      "verification": {
+        "normal": "python audit1_factor_matroids.py",
+        "optimized": "python -O audit1_factor_matroids.py",
+        "negative_fixture": {
+          "description": "the dense same-orbit image changes the registered support statistics",
+          "command": "python audit1_factor_matroids.py",
+          "expected_output": "dense chart:"
+        }
+      }
+    },
+    {
+      "id": "P0-FACTOR-MATROIDS",
+      "statement": "The displayed Strassen factor-matroid circuit sets are unchanged by the recorded rational sandwich witness.",
+      "status": "comp",
+      "context": {
+        "base_ring": "Q", "characteristic": 0, "rank_kind": "exact presentation",
+        "matrix_format": "<2,2,2>", "coefficient_locus": "rational",
+        "support_locus": "unrestricted", "term_locus": "7 nonzero terms",
+        "equivalence_group": "one explicit sandwich witness", "relation_kind": "isotropy_equivalence"
+      },
+      "descent": {"kind": "proof", "scope": "invertible factor maps preserve linear dependence; fixture tests one orbit image"},
+      "artifacts": ["audit1_factor_matroids.py", "audit-1.md"],
+      "verification": {
+        "normal": "python audit1_factor_matroids.py",
+        "optimized": "python -O audit1_factor_matroids.py",
+        "negative_fixture": {
+          "description": "a zero-vector mutation creates a loop and changes the extracted circuit set",
+          "command": "python audit1_factor_matroids.py",
+          "expected_output": "zero-vector matroid mutation changes the circuit set"
+        }
+      }
+    },
+    {
+      "id": "P0-CUBE-SUBGROUP",
+      "statement": "The 16 constructed cube-induced permutations form a verified goal-preserving subgroup; completeness among all monomial stabilizers is not claimed.",
+      "status": "comp_chart",
+      "context": {
+        "base_ring": "GF(2)", "characteristic": 2, "rank_kind": "finite support presentation",
+        "matrix_format": "<2,2,2>", "coefficient_locus": "binary",
+        "support_locus": "per-factor support at most 2", "term_locus": "1000-column dictionary",
+        "equivalence_group": "verified cube-induced subgroup G16", "relation_kind": "chart_automorphism"
+      },
+      "descent": {"kind": "chart_only", "scope": "the action is on the finite dictionary"},
+      "artifacts": ["gadget_isotropy.py", "audit-1-errata.md"],
+      "verification": {
+        "normal": "python gadget_isotropy.py",
+        "optimized": "python -O gadget_isotropy.py",
+        "negative_fixture": {
+          "description": "validate_u2_isotropy rejects duplicated action data",
+          "command": "python gadget_isotropy.py",
+          "expected_output": "duplicate-action mutation: REJECTED"
+        }
+      }
+    },
+    {
+      "id": "P0-SHORT-MOVE-PROFILE",
+      "statement": "Among all 34500 persisted weight-3/4 moves, none immediately decreases naive weight and exactly 24 are neutral.",
+      "status": "comp_chart",
+      "context": {
+        "base_ring": "GF(2)", "characteristic": 2, "rank_kind": "dictionary Hamming weight",
+        "matrix_format": "<2,2,2>", "coefficient_locus": "binary",
+        "support_locus": "per-factor support at most 2", "term_locus": "1000-column dictionary",
+        "equivalence_group": "none", "relation_kind": "syzygy_transition"
+      },
+      "descent": {"kind": "chart_only", "scope": "one-toggle neighborhood in the fixed dictionary"},
+      "artifacts": ["syzygy_basis.py", "u2_syzygies_w4.json", "audit-1-errata.md"],
+      "verification": {
+        "normal": "python syzygy_basis.py",
+        "optimized": "python -O syzygy_basis.py",
+        "negative_fixture": {
+          "description": "one persisted move coordinate is mutated and the complete fixture validator rejects it",
+          "command": "python syzygy_basis.py",
+          "expected_output": "corrupted persisted move rejected end-to-end"
+        }
+      }
+    },
+    {
+      "id": "P0-N3-LOCAL-SAMPLE",
+      "statement": "Three named rank-26-minus-3 starts stall at error 3 under the implemented one-coordinate refit rule.",
+      "status": "empirical",
+      "context": {
+        "base_ring": "GF(2)", "characteristic": 2, "rank_kind": "dictionary Hamming weight",
+        "matrix_format": "<3,3,3>", "coefficient_locus": "binary",
+        "support_locus": "per-factor support at most 4", "term_locus": "three specified 23-term starts",
+        "equivalence_group": "none", "relation_kind": "heuristic_reduction"
+      },
+      "descent": {"kind": "chart_only", "scope": "3 of 969 deletion triples; no path-unreachability conclusion"},
+      "artifacts": ["laderman_link.py", "audit-1-errata.md"],
+      "verification": {"normal": "python laderman_link.py", "optimized": "python -O laderman_link.py", "negative_fixture": null}
+    },
+    {
+      "id": "P0-UNSIGNED-SUPPORT-NONDESCENT",
+      "statement": "For the recorded rational Strassen orbit witness, factor-support type, the unsigned support Gram matrix and determinant, the positive-overlap face graph, and support-coverage multiplicities change between the sparse and dense representatives.",
+      "status": "comp_chart",
+      "context": {
+        "base_ring": "Q", "characteristic": 0, "rank_kind": "exact 7-slot presentation",
+        "matrix_format": "<2,2,2>", "coefficient_locus": "rational",
+        "support_locus": "named sparse representative and one fully dense image", "term_locus": "7 nonzero terms",
+        "equivalence_group": "one coefficientwise-verified rational sandwich witness", "relation_kind": "chart_statistic"
+      },
+      "descent": {"kind": "counterexample", "scope": "only the named unsigned support-derived statistics are covered"},
+      "artifacts": ["audit1_factor_matroids.py", "audit-1-errata.md"],
+      "verification": {
+        "normal": "python audit1_factor_matroids.py",
+        "optimized": "python -O audit1_factor_matroids.py",
+        "negative_fixture": {
+          "description": "same-orbit dense image has singular support Gram matrix",
+          "command": "python audit1_factor_matroids.py",
+          "expected_output": "dense chart:"
+        }
+      }
+    },
+    {
+      "id": "P0-SIGNED-GRAM-DESCENT",
+      "statement": "Descent of the legacy signed support-Gram construction is not established; its plus-or-minus-one coefficient locus is not preserved by the recorded rational sandwich witness.",
+      "status": "open",
+      "context": {
+        "base_ring": "Q", "characteristic": 0, "rank_kind": "presentation statistic",
+        "matrix_format": "<2,2,2>", "coefficient_locus": "plus-or-minus-one signed lifts",
+        "support_locus": "cap-2 sparse representatives", "term_locus": "7 nonzero terms",
+        "equivalence_group": "declared rational sandwich action", "relation_kind": "chart_statistic"
+      },
+      "descent": {"kind": "open", "scope": "no same-locus descent proof or counterexample is registered"},
+      "artifacts": ["linking_signed.py", "audit-1-errata.md"],
+      "verification": {"normal": null, "optimized": null, "negative_fixture": null}
+    },
+    {
+      "id": "P0-CENSUS-SCOPE",
+      "statement": "The legacy Polya and product-action tower tables count arbitrary subsets of finite G16 chart domains; syndrome-valid algorithm counts and full-stabilizer moduli counts remain unresolved.",
+      "status": "open",
+      "context": {
+        "base_ring": "GF(2)", "characteristic": 2, "rank_kind": "finite subset count",
+        "matrix_format": "<2,2,2> and finite products", "coefficient_locus": "binary",
+        "support_locus": "1000-column and 448 goal-covering chart domains", "term_locus": "arbitrary subsets through stated weight cutoffs",
+        "equivalence_group": "cube-induced subgroup G16 and its finite product actions", "relation_kind": "chart_subset_orbit"
+      },
+      "descent": {"kind": "open", "scope": "no syndrome-valid or full-stabilizer census follows"},
+      "artifacts": ["orbit_census.py", "tower_meinardus.py", "audit-1-errata.md"],
+      "verification": {"normal": null, "optimized": null, "negative_fixture": null}
+    },
+    {
+      "id": "P0-KNOT-BRIDGE",
+      "statement": "No embedded link or Reidemeister correspondence has been constructed; knot terminology is quarantined as heuristic visualization.",
+      "status": "open",
+      "context": {
+        "base_ring": "unspecified", "characteristic": "unspecified", "rank_kind": "unspecified",
+        "matrix_format": "general", "coefficient_locus": "general", "support_locus": "general",
+        "term_locus": "general", "equivalence_group": "standard action not yet bridged", "relation_kind": "proposed_2_morphism"
+      },
+      "descent": {"kind": "open", "scope": "requires an actual diagram, move soundness, and completeness/coherence theorem"},
+      "artifacts": ["audit-1.md", "plan-4.md"],
+      "verification": {"normal": null, "optimized": null, "negative_fixture": null}
+    },
+    {
+      "id": "P0-RATIONAL-NORMAL-FORM",
+      "statement": "A rational/global quotient normal form and canonical sparse-chart theorem are not supplied by the finite-field literature algorithm.",
+      "status": "open",
+      "context": {
+        "base_ring": "Q", "characteristic": 0, "rank_kind": "exact presentation",
+        "matrix_format": "general", "coefficient_locus": "rational", "support_locus": "unrestricted",
+        "term_locus": "nonzero presentations", "equivalence_group": "declared standard action", "relation_kind": "isotropy_equivalence"
+      },
+      "descent": {"kind": "open", "scope": "finite-field normal form does not decide this problem"},
+      "artifacts": ["audit-1-errata.md", "plan-4.md"],
+      "verification": {"normal": null, "optimized": null, "negative_fixture": null}
+    },
+    {
+      "id": "P0-DEFORMATION-SCOPE",
+      "statement": "A Jacobian quotient is first-order data; coarse local dimension requires additional regularity and stabilizer hypotheses.",
+      "status": "open",
+      "context": {
+        "base_ring": "field-dependent", "characteristic": "field-dependent", "rank_kind": "exact presentation",
+        "matrix_format": "general", "coefficient_locus": "field points", "support_locus": "unrestricted",
+        "term_locus": "nonzero presentations", "equivalence_group": "declared infinitesimal action", "relation_kind": "tangent_complex"
+      },
+      "descent": {"kind": "open", "scope": "first-order quotient is not automatically a coarse-space dimension"},
+      "artifacts": ["audit-1-errata.md", "plan-4.md"],
+      "verification": {"normal": null, "optimized": null, "negative_fixture": null}
+    },
+    {
+      "id": "P0-REGISTRY-INTEGRITY",
+      "statement": "The live-claim registry, implementation ledger, and exact verification manifest satisfy their strict structural and traceability contracts; malformed fixtures are rejected.",
+      "status": "comp",
+      "context": {
+        "base_ring": "not-applicable", "characteristic": "not-applicable", "rank_kind": "metadata validation",
+        "matrix_format": "not-applicable", "coefficient_locus": "JSON metadata",
+        "support_locus": "not-applicable", "term_locus": "registered claims and deliverables",
+        "equivalence_group": "not-applicable", "relation_kind": "verification_contract"
+      },
+      "descent": {"kind": "not_applicable", "scope": "metadata integrity"},
+      "artifacts": ["claims_registry.schema.json", "claims_registry.json", "implementation_status.json", "reviews/reviews.json", "evidence/phase-0.json", "validate_claims.py", "verify_all.py"],
+      "verification": {
+        "normal": "python validate_claims.py",
+        "optimized": "python -O validate_claims.py",
+        "negative_fixture": {
+          "description": "malformed IDs, contexts, commands, properties, arrays, and completed ledger rows are rejected",
+          "command": "python validate_claims.py",
+          "expected_output": "malformed registry/status fixtures rejected"
+        }
+      }
+    },
+    {
+      "id": "P0-DELSARTE-NEGATIVE",
+      "statement": "The registered fixed-coset outer LP relaxation is underdetermined beyond the tautological r=1 bound on the U2 chart.",
+      "status": "comp_negative",
+      "context": {
+        "base_ring": "GF(2)", "characteristic": 2, "rank_kind": "dictionary Hamming weight",
+        "matrix_format": "<2,2,2>", "coefficient_locus": "binary",
+        "support_locus": "per-factor support at most 2", "term_locus": "1000-column dictionary",
+        "equivalence_group": "verified cube-induced subgroup G16", "relation_kind": "certificate_relaxation"
+      },
+      "descent": {"kind": "chart_only", "scope": "negative result for the declared relaxation"},
+      "artifacts": ["delsarte_lp.py", "plan-3.md"],
+      "verification": {
+        "normal": "python delsarte_lp.py",
+        "optimized": "python -O delsarte_lp.py",
+        "negative_fixture": {
+          "description": "perturbed primal, dual, and Farkas fixtures are rejected",
+          "command": "python delsarte_lp.py",
+          "expected_output": "perturbed fixtures rejected: PASS"
+        }
+      }
+    }
+  ]
+}

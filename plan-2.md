@@ -1,5 +1,11 @@
 # Plan 2 — The Knot Theory of Gadget Composition
 
+> **Superseded historical chart-visualization plan.**  See `audit-1.md`,
+> normative `audit-1-errata.md`, and current `plan-4.md`.  No embedded link or
+> Reidemeister correspondence was constructed.  The matrices called linking or
+> Goeritz matrices below are support Gram diagnostics in a chosen sparse chart;
+> they do not descend to algorithm equivalence.
+
 Working plan, consolidated from the eight-framework proposal (knot theory,
 apex projection, inverted representation theory, permutations, ergodic theory,
 C*/von Neumann, Tannaka–Krein/Gelfand, BWB/Springer/KL) and its review, with
@@ -9,17 +15,17 @@ Status of the eight frameworks:
 
 | framework | verdict | what survives |
 |---|---|---|
-| (1) knot theory from composition | **adopt (the new asset)** | linking form, Gordian distance, framed/virtual resolution |
-| (2) apex projection | **adopt (load-bearing for (1))** | Schlegel projection to the layer surface; chord diagrams |
-| (3) inverted representation theory | **demote** | = de Groote isotropy, already [Comp]; secant-variety lower bounds [Lit] |
-| (4) permutation group actions | **demote to quotient step** | orbit census = the actual classification table |
+| (1) knot theory from composition | **withdraw as an invariant theory** | heuristic visualization only; no embedded link or Reidemeister bridge |
+| (2) apex projection | **chart visualization** | Schlegel projection and support-overlap drawings only |
+| (3) inverted representation theory | **demote** | declared subgroup implemented; full stabilizer/equivalence remains literature- or theorem-gated |
+| (4) permutation group actions | **finite chart quotient only** | arbitrary-subset census under G16; not an algorithm classification |
 | (5) ergodic theory | **re-scope** | mixing-time obstruction theorems, not classification |
 | (6) C* / von Neumann | **set aside** | only the $n\to\infty$/free-probability regime (the ω problem) |
 | (7) Tannaka–Krein / Gelfand | **reframe as conjecture + level-5 duality** | Aut^⊗ = isotropy conjecture; asymptotic spectrum |
 | (8) BWB / Springer / KL | **demote** | = GCT; tractable shadow = small-format orbit-closure invariants |
 
-Everything marked **[Comp]** is machine-verified in this directory (§8).
-**[Lit]** = known result. **[Open]** = not known.
+Tags in the body are historical. Current live status and exact scope are in
+`claims_registry.json`; **[Lit]** = known result and **[Open]** = unresolved.
 
 ---
 
@@ -34,20 +40,19 @@ lists as [Open]: *"a topological or chain-level new proof of the lower bound 7"*
 The eight-framework proposal asked which heavy machineries could close that
 gap. Computed answer (this plan): five of the eight are either already in the
 repo under other names, are the standard tensor-geometry literature, or are
-category errors for classification. **One is genuinely new and actionable: the
-knot theory of §2–4, which was sitting unassembled in theory.md all along** —
-ω was computed (§9.3) without being recognised as a linking number, and the
-apex projection (§1.3, `strassen_cube.py`) without being recognised as a knot
-projection.
+category errors for classification. The resulting support-overlap package is
+computationally useful inside its fixed chart, but the audit found no
+construction that makes it a knot or link invariant of algorithms. Sections
+2–4 are therefore historical motivation, not a descended theory.
 
 ---
 
-## 2. The knot theory: object, dictionary, and the contractibility fix
+## 2. Historical knot analogy and its missing bridge
 
-**The knot is not the distributivity ball** (a 3-ball is always unknotted).
-It is the **wiring graph**: monochromatic wire-edges + bichromatic
-product-edges read as strands. The **apex projection** (Schlegel-from-an-apex,
-which is already how `strassen_cube.py` draws the cube) projects this wiring
+**No knot is currently constructed.** The proposed object was a wiring graph:
+monochromatic wire-edges + bichromatic product-edges read as strands. The
+apex projection (Schlegel-from-an-apex, which is how `strassen_cube.py` draws
+the cube) projects this chart-dependent wiring
 onto the **layer surface** of genus $\lceil (n-2)^2/4\rceil$ (Ringel, **[Comp]**
 `matrix_complex.py`):
 
@@ -59,7 +64,7 @@ onto the **layer surface** of genus $\lceil (n-2)^2/4\rceil$ (Ringel, **[Comp]**
 again a torus. Pleasant: both the Laderman frontier $n=3$ and the composed
 $\langle4,4,4\rangle$ wiring live on tori.)
 
-### 2.1 The dictionary
+### 2.1 The proposed dictionary (heuristic; no correspondence theorem)
 
 | knot concept | gadget concept (already in theory.md) |
 |---|---|
@@ -84,11 +89,10 @@ classical link in the ambient space* is an unlink and every Jones-style
 invariant of the ambient embedding is 1. Three escapes, in decreasing order of
 verification:
 
-1. **Goeritz route (verified, §3).** Ignore the ambient embedding; the
-   invariants of the *abstract linking structure* (det, elementary divisors,
-   mod-2 alternating rank, face graph) are computed from $L$, never from the
-   contractible complex. Naive = unlink and Strassen = knot are cleanly
-   separated *today*.
+1. **Support-Gram route (computed, §3).** The determinant, elementary divisors,
+   mod-2 rank, and face graph are exact statistics of one support chart. A
+   sandwich transform changes them, so they do not distinguish equivalence
+   classes of algorithms.
 2. **Framed route (matches §2.3 exactly).** The orientation double cover =
    the framing; framed writhe/self-linking is nontrivial even on the unknot,
    and Kauffman-bracket invariants are regular-isotopy invariants, i.e.
@@ -111,25 +115,26 @@ plan is held to that standard.
 
 ---
 
-## 3. The linking-form package **[Comp]** (`knot_invariants.py`)
+## 3. The support-Gram package **[Comp-chart]** (`knot_invariants.py`)
 
-New machine-verified facts. $L(S)[i,j]=\operatorname{pop}(m_i\cap m_j)$
-(Goeritz matrix of algorithm $S$; diagonal = self-framing $\lvert m_i\rvert$).
+Exact fixed-chart facts. $L(S)[i,j]=\operatorname{pop}(m_i\cap m_j)$ is the
+Gram matrix of binary support-incidence columns; it is not a Goeritz matrix of
+an embedded link and does not descend under sandwich equivalence.
 
 | datum | value | status |
 |---|---|---|
-| $L$(naive 8) | identity $I_8$ — **the unlink** | **[Comp]** |
-| $L$(Strassen 7) | $\mathrm{diag}(8,4I_6)+\mathrm{adj}(W_7)$ hub-first | **[Comp]** |
-| $\det L$(Strassen) | $18900 = 2^2 3^3 5^2 7$ | **[Comp]** |
-| elementary divisors | $(1,1,1,1,3,15,420)$; $\operatorname{coker} L \cong \mathbb{Z}/3\oplus\mathbb{Z}/15\oplus\mathbb{Z}/420$ (the "branched-cover homology") | **[Comp]** |
-| $L\bmod 2$ | alternating, GF(2)-rank 6, nullity 1 | **[Comp]** |
-| positive definiteness | strict diagonal dominance $(8>6;\ 4>3)$ ⟹ $\sigma(L)=(7,0)$ — the $\mathbb{Z}$-signature is **tautological** ($=r$, below) | **[Comp]** |
-| isotropy-invariance | identical (det, divisors) on all 4 leaders | **[Comp]** |
-| Kronecker multiplicativity | $\omega((g_1,h_1),(g_2,h_2))=\omega(g_1,g_2)\omega(h_1,h_2)$, all 1275 pairs of $\mathrm{Strassen}^{\otimes2}$ | **[Comp]** |
-| $\det L(\mathrm{Strassen}^{\otimes2})$ | $=\det(L)^{14}$ exactly ($\det(M\otimes N)=\det M^{\,m}\det N^{\,n}$ — the knot-determinant-under-connected-sum law) | **[Comp]** |
-| Gordian number $u(d^*)$ | $\le 12$ (was $\le 25$ via basis atoms, §9.4); **stall**: no short-syzygy move reduces weight for the first 2 moves | **[Comp]** |
-| monotone descent $u(d^*)$ | **impossible** (4000 restarts × 20 steps, no strictly-descending path) — independent confirmation of the strict-local-min theorem | **[Comp]** |
-| apex chord diagram $K_{3,3}$ | $\mathfrak{gl}_n$ weight system $= n^2=\dim M_n$, exact δ-contraction, brute-checked $n\le4$ | **[Comp]** |
+| $L$(naive 8) | identity $I_8$ in the chosen chart | **[Comp-chart]** |
+| $L$(Strassen 7) | $\mathrm{diag}(8,4I_6)+\mathrm{adj}(W_7)$ hub-first | **[Comp-chart]** |
+| $\det L$(Strassen) | $18900 = 2^2 3^3 5^2 7$ | **[Comp-chart]** |
+| elementary divisors | $(1,1,1,1,3,15,420)$; cokernel of the support matrix | **[Comp-chart]** |
+| $L\bmod 2$ | alternating, GF(2)-rank 6, nullity 1 | **[Comp-chart]** |
+| positive definiteness | strict diagonal dominance $(8>6;\ 4>3)$ gives signature $(7,0)$ | **[Comp-chart]** |
+| G16 consistency | identical (det, divisors) on four enumerated chart leaders | **[Comp-chart]** |
+| Kronecker multiplicativity | $\omega((g_1,h_1),(g_2,h_2))=\omega(g_1,g_2)\omega(h_1,h_2)$, all 1275 pairs of $\mathrm{Strassen}^{\otimes2}$ | **[Comp-chart]** |
+| $\det L(\mathrm{Strassen}^{\otimes2})$ | $=\det(L)^{14}$ by the Kronecker determinant identity | **[Comp-chart]** |
+| short-move word length | certified witness of length 11; exact minimum open | **[Comp upper bound]** |
+| monotone restart search | 4000 bounded runs found no path; no impossibility conclusion | **[Empirical]** |
+| labeled $K_{3,3}$ contraction fixture | value $n^2=\dim M_n$, brute-checked $n\le4$ | **[Comp-chart]** |
 | layer width | $\operatorname{tw}(K_{2,2})=2,\ \operatorname{tw}(K_{3,3})=3$ ($\operatorname{tw}(K_{n,n})=n$) | **[Comp]** |
 
 Notes.
@@ -138,13 +143,10 @@ Notes.
   the Gordon–Litherland-style signature bounds (σ would just recount gadgets).
   The discriminating content is concentrated in $\det$/**SNF**/mod-2 class and
   the face graph $W_7$.
-- **The stall is the knot content.** u(d*) starting moves go *uphill* in
-  crossing number: the gadget unknot must be made *more* tangled before it can
-  be simplified — the exact image of ω's "expansion before cancellation" and
-  of §9.4's strict local minimum. Exact $u(d^*)$ is itself a bounded-weight
-  decoding instance (syndrome $d^*$ against the 34 500-column syzygy matrix),
-  i.e. **unknotting number is as hard as rank** — expected from knot theory
-  (unknotting number is NP-hard-flavoured; here it is literally a coset leader).
+- **The local experiment is not a path theorem.** At the naïve presentation no
+  short move decreases weight and 24 are neutral. The persisted 11-move word
+  proves connectivity for this pair; failed bounded restarts only characterize
+  those heuristics. Exact minimum word length remains open.
 - **Composition law.** Determinants multiply exponentially, invariants you
   *want* additive for towers: e.g. $\log_{49} 18900^{14} = \log_7 18900$, so
   $\frac{1}{r}\log\det L$ is composition-stable; its growth along orbits is a
@@ -159,7 +161,7 @@ Notes.
 
 ---
 
-## 4. The conservation law — W from score to theorem **[Comp]**
+## 4. The support-chart conservation identity **[Comp-chart]**
 
 Over GF(2), for any coset member $S$ (i.e. $\bigoplus_{g\in S} m_g = \Phi$):
 
@@ -189,7 +191,8 @@ known proof is exact enumeration (`uniform_search.py`).
 **(3) Inverted representation theory → symmetry, not new structure.**
 ⟨n,n,n⟩ carries $\mathrm{GL}_n^3\rtimes(\text{transpose}/\mathbb{Z}_3)$; the
 rank-1 orbit is the Segre. "Inversion" classifies gadgets by orbit = de Groote
-1978, already **[Comp]** (the 28-point orbit). The modern lower-bound reading
+1978, not rederived here (the legacy 28-point orbit is only a finite chart
+calculation). The modern lower-bound reading
 (Landsberg: rank = min $r$ with goal ∈ σ_r(Segre); expected-dimension bounds)
 is real and correct but is the literature, not new structure. Additional real
 content worth naming: **Wedderburn inversion** — semisimple multiplications
@@ -198,11 +201,11 @@ e.g. $\mathbb{C}[S_3]$ multiplication $\le 2+7=9$ vs 27 naive), so gadget
 decompositions and fast algebra multiplication are one problem seen from both
 sides **[Lit]**.
 
-**(4) Permutations → the quotient that makes (1) an invariant.** All linking
-invariants are isotropy-invariant **[Comp]**, so classification = orbit
-enumeration of cosets. Concrete engine: cycle-index (Burnside/Pólya) census of
-weight-$r$ subsets of the 448 goal-covering gadgets under the 48-element cube
-group — the "periodic table" of essentially distinct algorithms (Step 9).
+**(4) Permutations → a finite chart quotient.** The support statistics are
+constant on the four recorded G16-related leaders, but fail to descend under
+general sandwich equivalence. The concrete engine is a cycle-index
+(Burnside/Pólya) census of arbitrary weight-$r$ subsets of the 448
+goal-covering gadgets under G16; it is not a valid-algorithm classification.
 Composition: stabilisers of towers contain iterated **wreath products**, so
 orbit enumeration of $\mathrm{Strassen}^{\otimes k}$ reduces to wreath coset
 combinatorics. Already seeded: de Groote symmetry fixing in `isd_decode.py`.
@@ -252,53 +255,47 @@ border classes (the "poles" of theory.md §6.3).
 
 ---
 
-## 6. The classification statement and the hierarchy
+## 6. Withdrawn classification statement and retained hierarchy
 
-> *Gadgets form a PROP(ic) category (⊗ = parallel composition, ∘ = hub
-> substitution); decategorification ε lands in tensor space with kernel S =
-> syzygies; rank = coset-leader weight. The apex projection turns each
-> algorithm into a link diagram on the layer surface of genus
-> $\lceil(n-2)^2/4\rceil$, on which ω is the linking number, rank ≤ 4 syzygy
-> toggles are Reidemeister II/III, hub expand/collapse is Reidemeister I, and
-> Wh(π₁)=0 is the Reidemeister theorem. Isotopy class + Goeritz linking form
-> (det, SNF, mod-2 class, face graph) is an isotropy-invariant signature of
-> the algorithm; the conservation law (§4) converts it into obstructions; the
-> obstruction algebra for local moves is quantified by Level-5 mixing theory;
-> and composition is classified asymptotically by the Strassen spectrum Δ.*
+The former statement identifying support overlaps with link crossings and
+short syzygies with Reidemeister moves is withdrawn. No embedded wiring,
+rotation system, move-soundness theorem, or equivalence-completeness theorem
+was constructed. The PROP, degeneration, and restriction operations are
+rebuilt with explicit types in `plan-4.md`; support-Gram data remain chart-only.
 
 ```
 Level 5  asymptotic      free prob / ergodic / asymptotic spectrum Δ   ->  ω problem, composition duality
 Level 4  geometric (GCT) secant varieties, BWB, KL/orbit closures      ->  lower bounds [Lit]; small strata [Open]
-Level 3  symmetry        GL_n^3 ⋊ S_3 orbits, Tannaka (Conj. TK)       ->  quotient = de Groote [Comp]
+Level 3  symmetry        declared generated actions; full quotient    ->  finite GF(2) case [ENG], general [Open]
 Level 2  algebraic       coset naive+S, ISD decoding                   ->  rank = coset leader [Comp] (plan-1)
-Level 1  topological     apex link diagrams, linking form L, skein     ->  ★ this plan ★  [Comp] U2
+Level 1  topological     proposed diagram/move bridge                  ->  [Open]
 ```
 
-Levels 2–4 are either plan-1/theory.md or the standard literature. Level 1 is
-the new, verified-in-U₂ asset; its payoff test is U₃.
+The only completed Level-1 artifacts are representative-level chart
+calculations. They are not a topological classification asset.
 
 ---
 
 ## 7. Computational steps
 
-### Step 6 — linking-form package (DONE, this plan) `knot_invariants.py`
-All of §3 table: L, det/SNF, positiveness, isotropy-invariance, Kronecker
-multiplicativity (1275 pair check + det¹⁴), Gordian bound ≤ 12 with 2-move
-stall, apex chord diagram $=n^2$, $\operatorname{tw}(K_{n,n})$ for $n\le3$.
+### Step 6 — support-Gram package (DONE, chart scope) `knot_invariants.py`
+All of §3 table: L, det/SNF, positiveness, G16 consistency, Kronecker
+multiplicativity (1275 pair check + det¹⁴), an 11-move witness and bounded
+restart experiment, apex diagram contraction $=n^2$, and
+$\operatorname{tw}(K_{n,n})$ for $n\le3$.
 Runtime < 15 min bare-metal; imports `gadget_universe`, `isd_decode`,
 `u2_syzygies_w4.json`.
 
-### Step 7 — signed linking (the actual knot signature) `linking_signed.py`
+### Step 7 — signed support-Gram diagnostic `linking_signed.py`
 §3 used *unsigned* mask intersections (GF(2)-faithful). The classical
 algorithm has signs (`lift_check.py` supplies Strassen's λ vector
 $[1,1,1,-1,-1,-1,1]$). Lift: $L^\pm[i,j]=\sum_{c\in m_i\cap m_j}
 \sigma_i(c)\sigma_j(c)$ (signed linking numbers per shared face) using the
 solver's per-form signs or direct small enumeration on the 15 points.
 Deliverables: signed determinant/SNF; Gordon–Litherland signature of $L^\pm$;
-test whether $L^\pm$ carries information the unsigned $L$ lost (unsigned is
-already positive-definite/tautological in signature — **signed signature is
-the one live candidate** for a nontrivial real invariant). **[Open]** outcome;
-acceptance = reproduce unsigned invariants mod 2.
+measure how $L^\pm$ differs from unsigned $L$ within the chart. No algorithmic
+invariance or knot interpretation is claimed; acceptance reproduces the
+unsigned diagnostic modulo 2.
 
 ### Step 8 — U₃/Laderman geometry `laderman_link.py`  (DELIVERED, honest scope)
 The publishable test of the frame: read compression 27→23 as link
@@ -317,40 +314,35 @@ Acceptance: Step 8 is cheap (< 1 h) and every output lands in theory.md §9 as
 face graph being structured (if the graph is generic, knot language fails at
 n=3 honestly and we record that).
 
-**Status (executed).** The literal 23-product transcription is **[Open]** and,
-as this step now *proves* **[Comp]**, rank-hard to recover by search: the n=2
-strict-local-minimum theorem (§9.4) **generalises to n=3** — from a verified
-rank-26 block algorithm (Strassen on the $\langle2,2,2\rangle$ corner + naive
-fringe; GF(2)-verified rank 26 < 27) minus any 3 fringe gadgets, coordinate
-descent over *all* size-≤4 rank-1 forms is a coordinate-wise fixed point at
-error 3 (3/3 restarts). So local moves cannot close 26→23, exactly as they
-cannot close 8→7 at n=2; a global method (ISD over the 16.5M cap-4 universe) is
-infeasible here. **Delivered [Comp]:** (i) the n=3 linking package generalised
+**Status (executed).** The literal 23-product transcription is **[Open]**. A
+verified rank-26 block algorithm (Strassen on the $\langle2,2,2\rangle$ corner
++ naïve fringe) supplies 19 fringe positions. Three deterministic choices out
+of the 969 possible three-deletion starts stall under one coordinate-refit
+rule; this is **[Empirical chart]**, not a universal local-minimum or
+path-unreachability result. **Delivered [Comp-chart]:** (i) the n=3 support package generalised
 to 729-dim and verified on naive-27; (ii) the genus correction (n=4 torus);
 (iii) the rank-26 block instance — the first non-naive n=3 algorithm the
 framework runs on, whose $L$ is block-diagonal (the n=2 Strassen corner, det
 18900 / $W_7$, inherited verbatim) + 19 isolates, tight-cover, conservation
 identity $W=12$ — structured *by construction*, so it does not settle the gate;
-(iv) the n=3 strict-local-min theorem. **Still [Open]:** the Laderman-23 face
+(iv) the explicitly scoped three-run experiment. **Still [Open]:** the Laderman-23 face
 graph (the plan's discriminating measurement); the framework is ready and
 auto-verifying — supply the 23 $(S_A,S_B,S_C)$ triples and `analyse_algorithm`
 runs the full package. theory.md §9.10 records all of this.
 
-### Step 9 — orbit census (Level 3 engine) `orbit_census.py`
-Burnside/cycle-index over the 48-element cube group acting on the 448
-goal-covering gadgets: essentially-distinct subsets (and coset members) by
-weight; expected headline: exactly one weight-7 orbit (re-proving the
-machine-verified de Groote uniqueness as an enumeration theorem) and first
-counts at weights 8–10. Wreath-product recursion formula for
-$\mathrm{Strassen}^{\otimes k}$ orbits **[Open → Lit-grade lemma]**.
+### Step 9 — chart-subset orbit census `orbit_census.py`
+Burnside/cycle-index over the verified 16-element cube-induced subgroup acting
+on the 448 goal-covering gadgets. The exact table counts arbitrary subsets,
+not syndrome-valid algorithms. The four enumerated tight-cover leaders form
+one subgroup orbit; neither completeness of the stabilizer nor de Groote
+uniqueness is reproved.
 
 ### Step 10 — mixing obstruction (Level 5 honest job) `mixing_bound.py`
 Transition operator of the short-syzygy random walk on $\mathbb{F}_2^{1000}$;
-eigenvalues via character averages over the 34 500-step distribution; lower
-bound the conductance of the weight ≤ 8 basin containing naive; goal: a
-theorem of the form "any local move set contained in wt ≤ 4 syzygies cannot
-reach weight 7 in sub-exponential expected time," i.e. §9.2 failure data +
-§9.4 strict-local-min generalised from one point to the basin.
+eigenvalues via character averages over the 34 500-step distribution. The
+implemented results are an upper bound on the gap and a stationary-rarity/
+conditioned-recurrence bound. They do not imply arbitrary-start hitting times
+or universal failure of local moves.
 
 ### Stretch / registration of [Open]s (no scripts committed)
 - **Conjecture TK** (Level 3 completeness) at n=2.
@@ -369,17 +361,16 @@ reach weight 7 in sub-exponential expected time," i.e. §9.2 failure data +
 
 ## 8. Scope and non-claims
 
-- **Invariants are not lower bounds** (§2.2). Every topological statement is
-  held to the obstruction discipline of §4: invariant + support-class
-  constraint, or nothing.
-- The Goeritz package separates algorithms; it has **not** proved rank ≥ 7
+- **Chart statistics are not invariants or lower bounds.** Every topological
+  interpretation remains open until an embedded diagram and move
+  correspondence are constructed.
+- The support-Gram package separates representatives; it has **not** proved rank ≥ 7
   (the existing proof is enumeration [Comp] + Hopcroft–Kerr/Winograd [Lit]).
   Step 7's signed signature and §4's profile arithmetic are the two candidates
   for turning it into one at n=2; the knot language is falsified at n=3 if
   Step 8 returns a generic face graph.
-- R1 = hub expand/collapse changes framing — hence framed/virtual (not
-  classical) invariants; unsigned L is *already* insensitive to sign moves and
-  must not be oversold as knot-theoretically complete.
+- The proposed R1/R2/R3 dictionary has no soundness or completeness theorem;
+  unsigned L must not be described as a knot invariant.
 - The genus correction (n=4 torus, not genus 3) propagates: skein-algebra
   ambitions at n=4 use T², same as n=3.
 - Levels 2–4 add no new capability beyond plan-1 + literature; their only
@@ -391,10 +382,10 @@ reach weight 7 in sub-exponential expected time," i.e. §9.2 failure data +
 
 | file | content | status |
 |---|---|---|
-| `knot_invariants.py` | Step 6: Goeritz linking forms, multiplicativity, Gordian bound, chord-diagram weight system, treewidth | **done** |
-| `u2_syzygies_w4.json` | step set for the Gordian measurement (re-used) | done |
-| `linking_signed.py` | Step 7: signed linking form from `lift_check.py` signs | planned |
-| `laderman_link.py` | Step 8: n=3 linking package (verified on naive-27), genus correction, **verified rank-26 block algorithm**, **n=3 strict-local-min theorem**; Laderman-23 face graph [Open] | **done (honest scope)** |
+| `knot_invariants.py` | Step 6: sparse-chart support Gram forms, multiplicativity, 11-move witness, bounded search, graph contraction, treewidth | **done (chart scope)** |
+| `u2_syzygies_w4.json` | step set for the short-move measurement (re-used) | done |
+| `linking_signed.py` | Step 7: signed support-Gram form from `lift_check.py` signs | done (chart scope) |
+| `laderman_link.py` | Step 8: n=3 support package, genus calculation, rank-26 block fixture, and three bounded local runs; Laderman-23 corpus [Open] | **done (honest scope)** |
 | `orbit_census.py` | Step 9: cycle-index orbit census; wreath recursion | planned |
 | `mixing_bound.py` | Step 10: character-theoretic mixing obstruction | planned |
 | `theory.md` §9/§10 | fold §3 table as §9.6; files into §10 | pending |

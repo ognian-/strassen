@@ -2,28 +2,26 @@
 """
 orbit_census.py -- Step 9 (plan-2.md): the Level-3 orbit census engine.
 
-Plan sec.5/(4): permutation-group actions are "the quotient that makes the
-knot invariants into an invariant" -- classification = orbit enumeration of
-the goal-covering gadgets under the combinatorial isotropy. This script is
-that enumeration:
+This script enumerates subset orbits under one verified 16-element
+cube-induced chart subgroup. It neither constructs the full tensor stabilizer
+nor makes support statistics into algorithm invariants:
 
   G  = the cube symmetries that ACT ON the typed (A,B,C) universe. NOT all 48
        octahedral symmetries do: a cube symmetry permutes the 8 vertices, but
        only those preserving the {typeA,typeB} bipartition induce a consistent
-       C-entry map, i.e. preserve the naive labeled set. [Comp] here: exactly
+       C-entry map, i.e. preserve the naive labeled set. This construction finds exactly
        16 of the 48 survive (bipartition-preserving == naive-preserving ==
-       goal-preserving coincide). This is de Groote's combinatorial isotropy
-       subgroup; the plan's "48" counts the full octahedral group, only 16 of
+       goal-preserving coincide). This is a verified cube-induced subgroup;
+       the plan's "48" counts the full octahedral group, only 16 of
        which act on the typed universe. The 4 enumerated tight-cover Strassen
-       leaders are 1 orbit under it [Comp] (theory sec.9.1).
+       leaders are one recorded orbit under it (theory sec.9.1).
 
 Deliverables:
-  A. GROUP -- build G as permutations on universe indices; |G|=16 [Comp].
-  B. POLYA SUBSET CENSUS -- Burnside cycle-index: #orbits of weight-w subsets
-     of the 448 goal-covering gadgets (and the full 1000) for w=1..14 [Comp,
-     exact]. This is the symmetry quotient of the search space.
+  A. GROUP -- build G16 as permutations on universe indices and validate it.
+  B. POLYA SUBSET CENSUS -- historical Burnside cycle-index output for
+     weight-w subsets of the 448 goal-covering gadgets (and the full 1000).
   C. TIGHT-COVER LEADERS -- enumerate the 4 weight-7 leaders found by the
-     tight-cover search and confirm they are ONE orbit under G [Comp]. This is
+     tight-cover search and confirm they are one orbit under G16. This is
      not a complete enumeration of the affine-coset coefficient a_7. Exact
      valid-algorithm orbit counts need coset-Burnside with the 64-bit syndrome
      constraint (same difficulty as rank decoding).
@@ -46,7 +44,7 @@ N = len(gadgets)
 # gadget_isotropy.py; Step 14 and this level-1 census now share one interface.
 G = get_u2_isotropy().gadget_permutations
 print("=" * 74)
-print("STEP 9 -- ORBIT CENSUS under the combinatorial isotropy G")
+print("STEP 9 -- SUBSET-ORBIT CENSUS under the cube-induced chart subgroup G16")
 print("=" * 74)
 print(f"universe |U| = {N} gadgets;  goal-covering: {sum(1 for m in masks if m & goal)}")
 print(f"G = cube symmetries acting on the typed (A,B,C) universe: |G| = {len(G)} / 48")
@@ -133,7 +131,7 @@ if leaders:
     orb = orbit_of(leaders[0])
     print(f"  orbit of leader[0] under G: size {len(orb)};  == the {len(leaders)} "
           f"leaders: {orb == set(leaders)}")
-    print(f"  -> these {len(leaders)} tight-cover leaders are ONE orbit under G [Comp].")
+    print(f"  -> these {len(leaders)} tight-cover leaders are ONE recorded orbit under G16.")
     # stabiliser size check
     stab = sum(1 for perm in G if apply_perm_to_set(perm, leaders[0]) == leaders[0])
     print(f"  stabiliser of a leader: |Stab| = {stab};  |orbit|*|Stab| = "
@@ -149,7 +147,7 @@ print("    with the 64-bit syndrome constraint (|Fix_w(g) cap coset|), which at 
 print(f"    identity term equals the # of valid weight-w algorithms -- as hard as rank")
 print(f"    decoding (coset has 2^936 elements). The subset census above (column 448-gc)")
 print("    bounds the search-space quotient but is NOT the valid-algorithm count.")
-print("    -> the four enumerated tight-cover w=7 leaders give one orbit [Comp];")
+print("    -> the four enumerated tight-cover w=7 leaders give one G16 orbit;")
 print("       the full w=7 coefficient and complete valid-algorithm orbits are [Open].")
 
 
@@ -160,14 +158,14 @@ print("  |G|^k * k!. tower_meinardus.py computes its exact finite cycle data and
 print("  arbitrary-subset orbit GFs for k=1,2,3 on both invariant base domains.")
 print("  Base case k=1: |orbit| = |G|/|Stab| = "
       f"{len(G)}/{len(G) // len(orbit_of(leaders[0])) if leaders else '?'} = "
-      f"{len(orbit_of(leaders[0])) if leaders else '?'} for the enumerated leaders [Comp].")
+      f"{len(orbit_of(leaders[0])) if leaders else '?'} for the enumerated leaders.")
 print("  The finite subset counts omit the syndrome constraint and are not")
 print("  valid-algorithm counts; those remain [Open].")
 
 print("\n--- VERDICT (Step 9) ---")
-print(f"G (combinatorial isotropy, acting on the typed universe): |G| = {len(G)} [Comp].")
+print(f"G16 (verified cube-induced chart subgroup): |G| = {len(G)}.")
 print("Polya subset census (exact Burnside): the table above is the symmetry quotient of")
 print(f"the search space. The {len(leaders)} enumerated tight-cover weight-7 leaders form")
-print("one orbit [Comp], but the full a_7 and complete valid-algorithm orbits need")
-print("coset-Burnside (rank-hard) [Open]. tower_meinardus.py handles the finite")
+print("one G16 orbit, but the full a_7 and complete valid-algorithm orbits need")
+print("coset-Burnside (not computed) [Open]. tower_meinardus.py handles the finite")
 print("syndrome-free product-action subset census.")

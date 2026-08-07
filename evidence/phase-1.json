@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "deliverable_id": "P1-CORE",
+      "date": "2026-08-06",
+      "result": "pass",
+      "commands": [
+        {"command": "python phase1_checks.py", "result": "pass"},
+        {"command": "python -O phase1_checks.py", "result": "pass"}
+      ],
+      "review_ids": ["P1-MATH-FINAL", "P1-ENG-FINAL"]
+    }
+  ]
+}

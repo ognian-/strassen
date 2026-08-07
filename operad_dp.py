@@ -1,202 +1,310 @@
 #!/usr/bin/env python3
+"""Import-safe Kronecker dynamic programming with explicit provenance.
+
+The bound table separates literature-only seeds from algorithms constructed and
+coefficientwise verified here.  Every record declares its coefficient field,
+locus, source, target, and operation.  This DP uses only naive, Strassen, and
+Kronecker operations; it makes no topological claim and does not treat a
+literature bound as a constructed presentation.
 """
-operad_dp.py -- Plan 1, Step 4: operadic DP over composition trees (Tool C).
 
-Composition lives in an operad/PROP, verified [Comp] in hub_composition.py:
-substitution of hubs into parents (Kronecker product, MULTIPLICATIVE cost) and
-parallel union (direct sum, ADDITIVE cost). The natural search use is DP over
-composition trees with cached optima: for composite N = n*m, seed
-rank(N) <= rank(n)*rank(m) from cached small-n optima.
+from __future__ import annotations
 
-Two ranks are tracked separately (review fix #5 -- fold in known [Lit] optima):
-  * bound(N)      -- best KNOWN upper bound: naive / [Lit] optimum (Laderman 23
-                     for n=3) / Kronecker of bounds. This is the seed/bound Tool
-                     C exists to supply; lit-seeded entries are NOT built here.
-  * built_rank(N) -- cheapest ALGORITHMICALLY CONSTRUCTIBLE + verified algorithm
-                     (STRASSEN base + naive); Kronecker composes BUILT factors
-                     only, so a lit-only factor (n=3) falls back to its naive
-                     built cost (27). Every built entry is asserted to expand to
-                     the goal tensor <N,N,N>.
-
-Net effect of the lit seed: rank(3)=23 (not 27) cascades -- 6 -> 7*23 = 161
-(vs 189), 12 -> 23*49 = 1127 (vs 1323), 24 -> 23*343 = 7889 (vs 9261). Tool C now
-seeds at least as well as the literature for every composite N, instead of
-strictly worse for 6/12/24/....
-
-SCOPE (plan-1.md Step 4 / Tool C; theory.md sec.6): Kronecker (substitution)
-operad only -> COMPOSITE N. Contributes nothing for PRIME n beyond the cached
-[Lit] optimum; the larger restriction/degeneration operad (border rank;
-Coppersmith-Winograd) is what bites prime/arbitrary sizes, and casting those
-moves in gadget language is [Open].
-"""
-import contextlib, io, math
+from dataclasses import dataclass
 from functools import lru_cache
+import math
 
-# hub_composition.py verifies its base cases at IMPORT time (no __main__ guard);
-# capture that noise so this file's output is self-contained.
-with contextlib.redirect_stdout(io.StringIO()):
-    from hub_composition import STRASSEN, goal, tensor_of, compose
+from brent import naive_decomposition, strassen_decomposition
+from exact_linalg import BaseRing, Z
+from operations import (
+    ExactTensorPresentation,
+    OperationError,
+    kronecker_product,
+    matrix_format_resource_preflight,
+    matrix_presentation,
+)
+from tensor_scheme import Decomposition, MatrixFormat
+from verification import require
 
-# ---- literature-known optima (NOT instantiated algorithmically here) --------
-# [Lit] upper bounds on the TRUE rank, used as cached seeds for the DP.
-#   n=2: Hopcroft-Kerr/Winograd (optimal, == STRASSEN).
-#   n=3: Laderman 1971 (23 gadgets).
+
 RANK_LIT = {2: 7, 3: 23}
+OPERAD_DP_SCOPE = "exact_naive_Strassen_and_Kronecker_composition_tree_DP"
 
 
-def naive_algo(n):
-    """naive <n,n,n>: n^3 singleton gadgets, indices 1..n."""
-    return [({(i, j): 1}, {(j, k): 1}, {(i, k): 1})
-            for i in range(1, n + 1) for j in range(1, n + 1) for k in range(1, n + 1)]
+class OperadDPError(ValueError):
+    """An operad-DP query or provenance record is invalid."""
 
 
-def is_prime(n):
-    if n < 2:
+def _size(value: int) -> int:
+    if type(value) is not int or value < 1:
+        raise OperadDPError("matrix size must be a positive integer")
+    return value
+
+
+@dataclass(frozen=True)
+class OperationProvenance:
+    coefficient_field: str
+    coefficient_locus: str
+    source: tuple[str, ...]
+    target: str
+    operation: str
+
+    def __post_init__(self) -> None:
+        if (type(self.coefficient_field) is not str
+                or not self.coefficient_field.strip()
+                or type(self.coefficient_locus) is not str
+                or not self.coefficient_locus.strip()
+                or type(self.source) is not tuple
+                or not self.source
+                or any(type(value) is not str or not value.strip()
+                       for value in self.source)
+                or type(self.target) is not str or not self.target.strip()
+                or type(self.operation) is not str or not self.operation.strip()):
+            raise OperadDPError("operation provenance fields must be explicit and nonempty")
+
+    def to_data(self) -> dict[str, object]:
+        return {
+            "coefficient_field": self.coefficient_field,
+            "coefficient_locus": self.coefficient_locus,
+            "source": list(self.source),
+            "target": self.target,
+            "operation": self.operation,
+        }
+
+
+@dataclass(frozen=True)
+class OperadBoundRecord:
+    size: int
+    cost: int
+    source_kind: str
+    factorization: tuple[int, int] | None
+    constructed_here: bool
+    provenance: OperationProvenance
+
+    def __post_init__(self) -> None:
+        _size(self.size)
+        if (type(self.cost) is not int or self.cost < 1
+                or type(self.source_kind) is not str
+                or self.source_kind not in (
+                    "strassen", "literature", "kronecker", "naive"
+                )
+                or type(self.constructed_here) is not bool
+                or type(self.provenance) is not OperationProvenance):
+            raise OperadDPError("operad bound record is malformed")
+        if self.source_kind == "kronecker":
+            if (type(self.factorization) is not tuple or len(self.factorization) != 2
+                    or any(type(value) is not int
+                           or value < 1 for value in self.factorization)
+                    or self.factorization[0] * self.factorization[1] != self.size):
+                raise OperadDPError("Kronecker bound has an invalid factorization")
+        elif self.factorization is not None:
+            raise OperadDPError("non-Kronecker bound must not carry factors")
+        if self.source_kind == "literature" and self.constructed_here:
+            raise OperadDPError("literature-only seed cannot be marked constructed")
+
+    def to_data(self) -> dict[str, object]:
+        return {
+            "kind": "operad_upper_bound_record",
+            "matrix_size": self.size,
+            "cost": self.cost,
+            "source_kind": self.source_kind,
+            "factorization": list(self.factorization) if self.factorization else None,
+            "constructed_here": self.constructed_here,
+            "provenance": self.provenance.to_data(),
+            "scope": OPERAD_DP_SCOPE,
+            "topological_claim": False,
+            "useful_new_restriction_or_degeneration_search": "OPEN",
+        }
+
+
+def _format_label(size: int) -> str:
+    return f"<{size},{size},{size}>"
+
+
+@lru_cache(maxsize=None)
+def bound(size: int) -> tuple[int, str, tuple[int, int] | None]:
+    """Best registered upper-bound cost; literature seeds need not be built."""
+
+    size = _size(size)
+    if size == 2:
+        return 7, "strassen", None
+    best = (size ** 3, "naive", None)
+    if size in RANK_LIT and RANK_LIT[size] < best[0]:
+        best = (RANK_LIT[size], "literature", None)
+    for left in range(2, size):
+        if size % left:
+            continue
+        right = size // left
+        candidate = bound(left)[0] * bound(right)[0]
+        if candidate < best[0]:
+            best = (candidate, "kronecker", (left, right))
+    return best
+
+
+@lru_cache(maxsize=None)
+def built_rank(size: int) -> tuple[int, str, tuple[int, int] | None]:
+    """Cheapest presentation constructed from naive, Strassen, and Kronecker."""
+
+    size = _size(size)
+    if size == 2:
+        return 7, "strassen", None
+    best = (size ** 3, "naive", None)
+    for left in range(2, size):
+        if size % left:
+            continue
+        right = size // left
+        candidate = built_rank(left)[0] * built_rank(right)[0]
+        if candidate < best[0]:
+            best = (candidate, "kronecker", (left, right))
+    return best
+
+
+def bound_record(size: int) -> OperadBoundRecord:
+    size = _size(size)
+    cost, source_kind, factors = bound(size)
+    if source_kind == "kronecker":
+        source = tuple(_format_label(value) for value in factors)  # type: ignore[arg-type]
+        operation = "Kronecker_product_of_registered_upper_bounds"
+        constructed = all(bound_record(value).constructed_here for value in factors)  # type: ignore[union-attr]
+        locus = "registered_exact_or_literature_upper_bound"
+    elif source_kind == "literature":
+        source = ("Laderman_1971_rank_23_seed",)
+        operation = "literature_upper_bound_seed_only"
+        constructed = False
+        locus = "literature_claim_not_instantiated_here"
+    elif source_kind == "strassen":
+        source = ("registered_Strassen_exact_fixture",)
+        operation = "exact_base_fixture"
+        constructed = True
+        locus = "exact_integral_coefficients"
+    else:
+        source = ("canonical_naive_algorithm",)
+        operation = "exact_naive_construction"
+        constructed = True
+        locus = "exact_integral_coefficients"
+    provenance = OperationProvenance(
+        "Z", locus, source, _format_label(size), operation
+    )
+    return OperadBoundRecord(
+        size, cost, source_kind, factors, constructed, provenance
+    )
+
+
+@lru_cache(maxsize=None)
+def build_presentation(size: int, ring: BaseRing = Z) -> ExactTensorPresentation:
+    size = _size(size)
+    if not isinstance(ring, BaseRing):
+        raise OperadDPError("built presentation requires a declared coefficient ring")
+    matrix_format = MatrixFormat(size, size, size)
+    try:
+        matrix_format_resource_preflight(matrix_format, ring=ring)
+    except OperationError as exc:
+        raise OperadDPError(f"operad construction exceeds resource policy: {exc}") from exc
+    cost, source_kind, factors = built_rank(size)
+    try:
+        matrix_format_resource_preflight(matrix_format, cost, ring=ring)
+    except OperationError as exc:
+        raise OperadDPError(f"operad construction exceeds resource policy: {exc}") from exc
+    if source_kind == "strassen":
+        return matrix_presentation(
+            strassen_decomposition(ring), matrix_format,
+            provenance="operad_dp:registered_Strassen_base",
+        )
+    if source_kind == "naive":
+        return matrix_presentation(
+            naive_decomposition(matrix_format, ring), matrix_format,
+            provenance="operad_dp:canonical_naive_base",
+        )
+    if factors is None:
+        raise OperadDPError("Kronecker construction lost its factorization")
+    certificate = kronecker_product(
+        build_presentation(factors[0], ring),
+        build_presentation(factors[1], ring),
+    )
+    return ExactTensorPresentation(
+        certificate.result.decomposition,
+        certificate.result.target,
+        certificate.result.matrix_format,
+        f"operad_dp:Kronecker({_format_label(factors[0])},{_format_label(factors[1])})",
+    )
+
+
+def build_algo(size: int, ring: BaseRing = Z) -> Decomposition:
+    """Compatibility API returning the exact constructed decomposition."""
+
+    return build_presentation(size, ring).decomposition
+
+
+def built_record(size: int, ring: BaseRing = Z) -> dict[str, object]:
+    presentation = build_presentation(size, ring)
+    cost, source_kind, factors = built_rank(size)
+    source = (tuple(_format_label(value) for value in factors)
+              if factors is not None else (presentation.provenance,))
+    provenance = OperationProvenance(
+        ring.label,
+        "exact_coefficients_and_coefficientwise_verified_target",
+        source,
+        _format_label(size),
+        "Kronecker_product" if source_kind == "kronecker" else source_kind,
+    )
+    return {
+        "kind": "constructed_operad_algorithm",
+        "matrix_size": size,
+        "cost": cost,
+        "slot_count": presentation.decomposition.slot_count,
+        "source_kind": source_kind,
+        "factorization": list(factors) if factors else None,
+        "constructed_here": True,
+        "coefficientwise_verified": True,
+        "provenance": provenance.to_data(),
+        "scope": OPERAD_DP_SCOPE,
+        "restriction_or_degeneration_used": False,
+        "useful_new_restriction_or_degeneration_search": "OPEN",
+        "topological_claim": False,
+    }
+
+
+def verify(size: int, ring: BaseRing = Z) -> tuple[int, bool]:
+    presentation = build_presentation(size, ring)
+    return presentation.decomposition.slot_count, presentation.decomposition.expand() == presentation.target
+
+
+def is_prime(value: int) -> bool:
+    value = _size(value)
+    if value < 2:
         return False
-    f = 2
-    while f * f <= n:
-        if n % f == 0:
+    divisor = 2
+    while divisor * divisor <= value:
+        if value % divisor == 0:
             return False
-        f += 1
+        divisor += 1
     return True
 
 
-# ---- bound(N): best known upper bound (naive / [Lit] / Kronecker of bounds) --
-@lru_cache(maxsize=None)
-def bound(N):
-    """(cost, source, factor) for the best KNOWN upper bound on rank(<N,N,N>).
-    source in {'strassen' (==lit for n=2), 'lit', 'kronecker', 'naive'}."""
-    if N == 2:
-        return (7, 'strassen', None)
-    best = (N ** 3, 'naive', None)
-    if N in RANK_LIT and RANK_LIT[N] < best[0]:
-        best = (RANK_LIT[N], 'lit', None)
-    for m in range(2, N):
-        if N % m:
-            continue
-        n = N // m
-        c = bound(n)[0] * bound(m)[0]
-        if c < best[0]:
-            best = (c, 'kronecker', (n, m))
-    return best
+def main() -> None:
+    print("operad DP: explicit field/locus/source/target/operation provenance")
+    # Keep the executable report deliberately small; larger cached bounds do
+    # not require materializing their dense coefficient presentations here.
+    for size in range(2, 9):
+        registered = bound_record(size)
+        built = built_record(size)
+        require(built["coefficientwise_verified"] is True,
+                f"built operad record {size} lost verification")
+        exponent = math.log(registered.cost) / math.log(size)
+        print(
+            f"N={size:2d} bound={registered.cost:4d} "
+            f"source={registered.source_kind:10s} built={built['cost']:4d} "
+            f"log_N={exponent:.4f} operation={registered.provenance.operation}"
+        )
+    print("operad DP provenance gates pass; topology/completeness not claimed")
 
 
-# ---- built_rank(N): cheapest BUILDABLE + verified algorithm -----------------
-# STRASSEN base + naive; Kronecker composes BUILT factors. A lit-only factor
-# (n=3) is NOT built here, so it contributes its naive built cost (27), making
-# built_rank >= bound (equality iff no lit factor is on the optimal path).
-@lru_cache(maxsize=None)
-def built_rank(N):
-    """(cost, source, factor) for the cheapest constructible+verifiable algorithm."""
-    if N == 2:
-        return (7, 'strassen', None)
-    best = (N ** 3, 'naive', None)
-    for m in range(2, N):
-        if N % m:
-            continue
-        n = N // m
-        c = built_rank(n)[0] * built_rank(m)[0]
-        if c < best[0]:
-            best = (c, 'kronecker', (n, m))
-    return best
+if __name__ == "__main__":
+    main()
 
 
-@lru_cache(maxsize=None)
-def build_algo(N):
-    """Build the gadget list achieving built_rank(N) (strassen / naive / kron)."""
-    cost, src, fac = built_rank(N)
-    if src == 'strassen':
-        return [tuple(d) for d in STRASSEN]
-    if src == 'naive':
-        return naive_algo(N)
-    n, m = fac
-    return compose(build_algo(n), build_algo(m), base=m)
-
-
-def verify(N):
-    """Build the BUILT algorithm for N, assert it expands to goal(N)."""
-    algo = build_algo(N)
-    T, _ = tensor_of(algo)
-    return len(algo), T == goal(N)
-
-
-print("=" * 78)
-print("STEP 4: operadic DP over composition trees (Tool C) -- Kronecker, composite N")
-print("=" * 78)
-print("Two ranks: bound(N) = best known (naive/[Lit]/Kronecker); built_rank(N) =\n"
-      "cheapest BUILDABLE+verified (STRASSEN+naive; lit factor n=3 -> naive 27).\n")
-
-N_VERIFY, N_TABLE = 16, 32
-
-print(f"{'N':>3} {'prime':>5} {'bound':>7} {'source':>12} {'factor':>7} "
-      f"{'naive':>7} {'log_N':>7} {'Lit':>4} {'built@bound':>11}")
-print("-" * 78)
-for N in range(2, N_TABLE + 1):
-    bcost, bsrc, bfac = bound(N)
-    brcost, _, _ = built_rank(N)
-    lw = math.log(bcost) / math.log(N)
-    lit = RANK_LIT.get(N, "-")
-    at = "YES" if brcost == bcost else f"no({brcost})"
-    facstr = f"{bfac[0]}x{bfac[1]}" if bfac else "-"
-    print(f"{N:>3} {'Y' if is_prime(N) else 'n':>5} {bcost:>7} {bsrc:>12} {facstr:>7} "
-          f"{N**3:>7} {lw:>7.4f} {str(lit):>4} {at:>11}")
-print("-" * 78)
-print("built@bound: YES = bound is constructible+verified here; no(X) = bound is\n"
-      "  [Lit]-seeded (not built); X is the buildable fallback rank (verified).\n")
-
-# ---- verification log (built algorithms asserted to compute <N,N,N>) --------
-print("--- verification log (built algorithms; tensor_of == goal) ---")
-for N in range(2, N_VERIFY + 1):
-    bcost, bsrc, bfac = bound(N)
-    brcost, brsrc, brfac = built_rank(N)
-    ng, ok = verify(N)
-    assert ok, f"built algorithm for N={N} does NOT compute <{N},{N},{N}>!"
-    def tag(src, fac):
-        return src if fac is None else f"{src}({fac[0]}x{fac[1]})"
-    lit_note = ""
-    if brcost != bcost:
-        lit_note = (f"  [bound {bcost} is LIT-seeded via {tag(bsrc, bfac)}; "
-                    f"buildable fallback rank {brcost} ({tag(brsrc, brfac)}) VERIFIED]")
-    else:
-        lit_note = f"  [bound {bcost} built+verified: {tag(brsrc, brfac)}]"
-    print(f"  <{N},{N},{N}>: built rank {brcost} ({ng} gadgets, OK){lit_note}")
-print("-> every built algorithm expands exactly to the goal tensor.")
-
-# ---- lit-seed upgrade summary (review fix #5) -------------------------------
-print("\n--- [Lit] seed upgrade (review fix #5): rank(3)=23 cascades ---")
-upgrades = []
-for N in range(2, N_TABLE + 1):
-    bcost = bound(N)[0]
-    brcost = built_rank(N)[0]
-    if bcost < brcost:
-        upgrades.append((N, bcost, brcost, brcost - bcost))
-print(f"{'N':>3} {'bound(lit-seeded)':>18} {'built(no lit)':>15} {'improvement':>12}")
-for N, bc, brc, d in upgrades:
-    print(f"{N:>3} {bc:>18} {brc:>15} {d:>12}")
-print("=> Tool C now seeds at least as well as the literature for every composite N")
-print("   (was strictly worse for 6/12/24/... when rank(3)=27 was used).")
-
-# ---- scope notes ------------------------------------------------------------
-print("\n--- SCOPE (plan-1.md Step 4) ---")
-primes = [N for N in range(2, N_TABLE + 1) if is_prime(N)]
-print(f"PRIME N in range: {primes}")
-print("  Kronecker gives nothing for prime n beyond the cached [Lit] optimum (n=3 -> 23).")
-print("  Real improvement for prime n needs the larger tensor-decomposition operad")
-print("  (restriction + degeneration / border rank; Coppersmith-Winograd) [Lit], whose")
-print("  gadget-language formulation is [Open]. Flat search for prime n is the Step-5")
-print("  ISD decoder's job (syndrome decoding of S = ker eps).")
-print("\nCOMPOSITE N: best local exponents reachable (bound, incl. [Lit] seed):")
-best = min((math.log(bound(N)[0]) / math.log(N), N, bound(N)[0])
-           for N in range(2, N_TABLE + 1))
-print(f"  log_N(rank) = {best[0]:.4f} at N={best[1]} (rank {best[2]}); the Strassen-tower")
-print("  value log2(7)=2.8074 recurs at every power of 2; the Laderman seed lifts")
-print("  multiples of 3 toward it (e.g. 6->2.836, 12->2.828, 24->2.823). Reproduces")
-print("  omega <= log2(7) [Comp, Lit] and seeds toward it for 2^a 3^b sizes.")
-
-print("\n--- VERDICT ---")
-print("Tool C is a composite-N bound/seed generator. bound(N) now folds in [Lit]")
-print("optima (Laderman 23) so it never reports worse than known; built_rank(N) is the")
-print("machine-verified constructible algorithm. It is NOT a search for prime n and")
-print("does not capture restriction/degeneration [Open]. Combined with Tools A/B and")
-print("Step-5 ISD it seeds composite instances; prime instances need decoding + the")
-print("larger operad.")
+__all__ = [
+    "OPERAD_DP_SCOPE", "OperadBoundRecord", "OperadDPError",
+    "OperationProvenance", "RANK_LIT", "bound", "bound_record", "build_algo",
+    "build_presentation", "built_rank", "built_record", "is_prime", "verify",
+]

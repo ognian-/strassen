@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "deliverable_id": "P3-FINITE-NF",
+      "date": "2026-08-06",
+      "result": "pass",
+      "commands": [
+        {"command": "python phase3_checks.py", "result": "pass"},
+        {"command": "python -O phase3_checks.py", "result": "pass"}
+      ],
+      "review_ids": ["P3-MATH-FINAL", "P3-ENG-FINAL"]
+    },
+    {
+      "deliverable_id": "P3-DEFORMATION",
+      "date": "2026-08-06",
+      "result": "pass",
+      "commands": [
+        {"command": "python phase3_checks.py", "result": "pass"},
+        {"command": "python -O phase3_checks.py", "result": "pass"}
+      ],
+      "review_ids": ["P3-MATH-FINAL", "P3-ENG-FINAL"]
+    }
+  ]
+}

@@ -1,8 +1,15 @@
 # A Gadget Calculus for Bilinear Matrix Multiplication
 
-Working notes, consolidated. Everything marked **[Comp]** is machine-verified by
-the scripts in this directory (see §10). Everything marked **[Lit]** is a known
-result in the tensor-rank literature. Everything marked **[Open]** is not known.
+> **Historical sparse-chart document.**  `audit-1.md` and its normative
+> `audit-1-errata.md` supersede this document's classification, topology, and
+> local-search interpretations; `plan-4.md` is the current implementation plan.
+> Support types, `L`, `W_7`, signed variants, `rho`, and the finite censuses are
+> chart diagnostics, not algorithm invariants.  Live claim status is recorded
+> in `claims_registry.json`; uncorrected prose below is retained as history.
+
+The status tokens in the body are frozen historical annotations, not current
+claims. They may predate optimization-safe checks or the errata. Only
+`claims_registry.json` is normative for live claims.
 
 ---
 
@@ -282,18 +289,20 @@ Given goal mask $\Phi$ and universe $U$ with $\varepsilon$-masks:
 
 ## 8. Known vs. open
 
-**[Lit]** $R(\langle 2,2,2\rangle) = 7$ over any field (Hopcroft–Kerr 1971;
-Winograd 1971); the optimal decomposition is unique up to the isotropy group
-(de Groote 1978); for 3×3, $19 \le R \le 23$ (Bläser, Laderman).
+**[Lit, hypotheses to be recorded precisely in Phase 5]** Classical lower-bound
+and uniqueness results for $\langle2,2,2\rangle$ are due to Hopcroft–Kerr,
+Winograd, and de Groote. They are not rederived here, and no field-uniform
+version is inferred without checking the cited hypotheses. Classical 3×3
+bounds are likewise literature inputs, not results of this repository.
 
 **[Open / program]** 
 - A topological or chain-level *new proof* of the lower bound 7 (relative
   invariants, persistence signature).
 - Geometric placement of Laderman's 23 gadgets (n=3 layer tori + wiring);
   the explicit 23-product decomposition is not transcribed — `laderman_link.py`
-  ships an auto-verifying GF(2) gate + the rank-26 block instance and proves the
-  $n{=}3$ strict-local-min obstruction (sec.9.10), so the 23 forms are
-  rank-hard to recover by search.
+  ships an auto-verifying GF(2) gate + the rank-26 block instance. Its three
+  coordinate-descent runs are bounded experiments, not a search-hardness or
+  path-unreachability theorem (errata E6).
 - A gadget-complex mechanism explaining Shitov-type subadditivity.
 - Restricted-class lower bounds via support filtration: $R_r$ as a clean
   computable stratification.
@@ -303,7 +312,7 @@ Winograd 1971); the optimal decomposition is unique up to the isotropy group
   stays positive-definite ($\sigma{=}7$). Escaping the tautological signature
   needs the framed/virtual route (sec.2.2) or $n\ge3$.
 - **Valid-algo orbit census (§9.8).** Coset-Burnside with the 64-bit syndrome
-  constraint is rank-hard. The four enumerated *tight-cover* weight-7 leaders
+  constraint is not computed here. The four enumerated *tight-cover* weight-7 leaders
   form one orbit; this is not a complete enumeration of all weight-7 coset
   elements. Complete valid-algorithm orbits remain open.
 - **Conductance of structured basins (§9.9).** The short-syzygy walk's
@@ -448,14 +457,14 @@ the beam was internally inconsistent and is replaced by syndrome decoding.
 |---|---|
 | GF(2) move-atom basis: greedy from persisted short syzygies; rank 936, **entirely weight-3** (no wt-4 needed) | **[Comp]** `syzygy_basis.py` |
 | $d^{*}$ (wt 15) reduces to 0 on the basis; needs **25** of 936 basis vectors; reconstruction matches | **[Comp]** `syzygy_basis.py` |
-| **Strict-local-minimum theorem:** naive is a strict local min of the short-syzygy-toggle neighbourhood (every toggle increases weight); full-width beam W=128, all 34 500 toggles, 12 depths — stuck at wt 8, closest Hamming to Strassen = 7 | **[Comp]** `syzygy_basis.py` |
+| **One-toggle theorem:** among all 34,500 short toggles, none decreases naïve weight and exactly 24 weight-4 toggles are neutral; the W=128/depth-12 beam result is empirical and proves no global path claim | theorem **[Comp-chart]**; beam **[Empirical]** `syzygy_basis.py` |
 | rank = syndrome decoding; GENUINE Dumer split-syndrome ISD (random info set + GF(2) RREF + window collision; syndrome-agnostic, no goal-sparsity) recovers a weight-7 leader (~12 s); goal-sparse MITM retained only as a U₂-only baseline | **[Comp]** `isd_decode.py` |
 | Symmetry fixing: WLOG = de Groote 1978 uniqueness-up-to-isotropy **[Lit]**; fixing M1, $s'=s\oplus\varepsilon(M1)$ decoded INDEPENDENTLY for a weight-6 completer (not filtered from the already-decoded leaders) | **[Comp]** `isd_decode.py` |
 | GF(2)$\to\mathbb{Q}$ lift gate: naive uniform-sign lift is **inconsistent**; a general ±1-form signed SOLVER finds Strassen's signs from the support alone ($\lambda{=}[1,1,1,{-}1,{-}1,{-}1,1]$, identity verified over $\mathbb{Z}$); U₃ SAT/ILP instantiation open | **[Comp]** `lift_check.py` |
 
 **Operational consequences.** (i) The old Step 3.4 "does the basis accelerate
-the beam?" is a **[Comp] theorem with a predetermined negative answer**, not
-[Open]. (ii) The old Step 5 beam ordering was **contradictory** ("toggle
+the beam?" remains algorithm-dependent and empirical; the exact result is only
+that no single short toggle decreases naïve weight. (ii) The old Step 5 beam ordering was **contradictory** ("toggle
 syzygies" keeps residual $\equiv0$; "residual-weight ordering" needs it to
 vary) and is withdrawn in favour of the decoder. (iii) A GF(2) solution is only
 **support**; the classical-validity gate is a separate signed solve over
@@ -465,44 +474,45 @@ profile), not merely as $\omega$-weighted moves.
 
 ---
 
-### 9.5 Geometry as a destination signal (`geometry_score.py`, correction #6)
+### 9.5 Sparse-chart geometry as a destination signal (`geometry_score.py`)
 
 Turning geometry from a move weight into a RANKING over candidates:
 
 | datum | value | status |
 |---|---|---|
 | internal weight $W(\text{Strassen 7})=\sum_{g<g'}\omega(g,g')$ | 12 | **[Comp]** |
-| $W$ of the 4 leaders (isotropy orbit) | all 12 (isotropy-invariant) | **[Comp]** |
+| $W$ of the 4 enumerated leaders (G16 chart orbit) | all 12 (G16-consistent; no full descent claim) | **[Comp-chart]** |
 | random wt-7 set: mean $W$ / $P(W\ge 12)$ | 5.42 / 5.7% | **[Comp]** |
 | $W_7$-fidelity: leaders all wheel $W_7$; random wt-7 sets 0/5000 | sharp signal | **[Comp]** |
 | caveat: raw $W$ is size-confounded (wt-8 near-misses $W\approx16>12$) | within-class only | **[Comp]** |
 
-So geometry is a usable *destination* signal: isotropy-invariant on the optima,
+So geometry is a usable *chart destination* signal: invariant under the
+verified `G16` chart subgroup on the enumerated leaders,
 top-tail within a weight class, and $W_7$-sharp — but raw $W$ ranks within a
 fixed weight only (Hamming weight stays the cross-class objective). Executes the
 plan's §3.4 priority; review fix #6.
 
-### 9.6 Knot/linking package (`knot_invariants.py`, plan-2 Steps 6 + sec.4)
+### 9.6 Support-Gram visualization (`knot_invariants.py`, historical plan-2)
 
-The apex projection reads each algorithm as a link diagram on the layer surface
-(genus $\lceil(n-2)^2/4\rceil$); $\omega(g,g')=|m_g\cap m_{g'}|$ is the linking
-number. The Goeritz matrix $L(S)[i,j]=\operatorname{pop}(m_i\cap m_j)$ (diagonal =
-self-framing $|m_i|$):
+No embedded link was constructed.  In the chosen coordinate chart,
+$\omega(g,g')=|m_g\cap m_{g'}|$ is support overlap and
+$L(S)[i,j]=\operatorname{pop}(m_i\cap m_j)$ is its support Gram matrix
+(diagonal $|m_i|$).  Every item in this section is chart data:
 
 | datum | value | status |
 |---|---|---|
-| $L$(naive 8) | identity $I_8$ — the unlink | **[Comp]** |
+| $L$(naive 8) | identity $I_8$ — disjoint-support singleton baseline | **[Comp]** historical tag |
 | $L$(Strassen 7) | $\operatorname{diag}(8,4I_6)+\operatorname{adj}(W_7)$ (hub-first) | **[Comp]** |
 | $\det L$(Strassen) | $18900=2^2 3^3 5^2 7$ | **[Comp]** |
 | elementary divisors | $(1,1,1,1,3,15,420)$; $\operatorname{coker}L\cong\mathbb{Z}/3\oplus\mathbb{Z}/15\oplus\mathbb{Z}/420$ | **[Comp]** |
 | $L\bmod 2$ | alternating, GF(2)-rank 6, nullity 1 | **[Comp]** |
 | positive definiteness | strict diagonal dominance ($8>6;\ 4>3$) $\Rightarrow\sigma(L)=(7,0)$ — tautological | **[Comp]** |
-| isotropy-invariance | identical $(\det,\mathrm{SNF})$ on all 4 leaders | **[Comp]** |
+| G16 consistency | identical $(\det,\mathrm{SNF})$ on four enumerated leaders; no full descent claim | **[Comp]** historical tag |
 | Kronecker multiplicativity | $\omega((g_1,h_1),(g_2,h_2))=\omega(g_1,g_2)\omega(h_1,h_2)$, all 1275 pairs of $\mathrm{Strassen}^{\otimes2}$ | **[Comp]** |
 | $\det L(\mathrm{Strassen}^{\otimes2})$ | $=\det(L)^{14}$ exactly (connected-sum law) | **[Comp]** |
 | apex chord diagram $K_{3,3}$ | $\mathfrak{gl}_n$ weight system $=n^2=\dim M_n$, brute $n\le4$ | **[Comp]** |
 | layer width | $\operatorname{tw}(K_{2,2})=2,\ \operatorname{tw}(K_{3,3})=3$ ($\operatorname{tw}(K_{n,n})=n$) | **[Comp]** |
-| Gordian $u(d^*)$ | $\le 11$ **[Comp, certificate `u_dstar_witness.pkl`: 11 wt-3/4 syzygies, each $\varepsilon=0$, XOR $= d^*$]** (prior: $\le 25$ basis-atom decomposition, §9.4); **monotone descent impossible** (4000×20 restarts); uphill restarts (8000×60) find no path; exact value = bounded-weight decoding of $d^*$ (rank-hard) **[Open]** | **[Comp]** |
+| 11-move expression for $d^*$ | $\le 11$ for this fixed move presentation **[Comp, certificate `u_dstar_witness.pkl`]**; no first strictly decreasing move exists by §9.4, while bounded restart failures are empirical; exact minimum is **[Open]** | **[Comp-chart/Empirical]** |
 | conservation law (sec.4) | $W(S)=\sum_{c}\binom{k_c}{2}\ge\frac{\sum|m|-|\Phi|}{2}$, **equality iff tight**; Strassen: $\sum|m|=32,|\Phi|=8,W=12$ — equality, coverage $[1^8,2^{12}]$; naive: $8,8,0$ — equality | **[Comp]** |
 
 **Re-correction on $u(d^*)$ (review).** The draft's beam bound was challenged
@@ -511,8 +521,9 @@ back-pointers** certifies $u(d^*)\le 11$ (witness persisted and re-verified
 in `knot_invariants.py` §C): the restart searches' failure to *find* the path
 is evidence about restart search, not about the bound — the $d^*$ barrier is
 crossed by wide exploration, not by restarts, mirroring the §9.4 ISD lesson
-yet again. Monotone descent **is** impossible (independent confirmation of the
-§9.4 strict-local-minimum theorem). Signature
+yet again. A strictly decreasing path cannot start because §9.4 proves there is
+no decreasing first toggle; neutral moves prevent the former strict-minimum
+wording. Signature
 is useless (positive-definiteness kills Gordon–Litherland for $L$); the
 discriminating content is $\det$/SNF/mod-2-class + the face graph $W_7$. The
 conservation law (sec.4) is the first obstruction of the right shape: a rank-$r$
@@ -520,7 +531,7 @@ algorithm with support profile $P$ must satisfy the identity with
 $|\Phi|=n^3$; profiles whose minimal $\sum\binom{k_c}{2}$ exceeds
 $\binom{r}{2}\cdot4$ are ruled out without search.
 
-### 9.7 Signed linking form (`linking_signed.py`, plan-2 Step 7)
+### 9.7 Signed support-Gram form (`linking_signed.py`, historical plan-2 Step 7)
 
 Unsigned $L$ is GF(2)-faithful; the classical diagram carries signs. With the
 $\pm1$-form signed decomposition of `lift_check.py` (scalar $\lambda_g$ and
@@ -531,10 +542,10 @@ $L^{\pm}[i,j]=\sum_{p\in m_i\cap m_j}\operatorname{coeff}_i(p)\operatorname{coef
 |---|---|---|
 | shared-face sign profile | **every** shared face cancels ($\operatorname{coeff}_i\operatorname{coeff}_j=-1$, all 12) | **[Comp]** |
 | $L^{\pm}$(Strassen) | $=\operatorname{diag}(|m_i|)-\operatorname{adj}(W_7)=2\operatorname{diag}-L$ | **[Comp]** |
-| $\det L^{\pm}$ | $13500=2^2 3^3 5^3$ (vs $18900$) — a **stricter** invariant | **[Comp]** |
+| $\det L^{\pm}$ | $13500=2^2 3^3 5^3$ (vs $18900$) — a sharper chart diagnostic | **[Comp-chart]** |
 | elementary divisors | $(1,1,1,1,5,15,180)$ | **[Comp]** |
-| mod-2 acceptance | $L^{\pm}\equiv L$ entrywise; $\det$ agrees mod 2 (reproduces unsigned invariants mod 2) | **[Comp]** |
-| isotropy-invariance | $(\det 13500,\mathrm{SNF},\sigma)$ identical on all 4 leaders | **[Comp]** |
+| mod-2 acceptance | $L^{\pm}\equiv L$ entrywise; $\det$ agrees mod 2 | **[Comp-chart]** |
+| G16 consistency | $(\det 13500,\mathrm{SNF},\sigma)$ identical on four enumerated leaders | **[Comp-chart]** |
 | signature $\sigma(L^{\pm})$ | $(7,0)$ — **still tautological** ($\operatorname{diag}-\operatorname{adj}$ is also strictly diagonally dominant $\Rightarrow$ positive-definite) | **[Comp]** |
 
 **Outcome (measured, not claimed).** The plan's "live candidate" — a
@@ -546,23 +557,23 @@ signs. Signing *does* sharpen the determinant/SNF ($18900\to13500$, dropping the
 factor 7), but it does not escape the tautological signature. Escaping it needs
 the framed/virtual route (sec.2.2) or $n\ge3$ **[Open]**.
 
-### 9.8 Orbit census (`orbit_census.py`, plan-2 Step 9)
+### 9.8 Chart-subset orbit census (`orbit_census.py`, historical plan-2 Step 9)
 
-Classification = orbit enumeration under the combinatorial isotropy.
+This is orbit enumeration under the verified cube-induced subgroup G16, not
+classification under the full tensor stabilizer.
 
 | datum | value | status |
 |---|---|---|
-| $G$ (acts on the typed $(A,B,C)$ universe) | $|G|=16$ — bipartition-preserving == naive-preserving == goal-preserving coincide (only 16 of the 48 octahedral symmetries type the $A/B/C$ sides consistently) | **[Comp]** |
+| $G16$ (acts on the typed $(A,B,C)$ chart universe) | $|G|=16$ — all cube-induced maps compatible with this construction; completeness among monomial stabilizers is not claimed | **[Comp-chart]** |
 | Pólya subset census | exact Burnside orbit counts of weight-$w$ subsets of $1000$ / $448$-goal-covering gadgets, $w=1..14$ | **[Comp]** |
 | tight-cover weight-7 leaders | the 4 leaders enumerated by `uniform_search.py` are **one orbit** under $G$ ($|\mathrm{Stab}|=4$, $|\mathrm{orbit}|\cdot|\mathrm{Stab}|=16=|G|$); this does not establish the full coset coefficient $a_7$ | **[Comp]** |
-| valid-algo orbits, $w\ge 8$ | coset-Burnside with the 64-bit syndrome constraint (identity term = # valid weight-$w$ algos, rank-hard) | **[Open]** |
+| valid-algo orbits, $w\ge 8$ | coset-Burnside with the 64-bit syndrome constraint (identity term = # valid weight-$w$ algos, not computed) | **[Open]** |
 | product-action tower | exact $G^k\rtimes S_k$ cycle data and arbitrary-subset orbit counts for $k=1,2,3$, through weight 14, on the 1000- and 448-point domains; no syndrome constraint | **[Comp]** finite census |
 | syndrome-valid tower / asymptotics | valid-algorithm counts, an infinite-level generating function, and Meinardus/Hayman hypotheses | **[Open]** |
 
-The plan's "48-element cube group" overcounts: the full octahedral group is 48,
-but only the 16 preserving the $\{\text{typeA},\text{typeB}\}$ bipartition induce a
-consistent $C$-entry map and hence act on the typed universe — and these 16 are
-exactly the naive-preserving = goal-preserving symmetries.
+Among the 48 cube symmetries tested by this construction, exactly 16 induce the
+typed chart action. This does not enumerate every monomial or linear tensor
+stabilizer.
 
 ### 9.9 Mixing obstruction (`mixing_bound.py`, plan-2 Step 10)
 
@@ -602,20 +613,18 @@ local sampler or a particular starting state remain **[Open]**.
 | genus correction | $\operatorname{genus}(K_{n,n})=\lceil(n-2)^2/4\rceil$: $n{=}2{:}0(S^2),\ n{=}3{:}1,\ n{=}4{:}1$ (TORUS, not genus 3), $n{=}5{:}3,\ n{=}6{:}4$ — genus 3 first at $n{=}5$; skein ambitions at $n{=}3,4$ both on $T^2$ | **[Comp]** |
 | rank-26 block algorithm | $\langle3,3,3\rangle$ split $i,j,k\in\{0,1\}$ (the $\langle2,2,2\rangle$ corner, done by Strassen-7 transplanted verbatim) $+$ $19$ naive fringe singletons: GF(2)-verified rank $26<27$; the first non-naive $n{=}3$ instance | **[Comp]** |
 | $L$(block-26) | block-diagonal: the $7\times7$ Strassen corner (det $18900$, SNF $(1,1,1,1,3,15,420)$, $W_7$ wheel — inherited *verbatim* from $n{=}2$) $\oplus\,I_{19}$; tight-cover; conservation identity $W=12=(\sum|m|-|\Phi|)/2$ | **[Comp]** |
-| **$n{=}3$ strict-local-min theorem** | from block-26 minus any $3$ fringe gadgets, coordinate descent (optimal single-gadget refit over *all* size-$\le4$ rank-1 forms) is a coordinate-wise fixed point at error $3$, $3/3$ restarts — the $26\to23$ reduction is non-local, generalising sec.9.4 (naive strict local min) from $n{=}2$ to $n{=}3$ | **[Comp]** |
-| Laderman-23 face graph | the plan's discriminating measurement (sec.7/8 gate: structured $\Rightarrow$ knot language extends; generic $\Rightarrow$ fails at $n{=}3$ honestly); needs the explicit 23-product decomposition (support $\le4$ **[Lit]**) — not transcribed, and provably unreachable by the local search above (rank-hard, as at $n{=}2$) | **[Open]** |
+| bounded `n=3` coordinate experiment | three named block-26-minus-3 starts (3 of 969 deletion triples) stall at coordinate-wise fixed points at error 3 under the implemented refit rule; no multi-step-path conclusion | **[Empirical chart]** |
+| Laderman-23 support-overlap graph | needs an independently published 23-product decomposition; block-26 is circular evidence and the three local runs prove no impossibility | **[Open]** |
 
 Step 8 is executed as an honest **framework plus obstruction**: the linking
 package generalises to $n{=}3$ (verified on naive-27) and now also runs on a
 *verified rank-26* algorithm (Strassen corner $+$ fringe), whose linking form is
 block-diagonal — the $n{=}2$ Strassen corner ($W_7$, det $18900$) inherited
 verbatim $+$ $19$ isolates. That structure is built in (the corner *is*
-Strassen), so it does not settle the plan's gate. The new headline is the
-**$n{=}3$ strict-local-minimum theorem**: no single-gadget move (over all
-size-$\le4$ forms) improves rank-26 toward 23 — the same obstruction sec.9.4
-proved at $n{=}2$, now confirmed at $n{=}3$, i.e. finding Laderman-23 is
-rank-hard and a global method (ISD over the $16.5\text{M}$ cap-4 universe) is
-infeasible here. The Laderman-23 *face graph* stays **[Open]**: the framework
+Strassen), so it does not settle the plan's gate. The three recorded starts
+stall under one coordinate rule; this is neither exhaustive over the 969
+deletion triples nor a path-unreachability theorem. The Laderman-23
+support-overlap graph stays **[Open]**: the framework
 is ready and auto-verifying (`analyse_algorithm` $+$ the GF(2) gate) — supply
 the $23$ $(S_A,S_B,S_C)$ triples and the full package runs. Per the plan's own
 gate (sec.8), if a transcribed Laderman-23 returns a **generic** face graph,
@@ -651,13 +660,14 @@ This is a restricted input family, not the complete output-weight-64 shell.
 Likewise, the four tight-cover weight-7 solutions already enumerated are not
 known to equal the full coefficient $a_7$.
 
-The linking rate $\rho(A)=\log\det L(A)/r(A)$ is Kronecker-additive and a
-rank-weighted mean under direct sum **[Comp]**. Numerically,
+The chart rate $\rho(A)=\log\det L(A)/r(A)$ is Kronecker-additive for the
+recorded representatives and a rank-weighted mean under direct sum
+**[Comp-chart]**. Numerically,
 $\rho(\mathrm{naive})=0$, $\rho(\mathrm{Strassen})\approx1.4067$,
 $\rho(\mathrm{block\text{-}26})\approx0.3787$, and
 $\rho(\mathrm{Strassen}^{\otimes2})\approx2.8134$. It is an
-unsigned-support invariant, not an established asymptotic-spectrum
-separation.
+unsigned-support statistic, not an algorithm invariant or an established
+asymptotic-spectrum separation.
 
 ## 10. Files
 
@@ -675,14 +685,14 @@ separation.
 | `sufficiency.py` | Step 2: sufficiency as an instrument (restriction scan; even-parity finding) |
 | `verify_closure.py` | minimal-closure search settling the {M3,M5} weight-5 fact |
 | `u2_syzygies_w4.json` | persisted 34 500 short-syzygy toggle vectors (wt-3/4) for Step 5 |
-| `syzygy_basis.py` | Step 3 (corrected): GF(2) move-atom basis (all wt-3) + $d^{*}$ anchor + strict-local-min theorem |
+| `syzygy_basis.py` | GF(2) move-atom basis + $d^{*}$ anchor + exact nondecreasing/24-neutral one-toggle profile; bounded beam empirical |
 | `isd_decode.py` | Step 5: genuine Dumer split-syndrome ISD (syndrome-agnostic) + goal-sparse MITM baseline + de Groote symmetry fixing |
 | `lift_check.py` | GF(2)$\to\mathbb{Q}$ classical-validity gate: general ±1-form signed solver (necessity + solver; U₃ SAT/ILP open) |
-| `geometry_score.py` | Correction #6: geometry as a destination signal (Σω internal weight, $W_7$-fidelity; isotropy-invariance, dynamic range) |
+| `geometry_score.py` | historical sparse-chart destination diagnostics (Σω, $W_7$-fidelity; G16 consistency and sampled dynamic range) |
 | `operad_dp.py` | Step 4: Kronecker DP with cached optima + [Lit] seed; builds+verifies composite-$N$ algorithms (bound vs built) |
-| `knot_invariants.py` | plan-2 Step 6: Goeritz linking form $L$/det/SNF, Kronecker multiplicativity, Gordian $u(d^*)\le11$ **[Comp, certificate `u_dstar_witness.pkl`]** (monotone descent impossible), sec.4 conservation law |
+| `knot_invariants.py` | historical sparse-chart support Gram $L$/det/SNF, Kronecker identity, short-move length $\le11$ **[Comp, certificate `u_dstar_witness.pkl`]**, bounded restart experiment, sec.4 conservation law |
 | `linking_signed.py` | plan-2 Step 7: signed linking form $L^{\pm}=\operatorname{diag}-\operatorname{adj}(W_7)$; $\det 13500$, SNF $(1,1,1,1,5,15,180)$; mod-2-acceptance; signature $(7,0)$ stays tautological |
-| `laderman_link.py` | plan-2 Step 8: n=3 linking machinery generalised to 729-dim (verified on naive-27); genus correction (n=4 torus); **verified rank-26 block algorithm** (Strassen corner + fringe; $L$ block-diagonal, det 18900 inherited); **$n{=}3$ strict-local-min theorem** (coordinate descent over all size-$\le4$ forms stuck at error 3); Laderman-23 face graph **[Open]** (auto-verifying GF(2) gate) |
+| `laderman_link.py` | n=3 support-overlap machinery; rank-26 block control; three explicitly scoped coordinate-descent starts; independent rank-23 corpus gate remains **[Open]** here |
 | `gadget_isotropy.py` | shared import-safe, verified 16-element U₂ gadget/tensor action used by the sparse-character and tower censuses |
 | `orbit_census.py` | plan-2 Step 9: exact level-1 Pólya subset census under the shared $|G|=16$ action; four tight-cover weight-7 leaders form one orbit; complete valid-algorithm census **[Open]** |
 | `mixing_bound.py` | plan-2 Step 10: character averages prove gap $\le9/1150$ and relaxation $\ge1150/9$; support counting plus Kac proves a conservative stationary conditioned recurrence interval $\ge2^{878}$ for weight $\le7$, not an arbitrary-start hitting bound |

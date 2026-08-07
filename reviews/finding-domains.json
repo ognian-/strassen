@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "events": [
+    {
+      "sequence": 0, "event": "legacy_closed", "phase": 0,
+      "role": "architecture", "reviewed_deliverables": ["P0-PLAN"],
+      "review_id": "PLAN-ARCH-2", "finding_ids": ["PLAN-ARCH-1"],
+      "disposition": "closed"
+    },
+    {
+      "sequence": 1, "event": "legacy_closed", "phase": 0,
+      "role": "mathematics_scope", "reviewed_deliverables": ["P0-PLAN"],
+      "review_id": "PLAN-COVERAGE-2", "finding_ids": ["PLAN-COVERAGE-1"],
+      "disposition": "closed"
+    },
+    {
+      "sequence": 2, "event": "legacy_closed", "phase": 0,
+      "role": "engineering", "reviewed_deliverables": ["P0-PLAN"],
+      "review_id": "PLAN-FEASIBILITY-2", "finding_ids": ["PLAN-FEASIBILITY-1"],
+      "disposition": "closed"
+    },
+    {
+      "sequence": 3, "event": "legacy_closed", "phase": 0,
+      "role": "engineering",
+      "reviewed_deliverables": ["P0-ERRATA", "P0-CLAIMS", "P0-STATUS", "P0-VERIFY", "P0-DOCS", "P0-LIVE-REPORTS", "P0-HISTORICAL-REPORTS"],
+      "review_id": "P0-ENG-2",
+      "finding_ids": ["P0-ENG-COMMAND-BINDING", "P0-ENG-LEDGER-COVERAGE", "P0-ENG-LIVE-MANIFEST", "P0-ENG-OPTIMIZATION-SAFETY"],
+      "disposition": "closed"
+    },
+    {
+      "sequence": 4, "event": "legacy_closed", "phase": 0,
+      "role": "mathematics_scope",
+      "reviewed_deliverables": ["P0-ERRATA", "P0-CLAIMS", "P0-STATUS", "P0-VERIFY", "P0-DOCS", "P0-LIVE-REPORTS", "P0-HISTORICAL-REPORTS"],
+      "review_id": "P0-MATH-3",
+      "finding_ids": ["P0-MATH-001", "P0-COV-001", "P0-VER-001", "P0-SCOPE-001", "P0-DOC-001", "P0-REG-001", "P0-WORDING-001"],
+      "disposition": "closed"
+    },
+    {
+      "sequence": 5, "event": "legacy_closed", "phase": 0,
+      "role": "adversarial_certificate",
+      "reviewed_deliverables": ["P0-ERRATA", "P0-CLAIMS", "P0-STATUS", "P0-VERIFY", "P0-DOCS", "P0-LIVE-REPORTS", "P0-HISTORICAL-REPORTS"],
+      "review_id": "P0-ADV-3",
+      "finding_ids": ["P0-ADV-001", "P0-ADV-002", "P0-ADV-003", "P0-ADV-003-R1", "P0-ADV-004", "P0-ADV-005", "P0-ADV-006", "P0-ADV-007", "P0-ADV-008", "P0-ADV-009", "P0-ADV-010", "P0-ADV-011"],
+      "disposition": "closed"
+    },
+    {
+      "sequence": 6, "event": "legacy_closed", "phase": 0,
+      "role": "engineering",
+      "reviewed_deliverables": ["P0-ERRATA", "P0-CLAIMS", "P0-STATUS", "P0-VERIFY", "P0-DOCS", "P0-LIVE-REPORTS", "P0-HISTORICAL-REPORTS"],
+      "review_id": "P0-ENG-3", "finding_ids": ["P0-ENG-CMD-SUBSTITUTION"],
+      "disposition": "closed"
+    },
+    {
+      "sequence": 7, "event": "legacy_closed", "phase": 1,
+      "role": "mathematics_scope", "reviewed_deliverables": ["P1-CORE"],
+      "review_id": "P1-MATH-FINAL",
+      "finding_ids": ["P1-MATH-001", "P1-SCOPE-001", "P1-SCOPE-002", "P1-IO-STRICT-001"],
+      "disposition": "closed"
+    },
+    {
+      "sequence": 8, "event": "legacy_closed", "phase": 1,
+      "role": "engineering", "reviewed_deliverables": ["P1-CORE"],
+      "review_id": "P1-ENG-FINAL",
+      "finding_ids": ["P1-ENG-SOURCE-MEMBERSHIP", "P1-ENG-TARGET-INVARIANTS", "P1-ENG-TERM-LOCUS", "P1-ENG-RESOURCE-BOUNDS", "P1-ENG-BASIS-LABELS", "P1-ENG-JSON-VERSION", "P1-ENG-RESOURCE-BOUNDS-R2", "P1-ENG-PROVENANCE-TYPES", "P1-ENG-RESOURCE-BOUNDS-R3", "P1-ENG-RESOURCE-BOUNDS-R4", "P1-ENG-RESOURCE-BOUNDS-R4-R1"],
+      "disposition": "closed"
+    },
+    {
+      "sequence": 9, "event": "legacy_closed", "phase": 2,
+      "role": "mathematics_scope", "reviewed_deliverables": ["P2-INTRINSIC"],
+      "review_id": "P2-MATH-FINAL", "finding_ids": ["P2-SCOPE-ORIENTED-WITNESS-001"],
+      "disposition": "closed"
+    },
+    {
+      "sequence": 10, "event": "legacy_closed", "phase": 2,
+      "role": "engineering", "reviewed_deliverables": ["P2-INTRINSIC"],
+      "review_id": "P2-ENG-FINAL",
+      "finding_ids": ["P2-ENG-RESOURCE-001", "P2-ENG-RESOURCE-002", "P2-ENG-BOUND-003", "P2-ENG-LABELS-004", "P2-ENG-ORIENTED-005", "P2-ENG-ORIENTED-005-R1"],
+      "disposition": "closed"
+    },
+    {
+      "sequence": 11, "event": "legacy_closed", "phase": 3,
+      "role": "engineering", "reviewed_deliverables": ["P3-FINITE-NF", "P3-DEFORMATION"],
+      "review_id": "P3-ENG-FINAL",
+      "finding_ids": ["P3-ENG-RESOURCE-001", "P3-ENG-STABILIZER-EMPTY-001", "P3-ENG-REALIZATION-SCHEMA-001", "P3-ENG-CERT-TYPES-001", "P3-ENG-DEFORMATION-INPUT-001"],
+      "disposition": "closed"
+    },
+    {
+      "sequence": 12, "event": "legacy_closed", "phase": 4,
+      "role": "adversarial_certificate", "reviewed_deliverables": ["P4-RELATIONS", "P4-HIGHER", "P4-PROP"],
+      "review_id": "P4-CERT-FINAL",
+      "finding_ids": ["P4-CERT-PROP-KIND-001", "P4-CERT-RESOURCE-001", "P4-CERT-LAURENT-SCHEMA-001", "P4-CERT-PROP-ATOM-003", "P4-CERT-PROP-SCHEMA-002"],
+      "disposition": "closed"
+    },
+    {
+      "sequence": 13, "event": "legacy_closed", "phase": 4,
+      "role": "engineering", "reviewed_deliverables": ["P4-RELATIONS", "P4-HIGHER", "P4-PROP"],
+      "review_id": "P4-ENG-FINAL",
+      "finding_ids": ["P4-ENG-RESOURCE-001", "P4-ENG-RESOURCE-001-R2", "P4-ENG-RELATION-STRICT-001", "P4-ENG-RELATION-STRICT-001-R2", "P4-ENG-RELATION-STRICT-001-R3", "P4-ENG-RELATION-STRICT-001-R4", "P4-ENG-PROP-REWRITE-001", "P4-ENG-HIGHER-INTEGRITY-001", "P4-ENG-DOMAIN-001", "P4-ENG-DOMAIN-001-R2"],
+      "disposition": "closed"
+    },
+    {
+      "sequence": 14, "event": "legacy_closed", "phase": 5,
+      "role": "mathematics_scope", "reviewed_deliverables": ["P5-ENCODERS"],
+      "review_id": "P5-MATH-FINAL",
+      "finding_ids": ["P5-MATH-CTX", "P5-MATH-LIT", "P5-MATH-SUB", "P5-MATH-SER"],
+      "disposition": "closed"
+    },
+    {
+      "sequence": 15, "event": "legacy_closed", "phase": 5,
+      "role": "engineering", "reviewed_deliverables": ["P5-ENCODERS"],
+      "review_id": "P5-ENG-FINAL",
+      "finding_ids": ["P5-ENG-VERIFIER-CANONICAL-001", "P5-ENG-ITERATOR-001", "P5-ENG-REPORT-001", "P5-ENG-DOMAIN-001", "P5-ENG-DOMAIN-002", "P5-ENG-MANIFEST-001", "P5-ENG-RESOURCE-002"],
+      "disposition": "closed"
+    },
+    {
+      "sequence": 16, "event": "legacy_closed", "phase": 6,
+      "role": "mathematics_scope", "reviewed_deliverables": ["P6-N3"],
+      "review_id": "P6-MATH-FINAL", "finding_ids": ["P6-MATH-F001"],
+      "disposition": "closed"
+    },
+    {
+      "sequence": 17, "event": "legacy_closed", "phase": 6,
+      "role": "adversarial_certificate", "reviewed_deliverables": ["P6-N3"],
+      "review_id": "P6-CERT-FINAL", "finding_ids": ["P6-MATH-F001"],
+      "disposition": "closed"
+    },
+    {
+      "sequence": 18, "event": "legacy_closed", "phase": 6,
+      "role": "engineering", "reviewed_deliverables": ["P6-N3"],
+      "review_id": "P6-ENG-FINAL", "finding_ids": ["P6-ENG-F001", "P6-ENG-F002"],
+      "disposition": "closed"
+    },
+    {
+      "sequence": 19, "event": "legacy_closed", "phase": 7,
+      "role": "mathematics_scope",
+      "reviewed_deliverables": ["P7-CHART-CONTEXT", "P7-U3-LIFT", "P7-BOUNDED-INTERFACES", "P7-VISUALIZATION", "P7-RESEARCH"],
+      "review_id": "P7-MATH-FINAL", "finding_ids": ["P7-MATH-F001"],
+      "disposition": "closed"
+    },
+    {
+      "sequence": 20, "event": "legacy_closed", "phase": 7,
+      "role": "adversarial_certificate",
+      "reviewed_deliverables": ["P7-CHART-CONTEXT", "P7-U3-LIFT", "P7-BOUNDED-INTERFACES", "P7-VISUALIZATION", "P7-RESEARCH"],
+      "review_id": "P7-CERT-FINAL", "finding_ids": ["P7-CERT-F001", "P7-CERT-F002"],
+      "disposition": "closed"
+    },
+    {
+      "sequence": 21, "event": "legacy_closed", "phase": 7,
+      "role": "engineering",
+      "reviewed_deliverables": ["P7-CHART-CONTEXT", "P7-U3-LIFT", "P7-BOUNDED-INTERFACES", "P7-VISUALIZATION", "P7-RESEARCH"],
+      "review_id": "P7-ENG-FINAL",
+      "finding_ids": ["P7-ENG-F001", "P7-ENG-F002", "P7-ENG-F003", "P7-ENG-F004", "P7-ENG-F005", "P7-ENG-F006"],
+      "disposition": "closed"
+    },
+    {
+      "sequence": 22, "event": "opened", "phase": 8,
+      "role": "mathematics_scope", "reviewed_deliverables": ["P8-INTEGRATION"],
+      "review_id": "P8-MATH-1", "finding_ids": ["P8-MATH-F001"],
+      "disposition": "open"
+    },
+    {
+      "sequence": 23, "event": "opened", "phase": 8,
+      "role": "engineering", "reviewed_deliverables": ["P8-INTEGRATION"],
+      "review_id": "P8-ENG-1",
+      "finding_ids": ["P8-ENG-F001", "P8-ENG-F002", "P8-ENG-F003", "P8-ENG-F004", "P8-ENG-F005", "P8-ENG-F006", "P8-ENG-F007"],
+      "disposition": "open"
+    },
+    {
+      "sequence": 24, "event": "opened", "phase": 8,
+      "role": "engineering", "reviewed_deliverables": ["P8-INTEGRATION"],
+      "review_id": "P8-ENG-2", "finding_ids": ["P8-ENG-F006-R1"],
+      "disposition": "open"
+    },
+    {
+      "sequence": 25, "event": "closed", "phase": 8,
+      "role": "mathematics_scope", "reviewed_deliverables": ["P8-INTEGRATION"],
+      "review_id": "P8-MATH-FINAL", "finding_ids": ["P8-MATH-F001"],
+      "disposition": "closed"
+    },
+    {
+      "sequence": 26, "event": "closed", "phase": 8,
+      "role": "engineering", "reviewed_deliverables": ["P8-INTEGRATION"],
+      "review_id": "P8-ENG-FINAL",
+      "finding_ids": ["P8-ENG-F001", "P8-ENG-F002", "P8-ENG-F003", "P8-ENG-F004", "P8-ENG-F005", "P8-ENG-F006", "P8-ENG-F006-R1", "P8-ENG-F007"],
+      "disposition": "closed"
+    }
+  ]
+}

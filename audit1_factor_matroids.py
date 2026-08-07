@@ -4,8 +4,8 @@ audit1_factor_matroids.py -- machine verification of the external review's
 central claims (audit-1.md, Findings E/F):
 
   1. FACTOR MATROIDS of Strassen's 7 terms, over Q, from the canonical forms
-     in gadget_group.py (imported with output suppressed; gadget_group.py is
-     itself [Comp]).  For each factor family f in {A,B,C}:
+     in gadget_group.py (imported with output suppressed). For each factor
+     family f in {A,B,C}:
        - rank(matroid) = 4;
        - 3-circuits exactly as the review's table:
            A: {1,2,6},{1,3,4},{1,5,7}   matchings on {M2..M7}: (26,34,57)
@@ -18,14 +18,14 @@ central claims (audit-1.md, Findings E/F):
      direct edge and the three length-2 paths = the factor's matching pairs.
      Certified by comparing rank functions on ALL 2^7 subsets (the graphic
      matroid is represented by the signed incidence matrix over Q).
-  3. COLORED UNION: the three matchings' union is K_{3,3} with bipartition
+  3. LABELED-FIXTURE COLORED UNION: the three matchings' union is K_{3,3} with bipartition
      {M2,M3,M7} |_| {M4,M5,M6}; the project's rim cycle
      M2-M4-M7-M5-M3-M6-M2 is Hamiltonian in it.
   4. QUIVER RANK PROFILES (sandwich-invariant): M1 = (2,2,2),
      M2..M7 = (1,1,1), where a form's profile is the matrix rank of its 2x2
      coefficient matrix U, V, W (representation of the cyclic quiver
      P --U--> Q --V--> R --W--> P).
-  5. DESCENT COUNTEREXAMPLE FOR THE LINKING MATRIX (the review's decisive
+  5. DESCENT COUNTEREXAMPLE FOR THE SUPPORT GRAM MATRIX (the review's decisive
      point): L = X^T X (X = 64x7 binary support-incidence) holds in the
      project's sparse chart, but a sandwich transform
        A' = P A Q^{-1},  B' = Q B R^{-1},  C' = P C R^{-1}
@@ -190,7 +190,7 @@ rim_edges = {tuple(sorted(e)) for e in zip(rim, rim[1:] + rim[:1])}
 require(rim_edges <= cross, "rim not inside the colored union")
 print(f"  union = all 9 cross edges of {{M2,M3,M7}} |_| {{M4,M5,M6}}  [ok]")
 print("  rim M2-M4-M7-M5-M3-M6-M2:", sorted(tuple(f"M{i+1}" for i in e)
-      for e in rim_edges), "= Hamiltonian 6-cycle in the intrinsic K_{3,3}  [ok]")
+      for e in rim_edges), "= Hamiltonian 6-cycle in the labeled K_{3,3} fixture  [ok]")
 
 print()
 print("=" * 72)
@@ -219,7 +219,7 @@ print("  M1 profile (2,2,2); M2..M7 profiles (1,1,1)  [ok]")
 
 print()
 print("=" * 72)
-print("5. THE LINKING MATRIX DOES NOT DESCEND; THE MATROIDS DO")
+print("5. THE SUPPORT GRAM MATRIX DOES NOT DESCEND; THE MATROIDS DO")
 print("=" * 72)
 
 # --- 5a. L = X^T X in the project's sparse chart -------------------------------
@@ -241,6 +241,13 @@ def support_cells():
 X = support_cells()
 L = [[sum(X[c][i] * X[c][j] for c in range(64)) for j in range(7)]
      for i in range(7)]
+sparse_coverage_profile = sorted(sum(row) for row in X)
+sparse_overlap_degrees = sorted(
+    sum(1 for j in range(7) if i != j and L[i][j] > 0)
+    for i in range(7)
+)
+require(sparse_overlap_degrees == [3, 3, 3, 3, 3, 3, 6],
+        "sparse positive-overlap graph is not the labeled W7 fixture")
 
 
 def det_int(M):
@@ -317,53 +324,94 @@ def transform(g):
     return Ut, Vt, Wt
 
 
-# algorithm identity of the transform: sum_i tr(Ut_i^T A) tr(Vt_i^T B) Wt_i = AB
-for A in ([[Fraction(2), Fraction(-1)], [Fraction(0), Fraction(3)]],
-          [[Fraction(1), Fraction(5)], [Fraction(-2), Fraction(4)]]):
-    for B in ([[Fraction(0), Fraction(7)], [Fraction(1), Fraction(-3)]],
-              [[Fraction(6), Fraction(1)], [Fraction(2), Fraction(2)]]):
-        acc = [[Fraction(0)] * 2 for _ in range(2)]
-        for g in STRAS:
-            Ut, Vt, Wt = transform(g)
-            a = sum(Ut[r][s] * A[r][s] for r in range(2) for s in range(2))
-            b = sum(Vt[r][s] * B[r][s] for r in range(2) for s in range(2))
-            for r in range(2):
-                for s in range(2):
-                    acc[r][s] += a * b * Wt[r][s]
-        require(acc == mm(A, B), "sandwich transform broke the algorithm")
-print("  transformed 7-term decomposition still satisfies  sum = AB  over Q  [ok]")
+def tensor_of_matrix_terms(matrix_terms):
+    """All 64 coefficients in the fixed A/B/C coordinate convention."""
+    out = [Fraction(0)] * 64
+    for U, V, W in matrix_terms:
+        for ai, a_name in enumerate(A_NAMES):
+            ar, ac = divmod(ai, 2)
+            for bi, b_name in enumerate(B_NAMES):
+                br, bc = divmod(bi, 2)
+                for ci, c_name in enumerate(C_NAMES):
+                    cr, cc = divmod(ci, 2)
+                    out[gg.POS(a_name, b_name, c_name)] += (
+                        U[ar][ac] * V[br][bc] * W[cr][cc])
+    return out
+
+
+# Coefficientwise algorithm identity, not a sample of input matrices.
+transformed_terms = [transform(g) for g in STRAS]
+transformed_tensor = tensor_of_matrix_terms(transformed_terms)
+require(transformed_tensor == [Fraction(x) for x in gg.GOAL],
+        "sandwich transform broke at least one of the 64 Brent coefficients")
+print("  transformed decomposition satisfies all 64 Brent coefficients over Q  [ok]")
+
+# Mutation test: the checker must reject a one-coefficient corruption.
+bad_terms = [(list(map(list, U)), list(map(list, V)), list(map(list, W)))
+             for U, V, W in transformed_terms]
+bad_terms[0][0][0][0] += 1
+require(tensor_of_matrix_terms(bad_terms) != [Fraction(x) for x in gg.GOAL],
+        "coefficientwise checker accepted a corrupted sandwich image")
+print("  one-coefficient corrupted image is rejected  [negative control ok]")
 
 # --- 5c. densification kills det L; matroids survive -----------------------------
 # resample (bounded, deterministic) until the transform is fully densifying:
 # the identity above holds for EVERY (P,Q,R), so any dense sample suffices.
 full = False
+dense_terms = None
 for _ in range(200):
-    if all(transform(g)[k][r][s] != 0 for g in STRAS for k in range(3)
+    candidate_terms = [transform(g) for g in STRAS]
+    if all(candidate_terms[i][k][r][s] != 0 for i in range(7) for k in range(3)
            for r in range(2) for s in range(2)):
         full = True
+        dense_terms = candidate_terms
         break
     P, Pinv = rand_inv()
     Q, Qinv = rand_inv()
     R, Rinv = rand_inv()
 require(full, "no fully densifying transform found in 200 tries")
+require(tensor_of_matrix_terms(dense_terms) == [Fraction(x) for x in gg.GOAL],
+        "the dense sandwich image fails the 64 Brent coefficients")
 print("  all 21 forms of the transform are fully supported (dense 2x2)  [ok]")
+print("  that same dense image satisfies all 64 Brent coefficients  [ok]")
+dense_bad_terms = [(list(map(list, U)), list(map(list, V)), list(map(list, W)))
+                   for U, V, W in dense_terms]
+dense_bad_terms[0][0][0][0] += 1
+require(tensor_of_matrix_terms(dense_bad_terms) != [Fraction(x) for x in gg.GOAL],
+        "coefficientwise checker accepted a corrupted dense image")
+print("  dense one-coefficient corruption is rejected  [negative control ok]")
 require(det_int([[64] * 7 for _ in range(7)]) == 0, "det(64 J_7) != 0")
 print(f"  dense chart:   L' = 64 J_7,  det L' = 0   (was {d_sparse})  [demonstrated]")
+dense_coverage_profile = [7] * 64
+dense_overlap_degrees = [6] * 7
+require(dense_coverage_profile != sparse_coverage_profile,
+        "support-coverage multiplicities did not change after densification")
+require(dense_overlap_degrees != sparse_overlap_degrees,
+        "positive-overlap face graph did not change after densification")
+print("  support-coverage profile and W7 overlap graph also change (dense graph K7)  [ok]")
 
 for f in "ABC":
     vecs_t = []
-    for g in STRAS:
-        m = transform(g)[{"A": 0, "B": 1, "C": 2}[f]]
+    for transformed_gadget in dense_terms:
+        m = transformed_gadget[{"A": 0, "B": 1, "C": 2}[f]]
         vecs_t.append([m[0][0], m[0][1], m[1][0], m[1][1]])
     require(circuits_of(vecs_t) == circuits_of(mats[f]),
             f"factor {f}: circuits changed under equivalence!")
     print(f"  factor {f}: identical circuit set after the sandwich transform  [ok]")
 
+# Mutation test for the matroid extractor itself: a zero first A-vector creates
+# a loop and therefore must change the circuit set.
+bad_a_vecs = [row[:] for row in mats["A"]]
+bad_a_vecs[0] = [Fraction(0)] * 4
+require(circuits_of(bad_a_vecs) != circuits_of(mats["A"]),
+        "factor-matroid checker accepted a zero-vector mutation")
+print("  zero-vector matroid mutation changes the circuit set  [negative control ok]")
+
 print()
-print("ALL AUDIT-1 STRUCTURE CLAIMS VERIFIED [Comp]")
+print("REGISTERED PHASE-0 FIXTURE CHECKS: PASS")
 print("  - rank-4 factor matroids with the review's exact circuit tables")
 print("  - graphic model K_{2,3}+edge certified on all 128 subsets per factor")
-print("  - colored union = K_{3,3}; rim = Hamiltonian 6-cycle")
+print("  - labeled Strassen-fixture colored union = K_{3,3}; rim = Hamiltonian 6-cycle")
 print("  - quiver rank profiles M1=(2,2,2), M2..M7=(1,1,1)")
 print("  - det L = 18900 is chart-dep.; generic sandwich -> L = 64 J_7, det 0")
-print("  - factor matroids (and only they) survive the equivalence")
+print("  - factor matroids survive the equivalence; no exclusivity is claimed")

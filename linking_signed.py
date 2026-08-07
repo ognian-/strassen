@@ -1,20 +1,23 @@
 #!/usr/bin/env python3
 """
-linking_signed.py -- Step 7 (plan-2.md): the SIGNED linking form L(+/-).
+linking_signed.py -- signed support-Gram diagnostic L(+/-) in one sparse chart.
 
-knot_invariants.py computed the UNSIGNED Goeritz matrix L[i,j]=|m_i & m_j|
-(GF(2)-faithful). Classical knot diagrams carry SIGNS at crossings, and the
-plan flags the signed signature as "the one live candidate for a nontrivial
-real invariant": the unsigned L is strictly diagonally dominant hence positive
-definite, so its Z-signature is tautological (=r). Signing the shared faces
-can break positive-definiteness and yield a genuine signature.
+The legacy linking terminology is mnemonic only. No embedded link or
+Reidemeister correspondence is constructed, and these matrices are not known
+to descend to algorithm equivalence.
+
+knot_invariants.py computed the unsigned support Gram matrix
+L[i,j]=|m_i & m_j|. The historical plan borrowed signs from knot terminology;
+here they only refine the representative-level support calculation. The
+unsigned L is strictly diagonally dominant, so its Z-signature is tautological
+(=r); the signed calculation measures whether that changes in this fixture.
 
 Construction (plan sec.7 Step 7):
   lift_check.py supplies, for any 7-gadget support that lifts over Q, a full
   +-1-form signed decomposition (per-form signs + per-gadget scalar lambda).
   The signed coefficient of gadget g at a cell p is
         coeff_g(p) = lambda_g * a_sign[a] * b_sign[b] * c_sign[c]   in {+1,-1},
-  and the signed linking form is
+  and the signed support-Gram form is
         L+-[i,j] = sum_{p in m_i cap m_j} coeff_i(p) * coeff_j(p)         (off-diag)
         L+-[i,i] = sum_{p in m_i} coeff_i(p)^2 = |m_i|                    (self-framing)
 
@@ -24,12 +27,11 @@ Deliverables:
   - the Gordon-Litherland-style signature sigma(L+-) = pos - neg eigenvalues,
     compared to the tautological unsigned sigma(L)=7;
   - mod-2 acceptance: L+- == L (mod 2) on every entry, hence det/SNF/rank mod 2
-    reproduce the unsigned invariants (knot_invariants.py sec.A);
-  - isotropy-invariance: identical (det, SNF, signature) on all 4 leaders, each
-    signed-decomposed independently by the solver.
+    reproduce the unsigned diagnostics (knot_invariants.py sec.A);
+  - G16 consistency: identical (det, SNF, signature) on the four enumerated
+    leaders, each signed-decomposed independently by the solver.
 
-Outcome is honestly labelled [Open]: whether sigma(L+-) is a nontrivial real
-invariant is *what this script measures*; we report the number, not a claim.
+Outcome is a chart measurement only; it is not an algorithm invariant.
 """
 import contextlib, io, itertools, math
 from fractions import Fraction as F
@@ -40,6 +42,7 @@ with contextlib.redirect_stdout(io.StringIO()):
                             signed_lift_solver, signed_box, stras_idx)
 from isd_decode import decode_w7_goalsparse
 from gadget_universe import pop
+from verification import require
 
 n, N2 = 2, 4
 
@@ -165,7 +168,7 @@ def unsigned_link_matrix(indices):
 def signed_decomp(indices):
     """Run the +-1-form solver on `indices`; return (combo_list, lam_list)."""
     ok, combo, lam = signed_lift_solver(list(indices))
-    assert ok, "support does not lift over Q -- no signed decomposition"
+    require(ok, "support does not lift over Q -- no signed decomposition")
     return combo, [int(x) for x in lam]
 
 
@@ -182,7 +185,7 @@ def report(label, indices, Lpm):
 
 
 print("=" * 74)
-print("STEP 7 -- SIGNED LINKING FORM L+-  (signs from lift_check.py solver)")
+print("STEP 7 -- SIGNED SUPPORT-GRAM FORM L+- (SPARSE-CHART ONLY)")
 print("=" * 74)
 print("coeff_g(p) = lambda_g * a_sign * b_sign * c_sign in {+1,-1};")
 print("L+-[i,j]   = sum_{p in m_i cap m_j} coeff_i(p) coeff_j(p).")
@@ -194,7 +197,7 @@ _, _, _, naive_idx, *_ = build_universe(2, cap=2)
 Ln = unsigned_link_matrix(naive_idx)
 print("--- naive 8 (singletons: no shared faces) ---")
 report("naive 8", naive_idx, Ln)
-print("  -> L+- = L = I_8 : the unlink (det 1, signature 8).\n")
+print("  -> L+- = L = I_8 : disjoint-support singleton baseline.\n")
 
 # ---- Strassen 7: signed ----
 print("--- Strassen 7 (canonical): signed decomposition ---")
@@ -247,30 +250,30 @@ print(f"  shared-face sign profile: {reinforce} reinforcing (+1), {cancel} cance
       f"[of {reinforce + cancel} total].")
 print(f"  -> every shared face cancels: L+- = diag(|m_i|) - adjacency(W_7) = 2*diag - L.")
 
-# ---- isotropy-invariance over the 4 leaders (each signed independently) ----
-print("\n--- isotropy-invariance: all 4 weight-7 leaders, signed independently ---")
+# ---- G16 consistency over the 4 leaders (each signed independently) ----
+print("\n--- G16 consistency: all 4 weight-7 leaders, signed independently ---")
 leaders = sorted((frozenset(s) for s in decode_w7_goalsparse()),
                  key=lambda s: tuple(sorted(s)))
-print(f"  {len(leaders)} leaders (the de Groote orbit).")
+print(f"  {len(leaders)} enumerated leaders (one recorded G16 orbit).")
 inv = []
 for li, leader in enumerate(leaders):
     idx = sorted(leader)
     combo_l, lam_l = signed_decomp(idx)
     Ll = signed_link_matrix(idx, combo_l, lam_l)
     inv.append(report(f"leader {li + 1}", idx, Ll))
-print(f"\n  isotropy-invariance of (det, elem.div, signature) on 4 leaders: "
+print(f"\n  G16 consistency of (det, elem.div, signature) on 4 leaders: "
       f"{len(set(inv)) == 1}  -> {inv[0] if len(set(inv)) == 1 else inv}")
 
 print("\n--- VERDICT (Step 7) ---")
 print(f"mod-2 acceptance (L+- == L mod 2 entrywise): {agree_mod2}; det agrees mod 2 "
       f"({det_u}->{det_s}). The signed form is a genuine refinement: det {det_u}->{det_s},")
-print(f"  elem.div {ed_u} -> {ed_s} -- a STRICTER invariant than the unsigned L (isotropy-")
-print(f"  invariant on all 4 leaders: {inv}). The signature specifically is TAUTOLOGICAL in")
+print(f"  elem.div {ed_u} -> {ed_s} -- a sharper chart diagnostic than unsigned L (")
+print(f"  constant on the four recorded G16-related fixtures: {inv}). The signature is TAUTOLOGICAL in")
 print(f"  BOTH forms: sigma(L)={sig_u}=sigma(L+-)={sig_s}. Reason: every shared face")
 print("  cancels (coeff_i*coeff_j=-1), so L+- = diag - adj(W_7) is STILL strictly diagonally")
 print("  dominant (hub 8>6, rim 4>3) -> positive-definite -> sigma = r = 7. The 'live")
 print("  candidate' (a nontrivial real signature) is therefore NOT realised at n=2:")
 print("  diagonal-dominance kills Gordon-Litherland signature bounds for BOTH signs.")
-print("Honest status: measured, not claimed. The discriminating content at n=2 stays in")
+print("Honest status: chart measurement, not an algorithm invariant. The representative-level content stays in")
 print("  det/SNF (now signed-sharper) + the mod-2 face graph; escaping the tautological")
 print("  signature needs the framed/virtual route or n>=3 [Open].")

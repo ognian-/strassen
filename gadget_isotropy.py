@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Import-safe 16-element goal isotropy for the U2 gadget universe.
+"""Import-safe 16-element cube-induced subgroup for the U2 gadget universe.
 
 The older construction lives inside scripts with import-time reports.  This
 module exposes the same action without output or census work at import time.
@@ -204,10 +204,28 @@ def get_u2_isotropy() -> U2Isotropy:
 
 
 def main() -> None:
-    action = get_u2_isotropy()
-    print("U2 goal isotropy: PASS")
+    action, masks, goal = _build_u2_isotropy()
+    validate_u2_isotropy(action, masks, goal)
+
+    # Mutation fixture: duplicate a paired action element.  This preserves the
+    # tuple lengths but must fail the distinctness/group gate, including under
+    # ``python -O``.
+    bad_action = U2Isotropy(
+        action.gadget_permutations[:-1] + (action.gadget_permutations[0],),
+        action.tensor_permutations[:-1] + (action.tensor_permutations[0],),
+        action.goal_covering_indices,
+    )
+    rejected = False
+    try:
+        validate_u2_isotropy(bad_action, masks, goal)
+    except IsotropyVerificationError:
+        rejected = True
+    require(rejected, "duplicate-action mutation was not rejected")
+
+    print("U2 cube-induced chart subgroup: PASS")
     print(f"order={action.order}, gadgets=1000, tensor_coordinates=64, "
           f"goal_covering={len(action.goal_covering_indices)}")
+    print("duplicate-action mutation: REJECTED")
 
 
 if __name__ == "__main__":

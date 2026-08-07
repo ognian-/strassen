@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "deliverable_id": "P4-RELATIONS",
+      "date": "2026-08-06",
+      "result": "pass",
+      "commands": [
+        {"command": "python phase4_checks.py", "result": "pass"},
+        {"command": "python -O phase4_checks.py", "result": "pass"}
+      ],
+      "review_ids": ["P4-MATH-FINAL", "P4-ENG-FINAL", "P4-CERT-FINAL"]
+    },
+    {
+      "deliverable_id": "P4-HIGHER",
+      "date": "2026-08-06",
+      "result": "pass",
+      "commands": [
+        {"command": "python phase4_checks.py", "result": "pass"},
+        {"command": "python -O phase4_checks.py", "result": "pass"}
+      ],
+      "review_ids": ["P4-MATH-FINAL", "P4-ENG-FINAL", "P4-CERT-FINAL"]
+    },
+    {
+      "deliverable_id": "P4-PROP",
+      "date": "2026-08-06",
+      "result": "pass",
+      "commands": [
+        {"command": "python phase4_checks.py", "result": "pass"},
+        {"command": "python -O phase4_checks.py", "result": "pass"}
+      ],
+      "review_ids": ["P4-MATH-FINAL", "P4-ENG-FINAL", "P4-CERT-FINAL"]
+    }
+  ]
+}

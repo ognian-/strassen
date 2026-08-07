@@ -1,20 +1,28 @@
 #!/usr/bin/env python3
 """
-knot_invariants.py -- knot-theoretic invariants of gadget decompositions [Comp].
+knot_invariants.py -- historical support-Gram diagnostics in a fixed chart.
 
-  A. GOERITZ / LINKING FORM of an algorithm: L[i,j] = pop(m_i & m_j) (shared
-     faces; diagonal = self-framing |m_i|).  Invariants: det, elementary
-     divisors (gcd chain of k-minors), GF(2)-rank (alternating part).
+Despite the legacy filename, this module does not construct an embedded link
+or prove Reidemeister invariance. Every matrix and graph below is a statistic
+of the chosen support representative and need not descend to algorithm
+equivalence (see audit-1-errata.md).
+
+  A. SUPPORT GRAM FORM of a representative: L[i,j] = pop(m_i & m_j)
+     (shared cells; diagonal = support size). Diagnostics: determinant,
+     elementary divisors, and GF(2)-rank.
   B. MULTIPLICATIVITY under Kronecker composition sec.6: verified on
-     Strassen^(x)2 (49 gadgets); det multiplies like knot determinants.
-  C. GORDIAN DISTANCE of d* in short-syzygy generators: monotone-descent
-     random-restart upper bound (exact minimum = decoding, as hard as rank).
+     Strassen^(x)2 (49 gadgets); the support-Gram determinant follows the
+     Kronecker matrix identity in this chart.
+  C. MOVE-WORD EXPERIMENT for d* in short-syzygy generators: bounded random
+     restarts plus an independently checked witness. Failed restarts do not
+     establish path impossibility or an exact distance.
   D. APEX-PROJECTION WEIGHT SYSTEM: K_{3,3} layer = hexagon + 3 diameters =
      3-diameter chord diagram; gl_n weight system = contraction of <n,n,n>'s.
-  E. WIDTH: treewidth of K_{n,n} layers (bridge-width analogue) = n [Comp 3,3].
+  E. WIDTH: a brute-force treewidth fixture for K_{2,2} and K_{3,3}.
 """
-import itertools, math, random
+import itertools, math, random, sys
 from gadget_universe import build_universe, pop, load_syzygies, syzygy_toggle_vectors
+from verification import require
 
 gadgets, masks, goal, naive, *_ = build_universe(2, cap=2)
 from isd_decode import stras_idx, decode_w7_goalsparse
@@ -63,11 +71,11 @@ def linking_matrix(S):
     return [[pop(masks[a] & masks[b]) for b in S] for a in S]
 
 print("=" * 74)
-print("A. LINKING FORMS")
+print("A. SUPPORT GRAM FORMS (SPARSE-CHART ONLY)")
 print("=" * 74)
 Ln = linking_matrix(naive)
 Ls = linking_matrix(stras_idx)
-print(f"  naive (unlink):   det={det_bareiss(Ln)} (identity; all pairs unlinked)")
+print(f"  naive singleton baseline: det={det_bareiss(Ln)} (identity; disjoint supports)")
 print(f"  Strassen:         L = diag(8,4,...,4) + adjacency(W7 hub-first):")
 for r in Ls: print("   ", r)
 ds = det_bareiss(Ls)
@@ -79,7 +87,7 @@ inv = []
 for l in leaders:
     Ll = linking_matrix(sorted(l))
     inv.append((det_bareiss(Ll), tuple(elem_divisors(Ll))))
-print(f"  isotropy-invariance on 4 leaders: {len(set(inv)) == 1}  (det/divisors identical)")
+print(f"  G16 consistency on 4 enumerated leaders: {len(set(inv)) == 1}  (det/divisors identical)")
 
 print()
 print("=" * 74)
@@ -130,49 +138,50 @@ print(f"  det L(Strass^2) = {det2}  vs  det(L)^(7+7) = {ds**14}   match={det2 ==
 
 print()
 print("=" * 74)
-print("C. GORDIAN DISTANCE u(d*) : short-syzygy word length naive->Strassen")
+print("C. SHORT-MOVE WORD EXPERIMENT FOR d* = naive XOR Strassen")
 print("=" * 74)
 syz = load_syzygies("u2_syzygies_w4.json")
 tv = syzygy_toggle_vectors(syz.get(3, [])) + syzygy_toggle_vectors(syz.get(4, []))
 dstar = sum(1 << g for g in naive) ^ sum(1 << g for g in stras_idx)
-# (i) MONOTONE descent (improving moves only): impossible -- the strict-local-min
-#     structure generalises from naive (sec.9.4) to the d* coset.
-random.seed(7)
-mono_best = None
-for trial in range(4000):
-    s, steps = dstar, 0
-    while s and steps < 20:
-        w = pop(s)
-        improving = [t for t in random.sample(tv, 1500) if pop(s ^ t) < w]
-        if not improving:
-            break
-        s ^= random.choice(improving); steps += 1
-    if s == 0 and (mono_best is None or steps < mono_best):
-        mono_best = steps
-print(f"  (i) monotone-descent search (4000 restarts x 20 steps): best = {mono_best}")
-print(f"      -> NO strictly-descending short-syzygy path naive->Strassen exists")
-print(f"         (independent confirmation of the strict-local-min theorem, sec.9.4).")
-# (ii) UPHILL-allowed random restart: still finds no short path (u(d*) is itself a
-#      bounded-weight decoding instance -- as hard as rank, sec.3 note).
-random.seed(11)
-up_best = None
-for trial in range(8000):
-    s, steps = dstar, 0
-    while s and steps < 60:
-        w = pop(s)
-        improving = [t for t in random.sample(tv, 1000) if pop(s ^ t) < w]
-        if improving:
-            s ^= random.choice(improving)
-        else:
-            cand = [t for t in random.sample(tv, 600) if pop(s ^ t) <= w + 4]
-            if not cand:
+# (i)/(ii) Optional bounded experiments. They are excluded from the exact
+# verification manifest because their negative outcome proves no theorem.
+if "--experiment" in sys.argv:
+    random.seed(7)
+    mono_best = None
+    for trial in range(4000):
+        s, steps = dstar, 0
+        while s and steps < 20:
+            w = pop(s)
+            improving = [t for t in random.sample(tv, 1500) if pop(s ^ t) < w]
+            if not improving:
                 break
-            s ^= random.choice(cand)
-        steps += 1
-    if s == 0 and (up_best is None or steps < up_best):
-        up_best = steps
-print(f"  (ii) uphill-allowed restart (8000 x 60): best = {up_best}")
-print(f"      -> restart search does not tighten the bound; exact u(d*) = decoding.")
+            s ^= random.choice(improving); steps += 1
+        if s == 0 and (mono_best is None or steps < mono_best):
+            mono_best = steps
+    print(f"  (i) monotone-descent search (4000 restarts x 20 steps): best = {mono_best}")
+
+    random.seed(11)
+    up_best = None
+    for trial in range(8000):
+        s, steps = dstar, 0
+        while s and steps < 60:
+            w = pop(s)
+            improving = [t for t in random.sample(tv, 1000) if pop(s ^ t) < w]
+            if improving:
+                s ^= random.choice(improving)
+            else:
+                cand = [t for t in random.sample(tv, 600) if pop(s ^ t) <= w + 4]
+                if not cand:
+                    break
+                s ^= random.choice(cand)
+            steps += 1
+        if s == 0 and (up_best is None or steps < up_best):
+            up_best = steps
+    print(f"  (ii) uphill-allowed restart (8000 x 60): best = {up_best}")
+    print("      -> bounded empirical result only; no path-impossibility conclusion")
+else:
+    print("  (i)/(ii) bounded restart experiment skipped (use --experiment);")
+    print("           its negative outcome is not part of the exact gate.")
 # (iii) CERTIFIED beam decomposition (review correction): a BFS/beam search WITH
 # back-pointers over the same 34 500 moves finds d* = XOR of 11 short syzygies;
 # the persisted witness u_dstar_witness.pkl is verified here: every element is a
@@ -180,6 +189,8 @@ print(f"      -> restart search does not tighten the bound; exact u(d*) = decodi
 # failing to FIND it is evidence about restart search, not about the bound.
 import os, pickle
 print("  (iii) certified beam decomposition:")
+require(os.path.exists("u_dstar_witness.pkl"),
+        "u_dstar_witness.pkl is required for the certified upper bound")
 if os.path.exists("u_dstar_witness.pkl"):
     wit = pickle.load(open("u_dstar_witness.pkl", "rb"))
     chk = dstar
@@ -190,16 +201,26 @@ if os.path.exists("u_dstar_witness.pkl"):
             lsb = w & -w
             m ^= masks[lsb.bit_length() - 1]
             w ^= lsb
-        assert m == 0, "witness element is not a syzygy"
-    assert chk == 0, "witness does not XOR to d*"
-    print(f"      u(d*) <= {len(wit)}  [Comp, certificate u_dstar_witness.pkl: "
+        require(m == 0, "witness element is not a syzygy")
+    require(chk == 0, "witness does not XOR to d*")
+
+    # Negative fixture: toggling one gadget-coordinate in a certified move
+    # changes its nonzero tensor boundary and must fail the syzygy predicate.
+    mutated = wit[0] ^ 1
+    mutation_boundary, value = 0, mutated
+    while value:
+        bit = value & -value
+        mutation_boundary ^= masks[bit.bit_length() - 1]
+        value ^= bit
+    require(mutation_boundary != 0,
+            "one-coordinate witness mutation was not rejected")
+    print(f"      u(d*) <= {len(wit)}  [historical exact certificate u_dstar_witness.pkl: "
           f"{len(wit)} syzygies (wt 3/4) each eps=0, XOR == d*]")
 else:
     print("      u_dstar_witness.pkl missing; run the beam with back-pointers.")
 print("      Prior bound u(d*) <= 25 (basis-atom decomposition, sec.9.4);")
-print("      monotone descent impossible (i); restarts do not reproduce (ii);")
-print("      exact value = bounded-weight decoding of d* against the syzygy")
-print("      matrix (rank-hard)  [Open].")
+print("      bounded restart outcomes, when requested, do not affect this certificate;")
+print("      exact minimum word length remains [Open].")
 
 print()
 print("=" * 74)

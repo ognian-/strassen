@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-geometry_score.py -- correction #6: geometry as a DESTINATION signal.
+geometry_score.py -- sparse-chart geometry as a DESTINATION diagnostic.
 
 plan-1.md sec.3.4 names geometry the program's differentiating asset, but until
 now it entered only as omega-weighted MOVES (faithful in, dissolved out). This
@@ -12,11 +12,11 @@ ranking over solutions / near-solutions:
   * W_7-fidelity: the face-sharing graph of a candidate (edges omega>=1) checked
     against the wheel W_7 signature (one hub of degree 6 + a rim 6-cycle).
 
-Three measurements (all [Comp]):
-  1. ISOTROPY-INVARIANCE (necessary sanity): the 4 weight-7 leaders (the Strassen
-     cube-orbit) must score IDENTICALLY -- if geometry is a real, intrinsic
-     property it cannot depend on the orbit representative.
-  2. DYNAMIC RANGE: leaders (the true optima) vs random weight-7 sets and vs
+Three historical chart measurements (only registry-linked claims are live):
+  1. G16-INVARIANCE (necessary chart sanity): the 4 enumerated tight-cover
+     weight-7 leaders must score identically under the verified cube-induced
+     chart subgroup. This does not establish descent under full equivalence.
+  2. DYNAMIC RANGE: enumerated leaders vs random weight-7 sets and vs
      weight-8 near-miss COSET members. If geometry discriminates quality, leaders
      sit in the top tail (reproduces theory.md sec.9.3: Strassen internal weight
      12 vs random mean ~5.4, P(random>=Strassen)~5.9%) AND above weight-8
@@ -29,6 +29,7 @@ NOT the search engine, see isd_decode.py section B for genuine ISD).
 """
 import random
 from gadget_universe import build_universe, pop, enumerate_short_syzygies
+from verification import require
 
 gadgets, masks, goal, naive, *_ = build_universe(2, cap=2)
 N = len(masks)
@@ -90,18 +91,20 @@ stras = frozenset(stras_idx)
 wstr = internal_weight(stras)
 print("anchor: internal weight of Strassen's 7 gadgets = %d  (theory sec.9.3: 12)"
       % wstr)
-assert wstr == 12, "Strassen internal weight should be 12"
+require(wstr == 12, "Strassen internal weight should be 12")
 
-# ---- 1. isotropy-invariance of the 4 leaders ----
-print("\n[1] ISOTROPY-INVARIANCE: internal weight of all 4 weight-7 leaders")
+# ---- 1. G16 consistency of the 4 leaders ----
+print("\n[1] G16 CONSISTENCY: internal weight of all 4 enumerated weight-7 leaders")
 lw = [(s, internal_weight(s)) for s in leaders]
 for s, w in lw:
     isstr = (s == stras)
     print("    leader %s  W = %d%s" % ("==Strassen" if isstr else "          ", w,
-                                      "  (<- canonical)" if isstr else ""))
+                                      "  (<- named fixture)" if isstr else ""))
 all_eq = len({w for _, w in lw}) == 1
-print("    all 4 leaders equal: %s  (geometry is isotropy-invariant -> a real,"
-      % all_eq, "intrinsic property, not an artifact of the representative)")
+require(len(leaders) == 4, "expected four enumerated tight-cover leaders")
+require(all_eq, "internal weight changed within the recorded G16 orbit")
+print("    all 4 leaders equal: %s  (G16-invariant in this sparse chart;"
+      % all_eq, "no full-equivalence descent claim)")
 
 # ---- 2a. dynamic range: random weight-7 sets (reproduce sec.9.3) ----
 print("\n[2a] DYNAMIC RANGE vs random weight-7 gadget sets (theory sec.9.3)")
@@ -158,15 +161,31 @@ for s in leaders:
     adj = face_graph(s)
     degs = sorted(len(v) for v in adj.values())
     print("    leader degrees %s -> wheel W_7: %s" % (degs, is_wheel_W7(s)))
+require(all(is_wheel_W7(s) for s in leaders),
+        "an enumerated leader failed the W_7 fixture check")
+
+# Negative fixture for the graph recognizer: replace one Strassen term until a
+# seven-set with a non-wheel face graph is obtained.
+removed = next(iter(stras))
+non_wheel = next(
+    (frozenset((set(stras) - {removed}) | {candidate})
+     for candidate in range(N)
+     if candidate not in stras
+     and not is_wheel_W7(frozenset((set(stras) - {removed}) | {candidate}))),
+    None,
+)
+require(non_wheel is not None and not is_wheel_W7(non_wheel),
+        "W_7 recognizer accepted every one-term mutation")
 print("    (W_7 = one hub (the (2,2,2) trace gadget) degree 6 + rim 6-cycle.)")
+print("    one-term non-wheel mutation rejected  [negative control ok]")
 
 print("\n--- VERDICT (correction #6) ---")
 print("Geometry now enters as a DESTINATION signal. Findings (honest):")
-print(" (i) isotropy-invariant: all 4 leaders score W=12 (a real intrinsic property);")
+print(" (i) G16-invariant in the fixed sparse chart: all 4 leaders score W=12;")
 print(" (ii) within weight-7: leaders are top-tail vs random sets (12 vs mean 5.4,")
 print("     P>=12 ~5.7%) -- geometry distinguishes the algorithm from wt-7 junk;")
 print(" (iii) W_7-fidelity is SHARP: leaders are all W_7, random wt-7 sets ~0%;")
 print(" (iv) caveat: raw W is size-confounded (wt-8 near-misses W~16 > leaders 12),")
 print("     so it ranks within a class only; Hamming weight + W_7 are the cross-class")
-print("     signals. Geometry is a usable destination signal -- as a within-class")
+print("     signals. Chart geometry is a usable destination diagnostic -- as a within-class")
 print("     ranking and a sharp structure detector, not a replacement for weight.")

@@ -1,10 +1,16 @@
 # Plan 3 — The Rademacher Program: Coset Enumeration by Duality
 
+> **Superseded historical finite-chart plan.**  See `audit-1.md`, normative
+> `audit-1-errata.md`, and current `plan-4.md`.  The exact identities below are
+> scoped to their declared `GF(2)` dictionaries; Pólya/tower subset counts omit
+> the syndrome and are not moduli or valid-algorithm censuses.  `rho` is a
+> support-chart statistic, not an asymptotic-spectrum invariant of algorithms.
+
 Working plan, consolidated from the HR/Rademacher brainstorm (discussion
 following plan-2), reshaped by the executed Step 8 (`laderman_link.py`,
 plan-2), and **corrected by the pre-execution mathematical review** described
-below. House conventions unchanged: **[Comp]** machine-verified in this
-directory, **[Lit]** known result, **[Open]** not known / not yet computed.
+below. Status tokens in the body are frozen historical annotations; they are
+not live unless represented in `claims_registry.json`.
 
 Status of the inherited pieces:
 
@@ -12,7 +18,7 @@ Status of the inherited pieces:
 |---|---|---|
 | stationary rarity bound | `mixing_bound.py`: uniform coset weight ≈ 500 empirically; support-counting bound on measure of {wt ≤ 7} has reciprocal log₂ ≈878.558895, hence measure ≤ 2⁻⁸⁷⁸ conservatively | bound **[Comp]**; sampled shape empirical |
 | exact (Rademacher) series | coset MacWilliams identity — classical | **[Lit]**, instantiated here §2 |
-| Kloosterman/syndrome character sums | goal isotropy (16-element group, de Groote shadow) | **[Comp]** group; collapse **[Open]** |
+| Kloosterman/syndrome character sums | verified 16-element cube-induced chart subgroup | **[Comp-chart]** group; collapse **[Open]** |
 | coordinate-support-one dual family | 64 coordinate checks all have weight 64 = 4³; completeness as a weight shell is not known | family **[Comp]** `coset_macwilliams.py`; shell completeness **[Open]** (§2.3) |
 | certificate tier (LP/SDP) | Delsarte-inspired outer LP; origin-rooted Boolean moment hierarchy | outer LP is underdetermined beyond r=1 **[Comp negative]**; moment formulation/checks **[Comp]**; numerical SDP/rank certificate **[Open]** |
 | invented-here extras | linking rate ρ (§5), parity splits (Tier 3) | **[Comp]** seed facts |
@@ -23,13 +29,11 @@ Status of the inherited pieces:
 
 Step 8 delivered two results that dictate the next engine:
 
-1. **The search era is over at n=3, provably.** The n=2 strict-local-minimum
-   theorem (§9.4 of theory.md) **generalises** **[Comp]**: from the verified
-   rank-26 block algorithm minus any 3 fringe singletons, coordinate descent
-   over *all* 16.5M support-≤4 rank-1 forms is a fixed point at error 3
-   (3/3 restarts). ISD over the cap-4 U₃ universe is infeasible (length
-   16.5M ≫ 1000). Laderman-23 cannot be *found* by any local or raw-decoding
-   method available here.
+1. **Historical search calibration (corrected by errata E5–E6).** Three named
+   rank-26-minus-3 starts stall under one coordinate-descent rule, covering
+   only 3 of 969 deletion triples. This does not prove path unreachability or
+   end the search program. The cap-4 universe is nevertheless too large for
+   the unstructured ISD implementation used here.
 2. **So the next classification attempt shifts from search to certificates.** The
    Rademacher move — *count without enumerating* — is the correct next tool:
    the coset weight distribution is the object (its first nonzero coefficient
@@ -43,10 +47,10 @@ Step 8 delivered two results that dictate the next engine:
 
 Secondary inputs from Step 8 baked into this plan:
 
-- The rank-26 block instance shows the linking package is a **semiring
-  character of algorithms**: block-diagonal under ⊕ (det multiplies, rank
-  adds) and Kronecker-multiplicative under ⊗ (§5 quantifies: ρ = log det / r
-  is exactly Kronecker-additive). The corresponding finite product actions are
+- The rank-26 block instance shows that the support-Gram package obeys semiring
+  formulas for the recorded chart representatives: block-diagonal under ⊕
+  and Kronecker-multiplicative under ⊗ (§5 quantifies the resulting chart
+  statistic ρ). The corresponding finite product actions are
   the input to the tower census (Step 14); asymptotics require further proof.
 - The plan-2 gate (Laderman-23 face graph) stays **[Open]**. Plan-3 tests
   whether certified bounds are possible without transcribing the 23 forms;
@@ -93,7 +97,7 @@ Every element of the anatomy of the Rademacher proof is present:
 | Bessel/sinh kernel | Krawtchouk polynomial K_w(m) |
 | Hardy–Ramanujan leading saddle | u = 0 term: $2^{-d}\binom{N}{w}$ — related to, but distinct from, the support-counting bound in `mixing_bound.py` (§3) |
 | truncation to k ≤ k₀ | a proposed outer LP (Step 12); origin-rooted moment SDP (Step 13) |
-| modular curve / multiplier system | Hamming scheme H(N, 2) / goal isotropy |
+| modular curve / multiplier system | Hamming scheme H(N, 2) / G16 chart action |
 | saddle asymptotics of Bessel kernels | Plancherel–Rotach asymptotics of Krawtchouk polynomials [Lit] |
 
 ### 2.2 The U₂ calibration already in the data
@@ -121,7 +125,7 @@ This is a restricted-family cancellation, not the complete dual-weight-64
 shell: dense u may have the same output weight m(u), and completeness or
 minimality has not been proved. The sign itself is tautologically determined
 by u·Φ. The nontrivial **[Open]** question is instead whether m(u) and the
-signed aggregate over complete goal-isotropy orbits admit a closed form.
+signed aggregate over complete G16 chart orbits admit a closed form.
 
 ### 2.4 Complexity conservation (the honesty clause)
 
@@ -201,29 +205,27 @@ tail without enumerating it.
 
 ---
 
-## 5. The linking rate: ρ, a Level-5-flavored byproduct **[Comp seed]**
+## 5. The chart rate ρ: a representative-level byproduct **[Comp-chart]**
 
-Define, for an algorithm A of length r with nonsingular linking matrix,
+Define, for a fixed support representative A of length r with nonsingular
+support-Gram matrix,
 $$
 \rho(A) = \frac{\log \det L(A)}{r}.
 $$
-Then **[Comp]** (from the verified composition laws of `knot_invariants.py`):
+Then **[Comp-chart]** (from the verified representative-level formulas):
 - under Kronecker composition: det L(A⊗B) = det L(A)^{r_B} det L(B)^{r_A},
   and r(A⊗B) = r_A r_B, hence **ρ(A⊗B) = ρ(A) + ρ(B)** exactly;
 - under direct sum: det multiplies, ranks add, hence ρ(A⊕B) is the
   rank-weighted mean of ρ(A), ρ(B).
 
 Values: ρ(naive) = 0; ρ(Strassen) = log 18900/7 ≈ 1.4067;
-ρ(block-26) = log 18900/26 ≈ 0.3787 (averaged with the unlink fringe);
+ρ(block-26) = log 18900/26 ≈ 0.3787 (averaged with singleton fringe terms);
 ρ(Strassen^⊗2) = 2·ρ(Strassen) ≈ 2.8134.
 
-So ρ plays the formal role of a (crude, unsigned-support-only) **spectral
-functional on the semiring of algorithms**: Kronecker-additive,
-direct-sum-averaging. This is a baby instance of the Level-5 object (Strassen
-asymptotic spectrum [Lit]) built from purely combinatorial data.
-**[Open]** questions registered for later: does ρ(Strassen^⊗k) growth ever
-separate composed classes; signed variant ρ± = log 13500/7; behaviour when
-det L = 0 (singular L; ρ undefined — pick log of pseudo-determinant).
+These are formulas for chart data, not a spectral functional on equivalence
+classes of algorithms. A rational sandwich can change det L from 18900 to 0,
+so ρ does not descend. The signed variant and singular representatives remain
+historical exploratory measurements only.
 
 ---
 
@@ -257,7 +259,7 @@ The 2⁶⁴ dual sum is infeasible in U₂-proper; make it feasible by *design*:
    These are samples selected by input support, not complete output-weight
    shells. Their only unconditional LP use is as lower bounds
    $P_m\ge P_m^{obs}$, $N_m\ge N_m^{obs}$. Probe whether m and signed sums are
-   constant or structured on explicitly computed goal-isotropy orbits; do not
+   constant or structured on explicitly computed G16 chart orbits; do not
    present the tautological sign $(-1)^{u\cdot\Phi}$ as a conjecture.
 3. **d⊥ estimation** **[Open-facing]**: minimum dual weight in U₂ (≤ 64 by the
    coordinate checks). The partial sparse-input scan gives upper bounds; a true minimum is
@@ -341,7 +343,7 @@ remain **[Open]** exactly as scoped.
 
 ### Step 14 — exact finite product-action tower census `tower_meinardus.py` **DONE [Comp]**
 
-1. Extract the 16-element U₂ goal-isotropy builder from the import-time script
+1. Extract the 16-element U₂ cube-induced chart-subgroup builder from the import-time script
    path into an import-safe, side-effect-free `gadget_isotropy.py`; importing
    it must emit no output and run no census. Self-tests require $|G|=16$,
    closure, identity, bijectivity on all 1000 columns, preservation of the goal
@@ -367,7 +369,7 @@ remain **[Open]** exactly as scoped.
    cited theorem. Numerical agreement at k≤3 is not such a proof. Otherwise
    deliver only the exact finite census and clearly labelled exploratory growth.
 
-**Executed outcome.** `gadget_isotropy.py` is the shared import-safe group
+**Executed outcome.** `gadget_isotropy.py` is the shared import-safe G16 chart-action
 interface; `orbit_census.py` now consumes it. `tower_meinardus.py` computes the
 full exact cycle-index multiplicity data and arbitrary-subset orbit GFs through
 $w_0=14$ for k=1,2,3 on both fixed domains. The point-orbit counts (w=1) are
@@ -380,7 +382,7 @@ Meinardus/Hayman asymptotics remain **[Open]** and were not claimed.
 ### Step 15 — registrations (no code committed)
 
 - **Orbit-sum collapse conjecture** (§2.3): m(u) and complete signed sums over
-  specified goal-isotropy orbits factor/evaluate in closed form in U₂. Step 11
+  specified G16 chart orbits factor/evaluate in closed form in U₂. Step 11
   can test the sparse-input part but cannot settle unscanned complete shells.
 - **ℤ₄ hull**: signed masks have entries {0, ±1}; whether a ℤ₄-linear hull of
   the signed gadget code supports symmetrized-enumerator duality with modular
@@ -447,12 +449,12 @@ $t_{\mathrm{relax}}\ge1150/9$ and recurrence exponents 878/826/781.
 
 | file | content | status |
 |---|---|---|
-| `coset_macwilliams.py` | Step 11: three exact toy identities; all 43,744 partial sparse characters; 2,834 isotropy orbits; d⊥≤64 only | **done [Comp]; math + engineering reviews approved** |
-| `gadget_isotropy.py` | import-safe, verified 16-element U₂ gadget/tensor action; shared by Steps 11/14 and `orbit_census.py` | **done and integrated [Comp]** |
+| `coset_macwilliams.py` | Step 11 historical partial scan; 2,834 G16 chart orbits; d⊥≤64 only | historical output |
+| `gadget_isotropy.py` | import-safe, verified 16-element U₂ cube-induced chart action; subgroup completeness open | current registered fixture |
 | `delsarte_lp.py` | Step 12: exact primal/dual/Farkas verifier; toys pass; U₂ counter-witness proves relaxation underdetermined for every r≥2 | **done [Comp negative]; math + engineering reviews approved** |
 | `terry_form.md` | Step 13: carry-lifted origin-rooted Boolean moment hierarchy; PSD and stabilizer proofs; exact scope boundary | **done [Comp formulation]; math + engineering reviews approved** |
 | `terry_form_check.py` | exact carry equivalence, row-action, cycle-profile, and level-1 orbit checks | **done [Comp]** |
 | `tower_meinardus.py` | Step 14: exact product-action cycle indices and arbitrary-subset GFs, both domains, k=1..3, w≤14; small brute fixtures | **done [Comp]; math + engineering reviews approved** |
-| `orbit_census.py` | level-1 census, now using the shared import-safe isotropy interface | **refactored; outputs preserved [Comp]** |
+| `orbit_census.py` | historical level-1 arbitrary-subset census under the shared G16 chart interface | historical output |
 | `plan-3.md` | this review-corrected plan | **done; Phase-0 math + engineering reviews approved** |
 | `theory.md` §9.11/§10 | fold §2.3 seed fact + §5 ρ-facts + Steps 11–14 outcomes | **done; final math + engineering reviews approved** |

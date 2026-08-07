@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "deliverable_id": "P8-INTEGRATION",
+      "date": "2026-08-07",
+      "result": "pass",
+      "commands": [
+        {"command": "python verify_all.py --suite full --mode both", "result": "pass"}
+      ],
+      "review_ids": ["P8-MATH-FINAL", "P8-ENG-FINAL"]
+    }
+  ]
+}

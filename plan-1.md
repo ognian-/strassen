@@ -1,5 +1,10 @@
 # Plan 1 — Refined Search Guidance (post-review)
 
+> **Superseded historical plan.**  See `audit-1.md`, normative
+> `audit-1-errata.md`, and current `plan-4.md`.  In particular, naïve is not a
+> strict local minimum under all 34,500 short toggles: 24 weight-4 moves are
+> neutral, and the bounded beam run never proved path unreachability.
+
 Working plan, consolidated after the proposal → review → evaluation cycle.
 Status of the three original facets:
 
@@ -9,8 +14,8 @@ Status of the three original facets:
 | (b) Hodge on relative complex | Laplacian-graded residual | **retract** | sufficiency instrument + short-syzygy move-atom basis |
 | (c) graded Hopf bialgebra | μ = direct sum, Δ = Kronecker | **retract** | operadic DP over composition trees (widened operad) |
 
-Everything marked **[Comp]** is machine-verified in this directory (see §6).
-**[Lit]** = known tensor-rank result. **[Open]** = not known.
+All status tokens in the body are frozen historical annotations. They are not
+live unless represented in `claims_registry.json`.
 
 ---
 
@@ -275,19 +280,12 @@ kernel, and the 34 500 of them are persisted in `u2_syzygies_w4.json`.
    vectors to represent; reconstruction matches. This ties Step 3 to the one
    known deep syzygy and is the nontrivial acceptance test the original plan
    lacked. **[Comp]** `syzygy_basis.py`.
-4. **"Does the basis accelerate the beam?" — NO LONGER [Open]; it is a
-   [Comp] theorem with a predetermined negative answer (correction #1).**
-   Naive is a **strict local minimum** of the short-syzygy-toggle
-   neighbourhood: naive = 8 singletons, the 7 Strassen gadgets are all
-   non-singleton, they share 0 gadgets (so $d^{*}$ has weight 15), and no
-   wt-3/4 syzygy contains $\ge2$ naive members (injectivity + singleton
-   independence). Hence every short-syzygy toggle from naive strictly
-   *increases* weight; the only route to weight 7 climbs toward wt $\approx15$
-   before descending — the barrier local/beam search cannot cross. A
-   deterministic full-width beam (W = 128, all 34 500 toggles, 12 depths)
-   confirms it: stuck at weight 8, closest Hamming distance to Strassen = 7
-   (shares $\le4$ gadgets). **[Comp]** `syzygy_basis.py`. Item 4 is therefore a
-   *calibration only*; it does **not** gate Step 5.
+4. **One-toggle theorem plus bounded beam calibration (errata E5).**
+   Exhausting all 34,500 moves proves that none immediately decreases naïve
+   weight and exactly 24 weight-4 moves are neutral **[Comp-chart]**.  The
+   width-128/depth-12 beam remains stuck at 8, but this is **[Empirical]** for
+   that scoring/cutoff and does not exclude another short-move path.  Because
+   the moves span the kernel, a sequence connecting naïve to Strassen exists.
 
 **Reframed role of the basis (correction #2).** For *toggling*, any spanning
 set of short syzygies works; independence is a property a beam never exploits.
@@ -327,8 +325,10 @@ It specified "toggle syzygies" (a coset walk, on which the residual is
 identically 0) *and* "keep the (residual-weight, size) beam ordering" (which
 requires the residual to vary). Those are two different searches — coset walk
 vs residual pursuit — and `uniform_search.py` already showed residual pursuit
-fails (§9.2). Step 3.4 above now shows the coset-walk beam fails too (naive is a
-strict local min). Neither reading of the old Step 5 reaches weight 7.
+fails (§9.2). Step 3.4 above now shows only that the bounded coset-walk beam
+does not reach weight 7. At the naïve point no short move decreases weight,
+but 24 moves are neutral, so this is not a strict-local-minimum or
+path-impossibility theorem.
 
 **Replacement (corrections #4, #6, #7): rank search = bounded-weight syndrome
 decoding.** §4 of theory.md states rank = coset-leader problem; make it literal.
@@ -350,9 +350,9 @@ lift gate, not plain decoding.
 
 Three refinements to fold into the decoder:
 
-- **Symmetry fixing (#7).** The 4 leaders each carry a distinct (2,2,2) gadget
-  in one isotropy orbit; fixing a canonical M1 WLOG selects a unique
-  representative and reduces the target to a weight-6 coset leader for
+- **G16 chart fixing (#7).** The 4 enumerated leaders each carry a distinct
+  (2,2,2) gadget in one recorded G16 orbit; choosing the named M1 representative
+  reduces this finite-chart target to a weight-6 coset leader for
   $s' = s\oplus\varepsilon(\mathrm{M1})$. Free, standard in the decoding
   literature, compounds with further isotropy fixing.
 - **Geometry as a destination signal, not just moves (#6).** Bare Hamming weight
@@ -363,7 +363,7 @@ Three refinements to fold into the decoder:
   (hub + rim cycle), and tight-cover profile — i.e. a *ranking* over the
   decoded leaders, not a move generator. **[Comp]** `geometry_score.py` now
   DELIVERS this (review fix #6): scores candidates by $\sum\omega(g,g')$ and
-  $W_7$-fidelity; the 4 leaders are isotropy-invariant (all $W{=}12$), top-tail
+  $W_7$-fidelity; the 4 leaders are G16-consistent in this chart (all $W{=}12$), top-tail
   vs random wt-7 sets (mean 5.42), and $W_7$-sharp (0/5000 random wt-7 sets are
   $W_7$); caveat — raw $W$ is size-confounded across weights (wt-8 near-misses
   $W{\approx}16$), so it ranks within a class only.
@@ -383,12 +383,9 @@ the scientifically valuable target is U₃ (see §5).
 
 ## 5. Scope, caveats, and explicit non-claims
 
-- Tool A is a **move generator**, not a destination heuristic. No short syzygy
-  points at Strassen; reaching weight 7 requires *combining* syzygies. Step 3.4
-  now makes the stronger statement that naive is a **strict local minimum** of
-  the short-syzygy neighbourhood, so no local/beam search with these moves
-  reaches weight 7 at all — the [Open] of the old Step 3 is a **[Comp] theorem
-  with a predetermined negative answer** (correction #1).
+- Tool A is a **move generator**, not a destination heuristic. No single short
+  toggle decreases naïve weight, but 24 are neutral. The bounded beam failure
+  is not a theorem about all local paths (errata E5).
 - **Step 5's old beam ordering was contradictory (correction #5) and is
   withdrawn.** "Toggle syzygies" keeps the residual $\equiv0$; "residual-weight
   ordering" needs it to vary. The replacement is **syndrome decoding**
@@ -438,17 +435,16 @@ the scientifically valuable target is U₃ (see §5).
 | `gadget_universe.py` | shared universe construction + GF(2) LA + syzygy enumeration/persistence | **done** |
 | `verify_closure.py` | minimal-closure search settling the {M3,M5} weight-5 fact | **done** |
 | `u2_syzygies_w4.json` | persisted 34 500 short-syzygy toggle vectors | **done** |
-| `syzygy_basis.py` | Step 3 (corrected): GF(2) move-atom basis (all wt-3) + d\* anchor + strict-local-min theorem | **done** |
+| `syzygy_basis.py` | GF(2) move-atom basis + d\* anchor + nondecreasing/24-neutral one-toggle theorem; bounded beam empirical | **corrected by audit errata E5** |
 | `isd_decode.py` | Step 5: genuine Dumer split-syndrome ISD (syndrome-agnostic) + goal-sparse MITM baseline + de Groote symmetry fixing | **done** |
 | `lift_check.py` | GF(2)$\to\mathbb{Q}$ classical-validity gate: general ±1-form signed solver (necessity + solver; U₃ SAT/ILP open) | **done** |
-| `geometry_score.py` | Correction #6: geometry as a destination signal (Σω, $W_7$-fidelity; isotropy-invariance + dynamic range) | **done** |
+| `geometry_score.py` | historical chart destination diagnostic (Σω, $W_7$-fidelity; G16 consistency + sampled dynamic range) | **done** |
 | `operad_dp.py` | Step 4: Kronecker DP with cached optima + [Lit] Laderman-23 seed (composite $N$; bound vs built) | **done** |
 | `guided_beam.py` | **withdrawn** — old Step 5 was internally inconsistent; superseded by `isd_decode.py` | n/a |
-| `theory.md` §4/§9/§10 | ISD reframing; strict-local-min entry; operad DP; new files in §10 table | **done** |
+| `theory.md` §4/§9/§10 | ISD reframing and historical reports; claim status superseded by audit errata/plan-4 | **superseded** |
 
-**Status: Steps 0–5 + the GF(2)$\to\mathbb{Q}$ lift gate are all implemented and
-machine-verified (run end-to-end; every `[Comp]` claim reproduces).** The plan as
-written is *complete*. The remaining open front is **U₃** (ISD with on-the-fly
+**Historical status only.** This plan predates the current claim registry and
+cannot certify its blanket `[Comp]` statements. The remaining open front was **U₃** (ISD with on-the-fly
 syzygy sampling + the lift gate; kernel dim 90 396) and **the
 restriction/degeneration operad** for prime sizes (casting those moves in gadget
 language is `[Open]`); Tool C as built covers composite $N$ only.

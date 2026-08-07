@@ -1,5 +1,11 @@
 # Audit 1 — Foundational Gaps: the Missing Quotient and the Intrinsic Skeleton
 
+> **Normative errata (post-review):** read [`audit-1-errata.md`](audit-1-errata.md)
+> before using this audit.  It corrects the coefficientwise sandwich test,
+> subgroup-completeness wording, two false strict-local claims, finite-field
+> normal-form/corpus scope, deformation/degeneration scope, and the labeled
+> status of the colored `K_{3,3}`.  `plan-4.md` is the current execution plan.
+
 This document consolidates **two independent audits** of the gadget-calculus
 project (`theory.md`, `plan-1.md`, `plan-2.md`, `plan-3.md`, `terry_form.md`,
 and all scripts) into a single findings record. It is the substrate for future
@@ -11,11 +17,10 @@ external review (moduli problem, equivalence quotient, factor matroids,
 quiver view, classification hierarchy). Both audits ran without
 coordination; where they converge it is marked **convergent**.
 
-**House conventions unchanged.** **[Comp]** = machine-verified by a script in
-this directory (new ones: `audit1_factor_matroids.py`, runs under
-`python -O` non-vacuously). **[Lit]** = known result. **[Open]** = not known /
-not yet computed. **[Lit-R2]** = result cited by the external review from the
-literature, not re-verified here.
+**Status convention after errata.** Tags in the body below are part of the
+historical audit record and are not live by themselves. Only entries in
+`claims_registry.json` have current status. **[Lit-R2]** means the audit cited
+a literature result; it does not mean this repository reverified it.
 
 ---
 
@@ -23,17 +28,18 @@ literature, not re-verified here.
 
 | asset | where | layer it actually serves |
 |---|---|---|
-| rank = coset-leader / syndrome decoding, Dumer ISD, strict-local-min theorems (n=2, n=3) | `isd_decode.py`, `syzygy_basis.py`, `laderman_link.py` | transition/search theory *within one finite GF(2) chart* |
+| rank = coset-leader / syndrome decoding, Dumer ISD, one-toggle and bounded local-search experiments (corrected by errata E5–E6) | `isd_decode.py`, `syzygy_basis.py`, `laderman_link.py` | transition/search theory *within one finite GF(2) chart* |
 | syzygy group structure: wt-3 span basis, 34 500 short syzygies, $d^*$ anchor | `gadget_universe.py`, `syzygy_graph.py`, `syzygy_basis.py` | same |
-| support-overlap linking matrix $L$, det 18900 / SNF, $W_7$ face graph, signed variant det 13500, conservation law | `knot_invariants.py`, `linking_signed.py` | chart invariants (see §3: **not** algorithm invariants as-is) |
+| support-overlap matrix $L$, det 18900 / SNF, $W_7$ face graph, signed variant det 13500, conservation law | `knot_invariants.py`, `linking_signed.py` | chart statistics (see §3: **not** algorithm invariants as-is) |
 | Kronecker/direct-sum DP, $\rho=\log\det L/r$ | `operad_dp.py`, `knot_invariants.py` | composition bookkeeping (chart-dependent values) |
-| 16-element goal isotropy, Pólya census, product-action tower | `gadget_isotropy.py`, `orbit_census.py`, `tower_meinardus.py` | the *monomial* quotient only (see §3) |
+| 16-element cube-induced subgroup, Pólya census, product-action tower | `gadget_isotropy.py`, `orbit_census.py`, `tower_meinardus.py` | one verified finite chart action; subgroup completeness is open |
 | coset MacWilliams probes, dead Delsarte LP, Boolean-Lasserre formulation | `coset_macwilliams.py`, `delsarte_lp.py`, `terry_form.md` | certificate attempts, mostly negative results |
 | GF(2)→ℚ ±1 lift gate (n=2 only) | `lift_check.py` | one narrow bridge out of GF(2) |
 | cube/$K_{n,n}$ layer geometry | `strassen_cube.py`, `matrix_complex.py` | the chart itself and its pictures |
 
-Nothing above is wrong (every entry is **[Comp]**); the audits concern what
-the entries *mean*, not whether they compute correctly.
+The numerical kernels remain useful, but the normative errata identify several
+scope and coverage errors in their former reports. `[Comp]` now applies only
+where the registered exact gate and its stated domain pass.
 
 ---
 
@@ -93,9 +99,9 @@ needed because stabilizers and continuous families are part of the answer.
 
 **The project's isomorphism lapse.** It quotients its finite support
 dictionary by the 16-element group of `gadget_isotropy.py`. That group is a
-valid **monomial** subgroup — and it is even the *complete* goal stabilizer
-*inside that chart* **[Comp `gadget_isotropy.py`]** — but it is tiny against
-the positive-dimensional sandwich group. Consequently the [Comp] census and
+verified cube-induced chart subgroup; completeness even among monomial chart
+stabilizers remains open (erratum E2). It is tiny against the
+positive-dimensional sandwich group. Consequently the historical census and
 uniqueness statements (e.g. "4 leaders = 1 orbit") are chart theorems, not
 algorithm theorems.
 
@@ -215,8 +221,10 @@ are still unimplemented. Consequences on record: Tool C provably cannot touch
 prime n; Shitov's subadditivity counterexample is inexpressible in the
 calculus; the asymptotic spectrum has exactly one baby functional (ρ, itself
 chart-dependent after §3). In the moduli language [R2]: degeneration arrows
-are the orbit-closure **preorder** on $\mathfrak M_r$ (Layer 7, §11) — the
-natural habitat once the quotient exists. **[Open]**
+must be typed in an ambient cross-target tensor category, with fixed sources,
+targets, restrictions, Laurent families, and coefficientwise limits (erratum
+E9). They are not merely an orbit-closure preorder inside one fixed-target
+$\mathfrak M_r$; the ambient typed category is the natural habitat. **[Open]**
 
 ---
 
@@ -253,15 +261,15 @@ no parallels) **[Comp]**.
   $K_{2,3}+\{\text{edge joining the two degree-3 vertices}\}$, with M1 = the
   direct edge and the three length-2 paths = the matching pairs — certified
   by rank-function agreement on **all 128 subsets**, per factor **[Comp]**.
-* The three colored matchings' union is $K_{3,3}$ with bipartition
+* In this labeled Strassen fixture, the three colored matchings' union is $K_{3,3}$ with bipartition
   $\{M_2,M_3,M_7\}\sqcup\{M_4,M_5,M_6\}$, and the project's rim
   $M_2\!-\!M_4\!-\!M_7\!-\!M_5\!-\!M_3\!-\!M_6\!-\!M_2$ is a Hamiltonian
   6-cycle in it **[Comp]**.
 
-> **The cube, $K_{3,3}$, and $W_7$ that kept reappearing in the project are
-> coordinate shadows of this triple of projective dependency structures.**
-> The support wheel $W_7$ was the shadow; the colored intrinsic $K_{3,3}$ is
-> the object.
+> **Labeled-fixture scope (erratum E11).** The displayed colored $K_{3,3}$ is
+> computed after choosing the named Strassen ground-set labels. Canonical
+> reconstruction from an unlabeled simultaneous matroid triple is open; the
+> graph is not yet an intrinsic classifier.
 
 * **Quiver view of one gadget** [R2, verified data]: the sandwich action on
   $(U,V,W)$ is simultaneous base change on the cyclic quiver
@@ -285,8 +293,10 @@ no parallels) **[Comp]**.
   is *built in by construction* **[Comp `laderman_link.py`]**, so it cannot
   settle whether knot language generalizes. The Laderman-23 transcription is
   still **[Open]**.
-* [R2] One transcription is anyway too weak: **>13 000 mutually inequivalent
-  rank-23 schemes are known [Lit-R2: arXiv:1905.10192]**, so no support-type
+* [R2] One transcription is anyway too weak: **>13 000 pairwise inequivalent
+  rank-23 schemes over `GF(2)` are reported [Lit-R2: arXiv:1905.10192]**.
+  This does not imply rational inequivalence, and lift status is per scheme
+  (erratum E7), so no support-type
   census can represent the landscape. A meaningful n=3 experiment imports a
   *collection* of rank-23 schemes and computes per scheme: canonical
   full-equivalence normal form; factor-matroid triple + oriented circuits;
@@ -335,7 +345,7 @@ enumeration inside a capped GF(2) dictionary.
 
 ## 10. Finding H — census limits, re-read through the quotient [R1, deepened by §3]
 
-* Valid-algorithm orbit census at w≥8 is coset-Burnside = rank-hard
+* Valid-algorithm orbit census at w≥8 needs the uncomputed coset-Burnside terms
   **[Open]**; after §3 this becomes: census *of the moduli* requires the
   positive-dimensional group, and finite chart censuses measure chart size,
   not moduli size.
@@ -413,24 +423,18 @@ steps — with a fifth added by R1:
    chart numbers; demonstrated non-descent (18900 → 0) is now **[Comp]**;
 3. **a field-aware algebraic-geometric space of decompositions** (Layers
    0–1, 4–6) — absent; GF(2) is a sieve;
-4. **an intrinsic discrete skeleton** — now identified and verified: the
-   **factor-matroid triple**, with the colored $K_{3,3}$ as the genuine
-   object behind $W_7$; **[Comp]** across the audits; and
+4. **an intrinsic discrete skeleton** — the factor-matroid triple is the first
+   candidate with a direct descent proof; the colored $K_{3,3}$ remains a
+   labeled Strassen-fixture fact pending unlabeled reconstruction (E11); and
 5. **the transition-category rigor** (syzygy groupoid, degeneration
    preorder, and the missing restriction/degeneration operad) — asserted
    analogies must become presented categories or be demoted to heuristics.
 
-Priority order for the next plan: **(i)** Layer 3 mechanisms at n=2
-(oriented refinement; verify the §7 triple on the other 3 leaders + on orbit
-images — descent under the full orbit should literally be visible);
-**(ii)** the §9 target theorem (n=2 only, fully in reach);
-**(iii)** normal-form/canonical-chart computation (fixes A) or direct
-quotient classification;
-**(iv)** Layer 0–2 scaffolding over ℤ/ℚ with the lift gate generalized;
-**(v)** the n=3 imported-scheme experiment (§8) as the theory's first
-external gate; only then **(vi)** Layer 6–7 items (deformation dimensions,
-restriction/degeneration arrows) and re-activation of the knot package as
-verified visualization.
+**Historical priority retracted (erratum E10).** The ordering originally
+printed here placed classification before its field/equivalence foundations.
+The normative order is `plan-4.md`: field-aware types and declared actions,
+intrinsic extractors, finite/infinitesimal quotient machinery, typed
+operations, then theorem encoders and the independent n=3 corpus.
 
 ---
 
@@ -438,6 +442,6 @@ verified visualization.
 
 | file | content | status |
 |---|---|---|
-| `audit1_factor_matroids.py` | verifies §7 circuits (exact tables per factor), $K_{2,3}$+edge graphic-model certificate on all 128 subsets ×3, colored-union $K_{3,3}$ + Hamiltonian rim, quiver rank profiles, $L=X^TX$, exact sandwich invariance of the algorithm, $L'=64J_7$ / det 0 densification, matroid survival under equivalence | **[Comp]**, `python -O`-safe |
+| `audit1_factor_matroids.py` | verifies §7 circuits (exact tables per factor), $K_{2,3}$+edge graphic-model certificate on all 128 subsets ×3, the labeled-fixture colored $K_{3,3}$ + rim, quiver rank profiles, $L=X^TX$, coefficientwise sandwich soundness, $L'=64J_7$ / det 0 densification, and matroid survival for the stored witness | current status is split by ID in `claims_registry.json` |
 
 Verification: `python audit1_factor_matroids.py` (and `python -O ...`).
