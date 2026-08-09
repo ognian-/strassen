@@ -10,6 +10,9 @@
 > before any of it feeds a plan, run the acceptance protocol of `audit-1.md`.
 > Tags: **[Comp-Eph]** = computed this session, unpersisted; **[T]** = proved in
 > text here (elementary); pointers into `theory.md` use §-numbers there.
+> §9 (added 2026-08-08) syncs plan-5 outcomes; those entries cite persisted,
+> review-passed, frozen-evidence artifacts — audit-grade provenance, unlike
+> [Comp-Eph].
 
 Relationship to prior docs: `theory.md` builds the model; this document derives
 the *reduction structure* of the coset-leader search inside it and records which
@@ -33,6 +36,11 @@ frontier-based decision-diagram compression. Heavy topological/group-theoretic
 machinery mostly does not apply to an abelian, contractible, NP-hard core; the
 productive openings are algebraic (Gröbner/k[ε], sign lifts) and code-theoretic
 (puncture/shortening, trellis theory, trellis-width estimates) (§7).
+Since this document was written, plan-5 settled the companion *value* question
+cap-free at GF(2) (rank 7 intrinsic; exactly 36 rank-7 presentations, one
+orbit — §9.1); the seed/bucket automaton below remains the chart-level
+structure census, sitting under that field-complete statement, not in place
+of it.
 
 ---
 
@@ -100,7 +108,9 @@ Everything below is the even-$n$ reading; odd-$n$ transfer is item 7.
    Falsification hook: any `delsarte_lp.py` candidate violating palindromy is
    infeasible; conversely, re-run the $r\ge2$ counter-witness with explicit
    palindromy constraints — whether it survives is a cheap testable question
-   **[Open, cheap]**.
+   **[Open, cheap]**. (Plan-5 Phase 5 logged the orbit-compression route to
+   complete dual shells as inconclusive under caps — §9.4 — so this hook
+   remains the live cheap test.)
 3. **Canonicalization.** Key every beam entry, MITM table, and Burnside table
    by $\min(x,\,x+\mathbb 1)$: one stored representative per complement pair —
    a constant-factor memory/time gain stacked on puncture.
@@ -271,7 +281,9 @@ cancellations the seed creates). Tightness ⇒ every glue gadget touches ≥1 po
 **Caveats.** Uniqueness is established only for *tight* weight-6 completions of
 *this* seed in $U_2$. Non-tight completions (E-detours, junk-canceled pairs)
 were not enumerated; the full weight-7 census beyond tight cover remains
-**[Open]** as per `theory.md` §9.2 (weight ≤5 profiles not exhausted).
+**[Open]** as per `theory.md` §9.2 (weight ≤5 profiles not exhausted). The
+field-complete GF(2) companion is settled cap-free in §9.1 — different locus,
+no transport either way.
 
 ---
 
@@ -321,7 +333,11 @@ already compatible since expand/collapse are both in the move set.
    (each gadget can cover at most some small number of goal cells; the forced
    count follows by the §5 argument). This is the precise meaning of "why n=3
    is harder": n=2 reduction is a single seed; Laderman-23 must coordinate
-   several seeds' junk budgets. Quantify before any search.
+   several seeds' junk budgets. Quantify before any search. Corroborating:
+   plan-5's structured U₃ ISD+lift attempt ran and every deterministic p=0
+   trial recovered words above weight 23 — never reaching the lift gate
+   (EXP-INCONCLUSIVE with per-profile recoveries, §9.4). Histogram-first is
+   the untried discriminator.
 2. **Typed seed→glue pipeline for U₃**: histogram → forced bucket composition →
    enumerate seeds → per-seed port closure (parity/exact-cover on port
    patterns) → structure-restricted ISD for the residual — concretizes the
@@ -341,11 +357,149 @@ already compatible since expand/collapse are both in the move set.
    $R[\varepsilon]$ are the correct generalization of the kernel.
 6. **Do not spend effort**: pure-SvK/Whitehead refinements, MCG structures,
    undecidability encodings, raw forward BDDs on unbucketed universes,
-   spectrum-only fingerprints.
+   spectrum-only fingerprints; graphic/Tait readings of $M(\varepsilon)$ — now
+   *certified* THM-NEG (exact $F_7$ minor, §9.4); ambient target-group actions
+   on a single tangent kernel (THM-NEG — use the order-36 presentation
+   stabilizer $H$, §9.4).
 
 ---
 
-## 9. Claim table
+## 9. Plan-5 sync: what changed (2026-08-08)
+
+`plan-5.md` completed (P5A-INTEGRATION pass; final taxonomy: 114 rows = 47
+OPEN maximal parents, 22 THM, 4 ENG_COMPLETE, 22 EXP_INCONCLUSIVE with full
+ledgers, 5 THM-NEG, 17 REGISTERED, 1 DEFERRED). This section syncs what is
+relevant here; claim-table rows are 16–22. Unless noted, scope is the fixed
+U2/GF(2) support-cap-2 dictionary of `theory.md` §9; scope labels are part of
+every claim.
+
+### 9.1 Field-complete GF(2) classification — the chart caveat moved
+
+- **[Comp, proof-descent, cap-free]** `P5A-GF2-RANK7-CLASSIFICATION`
+  (+ `P5-RLE6-EXHAUSTIVE-INFEASIBILITY/GF2` THM, `P5-INTRINSIC-RANK-EXACT-VALUE/GF2`
+  ENG-assembled): over GF(2) the essential factor space $\mathrm{GF}(2)^4\setminus\{0\}$
+  has 15 points, so essentials enumerate with **no support cap**: *no
+  essential presentation has rank ≤ 6*; exactly **36** unordered rank-seven
+  presentations survive; they form **one orbit** under the faithful typed
+  target action. The intrinsic value $\mathrm{R}_{\mathrm{GF}(2)}\langle2,2,2\rangle=7$
+  is thus certified cap-free (lower bound + verified Strassen GF(2) witness).
+- **[Comp]** `P5A-GF2-FAITHFUL-ACTION`: the faithful typed action has exactly
+  **1,296** distinct maps (the original 2,592 premise double-counted the
+  square factor symmetry — typed square group is $D_6$ of order 6);
+  transitive on the 36; presentation stabilizer order **36**.
+- Scope discipline: our 4 tight-cover leaders (cap-2 chart, $G16$, stabilizer
+  4) and the 36 presentations (uncapped, 1,296-action, stabilizer 36) are
+  different loci — never merge the counts; no GF(2) statement transports to
+  $\mathbb Q$ (Track-B $\mathbb Q$ gates all logged inconclusive/deferred).
+- Field-scoped structure: *generalized-theta-only* survived (THM at GF(2))
+  and the **equivariant colored $K_{3,3}$ reconstruction** passed on all 36
+  cases (distinguished element + three colored matchings + unordered
+  bipartition, transported over all simultaneous isomorphisms and factor
+  permutations) — the seed-skeleton shape persists field-wide. But "no
+  canonical Hamiltonian rim" is certified (the representative rim is moved by
+  4 of 6 automorphisms): wheel/rim language stays presentation-relative; do
+  not promote it to canonical classification language.
+- Exhaustion shape, for costing future plans: 4,095 lines / 2,794,155 planes;
+  plane Segre-span-rank histogram $\{0\colon 2{,}407{,}230,\ 1\colon 319{,}068,\
+  \ 2\colon 63{,}402,\ 3\colon 4{,}167,\ 4\colon 288\}$; quotient dimension 12;
+  198 nonempty residues; 33 MB SHA-pinned certificate, independently
+  re-verified and reconciled against `finite_normal_form.py`.
+
+### 9.2 The transition calculus is now a registered theorem; the barrier is persisted
+
+- **[Comp, THM `P5-TRANSITION-PRESENTATION/U2-GF2`]**:
+  $\mathbb F_2^{34500}/\ker\partial \cong S$ (dim 936); the action groupoid on
+  $X=\text{naive}+S$ is a **pair groupoid**, with the faithfulness clause
+  certified (closed zero-boundary words reduce to identity ⇒ trivial
+  isotropy). Tier 2: relation-cell inclusion $i:K\to A$ of rank 33,564;
+  $H_1\cong\mathbb F_2^{936}$, $H_2=0$; strict Picard groupoid $\pi_0\cong S$,
+  $\pi_1=0$; classifying 2-type $\pi_1$ dim 936, $\pi_2=0$. The 33,564
+  relators are *generating 2-cells*, not a surviving homotopy group.
+- **Cost is the coboundary $\delta(\mathrm{wt})$.** Persisted bundle datum: the
+  certified 11-move naive→Strassen path has weight profile
+  `[8,10,13,13,15,13,11,13,11,11,9,7]` — it literally *attains* the $d^*$
+  shell (15) mid-path, total cost −1. The §7 typed calculus is hereby
+  anchored at registered status: S-moves carry the net −1; the profile's
+  excursions are G/E moves.
+- **[Comp]** bounded local generation: every one of the $2^{936}$ syzygies is
+  a sum of the 3,000 weight-3 atoms (`RR-P4-BOUNDED-LOCAL-GENERATION/U2-GF2`
+  closed; general-field parent OPEN).
+
+### 9.3 The sign gauge resolves integrally on all 34,500 atoms — kernel still open
+
+- **[Comp + EXP ledger]**, Phase-3 integral attempt: *every* atom admits an
+  exact signed/oriented integer lift with $\varepsilon_{\mathbb Z}(\text{lift})=0$
+  (per-atom exact signing, ≤16 equations/atom, 364,656 row-xors total; mod-2
+  projection recovers every pinned boundary). The saturated integer kernel and
+  torsion were **not** computed (algebra cap 8,192 columns < 34,500) ⇒
+  `RR-P7-SIGNED-INTEGRAL-KERNELS/FIXED-PRESENTATION` = EXP-INCONCLUSIVE, row
+  OPEN.
+- Consequence: the §3 sign-gauge/switching-class ambiguity is certifiably
+  resolvable over $\mathbb Z$ on the *entire move set* at $n=2$ (positive
+  full-domain instance); the blocker is linear-algebra budget, not an
+  obstruction. Upgrades the §7 Gröbner/integral lane from "headroom" to
+  "pending budgeted kernel computation".
+
+### 9.4 Certified negatives that prune the route map
+
+- **Tait = THM-NEG.** $M(\varepsilon)$ (1,000 elements, rank 64, simple) has
+  an exact $F_7$ minor ⇒ non-graphic ⇒ no planar-graphic Tait/link-polynomial
+  chain at the declared dictionary. (The typed Greene-pair slice checks for
+  $(S, M^*(\varepsilon))$ did pass: $W_{0..4}=(1,0,0,3000,31500)$ via three
+  independent routes: column-XOR circuits, matroid Möbius, pinned fixture.)
+- **Diagram constructor V1 = EXP-INCONCLUSIVE** (audited 128 $\mathbb Q$
+  presentations, ≤256-bit scalars, complete ledger); move correspondence V1
+  sits under a signed prerequisite deferral. Knot language stays quarantined:
+  $W_7$/det-13500 remain chart statistics pending the retirement decision.
+- **Ambient-action-on-kernel = THM-NEG**: an exact target-fixing mover
+  transports the 23-dim kernel $K_X$ to the fiber $K_{gX}$ isomorphically but
+  does not act on $K_X$ (first transported basis fails Jacobian rows
+  32/35/44/47). Corrected child **[Comp]**: the order-36 presentation
+  stabilizer $H$ genuinely acts on the recomputed GF(2) kernel (rank 61,
+  nullity 23 — numerically matching, never imported from, characteristic 0),
+  fixed-space histogram persisted, 1-dim common invariant, 235,112 vector
+  orbits by Burnside.
+- **Syndrome census [Comp-chart/EXP]**: coset coefficients $W_{0..4}=0$ exact,
+  with full Burnside/orbit accounting (identity frontier 499,500 audited
+  pairs; XOR buckets 452,500, max bucket 9). $W_5,W_6$ capped (required
+  triple frontier 166,167,000 > 5,000,000 cap) ⇒ EXP-INCONCLUSIVE; $W_7$
+  coefficient remains OPEN (leaders are upper witnesses only in its
+  accounting). Orbit compression of complete dual shells capped at 268
+  complete orbits / 4,089 of $2^{64}$ characters ⇒ EXP-INCONCLUSIVE.
+- **Structured U₃ ISD+lift = EXP-INCONCLUSIVE**: per priority block profile,
+  deterministic syndrome-agnostic $p{=}0$ ISD trials recovered words with exact
+  XOR to the typed target, but every recovery exceeded weight 23, so no word
+  ever reached the lift gate. The §8.1 histogram-first discriminator is still
+  the untried step.
+
+### 9.5 Modular-symmetry caveat for §2.1's orbit suggestions
+
+Measured exact char-2 invariant data under the verified $G16$ (ε-equivariance
+verified per element, all 16 passed): fixed-section dimensions — gadget
+module **82**, syzygy kernel **76**, atom module **2,334**, relator kernel
+**2,264**; invariant evaluation rank 6; and a certified **non-exactness
+defect 6**: taking fixed sections does *not* commute with the atom boundary
+in characteristic 2 (Maschke-free regime — semisimple/irreducible language is
+forbidden there). Consequence: $G16$-averaged search sees a 76-dimensional
+shadow of the 936-dimensional $S$; orbit-compression claims on syzygy/move
+data must always be recomputed as fixed-point data, never inferred from orbit
+counts.
+
+### 9.6 Deltas applied to earlier sections
+
+- §1/§5/§6: chart-bounded readings now sit under the field-complete GF(2)
+  classification (§9.1); per-seed uniqueness stays a tight-class chart
+  statement.
+- §7 machinery table: graphic/Tait on $M(\varepsilon)$ moves from advisory to
+  certified THM-NEG; integral signing on the full atom set gains a positive
+  full-domain instance (kernel open).
+- §8: knot-bridge items unchanged in status (parked with ledgers); the
+  orbit-compression lane for full dual shells is now logged inconclusive.
+- §2.1: no plan-5 fact contradicts puncture/palindromy; when persisting,
+  reconcile against `syndrome_census.py`, now the audited chart-enumeration
+  entry point.
+
+## 10. Claim table
 
 | # | statement | status |
 |---|---|---|
@@ -364,6 +518,13 @@ already compatible since expand/collapse are both in the move set.
 | 13 | any 65 gadgets contain a null subalgorithm (Davenport $D(\mathbb F_2^{64})=65$) ⇒ obstruction is directional only | [T, Lit] |
 | 14 | sound aggregation guards: $\mathbb 1$ (preimage 1000), quads⊕singles (280; $r<140$) | [T] |
 | 15 | complement-as-walk-step creates 2-periodicity; representation-level use only | [T, advisory] |
+| 16 | GF(2), cap-free: no essential rank ≤6 presentation (THM); exactly 36 rank-7 presentations = one orbit under the faithful 1,296-action; stabilizer 36; intrinsic value 7 assembled | [Comp, registry `P5A-GF2-RANK7-CLASSIFICATION`, `P5A-GF2-FAITHFUL-ACTION`] |
+| 17 | every classified GF(2) rank-7 presentation carries the generalized-theta / colored $K_{3,3}$ skeleton; no canonical Hamiltonian rim | [Comp, registry] |
+| 18 | transition presentation THM: pair groupoid on the coset, $H_1$ dim 936, $H_2=0$, cost = $\delta(\mathrm{wt})$; persisted 11-move profile `[8,10,13,13,15,…,7]` attains the $d^*$ shell; weight-3 atoms generate all of $S$ | [Comp, registry THM tag] |
+| 19 | every one of the 34,500 atoms admits an exact signed integer lift with $\varepsilon_{\mathbb Z}=0$; saturated kernel capped untried ⇒ EXP-INCONCLUSIVE, row OPEN | [Comp + EXP ledger] |
+| 20 | $M(\varepsilon)$ simple rank-64 binary matroid with exact $F_7$ minor ⇒ non-graphic; Tait THM-NEG (declared convention); Greene slice $(1,0,0,3000,31500)$ triple-verified | [Comp-negative + Comp] |
+| 21 | chart coset $W_{0..4}=0$ exact with full Burnside; $W_{5,6}$ capped (166.2M-triple frontier); $W_7$ coefficient OPEN; dual-shell orbit compression capped | [Comp-chart / EXP ledgers] |
+| 22 | char-2 $G16$ modular data: invariant dims 82/76/2,334/2,264, eval rank 6, boundary-fixing defect 6; orbit-averaged $S$ is a 76-dim shadow | [Comp] |
 
 Cross-file anchors: `syzygy_graph.py`, `syzygy_basis.py`, `isd_decode.py`,
 `lift_check.py`, `uniform_search.py`, `orbit_census.py`, `delsarte_lp.py`,
