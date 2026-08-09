@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "deliverable_id": "P5A-SYNDROME-CENSUS",
+      "date": "2026-08-07",
+      "result": "pass",
+      "commands": [
+        {
+          "command": "python p5_phase4_checks.py",
+          "result": "pass"
+        },
+        {
+          "command": "python -O p5_phase4_checks.py",
+          "result": "pass"
+        }
+      ],
+      "frozen_reports": [
+        {
+          "path": "evidence/p5-phase-4-syndrome-census.json",
+          "sha256": "675f5227825278759aa3d405f0ab0992a567c869a13cb4e1c654ddf2fb12a001"
+        },
+        {
+          "path": "census_coverage.json",
+          "sha256": "e63052aece41ab6953e7655ec851d928361c2a54b7ddc3602be6a8d0841338ab"
+        }
+      ],
+      "review_ids": [
+        "P5A-P4-MATH-3",
+        "P5A-P4-ENG-3"
+      ]
+    }
+  ]
+}

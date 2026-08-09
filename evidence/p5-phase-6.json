@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "deliverable_id": "P5A-CLASSIFICATION-ASSEMBLIES",
+      "date": "2026-08-08",
+      "result": "pass",
+      "commands": [
+        {
+          "command": "python p5_phase6_checks.py",
+          "result": "pass"
+        },
+        {
+          "command": "python -O p5_phase6_checks.py",
+          "result": "pass"
+        }
+      ],
+      "frozen_reports": [
+        {
+          "path": "evidence/p5-phase-6-classification-assemblies.json",
+          "sha256": "98a22b7b3d769980726a8cb8c98722c2d1f403b39ddb78314dd4f86820d0b637"
+        },
+        {
+          "path": "classification_coverage.json",
+          "sha256": "31f4901fa73da807e55ee5104e514e1f1f0330b4d853a4d1222d89fc495fc2e6"
+        }
+      ],
+      "review_ids": [
+        "P5A-P6-MATH-2",
+        "P5A-P6-CERT-2",
+        "P5A-P6-ENG-4"
+      ]
+    }
+  ]
+}

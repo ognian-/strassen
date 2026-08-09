@@ -1,11 +1,12 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "scope": "Normative claims carried forward after the historical documents were superseded; prose not represented here is non-live history or a future plan obligation.",
   "claims": [
     {
       "id": "P0-SANDWICH-64",
       "statement": "The recorded rational sandwich image of Strassen satisfies all 64 Brent coefficients; a one-coefficient mutation does not.",
       "status": "comp",
+      "parent_row": null, "restricted_instance_of": null, "deferral": null, "waiver": null,
       "context": {
         "base_ring": "Q", "characteristic": 0, "rank_kind": "exact presentation",
         "matrix_format": "<2,2,2>", "coefficient_locus": "rational",
@@ -28,6 +29,7 @@
       "id": "P0-CHART-NONDESCENT",
       "statement": "Support type and the support Gram determinant do not descend along the recorded rational sandwich orbit (determinant 18900 to 0).",
       "status": "comp_chart",
+      "parent_row": null, "restricted_instance_of": null, "deferral": null, "waiver": null,
       "context": {
         "base_ring": "Q", "characteristic": 0, "rank_kind": "exact presentation",
         "matrix_format": "<2,2,2>", "coefficient_locus": "rational",
@@ -50,6 +52,7 @@
       "id": "P0-FACTOR-MATROIDS",
       "statement": "The displayed Strassen factor-matroid circuit sets are unchanged by the recorded rational sandwich witness.",
       "status": "comp",
+      "parent_row": null, "restricted_instance_of": null, "deferral": null, "waiver": null,
       "context": {
         "base_ring": "Q", "characteristic": 0, "rank_kind": "exact presentation",
         "matrix_format": "<2,2,2>", "coefficient_locus": "rational",
@@ -72,6 +75,7 @@
       "id": "P0-CUBE-SUBGROUP",
       "statement": "The 16 constructed cube-induced permutations form a verified goal-preserving subgroup; completeness among all monomial stabilizers is not claimed.",
       "status": "comp_chart",
+      "parent_row": null, "restricted_instance_of": null, "deferral": null, "waiver": null,
       "context": {
         "base_ring": "GF(2)", "characteristic": 2, "rank_kind": "finite support presentation",
         "matrix_format": "<2,2,2>", "coefficient_locus": "binary",
@@ -94,6 +98,7 @@
       "id": "P0-SHORT-MOVE-PROFILE",
       "statement": "Among all 34500 persisted weight-3/4 moves, none immediately decreases naive weight and exactly 24 are neutral.",
       "status": "comp_chart",
+      "parent_row": null, "restricted_instance_of": null, "deferral": null, "waiver": null,
       "context": {
         "base_ring": "GF(2)", "characteristic": 2, "rank_kind": "dictionary Hamming weight",
         "matrix_format": "<2,2,2>", "coefficient_locus": "binary",
@@ -116,6 +121,7 @@
       "id": "P0-N3-LOCAL-SAMPLE",
       "statement": "Three named rank-26-minus-3 starts stall at error 3 under the implemented one-coordinate refit rule.",
       "status": "empirical",
+      "parent_row": null, "restricted_instance_of": null, "deferral": null, "waiver": null,
       "context": {
         "base_ring": "GF(2)", "characteristic": 2, "rank_kind": "dictionary Hamming weight",
         "matrix_format": "<3,3,3>", "coefficient_locus": "binary",
@@ -130,6 +136,7 @@
       "id": "P0-UNSIGNED-SUPPORT-NONDESCENT",
       "statement": "For the recorded rational Strassen orbit witness, factor-support type, the unsigned support Gram matrix and determinant, the positive-overlap face graph, and support-coverage multiplicities change between the sparse and dense representatives.",
       "status": "comp_chart",
+      "parent_row": null, "restricted_instance_of": null, "deferral": null, "waiver": null,
       "context": {
         "base_ring": "Q", "characteristic": 0, "rank_kind": "exact 7-slot presentation",
         "matrix_format": "<2,2,2>", "coefficient_locus": "rational",
@@ -152,6 +159,7 @@
       "id": "P0-SIGNED-GRAM-DESCENT",
       "statement": "Descent of the legacy signed support-Gram construction is not established; its plus-or-minus-one coefficient locus is not preserved by the recorded rational sandwich witness.",
       "status": "open",
+      "parent_row": null, "restricted_instance_of": null, "deferral": null, "waiver": null,
       "context": {
         "base_ring": "Q", "characteristic": 0, "rank_kind": "presentation statistic",
         "matrix_format": "<2,2,2>", "coefficient_locus": "plus-or-minus-one signed lifts",
@@ -166,6 +174,7 @@
       "id": "P0-CENSUS-SCOPE",
       "statement": "The legacy Polya and product-action tower tables count arbitrary subsets of finite G16 chart domains; syndrome-valid algorithm counts and full-stabilizer moduli counts remain unresolved.",
       "status": "open",
+      "parent_row": null, "restricted_instance_of": null, "deferral": null, "waiver": null,
       "context": {
         "base_ring": "GF(2)", "characteristic": 2, "rank_kind": "finite subset count",
         "matrix_format": "<2,2,2> and finite products", "coefficient_locus": "binary",
@@ -180,6 +189,7 @@
       "id": "P0-KNOT-BRIDGE",
       "statement": "No embedded link or Reidemeister correspondence has been constructed; knot terminology is quarantined as heuristic visualization.",
       "status": "open",
+      "parent_row": null, "restricted_instance_of": null, "deferral": null, "waiver": null,
       "context": {
         "base_ring": "unspecified", "characteristic": "unspecified", "rank_kind": "unspecified",
         "matrix_format": "general", "coefficient_locus": "general", "support_locus": "general",
@@ -193,6 +203,7 @@
       "id": "P0-RATIONAL-NORMAL-FORM",
       "statement": "A rational/global quotient normal form and canonical sparse-chart theorem are not supplied by the finite-field literature algorithm.",
       "status": "open",
+      "parent_row": null, "restricted_instance_of": null, "deferral": null, "waiver": null,
       "context": {
         "base_ring": "Q", "characteristic": 0, "rank_kind": "exact presentation",
         "matrix_format": "general", "coefficient_locus": "rational", "support_locus": "unrestricted",
@@ -206,6 +217,7 @@
       "id": "P0-DEFORMATION-SCOPE",
       "statement": "A Jacobian quotient is first-order data; coarse local dimension requires additional regularity and stabilizer hypotheses.",
       "status": "open",
+      "parent_row": null, "restricted_instance_of": null, "deferral": null, "waiver": null,
       "context": {
         "base_ring": "field-dependent", "characteristic": "field-dependent", "rank_kind": "exact presentation",
         "matrix_format": "general", "coefficient_locus": "field points", "support_locus": "unrestricted",
@@ -219,6 +231,7 @@
       "id": "P0-REGISTRY-INTEGRITY",
       "statement": "The live-claim registry, implementation ledger, and exact verification manifest satisfy their strict structural and traceability contracts; malformed fixtures are rejected.",
       "status": "comp",
+      "parent_row": null, "restricted_instance_of": null, "deferral": null, "waiver": null,
       "context": {
         "base_ring": "not-applicable", "characteristic": "not-applicable", "rank_kind": "metadata validation",
         "matrix_format": "not-applicable", "coefficient_locus": "JSON metadata",
@@ -238,9 +251,235 @@
       }
     },
     {
+      "id": "P5A-TRANSITION-PRESENTATION-U2-GF2",
+      "statement": "For the fixed GF(2), support-cap-two, n=2 atom presentation, R1--R3 present the pair groupoid on the solution coset; the injective relation-cell complex i:K->A has H1=A/K isomorphic to S of dimension 936 and H2=0, while K has 33,564 independent generating 2-cells.",
+      "status": "comp",
+      "parent_row": null, "restricted_instance_of": null, "deferral": null, "waiver": null,
+      "context": {
+        "base_ring": "GF(2)", "characteristic": 2, "rank_kind": "fixed transition pair-groupoid and injective relation-cell complex",
+        "matrix_format": "<2,2,2>", "coefficient_locus": "binary",
+        "support_locus": "per-factor support at most 2 in the pinned 1,000-gadget dictionary",
+        "term_locus": "fixed solution coset and ordered 34,500-atom presentation",
+        "equivalence_group": "translation by the 936-dimensional kernel S",
+        "relation_kind": "syzygy_transition_groupoid"
+      },
+      "descent": {"kind": "proof", "scope": "only the fixed U2/GF(2), support-cap-two presentation; no parent or other-field promotion"},
+      "artifacts": ["transition_presentation.py", "transition_presentation.md", "p5_phase3_checks.py", "evidence/p5-phase-3-transition-presentation.json"],
+      "verification": {
+        "normal": "python p5_phase3_checks.py",
+        "optimized": "python -O p5_phase3_checks.py",
+        "negative_fixture": {
+          "description": "one-bit and noninjective relation-cell mutations, Boolean/hostile nested schemas, signed-lift mutations, and unbounded atom iterators are rejected",
+          "command": "python p5_phase3_checks.py",
+          "expected_output": "phase3 transition and faithfulness mutations [ok]"
+        }
+      }
+    },
+    {
+      "id": "P5A-RELATION-BRIDGES-U2-GF2",
+      "statement": "All seven concrete relations.py witness classes have exact typed dispositions across the six semantic branches on the fixed U2/GF(2), support-cap-two presentation.",
+      "status": "comp",
+      "parent_row": null, "restricted_instance_of": null, "deferral": null, "waiver": null,
+      "context": {
+        "base_ring": "GF(2)", "characteristic": 2, "rank_kind": "typed presentation/relation structure",
+        "matrix_format": "<2,2,2>", "coefficient_locus": "binary",
+        "support_locus": "per-factor support at most 2 in the pinned 1,000-gadget dictionary",
+        "term_locus": "fixed declared bridge witnesses",
+        "equivalence_group": "declared gauge, sandwich, syzygy, reduction, restriction, and degeneration witnesses",
+        "relation_kind": "typed_relation_bridge"
+      },
+      "descent": {"kind": "proof", "scope": "the six fixed U2/GF(2) bridge branches only; the general-field parent stays open"},
+      "artifacts": ["relation_bridges.py", "relations.py", "operations.py", "p5_phase3_checks.py", "evidence/p5-phase-3-relation-bridges.json"],
+      "verification": {
+        "normal": "python p5_phase3_checks.py",
+        "optimized": "python -O p5_phase3_checks.py",
+        "negative_fixture": {
+          "description": "relation-kind, branch, operation-certificate, zero/range/membership, and full-word endpoint-XOR mismatches are rejected",
+          "command": "python p5_phase3_checks.py",
+          "expected_output": "phase3 typed relation bridge mutations [ok]"
+        }
+      }
+    },
+    {
+      "id": "P5A-BOUNDED-LOCAL-GENERATION-U2-GF2",
+      "statement": "Every element of the fixed 936-dimensional binary kernel is generated by the 3,000 registered weight-three atom boundaries.",
+      "status": "comp",
+      "parent_row": null, "restricted_instance_of": null, "deferral": null, "waiver": null,
+      "context": {
+        "base_ring": "GF(2)", "characteristic": 2, "rank_kind": "exact finite kernel generation",
+        "matrix_format": "<2,2,2>", "coefficient_locus": "binary",
+        "support_locus": "per-factor support at most 2 in the pinned 1,000-gadget dictionary",
+        "term_locus": "3,000 weight-three atoms inside the ordered 34,500-atom presentation",
+        "equivalence_group": "none",
+        "relation_kind": "bounded_local_generation"
+      },
+      "descent": {"kind": "proof", "scope": "the fixed U2/GF(2) kernel only; no general-field base-change claim"},
+      "artifacts": ["transition_presentation.py", "transition_presentation.md", "p5_phase3_checks.py", "evidence/p5-phase-3-transition-presentation.json"],
+      "verification": {
+        "normal": "python p5_phase3_checks.py",
+        "optimized": "python -O p5_phase3_checks.py",
+        "negative_fixture": {
+          "description": "a one-bit atom mutation is rejected before the independently recomputed rank-936 spanning conclusion",
+          "command": "python p5_phase3_checks.py",
+          "expected_output": "phase3 bounded local generation mutations [ok]"
+        }
+      }
+    },
+    {
+      "id": "P5A-WORD-DISTANCE-UPPER-11",
+      "statement": "The pinned naive and Strassen endpoints in the fixed U2/GF(2) atom presentation are connected by an explicit word of length 11; no exact-minimum claim is made.",
+      "status": "comp",
+      "parent_row": null, "restricted_instance_of": null, "deferral": null, "waiver": null,
+      "context": {
+        "base_ring": "GF(2)", "characteristic": 2, "rank_kind": "fixed-presentation atom-word upper bound",
+        "matrix_format": "<2,2,2>", "coefficient_locus": "binary",
+        "support_locus": "per-factor support at most 2 in the pinned 1,000-gadget dictionary",
+        "term_locus": "the pinned naive and Strassen endpoints and ordered 34,500-atom presentation",
+        "equivalence_group": "translation by the 936-dimensional kernel S",
+        "relation_kind": "syzygy_word_distance_upper_bound"
+      },
+      "descent": {"kind": "proof", "scope": "length-at-most-11 for the pinned endpoints only; the exact minimum remains open"},
+      "artifacts": ["transition_presentation.py", "transition_presentation.md", "u_dstar_witness.pkl", "p5_phase3_checks.py", "evidence/p5-phase-3-transition-presentation.json"],
+      "verification": {
+        "normal": "python p5_phase3_checks.py",
+        "optimized": "python -O p5_phase3_checks.py",
+        "negative_fixture": {
+          "description": "a one-bit path-word mutation is rejected while the exact-distance non-claim remains bound",
+          "command": "python p5_phase3_checks.py",
+          "expected_output": "phase3 upper-11 path mutations [ok]"
+        }
+      }
+    },
+    {
+      "id": "P5A-SYNDROME-CENSUS-U2-GF2-WLE4",
+      "statement": "In the fixed U2/GF(2), support-cap-two 1,000-column dictionary, the exact syndrome-valid distinct-subset coefficients W0 through W4 are all zero, and all 16 verified goal-isotropy fixed terms, Burnside orbit counts, orbit partitions, and stabilizer sums are exactly zero.",
+      "status": "comp_chart",
+      "parent_row": null, "restricted_instance_of": null, "deferral": null, "waiver": null,
+      "context": {
+        "base_ring": "GF(2)", "characteristic": 2, "rank_kind": "exact affine target-syndrome distinct-subset census",
+        "matrix_format": "<2,2,2>", "coefficient_locus": "binary",
+        "support_locus": "per-factor support at most 2 in the fixed 1,000-column dictionary",
+        "term_locus": "all distinct subsets at weights zero through four",
+        "equivalence_group": "verified 16-element goal-isotropy subgroup G16",
+        "relation_kind": "syndrome_valid_coset_orbit_census"
+      },
+      "descent": {"kind": "chart_only", "scope": "only RR-P0-CENSUS-VALID/U2-GF2-WLE4; W5, W6, W7, other caps and fields remain unresolved"},
+      "artifacts": ["syndrome_census.py", "syndrome_census.md", "census_coverage.json", "p5_phase4_checks.py", "evidence/p5-phase-4-syndrome-census.json"],
+      "verification": {
+        "normal": "python p5_phase4_checks.py",
+        "optimized": "python -O p5_phase4_checks.py",
+        "negative_fixture": {
+          "description": "corrupted target syndrome, fixed-term cycle, collision arithmetic, hostile nested scalar, and omitted coverage branches are rejected",
+          "command": "python p5_phase4_checks.py",
+          "expected_output": "phase4 exact base/Burnside/toy/K2 recomputation [ok]"
+        }
+      }
+    },
+    {
+      "id": "P5A-SYNDROME-TOWER-K1-WLE4",
+      "statement": "The syndrome-enforced K1 tower slice is exactly the fixed base census: every coefficient, every G16 fixed term, and every orbit count at W0 through W4 is zero.",
+      "status": "comp_chart",
+      "parent_row": null, "restricted_instance_of": null, "deferral": null, "waiver": null,
+      "context": {
+        "base_ring": "GF(2)", "characteristic": 2, "rank_kind": "exact level-one affine target-syndrome tower census",
+        "matrix_format": "<2,2,2>", "coefficient_locus": "binary level-one product dictionary",
+        "support_locus": "fixed support-cap-two K1 affine target-syndrome coset",
+        "term_locus": "all K1 weights zero through four",
+        "equivalence_group": "verified level-one goal-isotropy action G16",
+        "relation_kind": "syndrome_valid_tower_orbit_census"
+      },
+      "descent": {"kind": "chart_only", "scope": "only RR-P7-SYNDROME-TOWER-CENSUS/K1-SOLVED-WEIGHTS; the tower parent and K1 higher weights remain open"},
+      "artifacts": ["syndrome_census.py", "syndrome_census.md", "census_coverage.json", "p5_phase4_checks.py", "evidence/p5-phase-4-syndrome-census.json"],
+      "verification": {
+        "normal": "python p5_phase4_checks.py",
+        "optimized": "python -O p5_phase4_checks.py",
+        "negative_fixture": {
+          "description": "an omitted K1 slice or goal-isotropy term is rejected by exact coverage and frozen-report recomputation",
+          "command": "python p5_phase4_checks.py",
+          "expected_output": "phase4 complete exact/capped/open coverage ledger [ok]"
+        }
+      }
+    },
+    {
+      "id": "P5A-SYNDROME-TOWER-K2-WLE3",
+      "statement": "For the level-two tensor-product dictionary, the tensor-square target has factor-flattening rank 16 while all 1,000,000 product columns have rank one; therefore the syndrome-valid coefficients and all 512 wreath fixed-term and orbit counts are zero at W0 through W3.",
+      "status": "comp_chart",
+      "parent_row": null, "restricted_instance_of": null, "deferral": null, "waiver": null,
+      "context": {
+        "base_ring": "GF(2)", "characteristic": 2, "rank_kind": "exact level-two affine target-syndrome tower census",
+        "matrix_format": "<4,4,4> = <2,2,2>^tensor2", "coefficient_locus": "binary level-two tensor-product dictionary",
+        "support_locus": "fixed level-two affine tensor-square target-syndrome coset",
+        "term_locus": "all K2 weights zero through three and every one of 512 wreath terms",
+        "equivalence_group": "verified target-preserving G16^2 semidirect S2 action",
+        "relation_kind": "syndrome_valid_tower_flattening_census"
+      },
+      "descent": {"kind": "chart_only", "scope": "only RR-P7-SYNDROME-TOWER-CENSUS/K2-WLE3; K2 W4+, higher levels, and the tower parent remain open"},
+      "artifacts": ["syndrome_census.py", "syndrome_census.md", "census_coverage.json", "p5_phase4_checks.py", "evidence/p5-phase-4-syndrome-census.json", "tower_meinardus.py"],
+      "verification": {
+        "normal": "python p5_phase4_checks.py",
+        "optimized": "python -O p5_phase4_checks.py",
+        "negative_fixture": {
+          "description": "corrupted wreath term, cycle structure, target preservation, or flattening rank is rejected",
+          "command": "python p5_phase4_checks.py",
+          "expected_output": "phase4 hostile/corrupt report mutations [ok]"
+        }
+      }
+    },
+    {
+      "id": "P5A-EPSILON-MATROID-RANK-U2-GF2",
+      "statement": "The fixed support-cap-two U2 epsilon representation defines a simple binary column matroid on 1,000 labeled elements with exact rank 64; the bit-packed rank oracle agrees with exact_linalg over GF(2).",
+      "status": "comp_chart",
+      "parent_row": null, "restricted_instance_of": null, "deferral": null, "waiver": null,
+      "context": {
+        "base_ring": "GF(2)", "characteristic": 2, "rank_kind": "exact represented-matroid column rank",
+        "matrix_format": "<2,2,2>", "coefficient_locus": "binary fixed epsilon columns",
+        "support_locus": "per-factor support at most 2 in the fixed 1,000-column dictionary",
+        "term_locus": "all 1,000 labeled columns",
+        "equivalence_group": "fixed labeled representation; no quotient",
+        "relation_kind": "binary_represented_matroid_rank"
+      },
+      "descent": {"kind": "chart_only", "scope": "only the fixed U2/GF(2), support-cap-two epsilon representation; no other field, cap, or intrinsic classification scope"},
+      "artifacts": ["matroid_polynomial.py", "matroid_coverage.json", "p5_phase5_checks.py", "evidence/p5-phase-5-diagram-matroid.json"],
+      "verification": {
+        "normal": "python p5_phase5_checks.py",
+        "optimized": "python -O p5_phase5_checks.py",
+        "negative_fixture": {
+          "description": "Boolean/subclass columns, duplicate subsets, and a one-column rank/report mutation are rejected",
+          "command": "python p5_phase5_checks.py",
+          "expected_output": "phase5 represented epsilon matroid rank and schema mutations [ok]"
+        }
+      }
+    },
+    {
+      "id": "P5A-SYZYGY-CODE-SHELLS-U2-GF2-WLE4",
+      "statement": "For S=ker(epsilon) in the fixed 1,000-coordinate U2/GF(2) dictionary, the exact output-weight coefficients W0 through W4 are (1,0,0,3000,31500); independent column-XOR circuits, represented-matroid support-rank/Mobius extraction for the Greene pair (S,M*(epsilon)), and the pinned primary fixture agree coefficientwise.",
+      "status": "comp_chart",
+      "parent_row": null, "restricted_instance_of": null, "deferral": null, "waiver": null,
+      "context": {
+        "base_ring": "GF(2)", "characteristic": 2, "rank_kind": "exact syzygy-code output-weight shells",
+        "matrix_format": "<2,2,2>", "coefficient_locus": "binary kernel vectors of the fixed epsilon map",
+        "support_locus": "fixed 1,000-coordinate syzygy code S=ker(epsilon)",
+        "term_locus": "all syzygy-code words at output weights 0 through 4",
+        "equivalence_group": "fixed labeled representation with dual matroid M*(epsilon)",
+        "relation_kind": "typed_Greene_syzygy_code_slice"
+      },
+      "descent": {"kind": "chart_only", "scope": "only W0 through W4 of S in the fixed U2/GF(2) dictionary; W5+, the row-code shells, full enumerators, and affine coset remain open or separate"},
+      "artifacts": ["matroid_polynomial.py", "u2_syzygies_w4.json", "matroid_coverage.json", "p5_phase5_checks.py", "evidence/p5-phase-5-diagram-matroid.json"],
+      "verification": {
+        "normal": "python p5_phase5_checks.py",
+        "optimized": "python -O p5_phase5_checks.py",
+        "negative_fixture": {
+          "description": "a mutated short circuit, Greene coefficient, rank profile, or pinned-shell binding is rejected",
+          "command": "python p5_phase5_checks.py",
+          "expected_output": "phase5 typed Greene and syzygy-shell mutations [ok]"
+        }
+      }
+    },
+    {
       "id": "P0-DELSARTE-NEGATIVE",
       "statement": "The registered fixed-coset outer LP relaxation is underdetermined beyond the tautological r=1 bound on the U2 chart.",
       "status": "comp_negative",
+      "parent_row": null, "restricted_instance_of": null, "deferral": null, "waiver": null,
       "context": {
         "base_ring": "GF(2)", "characteristic": 2, "rank_kind": "dictionary Hamming weight",
         "matrix_format": "<2,2,2>", "coefficient_locus": "binary",
@@ -256,6 +495,156 @@
           "description": "perturbed primal, dual, and Farkas fixtures are rejected",
           "command": "python delsarte_lp.py",
           "expected_output": "perturbed fixtures rejected: PASS"
+        }
+      }
+    },
+    {
+      "id": "P5A-GF2-RANK7-CLASSIFICATION",
+      "statement": "For the exact <2,2,2> matrix-multiplication tensor over GF(2), no essential presentation has rank at most six, exactly 36 unordered rank-seven presentations survive, and those 36 form one orbit under the faithful typed target action.",
+      "status": "comp",
+      "parent_row": null, "restricted_instance_of": null, "deferral": null, "waiver": null,
+      "context": {
+        "base_ring": "GF(2)", "characteristic": 2, "rank_kind": "exact essential tensor-rank classification",
+        "matrix_format": "<2,2,2>", "coefficient_locus": "all binary coefficients",
+        "support_locus": "unrestricted typed ambient tensor coordinates",
+        "term_locus": "all essential presentations of ranks at most seven",
+        "equivalence_group": "faithful GL(2,2)^3 semidirect square D6 target action",
+        "relation_kind": "complete finite classification"
+      },
+      "descent": {"kind": "proof", "scope": "only the complete GF(2) essential rank-at-most-seven locus; no rational or general-field classification follows"},
+      "artifacts": ["gf2_exhaustion.py", "gf2_exhaustion_certificate.bin", "classification_assemblies.py", "classification_assemblies.md", "classification_coverage.json", "p5_phase6_checks.py", "evidence/p5-phase-6-classification-assemblies.json"],
+      "verification": {
+        "normal": "python p5_phase6_checks.py",
+        "optimized": "python -O p5_phase6_checks.py",
+        "negative_fixture": {
+          "description": "omitted, duplicated, reordered, rank-corrupted, truncated, appended, and unsafe-link quotient certificate variants are rejected",
+          "command": "python p5_phase6_checks.py",
+          "expected_output": "phase6 GF2 exhaustion certificate mutations [ok]"
+        }
+      }
+    },
+    {
+      "id": "P5A-GF2-FAITHFUL-ACTION",
+      "statement": "The faithful typed GF(2) target action has exactly 1,296 distinct all-64-basis linear maps; it fixes the matrix-multiplication target, acts transitively on the 36 classified rank-seven presentations, and has presentation stabilizer order 36.",
+      "status": "comp",
+      "parent_row": null, "restricted_instance_of": null, "deferral": null, "waiver": null,
+      "context": {
+        "base_ring": "GF(2)", "characteristic": 2, "rank_kind": "exact faithful target-isotropy action",
+        "matrix_format": "<2,2,2>", "coefficient_locus": "all binary coefficients",
+        "support_locus": "complete typed target and classified Strassen orbit",
+        "term_locus": "all 36 essential unordered rank-seven presentations",
+        "equivalence_group": "faithful GL(2,2)^3 semidirect square D6 action of order 1296",
+        "relation_kind": "finite target action and orbit-stabilizer classification"
+      },
+      "descent": {"kind": "proof", "scope": "the faithful 1,296-map GF(2) action only; the separate 2,592-descriptor premise terminates negatively"},
+      "artifacts": ["gf2_tangent_stabilizer.py", "classification_assemblies.py", "classification_coverage.json", "p5_phase6_checks.py", "evidence/p5-phase-6-classification-assemblies.json"],
+      "verification": {
+        "normal": "python p5_phase6_checks.py",
+        "optimized": "python -O p5_phase6_checks.py",
+        "negative_fixture": {
+          "description": "action-count, target-fixing, orbit, stabilizer, and claimed 2,592-map mutations are rejected",
+          "command": "python p5_phase6_checks.py",
+          "expected_output": "phase6 action, tangent, and K33 mutations [ok]"
+        }
+      }
+    },
+    {
+      "id": "P5A-GF2-PRESENTATION-KERNEL-ACTION",
+      "statement": "The exact 36-element unordered-presentation stabilizer acts faithfully on the recomputed 23-dimensional GF(2) Brent-Jacobian kernel, with the registered fixed-space histogram, one-dimensional common invariant space, and 235,112 vector orbits by Burnside.",
+      "status": "comp",
+      "parent_row": null, "restricted_instance_of": null, "deferral": null, "waiver": null,
+      "context": {
+        "base_ring": "GF(2)", "characteristic": 2, "rank_kind": "exact Brent-Jacobian kernel representation",
+        "matrix_format": "<2,2,2>", "coefficient_locus": "binary coefficients at the fixed Strassen presentation",
+        "support_locus": "fixed seven-slot Strassen presentation",
+        "term_locus": "the recomputed 23-dimensional first-order kernel",
+        "equivalence_group": "exact 36-element unordered-presentation stabilizer H",
+        "relation_kind": "finite linear representation and Burnside orbit count"
+      },
+      "descent": {"kind": "proof", "scope": "only H on the fixed presentation kernel; a full ambient target action transports between fibers and does not act on this one kernel"},
+      "artifacts": ["gf2_tangent_stabilizer.py", "classification_assemblies.py", "classification_coverage.json", "p5_phase6_checks.py", "evidence/p5-phase-6-classification-assemblies.json"],
+      "verification": {
+        "normal": "python p5_phase6_checks.py",
+        "optimized": "python -O p5_phase6_checks.py",
+        "negative_fixture": {
+          "description": "Jacobian rank, representation law, fixed-space, common-invariant, Burnside, and full-action mover mutations are rejected",
+          "command": "python p5_phase6_checks.py",
+          "expected_output": "phase6 action, tangent, and K33 mutations [ok]"
+        }
+      }
+    },
+    {
+      "id": "P5A-K33-RECONSTRUCTION",
+      "statement": "On all 36 classified GF(2) rank-seven presentations, the distinguished element, three colored matchings, and unordered colored K3,3 bipartition are reconstructed from complete factor rank oracles and transported equivariantly across every simultaneous ground-set isomorphism and all six legal factor permutations.",
+      "status": "comp",
+      "parent_row": null, "restricted_instance_of": null, "deferral": null, "waiver": null,
+      "context": {
+        "base_ring": "GF(2)", "characteristic": 2, "rank_kind": "exact unlabeled factor-matroid reconstruction",
+        "matrix_format": "<2,2,2>", "coefficient_locus": "binary classified rank-seven presentations",
+        "support_locus": "complete simultaneous factor-rank oracle data",
+        "term_locus": "all 36 classified seven-slot ground sets",
+        "equivalence_group": "every simultaneous ground-set isomorphism and all six legal square factor orders",
+        "relation_kind": "equivariant colored K3,3 reconstruction"
+      },
+      "descent": {"kind": "proof", "scope": "the complete 36-case GF(2) classified orbit only; no canonical Hamiltonian rim is asserted"},
+      "artifacts": ["k33_reconstruction.py", "classification_assemblies.py", "classification_coverage.json", "p5_phase6_checks.py", "evidence/p5-phase-6-classification-assemblies.json"],
+      "verification": {
+        "normal": "python p5_phase6_checks.py",
+        "optimized": "python -O p5_phase6_checks.py",
+        "negative_fixture": {
+          "description": "distinguished-element, matching, bipartition, cross-case witness, and invented-rim mutations are rejected",
+          "command": "python p5_phase6_checks.py",
+          "expected_output": "phase6 action, tangent, and K33 mutations [ok]"
+        }
+      }
+    },
+    {
+      "id": "P5A-Q-THETA-SIGN-CUBE",
+      "statement": "On the fixed rational generalized-theta support, all 3^7 coefficient assignments and all seven literal pivot restrictions are checked exactly: 15,309 pivot evaluations give 729 +1 passes and zero 0/-1 passes at each pivot, while the unique globally compatible assignment is the all-one vector.",
+      "status": "comp",
+      "parent_row": null, "restricted_instance_of": null, "deferral": null, "waiver": null,
+      "context": {
+        "base_ring": "Q", "characteristic": 0, "rank_kind": "exact fixed-support substitution and scalar compatibility",
+        "matrix_format": "<2,2,2>", "coefficient_locus": "all {-1,0,1}^7 scalar assignments",
+        "support_locus": "the fixed seven-slot generalized-theta Strassen support",
+        "term_locus": "2,187 assignments and seven literal pivot restrictions per assignment",
+        "equivalence_group": "none beyond the fixed declared support and slot order",
+        "relation_kind": "restricted universal-elimination sign-cube theorem"
+      },
+      "descent": {"kind": "proof", "scope": "only the fixed rational generalized-theta support; global rational realization and scalar uniqueness parents remain open"},
+      "artifacts": ["q_classification_attempts.py", "classification_assemblies.py", "classification_coverage.json", "p5_phase6_checks.py", "evidence/p5-phase-6-classification-assemblies.json"],
+      "verification": {
+        "normal": "python p5_phase6_checks.py",
+        "optimized": "python -O p5_phase6_checks.py",
+        "negative_fixture": {
+          "description": "assignment total, pivot restriction, outcome histogram, finite-extension cap, and structured-U3 frontier mutations are rejected",
+          "command": "python p5_phase6_checks.py",
+          "expected_output": "phase6 Q and finite attempt mutations [ok]"
+        }
+      }
+    },
+    {
+      "id": "P5A-SIGNED-GRAM-RECORDED-ORBIT",
+      "statement": "The coefficient-overlap signed Gram construction does not descend on the exact recorded rational Strassen sandwich orbit: the verified generator gives a same-locus mismatch and the verified inverse returns it, while all 4^7 correlated sign gauges preserve the expanded term tensors.",
+      "status": "comp_negative",
+      "parent_row": "P0-SIGNED-GRAM-DESCENT", "restricted_instance_of": "P0-SIGNED-GRAM-DESCENT", "deferral": null, "waiver": null,
+      "context": {
+        "base_ring": "Q", "characteristic": 0, "rank_kind": "exact coefficient-overlap Gram statistic",
+        "matrix_format": "<2,2,2>", "coefficient_locus": "the fixed signed Strassen support and its exact recorded sandwich image",
+        "support_locus": "one action-stable recorded sandwich orbit with correlated product-one term gauges",
+        "term_locus": "seven nonzero rational rank-one terms",
+        "equivalence_group": "recorded sandwich generator and inverse, all correlated sign gauges, and six square factor symmetries",
+        "relation_kind": "same-locus same-orbit descent counterexample"
+      },
+      "descent": {"kind": "counterexample", "scope": "only the recorded sandwich-orbit child; no statement is made about every rational orbit or a replacement quotient invariant"},
+      "artifacts": ["q_classification_attempts.py", "classification_assemblies.py", "classification_coverage.json", "p5_phase6_checks.py", "evidence/p5-phase-6-classification-assemblies.json"],
+      "verification": {
+        "normal": "python p5_phase6_checks.py",
+        "optimized": "python -O p5_phase6_checks.py",
+        "negative_fixture": {
+          "description": "generator, inverse, mismatch-location, correlated-gauge, and factor-symmetry mutations are rejected",
+          "command": "python p5_phase6_checks.py",
+          "expected_output": "phase6 Q and finite attempt mutations [ok]"
         }
       }
     }

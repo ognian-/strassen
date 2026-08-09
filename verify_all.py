@@ -160,6 +160,117 @@ FULL_EXTRA = (
           ("3/3 named runs stall at error 3",)),
 )
 
+P5_PHASE0 = (
+    Entry("p5_phase0_checks.py", 60, (), (
+        "registry taxonomy: PASS (114 typed rows; 64 research OPEN rows)",
+        "historical semantic lint: PASS (120 threads; 18 policy exclusions)",
+        "deferral reviewer sign-off: PASS",
+        "P5 PHASE 0 CHECKS PASS",
+    ), ("P5A-REGISTRY",)),
+)
+
+P5_PHASE1 = (
+    Entry("p5_phase1_checks.py", 60, (), (
+        "modular setting; orbit and fixed-point data",
+        "orbit-assignment mutation: REJECTED",
+        "fixed-space mutation: REJECTED",
+        "strict-schema and bounded-loader mutations: REJECTED",
+        "malformed and non-group declared actions: REJECTED",
+        "proper residual subgroup propagation: PASS",
+        "P5 PHASE 1 CHECKS PASS (independently reviewed and complete)",
+    ), ("P5A-SYMMETRY",)),
+)
+
+P5_PHASE2 = (
+    Entry("p5_phase2_checks.py", 300, (), (
+        "phase2 bound producer/feed augmented-hub and mutation gates [ok]",
+        "phase2 polynomial nested-hub validation/work gates [ok]",
+        "phase2 deterministic distribute/collect inverse gates [ok]",
+        "phase2 canonical shells and public-boundary revalidation gates [ok]",
+        "phase2 foundational proof and OPEN research-boundary gates [ok]",
+        "phase2 strict bounded report and review-lifecycle gates [ok]",
+        "phase2 unmodified Phase-4 and registry normal/-O regressions [ok]",
+        "P5 PHASE 2 CHECKS PASS",
+    ), ("P5A-PROP-SIGNATURE",)),
+)
+
+P5_PHASE3 = (
+    Entry("p5_phase3_checks.py", 180, (
+        "P5A-TRANSITION-PRESENTATION-U2-GF2",
+        "P5A-RELATION-BRIDGES-U2-GF2",
+        "P5A-BOUNDED-LOCAL-GENERATION-U2-GF2",
+        "P5A-WORD-DISTANCE-UPPER-11",
+    ), (
+        "phase3 transition and faithfulness mutations [ok]",
+        "phase3 relation-cell inclusion and quotient arithmetic [ok]",
+        "phase3 typed relation bridge mutations [ok]",
+        "phase3 bounded local generation mutations [ok]",
+        "phase3 upper-11 path mutations [ok]",
+        "P5 PHASE 3 CHECKS PASS",
+    )),
+)
+
+P5_PHASE4 = (
+    Entry("p5_phase4_checks.py", 180, (
+        "P5A-SYNDROME-CENSUS-U2-GF2-WLE4",
+        "P5A-SYNDROME-TOWER-K1-WLE4",
+        "P5A-SYNDROME-TOWER-K2-WLE3",
+    ), (
+        "phase4 exact base/Burnside/toy/K2 recomputation [ok]",
+        "phase4 complete exact/capped/open coverage ledger [ok]",
+        "phase4 hostile/corrupt report mutations [ok]",
+        "phase4 syndrome-family and tower-disclaimer typing [ok]",
+        "phase4 prerequisite/lifecycle/terminal taxonomy boundaries [ok]",
+        "P5 PHASE 4 CHECKS PASS",
+    )),
+)
+
+P5_PHASE5 = (
+    Entry("p5_phase5_checks.py", 180, (
+        "P5A-EPSILON-MATROID-RANK-U2-GF2",
+        "P5A-SYZYGY-CODE-SHELLS-U2-GF2-WLE4",
+    ), (
+        "phase5 typed constructor coverage and nonactivation semantics [ok]",
+        "phase5 represented epsilon matroid rank and schema mutations [ok]",
+        "phase5 typed Greene and syzygy-shell mutations [ok]",
+        "phase5 G16 orbit frontier and exact F7 obstruction [ok]",
+        "phase5 hostile JSON/files/Boolean/subclass/oversize mutations [ok]",
+        "phase5 registry, terminal legality, and monotone lifecycle [ok]",
+        "P5 PHASE 5 CHECKS PASS",
+    )),
+)
+
+P5_PHASE6 = (
+    Entry("p5_phase6_checks.py", 300, (
+        "P5A-GF2-RANK7-CLASSIFICATION",
+        "P5A-GF2-FAITHFUL-ACTION",
+        "P5A-GF2-PRESENTATION-KERNEL-ACTION",
+        "P5A-K33-RECONSTRUCTION",
+        "P5A-Q-THETA-SIGN-CUBE",
+        "P5A-SIGNED-GRAM-RECORDED-ORBIT",
+    ), (
+        "phase6 GF2 exhaustion certificate mutations [ok]",
+        "phase6 action, tangent, and K33 mutations [ok]",
+        "phase6 Q and finite attempt mutations [ok]",
+        "phase6 N3 source-gate and degeneration coverage [ok]",
+        "phase6 exact taxonomy ledger and lifecycle mutations [ok]",
+        "phase6 hostile JSON/files/schema mutations [ok]",
+        "P5 PHASE 6 CHECKS PASS",
+    )),
+)
+
+P5_PHASE7 = (
+    Entry("p5_phase7_checks.py", 60, (), (
+        "phase7 registration formulations and nonclaims [ok]",
+        "phase7 global taxonomy terminal and parent resolution [ok]",
+        "phase7 historical threads and cited reviews [ok]",
+        "phase7 source review disposition and unsigned lifecycle [ok]",
+        "phase7 hostile schema and mutation fixtures [ok]",
+        "phase7 optimization-independent checks [ok]",
+        "P5 PHASE 7 CHECKS PASS",
+    ), ("P5A-INTEGRATION",)),
+)
+
 # Phase gates certify implementation deliverables, not fabricated live claims.
 PHASE_GATES = (
     Entry("phase1_checks.py", 60, (), ("PHASE 1 CHECKS PASS",),
@@ -180,7 +291,10 @@ PHASE_GATES = (
     )),
 )
 
-ALL_ENTRIES = FAST + FULL_EXTRA + PHASE_GATES
+ALL_ENTRIES = (
+    FAST + FULL_EXTRA + P5_PHASE0 + P5_PHASE1 + P5_PHASE2 + P5_PHASE3
+    + P5_PHASE4 + P5_PHASE5 + P5_PHASE6 + PHASE_GATES + P5_PHASE7
+)
 
 REUSABLE_MODULES = (
     "exact_linalg", "tensor_scheme", "brent", "equivalence", "scheme_io",
@@ -192,6 +306,11 @@ REUSABLE_MODULES = (
     "support_filtration",
     "n3_corpus", "n3_sparse_tangent", "n3_experiment",
     "chart_context", "u3_lift", "legacy_interfaces", "support_gram",
+    "transition_presentation", "relation_bridges", "syndrome_census",
+    "wiring_diagram", "matroid_polynomial",
+    "classification_common", "gf2_exhaustion", "gf2_tangent_stabilizer",
+    "k33_reconstruction", "q_classification_attempts", "n3_cross_corpus",
+    "n3_degeneration_probe", "classification_assemblies",
 )
 
 

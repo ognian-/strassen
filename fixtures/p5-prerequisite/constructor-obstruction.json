@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "certificate_type": "constructor_obstruction",
+  "fixture_only": true,
+  "row_id": "RR-P5-DIAGRAM-CONSTRUCTION/V1",
+  "terminal": "THM-NEG",
+  "source_expression": {
+    "kind": "typed_source_expression",
+    "row_id": "RR-P5-DIAGRAM-CONSTRUCTION/V1",
+    "expression": "fixture:typed-generator(source=two-strand, target=invalid-four-valent-crossing)",
+    "path": "plan-5.md",
+    "sha256": "464b5b22a09d67a56d30f9d501fc79fc4002a72bf60ddfd642c54c6823be542d"
+  },
+  "obstruction": {
+    "kind": "well_formedness_obstruction",
+    "row_id": "RR-P5-DIAGRAM-CONSTRUCTION/V1",
+    "terminal": "THM-NEG",
+    "statement": "Fixture-only typed source yields a crossing with invalid declared valence.",
+    "path": "reviews/p5-phase-0-math-5.md",
+    "sha256": "b1cbeb9172bb2a82b984849810019866d684da166c877ff54c08417eaf4a17c0"
+  },
+  "verifier_evidence": {
+    "kind": "exact_verifier_evidence",
+    "row_id": "RR-P5-DIAGRAM-CONSTRUCTION/V1",
+    "terminal": "THM-NEG",
+    "command": "python p5_phase0_checks.py",
+    "path": "verification.py",
+    "sha256": "532ac29a86d2e2a08aca87438603fec86f2312064f2edaaa9eef7fdb2665be77"
+  }
+}

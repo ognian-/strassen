@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "record_type": "prerequisite_terminal",
+  "fixture_only": false,
+  "row_id": "RR-P5-DIAGRAM-CONSTRUCTION/V1",
+  "terminal": "EXP_INCONCLUSIVE",
+  "phase": 5,
+  "deliverable_id": "P5A-DIAGRAM-MATROID",
+  "review_ids": [
+    "P5A-P5-MATH-2",
+    "P5A-P5-ENG-2"
+  ],
+  "certificate": {
+    "kind": "constructor_coverage_ledger",
+    "path": "diagram_coverage.json",
+    "sha256": "b1eb079097ad80f3f966b91979960c580e0abb35e35e336a6ad88ef3855fa542"
+  }
+}

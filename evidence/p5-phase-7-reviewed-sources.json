@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "record_type": "P5-PHASE-7-REVIEWED-SOURCE-BINDINGS-V1",
+  "sources": [
+    {
+      "path": "p5_phase0_checks.py",
+      "sha256": "727a95aea0f91023e43efcfe023b74c7ed4428f631ae038c51ebd21dda2a19d9"
+    },
+    {
+      "path": "p5_phase1_checks.py",
+      "sha256": "56b369d8c23295667ed4faad9faa76577ca00da50d1d1620739ee1424c3f54ac"
+    },
+    {
+      "path": "p5_phase2_checks.py",
+      "sha256": "30ddb1e79ca471c8fb29dd8dc59025afbbdbd2e7dde0efab7f5e4d30b89cb757"
+    },
+    {
+      "path": "p5_phase3_checks.py",
+      "sha256": "95384c36224a2c191cb79ac2b9de912343c0b7177e0691c99e51add53a34b4cb"
+    },
+    {
+      "path": "p5_phase4_checks.py",
+      "sha256": "a1fbdc723f9bf2cfd2f11e6c943cf1ffa260675122dc7d9319f5d6dda9081ad6"
+    },
+    {
+      "path": "p5_phase5_checks.py",
+      "sha256": "eb1800562938229d125554a910549fb2d8989694ac6e3c680837cccf571195b4"
+    },
+    {
+      "path": "p5_phase6_checks.py",
+      "sha256": "c2e9f8c6cbd43638094db0e86ea0712b4221f8890295b35c3aba7baf4651bd0b"
+    },
+    {
+      "path": "p5_phase7_final_stage.py",
+      "sha256": "e4b4b1d75bfe96e6df7bbe524a93e93137889c9e4355587a09e7ce42a5e2eec0"
+    },
+    {
+      "path": "validate_claims.py",
+      "sha256": "12f52d535c87d33e5dea5afe5535a6bc4921c3fab3f8bd3487bdb2ff12d1431f"
+    },
+    {
+      "path": "verify_all.py",
+      "sha256": "36dfdceeaebf92b58aaeae508665ac0c36eac020914ac16f37d0481843476d1f"
+    }
+  ]
+}

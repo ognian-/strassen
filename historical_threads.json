@@ -1,0 +1,1211 @@
+{
+  "schema_version": 2,
+  "inventory_sha256": "ba7f32db983e9136ef62cec21192c84076afaa4e78b5e7f3deb2930bcf4a4ef0",
+  "lint_source_files": [
+    "plan-1.md",
+    "plan-2.md",
+    "plan-3.md",
+    "plan-4.md",
+    "theory.md"
+  ],
+  "marker_patterns": [
+    "\\bOPEN\\b",
+    "\\[Open\\]",
+    "open question",
+    "future work",
+    "remains open",
+    "still open"
+  ],
+  "threads": [
+    {
+      "thread_id": "HT-PLAN2-L135-1",
+      "kind": "research",
+      "source_file": "plan-2.md",
+      "line_anchor": "L135",
+      "anchor_text": "| short-move word length | certified witness of length 11; exact minimum open | **[Comp upper bound]** |",
+      "summary": "Exact naive-to-d* minimum word length beyond the certified length-11 upper bound.",
+      "disposition": "RR-P5-EXACT-WORD-DISTANCE-DSTAR"
+    },
+    {
+      "thread_id": "HT-PLAN1-L144-1",
+      "kind": "research",
+      "source_file": "plan-1.md",
+      "line_anchor": "L144",
+      "anchor_text": "search is GF(2).) **[Open]** whether this basis accelerates the beam in",
+      "summary": "Whether the certified sparse GF(2) move basis accelerates the declared bounded beam heuristic.",
+      "disposition": "RR-P5-SPARSE-BASIS-BEAM-PERFORMANCE"
+    },
+    {
+      "thread_id": "HT-PLAN1-L169-1",
+      "kind": "research",
+      "source_file": "plan-1.md",
+      "line_anchor": "L169",
+      "anchor_text": "the project's gadget language is itself an **[Open]** target; until then Tool C",
+      "summary": "Casting restriction and degeneration operations into the typed gadget language.",
+      "disposition": "RR-P4-USEFUL-DEGENERATIONS"
+    },
+    {
+      "thread_id": "HT-PLAN1-L319-1",
+      "kind": "research",
+      "source_file": "plan-1.md",
+      "line_anchor": "L319",
+      "anchor_text": "the larger restriction/degeneration operad **[Open]** or Step-5 ISD.",
+      "summary": "The larger restriction/degeneration operad and its typed gadget realization.",
+      "disposition": "RR-P4-USEFUL-DEGENERATIONS"
+    },
+    {
+      "thread_id": "HT-PLAN1-L440-1",
+      "kind": "research",
+      "source_file": "plan-1.md",
+      "line_anchor": "L440",
+      "anchor_text": "| `lift_check.py` | GF(2)$\\to\\mathbb{Q}$ classical-validity gate: general ±1-form signed solver (necessity + solver; U₃ SAT/ILP open) | **done** |",
+      "summary": "U3 SAT/ILP instantiation of the signed GF(2)-to-Q lift gate.",
+      "disposition": "RR-P6-STRUCTURED-U3-ISD-LIFT"
+    },
+    {
+      "thread_id": "HT-PLAN1-L447-1",
+      "kind": "research",
+      "source_file": "plan-1.md",
+      "line_anchor": "L447",
+      "anchor_text": "cannot certify its blanket `[Comp]` statements. The remaining open front was **U₃** (ISD with on-the-fly",
+      "summary": "The structured U3 ISD front with on-the-fly syzygies and mandatory lift gate.",
+      "disposition": "RR-P6-STRUCTURED-U3-ISD-LIFT"
+    },
+    {
+      "thread_id": "HT-PLAN1-L447-2",
+      "kind": "research",
+      "source_file": "plan-1.md",
+      "line_anchor": "L447",
+      "anchor_text": "cannot certify its blanket `[Comp]` statements. The remaining open front was **U₃** (ISD with on-the-fly",
+      "summary": "The independent restriction/degeneration operad front for prime sizes.",
+      "disposition": "RR-P4-USEFUL-DEGENERATIONS"
+    },
+    {
+      "thread_id": "HT-PLAN1-L450-1",
+      "kind": "research",
+      "source_file": "plan-1.md",
+      "line_anchor": "L450",
+      "anchor_text": "language is `[Open]`); Tool C as built covers composite $N$ only.",
+      "summary": "Casting restriction and degeneration in gadget language beyond composite-N substitution.",
+      "disposition": "RR-P4-USEFUL-DEGENERATIONS"
+    },
+    {
+      "thread_id": "HT-PLAN2-L38-1",
+      "kind": "research",
+      "source_file": "plan-2.md",
+      "line_anchor": "L38",
+      "anchor_text": "lists as [Open]: *\"a topological or chain-level new proof of the lower bound 7\"*.",
+      "summary": "A genuinely new topological or chain-level proof of the rank-seven lower bound.",
+      "disposition": "RR-P5-TOPOLOGICAL-RANK7-PROOF"
+    },
+    {
+      "thread_id": "HT-PLAN2-L100-1",
+      "kind": "research",
+      "source_file": "plan-2.md",
+      "line_anchor": "L100",
+      "anchor_text": "**[Open]** to compute for the cube wiring.",
+      "summary": "Compute the framed orientation-double-cover construction on cube wiring.",
+      "disposition": "RR-P5-DIAGRAM-CONSTRUCTION"
+    },
+    {
+      "thread_id": "HT-PLAN2-L103-1",
+      "kind": "research",
+      "source_file": "plan-2.md",
+      "line_anchor": "L103",
+      "anchor_text": "toggles play the role of virtual Reidemeister moves. **[Open]** to",
+      "summary": "Formalize virtual-crossing semantics and syzygy-toggle diagram moves.",
+      "disposition": "RR-P5-MOVE-CORRESPONDENCE"
+    },
+    {
+      "thread_id": "HT-PLAN2-L149-1",
+      "kind": "research",
+      "source_file": "plan-2.md",
+      "line_anchor": "L149",
+      "anchor_text": "those heuristics. Exact minimum word length remains open.",
+      "summary": "Exact minimum word length, distinguished from bounded beam failures.",
+      "disposition": "RR-P5-EXACT-WORD-DISTANCE-DSTAR"
+    },
+    {
+      "thread_id": "HT-PLAN2-L153-1",
+      "kind": "research",
+      "source_file": "plan-2.md",
+      "line_anchor": "L153",
+      "anchor_text": "candidate rank proxy for towers **[Open]**.",
+      "summary": "Composition-stable signed support-Gram determinant growth as a proposed chart-level rank proxy, separate from syndrome-tower asymptotics.",
+      "disposition": "RR-P5-SIGNED-GRAM-DETERMINANT-GROWTH"
+    },
+    {
+      "thread_id": "HT-PLAN2-L158-1",
+      "kind": "research",
+      "source_file": "plan-2.md",
+      "line_anchor": "L158",
+      "anchor_text": "program **[Open]**: every chord diagram gives a scalar invariant of the",
+      "summary": "The general chord-diagram gl_n weight-system program for layered complexes.",
+      "disposition": "RR-P5-VASSILIEV-WEIGHT-SYSTEMS"
+    },
+    {
+      "thread_id": "HT-PLAN2-L183-1",
+      "kind": "research",
+      "source_file": "plan-2.md",
+      "line_anchor": "L183",
+      "anchor_text": "out without search**. **[Open]** strengthen to exclude weight-6 for",
+      "summary": "Strengthen the exact low-weight information to a weight-six exclusion.",
+      "disposition": "RR-P7-ANALYTICAL-WEIGHT6-EXCLUSION"
+    },
+    {
+      "thread_id": "HT-PLAN2-L239-1",
+      "kind": "research",
+      "source_file": "plan-2.md",
+      "line_anchor": "L239",
+      "anchor_text": "statement that Level 3 is fully understood. **[Open]**, and $n{=}2$ is the",
+      "summary": "Conjecture TK: tensor-natural automorphisms versus the isotropy group scheme.",
+      "disposition": "RR-FOUNDATION-TK"
+    },
+    {
+      "thread_id": "HT-PLAN2-L250-1",
+      "kind": "research",
+      "source_file": "plan-2.md",
+      "line_anchor": "L250",
+      "anchor_text": "equations **[Lit]**. Tractable shadow **[Open]**: 2×2×2 tensor space is the",
+      "summary": "DVC 2x2x2 strata and KL/orbit-closure intersection-cohomology polynomials.",
+      "disposition": "RR-P5-DVC-KL-STRATA"
+    },
+    {
+      "thread_id": "HT-PLAN2-L268-1",
+      "kind": "research",
+      "source_file": "plan-2.md",
+      "line_anchor": "L268",
+      "anchor_text": "Level 4  geometric (GCT) secant varieties, BWB, KL/orbit closures      ->  lower bounds [Lit]; small strata [Open]",
+      "summary": "The small-strata GCT/DVC/KL tractable shadow.",
+      "disposition": "RR-P5-DVC-KL-STRATA"
+    },
+    {
+      "thread_id": "HT-PLAN2-L269-1",
+      "kind": "research",
+      "source_file": "plan-2.md",
+      "line_anchor": "L269",
+      "anchor_text": "Level 3  symmetry        declared generated actions; full quotient    ->  finite GF(2) case [ENG], general [Open]",
+      "summary": "General symmetry quotient beyond the finite GF(2) case.",
+      "disposition": "RR-FOUNDATION-QUOTIENT-STACK"
+    },
+    {
+      "thread_id": "HT-PLAN2-L271-1",
+      "kind": "research",
+      "source_file": "plan-2.md",
+      "line_anchor": "L271",
+      "anchor_text": "Level 1  topological     proposed diagram/move bridge                  ->  [Open]",
+      "summary": "The proposed topological diagram/move bridge.",
+      "disposition": "RR-P0-KNOT-BRIDGE"
+    },
+    {
+      "thread_id": "HT-PLAN2-L313-1",
+      "kind": "research",
+      "source_file": "plan-2.md",
+      "line_anchor": "L313",
+      "anchor_text": "[Comp]; the *skein-algebra* reading is **[Open]** and explicitly gated on the",
+      "summary": "The skein-algebra reading gated on an embedded diagram and move theorem.",
+      "disposition": "RR-P4-REIDEMEISTER"
+    },
+    {
+      "thread_id": "HT-PLAN2-L317-1",
+      "kind": "research",
+      "source_file": "plan-2.md",
+      "line_anchor": "L317",
+      "anchor_text": "**Status (executed).** The literal 23-product transcription is **[Open]**. A",
+      "summary": "Literal independent rank-23 scheme transcription and analysis.",
+      "disposition": "RR-P6-RANK23-LANDSCAPE"
+    },
+    {
+      "thread_id": "HT-PLAN2-L328-1",
+      "kind": "research",
+      "source_file": "plan-2.md",
+      "line_anchor": "L328",
+      "anchor_text": "(iv) the explicitly scoped three-run experiment. **Still [Open]:** the Laderman-23 face",
+      "summary": "The Laderman-23 face-graph gate, excluding block-26 and bounded runs.",
+      "disposition": "RR-P6-RANK23-LANDSCAPE"
+    },
+    {
+      "thread_id": "HT-PLAN2-L353-1",
+      "kind": "research",
+      "source_file": "plan-2.md",
+      "line_anchor": "L353",
+      "anchor_text": "elements — special Tutte evaluations only. **[Open]**",
+      "summary": "Greene specialization for the two correctly typed code/matroid pairs.",
+      "disposition": "RR-P5-GREENE-SLICES"
+    },
+    {
+      "thread_id": "HT-PLAN2-L353-2",
+      "kind": "research",
+      "source_file": "plan-2.md",
+      "line_anchor": "L353",
+      "anchor_text": "elements — special Tutte evaluations only. **[Open]**",
+      "summary": "The separate planar Tait realization and link-polynomial chain.",
+      "disposition": "RR-P5-TAIT"
+    },
+    {
+      "thread_id": "HT-PLAN2-L354-1",
+      "kind": "research",
+      "source_file": "plan-2.md",
+      "line_anchor": "L354",
+      "anchor_text": "- **KL orbit-closure polynomials of 2×2×2** (DVC strata), [Lit-guided Open].",
+      "summary": "KL orbit-closure polynomials of the DVC 2x2x2 strata.",
+      "disposition": "RR-P5-DVC-KL-STRATA"
+    },
+    {
+      "thread_id": "HT-PLAN2-L357-1",
+      "kind": "research",
+      "source_file": "plan-2.md",
+      "line_anchor": "L357",
+      "anchor_text": "destination score to complement `geometry_score.py`. **[Open]**",
+      "summary": "Kronecker-coefficient quantum functionals for the four leaders.",
+      "disposition": "RR-P5-QUANTUM-FUNCTIONALS"
+    },
+    {
+      "thread_id": "HT-PLAN2-L358-1",
+      "kind": "research",
+      "source_file": "plan-2.md",
+      "line_anchor": "L358",
+      "anchor_text": "- $\\frac1r\\log\\det L$ growth laws along towers. **[Open]**",
+      "summary": "Normalized signed support-Gram determinant growth laws under tensor-tower composition, not syndrome-valid counting asymptotics.",
+      "disposition": "RR-P5-SIGNED-GRAM-DETERMINANT-GROWTH"
+    },
+    {
+      "thread_id": "HT-PLAN2-L365-1",
+      "kind": "research",
+      "source_file": "plan-2.md",
+      "line_anchor": "L365",
+      "anchor_text": "interpretation remains open until an embedded diagram and move",
+      "summary": "Embedded-diagram and move prerequisites for any topological interpretation.",
+      "disposition": "RR-P0-KNOT-BRIDGE"
+    },
+    {
+      "thread_id": "HT-PLAN2-L388-1",
+      "kind": "research",
+      "source_file": "plan-2.md",
+      "line_anchor": "L388",
+      "anchor_text": "| `laderman_link.py` | Step 8: n=3 support package, genus calculation, rank-26 block fixture, and three bounded local runs; Laderman-23 corpus [Open] | **done (honest scope)** |",
+      "summary": "The independent Laderman-23 corpus gate in the historical file inventory.",
+      "disposition": "RR-P6-RANK23-LANDSCAPE"
+    },
+    {
+      "thread_id": "HT-PLAN3-L21-1",
+      "kind": "research",
+      "source_file": "plan-3.md",
+      "line_anchor": "L21",
+      "anchor_text": "| Kloosterman/syndrome character sums | verified 16-element cube-induced chart subgroup | **[Comp-chart]** group; collapse **[Open]** |",
+      "summary": "Kloosterman/syndrome signed character-sum collapse for the affine goal coset.",
+      "disposition": "RR-P5-SIGNED-COSET-MACWILLIAMS"
+    },
+    {
+      "thread_id": "HT-PLAN3-L22-1",
+      "kind": "research",
+      "source_file": "plan-3.md",
+      "line_anchor": "L22",
+      "anchor_text": "| coordinate-support-one dual family | 64 coordinate checks all have weight 64 = 4³; completeness as a weight shell is not known | family **[Comp]** `coset_macwilliams.py`; shell completeness **[Open]** (§2.3) |",
+      "summary": "Completeness of the coordinate-support-one family as a row-code shell.",
+      "disposition": "RR-P7-COMPLETE-DUAL-SHELLS"
+    },
+    {
+      "thread_id": "HT-PLAN3-L23-1",
+      "kind": "research",
+      "source_file": "plan-3.md",
+      "line_anchor": "L23",
+      "anchor_text": "| certificate tier (LP/SDP) | Delsarte-inspired outer LP; origin-rooted Boolean moment hierarchy | outer LP is underdetermined beyond r=1 **[Comp negative]**; moment formulation/checks **[Comp]**; numerical SDP/rank certificate **[Open]** |",
+      "summary": "Exact/numerical certificate tier beyond the verified moment formulation.",
+      "disposition": "RR-P7-EXACT-LASSERRE-BOUND"
+    },
+    {
+      "thread_id": "HT-PLAN3-L55-1",
+      "kind": "research",
+      "source_file": "plan-3.md",
+      "line_anchor": "L55",
+      "anchor_text": "- The plan-2 gate (Laderman-23 face graph) stays **[Open]**. Plan-3 tests",
+      "summary": "The inherited Laderman-23 face-graph gate.",
+      "disposition": "RR-P6-RANK23-LANDSCAPE"
+    },
+    {
+      "thread_id": "HT-PLAN3-L127-1",
+      "kind": "research",
+      "source_file": "plan-3.md",
+      "line_anchor": "L127",
+      "anchor_text": "by u·Φ. The nontrivial **[Open]** question is instead whether m(u) and the",
+      "summary": "Closed forms for output weights and signed affine-coset aggregates on complete G16 orbits.",
+      "disposition": "RR-P5-SIGNED-COSET-MACWILLIAMS"
+    },
+    {
+      "thread_id": "HT-PLAN3-L264-1",
+      "kind": "research",
+      "source_file": "plan-3.md",
+      "line_anchor": "L264",
+      "anchor_text": "3. **d⊥ estimation** **[Open-facing]**: minimum dual weight in U₂ (≤ 64 by the",
+      "summary": "True minimum row-code dual weight, not the d* atom-word distance.",
+      "disposition": "RR-P7-COMPLETE-DUAL-SHELLS"
+    },
+    {
+      "thread_id": "HT-PLAN3-L334-1",
+      "kind": "research",
+      "source_file": "plan-3.md",
+      "line_anchor": "L334",
+      "anchor_text": "must instead identify the exact research blocker. No numerics claimed. **[Open]**",
+      "summary": "Exact certificate execution beyond the rigorous moment formulation.",
+      "disposition": "RR-P7-EXACT-LASSERRE-BOUND"
+    },
+    {
+      "thread_id": "HT-PLAN3-L342-1",
+      "kind": "research",
+      "source_file": "plan-3.md",
+      "line_anchor": "L342",
+      "anchor_text": "remain **[Open]** exactly as scoped.",
+      "summary": "Irreducible PSD blocks, exact solver certificate, and rank bound.",
+      "disposition": "RR-P7-EXACT-LASSERRE-BOUND"
+    },
+    {
+      "thread_id": "HT-PLAN3-L380-1",
+      "kind": "research",
+      "source_file": "plan-3.md",
+      "line_anchor": "L380",
+      "anchor_text": "Meinardus/Hayman asymptotics remain **[Open]** and were not claimed.",
+      "summary": "Meinardus/Hayman infinite-level asymptotics.",
+      "disposition": "RR-P7-TOWER-ASYMPTOTICS"
+    },
+    {
+      "thread_id": "HT-PLAN3-L389-1",
+      "kind": "research",
+      "source_file": "plan-3.md",
+      "line_anchor": "L389",
+      "anchor_text": "(Gleason-type) constraints. **[Open]**, one paragraph of theory.md if",
+      "summary": "A Z4 signed-code hull and Gleason-type constraints.",
+      "disposition": "RR-P7-Z4-HULL"
+    },
+    {
+      "thread_id": "HT-PLAN3-L391-1",
+      "kind": "research",
+      "source_file": "plan-3.md",
+      "line_anchor": "L391",
+      "anchor_text": "- **Laderman-23 face graph**: unchanged from plan-2 — **[Open]**, independent",
+      "summary": "The unchanged independent Laderman-23 face-graph question.",
+      "disposition": "RR-P6-RANK23-LANDSCAPE"
+    },
+    {
+      "thread_id": "HT-PLAN3-L445-1",
+      "kind": "research",
+      "source_file": "plan-3.md",
+      "line_anchor": "L445",
+      "anchor_text": "valid algorithms remains **[Open]**; the arbitrary-subset census alone does",
+      "summary": "Complete syndrome-valid algorithm census beyond arbitrary-subset Polya counts.",
+      "disposition": "RR-P0-CENSUS-VALID"
+    },
+    {
+      "thread_id": "HT-PLAN3-L453-1",
+      "kind": "research",
+      "source_file": "plan-3.md",
+      "line_anchor": "L453",
+      "anchor_text": "| `gadget_isotropy.py` | import-safe, verified 16-element U₂ cube-induced chart action; subgroup completeness open | current registered fixture |",
+      "summary": "Completeness of the verified 16-element chart subgroup.",
+      "disposition": "RR-FOUNDATION-FULL-STABILIZER"
+    },
+    {
+      "thread_id": "HT-PLAN4-L206-1",
+      "kind": "research",
+      "source_file": "plan-4.md",
+      "line_anchor": "L206",
+      "anchor_text": "quotient stack remains **OPEN**.",
+      "summary": "Rational canonical form, coarse quotient, and quotient-stack endpoint.",
+      "disposition": "RR-FOUNDATION-QUOTIENT-STACK"
+    },
+    {
+      "thread_id": "HT-PLAN4-L245-1",
+      "kind": "research",
+      "source_file": "plan-4.md",
+      "line_anchor": "L245",
+      "anchor_text": "valuated-matroid completeness, and Conjecture TK remain **OPEN**.",
+      "summary": "Completeness of the intrinsic tuple.",
+      "disposition": "RR-FOUNDATION-INVARIANT-COMPLETENESS"
+    },
+    {
+      "thread_id": "HT-PLAN4-L245-2",
+      "kind": "research",
+      "source_file": "plan-4.md",
+      "line_anchor": "L245",
+      "anchor_text": "valuated-matroid completeness, and Conjecture TK remain **OPEN**.",
+      "summary": "Realization-stratum classification and projective rigidity beyond intrinsic combinatorial data.",
+      "disposition": "P5-PROJECTIVE-REALIZATION-RIGIDITY"
+    },
+    {
+      "thread_id": "HT-PLAN4-L245-3",
+      "kind": "research",
+      "source_file": "plan-4.md",
+      "line_anchor": "L245",
+      "anchor_text": "valuated-matroid completeness, and Conjecture TK remain **OPEN**.",
+      "summary": "Valuated-matroid completeness.",
+      "disposition": "RR-FOUNDATION-VALUATED-MATROIDS"
+    },
+    {
+      "thread_id": "HT-PLAN4-L245-4",
+      "kind": "research",
+      "source_file": "plan-4.md",
+      "line_anchor": "L245",
+      "anchor_text": "valuated-matroid completeness, and Conjecture TK remain **OPEN**.",
+      "summary": "Conjecture TK at maximal scope.",
+      "disposition": "RR-FOUNDATION-TK"
+    },
+    {
+      "thread_id": "HT-PLAN4-L255-1",
+      "kind": "research",
+      "source_file": "plan-4.md",
+      "line_anchor": "L255",
+      "anchor_text": "**EXP/OPEN** extension; a resource-cutoff result is never labeled canonical.",
+      "summary": "Finite-normal-form extension beyond the certified n=2, GF(2) instance.",
+      "disposition": "RR-P3-GENERAL-FINITE-NORMAL-FORM"
+    },
+    {
+      "thread_id": "HT-PLAN4-L283-1",
+      "kind": "research",
+      "source_file": "plan-4.md",
+      "line_anchor": "L283",
+      "anchor_text": "global orbit decisions remain **OPEN**.",
+      "summary": "Rational normal forms, canonical sparse charts, and global orbit decisions.",
+      "disposition": "RR-P0-RATIONAL-NORMAL-FORM"
+    },
+    {
+      "thread_id": "HT-PLAN4-L338-1",
+      "kind": "research",
+      "source_file": "plan-4.md",
+      "line_anchor": "L338",
+      "anchor_text": "theorem remain **OPEN**.  Knot terminology stays quarantined until an embedded",
+      "summary": "General PROP kernel completeness.",
+      "disposition": "RR-P4-PROP-KERNEL-COMPLETENESS"
+    },
+    {
+      "thread_id": "HT-PLAN4-L338-2",
+      "kind": "research",
+      "source_file": "plan-4.md",
+      "line_anchor": "L338",
+      "anchor_text": "theorem remain **OPEN**.  Knot terminology stays quarantined until an embedded",
+      "summary": "General coherence for the typed PROP.",
+      "disposition": "RR-P4-COHERENCE"
+    },
+    {
+      "thread_id": "HT-PLAN4-L338-3",
+      "kind": "research",
+      "source_file": "plan-4.md",
+      "line_anchor": "L338",
+      "anchor_text": "theorem remain **OPEN**.  Knot terminology stays quarantined until an embedded",
+      "summary": "Bounded local generation over general fields.",
+      "disposition": "RR-P4-BOUNDED-LOCAL-GENERATION"
+    },
+    {
+      "thread_id": "HT-PLAN4-L338-4",
+      "kind": "research",
+      "source_file": "plan-4.md",
+      "line_anchor": "L338",
+      "anchor_text": "theorem remain **OPEN**.  Knot terminology stays quarantined until an embedded",
+      "summary": "Useful new matrix-multiplication degenerations.",
+      "disposition": "RR-P4-USEFUL-DEGENERATIONS"
+    },
+    {
+      "thread_id": "HT-PLAN4-L338-5",
+      "kind": "research",
+      "source_file": "plan-4.md",
+      "line_anchor": "L338",
+      "anchor_text": "theorem remain **OPEN**.  Knot terminology stays quarantined until an embedded",
+      "summary": "A Reidemeister theorem after diagram/move construction.",
+      "disposition": "RR-P4-REIDEMEISTER"
+    },
+    {
+      "thread_id": "HT-PLAN4-L377-1",
+      "kind": "research",
+      "source_file": "plan-4.md",
+      "line_anchor": "L377",
+      "anchor_text": "**OPEN**.  The known rank-7 lower bound and de Groote uniqueness remain **LIT**",
+      "summary": "Global classification and independent rank-lower-bound theorem program.",
+      "disposition": "P5-GLOBAL-STRASSEN-CLASSIFICATION"
+    },
+    {
+      "thread_id": "HT-PLAN4-L421-1",
+      "kind": "research",
+      "source_file": "plan-4.md",
+      "line_anchor": "L421",
+      "anchor_text": "neighborhood remain **OPEN**.",
+      "summary": "Landscape-wide rank-23 classification.",
+      "disposition": "RR-P6-RANK23-LANDSCAPE"
+    },
+    {
+      "thread_id": "HT-PLAN4-L421-2",
+      "kind": "research",
+      "source_file": "plan-4.md",
+      "line_anchor": "L421",
+      "anchor_text": "neighborhood remain **OPEN**.",
+      "summary": "Rational pairwise relations among corpus schemes.",
+      "disposition": "RR-P6-RATIONAL-PAIRWISE-RELATIONS"
+    },
+    {
+      "thread_id": "HT-PLAN4-L421-3",
+      "kind": "research",
+      "source_file": "plan-4.md",
+      "line_anchor": "L421",
+      "anchor_text": "neighborhood remain **OPEN**.",
+      "summary": "A complete degeneration neighborhood.",
+      "disposition": "RR-P6-COMPLETE-DEGENERATION-NEIGHBORHOOD"
+    },
+    {
+      "thread_id": "HT-PLAN4-L461-1",
+      "kind": "research",
+      "source_file": "plan-4.md",
+      "line_anchor": "L461",
+      "anchor_text": "completeness, signed integral kernels, a `Z4` hull, and TK remain **OPEN**.",
+      "summary": "Analytical weight-six exclusion.",
+      "disposition": "RR-P7-ANALYTICAL-WEIGHT6-EXCLUSION"
+    },
+    {
+      "thread_id": "HT-PLAN4-L461-2",
+      "kind": "research",
+      "source_file": "plan-4.md",
+      "line_anchor": "L461",
+      "anchor_text": "completeness, signed integral kernels, a `Z4` hull, and TK remain **OPEN**.",
+      "summary": "Complete typed dual shells.",
+      "disposition": "RR-P7-COMPLETE-DUAL-SHELLS"
+    },
+    {
+      "thread_id": "HT-PLAN4-L461-3",
+      "kind": "research",
+      "source_file": "plan-4.md",
+      "line_anchor": "L461",
+      "anchor_text": "completeness, signed integral kernels, a `Z4` hull, and TK remain **OPEN**.",
+      "summary": "A new substitution lower bound.",
+      "disposition": "RR-P7-NEW-SUBSTITUTION-LOWER-BOUND"
+    },
+    {
+      "thread_id": "HT-PLAN4-L461-4",
+      "kind": "research",
+      "source_file": "plan-4.md",
+      "line_anchor": "L461",
+      "anchor_text": "completeness, signed integral kernels, a `Z4` hull, and TK remain **OPEN**.",
+      "summary": "Complete valid-algorithm census.",
+      "disposition": "RR-P0-CENSUS-VALID"
+    },
+    {
+      "thread_id": "HT-PLAN4-L461-5",
+      "kind": "research",
+      "source_file": "plan-4.md",
+      "line_anchor": "L461",
+      "anchor_text": "completeness, signed integral kernels, a `Z4` hull, and TK remain **OPEN**.",
+      "summary": "Complete moduli census.",
+      "disposition": "RR-P0-CENSUS-MODULI"
+    },
+    {
+      "thread_id": "HT-PLAN4-L461-6",
+      "kind": "research",
+      "source_file": "plan-4.md",
+      "line_anchor": "L461",
+      "anchor_text": "completeness, signed integral kernels, a `Z4` hull, and TK remain **OPEN**.",
+      "summary": "Tower asymptotics.",
+      "disposition": "RR-P7-TOWER-ASYMPTOTICS"
+    },
+    {
+      "thread_id": "HT-PLAN4-L461-7",
+      "kind": "research",
+      "source_file": "plan-4.md",
+      "line_anchor": "L461",
+      "anchor_text": "completeness, signed integral kernels, a `Z4` hull, and TK remain **OPEN**.",
+      "summary": "Invariant completeness.",
+      "disposition": "RR-FOUNDATION-INVARIANT-COMPLETENESS"
+    },
+    {
+      "thread_id": "HT-PLAN4-L461-8",
+      "kind": "research",
+      "source_file": "plan-4.md",
+      "line_anchor": "L461",
+      "anchor_text": "completeness, signed integral kernels, a `Z4` hull, and TK remain **OPEN**.",
+      "summary": "Signed integral kernels.",
+      "disposition": "RR-P7-SIGNED-INTEGRAL-KERNELS"
+    },
+    {
+      "thread_id": "HT-PLAN4-L461-9",
+      "kind": "research",
+      "source_file": "plan-4.md",
+      "line_anchor": "L461",
+      "anchor_text": "completeness, signed integral kernels, a `Z4` hull, and TK remain **OPEN**.",
+      "summary": "Z4 hull.",
+      "disposition": "RR-P7-Z4-HULL"
+    },
+    {
+      "thread_id": "HT-PLAN4-L461-10",
+      "kind": "research",
+      "source_file": "plan-4.md",
+      "line_anchor": "L461",
+      "anchor_text": "completeness, signed integral kernels, a `Z4` hull, and TK remain **OPEN**.",
+      "summary": "Conjecture TK.",
+      "disposition": "RR-FOUNDATION-TK"
+    },
+    {
+      "thread_id": "HT-THEORY-L250-1",
+      "kind": "research",
+      "source_file": "theory.md",
+      "line_anchor": "L250",
+      "anchor_text": "optimum — which is exactly why restriction / degeneration **[Open]** is needed",
+      "summary": "Restriction/degeneration mechanisms needed for prime sizes.",
+      "disposition": "RR-P4-USEFUL-DEGENERATIONS"
+    },
+    {
+      "thread_id": "HT-THEORY-L263-1",
+      "kind": "research",
+      "source_file": "theory.md",
+      "line_anchor": "L263",
+      "anchor_text": "concrete open target.",
+      "summary": "A gadget-geometric mechanism explaining Shitov direct-sum subadditivity.",
+      "disposition": "RR-P5-SHITOV-GEOMETRIC-MECHANISM"
+    },
+    {
+      "thread_id": "HT-THEORY-L298-1",
+      "kind": "research",
+      "source_file": "theory.md",
+      "line_anchor": "L298",
+      "anchor_text": "**[Open / program]**",
+      "summary": "Topological or chain-level new rank-seven proof program.",
+      "disposition": "RR-P5-TOPOLOGICAL-RANK7-PROOF"
+    },
+    {
+      "thread_id": "HT-THEORY-L298-2",
+      "kind": "research",
+      "source_file": "theory.md",
+      "line_anchor": "L298",
+      "anchor_text": "**[Open / program]**",
+      "summary": "Geometric placement of an independent Laderman rank-23 scheme.",
+      "disposition": "RR-P6-RANK23-LANDSCAPE"
+    },
+    {
+      "thread_id": "HT-THEORY-L298-3",
+      "kind": "research",
+      "source_file": "theory.md",
+      "line_anchor": "L298",
+      "anchor_text": "**[Open / program]**",
+      "summary": "Gadget-complex explanation of Shitov-type subadditivity.",
+      "disposition": "RR-P5-SHITOV-GEOMETRIC-MECHANISM"
+    },
+    {
+      "thread_id": "HT-THEORY-L298-4",
+      "kind": "research",
+      "source_file": "theory.md",
+      "line_anchor": "L298",
+      "anchor_text": "**[Open / program]**",
+      "summary": "Restricted-class lower bounds via a proved support filtration.",
+      "disposition": "RR-FOUNDATION-BOUNDED-SUPPORT"
+    },
+    {
+      "thread_id": "HT-THEORY-L298-5",
+      "kind": "research",
+      "source_file": "theory.md",
+      "line_anchor": "L298",
+      "anchor_text": "**[Open / program]**",
+      "summary": "Framed/virtual or higher-rank construction seeking a non-tautological signed signature.",
+      "disposition": "RR-P5-FRAMED-VIRTUAL-SIGNATURE-ESCAPE"
+    },
+    {
+      "thread_id": "HT-THEORY-L317-1",
+      "kind": "research",
+      "source_file": "theory.md",
+      "line_anchor": "L317",
+      "anchor_text": "elements. Complete valid-algorithm orbits remain open.",
+      "summary": "Complete syndrome-valid algorithm orbits.",
+      "disposition": "RR-P0-CENSUS-VALID"
+    },
+    {
+      "thread_id": "HT-THEORY-L324-1",
+      "kind": "research",
+      "source_file": "theory.md",
+      "line_anchor": "L324",
+      "anchor_text": "of the low-weight basin remains open.",
+      "summary": "Full TV/conductance profile of the low-weight basin.",
+      "disposition": "RR-P5-STRUCTURED-BASIN-CONDUCTANCE"
+    },
+    {
+      "thread_id": "HT-THEORY-L463-1",
+      "kind": "research",
+      "source_file": "theory.md",
+      "line_anchor": "L463",
+      "anchor_text": "| GF(2)$\\to\\mathbb{Q}$ lift gate: naive uniform-sign lift is **inconsistent**; a general ±1-form signed SOLVER finds Strassen's signs from the support alone ($\\lambda{=}[1,1,1,{-}1,{-}1,{-}1,1]$, identity verified over $\\mathbb{Z}$); U₃ SAT/ILP instantiation open | **[Comp]** `lift_check.py` |",
+      "summary": "U3 SAT/ILP signed-lift instantiation.",
+      "disposition": "RR-P6-STRUCTURED-U3-ISD-LIFT"
+    },
+    {
+      "thread_id": "HT-THEORY-L515-1",
+      "kind": "research",
+      "source_file": "theory.md",
+      "line_anchor": "L515",
+      "anchor_text": "| 11-move expression for $d^*$ | $\\le 11$ for this fixed move presentation **[Comp, certificate `u_dstar_witness.pkl`]**; no first strictly decreasing move exists by §9.4, while bounded restart failures are empirical; exact minimum is **[Open]** | **[Comp-chart/Empirical]** |",
+      "summary": "Exact fixed-presentation d* word minimum.",
+      "disposition": "RR-P5-EXACT-WORD-DISTANCE-DSTAR"
+    },
+    {
+      "thread_id": "HT-THEORY-L558-1",
+      "kind": "research",
+      "source_file": "theory.md",
+      "line_anchor": "L558",
+      "anchor_text": "the framed/virtual route (sec.2.2) or $n\\ge3$ **[Open]**.",
+      "summary": "Non-tautological signed-signature escape through a framed/virtual diagram construction or n>=3 locus, not descent of the existing statistic.",
+      "disposition": "RR-P5-FRAMED-VIRTUAL-SIGNATURE-ESCAPE"
+    },
+    {
+      "thread_id": "HT-THEORY-L570-1",
+      "kind": "research",
+      "source_file": "theory.md",
+      "line_anchor": "L570",
+      "anchor_text": "| valid-algo orbits, $w\\ge 8$ | coset-Burnside with the 64-bit syndrome constraint (identity term = # valid weight-$w$ algos, not computed) | **[Open]** |",
+      "summary": "Syndrome-valid orbit counts at weights at least eight.",
+      "disposition": "RR-P0-CENSUS-VALID"
+    },
+    {
+      "thread_id": "HT-THEORY-L572-1",
+      "kind": "research",
+      "source_file": "theory.md",
+      "line_anchor": "L572",
+      "anchor_text": "| syndrome-valid tower / asymptotics | valid-algorithm counts, an infinite-level generating function, and Meinardus/Hayman hypotheses | **[Open]** |",
+      "summary": "Finite syndrome-valid tower counts at every declared level and weight.",
+      "disposition": "RR-P7-SYNDROME-TOWER-CENSUS"
+    },
+    {
+      "thread_id": "HT-THEORY-L572-2",
+      "kind": "research",
+      "source_file": "theory.md",
+      "line_anchor": "L572",
+      "anchor_text": "| syndrome-valid tower / asymptotics | valid-algorithm counts, an infinite-level generating function, and Meinardus/Hayman hypotheses | **[Open]** |",
+      "summary": "Separate infinite-level generating-function and Meinardus/Hayman asymptotics endpoint.",
+      "disposition": "RR-P7-TOWER-ASYMPTOTICS"
+    },
+    {
+      "thread_id": "HT-THEORY-L606-1",
+      "kind": "research",
+      "source_file": "theory.md",
+      "line_anchor": "L606",
+      "anchor_text": "local sampler or a particular starting state remain **[Open]**.",
+      "summary": "Conductance/first-hitting claims beyond stationary rarity.",
+      "disposition": "RR-P5-STRUCTURED-BASIN-CONDUCTANCE"
+    },
+    {
+      "thread_id": "HT-THEORY-L617-1",
+      "kind": "research",
+      "source_file": "theory.md",
+      "line_anchor": "L617",
+      "anchor_text": "| Laderman-23 support-overlap graph | needs an independently published 23-product decomposition; block-26 is circular evidence and the three local runs prove no impossibility | **[Open]** |",
+      "summary": "Independent Laderman-23 support-overlap graph.",
+      "disposition": "RR-P6-RANK23-LANDSCAPE"
+    },
+    {
+      "thread_id": "HT-THEORY-L627-1",
+      "kind": "research",
+      "source_file": "theory.md",
+      "line_anchor": "L627",
+      "anchor_text": "support-overlap graph stays **[Open]**: the framework",
+      "summary": "Supply and certify the independent rank-23 scheme before graph analysis.",
+      "disposition": "RR-P6-RANK23-LANDSCAPE"
+    },
+    {
+      "thread_id": "HT-THEORY-L651-1",
+      "kind": "research",
+      "source_file": "theory.md",
+      "line_anchor": "L651",
+      "anchor_text": "| dual distance | the scan proves only $d^\\perp\\le64$; dense inputs can repeat or improve observed output weights, so shell completeness and the true minimum remain unknown | **[Open]** |",
+      "summary": "True row-code dual minimum and complete shells.",
+      "disposition": "RR-P7-COMPLETE-DUAL-SHELLS"
+    },
+    {
+      "thread_id": "HT-THEORY-L653-1",
+      "kind": "research",
+      "source_file": "theory.md",
+      "line_anchor": "L653",
+      "anchor_text": "| origin-rooted moments | a six-bit carry lift gives 1,384 Boolean variables and 64 exact linear equations; the Boolean Lasserre PSD/lower-bound and $G$-averaging proofs close; at level 1, $M_1$ is $1385\\times1385$ and degree-0/1/2 moment-orbit counts are 1/118/61,386 | **[Comp]** formulation/checks; numerical blocks/rank bound **[Open]** |",
+      "summary": "Exact Lasserre certificate/rank bound beyond formulation.",
+      "disposition": "RR-P7-EXACT-LASSERRE-BOUND"
+    },
+    {
+      "thread_id": "HT-THEORY-L655-1",
+      "kind": "research",
+      "source_file": "theory.md",
+      "line_anchor": "L655",
+      "anchor_text": "| tower non-claims | those subset counts omit the syndrome constraint; no infinite-level GF or verified Meinardus/Hayman hypotheses were derived | **[Open]** |",
+      "summary": "Infinite-level syndrome-valid tower generating function and hypotheses.",
+      "disposition": "RR-P7-TOWER-ASYMPTOTICS"
+    },
+    {
+      "thread_id": "HT-THEORY-L690-1",
+      "kind": "research",
+      "source_file": "theory.md",
+      "line_anchor": "L690",
+      "anchor_text": "| `lift_check.py` | GF(2)$\\to\\mathbb{Q}$ classical-validity gate: general ±1-form signed solver (necessity + solver; U₃ SAT/ILP open) |",
+      "summary": "U3 SAT/ILP lift-gate instantiation in the file inventory.",
+      "disposition": "RR-P6-STRUCTURED-U3-ISD-LIFT"
+    },
+    {
+      "thread_id": "HT-THEORY-L695-1",
+      "kind": "research",
+      "source_file": "theory.md",
+      "line_anchor": "L695",
+      "anchor_text": "| `laderman_link.py` | n=3 support-overlap machinery; rank-26 block control; three explicitly scoped coordinate-descent starts; independent rank-23 corpus gate remains **[Open]** here |",
+      "summary": "Independent rank-23 corpus gate in the file inventory.",
+      "disposition": "RR-P6-RANK23-LANDSCAPE"
+    },
+    {
+      "thread_id": "HT-THEORY-L697-1",
+      "kind": "research",
+      "source_file": "theory.md",
+      "line_anchor": "L697",
+      "anchor_text": "| `orbit_census.py` | plan-2 Step 9: exact level-1 Pólya subset census under the shared $|G|=16$ action; four tight-cover weight-7 leaders form one orbit; complete valid-algorithm census **[Open]** |",
+      "summary": "Complete valid-algorithm census beyond arbitrary subsets.",
+      "disposition": "RR-P0-CENSUS-VALID"
+    },
+    {
+      "thread_id": "HT-THEORY-L701-1",
+      "kind": "research",
+      "source_file": "theory.md",
+      "line_anchor": "L701",
+      "anchor_text": "| `terry_form.md` | plan-3 Step 13: carry-lifted origin-rooted Boolean Lasserre formulation, PSD/lower-bound proof, and symmetry averaging; numerical certificate **[Open]** |",
+      "summary": "Exact/numerical certificate beyond the moment formulation.",
+      "disposition": "RR-P7-EXACT-LASSERRE-BOUND"
+    },
+    {
+      "thread_id": "HT-THEORY-L703-1",
+      "kind": "research",
+      "source_file": "theory.md",
+      "line_anchor": "L703",
+      "anchor_text": "| `tower_meinardus.py` | plan-3 Step 14: exact finite product-action cycle indices and arbitrary-subset orbit GFs for both base domains, k=1..3 and weight≤14; syndrome-valid/asymptotic counts **[Open]** |",
+      "summary": "Syndrome-valid finite tower counts beyond the arbitrary-subset product-action tables.",
+      "disposition": "RR-P7-SYNDROME-TOWER-CENSUS"
+    },
+    {
+      "thread_id": "HT-THEORY-L703-2",
+      "kind": "research",
+      "source_file": "theory.md",
+      "line_anchor": "L703",
+      "anchor_text": "| `tower_meinardus.py` | plan-3 Step 14: exact finite product-action cycle indices and arbitrary-subset orbit GFs for both base domains, k=1..3 and weight≤14; syndrome-valid/asymptotic counts **[Open]** |",
+      "summary": "Separate infinite-level asymptotic tower endpoint beyond finite arbitrary-subset tables.",
+      "disposition": "RR-P7-TOWER-ASYMPTOTICS"
+    },
+    {
+      "thread_id": "HT-CLOSURE-P0-SANDWICH-64",
+      "kind": "closure_provenance",
+      "source_file": "audit-1.md",
+      "line_anchor": "L445",
+      "anchor_text": "| `audit1_factor_matroids.py` | verifies §7 circuits (exact tables per factor), $K_{2,3}$+edge graphic-model certificate on all 128 subsets ×3, the labeled-fixture colored $K_{3,3}$ + rim, quiver rank profiles, $L=X^TX$, coefficientwise sandwich soundness, $L'=64J_7$ / det 0 densification, and matroid survival for the stored witness | current status is split by ID in `claims_registry.json` |",
+      "summary": "Coefficientwise sandwich soundness and the registered dense witness.",
+      "disposition": "P0-SANDWICH-64"
+    },
+    {
+      "thread_id": "HT-CLOSURE-P0-CHART-NONDESCENT",
+      "kind": "closure_provenance",
+      "source_file": "audit-1.md",
+      "line_anchor": "L122",
+      "anchor_text": "$L'=64\\,J_7$, $\\det L'=0$ (was 18900) **[Comp",
+      "summary": "Exact determinant change from 18900 to zero on the same rational orbit.",
+      "disposition": "P0-CHART-NONDESCENT"
+    },
+    {
+      "thread_id": "HT-CLOSURE-P0-FACTOR-MATROIDS",
+      "kind": "closure_provenance",
+      "source_file": "audit-1.md",
+      "line_anchor": "L127",
+      "anchor_text": "**(A.3) What survives on that same orbit:** the factor-matroid circuit sets",
+      "summary": "Byte-identical factor-matroid circuits on the recorded orbit.",
+      "disposition": "P0-FACTOR-MATROIDS"
+    },
+    {
+      "thread_id": "HT-CLOSURE-P0-CUBE-SUBGROUP",
+      "kind": "closure_provenance",
+      "source_file": "plan-4.md",
+      "line_anchor": "L143",
+      "anchor_text": "- The 16-element action is called the verified cube-induced subgroup unless a",
+      "summary": "Exact scope of the verified 16-element cube-induced subgroup.",
+      "disposition": "P0-CUBE-SUBGROUP"
+    },
+    {
+      "thread_id": "HT-CLOSURE-P0-SHORT-MOVE-PROFILE",
+      "kind": "closure_provenance",
+      "source_file": "plan-4.md",
+      "line_anchor": "L137",
+      "anchor_text": "- The short-syzygy overlap distribution is scanned exhaustively; it certifies",
+      "summary": "Exhaustive short-move scan with 24 neutral moves and no decreasing move.",
+      "disposition": "P0-SHORT-MOVE-PROFILE"
+    },
+    {
+      "thread_id": "HT-CLOSURE-P0-N3-LOCAL-SAMPLE",
+      "kind": "closure_provenance",
+      "source_file": "plan-4.md",
+      "line_anchor": "L139",
+      "anchor_text": "- The `n=3` report says exactly which deletion triples were tested, or all 969",
+      "summary": "Exact requirement to name the tested n=3 deletion triples.",
+      "disposition": "P0-N3-LOCAL-SAMPLE"
+    },
+    {
+      "thread_id": "HT-CLOSURE-P0-UNSIGNED-SUPPORT-NONDESCENT",
+      "kind": "closure_provenance",
+      "source_file": "audit-1.md",
+      "line_anchor": "L114",
+      "anchor_text": "**(A.1) The support-type taxonomy of `theory.md` §2.1",
+      "summary": "Support-type taxonomy is not an algorithm invariant.",
+      "disposition": "P0-UNSIGNED-SUPPORT-NONDESCENT"
+    },
+    {
+      "thread_id": "HT-CLOSURE-P0-REGISTRY-INTEGRITY",
+      "kind": "closure_provenance",
+      "source_file": "plan-4.md",
+      "line_anchor": "L116",
+      "anchor_text": "- `claims_registry.schema.json`, `claims_registry.json`, and",
+      "summary": "Versioned claim registry and validator deliverable.",
+      "disposition": "P0-REGISTRY-INTEGRITY"
+    },
+    {
+      "thread_id": "HT-CLOSURE-P0-DELSARTE-NEGATIVE",
+      "kind": "closure_provenance",
+      "source_file": "audit-1.md",
+      "line_anchor": "L313",
+      "anchor_text": "Status of lower-bound machinery [R1]: Delsarte LP provably dead beyond r=1",
+      "summary": "Delsarte LP is provably dead beyond r=1.",
+      "disposition": "P0-DELSARTE-NEGATIVE"
+    },
+    {
+      "thread_id": "HT-CLOSURE-P5A-TRANSITION-PRESENTATION-U2-GF2",
+      "kind": "closure_provenance",
+      "source_file": "transition_presentation.md",
+      "line_anchor": "L10",
+      "anchor_text": "> **[THM P5-TRANSITION-PRESENTATION/U2-GF2]** For this fixed presentation,",
+      "summary": "Fixed binary pair-groupoid presentation and injective relation-cell Picard-groupoid theorem.",
+      "disposition": "P5A-TRANSITION-PRESENTATION-U2-GF2"
+    },
+    {
+      "thread_id": "HT-CLOSURE-P5A-RELATION-BRIDGES-U2-GF2",
+      "kind": "closure_provenance",
+      "source_file": "transition_presentation.md",
+      "line_anchor": "L169",
+      "anchor_text": "These dispositions prove `RR-FOUNDATION-RELATION-BRIDGES/U2-GF2`.  The",
+      "summary": "All fixed U2/GF(2) typed bridge branches receive exact dispositions.",
+      "disposition": "P5A-RELATION-BRIDGES-U2-GF2"
+    },
+    {
+      "thread_id": "HT-CLOSURE-P5A-BOUNDED-LOCAL-GENERATION-U2-GF2",
+      "kind": "closure_provenance",
+      "source_file": "transition_presentation.md",
+      "line_anchor": "L140",
+      "anchor_text": "Because the 3,000 weight-three boundaries span the full 936-dimensional `S`,",
+      "summary": "Weight-three atoms span the full fixed 936-dimensional binary kernel.",
+      "disposition": "P5A-BOUNDED-LOCAL-GENERATION-U2-GF2"
+    },
+    {
+      "thread_id": "HT-CLOSURE-P5A-WORD-DISTANCE-UPPER-11",
+      "kind": "closure_provenance",
+      "source_file": "transition_presentation.md",
+      "line_anchor": "L134",
+      "anchor_text": "The child `RR-P5-EXACT-WORD-DISTANCE-DSTAR/UPPER-11` is proved by the pinned",
+      "summary": "Pinned eleven-atom word proves only the fixed endpoint upper bound.",
+      "disposition": "P5A-WORD-DISTANCE-UPPER-11"
+    },
+    {
+      "thread_id": "HT-CLOSURE-P5A-SYNDROME-CENSUS-U2-GF2-WLE4",
+      "kind": "closure_provenance",
+      "source_file": "syndrome_census.md",
+      "line_anchor": "L5",
+      "anchor_text": "> **[THM P5-SYNDROME-CENSUS/U2-GF2-WLE4-K1-K2]** In the ordered",
+      "summary": "Exact syndrome-valid base W0 through W4 coefficients and complete G16 Burnside terms are zero.",
+      "disposition": "P5A-SYNDROME-CENSUS-U2-GF2-WLE4"
+    },
+    {
+      "thread_id": "HT-CLOSURE-P5A-SYNDROME-TOWER-K1-WLE4",
+      "kind": "closure_provenance",
+      "source_file": "syndrome_census.md",
+      "line_anchor": "L88",
+      "anchor_text": "K1 is exactly the base action and records `THM` only for the operational",
+      "summary": "The exact K1 W0 through W4 syndrome-valid tower slice mirrors the base census.",
+      "disposition": "P5A-SYNDROME-TOWER-K1-WLE4"
+    },
+    {
+      "thread_id": "HT-CLOSURE-P5A-SYNDROME-TOWER-K2-WLE3",
+      "kind": "closure_provenance",
+      "source_file": "syndrome_census.md",
+      "line_anchor": "L92",
+      "anchor_text": "For K2, the target is constructed as the tensor square of the 64-coordinate",
+      "summary": "Flattening rank and all 512 wreath terms certify the exact K2 W0 through W3 zero slice.",
+      "disposition": "P5A-SYNDROME-TOWER-K2-WLE3"
+    },
+    {
+      "thread_id": "HT-CLOSURE-P5A-EPSILON-MATROID-RANK-U2-GF2",
+      "kind": "closure_provenance",
+      "source_file": "matroid_polynomial.md",
+      "line_anchor": "L8",
+      "anchor_text": "`exact_linalg` matrix rank both give exactly 64.  This proves only the fixed",
+      "summary": "The fixed simple 1,000-element binary epsilon column matroid has exact rank 64 by two rank implementations.",
+      "disposition": "P5A-EPSILON-MATROID-RANK-U2-GF2"
+    },
+    {
+      "thread_id": "HT-CLOSURE-P5A-SYZYGY-CODE-SHELLS-U2-GF2-WLE4",
+      "kind": "closure_provenance",
+      "source_file": "matroid_polynomial.md",
+      "line_anchor": "L14",
+      "anchor_text": "circuit enumeration and the pinned primary fixture agree, giving exact shells",
+      "summary": "Independent represented-matroid support extraction, XOR circuits, and the primary fixture give the exact syzygy shells W0 through W4.",
+      "disposition": "P5A-SYZYGY-CODE-SHELLS-U2-GF2-WLE4"
+    },
+    {
+      "thread_id": "HT-CLOSURE-P5A-GF2-RANK7-CLASSIFICATION",
+      "kind": "closure_provenance",
+      "source_file": "classification_assemblies.md",
+      "line_anchor": "L50",
+      "anchor_text": "`P5A-GF2-RANK7-CLASSIFICATION` is the complete GF(2) essential rank-at-most-seven classification: ranks at most six are empty and the 36 rank-seven presentations form one faithful-action orbit.",
+      "summary": "Complete GF(2) rank-at-most-seven exhaustion and the one-orbit classification are bound to the live child claim.",
+      "disposition": "P5A-GF2-RANK7-CLASSIFICATION"
+    },
+    {
+      "thread_id": "HT-CLOSURE-P5A-GF2-FAITHFUL-ACTION",
+      "kind": "closure_provenance",
+      "source_file": "classification_assemblies.md",
+      "line_anchor": "L52",
+      "anchor_text": "`P5A-GF2-FAITHFUL-ACTION` is the 1,296-map typed target-fixing action, its transitive 36-presentation orbit, and its order-36 presentation stabilizer.",
+      "summary": "The faithful GF(2) target action, orbit, and stabilizer are bound to the live child claim.",
+      "disposition": "P5A-GF2-FAITHFUL-ACTION"
+    },
+    {
+      "thread_id": "HT-CLOSURE-P5A-GF2-PRESENTATION-KERNEL-ACTION",
+      "kind": "closure_provenance",
+      "source_file": "classification_assemblies.md",
+      "line_anchor": "L54",
+      "anchor_text": "`P5A-GF2-PRESENTATION-KERNEL-ACTION` is the faithful order-36 action on the recomputed 23-dimensional kernel, including the exact fixed-space and Burnside counts.",
+      "summary": "The presentation-stabilizer kernel representation and exact Burnside data are bound to the live child claim.",
+      "disposition": "P5A-GF2-PRESENTATION-KERNEL-ACTION"
+    },
+    {
+      "thread_id": "HT-CLOSURE-P5A-K33-RECONSTRUCTION",
+      "kind": "closure_provenance",
+      "source_file": "classification_assemblies.md",
+      "line_anchor": "L56",
+      "anchor_text": "`P5A-K33-RECONSTRUCTION` is the complete equivariant unlabeled colored-K3,3 reconstruction on the 36 classified cases, without a canonical-rim claim.",
+      "summary": "Complete cross-case and factor-order equivariance is bound to the live unlabeled-reconstruction claim.",
+      "disposition": "P5A-K33-RECONSTRUCTION"
+    },
+    {
+      "thread_id": "HT-CLOSURE-P5A-Q-THETA-SIGN-CUBE",
+      "kind": "closure_provenance",
+      "source_file": "classification_assemblies.md",
+      "line_anchor": "L58",
+      "anchor_text": "`P5A-Q-THETA-SIGN-CUBE` is the exact fixed-support 3^7 rational sign-cube and seven-pivot substitution result; it does not close either global rational parent.",
+      "summary": "The fixed-support rational sign-cube theorem and its global-parent boundary are bound to the live child claim.",
+      "disposition": "P5A-Q-THETA-SIGN-CUBE"
+    },
+    {
+      "thread_id": "HT-CLOSURE-P5A-SIGNED-GRAM-RECORDED-ORBIT",
+      "kind": "closure_provenance",
+      "source_file": "classification_assemblies.md",
+      "line_anchor": "L60",
+      "anchor_text": "`P5A-SIGNED-GRAM-RECORDED-ORBIT` is the same-locus, same-orbit signed-Gram descent counterexample for the recorded rational sandwich generator and inverse.",
+      "summary": "The exact recorded-orbit signed-Gram counterexample is bound to the negative live child claim.",
+      "disposition": "P5A-SIGNED-GRAM-RECORDED-ORBIT"
+    }
+  ],
+  "policy_exclusions": [
+    {
+      "source_file": "plan-1.md",
+      "line_anchor": "L182",
+      "anchor_text": "principled structure, but they do not by themselves open new capability. The",
+      "reason": "Ordinary prose uses “open” as a verb, not a research-status marker."
+    },
+    {
+      "source_file": "plan-2.md",
+      "line_anchor": "L28",
+      "anchor_text": "`claims_registry.json`; **[Lit]** = known result and **[Open]** = unresolved.",
+      "reason": "Status-token definition; substantive OPEN rows are inventoried at their statements."
+    },
+    {
+      "source_file": "plan-2.md",
+      "line_anchor": "L347",
+      "anchor_text": "### Stretch / registration of [Open]s (no scripts committed)",
+      "reason": "Section heading announcing registrations; its individual bullets are inventoried."
+    },
+    {
+      "source_file": "plan-2.md",
+      "line_anchor": "L379",
+      "anchor_text": "theorems). Everything labelled [Open] stays open until scripted.",
+      "reason": "Policy sentence about historical tags, not a distinct research thread."
+    },
+    {
+      "source_file": "plan-3.md",
+      "line_anchor": "L401",
+      "anchor_text": "and file tables. Preserve **[Comp]**, **[Lit]**, and **[Open]** literally:",
+      "reason": "Policy instruction preserving status tokens, not a research thread."
+    },
+    {
+      "source_file": "plan-4.md",
+      "line_anchor": "L11",
+      "anchor_text": "> A finite implementation task may be completed.  An open mathematical theorem",
+      "reason": "Claim-contract policy prose, not a research endpoint."
+    },
+    {
+      "source_file": "plan-4.md",
+      "line_anchor": "L13",
+      "anchor_text": "> checkable certificate.  Building machinery for an open theorem does not prove",
+      "reason": "Claim-contract policy prose, not a research endpoint."
+    },
+    {
+      "source_file": "plan-4.md",
+      "line_anchor": "L26",
+      "anchor_text": "| **OPEN** | unresolved research endpoint | registered dependency and falsifiable completion criterion |",
+      "reason": "OPEN token definition, not a research endpoint."
+    },
+    {
+      "source_file": "plan-4.md",
+      "line_anchor": "L103",
+      "anchor_text": "5. every theorem claim has a proof/certificate or remains visibly `OPEN`.",
+      "reason": "Global review policy; substantive rows are inventoried at their boundaries."
+    },
+    {
+      "source_file": "plan-4.md",
+      "line_anchor": "L352",
+      "anchor_text": "`LIT`, `ENG`, `EXP`, `THM`, or `OPEN`.",
+      "reason": "Allowed status vocabulary, not a research endpoint."
+    },
+    {
+      "source_file": "plan-4.md",
+      "line_anchor": "L480",
+      "anchor_text": "every unresolved **THM** is visibly registered as `OPEN`.  Phase 5 explicitly",
+      "reason": "Completion-policy summary, not a distinct endpoint."
+    },
+    {
+      "source_file": "plan-4.md",
+      "line_anchor": "L482",
+      "anchor_text": "`OPEN`.  It does not mean that software has solved the open classification",
+      "reason": "Completion-policy clarification, not a distinct endpoint."
+    },
+    {
+      "source_file": "plan-4.md",
+      "line_anchor": "L490",
+      "anchor_text": "| **B — sameness/bridge conflation** | 0, 4 | typed relations and sound implemented syntax; completeness/link theorem open |",
+      "reason": "Traceability summary; underlying bridge endpoints are inventoried at line 338."
+    },
+    {
+      "source_file": "plan-4.md",
+      "line_anchor": "L491",
+      "anchor_text": "| **C — field foundations/lift** | 0, 1, 2, 6, 7 | integral Brent core, base change, per-fixture lift status; general algebraic lift open |",
+      "reason": "Traceability summary; the lifting endpoint has substantive anchors elsewhere."
+    },
+    {
+      "source_file": "plan-4.md",
+      "line_anchor": "L493",
+      "anchor_text": "| **E — intrinsic skeleton** | 2, 3, 6 | reusable matroid/oriented/quiver reports and descent tests; completeness open |",
+      "reason": "Traceability summary; intrinsic completeness is inventoried at line 245."
+    },
+    {
+      "source_file": "plan-4.md",
+      "line_anchor": "L496",
+      "anchor_text": "| **H — census/completeness limits** | 0, 3, 6, 7 | chart/algorithm/moduli counts separated; complete censuses and TK open |",
+      "reason": "Traceability summary; census and TK endpoints have substantive anchors elsewhere."
+    },
+    {
+      "source_file": "plan-4.md",
+      "line_anchor": "L526",
+      "anchor_text": "They may be advanced by the implemented instruments.  They remain `OPEN` until",
+      "reason": "Policy statement for the registry seed, not a new endpoint."
+    },
+    {
+      "source_file": "theory.md",
+      "line_anchor": "L290",
+      "anchor_text": "## 8. Known vs. open",
+      "reason": "Known-vs-open section heading, not a research endpoint."
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Exact finite product-action tower census (plan-3, Step 14).
+"""Exact arbitrary-subset finite product-action tower census (plan-3, Step 14).
 
 For k=1,2,3 this computes Burnside subset-orbit generating functions through
 weight 14 for the product action of G wr S_k on X^k, for both authoritative
@@ -8,7 +8,10 @@ U2 domains X: all 1,000 gadget columns and the 448 goal-covering columns.
 Cycle histograms are recovered from fixed points of powers of each wreath
 element using only the 16-element base-group composition table.  No X^k point
 set is materialized.  Small C2 actions are also checked by explicit brute
-force.  The finite results do not supply a Meinardus/Hayman asymptotic.
+force.  These remain arbitrary-subset counts: the separate Plan-5 Phase-4
+work in ``syndrome_census.py`` enforces the tensor target exactly for K1
+weights W0--W4 and K2 weights W0--W3.  The finite results do not supply a
+Meinardus/Hayman asymptotic.
 """
 
 from __future__ import annotations
@@ -403,6 +406,7 @@ def print_census(label: str, result: CensusResult) -> None:
 
 
 def main() -> None:
+    print("arbitrary-subset")
     print("--- Step 14: exact finite product-action census ---")
     verify_small_product_actions()
     print("small C2/S3 product actions, cycle histograms, and subset orbits: PASS")
@@ -410,7 +414,8 @@ def main() -> None:
     for label, result in results:
         print_census(label, result)
     print("\nlevel-1 full/goal tables match orbit_census.py through w=14: PASS")
-    print("All counts are arbitrary-subset orbits; no syndrome-validity claim is made.")
+    print("All counts here are arbitrary-subset orbits; no syndrome-validity claim is made.")
+    print("Separate Phase-4 syndrome-valid coset slices: exact K1 W0-W4 and K2 W0-W3.")
     print("Meinardus/Hayman: NOT APPLIED — no proved infinite-level generating series.")
 
 

@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "deliverable_id": "P5A-PROP-SIGNATURE",
+      "date": "2026-08-07",
+      "result": "pass",
+      "commands": [
+        {"command": "python p5_phase2_checks.py", "result": "pass"},
+        {"command": "python -O p5_phase2_checks.py", "result": "pass"}
+      ],
+      "frozen_report": {
+        "path": "evidence/p5-phase-2-prop-signature.json",
+        "sha256": "1cbf800f45157b051fd8bb21a81c5f85f9a822600865e7aa7aa1e50112088be3"
+      },
+      "review_ids": ["P5A-P2-MATH-3", "P5A-P2-ENG-3"]
+    }
+  ]
+}

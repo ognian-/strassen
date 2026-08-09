@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "record_type": "prerequisite_terminal",
+  "fixture_only": true,
+  "row_id": "RR-P5-DIAGRAM-CONSTRUCTION/V1",
+  "terminal": "THM-NEG",
+  "phase": 5,
+  "deliverable_id": "P5A-DIAGRAM-MATROID",
+  "review_ids": [
+    "P5A-P5-PREREQ-MATH",
+    "P5A-P5-PREREQ-ENG"
+  ],
+  "certificate": {
+    "kind": "constructor_obstruction",
+    "path": "fixtures/p5-prerequisite/constructor-obstruction.json",
+    "sha256": "7d0ee5aa79135055ec47a06a0064cf034714abc3e48c68cf204fb003ce2b4a10"
+  }
+}

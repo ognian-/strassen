@@ -1,0 +1,3737 @@
+{
+  "family": "Plan-5 Phase-5 typed diagram and epsilon-matroid assembly",
+  "schema": "P5-PHASE-5-DIAGRAM-MATROID-REPORT-V1",
+  "diagram_constructor": {
+    "family": "presentation-relative virtual wiring constructor",
+    "schema": "P5-DIAGRAM-CONSTRUCTOR-REPORT-V1",
+    "row_id": "RR-P5-DIAGRAM-CONSTRUCTION/V1",
+    "terminal": "EXP_INCONCLUSIVE",
+    "constructor_fixture_only": false,
+    "coverage_complete": true,
+    "coverage_sha256": "b1eb079097ad80f3f966b91979960c580e0abb35e35e336a6ad88ef3855fa542",
+    "chart": "<2,2,2>",
+    "base_ring_locus": "Q",
+    "scalar_admission": {
+      "exact_types": [
+        "int",
+        "Fraction"
+      ],
+      "numerator_bit_cap": 256,
+      "denominator_bit_cap": 256,
+      "derived_expanded_coefficient_bit_cap": 768,
+      "over_bound_disposition": "unexplored constructor frontier"
+    },
+    "crossing_semantics": {
+      "kind": "virtual",
+      "over_under": "none",
+      "definition": "apex-projected cancelled face in the orientation double cover",
+      "pairing_convention": "For each exact expanded tensor coordinate over Q, sort slot IDs within each positive/negative equal-magnitude bucket and pair them one-to-one without reuse; unmatched and collective unequal cancellations create no V1 crossing.",
+      "collective_unequal_cancellations": "outside V1 pairwise semantics"
+    },
+    "orientation_double_cover_convention": "The endpoint carrying a positive exact expanded-cell coefficient lies on sheet +1 and the negative endpoint on sheet -1; incidence signs equal those coefficient-derived sheets.",
+    "named_regressions": {
+      "naive_Q": {
+        "slot_vertices": 8,
+        "strands": 8,
+        "shared_faces": 0,
+        "virtual_crossings": 0
+      },
+      "strassen_Q": {
+        "slot_vertices": 7,
+        "strands": 7,
+        "shared_faces": 12,
+        "virtual_crossings": 12
+      }
+    },
+    "audited_production_presentations": 128,
+    "production_preflight": {
+      "performed_before_construction": true,
+      "requested_witness_count": 129,
+      "presentation_cap": 128,
+      "admitted_full_domain": false,
+      "audited_prefix_sha256": "f4afa2cce3c2086098aa692885369ca78dbc608f1ef96961b49cd3f3647f2c5d",
+      "unexplored_frontier": [
+        "DECLARED-ENUMERATION-ORDINALS-GE-128",
+        "ALL-OTHER-EXACT-Q-IN-SCHEMA-PRESENTATIONS",
+        "EXACT-Q-SCALARS-ABOVE-256-BIT-NUMERATOR-OR-DENOMINATOR-ADMISSION",
+        "EXACT-Q-PRESENTATIONS-WITH-MORE-THAN-64-BRENT-SLOTS",
+        "EXACT-Q-PRESENTATIONS-OUTSIDE-THE-NONZERO-TERM-LOCUS"
+      ],
+      "enumeration": "ordinal i selects width=1+i mod 7, rotation=floor(i/7) mod 7, and positive rational first-factor scale=1+floor(i/49) from the ordered Strassen source"
+    },
+    "audited_component_totals": {
+      "STRANDS": 507,
+      "FOUR-VALENT-CROSSINGS": 410,
+      "ROTATION-SYSTEM": 507,
+      "SIGN-DATA": 410,
+      "PD-EXPORT": 410
+    },
+    "conditional_correspondence": {
+      "row_id": "RR-P5-MOVE-CORRESPONDENCE/V1",
+      "activation_prerequisite": "constructor V1 THM",
+      "attempt_instantiated": false,
+      "attempt_executed": false,
+      "attempt_terminal": null,
+      "deferral": null
+    },
+    "expected_move_table": [
+      {
+        "rewrite_kind": "presentation_gauge",
+        "expected_relation": "typed_PD_relabeling_candidate",
+        "activation_prerequisite": "RR-P5-DIAGRAM-CONSTRUCTION/V1=THM",
+        "attempt_instantiated": false,
+        "executed_fixture_count": 0,
+        "attempt_terminal": null
+      },
+      {
+        "rewrite_kind": "parallel_permutation",
+        "expected_relation": "strand_component_permutation_candidate",
+        "activation_prerequisite": "RR-P5-DIAGRAM-CONSTRUCTION/V1=THM",
+        "attempt_instantiated": false,
+        "executed_fixture_count": 0,
+        "attempt_terminal": null
+      },
+      {
+        "rewrite_kind": "parallel_associativity",
+        "expected_relation": "fatgraph_parenthesization_forgetful_candidate",
+        "activation_prerequisite": "RR-P5-DIAGRAM-CONSTRUCTION/V1=THM",
+        "attempt_instantiated": false,
+        "executed_fixture_count": 0,
+        "attempt_terminal": null
+      },
+      {
+        "rewrite_kind": "Kronecker_left_distribution",
+        "expected_relation": "left_virtual_tangle_distribution_candidate",
+        "activation_prerequisite": "RR-P5-DIAGRAM-CONSTRUCTION/V1=THM",
+        "attempt_instantiated": false,
+        "executed_fixture_count": 0,
+        "attempt_terminal": null
+      },
+      {
+        "rewrite_kind": "Kronecker_right_distribution",
+        "expected_relation": "right_virtual_tangle_distribution_candidate",
+        "activation_prerequisite": "RR-P5-DIAGRAM-CONSTRUCTION/V1=THM",
+        "attempt_instantiated": false,
+        "executed_fixture_count": 0,
+        "attempt_terminal": null
+      },
+      {
+        "rewrite_kind": "Kronecker_left_collect",
+        "expected_relation": "left_virtual_tangle_collection_candidate",
+        "activation_prerequisite": "RR-P5-DIAGRAM-CONSTRUCTION/V1=THM",
+        "attempt_instantiated": false,
+        "executed_fixture_count": 0,
+        "attempt_terminal": null
+      },
+      {
+        "rewrite_kind": "Kronecker_right_collect",
+        "expected_relation": "right_virtual_tangle_collection_candidate",
+        "activation_prerequisite": "RR-P5-DIAGRAM-CONSTRUCTION/V1=THM",
+        "attempt_instantiated": false,
+        "executed_fixture_count": 0,
+        "attempt_terminal": null
+      },
+      {
+        "rewrite_kind": "hub_expand",
+        "expected_relation": "orientation_double_cover_hub_expansion_candidate",
+        "activation_prerequisite": "RR-P5-DIAGRAM-CONSTRUCTION/V1=THM",
+        "attempt_instantiated": false,
+        "executed_fixture_count": 0,
+        "attempt_terminal": null
+      },
+      {
+        "rewrite_kind": "hub_collapse",
+        "expected_relation": "orientation_double_cover_hub_collapse_candidate",
+        "activation_prerequisite": "RR-P5-DIAGRAM-CONSTRUCTION/V1=THM",
+        "attempt_instantiated": false,
+        "executed_fixture_count": 0,
+        "attempt_terminal": null
+      },
+      {
+        "rewrite_kind": "reversible_syzygy",
+        "expected_relation": "presentation_relative_virtual_move_candidate",
+        "activation_prerequisite": "RR-P5-DIAGRAM-CONSTRUCTION/V1=THM",
+        "attempt_instantiated": false,
+        "executed_fixture_count": 0,
+        "attempt_terminal": null
+      }
+    ],
+    "nonclaims": [
+      "no presentation-independent knot or link class",
+      "no Reidemeister completeness",
+      "no collective unequal-cancellation crossing semantics",
+      "no move-correspondence attempt or terminal",
+      "no framework retirement"
+    ]
+  },
+  "diagram_engineering_fixtures": {
+    "fixture_only": true,
+    "deterministic_fixture_count": 2,
+    "random_seed": 5256453,
+    "randomized_in_schema_fixture_count": 24,
+    "rebuild_compare_count": 26,
+    "total_virtual_crossings": 311,
+    "named_Q_counts": {
+      "naive": 0,
+      "strassen": 12
+    },
+    "implemented_generator_rows": 10,
+    "correspondence_attempt_instantiated": false,
+    "correspondence_generator_executions": 0
+  },
+  "matroid_and_typed_enumerators": {
+    "family": "GF(2)-represented epsilon matroid and typed code enumerators",
+    "schema": "P5-EPSILON-MATROID-REPORT-V1",
+    "epsilon_column_matroid": {
+      "object_type": "GF2ColumnMatroid",
+      "labeled_element_count": 1000,
+      "ambient_dimension": 64,
+      "rank_oracle": 64,
+      "exact_linalg_rank": 64,
+      "simple": true
+    },
+    "enumerator_typing": {
+      "row_code": "S^perp=im(epsilon*) paired only with M(epsilon)",
+      "syzygy_code": "S=ker(epsilon) paired only with M*(epsilon)",
+      "affine_goal_coset": "forbidden here; signed MacWilliams/Krawtchouk only",
+      "coset_counts_imported": false
+    },
+    "row_code_normalization": {
+      "typed_pair": "(S^perp=im(epsilon*), M(epsilon))",
+      "exact_shells": {
+        "W0": 1
+      },
+      "reason": "rank(epsilon)=64 makes epsilon* injective; u=0 is unique",
+      "named_partial_input_scan": {
+        "identifier": "COSET-MACWILLIAMS-SUPPORT-LE3-INPUT-SCAN",
+        "path": "coset_macwilliams.py",
+        "sha256": "3f392c6cd68d882dc66215e323256f52245e20fcc1b19c1e31f7bbe5ae7cf3c5",
+        "input_support_bound": 3,
+        "input_character_count": 43744,
+        "complete_output_weight_shell": false,
+        "contributes_Greene_coefficients": false
+      },
+      "support_at_most_3_dual_input_scan_used_as_complete_shell": false,
+      "coefficientwise_check": true
+    },
+    "syzygy_W0_W4": {
+      "typed_pair": "(S=ker(epsilon), M*(epsilon))",
+      "identity_used": "dim{c in S:supp(c) subset B}=|B|-r_M(B)",
+      "rank_profiles_by_subset_size": {
+        "0": {
+          "0": 1
+        },
+        "1": {
+          "1": 1000
+        },
+        "2": {
+          "2": 499500
+        },
+        "3": {
+          "2": 3000,
+          "3": 166164000
+        },
+        "4": {
+          "3": 3022500,
+          "4": 41414102250
+        }
+      },
+      "support_subcode_sums": [
+        1,
+        1000,
+        499500,
+        166170000,
+        41420147250
+      ],
+      "greene_coefficients_W0_W4": [
+        1,
+        0,
+        0,
+        3000,
+        31500
+      ],
+      "independent_column_xor_coefficients_W0_W4": [
+        1,
+        0,
+        0,
+        3000,
+        31500
+      ],
+      "pinned_fixture_coefficients_W0_W4": [
+        1,
+        0,
+        0,
+        3000,
+        31500
+      ],
+      "pinned_fixture": {
+        "path": "u2_syzygies_w4.json",
+        "sha256": "13e39fdf323a4a70b491e63378841f6660f521156450a78e73dd1dc0d14e955d",
+        "byte_cap": 1000000,
+        "integer_digit_cap": 4,
+        "depth_cap": 8,
+        "node_cap": 200000
+      },
+      "coefficientwise_check": true
+    },
+    "greene_terminal": "EXP_INCONCLUSIVE",
+    "full_enumerator_formulation": {
+      "row_code": "sum over all u in GF(2)^64 by wt(epsilon* u)",
+      "syzygy_code": "sum over all x in GF(2)^1000 with epsilon x=0 by wt(x)",
+      "row_code_normalization": "W0=1",
+      "syzygy_code_normalization": "W0=1",
+      "completion_criterion": "every one of 2^64 row characters and every one of 2^936 syzygy words accounted exactly at output weight",
+      "registration_terminal": "REGISTERED",
+      "finite_slice_is_full_enumerator": false
+    },
+    "orbit_compression_attempt": {
+      "row_id": "RR-P7-COMPLETE-DUAL-SHELLS/ORBIT-COMPRESSION",
+      "terminal": "EXP_INCONCLUSIVE",
+      "group": "verified G16 tensor-coordinate action",
+      "declared_cap": "Phase-5 orbit cap: admit at most 4,096 characters and only complete G16 orbits; the first orbit crossing 4,096 is not partially admitted.",
+      "character_cap": 4096,
+      "preflight": {
+        "performed_before_orbit_expansion": true,
+        "total_character_frontier": 18446744073709551616,
+        "admitted": false
+      },
+      "total_character_count": 18446744073709551616,
+      "total_orbit_count_by_Burnside": 1152921523665780736,
+      "expanded_complete_orbit_count": 268,
+      "expanded_character_count": 4089,
+      "expanded_characters_sha256": "4e952067272933765343cc1657d219b62df63422571a0364188668616907481c",
+      "expanded_orbits": [
+        {
+          "representative": 0,
+          "orbit_size": 1,
+          "stabilizer_order": 16,
+          "output_weight": 0
+        },
+        {
+          "representative": 1,
+          "orbit_size": 8,
+          "stabilizer_order": 2,
+          "output_weight": 64
+        },
+        {
+          "representative": 2,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 64
+        },
+        {
+          "representative": 3,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 96
+        },
+        {
+          "representative": 6,
+          "orbit_size": 8,
+          "stabilizer_order": 2,
+          "output_weight": 96
+        },
+        {
+          "representative": 7,
+          "orbit_size": 8,
+          "stabilizer_order": 2,
+          "output_weight": 96
+        },
+        {
+          "representative": 8,
+          "orbit_size": 8,
+          "stabilizer_order": 2,
+          "output_weight": 64
+        },
+        {
+          "representative": 9,
+          "orbit_size": 8,
+          "stabilizer_order": 2,
+          "output_weight": 96
+        },
+        {
+          "representative": 10,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 96
+        },
+        {
+          "representative": 11,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 96
+        },
+        {
+          "representative": 14,
+          "orbit_size": 8,
+          "stabilizer_order": 2,
+          "output_weight": 96
+        },
+        {
+          "representative": 15,
+          "orbit_size": 8,
+          "stabilizer_order": 2,
+          "output_weight": 64
+        },
+        {
+          "representative": 17,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 96
+        },
+        {
+          "representative": 18,
+          "orbit_size": 8,
+          "stabilizer_order": 2,
+          "output_weight": 120
+        },
+        {
+          "representative": 19,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 136
+        },
+        {
+          "representative": 20,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 120
+        },
+        {
+          "representative": 21,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 136
+        },
+        {
+          "representative": 22,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 144
+        },
+        {
+          "representative": 23,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 144
+        },
+        {
+          "representative": 24,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 120
+        },
+        {
+          "representative": 25,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 136
+        },
+        {
+          "representative": 26,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 144
+        },
+        {
+          "representative": 27,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 144
+        },
+        {
+          "representative": 28,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 144
+        },
+        {
+          "representative": 29,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 144
+        },
+        {
+          "representative": 30,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 136
+        },
+        {
+          "representative": 31,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 120
+        },
+        {
+          "representative": 33,
+          "orbit_size": 8,
+          "stabilizer_order": 2,
+          "output_weight": 120
+        },
+        {
+          "representative": 35,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 136
+        },
+        {
+          "representative": 36,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 120
+        },
+        {
+          "representative": 37,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 144
+        },
+        {
+          "representative": 38,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 136
+        },
+        {
+          "representative": 39,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 144
+        },
+        {
+          "representative": 40,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 120
+        },
+        {
+          "representative": 41,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 144
+        },
+        {
+          "representative": 42,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 136
+        },
+        {
+          "representative": 43,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 144
+        },
+        {
+          "representative": 44,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 144
+        },
+        {
+          "representative": 45,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 136
+        },
+        {
+          "representative": 46,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 144
+        },
+        {
+          "representative": 47,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 120
+        },
+        {
+          "representative": 51,
+          "orbit_size": 8,
+          "stabilizer_order": 2,
+          "output_weight": 144
+        },
+        {
+          "representative": 52,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 144
+        },
+        {
+          "representative": 53,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 168
+        },
+        {
+          "representative": 54,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 168
+        },
+        {
+          "representative": 55,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 160
+        },
+        {
+          "representative": 56,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 144
+        },
+        {
+          "representative": 57,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 168
+        },
+        {
+          "representative": 58,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 168
+        },
+        {
+          "representative": 59,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 160
+        },
+        {
+          "representative": 60,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 160
+        },
+        {
+          "representative": 61,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 168
+        },
+        {
+          "representative": 62,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 168
+        },
+        {
+          "representative": 63,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 144
+        },
+        {
+          "representative": 68,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 96
+        },
+        {
+          "representative": 69,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 136
+        },
+        {
+          "representative": 70,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 136
+        },
+        {
+          "representative": 71,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 144
+        },
+        {
+          "representative": 72,
+          "orbit_size": 8,
+          "stabilizer_order": 2,
+          "output_weight": 120
+        },
+        {
+          "representative": 73,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 144
+        },
+        {
+          "representative": 74,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 144
+        },
+        {
+          "representative": 75,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 136
+        },
+        {
+          "representative": 76,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 136
+        },
+        {
+          "representative": 77,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 144
+        },
+        {
+          "representative": 78,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 144
+        },
+        {
+          "representative": 79,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 120
+        },
+        {
+          "representative": 84,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 136
+        },
+        {
+          "representative": 85,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 144
+        },
+        {
+          "representative": 86,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 168
+        },
+        {
+          "representative": 87,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 160
+        },
+        {
+          "representative": 89,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 168
+        },
+        {
+          "representative": 90,
+          "orbit_size": 8,
+          "stabilizer_order": 2,
+          "output_weight": 160
+        },
+        {
+          "representative": 91,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 168
+        },
+        {
+          "representative": 92,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 168
+        },
+        {
+          "representative": 93,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 160
+        },
+        {
+          "representative": 94,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 168
+        },
+        {
+          "representative": 95,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 144
+        },
+        {
+          "representative": 100,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 136
+        },
+        {
+          "representative": 101,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 168
+        },
+        {
+          "representative": 102,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 144
+        },
+        {
+          "representative": 103,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 160
+        },
+        {
+          "representative": 105,
+          "orbit_size": 8,
+          "stabilizer_order": 2,
+          "output_weight": 160
+        },
+        {
+          "representative": 107,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 168
+        },
+        {
+          "representative": 108,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 168
+        },
+        {
+          "representative": 109,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 168
+        },
+        {
+          "representative": 110,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 160
+        },
+        {
+          "representative": 111,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 144
+        },
+        {
+          "representative": 116,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 144
+        },
+        {
+          "representative": 117,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 160
+        },
+        {
+          "representative": 118,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 160
+        },
+        {
+          "representative": 119,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 144
+        },
+        {
+          "representative": 123,
+          "orbit_size": 8,
+          "stabilizer_order": 2,
+          "output_weight": 168
+        },
+        {
+          "representative": 124,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 168
+        },
+        {
+          "representative": 125,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 168
+        },
+        {
+          "representative": 126,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 168
+        },
+        {
+          "representative": 127,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 136
+        },
+        {
+          "representative": 132,
+          "orbit_size": 8,
+          "stabilizer_order": 2,
+          "output_weight": 120
+        },
+        {
+          "representative": 133,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 144
+        },
+        {
+          "representative": 134,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 144
+        },
+        {
+          "representative": 135,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 136
+        },
+        {
+          "representative": 140,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 136
+        },
+        {
+          "representative": 141,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 144
+        },
+        {
+          "representative": 142,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 144
+        },
+        {
+          "representative": 143,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 120
+        },
+        {
+          "representative": 149,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 168
+        },
+        {
+          "representative": 150,
+          "orbit_size": 8,
+          "stabilizer_order": 2,
+          "output_weight": 160
+        },
+        {
+          "representative": 151,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 168
+        },
+        {
+          "representative": 156,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 168
+        },
+        {
+          "representative": 157,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 160
+        },
+        {
+          "representative": 158,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 168
+        },
+        {
+          "representative": 159,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 144
+        },
+        {
+          "representative": 165,
+          "orbit_size": 8,
+          "stabilizer_order": 2,
+          "output_weight": 160
+        },
+        {
+          "representative": 167,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 168
+        },
+        {
+          "representative": 172,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 168
+        },
+        {
+          "representative": 173,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 168
+        },
+        {
+          "representative": 174,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 160
+        },
+        {
+          "representative": 175,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 144
+        },
+        {
+          "representative": 183,
+          "orbit_size": 8,
+          "stabilizer_order": 2,
+          "output_weight": 168
+        },
+        {
+          "representative": 188,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 168
+        },
+        {
+          "representative": 189,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 168
+        },
+        {
+          "representative": 190,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 168
+        },
+        {
+          "representative": 191,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 136
+        },
+        {
+          "representative": 204,
+          "orbit_size": 8,
+          "stabilizer_order": 2,
+          "output_weight": 144
+        },
+        {
+          "representative": 205,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 160
+        },
+        {
+          "representative": 206,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 160
+        },
+        {
+          "representative": 207,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 144
+        },
+        {
+          "representative": 221,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 144
+        },
+        {
+          "representative": 222,
+          "orbit_size": 8,
+          "stabilizer_order": 2,
+          "output_weight": 168
+        },
+        {
+          "representative": 223,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 136
+        },
+        {
+          "representative": 237,
+          "orbit_size": 8,
+          "stabilizer_order": 2,
+          "output_weight": 168
+        },
+        {
+          "representative": 239,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 136
+        },
+        {
+          "representative": 255,
+          "orbit_size": 8,
+          "stabilizer_order": 2,
+          "output_weight": 96
+        },
+        {
+          "representative": 256,
+          "orbit_size": 8,
+          "stabilizer_order": 2,
+          "output_weight": 64
+        },
+        {
+          "representative": 257,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 96
+        },
+        {
+          "representative": 258,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 120
+        },
+        {
+          "representative": 259,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 136
+        },
+        {
+          "representative": 260,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 120
+        },
+        {
+          "representative": 261,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 136
+        },
+        {
+          "representative": 262,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 144
+        },
+        {
+          "representative": 263,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 144
+        },
+        {
+          "representative": 264,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 120
+        },
+        {
+          "representative": 265,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 136
+        },
+        {
+          "representative": 266,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 144
+        },
+        {
+          "representative": 267,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 144
+        },
+        {
+          "representative": 268,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 144
+        },
+        {
+          "representative": 269,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 144
+        },
+        {
+          "representative": 270,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 136
+        },
+        {
+          "representative": 271,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 120
+        },
+        {
+          "representative": 272,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 96
+        },
+        {
+          "representative": 273,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 96
+        },
+        {
+          "representative": 274,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 144
+        },
+        {
+          "representative": 275,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 144
+        },
+        {
+          "representative": 276,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 144
+        },
+        {
+          "representative": 277,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 144
+        },
+        {
+          "representative": 278,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 160
+        },
+        {
+          "representative": 279,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 160
+        },
+        {
+          "representative": 280,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 144
+        },
+        {
+          "representative": 281,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 144
+        },
+        {
+          "representative": 282,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 160
+        },
+        {
+          "representative": 283,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 160
+        },
+        {
+          "representative": 284,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 160
+        },
+        {
+          "representative": 285,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 160
+        },
+        {
+          "representative": 286,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 144
+        },
+        {
+          "representative": 287,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 144
+        },
+        {
+          "representative": 288,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 120
+        },
+        {
+          "representative": 289,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 144
+        },
+        {
+          "representative": 290,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 144
+        },
+        {
+          "representative": 291,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 168
+        },
+        {
+          "representative": 292,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 168
+        },
+        {
+          "representative": 293,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 176
+        },
+        {
+          "representative": 294,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 176
+        },
+        {
+          "representative": 295,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 184
+        },
+        {
+          "representative": 296,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 168
+        },
+        {
+          "representative": 297,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 176
+        },
+        {
+          "representative": 298,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 176
+        },
+        {
+          "representative": 299,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 184
+        },
+        {
+          "representative": 300,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 184
+        },
+        {
+          "representative": 301,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 176
+        },
+        {
+          "representative": 302,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 176
+        },
+        {
+          "representative": 303,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 168
+        },
+        {
+          "representative": 304,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 136
+        },
+        {
+          "representative": 305,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 144
+        },
+        {
+          "representative": 306,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 168
+        },
+        {
+          "representative": 307,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 160
+        },
+        {
+          "representative": 308,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 176
+        },
+        {
+          "representative": 309,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 184
+        },
+        {
+          "representative": 310,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 192
+        },
+        {
+          "representative": 311,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 184
+        },
+        {
+          "representative": 312,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 176
+        },
+        {
+          "representative": 313,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 184
+        },
+        {
+          "representative": 314,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 192
+        },
+        {
+          "representative": 315,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 184
+        },
+        {
+          "representative": 316,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 184
+        },
+        {
+          "representative": 317,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 192
+        },
+        {
+          "representative": 318,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 184
+        },
+        {
+          "representative": 319,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 176
+        },
+        {
+          "representative": 320,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 120
+        },
+        {
+          "representative": 321,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 144
+        },
+        {
+          "representative": 322,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 168
+        },
+        {
+          "representative": 323,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 176
+        },
+        {
+          "representative": 324,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 144
+        },
+        {
+          "representative": 325,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 168
+        },
+        {
+          "representative": 326,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 176
+        },
+        {
+          "representative": 327,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 184
+        },
+        {
+          "representative": 328,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 168
+        },
+        {
+          "representative": 329,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 176
+        },
+        {
+          "representative": 330,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 184
+        },
+        {
+          "representative": 331,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 176
+        },
+        {
+          "representative": 332,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 176
+        },
+        {
+          "representative": 333,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 184
+        },
+        {
+          "representative": 334,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 176
+        },
+        {
+          "representative": 335,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 168
+        },
+        {
+          "representative": 336,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 136
+        },
+        {
+          "representative": 337,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 144
+        },
+        {
+          "representative": 338,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 176
+        },
+        {
+          "representative": 339,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 184
+        },
+        {
+          "representative": 340,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 168
+        },
+        {
+          "representative": 341,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 160
+        },
+        {
+          "representative": 342,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 192
+        },
+        {
+          "representative": 343,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 184
+        },
+        {
+          "representative": 344,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 176
+        },
+        {
+          "representative": 345,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 184
+        },
+        {
+          "representative": 346,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 184
+        },
+        {
+          "representative": 347,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 192
+        },
+        {
+          "representative": 348,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 192
+        },
+        {
+          "representative": 349,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 184
+        },
+        {
+          "representative": 350,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 184
+        },
+        {
+          "representative": 351,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 176
+        },
+        {
+          "representative": 352,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 144
+        },
+        {
+          "representative": 353,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 160
+        },
+        {
+          "representative": 354,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 176
+        },
+        {
+          "representative": 355,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 192
+        },
+        {
+          "representative": 356,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 176
+        },
+        {
+          "representative": 357,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 192
+        },
+        {
+          "representative": 358,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 176
+        },
+        {
+          "representative": 359,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 192
+        },
+        {
+          "representative": 360,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 184
+        },
+        {
+          "representative": 361,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 184
+        },
+        {
+          "representative": 362,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 200
+        },
+        {
+          "representative": 363,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 200
+        },
+        {
+          "representative": 364,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 200
+        },
+        {
+          "representative": 365,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 200
+        },
+        {
+          "representative": 366,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 184
+        },
+        {
+          "representative": 367,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 184
+        },
+        {
+          "representative": 368,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 144
+        },
+        {
+          "representative": 369,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 160
+        },
+        {
+          "representative": 370,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 184
+        },
+        {
+          "representative": 371,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 184
+        },
+        {
+          "representative": 372,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 184
+        },
+        {
+          "representative": 373,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 184
+        },
+        {
+          "representative": 374,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 192
+        },
+        {
+          "representative": 375,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 176
+        },
+        {
+          "representative": 376,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 176
+        },
+        {
+          "representative": 377,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 192
+        },
+        {
+          "representative": 378,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 200
+        },
+        {
+          "representative": 379,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 200
+        },
+        {
+          "representative": 380,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 200
+        },
+        {
+          "representative": 381,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 200
+        },
+        {
+          "representative": 382,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 192
+        },
+        {
+          "representative": 383,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 176
+        },
+        {
+          "representative": 384,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 120
+        },
+        {
+          "representative": 385,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 144
+        },
+        {
+          "representative": 386,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 168
+        },
+        {
+          "representative": 387,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 176
+        },
+        {
+          "representative": 388,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 168
+        },
+        {
+          "representative": 389,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 176
+        },
+        {
+          "representative": 390,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 184
+        },
+        {
+          "representative": 391,
+          "orbit_size": 16,
+          "stabilizer_order": 1,
+          "output_weight": 176
+        }
+      ],
+      "observed_output_weight_histogram": [
+        {
+          "weight": 0,
+          "character_count": 1
+        },
+        {
+          "weight": 64,
+          "character_count": 48
+        },
+        {
+          "weight": 96,
+          "character_count": 168
+        },
+        {
+          "weight": 120,
+          "character_count": 272
+        },
+        {
+          "weight": 136,
+          "character_count": 416
+        },
+        {
+          "weight": 144,
+          "character_count": 928
+        },
+        {
+          "weight": 160,
+          "character_count": 400
+        },
+        {
+          "weight": 168,
+          "character_count": 672
+        },
+        {
+          "weight": 176,
+          "character_count": 432
+        },
+        {
+          "weight": 184,
+          "character_count": 432
+        },
+        {
+          "weight": 192,
+          "character_count": 192
+        },
+        {
+          "weight": 200,
+          "character_count": 128
+        }
+      ],
+      "first_unadmitted_orbit": {
+        "representative": 392,
+        "orbit_size": 16
+      },
+      "unexpanded_frontier": {
+        "partition_predicate": "all 64-bit characters not in the SHA256-bound union of expanded complete G16 orbits",
+        "character_count": 18446744073709547527,
+        "orbit_count": 1152921523665780468,
+        "complete_complement_ledger": true
+      },
+      "signed_affine_goal_refinement_evaluated": false,
+      "affine_goal_refinement_route": "signed MacWilliams/Krawtchouk only"
+    },
+    "tait_attempt": {
+      "row_id": "RR-P5-TAIT",
+      "terminal": "THM-NEG",
+      "declared_convention": "graphic M(epsilon)",
+      "obstruction": "exact F7 minor",
+      "minor_search": {
+        "search_schema": "P5-DETERMINISTIC-MINOR-SEARCH-V1",
+        "declared_convention": "graphic M(epsilon)",
+        "candidate_cap": 1,
+        "candidate_order": [
+          "CANONICAL-F7-BASIS-KEEP-POSITIONS-0-5-17"
+        ],
+        "audited_candidate_count": 1,
+        "found_forbidden_minor": "F7",
+        "terminal": "THM-NEG",
+        "certificate": {
+          "schema": "P5-BINARY-MINOR-CERTIFICATE-V1",
+          "minor": "F7",
+          "ambient_matroid": "M(epsilon)",
+          "declared_convention": "graphic",
+          "basis": [
+            0,
+            1,
+            2,
+            3,
+            10,
+            11,
+            12,
+            13,
+            20,
+            21,
+            22,
+            23,
+            30,
+            31,
+            32,
+            33,
+            100,
+            101,
+            102,
+            103,
+            110,
+            111,
+            112,
+            113,
+            120,
+            121,
+            122,
+            123,
+            130,
+            131,
+            132,
+            133,
+            200,
+            201,
+            202,
+            203,
+            210,
+            211,
+            212,
+            213,
+            220,
+            221,
+            222,
+            223,
+            230,
+            231,
+            232,
+            233,
+            300,
+            301,
+            302,
+            303,
+            310,
+            311,
+            312,
+            313,
+            320,
+            321,
+            322,
+            323,
+            330,
+            331,
+            332,
+            333
+          ],
+          "basis_rank": 64,
+          "contraction_set": [
+            1,
+            2,
+            3,
+            10,
+            12,
+            13,
+            20,
+            21,
+            22,
+            23,
+            30,
+            31,
+            32,
+            33,
+            100,
+            102,
+            103,
+            110,
+            111,
+            112,
+            113,
+            120,
+            121,
+            122,
+            123,
+            130,
+            131,
+            132,
+            133,
+            200,
+            201,
+            202,
+            203,
+            210,
+            211,
+            212,
+            213,
+            220,
+            221,
+            222,
+            223,
+            230,
+            231,
+            232,
+            233,
+            300,
+            301,
+            302,
+            303,
+            310,
+            311,
+            312,
+            313,
+            320,
+            321,
+            322,
+            323,
+            330,
+            331,
+            332,
+            333
+          ],
+          "contraction_rank": 61,
+          "deletion_set": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            124,
+            125,
+            126,
+            127,
+            128,
+            129,
+            134,
+            135,
+            136,
+            137,
+            138,
+            139,
+            140,
+            141,
+            142,
+            143,
+            144,
+            145,
+            146,
+            147,
+            148,
+            149,
+            150,
+            151,
+            152,
+            153,
+            154,
+            155,
+            156,
+            157,
+            158,
+            159,
+            160,
+            161,
+            162,
+            163,
+            164,
+            165,
+            166,
+            167,
+            168,
+            169,
+            170,
+            171,
+            172,
+            173,
+            174,
+            175,
+            176,
+            177,
+            178,
+            179,
+            180,
+            181,
+            182,
+            183,
+            184,
+            185,
+            186,
+            187,
+            188,
+            189,
+            190,
+            191,
+            192,
+            193,
+            194,
+            195,
+            196,
+            197,
+            198,
+            199,
+            204,
+            205,
+            206,
+            207,
+            208,
+            209,
+            214,
+            215,
+            216,
+            217,
+            218,
+            219,
+            224,
+            225,
+            226,
+            227,
+            228,
+            229,
+            234,
+            235,
+            236,
+            237,
+            238,
+            239,
+            240,
+            241,
+            242,
+            243,
+            244,
+            245,
+            246,
+            247,
+            248,
+            249,
+            250,
+            251,
+            252,
+            253,
+            254,
+            255,
+            256,
+            257,
+            258,
+            259,
+            260,
+            261,
+            262,
+            263,
+            264,
+            265,
+            266,
+            267,
+            268,
+            269,
+            270,
+            271,
+            272,
+            273,
+            274,
+            275,
+            276,
+            277,
+            278,
+            279,
+            280,
+            281,
+            282,
+            283,
+            284,
+            285,
+            286,
+            287,
+            288,
+            289,
+            290,
+            291,
+            292,
+            293,
+            294,
+            295,
+            296,
+            297,
+            298,
+            299,
+            304,
+            305,
+            306,
+            307,
+            308,
+            309,
+            314,
+            315,
+            316,
+            317,
+            318,
+            319,
+            324,
+            325,
+            326,
+            327,
+            328,
+            329,
+            334,
+            335,
+            336,
+            337,
+            338,
+            339,
+            340,
+            341,
+            342,
+            343,
+            344,
+            345,
+            346,
+            347,
+            348,
+            349,
+            350,
+            351,
+            352,
+            353,
+            354,
+            355,
+            356,
+            357,
+            358,
+            359,
+            360,
+            361,
+            362,
+            363,
+            364,
+            365,
+            366,
+            367,
+            368,
+            369,
+            370,
+            371,
+            372,
+            373,
+            374,
+            375,
+            376,
+            377,
+            378,
+            379,
+            380,
+            381,
+            382,
+            383,
+            384,
+            385,
+            386,
+            387,
+            388,
+            389,
+            390,
+            391,
+            392,
+            393,
+            394,
+            395,
+            396,
+            397,
+            398,
+            399,
+            400,
+            401,
+            402,
+            403,
+            405,
+            406,
+            407,
+            408,
+            409,
+            410,
+            411,
+            412,
+            413,
+            414,
+            415,
+            416,
+            417,
+            418,
+            419,
+            420,
+            421,
+            422,
+            423,
+            424,
+            425,
+            426,
+            427,
+            428,
+            429,
+            430,
+            431,
+            432,
+            433,
+            434,
+            435,
+            436,
+            437,
+            438,
+            439,
+            440,
+            442,
+            443,
+            445,
+            446,
+            447,
+            448,
+            449,
+            450,
+            451,
+            452,
+            453,
+            454,
+            455,
+            456,
+            457,
+            458,
+            459,
+            460,
+            461,
+            462,
+            463,
+            464,
+            465,
+            466,
+            467,
+            468,
+            469,
+            470,
+            471,
+            472,
+            473,
+            474,
+            475,
+            476,
+            477,
+            478,
+            479,
+            480,
+            481,
+            482,
+            483,
+            484,
+            485,
+            486,
+            487,
+            488,
+            489,
+            490,
+            491,
+            492,
+            493,
+            494,
+            495,
+            496,
+            497,
+            498,
+            499,
+            500,
+            501,
+            502,
+            503,
+            504,
+            505,
+            506,
+            507,
+            508,
+            509,
+            510,
+            511,
+            512,
+            513,
+            514,
+            515,
+            516,
+            517,
+            518,
+            519,
+            520,
+            521,
+            522,
+            523,
+            524,
+            525,
+            526,
+            527,
+            528,
+            529,
+            530,
+            531,
+            532,
+            533,
+            534,
+            535,
+            536,
+            537,
+            538,
+            539,
+            540,
+            541,
+            542,
+            543,
+            544,
+            545,
+            546,
+            547,
+            548,
+            549,
+            550,
+            551,
+            552,
+            553,
+            554,
+            555,
+            556,
+            557,
+            558,
+            559,
+            560,
+            561,
+            562,
+            563,
+            564,
+            565,
+            566,
+            567,
+            568,
+            569,
+            570,
+            571,
+            572,
+            573,
+            574,
+            575,
+            576,
+            577,
+            578,
+            579,
+            580,
+            581,
+            582,
+            583,
+            584,
+            585,
+            586,
+            587,
+            588,
+            589,
+            590,
+            591,
+            592,
+            593,
+            594,
+            595,
+            596,
+            597,
+            598,
+            599,
+            600,
+            601,
+            602,
+            603,
+            604,
+            605,
+            606,
+            607,
+            608,
+            609,
+            610,
+            611,
+            612,
+            613,
+            614,
+            615,
+            616,
+            617,
+            618,
+            619,
+            620,
+            621,
+            622,
+            623,
+            624,
+            625,
+            626,
+            627,
+            628,
+            629,
+            630,
+            631,
+            632,
+            633,
+            634,
+            635,
+            636,
+            637,
+            638,
+            639,
+            640,
+            641,
+            642,
+            643,
+            644,
+            645,
+            646,
+            647,
+            648,
+            649,
+            650,
+            651,
+            652,
+            653,
+            654,
+            655,
+            656,
+            657,
+            658,
+            659,
+            660,
+            661,
+            662,
+            663,
+            664,
+            665,
+            666,
+            667,
+            668,
+            669,
+            670,
+            671,
+            672,
+            673,
+            674,
+            675,
+            676,
+            677,
+            678,
+            679,
+            680,
+            681,
+            682,
+            683,
+            684,
+            685,
+            686,
+            687,
+            688,
+            689,
+            690,
+            691,
+            692,
+            693,
+            694,
+            695,
+            696,
+            697,
+            698,
+            699,
+            700,
+            701,
+            702,
+            703,
+            704,
+            705,
+            706,
+            707,
+            708,
+            709,
+            710,
+            711,
+            712,
+            713,
+            714,
+            715,
+            716,
+            717,
+            718,
+            719,
+            720,
+            721,
+            722,
+            723,
+            724,
+            725,
+            726,
+            727,
+            728,
+            729,
+            730,
+            731,
+            732,
+            733,
+            734,
+            735,
+            736,
+            737,
+            738,
+            739,
+            740,
+            741,
+            742,
+            743,
+            744,
+            745,
+            746,
+            747,
+            748,
+            749,
+            750,
+            751,
+            752,
+            753,
+            754,
+            755,
+            756,
+            757,
+            758,
+            759,
+            760,
+            761,
+            762,
+            763,
+            764,
+            765,
+            766,
+            767,
+            768,
+            769,
+            770,
+            771,
+            772,
+            773,
+            774,
+            775,
+            776,
+            777,
+            778,
+            779,
+            780,
+            781,
+            782,
+            783,
+            784,
+            785,
+            786,
+            787,
+            788,
+            789,
+            790,
+            791,
+            792,
+            793,
+            794,
+            795,
+            796,
+            797,
+            798,
+            799,
+            800,
+            801,
+            802,
+            803,
+            804,
+            805,
+            806,
+            807,
+            808,
+            809,
+            810,
+            811,
+            812,
+            813,
+            814,
+            815,
+            816,
+            817,
+            818,
+            819,
+            820,
+            821,
+            822,
+            823,
+            824,
+            825,
+            826,
+            827,
+            828,
+            829,
+            830,
+            831,
+            832,
+            833,
+            834,
+            835,
+            836,
+            837,
+            838,
+            839,
+            840,
+            841,
+            842,
+            843,
+            844,
+            845,
+            846,
+            847,
+            848,
+            849,
+            850,
+            851,
+            852,
+            853,
+            854,
+            855,
+            856,
+            857,
+            858,
+            859,
+            860,
+            861,
+            862,
+            863,
+            864,
+            865,
+            866,
+            867,
+            868,
+            869,
+            870,
+            871,
+            872,
+            873,
+            874,
+            875,
+            876,
+            877,
+            878,
+            879,
+            880,
+            881,
+            882,
+            883,
+            884,
+            885,
+            886,
+            887,
+            888,
+            889,
+            890,
+            891,
+            892,
+            893,
+            894,
+            895,
+            896,
+            897,
+            898,
+            899,
+            900,
+            901,
+            902,
+            903,
+            904,
+            905,
+            906,
+            907,
+            908,
+            909,
+            910,
+            911,
+            912,
+            913,
+            914,
+            915,
+            916,
+            917,
+            918,
+            919,
+            920,
+            921,
+            922,
+            923,
+            924,
+            925,
+            926,
+            927,
+            928,
+            929,
+            930,
+            931,
+            932,
+            933,
+            934,
+            935,
+            936,
+            937,
+            938,
+            939,
+            940,
+            941,
+            942,
+            943,
+            944,
+            945,
+            946,
+            947,
+            948,
+            949,
+            950,
+            951,
+            952,
+            953,
+            954,
+            955,
+            956,
+            957,
+            958,
+            959,
+            960,
+            961,
+            962,
+            963,
+            964,
+            965,
+            966,
+            967,
+            968,
+            969,
+            970,
+            971,
+            972,
+            973,
+            974,
+            975,
+            976,
+            977,
+            978,
+            979,
+            980,
+            981,
+            982,
+            983,
+            984,
+            985,
+            986,
+            987,
+            988,
+            989,
+            990,
+            991,
+            992,
+            993,
+            994,
+            995,
+            996,
+            997,
+            998,
+            999
+          ],
+          "representatives": [
+            0,
+            11,
+            44,
+            101,
+            404,
+            441,
+            444
+          ],
+          "quotient_coordinates_GF2_3": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "subset_rank_table": [
+            {
+              "subset_mask": 0,
+              "quotient_rank": 0,
+              "standard_F7_rank": 0
+            },
+            {
+              "subset_mask": 1,
+              "quotient_rank": 1,
+              "standard_F7_rank": 1
+            },
+            {
+              "subset_mask": 2,
+              "quotient_rank": 1,
+              "standard_F7_rank": 1
+            },
+            {
+              "subset_mask": 3,
+              "quotient_rank": 2,
+              "standard_F7_rank": 2
+            },
+            {
+              "subset_mask": 4,
+              "quotient_rank": 1,
+              "standard_F7_rank": 1
+            },
+            {
+              "subset_mask": 5,
+              "quotient_rank": 2,
+              "standard_F7_rank": 2
+            },
+            {
+              "subset_mask": 6,
+              "quotient_rank": 2,
+              "standard_F7_rank": 2
+            },
+            {
+              "subset_mask": 7,
+              "quotient_rank": 2,
+              "standard_F7_rank": 2
+            },
+            {
+              "subset_mask": 8,
+              "quotient_rank": 1,
+              "standard_F7_rank": 1
+            },
+            {
+              "subset_mask": 9,
+              "quotient_rank": 2,
+              "standard_F7_rank": 2
+            },
+            {
+              "subset_mask": 10,
+              "quotient_rank": 2,
+              "standard_F7_rank": 2
+            },
+            {
+              "subset_mask": 11,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 12,
+              "quotient_rank": 2,
+              "standard_F7_rank": 2
+            },
+            {
+              "subset_mask": 13,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 14,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 15,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 16,
+              "quotient_rank": 1,
+              "standard_F7_rank": 1
+            },
+            {
+              "subset_mask": 17,
+              "quotient_rank": 2,
+              "standard_F7_rank": 2
+            },
+            {
+              "subset_mask": 18,
+              "quotient_rank": 2,
+              "standard_F7_rank": 2
+            },
+            {
+              "subset_mask": 19,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 20,
+              "quotient_rank": 2,
+              "standard_F7_rank": 2
+            },
+            {
+              "subset_mask": 21,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 22,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 23,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 24,
+              "quotient_rank": 2,
+              "standard_F7_rank": 2
+            },
+            {
+              "subset_mask": 25,
+              "quotient_rank": 2,
+              "standard_F7_rank": 2
+            },
+            {
+              "subset_mask": 26,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 27,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 28,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 29,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 30,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 31,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 32,
+              "quotient_rank": 1,
+              "standard_F7_rank": 1
+            },
+            {
+              "subset_mask": 33,
+              "quotient_rank": 2,
+              "standard_F7_rank": 2
+            },
+            {
+              "subset_mask": 34,
+              "quotient_rank": 2,
+              "standard_F7_rank": 2
+            },
+            {
+              "subset_mask": 35,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 36,
+              "quotient_rank": 2,
+              "standard_F7_rank": 2
+            },
+            {
+              "subset_mask": 37,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 38,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 39,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 40,
+              "quotient_rank": 2,
+              "standard_F7_rank": 2
+            },
+            {
+              "subset_mask": 41,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 42,
+              "quotient_rank": 2,
+              "standard_F7_rank": 2
+            },
+            {
+              "subset_mask": 43,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 44,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 45,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 46,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 47,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 48,
+              "quotient_rank": 2,
+              "standard_F7_rank": 2
+            },
+            {
+              "subset_mask": 49,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 50,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 51,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 52,
+              "quotient_rank": 2,
+              "standard_F7_rank": 2
+            },
+            {
+              "subset_mask": 53,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 54,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 55,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 56,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 57,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 58,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 59,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 60,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 61,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 62,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 63,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 64,
+              "quotient_rank": 1,
+              "standard_F7_rank": 1
+            },
+            {
+              "subset_mask": 65,
+              "quotient_rank": 2,
+              "standard_F7_rank": 2
+            },
+            {
+              "subset_mask": 66,
+              "quotient_rank": 2,
+              "standard_F7_rank": 2
+            },
+            {
+              "subset_mask": 67,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 68,
+              "quotient_rank": 2,
+              "standard_F7_rank": 2
+            },
+            {
+              "subset_mask": 69,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 70,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 71,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 72,
+              "quotient_rank": 2,
+              "standard_F7_rank": 2
+            },
+            {
+              "subset_mask": 73,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 74,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 75,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 76,
+              "quotient_rank": 2,
+              "standard_F7_rank": 2
+            },
+            {
+              "subset_mask": 77,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 78,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 79,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 80,
+              "quotient_rank": 2,
+              "standard_F7_rank": 2
+            },
+            {
+              "subset_mask": 81,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 82,
+              "quotient_rank": 2,
+              "standard_F7_rank": 2
+            },
+            {
+              "subset_mask": 83,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 84,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 85,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 86,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 87,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 88,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 89,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 90,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 91,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 92,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 93,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 94,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 95,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 96,
+              "quotient_rank": 2,
+              "standard_F7_rank": 2
+            },
+            {
+              "subset_mask": 97,
+              "quotient_rank": 2,
+              "standard_F7_rank": 2
+            },
+            {
+              "subset_mask": 98,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 99,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 100,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 101,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 102,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 103,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 104,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 105,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 106,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 107,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 108,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 109,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 110,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 111,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 112,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 113,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 114,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 115,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 116,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 117,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 118,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 119,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 120,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 121,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 122,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 123,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 124,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 125,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 126,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            },
+            {
+              "subset_mask": 127,
+              "quotient_rank": 3,
+              "standard_F7_rank": 3
+            }
+          ],
+          "all_128_subset_ranks_verified": true
+        }
+      },
+      "planar_graphic_chain_reached": false,
+      "genus_zero_embedding_constructed": false,
+      "medial_checkerboard_sign_chain_constructed": false
+    },
+    "coverage_sha256": "bf593125b1fdd6456d2cf815616ba2d61a368fe7e91c843f652bd28910897089",
+    "nonclaims": [
+      "no affine goal-coset coefficient is a Greene coefficient",
+      "no support-at-most-3 dual-input scan is a complete output shell",
+      "no full Tutte or full code weight enumerator",
+      "no matroid polynomial is a link polynomial",
+      "no knot class, Reidemeister theorem, or framework retirement"
+    ]
+  }
+}

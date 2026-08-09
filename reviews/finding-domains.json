@@ -183,6 +183,549 @@
       "review_id": "P8-ENG-FINAL",
       "finding_ids": ["P8-ENG-F001", "P8-ENG-F002", "P8-ENG-F003", "P8-ENG-F004", "P8-ENG-F005", "P8-ENG-F006", "P8-ENG-F006-R1", "P8-ENG-F007"],
       "disposition": "closed"
+    },
+    {
+      "sequence": 27, "event": "opened", "phase": 0,
+      "role": "mathematics_scope", "reviewed_deliverables": ["P5A-REGISTRY"],
+      "review_id": "P5A-P0-MATH-1",
+      "finding_ids": ["P5A0-MATH-B01", "P5A0-MATH-B02", "P5A0-MATH-M01", "P5A0-MATH-M02", "P5A0-MATH-M03", "P5A0-MATH-M04", "P5A0-MATH-MIN01"],
+      "disposition": "open"
+    },
+    {
+      "sequence": 28, "event": "opened", "phase": 0,
+      "role": "engineering", "reviewed_deliverables": ["P5A-REGISTRY"],
+      "review_id": "P5A-P0-ENG-1",
+      "finding_ids": ["P5-P0-ENG-001", "P5-P0-ENG-002", "P5-P0-ENG-003", "P5-P0-ENG-004"],
+      "disposition": "open"
+    },
+    {
+      "sequence": 29, "event": "opened", "phase": 0,
+      "role": "mathematics_scope", "reviewed_deliverables": ["P5A-REGISTRY"],
+      "review_id": "P5A-P0-MATH-2",
+      "finding_ids": ["P5A0-MATH-B02-R2", "P5A0-MATH-M01-R2", "P5A0-MATH-M03-R2", "P5A0-MATH-M04-R2", "P5A0-MATH-R2-M01"],
+      "disposition": "open"
+    },
+    {
+      "sequence": 30, "event": "opened", "phase": 0,
+      "role": "engineering", "reviewed_deliverables": ["P5A-REGISTRY"],
+      "review_id": "P5A-P0-ENG-2",
+      "finding_ids": ["P5-P0-ENG-001-R2", "P5-P0-ENG-003-R2", "P5-P0-ENG-004-R2"],
+      "disposition": "open"
+    },
+    {
+      "sequence": 31, "event": "closed", "phase": 0,
+      "role": "engineering", "reviewed_deliverables": ["P5A-REGISTRY"],
+      "review_id": "P5A-P0-ENG-3",
+      "finding_ids": ["P5-P0-ENG-001", "P5-P0-ENG-001-R2", "P5-P0-ENG-002", "P5-P0-ENG-003", "P5-P0-ENG-003-R2", "P5-P0-ENG-004", "P5-P0-ENG-004-R2"],
+      "disposition": "closed"
+    },
+    {
+      "sequence": 32, "event": "opened", "phase": 0,
+      "role": "mathematics_scope", "reviewed_deliverables": ["P5A-REGISTRY"],
+      "review_id": "P5A-P0-MATH-3",
+      "finding_ids": ["P5A0-MATH-R3-M01", "P5A0-MATH-R3-M02"],
+      "disposition": "open"
+    },
+    {
+      "sequence": 33, "event": "opened", "phase": 0,
+      "role": "mathematics_scope", "reviewed_deliverables": ["P5A-REGISTRY"],
+      "review_id": "P5A-P0-MATH-4",
+      "finding_ids": ["P5A0-MATH-R3-M01-R4"],
+      "disposition": "open"
+    },
+    {
+      "sequence": 34, "event": "opened", "phase": 0,
+      "role": "engineering", "reviewed_deliverables": ["P5A-REGISTRY"],
+      "review_id": "P5A-P0-ENG-4",
+      "finding_ids": ["P5-P0-ENG-005", "P5-P0-ENG-006"],
+      "disposition": "open"
+    },
+    {
+      "sequence": 35, "event": "opened", "phase": 0,
+      "role": "mathematics_scope", "reviewed_deliverables": ["P5A-REGISTRY"],
+      "review_id": "P5A-P0-MATH-5",
+      "finding_ids": ["P5A0-MATH-R3-M01-R5"],
+      "disposition": "open"
+    },
+    {
+      "sequence": 36, "event": "opened", "phase": 0,
+      "role": "engineering", "reviewed_deliverables": ["P5A-REGISTRY"],
+      "review_id": "P5A-P0-ENG-5",
+      "finding_ids": ["P5-P0-ENG-005-R5", "P5-P0-ENG-006-R5"],
+      "disposition": "open"
+    },
+    {
+      "sequence": 37, "event": "closed", "phase": 0,
+      "role": "mathematics_scope", "reviewed_deliverables": ["P5A-REGISTRY"],
+      "review_id": "P5A-P0-MATH-6",
+      "finding_ids": ["P5A0-MATH-B01", "P5A0-MATH-B02", "P5A0-MATH-M01", "P5A0-MATH-M02", "P5A0-MATH-M03", "P5A0-MATH-M04", "P5A0-MATH-MIN01", "P5A0-MATH-B02-R2", "P5A0-MATH-M01-R2", "P5A0-MATH-M03-R2", "P5A0-MATH-M04-R2", "P5A0-MATH-R2-M01", "P5A0-MATH-R3-M01", "P5A0-MATH-R3-M02", "P5A0-MATH-R3-M01-R4", "P5A0-MATH-R3-M01-R5"],
+      "disposition": "closed"
+    },
+    {
+      "sequence": 38, "event": "closed", "phase": 0,
+      "role": "engineering", "reviewed_deliverables": ["P5A-REGISTRY"],
+      "review_id": "P5A-P0-ENG-6",
+      "finding_ids": ["P5-P0-ENG-005", "P5-P0-ENG-006", "P5-P0-ENG-005-R5", "P5-P0-ENG-006-R5"],
+      "disposition": "closed"
+    },
+    {
+      "sequence": 39, "event": "opened", "phase": 1,
+      "role": "engineering", "reviewed_deliverables": ["P5A-SYMMETRY"],
+      "review_id": "P5A-P1-ENG-1",
+      "finding_ids": ["P5A1-ENG-001", "P5A1-ENG-002", "P5A1-ENG-003"],
+      "disposition": "open"
+    },
+    {
+      "sequence": 40, "event": "opened", "phase": 1,
+      "role": "engineering", "reviewed_deliverables": ["P5A-SYMMETRY"],
+      "review_id": "P5A-P1-ENG-2",
+      "finding_ids": ["P5A1-ENG-004"],
+      "disposition": "open"
+    },
+    {
+      "sequence": 41, "event": "closed", "phase": 1,
+      "role": "engineering", "reviewed_deliverables": ["P5A-SYMMETRY"],
+      "review_id": "P5A-P1-ENG-3",
+      "finding_ids": ["P5A1-ENG-001", "P5A1-ENG-002", "P5A1-ENG-003", "P5A1-ENG-004"],
+      "disposition": "closed"
+    },
+    {
+      "sequence": 42, "event": "opened", "phase": 2,
+      "role": "mathematics_scope",
+      "reviewed_deliverables": ["P5A-PROP-SIGNATURE"],
+      "review_id": "P5A-P2-MATH-1",
+      "finding_ids": ["P5A2-MATH-001", "P5A2-MATH-002"],
+      "disposition": "open"
+    },
+    {
+      "sequence": 43, "event": "opened", "phase": 2,
+      "role": "engineering",
+      "reviewed_deliverables": ["P5A-PROP-SIGNATURE"],
+      "review_id": "P5A-P2-ENG-1",
+      "finding_ids": [
+        "P5A2-ENG-001", "P5A2-ENG-002", "P5A2-ENG-003", "P5A2-ENG-004"
+      ],
+      "disposition": "open"
+    },
+    {
+      "sequence": 44, "event": "closed", "phase": 2,
+      "role": "mathematics_scope",
+      "reviewed_deliverables": ["P5A-PROP-SIGNATURE"],
+      "review_id": "P5A-P2-MATH-2",
+      "finding_ids": ["P5A2-MATH-001", "P5A2-MATH-002"],
+      "disposition": "closed"
+    },
+    {
+      "sequence": 45, "event": "opened", "phase": 2,
+      "role": "engineering",
+      "reviewed_deliverables": ["P5A-PROP-SIGNATURE"],
+      "review_id": "P5A-P2-ENG-2",
+      "finding_ids": ["P5A2-ENG-005"],
+      "disposition": "open"
+    },
+    {
+      "sequence": 46, "event": "closed", "phase": 2,
+      "role": "engineering",
+      "reviewed_deliverables": ["P5A-PROP-SIGNATURE"],
+      "review_id": "P5A-P2-ENG-3",
+      "finding_ids": [
+        "P5A2-ENG-001", "P5A2-ENG-002", "P5A2-ENG-003", "P5A2-ENG-004",
+        "P5A2-ENG-005"
+      ],
+      "disposition": "closed"
+    },
+    {
+      "sequence": 47, "event": "opened", "phase": 3,
+      "role": "mathematics_scope",
+      "reviewed_deliverables": ["P5A-TRANSITION-PRESENTATION"],
+      "review_id": "P5A-P3-MATH-1",
+      "finding_ids": ["P5A3-MATH-001"],
+      "disposition": "open"
+    },
+    {
+      "sequence": 48, "event": "opened", "phase": 3,
+      "role": "engineering",
+      "reviewed_deliverables": ["P5A-TRANSITION-PRESENTATION"],
+      "review_id": "P5A-P3-ENG-1",
+      "finding_ids": ["P5A3-ENG-001", "P5A3-ENG-002", "P5A3-ENG-003"],
+      "disposition": "open"
+    },
+    {
+      "sequence": 49, "event": "closed", "phase": 3,
+      "role": "mathematics_scope",
+      "reviewed_deliverables": ["P5A-TRANSITION-PRESENTATION"],
+      "review_id": "P5A-P3-MATH-2",
+      "finding_ids": ["P5A3-MATH-001"],
+      "disposition": "closed"
+    },
+    {
+      "sequence": 50, "event": "closed", "phase": 3,
+      "role": "engineering",
+      "reviewed_deliverables": ["P5A-TRANSITION-PRESENTATION"],
+      "review_id": "P5A-P3-ENG-2",
+      "finding_ids": ["P5A3-ENG-001", "P5A3-ENG-002", "P5A3-ENG-003"],
+      "disposition": "closed"
+    },
+    {
+      "sequence": 51, "event": "opened", "phase": 4,
+      "role": "engineering",
+      "reviewed_deliverables": ["P5A-SYNDROME-CENSUS"],
+      "review_id": "P5A-P4-ENG-1",
+      "finding_ids": ["P5A4-ENG-001"],
+      "disposition": "open"
+    },
+    {
+      "sequence": 52, "event": "closed", "phase": 4,
+      "role": "engineering",
+      "reviewed_deliverables": ["P5A-SYNDROME-CENSUS"],
+      "review_id": "P5A-P4-ENG-2",
+      "finding_ids": ["P5A4-ENG-001"],
+      "disposition": "closed"
+    },
+    {
+      "sequence": 53, "event": "opened", "phase": 5,
+      "role": "mathematics_scope",
+      "reviewed_deliverables": ["P5A-DIAGRAM-MATROID"],
+      "review_id": "P5A-P5-MATH-1",
+      "finding_ids": ["P5A5-MATH-001"],
+      "disposition": "open"
+    },
+    {
+      "sequence": 54, "event": "opened", "phase": 5,
+      "role": "engineering",
+      "reviewed_deliverables": ["P5A-DIAGRAM-MATROID"],
+      "review_id": "P5A-P5-ENG-1",
+      "finding_ids": [
+        "P5A5-ENG-001", "P5A5-ENG-002", "P5A5-ENG-003",
+        "P5A5-ENG-004", "P5A5-ENG-005", "P5A5-ENG-006"
+      ],
+      "disposition": "open"
+    },
+    {
+      "sequence": 55, "event": "closed", "phase": 5,
+      "role": "mathematics_scope",
+      "reviewed_deliverables": ["P5A-DIAGRAM-MATROID"],
+      "review_id": "P5A-P5-MATH-2",
+      "finding_ids": ["P5A5-MATH-001"],
+      "disposition": "closed"
+    },
+    {
+      "sequence": 56, "event": "closed", "phase": 5,
+      "role": "engineering",
+      "reviewed_deliverables": ["P5A-DIAGRAM-MATROID"],
+      "review_id": "P5A-P5-ENG-2",
+      "finding_ids": [
+        "P5A5-ENG-001", "P5A5-ENG-002", "P5A5-ENG-003",
+        "P5A5-ENG-004", "P5A5-ENG-005", "P5A5-ENG-006"
+      ],
+      "disposition": "closed"
+    },
+    {
+      "sequence": 57, "event": "opened", "phase": 6,
+      "role": "mathematics_scope",
+      "reviewed_deliverables": ["P5A-CLASSIFICATION-ASSEMBLIES"],
+      "review_id": "P5A-P6-MATH-1",
+      "finding_ids": ["P5A6-MATH-001"],
+      "disposition": "open"
+    },
+    {
+      "sequence": 58, "event": "opened", "phase": 6,
+      "role": "adversarial_certificate",
+      "reviewed_deliverables": ["P5A-CLASSIFICATION-ASSEMBLIES"],
+      "review_id": "P5A-P6-CERT-1",
+      "finding_ids": ["P5A6-CERT-001"],
+      "disposition": "open"
+    },
+    {
+      "sequence": 59, "event": "opened", "phase": 6,
+      "role": "engineering",
+      "reviewed_deliverables": ["P5A-CLASSIFICATION-ASSEMBLIES"],
+      "review_id": "P5A-P6-ENG-1",
+      "finding_ids": ["P5A6-ENG-001", "P5A6-ENG-002", "P5A6-ENG-003"],
+      "disposition": "open"
+    },
+    {
+      "sequence": 60, "event": "closed", "phase": 6,
+      "role": "mathematics_scope",
+      "reviewed_deliverables": ["P5A-CLASSIFICATION-ASSEMBLIES"],
+      "review_id": "P5A-P6-MATH-2",
+      "finding_ids": ["P5A6-MATH-001"],
+      "disposition": "closed"
+    },
+    {
+      "sequence": 61, "event": "closed", "phase": 6,
+      "role": "adversarial_certificate",
+      "reviewed_deliverables": ["P5A-CLASSIFICATION-ASSEMBLIES"],
+      "review_id": "P5A-P6-CERT-2",
+      "finding_ids": ["P5A6-CERT-001"],
+      "disposition": "closed"
+    },
+    {
+      "sequence": 62, "event": "opened", "phase": 6,
+      "role": "engineering",
+      "reviewed_deliverables": ["P5A-CLASSIFICATION-ASSEMBLIES"],
+      "review_id": "P5A-P6-ENG-2",
+      "finding_ids": ["P5A6-ENG-004"],
+      "disposition": "open"
+    },
+    {
+      "sequence": 63, "event": "opened", "phase": 6,
+      "role": "engineering",
+      "reviewed_deliverables": ["P5A-CLASSIFICATION-ASSEMBLIES"],
+      "review_id": "P5A-P6-ENG-3",
+      "finding_ids": ["P5A6-ENG-005"],
+      "disposition": "open"
+    },
+    {
+      "sequence": 64, "event": "closed", "phase": 6,
+      "role": "engineering",
+      "reviewed_deliverables": ["P5A-CLASSIFICATION-ASSEMBLIES"],
+      "review_id": "P5A-P6-ENG-4",
+      "finding_ids": [
+        "P5A6-ENG-001", "P5A6-ENG-002", "P5A6-ENG-003",
+        "P5A6-ENG-004", "P5A6-ENG-005"
+      ],
+      "disposition": "closed"
+    },
+    {
+      "sequence": 65, "event": "opened", "phase": 6,
+      "role": "engineering",
+      "reviewed_deliverables": ["P5A-CLASSIFICATION-ASSEMBLIES"],
+      "review_id": "P5A-P6-ENG-5",
+      "finding_ids": ["P5A6-ENG-006"],
+      "disposition": "open"
+    },
+    {
+      "sequence": 66, "event": "closed", "phase": 6,
+      "role": "engineering",
+      "reviewed_deliverables": ["P5A-CLASSIFICATION-ASSEMBLIES"],
+      "review_id": "P5A-P6-ENG-6",
+      "finding_ids": ["P5A6-ENG-006"],
+      "disposition": "closed"
+    },
+    {
+      "sequence": 67, "event": "opened", "phase": 6,
+      "role": "engineering",
+      "reviewed_deliverables": ["P5A-CLASSIFICATION-ASSEMBLIES"],
+      "review_id": "P5A-P6-ENG-6",
+      "finding_ids": ["P5A6-ENG-007"],
+      "disposition": "open"
+    },
+    {
+      "sequence": 68, "event": "closed", "phase": 6,
+      "role": "engineering",
+      "reviewed_deliverables": ["P5A-CLASSIFICATION-ASSEMBLIES"],
+      "review_id": "P5A-P6-ENG-7",
+      "finding_ids": ["P5A6-ENG-007"],
+      "disposition": "closed"
+    },
+    {
+      "sequence": 69, "event": "opened", "phase": 6,
+      "role": "engineering",
+      "reviewed_deliverables": ["P5A-CLASSIFICATION-ASSEMBLIES"],
+      "review_id": "P5A-P6-ENG-7",
+      "finding_ids": ["P5A6-ENG-008"],
+      "disposition": "open"
+    },
+    {
+      "sequence": 70, "event": "closed", "phase": 6,
+      "role": "engineering",
+      "reviewed_deliverables": ["P5A-CLASSIFICATION-ASSEMBLIES"],
+      "review_id": "P5A-P6-ENG-8",
+      "finding_ids": ["P5A6-ENG-008"],
+      "disposition": "closed"
+    },
+    {
+      "sequence": 71, "event": "opened", "phase": 6,
+      "role": "engineering",
+      "reviewed_deliverables": ["P5A-CLASSIFICATION-ASSEMBLIES"],
+      "review_id": "P5A-P6-ENG-8",
+      "finding_ids": ["P5A6-ENG-009"],
+      "disposition": "open"
+    },
+    {
+      "sequence": 72, "event": "closed", "phase": 6,
+      "role": "engineering",
+      "reviewed_deliverables": ["P5A-CLASSIFICATION-ASSEMBLIES"],
+      "review_id": "P5A-P6-ENG-9",
+      "finding_ids": ["P5A6-ENG-009"],
+      "disposition": "closed"
+    },
+    {
+      "sequence": 73, "event": "opened", "phase": 6,
+      "role": "engineering",
+      "reviewed_deliverables": ["P5A-CLASSIFICATION-ASSEMBLIES"],
+      "review_id": "P5A-P6-ENG-9",
+      "finding_ids": ["P5A6-ENG-010"],
+      "disposition": "open"
+    },
+    {
+      "sequence": 74, "event": "closed", "phase": 6,
+      "role": "engineering",
+      "reviewed_deliverables": ["P5A-CLASSIFICATION-ASSEMBLIES"],
+      "review_id": "P5A-P6-ENG-10",
+      "finding_ids": ["P5A6-ENG-010"],
+      "disposition": "closed"
+    },
+    {
+      "sequence": 75, "event": "opened", "phase": 6,
+      "role": "engineering",
+      "reviewed_deliverables": ["P5A-CLASSIFICATION-ASSEMBLIES"],
+      "review_id": "P5A-P6-ENG-10",
+      "finding_ids": ["P5A6-ENG-011"],
+      "disposition": "open"
+    },
+    {
+      "sequence": 76, "event": "closed", "phase": 6,
+      "role": "engineering",
+      "reviewed_deliverables": ["P5A-CLASSIFICATION-ASSEMBLIES"],
+      "review_id": "P5A-P6-ENG-11",
+      "finding_ids": ["P5A6-ENG-011"],
+      "disposition": "closed"
+    },
+    {
+      "sequence": 77, "event": "opened", "phase": 6,
+      "role": "engineering",
+      "reviewed_deliverables": ["P5A-CLASSIFICATION-ASSEMBLIES"],
+      "review_id": "P5A-P6-ENG-11",
+      "finding_ids": ["P5A6-ENG-012"],
+      "disposition": "open"
+    },
+    {
+      "sequence": 78, "event": "closed", "phase": 6,
+      "role": "engineering",
+      "reviewed_deliverables": ["P5A-CLASSIFICATION-ASSEMBLIES"],
+      "review_id": "P5A-P6-ENG-12",
+      "finding_ids": ["P5A6-ENG-012"],
+      "disposition": "closed"
+    },
+    {
+      "sequence": 79, "event": "opened", "phase": 6,
+      "role": "engineering",
+      "reviewed_deliverables": ["P5A-CLASSIFICATION-ASSEMBLIES"],
+      "review_id": "P5A-P6-ENG-12",
+      "finding_ids": ["P5A6-ENG-013"],
+      "disposition": "open"
+    },
+    {
+      "sequence": 80, "event": "closed", "phase": 6,
+      "role": "engineering",
+      "reviewed_deliverables": ["P5A-CLASSIFICATION-ASSEMBLIES"],
+      "review_id": "P5A-P6-ENG-13",
+      "finding_ids": ["P5A6-ENG-013"],
+      "disposition": "closed"
+    },
+    {
+      "sequence": 81, "event": "opened", "phase": 6,
+      "role": "engineering",
+      "reviewed_deliverables": ["P5A-CLASSIFICATION-ASSEMBLIES"],
+      "review_id": "P5A-P6-ENG-13",
+      "finding_ids": ["P5A6-ENG-014"],
+      "disposition": "open"
+    },
+    {
+      "sequence": 82, "event": "closed", "phase": 6,
+      "role": "engineering",
+      "reviewed_deliverables": ["P5A-CLASSIFICATION-ASSEMBLIES"],
+      "review_id": "P5A-P6-ENG-14",
+      "finding_ids": ["P5A6-ENG-014"],
+      "disposition": "closed"
+    },
+    {
+      "sequence": 83, "event": "opened", "phase": 6,
+      "role": "engineering",
+      "reviewed_deliverables": ["P5A-CLASSIFICATION-ASSEMBLIES"],
+      "review_id": "P5A-P6-ENG-14",
+      "finding_ids": ["P5A6-ENG-015"],
+      "disposition": "open"
+    },
+    {
+      "sequence": 84, "event": "closed", "phase": 6,
+      "role": "engineering",
+      "reviewed_deliverables": ["P5A-CLASSIFICATION-ASSEMBLIES"],
+      "review_id": "P5A-P6-ENG-15",
+      "finding_ids": ["P5A6-ENG-015"],
+      "disposition": "closed"
+    },
+    {
+      "sequence": 85, "event": "opened", "phase": 6,
+      "role": "engineering",
+      "reviewed_deliverables": ["P5A-CLASSIFICATION-ASSEMBLIES"],
+      "review_id": "P5A-P6-ENG-15",
+      "finding_ids": ["P5A6-ENG-016"],
+      "disposition": "open"
+    },
+    {
+      "sequence": 86, "event": "closed", "phase": 6,
+      "role": "engineering",
+      "reviewed_deliverables": ["P5A-CLASSIFICATION-ASSEMBLIES"],
+      "review_id": "P5A-P6-ENG-16",
+      "finding_ids": ["P5A6-ENG-016"],
+      "disposition": "closed"
+    },
+    {
+      "sequence": 87, "event": "opened", "phase": 7,
+      "role": "mathematics_scope",
+      "reviewed_deliverables": ["P5A-INTEGRATION"],
+      "review_id": "P5A-P7-MATH-1",
+      "finding_ids": ["P5A7-MATH-001", "P5A7-MATH-002"],
+      "disposition": "open"
+    },
+    {
+      "sequence": 88, "event": "opened", "phase": 7,
+      "role": "engineering",
+      "reviewed_deliverables": ["P5A-INTEGRATION"],
+      "review_id": "P5A-P7-ENG-1",
+      "finding_ids": ["P5A7-ENG-001", "P5A7-ENG-002", "P5A7-ENG-003", "P5A7-ENG-004"],
+      "disposition": "open"
+    },
+    {
+      "sequence": 89, "event": "opened", "phase": 7,
+      "role": "mathematics_scope",
+      "reviewed_deliverables": ["P5A-INTEGRATION"],
+      "review_id": "P5A-P7-MATH-2",
+      "finding_ids": ["P5A7-MATH-003", "P5A7-MATH-004", "P5A7-MATH-005", "P5A7-MATH-006"],
+      "disposition": "open"
+    },
+    {
+      "sequence": 90, "event": "opened", "phase": 7,
+      "role": "engineering",
+      "reviewed_deliverables": ["P5A-INTEGRATION"],
+      "review_id": "P5A-P7-ENG-2",
+      "finding_ids": ["P5A7-ENG-005"],
+      "disposition": "open"
+    },
+    {
+      "sequence": 91, "event": "opened", "phase": 7,
+      "role": "mathematics_scope",
+      "reviewed_deliverables": ["P5A-INTEGRATION"],
+      "review_id": "P5A-P7-MATH-3",
+      "finding_ids": ["P5A7-MATH-007"],
+      "disposition": "open"
+    },
+    {
+      "sequence": 92, "event": "opened", "phase": 7,
+      "role": "engineering",
+      "reviewed_deliverables": ["P5A-INTEGRATION"],
+      "review_id": "P5A-P7-ENG-3",
+      "finding_ids": ["P5A7-ENG-006"],
+      "disposition": "open"
+    },
+    {
+      "sequence": 93, "event": "mixed_closed", "phase": 7,
+      "role": "mathematics_scope",
+      "reviewed_deliverables": ["P5A-INTEGRATION"],
+      "review_id": "P5A-P7-MATH-4",
+      "finding_ids": ["R1-B1", "R1-B2", "R1-B3", "R1-B4", "R1-M1", "R1-M2", "R1-M3", "R1-M4", "R1-M5", "R1-REC", "R3-M1", "R3-M2", "R3-M3", "R3-M4", "R3-M5", "R3-M6", "P5A7-MATH-001", "P5A7-MATH-002", "P5A7-MATH-003", "P5A7-MATH-004", "P5A7-MATH-005", "P5A7-MATH-006", "P5A7-MATH-007"],
+      "disposition": "closed"
+    },
+    {
+      "sequence": 94, "event": "mixed_closed", "phase": 7,
+      "role": "engineering",
+      "reviewed_deliverables": ["P5A-INTEGRATION"],
+      "review_id": "P5A-P7-ENG-4",
+      "finding_ids": ["R2-1", "R2-2A", "R2-2B", "R2-2C", "R2-3", "P5A7-ENG-001", "P5A7-ENG-002", "P5A7-ENG-003", "P5A7-ENG-004", "P5A7-ENG-005", "P5A7-ENG-006"],
+      "disposition": "closed"
     }
   ]
 }

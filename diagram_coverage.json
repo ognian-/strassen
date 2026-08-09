@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "certificate_type": "constructor_coverage_ledger",
+  "fixture_only": false,
+  "row_id": "RR-P5-DIAGRAM-CONSTRUCTION/V1",
+  "terminal": "EXP_INCONCLUSIVE",
+  "ledger_schema": "P5-COVERAGE-LEDGER-V1",
+  "universe_id": "RR-P5-DIAGRAM-CONSTRUCTION/V1-UNIVERSE",
+  "declared_cap": "Phase-5 preregistered constructor execution cap: admit at most 128 presentations; preflight witness 129 is not admitted; every unresolved branch and frontier is ledgered exactly.",
+  "branches": [
+    {
+      "row_id": "RR-P5-DIAGRAM-CONSTRUCTION/V1",
+      "universe_id": "RR-P5-DIAGRAM-CONSTRUCTION/V1-UNIVERSE",
+      "branch_id": "STRANDS",
+      "disposition": "capped-inconclusive",
+      "cap": "Phase-5 preregistered constructor execution cap: admit at most 128 presentations; preflight witness 129 is not admitted; every unresolved branch and frontier is ledgered exactly.",
+      "evidence": [
+        {
+          "path": "wiring_diagram.py",
+          "sha256": "7175363ea67e624b3c315b304dc915b965e712928abdb94b6b52591a3a000fef"
+        }
+      ],
+      "unexplored": [
+        "DECLARED-ENUMERATION-ORDINALS-GE-128",
+        "ALL-OTHER-EXACT-Q-IN-SCHEMA-PRESENTATIONS",
+        "EXACT-Q-SCALARS-ABOVE-256-BIT-NUMERATOR-OR-DENOMINATOR-ADMISSION",
+        "EXACT-Q-PRESENTATIONS-WITH-MORE-THAN-64-BRENT-SLOTS",
+        "EXACT-Q-PRESENTATIONS-OUTSIDE-THE-NONZERO-TERM-LOCUS"
+      ]
+    },
+    {
+      "row_id": "RR-P5-DIAGRAM-CONSTRUCTION/V1",
+      "universe_id": "RR-P5-DIAGRAM-CONSTRUCTION/V1-UNIVERSE",
+      "branch_id": "FOUR-VALENT-CROSSINGS",
+      "disposition": "capped-inconclusive",
+      "cap": "Phase-5 preregistered constructor execution cap: admit at most 128 presentations; preflight witness 129 is not admitted; every unresolved branch and frontier is ledgered exactly.",
+      "evidence": [
+        {
+          "path": "wiring_diagram.py",
+          "sha256": "7175363ea67e624b3c315b304dc915b965e712928abdb94b6b52591a3a000fef"
+        }
+      ],
+      "unexplored": [
+        "DECLARED-ENUMERATION-ORDINALS-GE-128",
+        "ALL-OTHER-EXACT-Q-IN-SCHEMA-PRESENTATIONS",
+        "EXACT-Q-SCALARS-ABOVE-256-BIT-NUMERATOR-OR-DENOMINATOR-ADMISSION",
+        "EXACT-Q-PRESENTATIONS-WITH-MORE-THAN-64-BRENT-SLOTS",
+        "EXACT-Q-PRESENTATIONS-OUTSIDE-THE-NONZERO-TERM-LOCUS"
+      ]
+    },
+    {
+      "row_id": "RR-P5-DIAGRAM-CONSTRUCTION/V1",
+      "universe_id": "RR-P5-DIAGRAM-CONSTRUCTION/V1-UNIVERSE",
+      "branch_id": "ROTATION-SYSTEM",
+      "disposition": "capped-inconclusive",
+      "cap": "Phase-5 preregistered constructor execution cap: admit at most 128 presentations; preflight witness 129 is not admitted; every unresolved branch and frontier is ledgered exactly.",
+      "evidence": [
+        {
+          "path": "wiring_diagram.py",
+          "sha256": "7175363ea67e624b3c315b304dc915b965e712928abdb94b6b52591a3a000fef"
+        }
+      ],
+      "unexplored": [
+        "DECLARED-ENUMERATION-ORDINALS-GE-128",
+        "ALL-OTHER-EXACT-Q-IN-SCHEMA-PRESENTATIONS",
+        "EXACT-Q-SCALARS-ABOVE-256-BIT-NUMERATOR-OR-DENOMINATOR-ADMISSION",
+        "EXACT-Q-PRESENTATIONS-WITH-MORE-THAN-64-BRENT-SLOTS",
+        "EXACT-Q-PRESENTATIONS-OUTSIDE-THE-NONZERO-TERM-LOCUS"
+      ]
+    },
+    {
+      "row_id": "RR-P5-DIAGRAM-CONSTRUCTION/V1",
+      "universe_id": "RR-P5-DIAGRAM-CONSTRUCTION/V1-UNIVERSE",
+      "branch_id": "SIGN-DATA",
+      "disposition": "capped-inconclusive",
+      "cap": "Phase-5 preregistered constructor execution cap: admit at most 128 presentations; preflight witness 129 is not admitted; every unresolved branch and frontier is ledgered exactly.",
+      "evidence": [
+        {
+          "path": "wiring_diagram.py",
+          "sha256": "7175363ea67e624b3c315b304dc915b965e712928abdb94b6b52591a3a000fef"
+        }
+      ],
+      "unexplored": [
+        "DECLARED-ENUMERATION-ORDINALS-GE-128",
+        "ALL-OTHER-EXACT-Q-IN-SCHEMA-PRESENTATIONS",
+        "EXACT-Q-SCALARS-ABOVE-256-BIT-NUMERATOR-OR-DENOMINATOR-ADMISSION",
+        "EXACT-Q-PRESENTATIONS-WITH-MORE-THAN-64-BRENT-SLOTS",
+        "EXACT-Q-PRESENTATIONS-OUTSIDE-THE-NONZERO-TERM-LOCUS"
+      ]
+    },
+    {
+      "row_id": "RR-P5-DIAGRAM-CONSTRUCTION/V1",
+      "universe_id": "RR-P5-DIAGRAM-CONSTRUCTION/V1-UNIVERSE",
+      "branch_id": "PD-EXPORT",
+      "disposition": "capped-inconclusive",
+      "cap": "Phase-5 preregistered constructor execution cap: admit at most 128 presentations; preflight witness 129 is not admitted; every unresolved branch and frontier is ledgered exactly.",
+      "evidence": [
+        {
+          "path": "wiring_diagram.py",
+          "sha256": "7175363ea67e624b3c315b304dc915b965e712928abdb94b6b52591a3a000fef"
+        }
+      ],
+      "unexplored": [
+        "DECLARED-ENUMERATION-ORDINALS-GE-128",
+        "ALL-OTHER-EXACT-Q-IN-SCHEMA-PRESENTATIONS",
+        "EXACT-Q-SCALARS-ABOVE-256-BIT-NUMERATOR-OR-DENOMINATOR-ADMISSION",
+        "EXACT-Q-PRESENTATIONS-WITH-MORE-THAN-64-BRENT-SLOTS",
+        "EXACT-Q-PRESENTATIONS-OUTSIDE-THE-NONZERO-TERM-LOCUS"
+      ]
+    }
+  ],
+  "complete": true
+}
