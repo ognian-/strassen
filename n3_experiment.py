@@ -1466,6 +1466,213 @@ def build_n3_scheme_report(
     return data
 
 
+def build_n3_candidate_report(
+    verified_decomposition: Decomposition,
+    *,
+    include_exact_tangent: bool = False,
+) -> dict[str, object]:
+    """Build a bounded report for a newly verified 23-slot presentation.
+
+    Unlike :func:`build_n3_scheme_report`, this entry point has no corpus
+    argument and makes no source-identity claim.  Its identity is the digest
+    of the supplied, independently Brent-checked decomposition.  Expensive
+    tangent elimination is opt-in and a resource-cap failure is retained as a
+    diagnostic status rather than invalidating the presentation.
+    """
+
+    if type(include_exact_tangent) is not bool:
+        raise N3ExperimentError("include_exact_tangent must be an exact boolean")
+    source = _require_verified_n3(verified_decomposition)
+    if source.space.ring.kind not in {"Z", "Q"}:
+        raise N3ExperimentError(
+            "candidate reports require an exact characteristic-zero realization"
+        )
+    rational = source.base_change(Q) if source.space.ring == Z else source
+    rational = _require_verified_n3(rational, require_field=True)
+    source_digest = _decomposition_content_sha256(source)
+
+    factors = bounded_factor_matroid_report(rational)
+    quiver = quiver_data(rational, FORMAT_333)
+    realization = projective_chart_fingerprint(rational)
+    normalized_chart = chart_statistics(_normalized_presentation_chart(rational))
+
+    factor_data = factors.to_data()
+    quiver_data_record = quiver.to_data()
+    quiver_data_record["analysis_context"] = _analysis_context(
+        Q,
+        rank_kind="exact cyclic-quiver ranks, characteristic data, and stabilizers",
+        coefficient_locus="verified candidate coefficients over Q",
+        support_locus="all 23 ordered rank-one presentation slots",
+        equivalence_group=(
+            "simultaneous slot relabeling, sandwich action, and legal square "
+            "factor permutations"
+        ),
+        relation_kind="exact intrinsic/covariant quiver certificate",
+    ).to_json()
+    chart_data = normalized_chart.to_data()
+    chart_data["analysis_context"] = _analysis_context(
+        Q,
+        rank_kind="coordinate-chart support diagnostics",
+        coefficient_locus="verified candidate coefficients over Q",
+        support_locus="the first-nonzero-normalized candidate chart",
+        equivalence_group="none beyond the fixed declared presentation chart",
+        relation_kind="noncanonical chart shadow only",
+    ).to_json()
+    chart_data.update({
+        "normalization_rule": (
+            "per term, scale the first nonzero U and V coordinates to 1 and "
+            "compensate their product in W"
+        ),
+        "normalization_preserves_each_rank_one_tensor": True,
+        "canonical_chart": False,
+        "ambient_basis_change_invariant": False,
+    })
+
+    # Keep the optional sparse computation downstream of the exact Brent gate.
+    # Importing this module therefore remains cheap and cannot start tangent
+    # elimination merely by constructing the ordinary candidate report.
+    tangent_data: dict[str, object]
+    if include_exact_tangent:
+        try:
+            import n3_sparse_tangent as sparse
+
+            preflight = sparse.sparse_tangent_resource_preflight(
+                FORMAT_333, Q, rational.slot_count
+            )
+            # ``n3_sparse_tangent`` binds its certificates to its own
+            # canonical decomposition serialization.  The candidate report's
+            # public digest uses a deliberately different report schema, so
+            # passing that digest here would make every opt-in tangent run
+            # fail before elimination even when both identify the same exact
+            # decomposition.
+            tangent_source_digest = sparse.n3_source_sha256(rational, FORMAT_333)
+            tangent_report = sparse.build_exact_q_tangent_report(
+                rational, FORMAT_333, source_sha256=tangent_source_digest
+            )
+            tangent_data = {
+                "status": "computed",
+                "candidate_decomposition_sha256": source_digest,
+                "tangent_decomposition_sha256": tangent_source_digest,
+                "source_relation": (
+                    "tangent source is the canonical Q base change of the "
+                    "verified candidate"
+                ),
+                "resource_preflight": preflight,
+                "report": tangent_report.to_data(
+                    expected_source_sha256=tangent_source_digest
+                ),
+            }
+        except (ImportError, ValueError, ArithmeticError) as exc:
+            tangent_data = {
+                "status": "capped_or_unavailable",
+                "presentation_retained": True,
+                "reason": str(exc),
+            }
+    else:
+        try:
+            import n3_sparse_tangent as sparse
+
+            preflight = sparse.sparse_tangent_resource_preflight(
+                FORMAT_333, Q, rational.slot_count
+            )
+        except (ImportError, ValueError, ArithmeticError) as exc:
+            preflight = {"status": "unavailable", "reason": str(exc)}
+        tangent_data = {
+            "status": "not_requested",
+            "presentation_retained": True,
+            "resource_preflight": preflight,
+        }
+
+    sections = (
+        ("factor_matroids", factor_data),
+        ("quiver", quiver_data_record),
+        ("ordered_reorientation", OrderedReorientationCoverage(Q.label).to_data()),
+        ("tangent_and_stabilizer", tangent_data),
+        ("realization_fingerprint", realization.to_data()),
+        ("normalized_chart_shadows", chart_data),
+    )
+
+    if source.space.ring == Z:
+        try:
+            sieve_data: dict[str, object] = {
+                "status": "computed",
+                "report": gf2_sieve_fingerprint(source).to_data(),
+            }
+        except (ValueError, ArithmeticError) as exc:
+            # An integral nonzero term can, in principle, acquire a zero
+            # factor after reduction.  That makes this particular sieve
+            # unavailable; it does not invalidate the already verified
+            # characteristic-zero presentation.
+            sieve_data = {
+                "status": "capped_or_unavailable",
+                "presentation_retained": True,
+                "reason": str(exc),
+            }
+        try:
+            restriction_data: dict[str, object] = {
+                "status": "computed",
+                "report": coordinate_m2_restriction_report(source).to_data(),
+            }
+        except (ValueError, ArithmeticError) as exc:
+            restriction_data = {
+                "status": "capped_or_unavailable",
+                "presentation_retained": True,
+                "reason": str(exc),
+            }
+    else:
+        reason = "no canonical reduction of an arbitrary Q realization to GF(2)"
+        sieve_data = {"status": "not_applicable", "reason": reason}
+        restriction_data = {
+            "status": "not_computed",
+            "reason": "the bounded coordinate predicate currently requires an integral parent",
+        }
+
+    data: dict[str, object] = {
+        "kind": "verified_n3_candidate_report",
+        "schema_version": 1,
+        "candidate_decomposition_sha256": source_digest,
+        "digest_scope": "canonical supplied decomposition",
+        "source_ring": source.space.ring.label,
+        "analysis_field": Q.label,
+        "matrix_format": FORMAT_333.to_json(),
+        "weight": source.slot_count,
+        "ordered_presentation_slot_count": source.slot_count,
+        "tensor_rank_claimed_exact": False,
+        "Brent_equations_verified": 729,
+        "corpus_identity_claimed": False,
+        "raw_source_provenance_verified": False,
+        "intrinsic_first": True,
+        "section_order": list(REPORT_SECTION_ORDER),
+        "sections": [
+            {"name": name, "data": section_data}
+            for name, section_data in sections
+        ],
+        "finite_field_sieve": sieve_data,
+        "coordinate_restriction_predicate": restriction_data,
+        "research_boundaries": {
+            "candidate_only": True,
+            "corpus_membership_or_identity": False,
+            "rational_equivalence_classified": False,
+            "different_fingerprints_prove_only_their_declared_obstructions": True,
+            "tangent_data_first_order_only": True,
+        },
+        "resource_policy": _n3_resource_preflight(source),
+    }
+    try:
+        _report_bytes(data)
+    except N3ExperimentError:
+        if tangent_data.get("status") != "computed":
+            raise
+        tangent_data.clear()
+        tangent_data.update({
+            "status": "resource_cap",
+            "presentation_retained": True,
+            "reason": "serialized optional tangent report exceeded the report byte ceiling",
+        })
+        _report_bytes(data)
+    return data
+
+
 def build_n3_corpus_report(
     imported_schemes: Sequence[object],
     *,
@@ -1643,7 +1850,8 @@ __all__ = [
     "MAX_FACTOR_SUBSET_SIZE", "N3ExperimentError", "PINNED_ENTRY_ORDER",
     "OrderedReorientationCoverage", "ProjectiveChartFingerprint",
     "REPORT_SECTION_ORDER",
-    "bounded_factor_matroid_report", "build_n3_corpus_report",
-    "build_n3_scheme_report", "coordinate_m2_restriction_report",
+    "bounded_factor_matroid_report", "build_n3_candidate_report",
+    "build_n3_corpus_report", "build_n3_scheme_report",
+    "coordinate_m2_restriction_report",
     "gf2_sieve_fingerprint", "projective_chart_fingerprint",
 ]
