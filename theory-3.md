@@ -112,9 +112,10 @@ split **[Exact]**. For a general clean word, the correct extension is a
 local-energy minimization over all flat pin-compatible states, not a bound
 based only on individual pin-free slices.
 
-No clean-but-unsignable word was found among 4,561 clean words in the bounded
-shift census **[Comp]**. Whether every clean $U_2$ presentation is signable
-remains **[Open]**. The right certificates are charged row dependencies
+No clean-but-unsignable word was found among 4,555 distinct clean words in
+the bounded shift census (4,561 clean observations across its three samples)
+**[Comp]**. Whether every clean $U_2$ presentation is signable remains
+**[Open]**. The right certificates are charged row dependencies
 $y\in\ker M_W^{\mathsf T}$ with $y\cdot b_W=1$, not $F_7$ minors. The
 global $F_7$ in theory-2 and the word-local affine sign problem live on
 different ground modules, and no map between them has been constructed.
@@ -194,7 +195,7 @@ incidence counts from `theory2_exact.py`; the sign layer refines their branch
 arithmetic rather than replacing it.
 
 Let $z,u,s$ be the numbers of chosen columns meeting respectively zero, one,
-and two goal cells, let $r=z+u+s$ be the word rank, and let $q_{\rm goal}$
+and two goal cells, let $r=z+u+s$ be the word weight, and let $q_{\rm goal}$
 count extra goal-cover pairs. Goal incidence gives
 
 $$
@@ -206,7 +207,7 @@ is an additional condition: every touched non-goal cell must have
 multiplicity two. Hence the linear sign theory lives inside the
 $q_{\rm goal}=0$ branch, but not on all of it.
 
-At rank 23, a clean candidate obeys
+At weight 23, a clean candidate obeys
 
 $$
 s=z+4,
@@ -742,9 +743,12 @@ sign systems **[Comp]**:
 | leader $\triangle$ two atoms, 20k sampled pairs | 79,784 | 2,060 | 0 | — |
 | leader 0 $\triangle$ 2–5 atoms, 40k samples | 39,990 | 317 | 0 | — |
 
-Thus no infeasible example appeared among 4,561 clean words. The clean
-fraction also falls rapidly away from a leader as higher multiplicities
-accumulate. This motivates but does not prove:
+The exhaustive one-atom and 40k wide samples overlap in 20 words, six clean;
+the 20k double-atom and wide samples overlap in 40 words, none clean; all
+other intersections are empty. Thus no infeasible example appeared among
+4,555 distinct clean words (4,561 clean observations). The clean fraction
+also falls rapidly away from a leader as higher multiplicities accumulate.
+This motivates but does not prove:
 
 > **Conjecture [Open].** Every clean GF(2)-presentation word in $U_2$ is
 > $\{\pm1\}$-signable.
@@ -894,7 +898,7 @@ record for each column is:
 4. full local cost table $c_g$ modulo the two term gauges.
 
 These data feed feasibility, budget, and treewidth optimization in one pass.
-For rank-23 search, allocate them only after the branch has
+For weight-23 search, allocate them only after the branch has
 $q_{\rm goal}=0$; activate L3 only once junk cleanliness is known.
 
 ### 8.3 Incremental automaton and closure guard
@@ -1140,7 +1144,7 @@ recomputed by separate sign, budget, and topology passes.
    $F_7$ minors absent a measured correlation with the affine demand.
 4. **E4 — search the correct $U_3$ branch.** Start with
    $q_{\rm goal}=0$, including clean $z>0$ strata, and impose junk
-   cleanliness on completed candidates. Search the rank-26
+   cleanliness on completed candidates. Search the weight-26
    Strassen-corner/naive-fringe family, atom neighborhoods, and plan-6
    compiler output for the first charged flatness obstruction. Route
    $q_{\rm goal}>0$ and other dirty candidates to `u3_lift.py`.
@@ -1184,7 +1188,7 @@ recomputed by separate sign, budget, and topology passes.
 | 14 | The normalized $\lambda$ bipartition holds for the two budget minima, not all eight occurrence classes. | [Exact] |
 | 15 | General $\beta_\sigma$ is the local-energy problem (21); a bound based only on one pin-free slice is not sound without the full pin-compatible state table. | [T] |
 | 16 | Seed-local slice signatures do not distinguish the completing orbit from a non-completing four-orbit. | [Exact, negative] |
-| 17 | The bounded shift census contains 4,561 clean words and no sign-infeasible example; 96 computed budgets are all 6. Clean $\Rightarrow$ signable in $U_2$ remains conjectural. | [Comp+Open] |
+| 17 | The bounded shift census contains 4,555 distinct clean words (4,561 observations) and no sign-infeasible example; 96 computed budgets are all 6. Clean $\Rightarrow$ signable in $U_2$ remains conjectural. | [Comp+Open] |
 | 18 | In the bounded 143-class census, unsigned Smith torsion is $120\times\varnothing+23\times(2)$ while every oriented magnitude matrix is torsion-free. | [Comp, with exact per-class computation] |
 | 19 | The 23 unsigned Smith 2's do not define realization-torus torsion or a $\mathbb Z_4$/Lee code; saturation alone does not turn mod-2 consistency into rational consistency. | [T+Exact countercheck] |
 | 20 | Affine sign obstruction is a charged row dependency, not an $F_7$ condition; no map from global $M(\varepsilon)$ to the word-local entry-slice system is known. | [T+Open map] |
@@ -1192,7 +1196,7 @@ recomputed by separate sign, budget, and topology passes.
 | 22 | For every clean signable word, $L^\pm=\Delta(\Gamma_W)+P$ and $L=D_\Gamma+A_\Gamma+P$; $L^\pm$ is independent of the signing. | [T] |
 | 23 | At a leader, $\det L^\pm=13{,}500$, its Smith factors are $(1,1,1,1,5,15,180)$, and $\tau(W_7)=320$. | [Exact] |
 | 24 | $\det L^\pm\ne0$ iff every junk-graph component has a goal pin; an unpinned component is a removable null subalgorithm. | [T] |
-| 25 | Goal-clean $U_3$ branches have $q_{\rm goal}=0$; at rank 23, clean strata obey $s=z+4$ and $u=19-2z$. | [T] |
+| 25 | Goal-clean $U_3$ branches have $q_{\rm goal}=0$; at weight 23, clean strata obey $s=z+4$ and $u=19-2z$. | [T] |
 | 26 | The completion automaton may soundly eliminate only compiler-proven closed cells; multiplicity two alone is not closure. Feasibility is polynomial, whereas exact budget remains a coset-leader optimization. | [T] |
 | 27 | A fixed leader must be reduced by its order-4 stabilizer: 3,000 atoms become 776 classes; full-$G16$ atom orbits mix classifications in 84 of 226 cases. | [Exact] |
 | 28 | Signed atom lifts define a correspondence between gauge-quotiented fibers. The hinge factorization does not automatically preserve a clean intermediate word. | [T] |
