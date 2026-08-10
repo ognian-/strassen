@@ -2,20 +2,29 @@
 automation, inverse-representation bridges).  Deterministic; prints only.
 
 1. Box-meet table of the leaders' seven boxes: the overlap graph W_7 derived
-   from the meet semilattice (theory-2 S3), omega values and leg shapes.
+   from the meet semilattice (theory-2 S3), omega values and leg shapes, and
+   the stronger goal-cube quotient / closed-star identification.
 2. Slice-capacitated edge cover on the meet graph: min-cover value = 6 = beta,
    exact-cover count = 2 = #minimizers, and the circulation orientations.
 3. The two sign minimizers ARE the two rim-cycle orientations.
-4. Smith normal form + prime ranks of the 20x36 sign matrix over Z.
+4. Smith normal form + prime ranks of the unsigned 0/1 lift of the 20x36
+   GF(2) sign matrix, kept distinct from the oriented magnitude matrix.
 5. Atom-orbit collapse of the S5.2 census (G16 strata) + hinge coverage:
    weight-4 shifts sit inside the two-atom census; classification is constant
    on G16 atom orbits.
+6. The 17-dimensional leader sign kernel splits as 14 term-gauge directions
+   plus three relative diagonal-sandwich directions; only eight occurrence
+   signings remain after gauge.
+7. The unsigned 0/1 lift of the sign matrix and the oriented magnitude matrix
+   have different Smith behavior on the shifted-word census.
+8. The order-48 chart group acts faithfully as Aut(Q3) on goal monomials; its
+   central inversion is the kernel on the four body diagonals.
 """
 import itertools, time
 from collections import Counter, defaultdict
 from gadget_universe import build_universe, load_syzygies
 from gadget_isotropy import get_u2_isotropy
-from theory2_exact import _strassen_key_rows, _gadget_keys
+from theory2_exact import _chart_action, _strassen_key_rows, _gadget_keys
 
 t0 = time.time()
 gadgets, masks, goal_mask, naive_idx, *_ = build_universe(2, cap=2)
@@ -153,6 +162,61 @@ for i in range(6):
     rim_meet_cell[g][h] = next(iter(m))
     rim_meet_cell[h][g] = next(iter(m))
 
+# The stronger model: goal cells are Q3 vertices and junk cells are Q3 edges;
+# each gadget box is the closed star of its goal vertex (the seed is the union
+# of the two antipodal closed stars).
+def goal_vertex(p):
+    a, b, c = cell_to_abc(p)
+    i, j = a; j2, k = b; i2, k2 = c
+    assert j == j2 and i == i2 and k == k2
+    return (i, j, k)
+
+cube_vertices = tuple(itertools.product(range(2), repeat=3))
+cube_edges = {
+    frozenset((left, right))
+    for left, right in itertools.combinations(cube_vertices, 2)
+    if sum(a != b for a, b in zip(left, right)) == 1
+}
+cube_models_ok = []
+for Li in leaders:
+    goals_by_gadget = {
+        g: {goal_vertex(p) for p in cells_of(g) & GOAL_CELLS} for g in Li
+    }
+    seed = next(g for g in Li if len(goals_by_gadget[g]) == 2)
+    assert all(len(goals_by_gadget[g]) == (2 if g == seed else 1) for g in Li)
+    seed_goals = tuple(sorted(goals_by_gadget[seed]))
+    assert seed_goals[1] == tuple(1 - x for x in seed_goals[0])
+    junk_to_edge = {}
+    for p in set().union(*(cells_of(g) for g in Li)) - GOAL_CELLS:
+        covering = [g for g in Li if p in cells_of(g)]
+        assert len(covering) == 2
+        endpoints = []
+        for g in covering:
+            if g != seed:
+                endpoints.append(next(iter(goals_by_gadget[g])))
+        if seed in covering:
+            rim_vertex = endpoints[0]
+            candidates = [
+                vertex for vertex in goals_by_gadget[seed]
+                if sum(a != b for a, b in zip(vertex, rim_vertex)) == 1
+            ]
+            assert len(candidates) == 1
+            endpoints.append(candidates[0])
+        edge = frozenset(endpoints)
+        assert len(edge) == 2 and edge in cube_edges
+        junk_to_edge[p] = edge
+    assert set(junk_to_edge.values()) == cube_edges and len(junk_to_edge) == 12
+    for g in Li:
+        actual = {junk_to_edge[p] for p in cells_of(g) - GOAL_CELLS}
+        expected = {
+            edge for edge in cube_edges
+            if any(vertex in edge for vertex in goals_by_gadget[g])
+        }
+        assert actual == expected
+    cube_models_ok.append(True)
+print("goal-cube quotient / closed-star model on all four leaders:",
+      all(cube_models_ok))
+
 # ------------------------------------------------- 2. covering enumeration
 print()
 print("=" * 70)
@@ -266,19 +330,136 @@ for mi, w in enumerate(mins):
     print(f" minimizer {mi}: orientation {min_orientation(w)}, negatives "
           f"{ {g: sorted(v) for g, v in negs_of(w).items()} }")
 
+# ----------------------------- 3b. occurrence quotient and symmetry kernel
+print()
+print("=" * 70)
+print("3b. SIGN KERNEL = TERM GAUGES + DIAGONAL SANDWICH SIGNS")
+print("=" * 70)
+
+occurrences = []
+occurrence_rows = []
+for g in L:
+    for p in sorted(boxes[g]):
+        occurrences.append((g, p))
+        row = 0
+        for leg, e in enumerate(cell_to_abc(p)):
+            row ^= 1 << vid[(g, leg, e)]
+        occurrence_rows.append(row)
+
+def bitrow_rank(rows):
+    basis = {}
+    for row in rows:
+        value = row
+        while value:
+            pivot = value.bit_length() - 1
+            if pivot in basis:
+                value ^= basis[pivot]
+            else:
+                basis[pivot] = value
+                break
+    return len(basis)
+
+# Each rank-one term has the familiar two-dimensional sign gauge: flip two
+# whole factors.  These vectors kill every occurrence sign, not merely M.
+term_gauges = []
+for g in L:
+    for left, right in ((0, 1), (0, 2)):
+        value = 0
+        for leg in (left, right):
+            for e in gadgets[g][leg]:
+                value ^= 1 << vid[(g, leg, e)]
+        term_gauges.append(value)
+
+# Signs of diagonal P,Q,R sandwich matrices.  In characteristic two the
+# inverse signs equal the signs, so a P-coordinate flips A and C entries, a
+# Q-coordinate flips A and B, and an R-coordinate flips B and C.
+diagonal_signs = []
+for family in range(3):
+    for coordinate in range(2):
+        value = 0
+        for g in L:
+            for leg, form in enumerate(gadgets[g]):
+                for e in form:
+                    i, j = e
+                    hit = (
+                        family == 0
+                        and ((leg == 0 and i == coordinate)
+                             or (leg == 2 and i == coordinate))
+                    ) or (
+                        family == 1
+                        and ((leg == 0 and j == coordinate)
+                             or (leg == 1 and i == coordinate))
+                    ) or (
+                        family == 2
+                        and ((leg == 1 and j == coordinate)
+                             or (leg == 2 and j == coordinate))
+                    )
+                    if hit:
+                        value ^= 1 << vid[(g, leg, e)]
+        diagonal_signs.append(value)
+
+assert all(not ((row & gauge).bit_count() & 1)
+           for row in occurrence_rows for gauge in term_gauges)
+constraint_bitrows = []
+for p, covering in s["rowcells"]:
+    row = 0
+    for g in covering:
+        for leg, e in enumerate(cell_to_abc(p)):
+            row ^= 1 << vid[(g, leg, e)]
+    constraint_bitrows.append(row)
+assert all(not ((row & direction).bit_count() & 1)
+           for row in constraint_bitrows for direction in diagonal_signs)
+assert bitrow_rank(term_gauges + diagonal_signs) == len(vid) - bitrow_rank(
+    constraint_bitrows
+)
+print(" occurrence map rank/kernel:", bitrow_rank(occurrence_rows),
+      len(vid) - bitrow_rank(occurrence_rows))
+print(" term-gauge rank:", bitrow_rank(term_gauges),
+      "; diagonal-sandwich rank:", bitrow_rank(diagonal_signs),
+      "; combined rank:", bitrow_rank(term_gauges + diagonal_signs),
+      "; diagonal quotient mod gauge:",
+      bitrow_rank(term_gauges + diagonal_signs) - bitrow_rank(term_gauges))
+
+# Quotient all 2^17 solutions by their induced occurrence signs.  The fibers
+# must be the 2^14 term-gauge orbits.
+occurrence_classes = defaultdict(Counter)
+for signing in sol:
+    occurrence_signing = 0
+    for oi, row in enumerate(occurrence_rows):
+        if (row & signing).bit_count() & 1:
+            occurrence_signing |= 1 << oi
+    occurrence_classes[occurrence_signing][signing.bit_count()] += 1
+class_minima = Counter((min(hist), hist[min(hist)])
+                       for hist in occurrence_classes.values())
+print(" occurrence-signing classes:", len(occurrence_classes),
+      "; fiber sizes:", Counter(sum(hist.values())
+                                for hist in occurrence_classes.values()))
+print(" (minimum entry weight, multiplicity inside gauge fiber):",
+      dict(sorted(class_minima.items())))
+
+curvature_codims = []
+for g in L:
+    a, b, c = map(len, gadgets[g])
+    curvature_codims.append(a * b * c - (a + b + c - 2))
+print(" local separability-curvature codimensions:", curvature_codims,
+      "sum =", sum(curvature_codims))
+
 # ------------------------------------------------- 4. SNF of sign matrix
 print()
 print("=" * 70)
-print("4. SMITH DATA OF THE 20x36 SIGN MATRIX (Bockstein layer)")
+print("4. SMITH DATA OF THE UNSIGNED 0/1 LIFT OF THE SIGN MATRIX")
 print("=" * 70)
-rows_m, rhs_m = [], []
+rows_m, oriented_rows_m, rhs_m = [], [], []
 for p, v in s["rowcells"]:
     a, b, c = cell_to_abc(p)
     dense = [0] * 36
-    for g in v:
+    oriented = [0] * 36
+    for side, g in enumerate(v):
         for leg, e in ((0, a), (1, b), (2, c)):
             dense[vid[(g, leg, e)]] = 1
+            oriented[vid[(g, leg, e)]] = 1 if side == 0 else -1
     rows_m.append(dense)
+    oriented_rows_m.append(oriented)
     rhs_m.append(0 if p in GOAL_CELLS else 1)
 
 def rank_modp(mat, p):
@@ -410,6 +591,8 @@ print(" rank mod p:", rk)
 diag = [d for d in snf(rows_m) if d]
 print(" SNF diag:", diag)
 print(" torsion entries:", [d for d in diag if d > 1])
+oriented_diag = [d for d in snf(oriented_rows_m) if d]
+print(" oriented magnitude-matrix SNF diag:", oriented_diag)
 
 # the unique left-kernel class: whose parity is the only possible obstruction
 from exact_linalg import rational_nullspace, transpose
@@ -530,6 +713,8 @@ print(f" -> the 3,000-atom census per leader collapses to {len(sorbs)} probes "
 # sampled SNF census over clean shifted words: does torsion EVER appear?
 print("\n sampled SNF census over clean shifted words (Stab-orbit reps):")
 tor = Counter(); tor_mult = Counter(); kgap = Counter(); nsn = 0
+oriented_tor = Counter(); snf_comparison = Counter()
+partial_linear_counterexample = None
 for o in sorbs:
     lab = labels[o[0]]
     if lab[0] != "clean":
@@ -539,22 +724,40 @@ for o in sorbs:
     ok2, d2 = sign_system(w)
     vmap = d2["vid"]
     rows2 = []
+    oriented_rows2 = []
     for p2, vv in d2["rowcells"]:
         aa, bb, cc = cell_to_abc(p2)
         dense = [0] * len(vmap)
-        for g2 in vv:
+        oriented = [0] * len(vmap)
+        for side, g2 in enumerate(vv):
             for leg, e in ((0, aa), (1, bb), (2, cc)):
                 dense[vmap[(g2, leg, e)]] = 1
+                oriented[vmap[(g2, leg, e)]] = 1 if side == 0 else -1
         rows2.append(dense)
+        oriented_rows2.append(oriented)
     dg = [x for x in snf(rows2) if x]
+    dg_oriented = [x for x in snf(oriented_rows2) if x]
     tor[max(dg) if dg else 0] += 1
     tor_mult[tuple(sorted(x for x in dg if x > 1))] += 1
+    oriented_tor[tuple(sorted(x for x in dg_oriented if x > 1))] += 1
+    snf_comparison[(tuple(sorted(x for x in dg if x > 1)),
+                    tuple(sorted(x for x in dg_oriented if x > 1)))] += 1
     kgap[(len(vmap) - rank_modp(rows2, 2)) - (len(vmap) - rank_modp(rows2, 1000003))] += 1
+    if partial_linear_counterexample is None:
+        overlaps = [
+            (len(cells_of(g2) & cells_of(h2)), g2, h2)
+            for g2, h2 in itertools.combinations(w, 2)
+        ]
+        omega, g2, h2 = max(overlaps)
+        if omega > 1:
+            partial_linear_counterexample = (w, (g2, h2), omega)
 print(f" {nsn} clean words; max SNF entry histogram: {dict(tor)} ")
 print(f" full SNF torsion multisets (all invariant factors > 1): {dict(tor_mult)}")
 print(f" (GF(2)-kernel dim) - (Q-kernel dim) histogram: {dict(kgap)} "
-      f"(claim 16: torsion classes are a single 2 = exactly one "
-      f"mod-2-only sign-gauge direction)")
+      f"(for this auxiliary unsigned integer lift)")
+print(" oriented magnitude-matrix torsion multisets:", dict(oriented_tor))
+print(" unsigned-sign / oriented-magnitude torsion pairs:", dict(snf_comparison))
+print(" clean but not partial-linear witness:", partial_linear_counterexample)
 
 # action of Stab(L0) on the rim cycle: rotations only or also reflections?
 print("\n Stab(L0) action on the rim 6-cycle:")
@@ -601,4 +804,71 @@ for Li in leaders:
         if len(cov2) == len(E) and all(v == 1 for v in cov2.values()):
             cnt[u2] += 1
     print("  leader", Li[0], ":", dict(cnt))
+
+# ------------------------------------ 6. chart group on the goal cube
+print()
+print("=" * 70)
+print("6. ORDER-48 CHART GROUP = FULL GOAL-CUBE AUTOMORPHISM GROUP")
+print("=" * 70)
+chart_group, _ = _chart_action(keys)
+identity = tuple(range(len(keys)))
+
+def compose(left, right):
+    return tuple(left[right[i]] for i in range(len(keys)))
+
+def permutation_order(permutation):
+    value = identity
+    for exponent in range(1, 49):
+        value = compose(permutation, value)
+        if value == identity:
+            return exponent
+    raise AssertionError("chart element order does not divide 48")
+
+center = [
+    p for p in chart_group
+    if all(compose(p, q) == compose(q, p) for q in chart_group)
+]
+leader_kernel = [
+    p for p in chart_group
+    if all(tuple(sorted(p[g] for g in Li)) == Li for Li in leaders)
+]
+central_inversion = next(p for p in leader_kernel if p != identity)
+
+goal_vertices = {}
+for index, (fa, fb, fc) in enumerate(gadgets):
+    if tuple(map(len, (fa, fb, fc))) != (1, 1, 1):
+        continue
+    if not (masks[index] & goal_mask):
+        continue
+    a = next(iter(fa)); b = next(iter(fb)); c = next(iter(fc))
+    i, j = a; k = b[1]
+    assert b[0] == j and c == (i, k)
+    goal_vertices[index] = (i, j, k)
+
+def cube_edge(left, right):
+    return sum(a != b for a, b in zip(left, right)) == 1
+
+assert len(goal_vertices) == 8
+assert all({p[i] for i in goal_vertices} == set(goal_vertices) for p in chart_group)
+assert all(
+    cube_edge(goal_vertices[i], goal_vertices[j])
+    == cube_edge(goal_vertices[p[i]], goal_vertices[p[j]])
+    for p in chart_group for i in goal_vertices for j in goal_vertices
+)
+goal_actions = {
+    tuple(p[i] for i in sorted(goal_vertices)) for p in chart_group
+}
+assert len(goal_actions) == 48
+assert all(
+    goal_vertices[central_inversion[i]] == tuple(1 - x for x in goal_vertices[i])
+    for i in goal_vertices
+)
+print(" chart element-order histogram:", dict(Counter(map(permutation_order, chart_group))))
+print(" center size:", len(center), "; leader-action kernel size:", len(leader_kernel),
+      "; faithful goal-cube action size:", len(goal_actions))
+print(" central kernel acts on canonical leader as:",
+      {g: central_inversion[g] for g in L})
+print(" central kernel acts on goal vertices by bitwise complement:",
+      all(goal_vertices[central_inversion[i]] == tuple(1 - x for x in goal_vertices[i])
+          for i in goal_vertices))
 print(f"\ntotal time {time.time()-t0:.1f}s")
