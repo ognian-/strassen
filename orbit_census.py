@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-orbit_census.py -- Step 9 (plan-2.md): the Level-3 orbit census engine.
+orbit_census.py -- exact chart-subset orbit census.
 
 This script enumerates subset orbits under one verified 16-element
 cube-induced chart subgroup. It neither constructs the full tensor stabilizer
@@ -12,7 +12,7 @@ nor makes support statistics into algorithm invariants:
        C-entry map, i.e. preserve the naive labeled set. This construction finds exactly
        16 of the 48 survive (bipartition-preserving == naive-preserving ==
        goal-preserving coincide). This is a verified cube-induced subgroup;
-       the plan's "48" counts the full octahedral group, only 16 of
+       the full octahedral group has 48 elements, but only 16 of
        which act on the typed universe. The 4 enumerated tight-cover Strassen
        leaders are one recorded orbit under it (theory sec.9.1).
 

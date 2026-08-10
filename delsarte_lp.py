@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Exact audit of the plan-3 fixed-coset outer LP (Step 12).
+"""Exact analysis of the fixed-coset outer LP.
 
 The original proposed LP direction was unsound.  The corrected relaxation has
 nonnegative (rationally relaxed) positive/negative character counts P_m,N_m,
@@ -195,7 +195,7 @@ class U2CounterWitness:
 
 
 def build_u2_counter_witness(problem: OuterProblem) -> U2CounterWitness:
-    """Construct the exact m=150/850 primal witness from the reviewed derivation."""
+    """Construct the exact m=150/850 primal witness."""
     require(problem.length == 1000 and problem.dual_dimension == 64,
             "the closed-form counter-witness is specific to U2")
     positive = [Fraction(0)] * 1001
@@ -205,7 +205,7 @@ def build_u2_counter_witness(problem: OuterProblem) -> U2CounterWitness:
         if problem.positive_lower[m] or problem.negative_lower[m]
     }
     require(not observed_weights & {0, 150, 850, 1000},
-            "reviewed witness support overlaps observed sparse weights")
+            "witness support overlaps observed sparse weights")
     observed_padding = 0
     for m in observed_weights:
         padded = max(problem.positive_lower[m], problem.negative_lower[m])
@@ -417,7 +417,7 @@ def main() -> None:
     a1 = verified.low_mass(2)
     l7 = verified.low_mass(7)
     require(r1_upper == 0 and a1 > 1 and l7 >= a1,
-            "reviewed U2 threshold conclusions failed")
+            "U2 threshold conclusions failed")
     positive_odd = [value for w, value in enumerate(verified.enumerator)
                     if w & 1 and value > 0]
     require(len(positive_odd) == 500 and

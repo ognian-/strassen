@@ -1,14 +1,12 @@
 # Typed gadget PROP signature and evaluation soundness, version 2
 
-Status: **foundational THM** for the implemented generators only.  This file
-is the proof.  `phase4_checks.py` and `p5_phase2_checks.py` are finite
-regressions and adversarial fixtures, explicitly not the proof.
+Status: **foundational THM** for the implemented generators only. This file
+is the proof; executable finite regressions guard the implementation but are
+not the proof.
 
-The hub-free version-1 theorem tag remains
-`[FOUNDATIONAL THM P4-PROP-SOUNDNESS]`.  No version-1 constructor, syntax
-node, rewrite kind, serialization shape, or directed `reverse()` behavior is
-reinterpreted.  The conservative extension has tag
-`[FOUNDATIONAL THM P5-PROP-SOUNDNESS-V2]`.
+No version-1 constructor, syntax node, rewrite kind, serialization shape, or
+directed `reverse()` behavior is reinterpreted by the version-2 conservative
+extension.
 
 ## 1. Version-1 syntax retained
 
@@ -145,7 +143,7 @@ child presentations in the postorder pass; private unchecked interpretation
 is used only after a public boundary has validated the root.  Thus a single
 validation of a one-slot chain is linear in hub depth, while constructing all
 successive prefixes is quadratic, not exponential.  The deterministic
-Phase-2 regression reaches AST depth 128, instruments validation/local-hub/
+finite regression reaches AST depth 128, instruments validation/local-hub/
 presentation call counts with in-wrapper abort ceilings, evaluates the final
 expression, and does not use wall-clock timing as an acceptance condition.
 The exact hub-free v1 resource-profile field set remains unchanged.
@@ -181,7 +179,7 @@ effect.  V2 rewrites additionally record source and target linear cost and
 the signed linear effect.  Hub expand has zero multiplicative effect and its
 positive incidence-derived linear effect; collapse has the opposite effect.
 
-## 4. [FOUNDATIONAL THM P5-PROP-SOUNDNESS-V2]
+## 4. PROP soundness
 
 **Theorem.** Every well-typed version-2 expression evaluates in its declared
 target tensor space.  Every canonical closed hub has unchanged evaluation.
@@ -244,10 +242,8 @@ only after exact equality of endpoint tensors.  Thus every generator is
 sound; transitivity and induction on rewrite-word length prove the final
 claim.  ∎
 
-The version-1 theorem `[FOUNDATIONAL THM P4-PROP-SOUNDNESS]` remains valid
-for exactly the hub-free six-generator fragment.  Hub-free evaluation
-certificate, resource-profile, and rewrite serialization shapes retain that
-tag and their prior fields.
+The version-1 theorem remains valid for exactly the hub-free six-generator
+fragment.
 
 ## 5. Actual Strassen R1-analog fixture and non-claim
 
@@ -258,25 +254,23 @@ actual (A)-factor
   h=(1,0,0,1).
 \]
 
-The Phase-2 fixture binds the producer to exactly this stored factor and adds
+The finite fixture binds the producer to exactly this stored factor and adds
 two explicitly typed feed occurrences at the actual S1 endpoint, with
 coefficients (+1) and (-1) and S1's actual (B,C) companions.  Their
 formal-(H_A) augmented tensors cancel coefficientwise.  Expand and collapse
-therefore provide canonical syntax for the plan-2 R1-analog row, with
+therefore provide canonical syntax for this R1-analog expression, with
 multiplicative effect zero and signed linear effects (+3) and (-3).
 
 This is **not a diagram move**, constructs no embedded wiring or topology,
-proves no Reidemeister theorem, and discharges no part of Plan-5 Phase 5.  It
-is only a typed algebraic expressibility and evaluation-soundness result.
+proves no Reidemeister theorem, and implies no matroid or classification
+result. It is only a typed algebraic expressibility and evaluation-soundness
+result.
 
 ## 6. Research boundary
 
-Kernel completeness and coherence remain
-**OPEN**, including `RR-P4-PROP-KERNEL-COMPLETENESS` and
-`RR-P4-COHERENCE`.  Useful new matrix-multiplication degenerations remain
-**OPEN**.  Bounded local generation at general scope and universal or minimal
-resolutions also remain **OPEN**.  The completed signature is only parent
-scope for these rows.
+Kernel completeness, coherence, useful new matrix-multiplication
+degenerations, bounded local generation at general scope, and universal or
+minimal resolutions remain open.
 
 No topology, embedded wiring, rotation-system diagram, interchange law,
 kernel-completeness theorem, or coherence theorem is asserted.  In

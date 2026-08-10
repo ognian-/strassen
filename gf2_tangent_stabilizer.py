@@ -243,7 +243,7 @@ def build_report() -> dict[str, object]:
                     "P_index": p_index, "Q_index": q_index, "R_index": r_index,
                     "rotation": rotation, "reflected": reflected,
                     "fingerprint_sha256": _canonical_hash(
-                        b"P5-GF2-faithful-action-map\0", list(action_fingerprint)
+                        b"GF2-faithful-action-map\0", list(action_fingerprint)
                     ),
                 })
                 image = symmetry.apply(sandwich.apply(source))
@@ -444,18 +444,18 @@ def build_report() -> dict[str, object]:
 
     encoded_maps = [[f"0x{column:06x}" for column in columns] for columns in maps]
     return {
-        "schema": "P5-GF2-TANGENT-STABILIZER-V1",
+        "schema": "GF2-TANGENT-STABILIZER-V1",
         "jacobian_rank": jacobian.coefficient_rank,
         "kernel_dimension": jacobian.nullity,
-        "jacobian_rows_sha256": _canonical_hash(b"P5-GF2-jacobian-rows\0", list(jacobian_rows)),
-        "kernel_basis_sha256": _canonical_hash(b"P5-GF2-kernel-basis\0", list(basis)),
+        "jacobian_rows_sha256": _canonical_hash(b"GF2-jacobian-rows\0", list(jacobian_rows)),
+        "kernel_basis_sha256": _canonical_hash(b"GF2-kernel-basis\0", list(basis)),
         "faithful_target_action_order": 1296,
         "faithful_action_distinct_linear_map_count": len(faithful_set),
         "faithful_action_generator_count": len(generators),
         "faithful_action_generator_left_closure_verified": True,
         "faithful_action_descriptors_and_fingerprints": faithful_descriptors,
         "faithful_action_fingerprint_stream_sha256": _canonical_hash(
-            b"P5-GF2-faithful-action-stream\0", faithful_descriptors
+            b"GF2-faithful-action-stream\0", faithful_descriptors
         ),
         "faithful_presentation_orbit_size": len(all_target_images),
         "presentation_stabilizer_order": len(retained),

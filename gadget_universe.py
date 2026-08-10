@@ -2,10 +2,9 @@
 """
 gadget_universe.py -- shared universe construction + short-syzygy enumeration.
 
-Centralises the code previously copy-pasted across uniform_search.py,
-verify_review.py and syzygy_graph.py, and persists the short-syzygy toggle
-vectors so the guided beam (plan-1.md Step 5) can consume them without
-recomputing 34 500 syzygies each run.
+Centralises universe construction used by the search and syzygy experiments,
+and persists the short-syzygy toggle vectors so decoders can consume them
+without recomputing 34,500 syzygies each run.
 
 Public API:
   pop, forms, build_universe          (universe construction)
@@ -122,7 +121,7 @@ def gadget_span_rank(masks, dimT):
 
 
 def sufficiency_certificate(masks, dimT):
-    """Universe-sufficiency certificate (plan-1.md Step 2 / Tool B).
+    """Universe-sufficiency certificate.
 
     Returns (rank_im_eps, syzygy_dim, ker_eps_star_dim, sufficient) where
         rank_im_eps    = dim span{eps(g)}            = dim im eps
@@ -200,7 +199,7 @@ def load_syzygies(path):
 
 
 if __name__ == "__main__":
-    # smoke test + reproduce the plan-1.md sec.3.1 ground-truth table (dedup'd)
+    # Smoke test and reproduce the exact short-shell table.
     gadgets, masks, goal, naive, *_ = build_universe(2, cap=2)
     N = len(masks)
     syz = enumerate_short_syzygies(masks, max_weight=4)

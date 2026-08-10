@@ -10,10 +10,10 @@ This module keeps three families separate:
 
 Only independently evaluated Greene coefficients are reported.  The syzygy
 coefficients W0--W4 are extracted once from represented-matroid subset ranks
-and independently recomputed from column-XOR circuits.  The row code has only
-its normalization coefficient completed.  Thus the Greene attempt is
-``EXP_INCONCLUSIVE``.  Likewise, the preregistered G16 compression run stops
-at a complete-orbit character cap.  A separate exact F7 contraction/deletion
+and independently recomputed from column-XOR circuits. The row code has only
+its normalization coefficient completed. The remaining Greene coefficients
+are open. Likewise, the bounded G16 compression run stops at a complete-orbit
+character cap. A separate exact F7 contraction/deletion
 certificate falsifies the declared *graphic* Tait convention.
 """
 
@@ -34,8 +34,7 @@ from gadget_universe import build_universe, gf2_rank
 
 
 MATROID_FAMILY = "GF(2)-represented epsilon matroid and typed code enumerators"
-MATROID_SCHEMA = "P5-EPSILON-MATROID-REPORT-V1"
-COVERAGE_SCHEMA = "P5-COVERAGE-LEDGER-V1"
+MATROID_SCHEMA = "EPSILON-MATROID-REPORT-V1"
 GROUND_SIZE = 1000
 AMBIENT_DIMENSION = 64
 MATROID_RANK = 64
@@ -43,11 +42,11 @@ SYZYGY_DIMENSION = 936
 SHORT_MAX_WEIGHT = 4
 ORBIT_CHARACTER_CAP = 4096
 ORBIT_CAP_CONTRACT = (
-    "Phase-5 orbit cap: admit at most 4,096 characters and only complete G16 "
+    "Admit at most 4,096 characters and only complete G16 "
     "orbits; the first orbit crossing 4,096 is not partially admitted."
 )
 GREENE_CAP_CONTRACT = (
-    "Phase-5 Greene cap contract: row-code complete G16 orbits cover at most "
+    "Row-code complete G16 orbits cover at most "
     "4,096 characters; syzygy represented-matroid support-rank extraction "
     "covers weights at most 4."
 )
@@ -77,7 +76,7 @@ MAX_SYZYGY_JSON_NODES = 200_000
 
 
 class MatroidPolynomialError(ValueError):
-    """A represented matroid, coverage record, or certificate is malformed."""
+    """A represented matroid, finite result, or certificate is malformed."""
 
 
 def require(condition: bool, message: str) -> None:
@@ -504,8 +503,7 @@ def orbit_compression_attempt(matroid: GF2ColumnMatroid) -> dict[str, object]:
         size = record["orbit_size"]
         histogram[weight] = histogram.get(weight, 0) + size  # type: ignore[operator]
     return {
-        "row_id": "RR-P7-COMPLETE-DUAL-SHELLS/ORBIT-COMPRESSION",
-        "terminal": "EXP_INCONCLUSIVE",
+        "complete": False,
         "group": "verified G16 tensor-coordinate action",
         "declared_cap": ORBIT_CAP_CONTRACT,
         "character_cap": ORBIT_CHARACTER_CAP,
@@ -567,7 +565,7 @@ def f7_minor_certificate(matroid: GF2ColumnMatroid) -> dict[str, object]:
             "standard_F7_rank": standard_rank,
         })
     return {
-        "schema": "P5-BINARY-MINOR-CERTIFICATE-V1",
+        "schema": "BINARY-F7-MINOR-CERTIFICATE-V1",
         "minor": "F7",
         "ambient_matroid": "M(epsilon)",
         "declared_convention": "graphic",
@@ -592,7 +590,7 @@ def verify_f7_minor_certificate(matroid: object, certificate: object) -> None:
         "representatives", "quotient_coordinates_GF2_3", "subset_rank_table",
         "all_128_subset_ranks_verified",
     ), "F7 certificate has missing, extra, or reordered fields")
-    require(certificate["schema"] == "P5-BINARY-MINOR-CERTIFICATE-V1"
+    require(certificate["schema"] == "BINARY-F7-MINOR-CERTIFICATE-V1"
             and certificate["minor"] == "F7"
             and certificate["ambient_matroid"] == "M(epsilon)"
             and certificate["declared_convention"] == "graphic"
@@ -656,201 +654,85 @@ def deterministic_minor_search(matroid: GF2ColumnMatroid) -> dict[str, object]:
     candidate_cap = 1
     candidate_seeds = ("CANONICAL-F7-BASIS-KEEP-POSITIONS-0-5-17",)
     require(len(candidate_seeds) <= candidate_cap,
-            "minor-search seed frontier exceeds its preregistered cap")
+            "minor-search seed frontier exceeds its fixed cap")
     certificate = f7_minor_certificate(matroid)
     verify_f7_minor_certificate(matroid, certificate)
     return {
-        "search_schema": "P5-DETERMINISTIC-MINOR-SEARCH-V1",
+        "search_schema": "DETERMINISTIC-F7-MINOR-SEARCH-V1",
         "declared_convention": "graphic M(epsilon)",
         "candidate_cap": candidate_cap,
         "candidate_order": list(candidate_seeds),
-        "audited_candidate_count": 1,
+        "candidate_count": 1,
         "found_forbidden_minor": "F7",
-        "terminal": "THM-NEG",
+        "result": "F7 obstruction to graphicness",
         "certificate": certificate,
     }
 
 
-def phase5_matroid_payloads() -> tuple[dict[str, object], dict[str, object]]:
+def matroid_results() -> dict[str, object]:
+    """Compute the exact finite slices and the bounded orbit frontier."""
+
     matroid = epsilon_matroid()
     row_normalization = row_code_normalization(matroid)
     syzygy = greene_syzygy_check(matroid)
     orbit_attempt = orbit_compression_attempt(matroid)
     minor_search = deterministic_minor_search(matroid)
-    f7_digest = sha256(canonical_json_bytes(minor_search["certificate"])).hexdigest()
-    implementation_sha256 = sha256(Path(__file__).read_bytes()).hexdigest()
-
-    greene_ledger = {
-        "schema": COVERAGE_SCHEMA,
-        "row_id": "RR-P5-GREENE-SLICES",
-        "terminal": "EXP_INCONCLUSIVE",
-        "closed_branch_universe": True,
-        "declared_branch_ids": list(GREENE_BRANCHES),
-        "declared_cap": GREENE_CAP_CONTRACT,
-        "entries": [
-            {
-                "row_id": "RR-P5-GREENE-SLICES",
-                "universe_id": "RR-P5-GREENE-SLICES-UNIVERSE",
-                "branch_id": "ROW-CODE-S-PERP",
-                "disposition": "capped-inconclusive",
-                "cap": GREENE_CAP_CONTRACT,
-                "evidence": [{"path": "matroid_polynomial.py",
-                              "sha256": implementation_sha256}],
-                "unexplored": ["output-weight shells W1 through W1000"],
-            },
-            {
-                "row_id": "RR-P5-GREENE-SLICES",
-                "universe_id": "RR-P5-GREENE-SLICES-UNIVERSE",
-                "branch_id": "SYZYGY-CODE-S",
-                "disposition": "capped-inconclusive",
-                "cap": GREENE_CAP_CONTRACT,
-                "evidence": [{"path": "matroid_polynomial.py",
-                              "sha256": implementation_sha256}],
-                "unexplored": ["output-weight shells W5 through W1000"],
-            },
-        ],
-        "branch_results": [
-            {
-                "branch_id": "ROW-CODE-S-PERP",
-                "exact_coefficients": {"W0": 1},
-                "numeric_character_cap": ORBIT_CHARACTER_CAP,
-                "partial_sparse_dual_input_scan_promoted": False,
-            },
-            {
-                "branch_id": "SYZYGY-CODE-S",
-                "exact_coefficients_W0_W4": [1, 0, 0, 3000, 31500],
-                "numeric_support_weight_cap": 4,
-            },
-        ],
-    }
-    orbit_ledger = {
-        "schema": COVERAGE_SCHEMA,
-        "row_id": orbit_attempt["row_id"],
-        "terminal": orbit_attempt["terminal"],
-        "closed_branch_universe": True,
-        "declared_branch_ids": ["ALL-G16-CHARACTER-ORBITS"],
-        "declared_cap": ORBIT_CAP_CONTRACT,
-        "entries": [{
-            "row_id": orbit_attempt["row_id"],
-            "universe_id": (
-                "RR-P7-COMPLETE-DUAL-SHELLS/ORBIT-COMPRESSION-UNIVERSE"
-            ),
-            "branch_id": "ALL-G16-CHARACTER-ORBITS",
-            "disposition": "capped-inconclusive",
-            "cap": ORBIT_CAP_CONTRACT,
-            "evidence": [{"path": "matroid_polynomial.py",
-                          "sha256": implementation_sha256}],
-            "unexplored": [
-                "all characters and complete G16 orbits in the exact "
-                "SHA256-bound complement recorded by branch_result"
-            ],
-        }],
-        "branch_result": {
-            "expanded_complete_orbit_count":
-                orbit_attempt["expanded_complete_orbit_count"],
-            "expanded_character_count": orbit_attempt["expanded_character_count"],
-            "unexpanded_frontier": orbit_attempt["unexpanded_frontier"],
-        },
-        "commands": ["python p5_phase5_checks.py", "python -O p5_phase5_checks.py"],
-    }
-    tait_certificate = {
-        "schema": "P5-TAIT-SCOPED-NEGATIVE-CERTIFICATE-V1",
-        "fixture_only": False,
-        "row_id": "RR-P5-TAIT",
-        "terminal": "THM-NEG",
-        "declared_convention": "graphic M(epsilon)",
-        "obstruction_branch": "F7",
-        "forbidden_minor_certificate_sha256": f7_digest,
-        "forbidden_minor_certificate": minor_search["certificate"],
-        "unexecuted_positive_chain_branches": list(TAIT_BRANCHES[1:]),
-        "logical_scope": (
-            "the exact F7 minor obstructs graphic and therefore planar-graphic "
-            "realization of M(epsilon); later positive-chain searches are not "
-            "classified as negative evidence"
-        ),
-        "nonclaims": [
-            "no cographic obstruction",
-            "no link polynomial",
-            "no knot class or Reidemeister claim",
-        ],
-    }
-    coverage = {
-        "family": MATROID_FAMILY,
-        "schema": "P5-MATROID-COVERAGE-BUNDLE-V1",
-        "fixture_only": False,
-        "greene": greene_ledger,
-        "orbit_compression": orbit_ledger,
-        "tait_scoped_negative": tait_certificate,
-    }
-    report = {
+    return {
         "family": MATROID_FAMILY,
         "schema": MATROID_SCHEMA,
         "epsilon_column_matroid": {
-            "object_type": "GF2ColumnMatroid",
             "labeled_element_count": matroid.ground_size,
             "ambient_dimension": matroid.ambient_dimension,
-            "rank_oracle": matroid.rank(),
+            "rank": matroid.rank(),
             "exact_linalg_rank": matroid.exact_linalg_rank(),
             "simple": len(set(matroid.columns)) == matroid.ground_size
                 and all(matroid.columns),
         },
         "enumerator_typing": {
-            "row_code": "S^perp=im(epsilon*) paired only with M(epsilon)",
-            "syzygy_code": "S=ker(epsilon) paired only with M*(epsilon)",
-            "affine_goal_coset": "forbidden here; signed MacWilliams/Krawtchouk only",
-            "coset_counts_imported": False,
+            "row_code": "S^perp=im(epsilon*) paired with M(epsilon)",
+            "syzygy_code": "S=ker(epsilon) paired with M*(epsilon)",
+            "affine_goal_coset": "requires the signed MacWilliams transform",
         },
         "row_code_normalization": row_normalization,
         "syzygy_W0_W4": syzygy,
-        "greene_terminal": "EXP_INCONCLUSIVE",
-        "full_enumerator_formulation": {
-            "row_code": "sum over all u in GF(2)^64 by wt(epsilon* u)",
-            "syzygy_code": "sum over all x in GF(2)^1000 with epsilon x=0 by wt(x)",
-            "row_code_normalization": "W0=1",
-            "syzygy_code_normalization": "W0=1",
-            "completion_criterion": (
-                "every one of 2^64 row characters and every one of 2^936 "
-                "syzygy words accounted exactly at output weight"
+        "orbit_compression": orbit_attempt,
+        "graphic_obstruction": {
+            "minor": "F7",
+            "certificate_sha256": sha256(
+                canonical_json_bytes(minor_search["certificate"])
+            ).hexdigest(),
+            "search": minor_search,
+            "conclusion": (
+                "M(epsilon) is non-graphic and nonregular; the same dependency "
+                "matroid is not representable in characteristic zero"
             ),
-            "registration_terminal": "REGISTERED",
-            "finite_slice_is_full_enumerator": False,
         },
-        "orbit_compression_attempt": orbit_attempt,
-        "tait_attempt": {
-            "row_id": "RR-P5-TAIT",
-            "terminal": "THM-NEG",
-            "declared_convention": "graphic M(epsilon)",
-            "obstruction": "exact F7 minor",
-            "minor_search": minor_search,
-            "planar_graphic_chain_reached": False,
-            "genus_zero_embedding_constructed": False,
-            "medial_checkerboard_sign_chain_constructed": False,
+        "coverage": {
+            "row_code_exact_weights": [0],
+            "syzygy_code_exact_weights": [0, 1, 2, 3, 4],
+            "orbit_characters_complete": orbit_attempt["expanded_character_count"],
+            "orbit_characters_total": orbit_attempt["total_character_count"],
+            "first_unadmitted_orbit": orbit_attempt["first_unadmitted_orbit"],
         },
-        "coverage_sha256": sha256(canonical_json_bytes(coverage)).hexdigest(),
         "nonclaims": [
             "no affine goal-coset coefficient is a Greene coefficient",
-            "no support-at-most-3 dual-input scan is a complete output shell",
             "no full Tutte or full code weight enumerator",
-            "no matroid polynomial is a link polynomial",
-            "no knot class, Reidemeister theorem, or framework retirement",
+            "no knot or link invariant",
         ],
     }
-    return report, coverage
 
 
 def main() -> None:
-    report, coverage = phase5_matroid_payloads()
-    require(report["epsilon_column_matroid"]["rank_oracle"] == 64
+    report = matroid_results()
+    require(report["epsilon_column_matroid"]["rank"] == 64
             and report["syzygy_W0_W4"]["greene_coefficients_W0_W4"]
                 == [1, 0, 0, 3000, 31500]
-            and report["greene_terminal"] == "EXP_INCONCLUSIVE"
-            and report["tait_attempt"]["terminal"] == "THM-NEG"
-            and coverage["fixture_only"] is False,
-            "Phase-5 matroid terminal or exact slices regressed")
+            and report["graphic_obstruction"]["minor"] == "F7",
+            "matroid exact slices regressed")
     print("epsilon column matroid: 1000 labeled elements, rank 64 [ok]")
-    print("typed Greene slices: EXP_INCONCLUSIVE; syzygy W0-W4 exact [ok]")
-    print("G16 full-enumerator orbit compression: EXP_INCONCLUSIVE [ok]")
-    print("graphic Tait convention: THM-NEG by exact F7 minor [ok]")
+    print("typed Greene slices: syzygy W0-W4 exact [ok]")
+    print("G16 orbit compression: bounded frontier recorded [ok]")
+    print("graphic convention: obstructed by exact F7 minor [ok]")
 
 
 if __name__ == "__main__":

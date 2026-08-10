@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
-audit1_factor_matroids.py -- machine verification of the external review's
-central claims (audit-1.md, Findings E/F):
+factor_matroids.py -- exact factor-matroid and support-descent
+experiments:
 
   1. FACTOR MATROIDS of Strassen's 7 terms, over Q, from the canonical forms
      in gadget_group.py (imported with output suppressed). For each factor
@@ -41,7 +41,7 @@ central claims (audit-1.md, Findings E/F):
 
 Everything here is exact rational arithmetic; random transforms use a fixed
 seed and are re-inverted exactly (Fractions), so failures cannot hide in
-rounding.  Run:  python audit1_factor_matroids.py   (and python -O).
+rounding. Run: `python factor_matroids.py` (and `python -O factor_matroids.py`).
 """
 
 import contextlib, io, itertools, random
@@ -408,8 +408,8 @@ require(circuits_of(bad_a_vecs) != circuits_of(mats["A"]),
 print("  zero-vector matroid mutation changes the circuit set  [negative control ok]")
 
 print()
-print("REGISTERED PHASE-0 FIXTURE CHECKS: PASS")
-print("  - rank-4 factor matroids with the review's exact circuit tables")
+print("FACTOR-MATROID CHECKS: PASS")
+print("  - rank-4 factor matroids with the exact circuit tables")
 print("  - graphic model K_{2,3}+edge certified on all 128 subsets per factor")
 print("  - labeled Strassen-fixture colored union = K_{3,3}; rim = Hamiltonian 6-cycle")
 print("  - quiver rank profiles M1=(2,2,2), M2..M7=(1,1,1)")

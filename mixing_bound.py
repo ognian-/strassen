@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """
-mixing_bound.py -- Step 10 (plan-2.md): spectral and stationary-rarity probes.
+mixing_bound.py -- spectral and stationary-rarity probes.
 
-Plan sec.5/(5): ergodic theory is "obstruction theory for SEARCH, not
-classification." The short-syzygy random walk on the finite abelian group
+Here ergodic theory is an obstruction theory for search, not classification.
+The short-syzygy random walk on the finite abelian group
 F_2^|U| (step set = the 34 500 wt-3/4 syzygies) is a Markov chain; Diaconis
 theory says its eigenvalues are CHARACTER AVERAGES over the step set. This
 script computes exact weight-1 modes, sampled modes, and a stationary-measure

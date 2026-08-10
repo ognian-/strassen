@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
-"""
-lift_check.py -- the GF(2) -> Q/classical validity gate (correction #3, DELIVERED).
+"""GF(2)-to-Q signed-lift experiments.
 
 All search in this project is over GF(2): a "solution" is a SET of gadgets whose
 masks XOR to the goal. That is a PARITY identity, not a tensor identity. Over Q
@@ -9,7 +8,7 @@ linear forms (with those supports) and scalars whose rank-1 tensors sum to the
 goal tensor <n,n,n>. Signs are essential: e.g. Strassen's M5 contributes -1 to
 C11 but +1 to C12, which a single per-gadget scalar cannot represent.
 
-This file (review fix #3):
+This file:
   * shows the uniform-sign lift is INCONSISTENT (the gate fires) -- necessity;
   * provides a GENERAL +-1-form signed-lift solver: given a support set, search
     per-form sign assignments (gauge-fixed) for one under which the signed
@@ -20,8 +19,8 @@ This file (review fix #3):
     gadgets) the same +-1-form problem is the SAT/ILP instance to ship.
   * verifies a deliberately incomplete support is REJECTED (inconsistent).
 
-Status reframe (was "done"; accurate: "necessity shown + solver delivered;
-U3 SAT/ILP instantiation open").
+The necessity check and U2 solver are implemented; a U3 SAT/ILP instance
+remains open.
 
 Position indexing matches gadget_universe.build_universe exactly
 (per-side index i*n+j, N2=n*n) and is self-checked against masks[].

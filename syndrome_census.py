@@ -1,10 +1,9 @@
 #!/usr/bin/env python3
-"""Exact syndrome-valid finite censuses for Plan-5 Phase 4.
+"""Exact syndrome-valid finite censuses.
 
-This module counts the affine target-syndrome coset.  Its numbers are not
-ordinary code shells, matroid specializations, or arbitrary-subset counts.
-The canonical base calculation is confined to ``build_universe(2, cap=2)``
-and the verified 16-element goal-isotropy action.
+This module counts the affine target-syndrome coset, not ordinary code shells,
+matroid specializations, or arbitrary-subset counts. The base calculation uses
+``build_universe(2, cap=2)`` and the verified 16-element goal-isotropy action.
 """
 
 from __future__ import annotations
@@ -13,7 +12,6 @@ import itertools
 import json
 from collections import Counter, defaultdict
 from functools import lru_cache
-from hashlib import sha256
 from math import comb, factorial
 from pathlib import Path
 from typing import Iterable
@@ -36,11 +34,6 @@ TRIPLE_FRONTIER = comb(1000, 3)
 TRIPLE_FRONTIER_CAP = 5_000_000
 K2_LEVEL_COLUMNS = 1_000_000
 K2_GROUP_ORDER = 16 ** 2 * factorial(2)
-REPORT_SCHEMA_VERSION = 1
-COVERAGE_COMMANDS = (
-    "python p5_phase4_checks.py", "python -O p5_phase4_checks.py",
-)
-
 
 class SyndromeCensusError(ValueError):
     """A census input, certificate, or resource contract is invalid."""
@@ -49,17 +42,6 @@ class SyndromeCensusError(ValueError):
 def require(condition: bool, message: str) -> None:
     if not condition:
         raise SyndromeCensusError(message)
-
-
-def canonical_json_bytes(value: object) -> bytes:
-    # Insertion order is part of the report contract: machine reports declare
-    # the family in their first field before any numeric payload.
-    return (json.dumps(value, sort_keys=False, indent=2, ensure_ascii=True)
-            + "\n").encode("ascii")
-
-
-def canonical_json_sha256(value: object) -> str:
-    return sha256(canonical_json_bytes(value)).hexdigest()
 
 
 def _strict_int(value: object, label: str, *, lower: int = 0,
@@ -628,166 +610,47 @@ def k2_certificate() -> dict[str, object]:
     }
 
 
-def coverage_ledger(base: dict[str, object], k2: dict[str, object]) -> dict[str, object]:
-    base_term_ids = [record["term_id"] for record in base["fixed_terms"]]
-    k2_term_ids = [record["term_id"] for record in k2["terms"]]
-    slices = []
-    for weight in range(5):
-        slices.append({
-            "coverage_id": f"BASE-W{weight}", "level": 1, "weight": weight,
-            "status": "exact", "commands": list(COVERAGE_COMMANDS),
-            "universe_id": BASE_UNIVERSE_ID, "term_domain_id": "BASE-G16",
-            "identity_status": "exact", "nonidentity_status": "exact",
-            "cap": None, "unexplored_frontier": [],
-        })
-        slices.append({
-            "coverage_id": f"K1-W{weight}", "level": 1, "weight": weight,
-            "status": "exact", "commands": list(COVERAGE_COMMANDS),
-            "universe_id": "RR-P7-SYNDROME-TOWER-CENSUS/K1-SOLVED-WEIGHTS-UNIVERSE",
-            "term_domain_id": "BASE-G16", "identity_status": "exact",
-            "nonidentity_status": "exact", "cap": None,
-            "unexplored_frontier": [],
-        })
-    for weight in (5, 6):
-        slices.append({
-            "coverage_id": f"BASE-W{weight}", "level": 1, "weight": weight,
-            "status": "capped-inconclusive",
-            "commands": list(COVERAGE_COMMANDS),
-            "universe_id": "RR-P0-CENSUS-VALID/U2-GF2-W5-6-UNIVERSE",
-            "term_domain_id": "BASE-G16", "identity_status": "capped-inconclusive",
-            "nonidentity_status": "open",
-            "cap": {"triple_frontier": TRIPLE_FRONTIER_CAP},
-            "unexplored_frontier": [{
-                "kind": "all unordered distinct triples",
-                "count": TRIPLE_FRONTIER,
-            }],
-        })
-    slices.extend((
-        {
-            "coverage_id": "BASE-W7", "level": 1, "weight": 7,
-            "status": "open", "commands": list(COVERAGE_COMMANDS),
-            "universe_id": "RR-P0-CENSUS-VALID/U2-GF2-W7-UNIVERSE",
-            "term_domain_id": "BASE-G16", "identity_status": "open",
-            "nonidentity_status": "open", "cap": None,
-            "unexplored_frontier": [{"kind": "complete W7 coefficient", "count": None}],
-        },
-        {
-            "coverage_id": "K1-WGE5", "level": 1, "weight": ">=5",
-            "status": "open", "commands": list(COVERAGE_COMMANDS),
-            "universe_id": "RR-P7-SYNDROME-TOWER-CENSUS-UNIVERSE",
-            "term_domain_id": "BASE-G16", "identity_status": "open",
-            "nonidentity_status": "open", "cap": None,
-            "unexplored_frontier": [{"kind": "all K1 weights >=5", "count": None}],
-        },
-    ))
-    for weight in range(4):
-        slices.append({
-            "coverage_id": f"K2-W{weight}", "level": 2, "weight": weight,
-            "status": "exact", "commands": list(COVERAGE_COMMANDS),
-            "universe_id": "RR-P7-SYNDROME-TOWER-CENSUS/K2-WLE3-UNIVERSE",
-            "term_domain_id": "K2-WREATH-512", "identity_status": "exact",
-            "nonidentity_status": "exact", "cap": None,
-            "unexplored_frontier": [],
-        })
-    slices.extend((
-        {
-            "coverage_id": "K2-WGE4", "level": 2, "weight": ">=4",
-            "status": "open", "commands": list(COVERAGE_COMMANDS),
-            "universe_id": "RR-P7-SYNDROME-TOWER-CENSUS-UNIVERSE",
-            "term_domain_id": "K2-WREATH-512", "identity_status": "open",
-            "nonidentity_status": "open", "cap": None,
-            "unexplored_frontier": [{"kind": "all K2 weights >=4", "count": None}],
-        },
-        {
-            "coverage_id": "KGE3-ALL-WEIGHTS", "level": ">=3", "weight": "all",
-            "status": "open", "commands": list(COVERAGE_COMMANDS),
-            "universe_id": "RR-P7-SYNDROME-TOWER-CENSUS-UNIVERSE",
-            "term_domain_id": "UNREGISTERED-HIGHER-LEVEL", "identity_status": "open", "nonidentity_status": "open",
-            "cap": None,
-            "unexplored_frontier": [{"kind": "all levels k>=3 and all weights", "count": None}],
-        },
-    ))
-    return {
-        "family": FAMILY,
-        "schema_version": REPORT_SCHEMA_VERSION,
-        "ledger_schema": "P5-COVERAGE-LEDGER-V1",
-        "declared_slice_ids": [record["coverage_id"] for record in slices],
-        "slices": slices,
-        "term_domains": {
-            "BASE-G16": {
-                "group_order": 16, "identity_term_id": next(
-                    record["term_id"] for record in base["fixed_terms"]
-                    if record["identity"]),
-                "term_ids": base_term_ids,
-            },
-            "K2-WREATH-512": {
-                "group_order": K2_GROUP_ORDER, "term_ids": k2_term_ids,
-            },
-            "UNREGISTERED-HIGHER-LEVEL": {
-                "group_order": None,
-                "term_ids": [],
-                "reason": "higher-level term domains remain OPEN and undeclared",
-            },
-        },
-    }
-
-
 @lru_cache(maxsize=1)
-def phase4_payloads() -> tuple[dict[str, object], dict[str, object]]:
+def census_results() -> tuple[dict[str, object], dict[str, object]]:
+    """Return exact results and a compact statement of computed coverage."""
+
     base = base_census()
     toys = toy_regressions()
     k2 = k2_certificate()
-    coverage = coverage_ledger(base, k2)
+    coverage = {
+        "base_exact_weights": [0, 1, 2, 3, 4],
+        "base_capped_weights": {
+            "weights": [5, 6],
+            "triple_frontier": TRIPLE_FRONTIER,
+            "work_cap": TRIPLE_FRONTIER_CAP,
+        },
+        "base_open_from_weight": 7,
+        "k1_exact_weights": [0, 1, 2, 3, 4],
+        "k2_exact_weights": [0, 1, 2, 3],
+        "k2_open_from_weight": 4,
+        "higher_levels_open_from": 3,
+    }
     report = {
         "family": FAMILY,
-        "schema_version": REPORT_SCHEMA_VERSION,
-        "deliverable_id": "P5A-SYNDROME-CENSUS",
-        "scope": "GF(2), n=2, support-cap-two affine target-syndrome coset and declared K1/K2 slices",
-        "theorem_tag": "[THM P5-SYNDROME-CENSUS/U2-GF2-WLE4-K1-K2]",
+        "scope": (
+            "GF(2), n=2, support-cap-two target-syndrome coset and "
+            "the declared k=1,2 product-action slices"
+        ),
         "base": base,
         "toy_regressions": toys,
         "tower": {
             "k1": {
-                "mirrors_base_exact_weights": [0, 1, 2, 3, 4],
                 "identity_coefficients_w0_w4": base["identity"]["coefficients"],
                 "fixed_terms": base["fixed_terms"],
                 "burnside": base["burnside"],
-                "terminal": "THM",
             },
             "k2": k2,
-            "higher_levels": "OPEN",
         },
-        "coverage_sha256": canonical_json_sha256(coverage),
-        "terminal_records": [
-            {
-                "row_id": "RR-P0-CENSUS-VALID/U2-GF2-WLE4",
-                "terminal": "THM", "parent_promotion": False,
-            },
-            {
-                "row_id": "RR-P0-CENSUS-VALID/U2-GF2-W5-6",
-                "terminal": "EXP_INCONCLUSIVE", "parent_promotion": False,
-            },
-            {
-                "row_id": "RR-P7-SYNDROME-TOWER-CENSUS/K1-SOLVED-WEIGHTS",
-                "terminal": "THM", "parent_promotion": False,
-            },
-            {
-                "row_id": "RR-P7-SYNDROME-TOWER-CENSUS/K2-WLE3",
-                "terminal": "THM", "parent_promotion": False,
-            },
-        ],
-        "open_boundaries": [
-            "RR-P0-CENSUS-VALID", "RR-P0-CENSUS-VALID/U2-GF2-W5-6",
-            "RR-P0-CENSUS-VALID/U2-GF2-W7",
-            "RR-P7-WEIGHT6-CERTIFIED-EXCLUSION/U2-GF2-CHART",
-            "P5-SUPPORT-CAP2-EXACT-VALUE/U2-GF2-CHART",
-            "RR-P7-ANALYTICAL-WEIGHT6-EXCLUSION",
-            "RR-P7-SYNDROME-TOWER-CENSUS", "RR-P7-TOWER-ASYMPTOTICS",
-            "all K2 weights >=4 and all tower levels k>=3",
-        ],
-        "forbidden_promotions": [
-            "matroid or code weight enumerator", "field-complete GF(2) rank value",
-            "other fields or support caps", "intrinsic or analytical exclusion",
+        "coverage": coverage,
+        "nonclaims": [
+            "not a matroid or ordinary code weight enumerator",
+            "not a result over other fields or support caps",
+            "not a complete census above the listed exact weights",
         ],
     }
     return report, coverage
@@ -795,7 +658,7 @@ def phase4_payloads() -> tuple[dict[str, object], dict[str, object]]:
 
 def main() -> None:
     print(FAMILY)
-    report, coverage = phase4_payloads()
+    report, coverage = census_results()
     base = report["base"]
     k2 = report["tower"]["k2"]
     print("base W0-W4:", *base["identity"]["coefficients"])
@@ -804,10 +667,10 @@ def main() -> None:
     print("K1 W0-W4:", *report["tower"]["k1"]["identity_coefficients_w0_w4"])
     print("K2 W0-W3:", *k2["identity_coefficients_w0_w3"],
           f"({k2['term_count']}/512 terms)")
-    print(f"W5/W6: EXP_INCONCLUSIVE — triple frontier {TRIPLE_FRONTIER} exceeds "
+    print(f"W5/W6: bounded frontier — {TRIPLE_FRONTIER} triples exceed "
           f"cap {TRIPLE_FRONTIER_CAP}")
     print("W7 and higher tower slices: OPEN")
-    print("coverage slices:", len(coverage["slices"]))
+    print("coverage:", coverage)
 
 
 if __name__ == "__main__":

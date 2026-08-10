@@ -276,7 +276,7 @@ def build_report() -> dict[str, object]:
             "complete K3,3 case/transport coverage changed")
     rim = _optional_rim_noninvariance(reconstructions[0], representative_triple)  # type: ignore[arg-type]
     return {
-        "schema": "P5-GF2-K33-RECONSTRUCTION-V1",
+        "schema": "GF2-K33-RECONSTRUCTION-V1",
         "classification_cases": len(orbit),
         "legal_factor_permutations": len(legal_orders),
         "simultaneous_automorphisms_per_case": 6,

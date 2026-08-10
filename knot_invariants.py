@@ -5,7 +5,7 @@ knot_invariants.py -- historical support-Gram diagnostics in a fixed chart.
 Despite the legacy filename, this module does not construct an embedded link
 or prove Reidemeister invariance. Every matrix and graph below is a statistic
 of the chosen support representative and need not descend to algorithm
-equivalence (see audit-1-errata.md).
+equivalence.
 
   A. SUPPORT GRAM FORM of a representative: L[i,j] = pop(m_i & m_j)
      (shared cells; diagonal = support size). Diagnostics: determinant,
@@ -182,7 +182,7 @@ if "--experiment" in sys.argv:
 else:
     print("  (i)/(ii) bounded restart experiment skipped (use --experiment);")
     print("           its negative outcome is not part of the exact gate.")
-# (iii) CERTIFIED beam decomposition (review correction): a BFS/beam search WITH
+# (iii) Certified beam decomposition: a BFS/beam search with
 # back-pointers over the same 34 500 moves finds d* = XOR of 11 short syzygies;
 # the persisted witness u_dstar_witness.pkl is verified here: every element is a
 # genuine syzygy (eps=0) and their XOR equals d*. Restart searches (i)/(ii)

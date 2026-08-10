@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Exact Plan-5 Phase-1 modular orbit and fixed-point certificates.
+"""Exact modular orbit, fixed-space, and tangent calculations.
 
 The acting group is not assumed in advance.  ``build_report`` first runs the
 epsilon-equivariance gate on every one of the sixteen declared paired gadget /
@@ -43,8 +43,6 @@ from secondary_syzygies import (
 from uniform_search import strassen_keys
 
 
-ROOT = Path(__file__).resolve().parent
-DEFAULT_REPORT = ROOT / "evidence" / "p5-phase-1-symmetry.json"
 # The proper-residual fixture can have 34,500 singleton atom-orbit records.
 # The cap covers that worst supported residual report while remaining finite.
 MAX_REPORT_BYTES = 64 * 1024 * 1024
@@ -64,7 +62,7 @@ EXPECTED_DSTAR_BASIS_SUPPORT = 25
 
 
 class SymmetryVerificationError(ValueError):
-    """A Phase-1 action, orbit, fixed-space, or report certificate is invalid."""
+    """An action, orbit, fixed-space, or report calculation is invalid."""
 
 
 def require(condition: bool, message: str) -> None:
@@ -81,7 +79,7 @@ def _canonical_hash(value: object) -> str:
 
 def _permutation_hash(permutation: Sequence[int], width: int) -> str:
     digest = sha256()
-    digest.update(b"P5A-phase1-permutation-v1\0")
+    digest.update(b"symmetry-permutation-v1\0")
     digest.update(len(permutation).to_bytes(8, "little"))
     for value in permutation:
         digest.update(int(value).to_bytes(width, "little"))
@@ -90,7 +88,7 @@ def _permutation_hash(permutation: Sequence[int], width: int) -> str:
 
 def _member_hash(members: Sequence[int]) -> str:
     digest = sha256()
-    digest.update(b"P5A-phase1-orbit-members-v1\0")
+    digest.update(b"symmetry-orbit-members-v1\0")
     for member in members:
         digest.update(int(member).to_bytes(4, "little"))
     return digest.hexdigest()
@@ -135,7 +133,7 @@ def _transpose_bit_columns(
 ) -> tuple[int, ...]:
     """Transpose bit-packed columns to exact bit-packed rows.
 
-    Large Phase-1 maps have at most 1,000 ambient rows but as many as 34,500
+    Large symmetry maps have at most 1,000 ambient rows but as many as 34,500
     columns.  Transposition lets both rank paths eliminate at most 1,000 rows.
     """
 
@@ -482,7 +480,7 @@ def _actual_group_record(
     require(len(goal_covering) == GOAL_COVERING_COUNT,
             "goal-covering domain no longer has 448 gadgets")
     return {
-        "group_id": "P5A-PHASE1-ACTUAL-GROUP",
+        "group_id": "U2-GF2-RESIDUAL-GROUP",
         "source_declared_group": DECLARED_GROUP_NAME,
         "order": len(residual),
         "element_labels": [f"g{index:02d}" for index in residual],
@@ -1239,7 +1237,7 @@ def _gf2_tangent_data() -> dict[str, object]:
                   "orbit_tangent_rank": tangents.tangent_rank,
                   "first_order_quotient_dimension": quotient}
     return {
-        "row_id": "RR-P0-DEFORMATION-TO-MODULI/GF2-TANGENT-RECOMPUTE",
+        "experiment": "GF2 Strassen tangent recomputation",
         "coefficient_field": "GF(2)",
         "characteristic": 2,
         "matrix_format": "<2,2,2>",
@@ -1250,12 +1248,12 @@ def _gf2_tangent_data() -> dict[str, object]:
         "jacobian_nullity": jacobian.nullity,
         "jacobian_rows_hex": [format(row, "x") for row in jacobian_rows],
         "jacobian_rows_sha256": _binary_rows_hash(
-            jacobian_rows, jacobian.variable_count, b"P5A-GF2-Jacobian"
+            jacobian_rows, jacobian.variable_count, b"GF2-Jacobian"
         ),
         "jacobian_kernel_basis_hex": [format(vector, "x")
                                       for vector in kernel_vectors],
         "jacobian_kernel_basis_sha256": _binary_rows_hash(
-            kernel_vectors, jacobian.variable_count, b"P5A-GF2-Jacobian-kernel"
+            kernel_vectors, jacobian.variable_count, b"GF2-Jacobian-kernel"
         ),
         "jacobian_variable_order": [variable.label for variable in jacobian.variables],
         "declared_action_scope": "term gauges and P/Q/R sandwich Lie generators",
@@ -1282,14 +1280,10 @@ def _gf2_tangent_data() -> dict[str, object]:
             "inherited_as_GF2_claim": False,
             "comparison_is_data_only": True,
         },
-        "phase_6_consumer": {
-            "row_id": "RR-P5-TANGENT-STABILIZER-DECOMPOSITION",
-            "state": "OPEN",
+        "open_stabilizer_question": {
             "prerequisite": "ambient GF(2) point-stabilizer enumeration",
         },
-        "parent_row": {
-            "row_id": "RR-P0-DEFORMATION-TO-MODULI",
-            "state": "OPEN",
+        "open_moduli_question": {
             "local_or_coarse_moduli_dimension_claimed": False,
         },
         "scope": SCOPE_STATEMENT,
@@ -1368,10 +1362,6 @@ def build_report_for_declared_action(
     tangent_data = _gf2_tangent_data()
     report: dict[str, object] = {
         "schema_version": REPORT_SCHEMA_VERSION,
-        "deliverable_id": "P5A-SYMMETRY",
-        "phase": 1,
-        "implementation_state": "implemented_pending_independent_review",
-        "review_state": "pending",
         "scope_statement": SCOPE_STATEMENT,
         "coefficient_field": "GF(2)",
         "characteristic": 2,
@@ -1390,10 +1380,10 @@ def build_report_for_declared_action(
             ),
             "higher_relation_scope": relation_certificate.scope,
         },
-        "research_boundaries": {
-            "RR-P5-MODULE-LIFTS": "OPEN",
-            "RR-P0-DEFORMATION-TO-MODULI": "OPEN",
-            "RR-P5-TANGENT-STABILIZER-DECOMPOSITION": "OPEN until Phase 6",
+        "open_questions": {
+            "module_lifts": True,
+            "deformation_to_moduli": True,
+            "tangent_stabilizer_decomposition": True,
             "rational_or_integral_module_lift_claimed": False,
             "full_tensor_stabilizer_claimed": False,
             "Brauer_character_claimed": False,
@@ -1409,19 +1399,14 @@ def build_report_for_declared_action(
             "floating_and_nonfinite_numbers_rejected": True,
             "recursive_exact_types_and_keys_required": True,
         },
-        "commands": [
-            "python symmetry_decomposition.py --verify-report evidence/p5-phase-1-symmetry.json",
-            "python -O symmetry_decomposition.py --verify-report evidence/p5-phase-1-symmetry.json",
-            "python p5_phase1_checks.py",
-            "python -O p5_phase1_checks.py",
-        ],
+        "command": "python symmetry_decomposition.py",
     }
     _scan_claim_language(report)
     return report
 
 
 def build_report() -> dict[str, object]:
-    """Recompute the production Phase-1 report from primary certified data."""
+    """Recompute the complete report from primary finite data."""
 
     action, masks, goal = _build_u2_isotropy()
     return build_report_for_declared_action(
@@ -1445,9 +1430,9 @@ def verify_report_against_expected(report: object, expected: object) -> None:
     34,500-atom construction in the same process.
     """
 
-    require(type(report) is dict, "Phase-1 report root must be a strict object")
+    require(type(report) is dict, "symmetry report root must be a strict object")
     require(type(expected) is dict,
-            "exact Phase-1 comparison report must be a strict object")
+            "exact symmetry comparison report must be a strict object")
     _scan_claim_language(report)
     _strict_report_match(report, expected)
 
@@ -1492,7 +1477,7 @@ def _duplicate_rejecting_object(pairs: list[tuple[str, object]]) -> dict[str, ob
     for key, value in pairs:
         if key in output:
             raise SymmetryVerificationError(
-                f"duplicate JSON object key in Phase-1 report: {key!r}"
+                f"duplicate JSON object key in symmetry report: {key!r}"
             )
         output[key] = value
     return output
@@ -1500,13 +1485,13 @@ def _duplicate_rejecting_object(pairs: list[tuple[str, object]]) -> dict[str, ob
 
 def _reject_json_float(token: str) -> object:
     raise SymmetryVerificationError(
-        f"floating JSON number is forbidden in Phase-1 report: {token!r}"
+        f"floating JSON number is forbidden in symmetry report: {token!r}"
     )
 
 
 def _reject_json_constant(token: str) -> object:
     raise SymmetryVerificationError(
-        f"nonfinite JSON number is forbidden in Phase-1 report: {token!r}"
+        f"nonfinite JSON number is forbidden in symmetry report: {token!r}"
     )
 
 
@@ -1514,28 +1499,28 @@ def _parse_bounded_json_int(token: str) -> int:
     digits = token[1:] if token.startswith("-") else token
     if len(digits) > MAX_JSON_INTEGER_DIGITS:
         raise SymmetryVerificationError(
-            "integer token exceeds the Phase-1 report digit cap"
+            "integer token exceeds the symmetry-report digit cap"
         )
     try:
         return int(token)
     except ValueError as exc:
         raise SymmetryVerificationError(
-            f"malformed integer token in Phase-1 report: {token!r}"
+            f"malformed integer token in symmetry report: {token!r}"
         ) from exc
 
 
 def _bounded_regular_bytes(path: Path) -> bytes:
-    require(isinstance(path, Path), "Phase-1 report path must be a Path")
+    require(isinstance(path, Path), "symmetry report path must be a Path")
     try:
         metadata = path.lstat()
     except OSError as exc:
         raise SymmetryVerificationError(
-            f"could not inspect Phase-1 report {path}"
+            f"could not inspect symmetry report {path}"
         ) from exc
     require(stat.S_ISREG(metadata.st_mode),
-            "Phase-1 report must be a regular non-symlink file")
+            "symmetry report must be a regular non-symlink file")
     require(metadata.st_size <= MAX_REPORT_BYTES,
-            f"Phase-1 report exceeds the {MAX_REPORT_BYTES}-byte input cap")
+            f"symmetry report exceeds the {MAX_REPORT_BYTES}-byte input cap")
 
     flags = os.O_RDONLY
     flags |= getattr(os, "O_CLOEXEC", 0)
@@ -1544,14 +1529,14 @@ def _bounded_regular_bytes(path: Path) -> bytes:
         descriptor = os.open(path, flags)
     except OSError as exc:
         raise SymmetryVerificationError(
-            f"could not open Phase-1 report {path}"
+            f"could not open symmetry report {path}"
         ) from exc
     try:
         opened_metadata = os.fstat(descriptor)
         require(stat.S_ISREG(opened_metadata.st_mode),
-                "opened Phase-1 report is not a regular file")
+                "opened symmetry report is not a regular file")
         require(opened_metadata.st_size <= MAX_REPORT_BYTES,
-                f"Phase-1 report exceeds the {MAX_REPORT_BYTES}-byte input cap")
+                f"symmetry report exceeds the {MAX_REPORT_BYTES}-byte input cap")
         chunks: list[bytes] = []
         bytes_read = 0
         while bytes_read <= MAX_REPORT_BYTES:
@@ -1564,17 +1549,17 @@ def _bounded_regular_bytes(path: Path) -> bytes:
             chunks.append(chunk)
             bytes_read += len(chunk)
         require(bytes_read <= MAX_REPORT_BYTES,
-                f"Phase-1 report exceeds the {MAX_REPORT_BYTES}-byte input cap")
+                f"symmetry report exceeds the {MAX_REPORT_BYTES}-byte input cap")
         return b"".join(chunks)
     except OSError as exc:
         raise SymmetryVerificationError(
-            f"could not read Phase-1 report {path}"
+            f"could not read symmetry report {path}"
         ) from exc
     finally:
         os.close(descriptor)
 
 
-def load_report(path: Path = DEFAULT_REPORT) -> dict[str, object]:
+def load_report(path: Path) -> dict[str, object]:
     try:
         payload = _bounded_regular_bytes(path)
         text = payload.decode("utf-8", errors="strict")
@@ -1589,18 +1574,18 @@ def load_report(path: Path = DEFAULT_REPORT) -> dict[str, object]:
         raise
     except (UnicodeDecodeError, json.JSONDecodeError, RecursionError, ValueError) as exc:
         raise SymmetryVerificationError(
-            f"could not decode Phase-1 report {path} as strict UTF-8 JSON"
+            f"could not decode symmetry report {path} as strict UTF-8 JSON"
         ) from exc
-    require(type(data) is dict, "Phase-1 report root must be an object")
+    require(type(data) is dict, "symmetry report root must be an object")
     return data
 
 
-def write_report(path: Path = DEFAULT_REPORT) -> dict[str, object]:
+def write_report(path: Path) -> dict[str, object]:
     report = build_report()
     path.parent.mkdir(parents=True, exist_ok=True)
     encoded = (json.dumps(report, indent=2, sort_keys=True) + "\n").encode("utf-8")
     require(len(encoded) <= MAX_REPORT_BYTES,
-            "generated Phase-1 report exceeds its own input byte cap")
+            "generated symmetry report exceeds its own input byte cap")
     path.write_bytes(encoded)
     return report
 
@@ -1631,7 +1616,7 @@ def _summary(report: dict[str, object]) -> str:
     atoms = report["move_atom_orbits"]
     tangent = report["gf2_brent_tangent_recomputation"]
     return (
-        f"P5A Phase 1 computational certificate: PASS; "
+        f"symmetry computation: PASS; "
         f"actual group order={group['order']}; "
         f"gadget/goal orbits={points['full_gadget_domain']['orbit_count']}/"
         f"{points['goal_covering_domain']['orbit_count']}; atom orbits="
@@ -1644,8 +1629,8 @@ def _summary(report: dict[str, object]) -> str:
 def main(argv: Sequence[str] | None = None) -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     group = parser.add_mutually_exclusive_group()
-    group.add_argument("--write-report", nargs="?", const=str(DEFAULT_REPORT))
-    group.add_argument("--verify-report", nargs="?", const=str(DEFAULT_REPORT))
+    group.add_argument("--write-report", metavar="PATH")
+    group.add_argument("--verify-report", metavar="PATH")
     args = parser.parse_args(argv)
     if args.write_report is not None:
         report = write_report(Path(args.write_report))

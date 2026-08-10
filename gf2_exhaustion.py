@@ -466,7 +466,7 @@ def verify_certificate(path: Path = DEFAULT_CERTIFICATE) -> dict[str, object]:
     ordered_count = len(solutions) * 5_040
     require(ordered_count == 181_440, "ordered rank-seven presentation count changed")
     return {
-        "schema": "P5-GF2-EXHAUSTION-V1",
+        "schema": "GF2-EXHAUSTION-V1",
         "certificate": path.name,
         "certificate_sha256": digest.hexdigest(),
         "certificate_bytes": size,

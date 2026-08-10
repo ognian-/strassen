@@ -44,7 +44,7 @@ MAX_DEFORMATION_STABILIZER_BASIS_CELLS = 100_000
 JACOBIAN_CONSTRUCTION = "direct_symbolic_partial_derivatives_of_Brent_coefficients"
 ACTION_SCOPE = "declared_term_gauge_and_sandwich_infinitesimal_action"
 DENSE_DEFORMATION_SCOPE = (
-    "bounded_dense_Phase3_only;_future_Phase6_729x621_systems_require_a_separate_"
+    "bounded_dense_small_systems_only;_729x621_systems_require_a_separate_"
     "sparse_or_fraction_free_path"
 )
 
@@ -72,7 +72,7 @@ def deformation_resource_preflight(
     The work models are conservative cubic Gaussian-elimination upper bounds.
     Certificate factories perform one Jacobian elimination and one combined
     action-rank/parameter-kernel elimination; they do not repeat those in a
-    second validation pass.  Larger Phase-6 systems need a separate sparse or
+    second validation pass. Larger systems need a separate sparse or
     fraction-free implementation and are intentionally rejected here.
     """
 
@@ -184,7 +184,7 @@ def deformation_resource_preflight(
             "combined_action_rank_and_parameter_kernel": 1,
         },
         "scalability_scope": DENSE_DEFORMATION_SCOPE,
-        "future_Phase6_large_sparse_path_implemented_here": False,
+        "large_sparse_path_implemented_here": False,
     }
 
 

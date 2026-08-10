@@ -1,7 +1,7 @@
 """Exact intrinsic data for typed matrix-multiplication decompositions.
 
-This module contains the Layer-3 data which descends through the Phase-1
-equivalence action.  It deliberately does not inspect coordinate support.
+This module contains intrinsic data that descends through the declared
+equivalence action. It deliberately does not inspect coordinate support.
 Support-derived quantities live in :mod:`chart_statistics` and are marked
 ``chart_only`` there.
 

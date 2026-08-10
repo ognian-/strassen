@@ -1,12 +1,10 @@
 #!/usr/bin/env python3
 """
-syzygy_graph.py -- Plan 1, Step 1: cancellation-weighted short-syzygy move graph.
+syzygy_graph.py -- cancellation-weighted short-syzygy move graph.
 
-Universe construction and short-syzygy enumeration come from gadget_universe
-(deduplicated, shared with verify_review.py). This script builds the two move
-graphs, validates them, and PERSISTS the syzygy toggle vectors to
-u2_syzygies_w4.json so the guided beam (plan-1.md Step 5) can consume them
-without recomputing 34 500 syzygies each run.
+Universe construction and short-syzygy enumeration come from gadget_universe.
+This script builds the two move graphs, validates them, and persists the
+syzygy toggle vectors to u2_syzygies_w4.json for reuse by decoders.
 
   Gamma_canc : weighted graph, edge weight omega(g,g') = |m_g ∩ m_g'|  (shared faces)
   Gamma_syz  : subgraph of pairs co-occurring in a wt-3/4 syzygy (move skeleton)
@@ -57,7 +55,7 @@ span_short = gf2_rank(syz_vecs)
 rank_span = gadget_span_rank(masks, DIMT)
 ker_dim = N - rank_span
 
-print("\n--- (A) ground-truth agreement with plan-1.md sec.3.1 (deduplicated) ---")
+print("\n--- (A) exact short-shell ground truth (deduplicated) ---")
 print(f"eps injective (wt-2 syzygies = 0): {injective}")
 print(f"wt-3 syzygies = {len(w3_sets)}   (plan: 3000)")
 print(f"wt-4 syzygies = {len(w4_sets)}   (plan: 31500)")
@@ -260,4 +258,4 @@ print(f"  Strassen cancellation-rich vs random 7-sets: internal={st_tot} vs rand
 print("=> VERDICT: the skeleton FAITHFULLY RECORDS the face-cancellation structure")
 print("   (every shared face incl. the M3/M5 diagonal, and the wheel W_7 topology),")
 print("   but does NOT singularly point at Strassen (only top-tail vs random).")
-print("   Matches plan-1.md sec.3.1: Tool A is a move GENERATOR, not a destination.")
+print("   The short-syzygy graph is a move generator, not a destination signal.")

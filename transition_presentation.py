@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Independent certificates for the fixed Plan-5 transition presentation.
+"""Independent checks for the fixed U2 transition presentation.
 
 The mathematical proof is in ``transition_presentation.md``.  This module is
 an engineering verifier for its primary finite certificates; running it is not
@@ -47,7 +47,7 @@ TENSOR_MODULE_DIMENSION = 64
 SOLUTION_SPACE_DIMENSION = 936
 PATH_LENGTH = 11
 NEUTRAL_AT_NAIVE_COUNT = 24
-TRANSITION_THEOREM_TAG = "[THM P5-TRANSITION-PRESENTATION/U2-GF2]"
+TRANSITION_THEOREM_TAG = "[THM TRANSITION-PRESENTATION/U2-GF2]"
 SCOPE = "GF(2), support-cap-2, n=2, fixed ordered 34,500-atom presentation"
 
 # The signed-lift signing problem is admitted only below these deterministic
@@ -811,7 +811,7 @@ def _solve_affine_sign_system(
 
 
 def _lift_payload_hash(lifts: Sequence[LiftedAtom], total_row_xors: int) -> str:
-    digest = sha256(b"P5-signed-atom-lifts-v1\0")
+    digest = sha256(b"signed-atom-lifts-v1\0")
     _require(type(total_row_xors) is int and total_row_xors >= 0,
              "lift payload has malformed aggregate work")
     digest.update(total_row_xors.to_bytes(8, "little"))
@@ -1035,58 +1035,47 @@ def verify_signed_lift_certificate(
         },
         "saturated_kernel_computed": False,
         "cokernel_or_torsion_computed": False,
-        "terminal": "EXP_INCONCLUSIVE",
-        "row_remains_open": "RR-P7-SIGNED-INTEGRAL-KERNELS/FIXED-PRESENTATION",
+        "global_integer_algebra_complete": False,
+        "open_question": "saturated integer kernel and Smith data",
         "partial_liftability_unsigned_experiment": False,
     }
 
 
 def integral_coverage_ledger(report: dict[str, object]) -> list[dict[str, object]]:
+    """Summarize which parts of the integral calculation are exact."""
+
     cap = report["integer_algebra_cap"]
-    return [{
-        "row_id": "RR-P7-SIGNED-INTEGRAL-KERNELS/FIXED-PRESENTATION",
-        "universe_id": "RR-P7-SIGNED-INTEGRAL-KERNELS/FIXED-PRESENTATION-UNIVERSE",
-        "branch_id": "ALL-ATOM-LIFTS",
-        "disposition": "exact-positive",
-        "cap": None,
-        "evidence": "34,500 deterministic signed-variant lift certificates",
-        "unexplored": [],
-    }, {
-        "row_id": "RR-P7-SIGNED-INTEGRAL-KERNELS/FIXED-PRESENTATION",
-        "universe_id": "RR-P7-SIGNED-INTEGRAL-KERNELS/FIXED-PRESENTATION-UNIVERSE",
-        "branch_id": "INTEGER-ZERO",
-        "disposition": "exact-positive",
-        "cap": None,
-        "evidence": "epsilon_Z checked coefficientwise on all 34,500 columns",
-        "unexplored": [],
-    }, {
-        "row_id": "RR-P7-SIGNED-INTEGRAL-KERNELS/FIXED-PRESENTATION",
-        "universe_id": "RR-P7-SIGNED-INTEGRAL-KERNELS/FIXED-PRESENTATION-UNIVERSE",
-        "branch_id": "SATURATED-KERNEL",
-        "disposition": "capped-inconclusive",
-        "cap": cap,
-        "evidence": "preflight rejects the 34,500-column matrix before exact algebra",
-        "unexplored": ["saturated integer kernel basis"],
-    }, {
-        "row_id": "RR-P7-SIGNED-INTEGRAL-KERNELS/FIXED-PRESENTATION",
-        "universe_id": "RR-P7-SIGNED-INTEGRAL-KERNELS/FIXED-PRESENTATION-UNIVERSE",
-        "branch_id": "COKERNEL-TORSION",
-        "disposition": "capped-inconclusive",
-        "cap": cap,
-        "evidence": "Smith/cokernel stage is downstream of the same failed preflight",
-        "unexplored": ["cokernel free rank", "Smith factors", "torsion"],
-    }]
+    return [
+        {
+            "branch": "all_atom_lifts",
+            "status": "exact",
+            "result": "34,500 deterministic signed-variant lifts",
+        },
+        {
+            "branch": "integer_zero",
+            "status": "exact",
+            "result": "epsilon_Z vanishes coefficientwise on every lifted atom",
+        },
+        {
+            "branch": "saturated_kernel",
+            "status": "capped",
+            "cap": cap,
+            "uncomputed": "saturated integer kernel basis",
+        },
+        {
+            "branch": "cokernel_torsion",
+            "status": "capped",
+            "cap": cap,
+            "uncomputed": ["cokernel free rank", "Smith factors", "torsion"],
+        },
+    ]
 
 
-def run_all_certificates() -> dict[str, object]:
+def transition_results() -> dict[str, object]:
     transition = verify_transition_bundle(transition_bundle())
     integral = verify_signed_lift_certificate(signed_lift_certificate())
     return {
         "schema_version": 1,
-        "deliverable_id": "P5A-TRANSITION-PRESENTATION",
-        "phase": 3,
-        "implementation_state": "round_1_repairs_implemented_pending_rereview",
-        "review_state": "not_clear_round_1_findings_open",
         "scope": SCOPE,
         "theorem_tag": TRANSITION_THEOREM_TAG,
         "bundle": transition,
@@ -1135,15 +1124,25 @@ def run_all_certificates() -> dict[str, object]:
             "exact_distance_minimum_claimed": False,
         },
         "integral_attempt": integral,
-        "integral_coverage_ledger": integral_coverage_ledger(integral),
+        "integral_result_scope": integral_coverage_ledger(integral),
         "checker_is_proof": False,
     }
 
 
 def main() -> None:
-    report = run_all_certificates()
-    print(json.dumps(report, sort_keys=True, separators=(",", ":")))
-    print("TRANSITION PRESENTATION CERTIFICATES PASS")
+    report = transition_results()
+    bundle = report["bundle"]
+    integral = report["integral_attempt"]
+    print(
+        "transition presentation: PASS; "
+        f"atoms={bundle['atom_count']}; boundary rank={bundle['all_atom_boundary_rank']}; "
+        f"R3={bundle['kernel_basis_dimension']}; short path={bundle['path_length']}"
+    )
+    print(
+        "integer lifts: "
+        f"{sum(integral['weight_coverage'].values())} atoms exact; "
+        "saturated kernel/Smith data open"
+    )
 
 
 if __name__ == "__main__":
@@ -1153,7 +1152,7 @@ if __name__ == "__main__":
 __all__ = [
     "LiftOccurrence", "LiftedAtom", "SignedLiftCertificate", "SignedVariant",
     "TransitionBundle", "TransitionVerificationError", "integral_coverage_ledger",
-    "load_primary_atoms", "run_all_certificates", "signed_lift_certificate",
+    "load_primary_atoms", "transition_results", "signed_lift_certificate",
     "signed_variant_basis", "transition_bundle", "verify_signed_lift_certificate",
     "verify_transition_bundle", "weight3_atom_word_for_boundary",
 ]

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Typed relation-bridge records for the fixed U2/GF(2) presentation.
 
-The six semantic registry branches contain seven concrete ``relations.py``
+The six semantic branches contain seven concrete ``relations.py``
 witness classes: orbit degeneration and border decomposition are both in the
 DEGENERATION branch.  A bridge record never changes the type or semantics of
 its primary witness.
@@ -10,7 +10,6 @@ its primary witness.
 from __future__ import annotations
 
 from dataclasses import dataclass
-import json
 
 from brent import (
     matrix_multiplication_target, naive_decomposition, strassen_decomposition,
@@ -486,7 +485,7 @@ def verify_bridge_record(record: RelationBridgeRecord) -> dict[str, object]:
     return result
 
 
-def bridge_coverage_ledger() -> list[dict[str, object]]:
+def bridge_inventory() -> list[dict[str, object]]:
     records = bridge_records()
     verified = tuple(verify_bridge_record(record) for record in records)
     by_branch: dict[str, list[str]] = {branch: [] for branch in SEMANTIC_BRANCHES}
@@ -496,14 +495,15 @@ def bridge_coverage_ledger() -> list[dict[str, object]]:
              and len(by_branch["DEGENERATION"]) == 2,
              "six-branch relation coverage is incomplete")
     return [{
-        "row_id": "RR-FOUNDATION-RELATION-BRIDGES/U2-GF2",
-        "universe_id": "RR-FOUNDATION-RELATION-BRIDGES/U2-GF2-UNIVERSE",
-        "branch_id": branch,
-        "disposition": "exact-positive",
-        "cap": None,
-        "evidence": by_branch[branch],
-        "unexplored": [],
+        "semantic_branch": branch,
+        "verified_witnesses": by_branch[branch],
     } for branch in SEMANTIC_BRANCHES]
+
+
+def bridge_coverage_ledger() -> list[dict[str, object]]:
+    """Compatibility alias for the compact mathematical inventory."""
+
+    return bridge_inventory()
 
 
 def relation_bridge_report() -> dict[str, object]:
@@ -519,7 +519,7 @@ def relation_bridge_report() -> dict[str, object]:
         "semantic_branches": list(SEMANTIC_BRANCHES),
         "concrete_witness_classes": [kind.__name__ for kind in WITNESS_TYPES],
         "records": list(records),
-        "coverage_ledger": bridge_coverage_ledger(),
+        "witness_inventory": bridge_inventory(),
         "gauge_isotropy_declared_pair_count": 2,
         "gauge_isotropy_pairs_with_reversible_words": 2,
         "certified_nonimplications": [
@@ -532,16 +532,19 @@ def relation_bridge_report() -> dict[str, object]:
             "pinned_path_total": transition["path_total_cost_effect"],
             "pinned_path_stepwise_monotone_claimed": False,
         },
-        "terminal": "THM",
-        "closed_child": "RR-FOUNDATION-RELATION-BRIDGES/U2-GF2",
-        "open_parent": "RR-FOUNDATION-RELATION-BRIDGES",
+        "fixed_u2_gf2_inventory_complete": True,
+        "general_relation_bridge_theorem_claimed": False,
     }
 
 
 def main() -> None:
-    print(json.dumps(relation_bridge_report(), sort_keys=True,
-                     separators=(",", ":")))
-    print("RELATION BRIDGES PASS")
+    report = relation_bridge_report()
+    print(
+        "relation bridges: PASS; "
+        f"{report['concrete_witness_class_count']} witness classes in "
+        f"{report['semantic_branch_count']} semantic branches"
+    )
+    print("fixed U2/GF(2) inventory complete; general-field bridge theorem open")
 
 
 if __name__ == "__main__":
@@ -551,5 +554,6 @@ if __name__ == "__main__":
 __all__ = [
     "BRIDGE_SCOPE", "RelationBridgeError", "RelationBridgeRecord",
     "SEMANTIC_BRANCHES", "WITNESS_TYPES", "bridge_coverage_ledger",
+    "bridge_inventory",
     "bridge_records", "relation_bridge_report", "verify_bridge_record",
 ]

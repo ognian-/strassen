@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Exact fixed-coset MacWilliams probes (plan-3, Step 11).
+"""Exact fixed-coset MacWilliams probes.
 
 This module has two deliberately separate jobs:
 

@@ -67,7 +67,7 @@ U2_EQUIVALENCE_ACTION = (
 
 
 class ClassificationError(ValueError):
-    """A Phase-5 classification record is malformed or outside its cap."""
+    """A classification record is malformed or outside its cap."""
 
 
 def _bounded_items(values: object, cap: int, label: str) -> tuple[object, ...]:

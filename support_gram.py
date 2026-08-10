@@ -39,11 +39,6 @@ MAX_VISUALIZATION_NODES = MAX_EXACT_GROUND_SIZE
 MAX_VISUALIZATION_EDGES = MAX_VISUALIZATION_NODES * (MAX_VISUALIZATION_NODES - 1) // 2
 MAX_VISUALIZATION_TEXT_LENGTH = 512
 VISUALIZATION_SCHEMA_VERSION = 1
-LEGACY_VISUALIZATION_ALIASES = (
-    "knot_invariants.py",
-    "linking_signed.py",
-    "laderman_link.py",
-)
 NON_QUOTIENT_QUANTITIES = (
     "rho",
     "support_gram_determinant",
@@ -342,7 +337,6 @@ class SupportGramVisualization:
             "quotient_invariant_status": {
                 name: False for name in NON_QUOTIENT_QUANTITIES
             },
-            "legacy_aliases": list(LEGACY_VISUALIZATION_ALIASES),
         }
         section_order = tuple(section.name for section in intrinsic_sections) + (
             "support_gram_visualization",
@@ -469,7 +463,7 @@ support_gram_visualization = build_support_gram_visualization
 
 
 __all__ = [
-    "LEGACY_VISUALIZATION_ALIASES", "MAX_VISUALIZATION_EDGES",
+    "MAX_VISUALIZATION_EDGES",
     "MAX_VISUALIZATION_NODES", "NON_QUOTIENT_QUANTITIES", "SupportGramEdge",
     "SupportGramError", "SupportGramNode", "SupportGramVerification",
     "SupportGramVisualization", "VISUALIZATION_SCHEMA_VERSION",

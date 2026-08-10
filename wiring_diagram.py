@@ -1,15 +1,10 @@
 #!/usr/bin/env python3
-"""Bounded exact-Q V1 wiring diagrams for Plan-5 Phase 5.
+"""Bounded exact-Q presentation-relative virtual wiring diagrams.
 
-The V1 construction is presentation-relative and follows the cancelled-face
-virtual route of Plan 2.  A Brent slot is one strand/fatgraph vertex.  A
-four-valent virtual crossing is created only when two slots contain the same
-expanded tensor coordinate with exactly opposite rational coefficients.
-
-Repeated incidences are paired deterministically, without reuse, inside each
-equal-magnitude coefficient bucket.  Collective cancellations using unequal
-magnitudes are deliberately outside V1 pairwise-crossing semantics.  Nothing
-in this module assigns a presentation-independent knot or link class.
+A Brent slot is one strand/fatgraph vertex. A four-valent virtual crossing is
+created only when two slots contain the same expanded tensor coordinate with
+opposite rational coefficients. Repeated incidences are paired deterministically
+without reuse. The module assigns no presentation-independent knot or link.
 """
 
 from __future__ import annotations
@@ -20,7 +15,6 @@ from hashlib import sha256
 from itertools import product
 import json
 from math import gcd
-from pathlib import Path
 from random import Random
 import re
 
@@ -37,8 +31,7 @@ from tensor_scheme import (
 
 
 DIAGRAM_FAMILY = "presentation-relative virtual wiring constructor"
-DIAGRAM_SCHEMA = "P5-WIRING-DIAGRAM-V1"
-COVERAGE_SCHEMA = "P5-COVERAGE-LEDGER-V1"
+DIAGRAM_SCHEMA = "WIRING-DIAGRAM-V1"
 CHART_FORMAT = MatrixFormat(2, 2, 2)
 CHART_DIMENSIONS = (4, 4, 4)
 MAX_DIAGRAM_TERMS = 64
@@ -48,9 +41,7 @@ MAX_IDENTIFIER_LENGTH = 96
 MAX_SHARED_FACE_INCIDENCES = 200_000
 PRODUCTION_PRESENTATION_CAP = 128
 CONSTRUCTOR_CAP_CONTRACT = (
-    "Phase-5 preregistered constructor execution cap: admit at most 128 "
-    "presentations; preflight witness 129 is not admitted; every unresolved "
-    "branch and frontier is ledgered exactly."
+    "Admit at most 128 presentations; preflight witness 129 is not admitted."
 )
 RANDOM_FIXTURE_COUNT = 24
 RANDOM_FIXTURE_SEED = 0x503505
@@ -755,11 +746,8 @@ def expected_move_table() -> tuple[dict[str, object], ...]:
             "expected move table lost or reordered an implemented generator")
     return tuple({
         "rewrite_kind": kind,
-        "expected_relation": relation,
-        "activation_prerequisite": "RR-P5-DIAGRAM-CONSTRUCTION/V1=THM",
-        "attempt_instantiated": False,
-        "executed_fixture_count": 0,
-        "attempt_terminal": None,
+        "candidate_relation": relation,
+        "tested": False,
     } for kind, relation in relations.items())
 
 
@@ -810,7 +798,8 @@ def _production_presentations(count: int) -> tuple[Decomposition, ...]:
 
 
 def constructor_attempt() -> tuple[dict[str, object], dict[str, object]]:
-    # Preflight witnesses the 129th presentation before any production build.
+    """Run the bounded constructor prefix and return a compact result."""
+
     preflight = _production_presentations(PRODUCTION_PRESENTATION_CAP + 1)
     admitted = preflight[:PRODUCTION_PRESENTATION_CAP]
     require(len(preflight) == 129 and len(admitted) == 128,
@@ -819,7 +808,6 @@ def constructor_attempt() -> tuple[dict[str, object], dict[str, object]]:
     component_totals = {branch: 0 for branch in CONSTRUCTOR_BRANCHES}
     for source in admitted:
         diagram = construct_wiring_diagram(source)
-        # This source-bound semantic verification is a production admission gate.
         verify_wiring_diagram(source, diagram)
         digests.append(diagram.source_sha256)
         component_totals["STRANDS"] += len(diagram.strands)
@@ -827,38 +815,19 @@ def constructor_attempt() -> tuple[dict[str, object], dict[str, object]]:
         component_totals["ROTATION-SYSTEM"] += len(diagram.vertices)
         component_totals["SIGN-DATA"] += len(diagram.signed_faces)
         component_totals["PD-EXPORT"] += len(diagram.pd_code)
-    prefix_digest = sha256("".join(digests).encode("ascii")).hexdigest()
-    implementation_sha256 = sha256(Path(__file__).read_bytes()).hexdigest()
+
     unexplored = [
-        "DECLARED-ENUMERATION-ORDINALS-GE-128",
-        "ALL-OTHER-EXACT-Q-IN-SCHEMA-PRESENTATIONS",
-        "EXACT-Q-SCALARS-ABOVE-256-BIT-NUMERATOR-OR-DENOMINATOR-ADMISSION",
-        "EXACT-Q-PRESENTATIONS-WITH-MORE-THAN-64-BRENT-SLOTS",
-        "EXACT-Q-PRESENTATIONS-OUTSIDE-THE-NONZERO-TERM-LOCUS",
+        "enumeration ordinals at least 128",
+        "other exact-Q presentations within the input schema",
+        "scalars above the 256-bit admission bound",
+        "presentations with more than 64 slots",
     ]
-    ledger_entries = [{
-        "row_id": "RR-P5-DIAGRAM-CONSTRUCTION/V1",
-        "universe_id": "RR-P5-DIAGRAM-CONSTRUCTION/V1-UNIVERSE",
-        "branch_id": branch,
-        "disposition": "capped-inconclusive",
-        "cap": CONSTRUCTOR_CAP_CONTRACT,
-        "evidence": [{
-            "path": "wiring_diagram.py",
-            "sha256": implementation_sha256,
-        }],
-        "unexplored": list(unexplored),
-    } for branch in CONSTRUCTOR_BRANCHES]
     coverage = {
-        "schema_version": 1,
-        "certificate_type": "constructor_coverage_ledger",
-        "fixture_only": False,
-        "row_id": "RR-P5-DIAGRAM-CONSTRUCTION/V1",
-        "terminal": "EXP_INCONCLUSIVE",
-        "ledger_schema": COVERAGE_SCHEMA,
-        "universe_id": "RR-P5-DIAGRAM-CONSTRUCTION/V1-UNIVERSE",
-        "declared_cap": CONSTRUCTOR_CAP_CONTRACT,
-        "branches": ledger_entries,
-        "complete": True,
+        "complete": False,
+        "presentation_cap": PRODUCTION_PRESENTATION_CAP,
+        "admitted_presentations": len(admitted),
+        "first_unadmitted_ordinal": PRODUCTION_PRESENTATION_CAP,
+        "unexplored": unexplored,
     }
     naive, strassen = deterministic_fixtures()
     naive_diagram = construct_wiring_diagram(naive)
@@ -869,70 +838,36 @@ def constructor_attempt() -> tuple[dict[str, object], dict[str, object]]:
             "named Q-chart cancellation regression changed")
     report = {
         "family": DIAGRAM_FAMILY,
-        "schema": "P5-DIAGRAM-CONSTRUCTOR-REPORT-V1",
-        "row_id": "RR-P5-DIAGRAM-CONSTRUCTION/V1",
-        "terminal": "EXP_INCONCLUSIVE",
-        "constructor_fixture_only": False,
-        "coverage_complete": True,
-        "coverage_sha256": sha256(canonical_json_bytes(coverage)).hexdigest(),
+        "schema": "DIAGRAM-CONSTRUCTOR-REPORT-V1",
+        "complete": False,
         "chart": "<2,2,2>",
         "base_ring_locus": "Q",
         "scalar_admission": {
-            "exact_types": ["int", "Fraction"],
             "numerator_bit_cap": MAX_SCALAR_BITS,
             "denominator_bit_cap": MAX_SCALAR_BITS,
-            "derived_expanded_coefficient_bit_cap":
-                MAX_EXPANDED_COEFFICIENT_BITS,
-            "over_bound_disposition": "unexplored constructor frontier",
+            "expanded_coefficient_bit_cap": MAX_EXPANDED_COEFFICIENT_BITS,
         },
         "crossing_semantics": {
             "kind": "virtual",
             "over_under": "none",
             "definition": VIRTUAL_SEMANTICS,
             "pairing_convention": PAIRING_CONVENTION,
-            "collective_unequal_cancellations": "outside V1 pairwise semantics",
         },
-        "orientation_double_cover_convention": (
-            "The endpoint carrying a positive exact expanded-cell coefficient "
-            "lies on sheet +1 and the negative endpoint on sheet -1; incidence "
-            "signs equal those coefficient-derived sheets."
-        ),
         "named_regressions": {
-            "naive_Q": {"slot_vertices": 8, "strands": 8,
-                        "shared_faces": 0, "virtual_crossings": 0},
-            "strassen_Q": {"slot_vertices": 7, "strands": 7,
-                           "shared_faces": 12, "virtual_crossings": 12},
+            "naive_Q": {"strands": 8, "virtual_crossings": 0},
+            "strassen_Q": {"strands": 7, "virtual_crossings": 12},
         },
-        "audited_production_presentations": len(admitted),
-        "production_preflight": {
-            "performed_before_construction": True,
-            "requested_witness_count": 129,
-            "presentation_cap": 128,
-            "admitted_full_domain": False,
-            "audited_prefix_sha256": prefix_digest,
-            "unexplored_frontier": unexplored,
-            "enumeration": (
-                "ordinal i selects width=1+i mod 7, rotation=floor(i/7) mod "
-                "7, and positive rational first-factor scale=1+floor(i/49) "
-                "from the ordered Strassen source"
-            ),
-        },
-        "audited_component_totals": component_totals,
-        "conditional_correspondence": {
-            "row_id": "RR-P5-MOVE-CORRESPONDENCE/V1",
-            "activation_prerequisite": "constructor V1 THM",
-            "attempt_instantiated": False,
-            "attempt_executed": False,
-            "attempt_terminal": None,
-            "deferral": None,
-        },
-        "expected_move_table": list(expected_move_table()),
+        "production_prefix_sha256": sha256(
+            "".join(digests).encode("ascii")
+        ).hexdigest(),
+        "component_totals": component_totals,
+        "possible_move_correspondence": list(expected_move_table()),
+        "coverage": coverage,
         "nonclaims": [
             "no presentation-independent knot or link class",
             "no Reidemeister completeness",
             "no collective unequal-cancellation crossing semantics",
-            "no move-correspondence attempt or terminal",
-            "no framework retirement",
+            "no tested move correspondence",
         ],
     }
     return report, coverage
@@ -968,15 +903,13 @@ def engineering_fixture_report() -> dict[str, object]:
 def main() -> None:
     report, coverage = constructor_attempt()
     fixtures = engineering_fixture_report()
-    require(report["terminal"] == "EXP_INCONCLUSIVE"
-            and coverage["fixture_only"] is False
-            and fixtures["named_Q_counts"] == {"naive": 0, "strassen": 12}
-            and fixtures["correspondence_generator_executions"] == 0,
-            "constructor terminal, named counts, or correspondence activation regressed")
-    print("Plan-5 diagram constructor: EXP_INCONCLUSIVE")
+    require(report["complete"] is False
+            and coverage["admitted_presentations"] == 128
+            and fixtures["named_Q_counts"] == {"naive": 0, "strassen": 12},
+            "constructor frontier or named counts regressed")
+    print("virtual wiring constructor: bounded prefix complete")
     print("naive Q: 0; Strassen Q: 12 cancelling virtual crossings [ok]")
     print("typed strands/crossings/rotation/sign/PD fixtures: PASS")
-    print("move correspondence attempt: NOT INSTANTIATED")
 
 
 if __name__ == "__main__":

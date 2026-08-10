@@ -2,17 +2,16 @@
 """
 geometry_score.py -- sparse-chart geometry as a DESTINATION diagnostic.
 
-plan-1.md sec.3.4 names geometry the program's differentiating asset, but until
-now it entered only as omega-weighted MOVES (faithful in, dissolved out). This
-file scores decoded CANDIDATES by geometric quantities, turning geometry into a
-ranking over solutions / near-solutions:
+This file scores decoded candidates by geometric quantities, turning geometry
+into a ranking over solutions and near-solutions rather than only a move
+weight:
 
   * internal cancellation weight  W(S) = sum_{g<g' in S} omega(g,g'),
     omega(g,g') = pop(masks[g] & masks[g']) = number of shared geometric faces.
   * W_7-fidelity: the face-sharing graph of a candidate (edges omega>=1) checked
     against the wheel W_7 signature (one hub of degree 6 + a rim 6-cycle).
 
-Three historical chart measurements (only registry-linked claims are live):
+Three chart measurements:
   1. G16-INVARIANCE (necessary chart sanity): the 4 enumerated tight-cover
      weight-7 leaders must score identically under the verified cube-induced
      chart subgroup. This does not establish descent under full equivalence.

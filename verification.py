@@ -2,7 +2,7 @@
 
 Correctness checks in this project must not depend on ``assert`` because
 ``python -O`` removes assertions.  Test-only assertions may still be useful to
-developers, but they cannot support a claim registered as ``comp``.
+developers, but they cannot support an exact computational claim.
 """
 
 from __future__ import annotations
@@ -39,4 +39,3 @@ class CheckResult:
     name: str
     passed: bool
     detail: str = ""
-

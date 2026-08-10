@@ -108,7 +108,7 @@ def _payload_hash(
     reconstructions: Sequence[int],
 ) -> str:
     digest = sha256()
-    digest.update(b"P4-U2-higher-relations-v1\0")
+    digest.update(b"U2-higher-relations-v1\0")
     width = (ATOM_BOUNDARY_RANK + 7) // 8
     for index in pivots:
         digest.update(index.to_bytes(4, "little"))

@@ -7,7 +7,7 @@ atoms.  Let `epsilon : F_2^1000 -> F_2^64` be gadget evaluation,
 ambient gadget module: translating by a vector outside `S` changes the
 syndrome and leaves `X`.
 
-> **[THM P5-TRANSITION-PRESENTATION/U2-GF2]** For this fixed presentation,
+> **Theorem.** For this fixed presentation,
 > the R1--R3 transition 1-groupoid is the pair groupoid on `X`.  The associated
 > relation-cell complex is the inclusion `i : K -> A`, where
 > `K = ker(partial)` has its 33,564-element R3 basis.  It has
@@ -61,7 +61,7 @@ from a fixture count alone.
 
 The same weight-three echelon basis reduces
 `d* = naive + Strassen` to zero using 25 basis atoms.  Separately, the safely
-decoded pinned witness consists of 11 registered atoms whose XOR is `d*`.
+decoded pinned witness consists of 11 atoms whose XOR is `d*`.
 Starting at naive, its state weights are exactly
 
 ```text
@@ -131,17 +131,16 @@ weight-four toggles with zero one-step change are neutral only for arrows with
 source `naive`; no neutrality assertion is made for those atoms at another
 source.
 
-The child `RR-P5-EXACT-WORD-DISTANCE-DSTAR/UPPER-11` is proved by the pinned
-path.  The parent `RR-P5-EXACT-WORD-DISTANCE-DSTAR` and child
-`/EXACT-MINIMUM` remain **OPEN**: no lower bound matching 11 is asserted.
+The pinned path proves that the fixed word distance is at most 11. Its exact
+minimum remains open: no matching lower bound is asserted.
 
 ## Bounded local generation child
 
 Because the 3,000 weight-three boundaries span the full 936-dimensional `S`,
 every element of this fixed GF(2) kernel is an XOR of support-three atoms.
-This proves `RR-P4-BOUNDED-LOCAL-GENERATION/U2-GF2` with local support bound
-three.  The general-field parent remains **OPEN**; this binary finite result
-does not descend or base-change automatically.
+Thus local generation has support bound three in this fixed binary model. The
+general-field version remains open; this finite result does not descend or
+base-change automatically.
 
 ## Typed relation bridges
 
@@ -163,11 +162,10 @@ The degeneration counterexample is the coefficientwise formal family
 holds, while equivalence fails because an invertible action preserves the
 zero/nonzero distinction.  Restriction and border-decomposition records stay
 separately typed and carry no extra implication.  Exact type-to-kind dispatch
-is rechecked by the corresponding witness constructor; orbit degeneration and
-border decomposition together fill the registry's DEGENERATION branch.
-
-These dispositions prove `RR-FOUNDATION-RELATION-BRIDGES/U2-GF2`.  The
-general-field parent remains **OPEN**.
+is rechecked by the corresponding witness constructor. Orbit degeneration and
+border decomposition remain distinct degeneration mechanisms. The resulting
+bridge inventory is complete for the fixed $U_2/GF(2)$ model; the
+general-field version remains open.
 
 ## Signed integral-lift attempt
 
@@ -187,15 +185,12 @@ two, forgetting sign patterns and coefficient signs recovers the original
 gadget boundary for every column.  The resulting boundary uses 3,291 of the
 4,096 ambient rows and has shape `4096 x 34500` with 135,000 nonzero entries.
 
-The declared exact integer-algebra admission cap permits at most 8,192
-columns.  Therefore the saturated-kernel and cokernel/Smith stages are not
-run; their branches are capped inconclusive.  The attempt terminal is
-`EXP_INCONCLUSIVE`, and
-`RR-P7-SIGNED-INTEGRAL-KERNELS/FIXED-PRESENTATION` remains **OPEN**.  Full
-liftability is exact here, so this is a signed lift result; no unsigned partial
-coverage result is being promoted to an integer-kernel theorem.
+The current exact integer-algebra implementation admits at most 8,192
+columns, so it does not run the saturated-kernel and cokernel/Smith stages on
+all 34,500 columns. Full per-atom liftability is exact here; the saturated
+integer kernel, torsion, and Smith data remain open.
 
-## Evidence dependencies
+## Reproduction dependencies
 
 | Component | Primary path or API | Independently checked fact |
 |---|---|---|
@@ -203,11 +198,9 @@ coverage result is being promoted to an integer-kernel theorem.
 | Gadget evaluation | `gadget_universe.build_universe(2, cap=2)` | rank 64 and every atom evaluates to zero |
 | Relation-cell certificate | `secondary_syzygies.higher_relation_certificate()` | 33,564 R3 cells with identity nonpivot projection, injective `i`, quotient dimension 936 |
 | Endpoint reduction | primary atom table plus fixed naive/Strassen indices | weight-three span and 25-atom `d*` basis reduction |
-| Short path | `u_dstar_witness.pkl` | inert safe decode, 11 registered atoms, XOR `d*` |
+| Short path | `u_dstar_witness.pkl` | inert safe decode, 11 atoms, XOR `d*` |
 | Typed bridges | `relations.py`, `relation_bridges.py` | seven concrete classes, six semantic branches |
-| Integral attempt | `transition_presentation.py` | global signed-variant complex, all lifts, exact cap ledger |
+| Integral attempt | `transition_presentation.py` | global signed-variant complex, all per-atom lifts, bounded integer-algebra frontier |
 
-**[NON-CLAIM]** The identifiers `RR-P4-MINIMAL-HIGHER-RESOLUTION` and
-`RR-P4-PROP-KERNEL-COMPLETENESS` may cite this finite theorem as their
-discharged fixed instance, but no **minimal** or **universal** construction,
-no **free resolution**, and no **Reidemeister** correspondence is asserted.
+This finite theorem does not assert a minimal or universal construction, a
+free resolution, or a Reidemeister correspondence.

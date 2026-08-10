@@ -159,7 +159,7 @@ def _q_sign_cube() -> dict[str, object]:
     pivot_coordinates = ((0, 0, 0), (1, 0, 0), (0, 0, 1), (1, 1, 0),
                          (0, 1, 1), (1, 0, 1), (0, 1, 0))
     # The coordinate restrictions above survive slots 0..6 respectively.
-    typed_source = matrix_presentation(source, FORMAT_222, provenance="P5_Phase6_Q_theta_sign_cube")
+    typed_source = matrix_presentation(source, FORMAT_222, provenance="Q_theta_sign_cube")
     typed_steps = []
     pivot_restricted_source_coefficients = []
     pivot_branches = []
@@ -390,43 +390,14 @@ def _q_fixed_chart_attempts() -> dict[str, object]:
         "fixed_chart_solution_unique": scalar.solution_unique,
         "fixed_chart_all_recovered_weights_nonzero": scalar.recovered_weights_all_nonzero,
         "fixed_chart_identity_residual_witness_verified": True,
-        "preregistered_chart_cap": 1,
-        "preregistered_chart_count": 1,
-        "admitted_chart_ids": ["declared_first-nonzero_Strassen_chart"],
-        "realization_equation_block_cap": 384,
-        "scalar_cell_cap": 448,
+        "checked_locus": "one declared first-nonzero Strassen chart",
         "uncovered_chart_count": "not finite/unknown",
-        "terminal": "EXP_INCONCLUSIVE",
-        "unexplored_frontier": (
+        "global_classification_complete": False,
+        "open_frontier": (
             "no finite global atlas of all rational projective realizations and residual "
             "orbits is available; the checked Strassen chart cannot close either parent"
         ),
     }
-
-
-def _finite_extension_preflight() -> dict[str, object]:
-    rows = []
-    for q in (4, 8):
-        gl2 = (q * q - 1) * (q * q - q)
-        action = gl2 ** 3 * 6
-        require(action > 250_000, "GF(2^k) frontier unexpectedly fits the declared cap")
-        rows.append({
-            "field": f"GF({q})", "GL2_order": gl2,
-            "candidate_action_order": action,
-            "preregistered_algorithm": (
-                "enumerate every GL(2,q)^3 times six square-factor action, apply it "
-                "to all seven rows, row-sort, and select the lexicographic minimum"
-            ),
-            "exact_action_states_required_by_preregistered_algorithm": action,
-            "group_element_cap": 250_000,
-            "cpu_seconds_cap": 3_600,
-            "cpu_seconds_consumed": 0,
-            "cpu_cap_reached": False,
-            "preflight_trigger": "required action states exceed the 250,000-state cap before enumeration; the 3,600-second CPU cap is therefore unused",
-            "enumeration_started": False,
-            "terminal": "EXP_INCONCLUSIVE",
-        })
-    return {"rows": rows, "preflight_rejected_before_enumeration": True}
 
 
 def _rank_one_mask(left: int, middle: int, right: int) -> int:
@@ -693,7 +664,7 @@ def _structured_u3_frontier() -> dict[str, object]:
             "unexplored_frontier": [] if exact_111 else (
                 [
                     "weights 3 through 23 and mixed-profile words",
-                    "Dumer p>=2 and additional information-set trials were not executed after the one-p0/one-p1 Phase-6 tranche",
+                    "Dumer p>=2 and additional information-set trials were not executed after the initial p=0/p=1 trials",
                 ]
                 + ([f"{available_collision_count - collision_count} p=1 collisions after the deterministic visit cap"]
                    if available_collision_count > collision_count else [])
@@ -731,12 +702,11 @@ def _structured_u3_frontier() -> dict[str, object]:
 
 def build_report() -> dict[str, object]:
     report = {
-        "schema": "P5-Q-GF2-CLASSIFICATION-ATTEMPTS-V1",
+        "schema": "Q-GF2-CLASSIFICATION-ATTEMPTS-V1",
         "gf2_realization_scalar_atlas": _gf2_realization_scalar_atlas(),
         "q_fixed_chart_attempts": _q_fixed_chart_attempts(),
         "q_theta_sign_cube_substitution": _q_sign_cube(),
         "signed_gram_descent_counterexample": _signed_gram_counterexample(),
-        "finite_extension_normal_form_preflight": _finite_extension_preflight(),
         "structured_u3_isd_frontier": _structured_u3_frontier(),
     }
     raw = json.dumps(report, sort_keys=True, separators=(",", ":"), ensure_ascii=True).encode("ascii")
@@ -744,5 +714,34 @@ def build_report() -> dict[str, object]:
     return report
 
 
+def main() -> None:
+    report = build_report()
+    atlas = report["gf2_realization_scalar_atlas"]
+    rational = report["q_fixed_chart_attempts"]
+    signs = report["q_theta_sign_cube_substitution"]
+    gram = report["signed_gram_descent_counterexample"]
+    u3 = report["structured_u3_isd_frontier"]
+    print(
+        "GF(2) rank-7 atlas: "
+        f"{atlas['presentation_cases']} cases, {atlas['declared_action_orbits']} orbit, "
+        "unique nonzero scalar solution [ok]"
+    )
+    print(
+        "Q fixed Strassen chart: "
+        f"coefficient rank {rational['fixed_chart_scalar_coefficient_rank']}; "
+        "global atlas open"
+    )
+    print(
+        "Q sign cube / Gram: "
+        f"{signs['compatible_assignment_count']} compatible assignment; "
+        f"{gram['sandwich_mismatch_count']} Gram entries change under sandwiching"
+    )
+    print(
+        "U3 bounded ISD frontier: "
+        f"{u3['rank_one_dictionary_count']} columns; "
+        f"best mixed-profile trials exceed rank 23"
+    )
+
+
 if __name__ == "__main__":
-    print(json.dumps(build_report(), sort_keys=True, indent=2))
+    main()

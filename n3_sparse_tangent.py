@@ -1,7 +1,7 @@
 """Certified sparse first-order tangent computations for rank-23 ``<3,3,3>``.
 
-This module is deliberately separate from :mod:`deformation`: the Phase-3
-dense implementation keeps its small-system ceilings, while this path stores
+This module is deliberately separate from :mod:`deformation`: the dense
+implementation keeps its small-system ceilings, while this path stores
 the 729-by-621 Brent Jacobian by sorted nonzero rows and performs bounded exact
 or finite-field sparse elimination.
 

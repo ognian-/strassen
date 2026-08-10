@@ -2,10 +2,10 @@
 """
 isd_decode.py -- rank search as bounded-weight syndrome decoding.
 
-theory.md sec.4 / plan-1.md Step 5: rank(<n,n,n>) = min{ wt(e) : H e = goal }
+theory.md sec.4: rank(<n,n,n>) = min{ wt(e) : H e = goal }
 over GF(2) = bounded-weight DECODING of the [|U|, |U|-64] code S = ker(eps).
 
-Three sections, each honestly labelled (review fixes #1, #2, #7):
+Three distinct experiment sections:
 
   A. BASELINE -- goal-sparse MITM (U2-ONLY; identical to uniform_search.py).
      Splits each gadget mask into goal-bits / off-goal-bits and enumerates the
@@ -323,12 +323,12 @@ def main():
         print("  no weight-6 completer within budget (%d iters / %.1fs)." % (it6, el6))
 
     print("\n--- VERDICT ---")
-    print("(A) goal-sparse MITM is a U2-only baseline, not ISD (review fix #1).")
-    print("(B) Dumer split-syndrome is the genuine syndrome-agnostic engine (review fix")
-    print("    #4/#7): random info set + RREF + window collision, no goal-sparsity; it")
+    print("(A) goal-sparse MITM is a U2-only baseline, not ISD.")
+    print("(B) Dumer split-syndrome is the genuine syndrome-agnostic engine:")
+    print("    random info set + RREF + window collision, no goal-sparsity; it")
     print("    crosses the weight-15 barrier local search cannot, by construction.")
-    print("(C) symmetry fixing rests on de Groote [Lit]; s' is decoded independently")
-    print("    (review fix #2). Scalable target = U3 with structure-restricted columns;")
+    print("(C) symmetry fixing rests on de Groote [Lit]; s' is decoded independently.")
+    print("    Scalable target = U3 with structure-restricted columns.")
 
 
 if __name__ == "__main__":

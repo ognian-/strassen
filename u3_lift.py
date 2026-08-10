@@ -1871,9 +1871,22 @@ def run_u3_lift(
     return verify_u3_lift_certificate(canonical_export, returned)
 
 
-# Stable public aliases requested by the Phase-7 integration contract.
+# Stable public aliases for solver adapters.
 export_naive_u3_lift = build_naive_u3_lift_export
 verify_returned_u3_certificate = verify_u3_lift_certificate
+
+
+def main() -> None:
+    export = build_naive_u3_lift_export()
+    result = verify_u3_lift_certificate(
+        export, U3LiftCertificate.for_naive_export(export)
+    )
+    print(
+        "U3 lift interface: PASS; "
+        f"terms={result.nonzero_terms_verified}; "
+        f"Brent equations={result.equations_verified}; exact naive lift verified"
+    )
+    print("arbitrary rank-23 support still requires a solver adapter")
 
 
 __all__ = [
@@ -1895,3 +1908,7 @@ __all__ = [
     "verify_returned_u3_certificate",
     "run_u3_lift",
 ]
+
+
+if __name__ == "__main__":
+    main()

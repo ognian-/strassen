@@ -1,15 +1,10 @@
 # A Gadget Calculus for Bilinear Matrix Multiplication
 
-> **Historical sparse-chart document.**  `audit-1.md` and its normative
-> `audit-1-errata.md` supersede this document's classification, topology, and
-> local-search interpretations; `plan-4.md` is the current implementation plan.
-> Support types, `L`, `W_7`, signed variants, `rho`, and the finite censuses are
-> chart diagnostics, not algorithm invariants.  Live claim status is recorded
-> in `claims_registry.json`; uncorrected prose below is retained as history.
-
-The status tokens in the body are frozen historical annotations, not current
-claims. They may predate optimization-safe checks or the errata. Only
-`claims_registry.json` is normative for live claims.
+> **Scope.** Support types, $L$, $W_7$, signed variants, $\rho$, and the
+> finite censuses are coordinate-chart diagnostics, not invariants of an
+> algorithm under arbitrary equivalence. Tags distinguish computed facts,
+> literature inputs, empirical measurements, and open questions. The cited
+> programs are the reproducible source for computed values.
 
 ---
 
@@ -289,7 +284,7 @@ Given goal mask $\Phi$ and universe $U$ with $\varepsilon$-masks:
 
 ## 8. Known vs. open
 
-**[Lit, hypotheses to be recorded precisely in Phase 5]** Classical lower-bound
+**[Lit, with field and model hypotheses stated in `strassen_classification.md`]** Classical lower-bound
 and uniqueness results for $\langle2,2,2\rangle$ are due to Hopcroft–Kerr,
 Winograd, and de Groote. They are not rederived here, and no field-uniform
 version is inferred without checking the cited hypotheses. Classical 3×3
@@ -302,7 +297,7 @@ bounds are likewise literature inputs, not results of this repository.
   the explicit 23-product decomposition is not transcribed — `laderman_link.py`
   ships an auto-verifying GF(2) gate + the rank-26 block instance. Its three
   coordinate-descent runs are bounded experiments, not a search-hardness or
-  path-unreachability theorem (errata E6).
+  path-unreachability theorem.
 - A gadget-complex mechanism explaining Shitov-type subadditivity.
 - Restricted-class lower bounds via support filtration: $R_r$ as a clean
   computable stratification.
@@ -448,7 +443,7 @@ at it. This is the operational content of $d^*$ (weight 15, in the span of
 short syzygies but not itself short): **the short-syzygy graph is a move
 generator, not a destination heuristic.** It upgrades §7 step 2
 (bit-adjacency) but must be combined with the residual fitness, not replace it.
-The post-review pipeline this motivates is corrected in `plan-1.md` (Step 5):
+The corrected pipeline this motivates is:
 the beam was internally inconsistent and is replaced by syndrome decoding.
 
 ### 9.4 Corrected search facts (`syzygy_basis.py`, `isd_decode.py`, `lift_check.py`)
@@ -489,10 +484,9 @@ Turning geometry from a move weight into a RANKING over candidates:
 So geometry is a usable *chart destination* signal: invariant under the
 verified `G16` chart subgroup on the enumerated leaders,
 top-tail within a weight class, and $W_7$-sharp — but raw $W$ ranks within a
-fixed weight only (Hamming weight stays the cross-class objective). Executes the
-plan's §3.4 priority; review fix #6.
+fixed weight only (Hamming weight stays the cross-class objective).
 
-### 9.6 Support-Gram visualization (`knot_invariants.py`, historical plan-2)
+### 9.6 Support-Gram visualization (`knot_invariants.py`)
 
 No embedded link was constructed.  In the chosen coordinate chart,
 $\omega(g,g')=|m_g\cap m_{g'}|$ is support overlap and
@@ -515,7 +509,7 @@ $L(S)[i,j]=\operatorname{pop}(m_i\cap m_j)$ is its support Gram matrix
 | 11-move expression for $d^*$ | $\le 11$ for this fixed move presentation **[Comp, certificate `u_dstar_witness.pkl`]**; no first strictly decreasing move exists by §9.4, while bounded restart failures are empirical; exact minimum is **[Open]** | **[Comp-chart/Empirical]** |
 | conservation law (sec.4) | $W(S)=\sum_{c}\binom{k_c}{2}\ge\frac{\sum|m|-|\Phi|}{2}$, **equality iff tight**; Strassen: $\sum|m|=32,|\Phi|=8,W=12$ — equality, coverage $[1^8,2^{12}]$; naive: $8,8,0$ — equality | **[Comp]** |
 
-**Re-correction on $u(d^*)$ (review).** The draft's beam bound was challenged
+**Correction on $u(d^*)$.** An earlier beam bound was challenged
 ("not reproduced by local search, withdrawn to $\le 25$"); a beam run **with
 back-pointers** certifies $u(d^*)\le 11$ (witness persisted and re-verified
 in `knot_invariants.py` §C): the restart searches' failure to *find* the path
@@ -531,7 +525,7 @@ algorithm with support profile $P$ must satisfy the identity with
 $|\Phi|=n^3$; profiles whose minimal $\sum\binom{k_c}{2}$ exceeds
 $\binom{r}{2}\cdot4$ are ruled out without search.
 
-### 9.7 Signed support-Gram form (`linking_signed.py`, historical plan-2 Step 7)
+### 9.7 Signed support-Gram form (`linking_signed.py`)
 
 Unsigned $L$ is GF(2)-faithful; the classical diagram carries signs. With the
 $\pm1$-form signed decomposition of `lift_check.py` (scalar $\lambda_g$ and
@@ -548,7 +542,7 @@ $L^{\pm}[i,j]=\sum_{p\in m_i\cap m_j}\operatorname{coeff}_i(p)\operatorname{coef
 | G16 consistency | $(\det 13500,\mathrm{SNF},\sigma)$ identical on four enumerated leaders | **[Comp-chart]** |
 | signature $\sigma(L^{\pm})$ | $(7,0)$ — **still tautological** ($\operatorname{diag}-\operatorname{adj}$ is also strictly diagonally dominant $\Rightarrow$ positive-definite) | **[Comp]** |
 
-**Outcome (measured, not claimed).** The plan's "live candidate" — a
+**Outcome (measured, not claimed).** The proposed discriminator — a
 nontrivial real signature — is **not realised at $n=2$**: because every shared
 face cancels (the signed decomposition sums to the goal, so off-diagonal
 contributions are cancellations), $L^{\pm}=\operatorname{diag}-\operatorname{adj}$ stays
@@ -557,7 +551,7 @@ signs. Signing *does* sharpen the determinant/SNF ($18900\to13500$, dropping the
 factor 7), but it does not escape the tautological signature. Escaping it needs
 the framed/virtual route (sec.2.2) or $n\ge3$ **[Open]**.
 
-### 9.8 Chart-subset orbit census (`orbit_census.py`, historical plan-2 Step 9)
+### 9.8 Chart-subset orbit census (`orbit_census.py`)
 
 This is orbit enumeration under the verified cube-induced subgroup G16, not
 classification under the full tensor stabilizer.
@@ -575,7 +569,7 @@ Among the 48 cube symmetries tested by this construction, exactly 16 induce the
 typed chart action. This does not enumerate every monomial or linear tensor
 stabilizer.
 
-### 9.9 Mixing obstruction (`mixing_bound.py`, plan-2 Step 10)
+### 9.9 Mixing obstruction (`mixing_bound.py`)
 
 The short-syzygy random walk on $\mathbb{F}_2^{1000}$ (step set = 34 500
 wt-3/4 syzygies, spanning $S=\ker\varepsilon$, dim 936) has eigenvalues
@@ -605,7 +599,7 @@ an unconditioned stationary start. Thus stationary rarity is a rigorous
 obstruction to uniform sampling of the lower tail, while claims about every
 local sampler or a particular starting state remain **[Open]**.
 
-### 9.10 $n{=}3$ framework (`laderman_link.py`, plan-2 Step 8, gated)
+### 9.10 $n{=}3$ framework (`laderman_link.py`)
 
 | datum | value | status |
 |---|---|---|
@@ -616,7 +610,7 @@ local sampler or a particular starting state remain **[Open]**.
 | bounded `n=3` coordinate experiment | three named block-26-minus-3 starts (3 of 969 deletion triples) stall at coordinate-wise fixed points at error 3 under the implemented refit rule; no multi-step-path conclusion | **[Empirical chart]** |
 | Laderman-23 support-overlap graph | needs an independently published 23-product decomposition; block-26 is circular evidence and the three local runs prove no impossibility | **[Open]** |
 
-Step 8 is executed as an honest **framework plus obstruction**: the linking
+The experiment is an honest **framework plus obstruction**: the linking
 package generalises to $n{=}3$ (verified on naive-27) and now also runs on a
 *verified rank-26* algorithm (Strassen corner $+$ fringe), whose linking form is
 block-diagonal — the $n{=}2$ Strassen corner ($W_7$, det $18900$) inherited
@@ -630,7 +624,7 @@ the $23$ $(S_A,S_B,S_C)$ triples and the full package runs. Per the plan's own
 gate (sec.8), if a transcribed Laderman-23 returns a **generic** face graph,
 knot language fails at $n{=}3$ honestly.
 
-### 9.11 Fixed-coset duality, certificates, and finite tower (`plan-3.md`)
+### 9.11 Fixed-coset duality, certificates, and finite tower
 
 For a nonzero coset $C=x_0+\ker\varepsilon$ of length $N$, with independent
 syndrome dimension $d$, the exact row-code MacWilliams identity is
@@ -641,7 +635,7 @@ a_w=2^{-d}\sum_{u\in\mathbb F_2^d}
 \qquad a_0=0,\quad \sum_w a_w=2^{N-d}.
 $$
 
-The plan-3 implementation separates exact identities, partial observations,
+The implementation separates exact identities, partial observations,
 outer relaxations, and syndrome-free subset counts:
 
 | component | executed result | status |
@@ -680,27 +674,23 @@ asymptotic-spectrum separation.
 | `hub_uniform.py` | the uniform 3-cell model; hub-collapse; 7/18 accounting |
 | `uniform_search.py` | guided residual search in support-capped universes (n=2, n=3) |
 | `syzygy_graph.py` | cancellation-weighted short-syzygy move graph; wheel $W_7$; structure-recovery test |
-| `verify_review.py` | ground-truth reproduction of the §9.3 table + $\ker\varepsilon^{*}$ |
 | `gadget_universe.py` | shared universe construction + GF(2) LA + dedup'd short-syzygy enumeration + persistence |
-| `sufficiency.py` | Step 2: sufficiency as an instrument (restriction scan; even-parity finding) |
+| `sufficiency.py` | sufficiency as an instrument (restriction scan; even-parity finding) |
 | `verify_closure.py` | minimal-closure search settling the {M3,M5} weight-5 fact |
-| `u2_syzygies_w4.json` | persisted 34 500 short-syzygy toggle vectors (wt-3/4) for Step 5 |
+| `u2_syzygies_w4.json` | persisted 34 500 short-syzygy toggle vectors (wt-3/4) |
 | `syzygy_basis.py` | GF(2) move-atom basis + $d^{*}$ anchor + exact nondecreasing/24-neutral one-toggle profile; bounded beam empirical |
-| `isd_decode.py` | Step 5: genuine Dumer split-syndrome ISD (syndrome-agnostic) + goal-sparse MITM baseline + de Groote symmetry fixing |
+| `isd_decode.py` | genuine Dumer split-syndrome ISD (syndrome-agnostic) + goal-sparse MITM baseline + de Groote symmetry fixing |
 | `lift_check.py` | GF(2)$\to\mathbb{Q}$ classical-validity gate: general ±1-form signed solver (necessity + solver; U₃ SAT/ILP open) |
 | `geometry_score.py` | historical sparse-chart destination diagnostics (Σω, $W_7$-fidelity; G16 consistency and sampled dynamic range) |
-| `operad_dp.py` | Step 4: Kronecker DP with cached optima + [Lit] seed; builds+verifies composite-$N$ algorithms (bound vs built) |
+| `operad_dp.py` | Kronecker DP with cached optima + [Lit] seed; builds+verifies composite-$N$ algorithms (bound vs built) |
 | `knot_invariants.py` | historical sparse-chart support Gram $L$/det/SNF, Kronecker identity, short-move length $\le11$ **[Comp, certificate `u_dstar_witness.pkl`]**, bounded restart experiment, sec.4 conservation law |
-| `linking_signed.py` | plan-2 Step 7: signed linking form $L^{\pm}=\operatorname{diag}-\operatorname{adj}(W_7)$; $\det 13500$, SNF $(1,1,1,1,5,15,180)$; mod-2-acceptance; signature $(7,0)$ stays tautological |
+| `linking_signed.py` | signed linking form $L^{\pm}=\operatorname{diag}-\operatorname{adj}(W_7)$; $\det 13500$, SNF $(1,1,1,1,5,15,180)$; mod-2-acceptance; signature $(7,0)$ stays tautological |
 | `laderman_link.py` | n=3 support-overlap machinery; rank-26 block control; three explicitly scoped coordinate-descent starts; independent rank-23 corpus gate remains **[Open]** here |
 | `gadget_isotropy.py` | shared import-safe, verified 16-element U₂ gadget/tensor action used by the sparse-character and tower censuses |
-| `orbit_census.py` | plan-2 Step 9: exact level-1 Pólya subset census under the shared $|G|=16$ action; four tight-cover weight-7 leaders form one orbit; complete valid-algorithm census **[Open]** |
-| `mixing_bound.py` | plan-2 Step 10: character averages prove gap $\le9/1150$ and relaxation $\ge1150/9$; support counting plus Kac proves a conservative stationary conditioned recurrence interval $\ge2^{878}$ for weight $\le7$, not an arbitrary-start hitting bound |
-| `coset_macwilliams.py` | plan-3 Step 11: exact fixed-coset MacWilliams checks on three toys; complete support-1–3 U₂ input scan and isotropy orbits; $d^\perp\le64$ only |
-| `delsarte_lp.py` | plan-3 Step 12: exact rational primal/dual/Farkas verifiers; U₂ primal counter-witness proves the outer relaxation underdetermined for every r≥2 |
-| `terry_form.md` | plan-3 Step 13: carry-lifted origin-rooted Boolean Lasserre formulation, PSD/lower-bound proof, and symmetry averaging; numerical certificate **[Open]** |
+| `orbit_census.py` | exact level-1 Pólya subset census under the shared $|G|=16$ action; four tight-cover weight-7 leaders form one orbit; complete valid-algorithm census **[Open]** |
+| `mixing_bound.py` | character averages prove gap $\le9/1150$ and relaxation $\ge1150/9$; support counting plus Kac proves a conservative stationary conditioned recurrence interval $\ge2^{878}$ for weight $\le7$, not an arbitrary-start hitting bound |
+| `coset_macwilliams.py` | exact fixed-coset MacWilliams checks on three toys; complete support-1–3 U₂ input scan and isotropy orbits; $d^\perp\le64$ only |
+| `delsarte_lp.py` | exact rational primal/dual/Farkas verifiers; U₂ primal counter-witness proves the outer relaxation underdetermined for every r≥2 |
+| `terry_form.md` | carry-lifted origin-rooted Boolean Lasserre formulation, PSD/lower-bound proof, and symmetry averaging; numerical certificate **[Open]** |
 | `terry_form_check.py` | exact carry equivalence, row action, cycle profiles, and level-1 moment-orbit counts |
-| `tower_meinardus.py` | plan-3 Step 14: exact finite product-action cycle indices and arbitrary-subset orbit GFs for both base domains, k=1..3 and weight≤14; syndrome-valid/asymptotic counts **[Open]** |
-| `plan-3.md` | reviewed fixed-coset duality/certificate/tower program and executed outcomes (Steps 11–14) |
-| `plan-2.md` | the knot-theory-of-composition plan this section executes (Steps 7–10) |
-| `plan-1.md` | refined search-guidance plan (post-review): Tools A/B/C, corrected for the decoding reframing |
+| `tower_meinardus.py` | exact finite product-action cycle indices and arbitrary-subset orbit GFs for both base domains, k=1..3 and weight≤14; syndrome-valid/asymptotic counts **[Open]** |

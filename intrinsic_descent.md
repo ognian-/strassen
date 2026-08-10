@@ -1,8 +1,8 @@
-# Intrinsic descent for the Phase-2 Layer-3 extractors
+# Intrinsic descent for the Layer-3 extractors
 
-Status: **foundational THM**, with finite deterministic regressions in
-`phase2_checks.py`.  The regressions exercise the implementation; they are not
-the proof.
+Status: **foundational THM**. The arguments below are the proof; the
+implementations in `intrinsic.py` and `equivalence.py` make the finite
+constructions executable.
 
 ## 1. Conventions and scope
 
@@ -60,9 +60,9 @@ for \((A,B,C)\in\operatorname{End}(P)\oplus
 coefficient matrix is a coordinate certificate; its rank, nullity, and
 solution space descend by the changes of basis proved below.
 
-## 2. Descent under every Phase-1 generator
+## 2. Descent under every declared generator
 
-### [FOUNDATIONAL THM P2-D1] Term-gauge descent
+### Term-gauge descent
 
 **Theorem.**  The factor rank tables and their bases/circuits, the joint
 oriented-circuit quotient, and the quiver rank/characteristic/stabilizer data
@@ -101,7 +101,7 @@ characteristic polynomial are fixed.  Each row block of (1) is only multiplied
 by its corresponding nonzero arrow scalar.  Hence the solution space, matrix
 rank, and nullity of (1) are fixed.  ∎
 
-### [FOUNDATIONAL THM P2-D2] Simultaneous summand-permutation descent
+### Simultaneous summand-permutation descent
 
 **Theorem.**  The same data descends under every declared
 `PermutationWitness`, provided the ground relabeling is simultaneous in all
@@ -116,12 +116,12 @@ to slot \(i\) is simply moved with that slot.  Therefore the simultaneous
 colored serialization and the multiset of per-term quiver records are fixed
 in the quotient.  ∎
 
-### [FOUNDATIONAL THM P2-D3] Sandwich descent
+### Sandwich descent
 
 **Theorem.**  The same data descends under every declared
 `SandwichWitness(P,Q,R)`.
 
-**Proof.**  Phase 1 fixes the coefficient-factor convention
+**Proof.** The declared action fixes the coefficient-factor convention
 
 \[
  U'=P^{-T}UQ^T,\qquad V'=Q^{-T}VR^T,\qquad W'=PWR^{-1}. \tag{3}
@@ -179,12 +179,12 @@ This is a linear bijection of solution spaces, and the equation spaces are
 changed by invertible row/column coordinate maps.  Thus the exact stabilizer
 system descends covariantly and its coefficient rank and nullity are fixed. ∎
 
-### [FOUNDATIONAL THM P2-D4] Square cyclic-factor descent
+### Square cyclic-factor descent
 
 **Theorem.**  For a square format, the data descends under the declared cyclic
 `FactorSymmetryWitness`.
 
-**Proof.**  On a term, Phase 1 sends
+**Proof.** On a term, the cyclic action sends
 
 \[
  (U,V,W)\longmapsto(V,W^T,U^T).
@@ -203,19 +203,20 @@ It cyclically permutes arrow ranks, path ranks, cycles, and the three blocks of
 (1).  The square-format quiver signature treats these positions as the legal
 factor-symmetry orbit, so it is unchanged.  ∎
 
-### [FOUNDATIONAL THM P2-D5] Square transpose-factor descent
+### Square transpose-factor descent
 
 **Theorem.**  For a square format, the data descends under the declared
 transpose/reflection `FactorSymmetryWitness`.
 
-**Proof.**  Phase 1 sends
+**Proof.** The transpose action sends
 
 \[
  (U,V,W)\longmapsto(W,V^T,U),
 \]
 
 again a legal color permutation followed by invertible transposes.  The factor
-rank and joint oriented-circuit conclusion follows exactly as in P2-D4.  The
+rank and joint oriented-circuit conclusion follows exactly as in the cyclic
+case. The
 new arrows are
 
 \[
@@ -293,8 +294,8 @@ and the positive-overlap graph is the labeled wheel \(W_7\).  Over `Q`, use
 These matrices are invertible, and (3) makes all 21 factor matrices fully
 supported.  Every term then occupies all 64 tensor coordinates, so
 \(L'=64J_7\) and \(\det L'=0\); the positive-overlap graph is \(K_7\), not
-\(W_7\).  Phase 1 verifies the transformed decomposition coefficientwise, and
-P2-D3 proves that its intrinsic factor/quiver data descends.  Thus support
+\(W_7\). The transformed decomposition verifies coefficientwise, and the
+sandwich argument proves that its intrinsic factor/quiver data descends. Thus support
 types, support Gram matrices and determinants, `W7`, signed coefficient-overlap
 variants, and \(\rho=\log(\det L)/r\) are representative statistics, not
 algorithm invariants.
@@ -321,10 +322,10 @@ joint scalar data belongs to a separate layer.
 
 ## 6. Regression/proof separation and research boundary
 
-`phase2_checks.py` applies every Phase-1 generator to deterministic fixtures
-and compares the extracted data.  Those checks guard the formulas and software
-implementation.  The tagged linear-algebra arguments P2-D1 through P2-D5 are
-the descent proofs.
+The implementation applies each declared equivalence generator to
+deterministic fixtures and compares the extracted data. Those finite
+regressions guard the formulas; the linear-algebra arguments above are the
+descent proofs.
 
 The following remain **OPEN** and are not implied by extraction or regression:
 

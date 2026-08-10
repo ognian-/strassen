@@ -1,4 +1,4 @@
-# Phase 1 declared generated action
+# Declared generated action
 
 This file specifies the action implemented by `equivalence.py`.  It does not
 claim that the generators below are the full tensor stabilizer, and it does
@@ -28,7 +28,7 @@ W |-> P W R^-1.
 
 The first two maps are pullbacks: pairing a transformed form with a transformed
 operand gives the original scalar.  The output factor is pushed forward.  This
-is the sole sandwich convention used in Phase 1.  It makes expansion commute
+is the sole sandwich convention used here. It makes expansion commute
 with the ambient tensor action, so a residual transforms coefficientwise as
 `residual(g.d) = g.residual(d)`; its individual coordinates need not remain
 numerically fixed.
@@ -99,6 +99,6 @@ chart statistics are not invariants of algorithm orbits.
 
 The implementation provides explicit witnesses only for the declared standard
 generators.  Identifying this generated group with the full tensor stabilizer
-requires a separately registered theorem with its field hypotheses.  Deciding
+requires a separate theorem with its field hypotheses. Deciding
 arbitrary rational equivalence, finding a rational canonical form, constructing
 a coarse quotient, and constructing the quotient stack remain **OPEN**.

@@ -28,7 +28,7 @@ essential source presentation.  A padded source slot with a zero factor is
 rejected before the restriction is applied; it is not counted as a killed
 term.
 
-A Phase-4 `FactorRestriction` is a typed triple of linear maps
+A `FactorRestriction` is a typed triple of linear maps
 \((f_A,f_B,f_C)\).  `restrict_presentation` applies
 \(f_A\otimes f_B\otimes f_C\) both to the displayed rank-one presentation and
 to its distinguished target, then checks the result coefficientwise.  Each

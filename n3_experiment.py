@@ -1135,7 +1135,7 @@ def _bind_tangent_report_data(
     try:
         import n3_sparse_tangent as sparse
     except ImportError as exc:
-        raise N3ExperimentError("the Phase-6 sparse tangent engine is unavailable") from exc
+        raise N3ExperimentError("the sparse tangent engine is unavailable") from exc
 
     canonical_record = _canonical_rational_corpus_scheme(
         rational_record,
@@ -1248,7 +1248,7 @@ def _tangent_report_data(
     try:
         import n3_sparse_tangent as sparse
     except ImportError as exc:
-        raise N3ExperimentError("the Phase-6 sparse tangent engine is unavailable") from exc
+        raise N3ExperimentError("the sparse tangent engine is unavailable") from exc
 
     canonical_record = _canonical_rational_corpus_scheme(
         rational_record,

@@ -1,15 +1,11 @@
 # Reduction Structure of the Gadget Search Space: Seeds, Ports, Buckets
 
-> **Status conventions follow `audit-1.md` / `audit-1-errata.md`.** This document
-> is a *chart-level synthesis*; it changes nothing in `claims_registry.json`.
-> Unless noted, the chart is $n{=}2$ over $\mathrm{GF}(2)$ in the 1,000-column
-> support-$\le2$ universe $U_2$. Tags: **[Comp-Eph]** = exactly recomputed but
-> not yet persisted in a dedicated artifact; **[T]** = proved in text
-> (elementary); **[Comp]** = backed by a committed checker or frozen Plan-5
-> evidence. Before an ephemeral result feeds a plan or registry row, run the
-> acceptance protocol of `audit-1.md`. Pointers into `theory.md` use its
-> section numbers. §9 (revised 2026-08-09) keeps direct experimental outcomes
-> distinct from later classification-derived consequences.
+> **Scope and tags.** Unless noted, the chart is $n{=}2$ over
+> $\mathrm{GF}(2)$ in the 1,000-column support-$\le2$ universe $U_2$.
+> **[Exact]** denotes a finite recomputation in `theory2_exact.py`;
+> **[T]** denotes an elementary proof in the text; **[Comp]** denotes a result
+> backed by the cited executable experiment. §9 keeps direct experimental
+> outcomes distinct from classification-derived consequences.
 
 Relationship to prior docs: `theory.md` builds the model; this document derives
 the *reduction structure* of the coset-leader search inside it and records which
@@ -24,7 +20,7 @@ The cap-free GF(2) classification and the committed exact intersection of its
 36 rank-seven presentations with the cap-2 chart now close the chart's low
 tail:
 $$a_0=\cdots=a_6=0,\qquad a_7=4.$$
-Thus the four registered tight leaders are *all* chart optima; there are no
+Thus the four known tight leaders are *all* chart optima; there are no
 non-tight or sporadic weight-seven solutions (§6, §9.1). Every optimum has one
 of the **64** double-cover gadgets called **seeds**, but seed completion is a
 partial function: exactly four seeds complete, each to one six-gadget wheel.
@@ -58,7 +54,7 @@ entry, cubed):
 | $U_2$ full (15 forms/side) | $2^3=8$ | $8^3=512$ (even) | $0$ |
 | $U_3$ capped (45 forms/side) | $1{+}8=9$ | $9^3=729$ (odd) | $J$ (all-ones) |
 
-**[Comp-Eph]** In $U_2$: $\varepsilon(\sum_{1000} g)=0$;
+**[Exact]** In $U_2$: $\varepsilon(\sum_{1000} g)=0$;
 $\varepsilon(\sum \mathrm{pairs}^3\ (216\ \mathrm{gadgets})) = J$;
 $\varepsilon(\sum \mathrm{singletons}^3\ (64)) = J$; $\mathrm{wt}(J\oplus\Phi)=56$.
 
@@ -94,7 +90,7 @@ Consequences **[T]**:
 
 ### 2.1 Exploitation guide for the all-ones syzygy $\mathbb 1_U$
 
-**Parity formula [T, Comp-Eph at n=2,3].** In capped designs each entry sits in
+**Parity formula [T, Exact at n=2,3].** In capped designs each entry sits in
 $1+(n^2-1)=n^2$ forms per side, so coverage per coordinate is $(n^2)^3=n^6$ and
 $$\varepsilon\Bigl(\textstyle\sum U_n^{\mathrm{capped}}\Bigr)=0\ (n\ \mathrm{even}),\qquad J\ (n\ \mathrm{odd}).$$
 Uncapped universes have coverage $2^{3(n^2-1)}$, hence $\Sigma U=0$ for
@@ -118,9 +114,8 @@ Everything below is the even-$n$ reading; odd-$n$ transfer is item 7.
    Falsification hook: any `delsarte_lp.py` candidate violating palindromy is
    infeasible; conversely, re-run the $r\ge2$ counter-witness with explicit
    palindromy constraints — whether it survives is a cheap testable question
-   **[Open, cheap]**. (Plan-5 logged the orbit-compression route to complete
-   dual shells as inconclusive under caps — §9.5 — so this hook
-   remains the live cheap test.)
+   **[Open, cheap]**. The bounded orbit-compression run did not complete the
+   dual shells (§9.5), so this remains the live cheap test.
 3. **Guarded canonicalization.** A key such as
    $\min(x,x+\mathbb 1)$ gives one stored representative per complement pair,
    but an exact low-weight algorithm must store the orientation/weight or score
@@ -174,7 +169,7 @@ structure, **not** a partial linear space (point pairs share several blocks);
 dropping the support cap yields the full GF(2) Segre geometry (3375 blocks),
 where finite-geometry classification applies.
 
-**Cospectrality is real and measured [Comp-Eph].** 20,000 random weight-7 block
+**Cospectrality is real and measured [Exact].** 20,000 random weight-7 block
 sets; exact characteristic polynomials (Faddeev–LeVerrier, integer-exact):
 
 - 472 distinct spectra;
@@ -189,7 +184,7 @@ sets; exact characteristic polynomials (Faddeev–LeVerrier, integer-exact):
   signed integral data can share one binary shadow. `lift_check.py` resolves
   lifts inside that shadow; it does not make the lifts cospectral.
 
-Plan-5 invariant-completeness changes the *solution-locus* reading but not the
+Exact orbit completeness changes the *solution-locus* reading but not the
 candidate-bucketing result. **[Comp]** All 36 essential GF(2) rank-seven
 presentations form one declared ambient orbit and share the invariant tuple
 (rank seven, generalized-theta triple, distinguished colored $K_{3,3}$,
@@ -220,7 +215,7 @@ states. Any extrapolation above this bound is invalid. Two structural facts
   the relevant invariant is the pathwidth/section complexity of the represented
   column matroid under the chosen ordering.
 
-**Measured [Comp-Eph].** Forward syndrome-DP on the 1000-variable instance
+**Measured [Exact].** Forward syndrome-DP on the 1000-variable instance
 (geometry-guided rare-first order, weight cap 7) reached 6.28M states by level
 120 of 1000, with all 64 syndrome coordinates live, and aborted. After fixing
 a completing seed (§§5–6), the residual instance loses coverage regularity
@@ -245,7 +240,7 @@ would require a matroid-pathwidth certificate, not the observed abort alone.
 
 ## 5. The seed theorem and bucket roles
 
-**Goal-incidence histogram over $U_2$ [Comp-Eph]:** 552 gadgets cover 0 goal
+**Goal-incidence histogram over $U_2$ [Exact]:** 552 gadgets cover 0 goal
 cells; 384 cover exactly 1; **64 cover exactly 2; none cover ≥3.**
 
 **Seed necessity [T].** Every goal cell needs odd incidence ⇒ total goal
@@ -254,7 +249,7 @@ contains a double-cover gadget (**seed**); with exactly one seed the remaining
 six are forced to incidence exactly 1 (the tight profile $(2,1^6)$ of
 `theory.md` §9.2).
 
-**Bucket roles [Comp-Eph]:**
+**Bucket roles [Exact]:**
 
 | bucket | size | role |
 |---|---|---|
@@ -263,7 +258,7 @@ six are forced to incidence exactly 1 (the tight profile $(2,1^6)$ of
 | cover-2 (**seeds**) | 64 (52 of type $(2,2,2)$, 12 of type $(1,2,2)$) | carry all multiplication-count savings |
 
 **Savings accounting (per-gadget, verified on the repo's own Strassen supports
-**[Comp-Eph]**).** Net saving of gadget $g$ := (goal cells covered) − 1.
+**[Exact]**).** Net saving of gadget $g$ := (goal cells covered) − 1.
 
 | gadget | mask wt | goal | junk | net | $W_7$ degree |
 |---|---|---|---|---|---|
@@ -289,7 +284,7 @@ of those four completing seeds.
 ## 6. Exact chart optimum: partial seed completion and chart symmetry
 
 Fix a completing seed M1 (mask $\{0,3\}^3$); its six off-goal cells are the
-**ports** opened by the seed. The local port computation gives **[Comp-Eph]**:
+**ports** opened by the seed. The local port computation gives **[Exact]**:
 
 - 288 cover-one gadgets avoid the seed's two goal cells;
 - 42 of them touch a port, and every port lies in exactly 9 of these gadgets;
@@ -305,23 +300,23 @@ comes instead from two exact results **[Comp]**. The cap-free classification
 excludes every essential presentation of rank at most six, and
 `finite_normal_form.py` intersects its complete 36-presentation rank-seven
 orbit with the support-$\le2$ predicate. The intersection is exactly the four
-registered leaders. Consequently
+known leaders. Consequently
 $$a_0=\cdots=a_6=0,\qquad a_7=4,$$
 and there are no port-free, non-tight, or sporadic weight-seven chart
-solutions. The earlier capped direct census remains historically
-EXP-INCONCLUSIVE; this is a separate classification-plus-restriction proof.
+solutions. The earlier direct census stopped at its cap; this is a separate
+classification-plus-restriction proof.
 
 The corrected seed theorem is therefore:
 
 - the 64 seeds split under $G16$ into ten orbits, six of size 8 and four of
-  size 4 **[Comp-Eph]**;
+  size 4 **[Exact]**;
 - exactly four seeds admit a rank-seven completion; they form one $G16$ orbit;
 - each of those four has exactly one completion, so seed-to-completion is a
   **partial function with a four-element domain**;
 - completable seeds and leaders are in bijection, and the seeds are the four
   body diagonals of the $2\times2\times2$ goal cube.
 
-There is a sharper chart symmetry **[Comp-Eph]**. Inside the declared faithful
+There is a sharper chart symmetry **[Exact]**. Inside the declared faithful
 1,296-element target action, the full setwise stabilizer $K$ of the cap-2 chart
 has order 48, contains $G16$, and has 36 orbits on all 1,000 gadgets. The four
 optima form the homogeneous $K$-set $K/H_{\rm ch}$, where
@@ -329,7 +324,7 @@ $H_{\rm ch}\cong\operatorname{Dih}(C_6)$ has order 12 and acts as the full
 symmetry group of the six-gadget rim. This is a homogeneous set, not a quotient
 group assertion.
 
-The intrinsic and chart pictures agree **[Comp + Comp-Eph]**: in each of the
+The intrinsic and chart pictures agree **[Comp + Exact]**: in each of the
 four chart optima, the distinguished element of the certified colored
 $K_{3,3}$ reconstruction is exactly the seed. The other six terms carry the
 colored $K_{3,3}$; the wheel rim selects one of a canonical three-element
@@ -337,7 +332,7 @@ family of trichromatic Hamiltonian cycles, rather than a canonical single
 cycle. Equivalently, its three omitted $K_{3,3}$ edges are the antipodal
 mirror pairs of §5, one from each color matching. Factorwise, the distinguished
 value and each of three pairs among the other six values form a projective
-line **[Comp-Eph]**. The canonical apex-joined $K_{3,3}$ graph is nonplanar
+line **[Exact]**. The canonical apex-joined $K_{3,3}$ graph is nonplanar
 and has orientable genus exactly one: $K_{3,3}$ embeds on a torus with three
 hexagonal faces, and placing the apex in one face supplies the upper bound.
 
@@ -354,12 +349,12 @@ Let
 $$V=\mathbb F_2^{1000},\quad T=\mathbb F_2^{64},\quad
   A=\mathbb F_2^{34500},\quad S=\ker\varepsilon,
   \quad R=\ker\partial.$$
-Plan 5 certifies the exact $G16$-equivariant complex **[Comp]**
+The executable transition calculation certifies the exact $G16$-equivariant complex **[Comp]**
 $$0\longrightarrow R_{33564}\longrightarrow A_{34500}
   \xrightarrow{\partial}V_{1000}\xrightarrow{\varepsilon}T_{64}
   \longrightarrow0.$$
-It is also equivariant for the chart group $K$ of §6 once that ephemeral
-48-element computation is admitted, but not for the full 1,296-element field
+It is also equivariant for the computed chart group $K$ of §6, but not for
+the full 1,296-element field
 action, which does not preserve the cap-2 dictionary. This is an **exact code
 complex**, not a claimed universal/minimal free resolution.
 
@@ -376,7 +371,7 @@ Thus the transition generator is a regular low-shell incidence hypergraph,
 not a Tanner graph. Every weight-four word is a four-element matroid circuit:
 if it contained a three-circuit, their XOR would be a forbidden weight-one
 word. A fresh exact census further finds that every such circuit is the XOR of
-two weight-three circuits meeting in an external hinge **[Comp-Eph]**. There
+two weight-three circuits meeting in an external hinge **[Exact]**. There
 are $1000\binom92=36{,}000$ hinge representations for 31,500 circuits: 27,000
 circuits have one representation and 4,500 have two, for mean multiplicity
 $8/7$.
@@ -429,7 +424,7 @@ Replay of that witness finds ten weight-four atoms and one weight-three atom;
 naive-only content decreases and Strassen-only content increases along the
 path, while a temporary junk buffer peaks at seven gadgets at the state
 $(\text{naive-only},\text{Strassen-only},\text{junk})=(6,2,7)$
-**[Comp-Eph]**.
+**[Exact]**.
 This suggests a new metric—the least junk-buffer capacity among atom
 geodesics—but does not type the atoms as PROP moves.
 
@@ -453,9 +448,9 @@ The seed/glue vocabulary supports useful **descriptive** search roles:
 
 There is currently no functor from transition atoms to these labels, so the
 11-step path is not certified as “one S plus ten G/E moves.” In particular,
-the formal Phase-2 PROP hub is different: canonical hub expansion/collapse is
+the formal PROP hub is different: canonical hub expansion/collapse is
 evaluation-sound, has **zero multiplicative effect**, and changes only the
-recorded linear plumbing cost. Phase 2 also certifies typed closure as
+recorded linear plumbing cost. The implementation also verifies typed closure as
 well-formedness, left/right distribution and collect as inverse rewrites,
 signed cost effects, and an R1-analog expressibility fixture; it does not prove
 diagram topology, kernel completeness, or coherence.
@@ -465,7 +460,7 @@ $\operatorname{Strassen}^{\otimes k}$, terms with $j$ seed factors occur
 $\binom{k}{j}6^{k-j}$ times and cover $2^j$ goal cells, hence
 $$\sum_{j=0}^k\binom{k}{j}6^{k-j}(2^j-1)=8^k-7^k.$$
 At $k=2$ this is $1\cdot3+12\cdot1+36\cdot0=15=64-49$. Independently,
-Plan-5's $k=2$ tower certificate excludes weights at most three in the
+the $k=2$ tower calculation excludes weights at most three in the
 1,000,000-column product dictionary: the target flattening has rank 16 while
 three rank-one columns span rank at most 3, and the acting wreath group has
 order 512 **[Comp]**.
@@ -491,7 +486,7 @@ collapsibility without preliminary expansions (the dunce-hat phenomenon).
 
 1. **Use the exact $U_n$ incidence theorem.** With support cap two, the number
    of forms per side is $M=n^2(n^2+1)/2$, and the goal-incidence buckets are
-   **[T + Comp-Eph check]**
+   **[T + Exact check]**
    $$N_2=\binom{n^3}{2}+3n^2(n^2-1)\binom n2,\qquad
      N_1=n^9-2N_2,\qquad N_0=M^3-N_1-N_2.$$
    For $n=3$ this gives
@@ -508,35 +503,32 @@ collapsibility without preliminary expansions (the dunce-hat phenomenon).
 2. **Run the typed U₃ pipeline:** incidence branch $(r,s,z,q)$ → seed orbits →
    port closure/exact cover → structure-restricted ISD → sign lift. Run the
    $\Phi$ and $J\oplus\Phi$ cosets' MacWilliams/LP constraints in tandem by
-   cross-coset palindromy (§2.1). Plan 5's deterministic $p=0$ U₃ trials all
+   cross-coset palindromy (§2.1). The deterministic $p=0$ U₃ trials all
    returned words heavier than 23 and never reached the lift gate, so this
    incidence restriction is the still-untried discriminator.
-3. **Persist the ephemeral exact layer** in one regression module: seed
-   orbits, the order-48 chart group, the four-seed partial completion map,
-   port MITM, wheel/$K_{3,3}$ overlay, leader orbit-sum class, hinge
-   multiplicities, and the $U_n$ incidence formula. Then promote the matching
-   [Comp-Eph] statements and add typed registry children for the derived chart
-   census rather than changing the historical direct-run dispositions.
+3. **Use the executable exact layer.** `theory2_exact.py` recomputes the
+   seed orbits, order-48 chart group, four-seed partial completion map, port
+   completion, wheel/$K_{3,3}$ overlay, leader orbit-sum class, hinge
+   multiplicities, and the $U_n$ incidence formula. These facts can be used
+   directly by the $U_3$ compiler.
 4. **Measure filtered geometry.** Compute exact or symmetry-reduced $H_0$
    persistence of $X_{\le r}$, the exact atom distance of $d^*$, its minimax
    barrier, and minimum junk-buffer capacity as four separate invariants.
 5. **Implement the T1 wire hull.** A Hankel/Kalman minimal linear realization
    is polynomial and canonical up to similarity; use it before search scoring.
-   Phase 2's typed hub syntax supplies a formal home for this plumbing layer.
+   The typed hub syntax supplies a formal home for this plumbing layer.
 6. **Advance signed/module lifts without overclaiming.** Extend `lift_check.py`
    by Gröbner/SAT solving over $\{\pm1\}$ for U₃ instances; use
    $R[\varepsilon]$ syzygies for border degenerations. The all-atom signed
-   lifts give plausible input to the registered $\mathbb Z_4$ hull, but no
+   lifts give plausible input to a proposed $\mathbb Z_4$ hull, but no
    hull is yet computed; a full module lift additionally needs equivariant
    integral/rational actions and stable lattices.
-7. **Use the Phase-7 contracts as contracts, not results.** Relevant
-   registered schemas are: signed coset MacWilliams (1,001 coefficients and
-   all $2^{64}$ signed characters); the uniform 34,500-move conductance kernel
-   on $2^{936}$ states at radii 7, 15, and 23; the deterministic 34,500-atoms
-   versus 936-basis beam comparison (width 128, depth 12); $\mathbb Z_4$ hull
-   and module lifts; universal topological-rank-seven and analytic
-   weight-six proof grammars; and finite $\operatorname{Aut}(\varepsilon)$
-   enumeration. None supplies the corresponding output yet.
+7. **Keep optional large programs off the critical path.** Signed full-coset
+   MacWilliams transforms, conductance of the $2^{936}$-state walk,
+   $\mathbb Z_4$ hulls, module lifts, universal topological-rank arguments,
+   analytic weight-six bounds, and full $\operatorname{Aut}(\varepsilon)$
+   enumeration remain open. Attempt them only when a concrete candidate or
+   measured bottleneck makes them useful.
 8. **Keep the cheap identifications honest.** Open checks include a duality
    explanation for the two six-dimensional fixed-section quantities; an
    explicit intertwiner between the order-36 field stabilizer and the colored
@@ -544,7 +536,7 @@ collapsibility without preliminary expansions (the dunce-hat phenomenon).
    and whether the two distinct nine-incidence regularities (lines through a
    gadget, glue choices at a port) correspond. The canonical $F_7$ minor is a
    contraction/deletion minor on representatives
-   $\{0,11,44,101,404,441,444\}$, disjoint from the registered Strassen gadget
+   $\{0,11,44,101,404,441,444\}$, disjoint from the known Strassen gadget
    indices $\{88,355,434,543,666,890,909\}$; no Fano-plane interpretation of
    the seven Strassen terms is established.
 9. **Deprioritize** pure unfiltered SvK/Whitehead refinements, MCG structures,
@@ -556,13 +548,12 @@ collapsibility without preliminary expansions (the dunce-hat phenomenon).
 
 ---
 
-## 9. Plan-5 sync and cross-phase consequences (2026-08-09)
+## 9. Verified computational consequences
 
-`plan-5.md` completed with P5A-INTEGRATION pass. The verified 114-row taxonomy
-is **46 OPEN maximal parents, 22 THM, 3 ENG_COMPLETE, 21 EXP_INCONCLUSIVE,
-5 THM-NEG, 16 REGISTERED, and 1 DEFERRED**. Frozen experimental dispositions
-below are not retroactively rewritten when a later theorem settles the same
-mathematical coefficient by another route.
+This section collects the mathematical output of the exact classification,
+transition, symmetry, census, diagram, and tangent experiments. A later proof
+may settle a coefficient that an earlier bounded run left unresolved; the
+bounded run remains useful provenance but does not control the theorem.
 
 ### 9.1 Cap-free classification, exact chart restriction, and rigidity
 
@@ -575,7 +566,7 @@ mathematical coefficient by another route.
 - The chart permits the 10 factor values of support one or two. Every chart
   presentation is therefore an essential presentation in the cap-free locus.
   Exact filtering of all 36 rank-seven presentations by this predicate gives
-  exactly the four registered chart leaders **[Comp]**. Hence
+  exactly the four known chart leaders **[Comp]**. Hence
   $$W_0=\cdots=W_6=0,\quad W_7=4$$
   in the 1,000-column chart. In the full 3,375-column dictionary,
   $W_0=\cdots=W_6=0$ and $W_7=36$. Complementation adds
@@ -592,7 +583,7 @@ mathematical coefficient by another route.
   inner, identifies it abstractly as $S_3\times S_3$ **[Comp + T]**.
   Consistently, its element-order histogram is
   $\{1:1,2:15,3:8,6:12\}$, its derived subgroup has order 9, and its
-  abelianization has order 4 **[Comp-Eph]**.
+  abelianization has order 4 **[Exact]**.
   Orbit–stabilizer is the numerical equality
   $1296=36\cdot36$; it does not identify the 36-point homogeneous set
   $G_{\rm fld}/H_{\rm fld}$ with the group $H_{\rm fld}$. The ordered count is
@@ -614,7 +605,7 @@ mathematical coefficient by another route.
   invariant is the colored $K_{3,3}$ and unordered bipartition, not one rim.
   Fresh comparison finds that $H_{\rm fld}$ is the order-36 automorphism group
   of the colored 1-factorization when colors may permute; 18 elements preserve
-  the two sides and 18 exchange them **[Comp-Eph]**.
+  the two sides and 18 exchange them **[Exact]**.
 - The exhaustion quotient is not a $7\cdot4-16$ moduli count. It is
   $$(B\otimes C)/\operatorname{im}(\operatorname{Flat}_A\Phi),$$
   of dimension $16-4=12$. Its $2^{12}-1=4{,}095$ nonzero vectors have Segre
@@ -634,7 +625,7 @@ Several occurrences of 36 must not be merged:
 
 ### 9.2 Transition theorem, code shells, and the filtered metric
 
-- **[Comp, THM `P5-TRANSITION-PRESENTATION/U2-GF2`]** The exact complex and
+- **[Comp]** The exact complex and
   $[1000,936,3]$ code are stated in §7.1. The transition action groupoid is a
   contractible pair groupoid. The separate relation-cell complex
   $R\hookrightarrow A$ has $H_1\cong S$ and $H_2=0$; its strict Picard
@@ -652,14 +643,14 @@ Several occurrences of 36 must not be merged:
 - Cost is $\delta(\mathrm{wt})$, but $\mathrm{wt}(d^*)=15$,
   $\ell_A(d^*)\le11$, and $8\le\beta\le15$ are distinct facts (§7.3).
   The pinned profile reaches weight 15 but does not prove a barrier of 15 or
-  an atom distance of 11. No S/G/E typing of its atoms is registered.
+  an atom distance of 11. No S/G/E typing of its atoms is known.
 - Bounded local generation is closed at this fixed binary scope: every one of
   the $2^{936}$ syzygies is a sum of the 3,000 weight-three atoms. The
   general-field parent remains OPEN.
 
-### 9.3 Phase-2 PROP and the tensor-square slice
+### 9.3 Typed PROP and the tensor-square slice
 
-Phase 2 certifies canonical closed hubs, coefficientwise closure as
+The implementation verifies canonical closed hubs, coefficientwise closure as
 well-typedness, inverse distribution/collect rewrites, signed multiplicative
 and linear cost effects, and PROP soundness v2 **[Comp]**. Hub expansion and
 collapse preserve multiplicative slot count and change only linear plumbing
@@ -671,23 +662,21 @@ all-$k$ saving identity are recorded in §7.4; the lower slice and the
 ### 9.4 Signed integral lifts — full atom coverage, kernel open
 
 Every one of the 34,500 atoms has an exact signed/oriented integer lift with
-$\varepsilon_{\mathbb Z}(\mathrm{lift})=0$ **[Comp + EXP ledger]**. The
+$\varepsilon_{\mathbb Z}(\mathrm{lift})=0$ **[Comp]**. The
 per-atom solver used at most 16 equations per atom and 364,656 row xors in
 aggregate; mod-two projection recovers every pinned boundary. The saturated
 integer kernel, torsion, and Smith data were not computed because the 8,192
-column admission cap is below 34,500. Thus
-`RR-P7-SIGNED-INTEGRAL-KERNELS/FIXED-PRESENTATION` remains OPEN with an
-EXP-INCONCLUSIVE attempt. The obstruction is now budgeted global algebra, not
-failure to sign an atom.
+column admission cap is below 34,500. They remain open. The obstruction is
+global algebra, not failure to sign an atom.
 
 ### 9.5 Certified negatives and direct-experiment provenance
 
 - $M(\varepsilon)$ is a simple rank-64 binary matroid with an exact $F_7$
   minor. Hence it is non-graphic and nonregular; because $F_7$ is not
   representable in characteristic zero, the same dependency matroid has no
-  representation over $\mathbb Q$. The Tait/planar-graphic route is THM-NEG.
+  representation over $\mathbb Q$. This rules out the Tait/planar-graphic route.
   Signed variants and Bockstein/SNF analysis remain different, viable objects.
-- Diagram constructor V1 is EXP-INCONCLUSIVE on its audited rational domain;
+- Diagram constructor V1 is inconclusive on its tested rational domain;
   move correspondence remains behind a signed prerequisite. The genus-one
   apex+$K_{3,3}$ interaction graph (§6) is independent of this negative and
   does not supply a topological rank proof.
@@ -695,16 +684,16 @@ failure to sign an atom.
   tangent fiber $K_X$ isomorphically to $K_{gX}$ but not back into $K_X$
   (one transported basis vector fails rows 32/35/44/47). The dimensions
   rank 61/nullity 23 happen to match characteristic-zero values but were not
-  imported. The honest $H_{\rm fld}$ action has the persisted fixed-dimension
+  imported. The honest $H_{\rm fld}$ action has the computed fixed-dimension
   histogram $\{4:6,5:10,7:2,9:2,12:12,13:3,23:1\}$, a one-dimensional common
   invariant, and 235,112 vector orbits.
 - The direct syndrome census proved $W_{0..4}=0$ and then capped on
   $W_5,W_6$ (166,167,000 triples versus a 5,000,000 cap); its $W_7$ branch was
-  OPEN. Those experimental records remain EXP-INCONCLUSIVE. Independently,
+  open. Independently,
   §9.1's classification-plus-restriction theorem settles the mathematical
   coefficients $W_{0..6}=0$, $W_7=4$. Complete-dual-shell orbit compression
   remains capped at 268 complete orbits out of 4,089 nonzero characters.
-- Structured U₃ ISD+lift remains EXP-INCONCLUSIVE: every deterministic
+- Structured U₃ ISD+lift remains inconclusive: every deterministic
   syndrome-valid $p=0$ recovery exceeded weight 23, so none reached the lift
   gate. The exact incidence discriminator in §8 is new and untried.
 
@@ -730,24 +719,12 @@ where the first six is middle homology and the second is invariant evaluation
 rank. No self-duality theorem explaining their equality is certified. The
 four chart leaders are pairwise disjoint and form one $G16$ orbit; their XOR
 $z$ has weight 28, is invariant, and is not in $\partial(A^{G16})$
-**[Comp-Eph]**. Thus $z$ supplies one explicit nonzero vector of
+**[Exact]**. Thus $z$ supplies one explicit nonzero vector of
 $\mathcal H_{G16}$, not a basis of it. Orbit-averaged search must use these
 fixed maps rather than infer exactness from orbit counts; Maschke-style
 semisimple language is invalid in characteristic two.
 
-### 9.7 Phase-7 formulation registry
-
-Phase 7 registered 16 exact schemas. Those directly feeding this document are
-the signed affine-coset MacWilliams transform, full-state basin conductance,
-the deterministic atom/basis beam comparison, module lifts, $\mathbb Z_4$
-hulls, universal topological-rank-seven and analytic weight-six proof
-grammars, and finite $\operatorname{Aut}(\varepsilon)$ enumeration (§8 item 7).
-They are typed completion contracts, not executed theorems. In particular,
-classification settling weight six does not execute the analytic proof
-grammar, and independently signed atoms do not yet constitute an equivariant
-module lift or a $\mathbb Z_4$ hull.
-
-### 9.8 Applied deltas and scope guards
+### 9.7 Applied consequences and scope guards
 
 - The cap-free lower bound transports **forward** to the chart because chart
   presentations are a subset of essential presentations; counts and
@@ -766,36 +743,35 @@ module lift or a $\mathbb Z_4$ hull.
 
 | # | statement | status |
 |---|---|---|
-| 1 | capped-universe parity is $n^6$: complement preserves the coset for even $n$ and swaps the $\Phi$/$J+\Phi$ cosets for odd $n$; uncapped coverage is even for $n\ge2$ | [T + Comp-Eph checks] |
+| 1 | capped-universe parity is $n^6$: complement preserves the coset for even $n$ and swaps the $\Phi$/$J+\Phi$ cosets for odd $n$; uncapped coverage is even for $n\ge2$ | [T + Exact checks] |
 | 2 | in $U_2$, $a_w=a_{1000-w}$; complement quotienting requires $\min(w,1000-w)$ or retained orientation and does not justify fixed-bit low-weight search | [T] |
-| 3 | constant U₂ coordinate coverage is 64; the tested trellises reached 6.28M/8.3M states, but radius-seven width is at most $2^{67}$ and needs a pathwidth analysis | [Comp-Eph + T] |
-| 4 | U₂ goal-incidence histogram is 552/384/64 with maximum two; every weight-seven solution has a seed | [Comp-Eph + T] |
-| 5 | M1 carries net saving +1; the six glue terms carry 0; its goal cells are antipodal and its glue terms form three mirror pairs | [Comp-Eph] |
-| 6 | fixed completing-seed branch: 288 candidate glue gadgets, 42 port-touching, each port 9-covered, one wheel completion in that branch | [Comp-Eph] |
+| 3 | constant U₂ coordinate coverage is 64; the tested trellises reached 6.28M/8.3M states, but radius-seven width is at most $2^{67}$ and needs a pathwidth analysis | [Exact + T] |
+| 4 | U₂ goal-incidence histogram is 552/384/64 with maximum two; every weight-seven solution has a seed | [Exact + T] |
+| 5 | M1 carries net saving +1; the six glue terms carry 0; its goal cells are antipodal and its glue terms form three mirror pairs | [Exact] |
+| 6 | fixed completing-seed branch: 288 candidate glue gadgets, 42 port-touching, each port 9-covered, one wheel completion in that branch | [Exact] |
 | 7 | exact chart tail is $W_{0..6}=0,W_7=4$; no non-tight/sporadic optima; seed completion is a partial function on exactly four of 64 seeds | [Comp, classification + exact orbit intersection] |
-| 8 | 64 seeds have ten G16 orbits $(6\times8)+(4\times4)$; completable seeds form one four-orbit and correspond to the four goal-cube body diagonals | [Comp-Eph] |
-| 9 | chart stabilizer inside the declared 1,296-action has order 48 and 36 gadget orbits; optima form $K/H_{\rm ch}$ with $H_{\rm ch}\cong\operatorname{Dih}(C_6)$, order 12 | [Comp-Eph] |
-| 10 | chart seed = intrinsic distinguished term; the colored $K_{3,3}$ supplies a three-rim family, and the apex+$K_{3,3}$ overlay has genus one | [Comp + Comp-Eph + T] |
-| 11 | candidate cospectrality census: 472 spectra/20,000 sets, 31 spectra with nonisomorphic mates, at most three mates, no wheel hit | [Comp-Eph] |
+| 8 | 64 seeds have ten G16 orbits $(6\times8)+(4\times4)$; completable seeds form one four-orbit and correspond to the four goal-cube body diagonals | [Exact] |
+| 9 | chart stabilizer inside the declared 1,296-action has order 48 and 36 gadget orbits; optima form $K/H_{\rm ch}$ with $H_{\rm ch}\cong\operatorname{Dih}(C_6)$, order 12 | [Exact] |
+| 10 | chart seed = intrinsic distinguished term; the colored $K_{3,3}$ supplies a three-rim family, and the apex+$K_{3,3}$ overlay has genus one | [Comp + Exact + T] |
+| 11 | candidate cospectrality census: 472 spectra/20,000 sets, 31 spectra with nonisomorphic mates, at most three mates, no wheel hit | [Exact] |
 | 12 | exact code complex $0\to R_{33564}\to A_{34500}\to V_{1000}\to T_{64}\to0$; $S=\ker\varepsilon$ is $[1000,936,3]$ | [Comp, transition THM] |
 | 13 | atom set is the complete $S$ shells $A_3=3000,A_4=31500$; incidence is $9+126=135$ per gadget; weight-three atoms span $S$ | [Comp] |
-| 14 | every weight-four atom is a four-circuit and is the XOR of two weight-three circuits at a hinge; 27,000 have one representation and 4,500 have two | [T + Comp-Eph] |
+| 14 | every weight-four atom is a four-circuit and is the XOR of two weight-three circuits at a hinge; 27,000 have one representation and 4,500 have two | [T + Exact] |
 | 15 | transition action groupoid is a contractible pair groupoid; separate Picard delooping is $K(S,1)$; field-classification groupoid is $BH_{\rm fld}$ | [Comp + T] |
 | 16 | $\mathrm{wt}(d^*)=15$, atom length $\le11$, and minimax barrier $8\le\beta\le15$ are distinct; filtered $H_0$ records the merge level | [Comp + T] |
 | 17 | 24 naive-neutral toggles are G16 orbits 16+8; greedy 25-weight-three support has orbit 8/stabilizer 2; both are source/representation scoped | [Comp] |
-| 18 | Phase-2 closed hubs have zero multiplicative effect and signed linear cost; no atom-to-S/G/E functor exists | [Comp + scope guard] |
+| 18 | typed closed hubs have zero multiplicative effect and signed linear cost; no atom-to-S/G/E functor exists | [Comp] |
 | 19 | Strassen-power saving is $8^k-7^k$; at $k=2$, $15=3+12\cdot1$; the separate million-column K2 certificate has $W_{0..3}=0$ | [T + Comp] |
-| 20 | cap-free GF(2): rank exactly seven; 36 unordered presentations, one 1,296-orbit, stabilizer 36, ordered count 181,440 | [Comp, registry] |
+| 20 | cap-free GF(2): rank exactly seven; 36 unordered presentations, one 1,296-orbit, stabilizer 36, ordered count 181,440 | [Comp] |
 | 21 | first-order GF(2) quotient tangent is zero (Jacobian nullity 23 = orbit-tangent rank 23); tangent fibers form an associated bundle over the 36-point orbit | [Comp + T] |
 | 22 | exhaustion quotient is $(B\otimes C)/\operatorname{im}(\operatorname{Flat}_A\Phi)$ of dimension 12; 225 Segre points occupy 198 nonempty residues | [Comp] |
-| 23 | all 34,500 atoms sign integrally; saturated integer kernel/Smith data remain capped and OPEN | [Comp + EXP ledger] |
-| 24 | exact $F_7$ minor makes $M(\varepsilon)$ non-graphic, nonregular, and not dependency-representable over $\mathbb Q$; Tait route THM-NEG | [Comp-negative + T] |
-| 25 | direct syndrome run remains capped at weights 5–7, while the independent classification restriction settles $W_{0..6}=0,W_7=4$ | [EXP provenance + Comp theorem] |
+| 23 | all 34,500 atoms sign integrally; saturated integer kernel/Smith data remain capped and open | [Comp] |
+| 24 | exact $F_7$ minor makes $M(\varepsilon)$ non-graphic, nonregular, and not dependency-representable over $\mathbb Q$ | [Comp-negative + T] |
+| 25 | direct syndrome run remains capped at weights 5–7, while the independent classification restriction settles $W_{0..6}=0,W_7=4$ | [bounded experiment + Comp theorem] |
 | 26 | fixed-section dimensions 82/76/2334/2264 and boundary rank 70 give $S^{G16}/\partial(A^{G16})\cong\mathbb F_2^6\hookrightarrow H^1(G16,R)$ | [Comp + T] |
-| 27 | XOR of the four disjoint leaders is an invariant weight-28 nonzero representative of the fixed-section obstruction | [Comp-Eph] |
-| 28 | general cap-2 incidence counts are $N_2=\binom{n^3}{2}+3n^2(n^2-1)\binom n2$, $N_1=n^9-2N_2$; U₃ gives 72,441/17,685/999 and $s-z=27-r+2q$ | [T + Comp-Eph] |
+| 27 | XOR of the four disjoint leaders is an invariant weight-28 nonzero representative of the fixed-section obstruction | [Exact] |
+| 28 | general cap-2 incidence counts are $N_2=\binom{n^3}{2}+3n^2(n^2-1)\binom n2$, $N_1=n^9-2N_2$; U₃ gives 72,441/17,685/999 and $s-z=27-r+2q$ | [T + Exact] |
 | 29 | any 65 gadgets contain a null subalgorithm; aggregation by a subcode of minimum preimage weight $>2r$ is collision-safe for radius $r$ | [T, Lit] |
-| 30 | Phase-7 engine rows are registered exact schemas, not computed MacWilliams, conductance, beam, module-lift, hull, topological, analytic, or automorphism outputs | [REGISTERED] |
 
 Cross-file anchors: `finite_normal_form.py`, `gf2_exhaustion.py`,
 `transition_presentation.py`, `symmetry_decomposition.py`,

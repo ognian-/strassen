@@ -2,7 +2,7 @@
 
 The scope is deliberately narrow.  Over ``GF(2)`` every nonzero scalar is
 one, so rank-one term gauge is trivial.  Summand permutations are removed by
-sorting the term rows, and the remaining declared Phase-1 action is exhausted
+sorting the term rows, and the remaining declared action is exhausted
 by the 216 elements of ``GL(2,2)^3`` and the six square factor symmetries.
 
 Nothing in this module is a rational equivalence witness or a claim about the
