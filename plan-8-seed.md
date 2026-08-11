@@ -108,6 +108,29 @@ decategorified Kronecker shadows even though clean cancellation graphs do not.
 This is the calibration any more ambitious fusion or knot mechanism must
 explain.
 
+The latest campaign found that the word atlas also has a second, much smaller
+resolution on a declared $M_2$-anchored stratum.  Fixing one coordinate corner
+does not make arbitrary words rigid, but it exposes a finite residual base:
+the nineteen outside goals, their weighted seed graph $K_{19}$, and a boundary
+state recording how junction terms leak through the corner.  In the tight
+23-term all-margin branch the relative saving is exactly three, hence the base
+is a weighted three-matching; over it sits a thirteen-term coefficient fiber.
+The 7,633 all-distance-one matchings with minimum-curvature seeds combine with
+the known Strassen core and flexible absorption to give an especially sharp
+new discovery lane (§25).  This does not replace the global word atlas.  It is
+a rigorously scoped subatlas in which the order of composition is reversed:
+
+```text
+oracle-known corner datum -> residual seed matching -> boundary fiber
+-> flexible absorption / bounded nonlinear solve -> derived support word.
+```
+
+The same campaign also separated four operations previously hidden under
+"composition": eight-sector block assembly, abstract tensor direct sum,
+Kronecker substitution, and closed-hub plumbing.  Their different cost laws
+lead to a relative-deficit calculus and to context-lifted solution arrows,
+without turning any reference cost into a rank lower bound.
+
 ---
 
 ## 2. Ground truth that the atlas must preserve
@@ -431,6 +454,18 @@ The whole program can be drawn as follows.
 
 The arrows to parity/signs or convex relaxations are scoped shadows; those to
 topology are enrichments. None may be reversed without a theorem.
+
+For a fixed coordinate corner $c$, §25 refines the cap-two portion of this
+picture by a restriction functor.  Its base is not merely a support word but a
+decorated tuple
+
+$$
+(c, \text{anchor template},\ \text{corner/interface state},\
+ \text{reference-cost deficit}).
+$$
+
+Support words are derived objects in this anchored subatlas.  They remain the
+base in the global atlas, and every claim must state which fibration it uses.
 
 ---
 
@@ -770,6 +805,13 @@ decorated core incidence graph. Reuse across components or words requires an
 explicit isomorphism preserving profiles, occurrence order, labeled cell
 hyperedges, target RHS, flexible multiplicity class, and localization data.
 
+A reference-cost saving $\delta_B=B-|W|$, the number $j_c(W)$ of terms
+crossing a chosen corner, $\iota(W)$, and $\operatorname{tw}_{\rm core}(W)$
+are four independent coordinates.  Small $\delta_B$ currently bounds none of
+the other three.  The deficit grading becomes a complexity bound only after a
+positive-deficit factorization theorem rules out arbitrarily large
+zero-deficit cycles or buffers.
+
 ### 6.3 The Mackey--toric seed fibration
 
 The audit's E/N masks give the natural discrete base under the target action.
@@ -930,6 +972,53 @@ therefore not “solve all core equations” but:
 Disjointness, acyclicity, bounded overlap-treewidth, and total unimodularity
 of suitable linearizations are progressively broader possibilities.
 
+### 7.5 Oracle-known nonlinear parts and the anchored corollary
+
+The operative generalization is not "rigidity solves the fiber."  It is a
+**known-nonlinear-part absorption theorem**.
+
+Let $W=N\sqcup F$, where every term of $F$ is flexible and $N$ contains every
+complete nonlinear box, including every nonlinear junction box.  For any
+exact rational point $t_N$ on those boxes, put
+
+$$
+r=\Phi-Q_Nt_N.
+$$
+
+Then a rational exact-support completion on $F$ exists exactly under the
+$f_p=0,1,\ge2$ table of §7.4.  A positive certificate reconstructs every
+factor and replays the target.  Thus the hard input can be supplied by any
+oracle that is complete for its declared core-template class:
+
+- an explicit section, as in the disjoint-core theorem;
+- a fixed verified presentation, such as the embedded Strassen core;
+- a finite field-orbit census, at that field only;
+- a globally classified orbit with a constructive normalizer under its
+  stated literature hypotheses; or
+- a saturated small-format fiber with complete rational certificates.
+
+The oracle must emit the complete residual trace, not merely an orbit label.
+If its core has continuous parameters, the interface image of those
+parameters must be retained.  A finite support or sign census does not turn a
+rational coefficient fiber into a finite set.
+
+This unifies two endpoints that otherwise look unrelated.  The disjoint
+minimum-curvature core has a canonical all-one section.  A fixed exact
+Strassen corner has a known, nontrivial coefficient point and a locally rigid
+orbit after the Wave-A.5 convention binding.  Either may be frozen before the
+remaining support search in its declared family.  This is a lawful upstream
+use of a verified $U_2$ core; it is not a regularity prior for an unknown
+$U_3$ point, and Wave E remains post-hit for $U_3$.
+
+Over $\mathbb F_2$, the cap-free census can normalize any proved essential
+seven-term corner restriction into its one field-action orbit.  Over
+$\mathbb Q$, the four chart leaders and the eight per-leader
+gauge-quotient sign classes are not a global orbit count.  One may either fix
+the known rational Strassen section or invoke
+a separately bound de Groote-type global equivalence theorem on its precise
+seven-essential-slot locus.  Unit-minor local rigidity alone supplies no
+global cover.
+
 ---
 
 ## Readiness rail — ordered dependency contracts
@@ -950,6 +1039,8 @@ A -> D.1 direct support-first lane
 A + B -> D.1 with projected/compressed decoding
 A + pinned corpus -> D.2 verified common-frame hit
 A + C + pinned corpus -> D.2 exhaustive certified miss
+A.7 -> D.3 strict anchored lane
+A.7 + B + C-contract -> D.3 junction/leakage enlargement
 verified hit from any source -> E post-hit finalizer
 ```
 
@@ -1217,10 +1308,126 @@ the leader/dictionary inputs.  It mutation-tests the typed maps as well as the
 numbers.  P8-C consumes the sign and seed controls, P8-D the circuit and face
 data, P8-G the tensor-square shadow, and P8-H the wiring and knot yardsticks.
 
+**A.7 Corner, residual-seed, and block-assembly packet.**  Fix the base corner
+
+$$
+c_0=((0,1),(0,1),(0,1))
+$$
+
+and classify a full dictionary box spatially, independently of its
+flexible/nonlinear tag:
+
+- `pure` when its complete box lies in the $4\times4\times4$ physical corner;
+- `junction` when its corner restriction and its exterior are both nonempty;
+- `margin` when its corner restriction is zero.
+
+The campaign-derived formulas use ten nonzero cap-two forms wholly inside one
+factor corner, twenty mixed forms, and fifteen outside-only forms.  A future
+`corner_split_report(c_0)` must independently replay
+
+| spatial class | columns | $N_0$ | $N_1$ | $N_2$ |
+|---|---:|---:|---:|---:|
+| pure | 1,000 | 552 | 384 | 64 |
+| junction | 26,000 | 18,908 | 6,688 | 404 |
+| margin | 64,125 | 52,981 | 10,613 | 531 |
+
+because
+
+$$
+10^3=1{,}000,\qquad 30^3-10^3=26{,}000,\qquad
+45^3-30^3=64{,}125.
+\tag{A.7.1}
+$$
+
+The report also splits junction incidence by location: its $N_1$ bucket is
+$4{,}856$ corner-goal plus $1{,}832$ exterior-goal columns, and its $N_2$
+bucket is $60$ corner--corner plus $344$ corner--exterior columns.  Every
+margin goal hit is exterior.  Spatial class and local relation class are
+orthogonal: a flexible junction is possible in general, while a nonlinear
+margin is not absorbed merely because it is spatially external.
+
+Replay the target action and its changing stabilizers:
+
+$$
+|G|=1{,}296,\qquad |G\cdot c_0|=27,\qquad
+|H_{c_0}|=48,\qquad |H_{c_0,W_{\rm lead}}|=12.
+\tag{A.7.2}
+$$
+
+The last group fixes one leader support, not necessarily a signing,
+coefficient point, or boundary state.  Every decorated anchor recomputes its
+actual stabilizer, and transport validates full records before
+canonicalization.
+
+For the nineteen exterior target goals, the strict all-margin branch has the
+induced weighted seed graph
+
+$$
+K_{19}=45\text{ distance-one edges}\times9
+       +78\text{ distance-two edges}
+       +48\text{ distance-three edges},
+\tag{A.7.3}
+$$
+
+hence 171 goal pairs and 531 concrete seed columns.  Its three-matchings have
+the exact campaign census
+
+| number $\nu_1$ of distance-one edges | matchings | concrete seed tuples |
+|---:|---:|---:|
+| 0 | 163,412 | 163,412 |
+| 1 | 173,469 | 1,561,221 |
+| 2 | 62,466 | 5,059,746 |
+| 3 | 7,633 | 5,564,457 |
+| **total** | **406,980** | **12,348,836** |
+
+The $H_{c_0}$ action gives 11 edge orbits, 25 concrete-seed orbits, 9,013
+unweighted matching orbits, 267,740 concrete-tuple orbits, and 241
+all-distance-one matching orbits **before a leader is pinned**.  These are
+Burnside/regression targets, not fixed-leader work counts.  A second route
+must replay the action, literal seed columns, and 729-bit XORs; the actual
+search quotients the decorated tuple
+`(leader, signing/interface, matching, seeds)` under the smaller stabilizer.
+
+The all-distance-one stratum has one minimum-curvature square seed on each
+edge.  Those three boxes are mutually disjoint by §7 and all 531 residual
+seed boxes are disjoint from the base physical corner.  Every residual goal
+also has exactly twenty-five flexible, spatially external one-goal columns.
+These facts are the finite substrate for the automatic-lift lane in §25.
+
+A.7 also installs a typed `BlockAssemblyCertificate`.  Under
+$k^3=k^2\oplus k^1$, the eight rectangular sectors have the reference slot
+count
+
+$$
+7+3\cdot4+3\cdot2+1=26.
+\tag{A.7.4}
+$$
+
+With coordinate presentations on the noncorner sectors this is exactly the
+existing Strassen-plus-nineteen-singletons fixture, not a second root.  A
+genuinely distinct campaign fixture applies the unimodular shear
+$\left(\begin{smallmatrix}1&1\\0&1\end{smallmatrix}\right)$ in the first
+available two-dimensional index of every nonscalar rectangular sector.  It
+has 26 distinct cap-two terms, passes all 729 integral Brent equations, has
+goal buckets $(N_0,N_1,N_2)=(0,25,1)$, cell multiplicities
+$\{1:27,2:21\}$, and profile inventory
+
+$$
+222^1\,212^2\,122^2\,221^2
+\mid 211^8\,112^6\,121^4\,111^1.
+\tag{A.7.5}
+$$
+
+The checker reconstructs the eight rectangular targets, local sandwiches,
+index injections, coefficient factors, common target sum, cap-two admission,
+and Brent equations; hard-coded global support IDs have no proof authority.
+This is an internally rich block-separated root.  It is not yet a
+cross-block junction or a saving move.
+
 **Wave-A gate.** Expected tables are test oracles only after their values have
 been independently derived. Mutating a profile, occurrence sign, goal pair,
-or output coefficient must pass outer schema decoding and fail the intended
-inner mathematical assertion.
+corner tag, boundary state, block injection, or output coefficient must pass
+outer schema decoding and fail the intended inner mathematical assertion.
 
 ### Core Wave B — projected linear compiler
 
@@ -1293,6 +1500,28 @@ replayable facts. A hit is one invertible common $(P,Q,R)$ satisfying (10.2)
 and Brent; a definitive miss covers every support pattern and every
 localization boundary with Wave-C certificates; anything else is unknown.
 
+The same verified import also feeds a separate grammar census.  The campaign
+found respectively $1,4,1,4$ coordinate corners of the
+Courtois--Bard--Hulme, Laderman, Oh--Kim--Moon, and Smirnov presentations at
+which exactly seven nonzero factorwise restrictions sum to $M_2$.  Three of
+these restrictions are already registered cap-two U2 leaders: one for
+Courtois--Bard--Hulme and two for Smirnov.  A durable result must be regenerated
+from the checksum-pinned payloads and independently Brent-checked.  These
+restrictions are grammar teachers even when the full presentation is excluded
+from the cap-two orbit: they expose exact leakage states and global
+block-26-to-23 comparison arrows.  Patterns extracted from them remain
+proposals until they pass the relative-molecule gates.
+
+**D.3 corner-first.**  Run the strict all-margin anchored lane of §25 from a
+verified Strassen core.  Its highest-value subfamily covers all 7,633
+all-distance-one residual matchings, all concrete minimum-curvature seeds,
+and every GF(2)-valid completion by thirteen flexible external one-goal terms.
+Every hit receives the deterministic rational absorption lift and 729-equation
+replay.  A complete miss excludes only this exact family.  Enlargements to
+zero-boundary junctions consume B and the Wave-C contract; nonzero leakage or
+alternative core templates are new declared strata, never implicit fallout
+from the strict run.
+
 ### Core Wave E — post-hit exact finalizer
 
 Every verified point keeps a literal Jacobian/action record and the exact
@@ -1309,6 +1538,7 @@ open.
 | C: rational finalizer | localized certificate atlas and independent checker | P8-B, P8-D, exhaustive P8-E |
 | D.1: support-first lane | scoped hit or exhaustive family miss | P8-A |
 | D.2: common-frame lane | chart hit, certified miss, or unknown | P8-E |
+| D.3: corner-first lane | scoped anchored hit or exhaustive strict-family miss | P8-J |
 | E: point finalizer | tangent/deformation and conditional rigidity record | P8-F and every verified hit |
 
 ### Semantic readiness ladder S1--S6
@@ -1351,7 +1581,12 @@ a discovery prerequisite.
 - **S2 certified local-rule laboratory:** enumerate bounded source/target
   fragments, compare coefficient vectors first, and prove formal identity.
   Record ports, defect, correction complex, and cost; equality at samples is
-  not a rule. An incidence/localization claim additionally enters S4.
+  not a rule. An incidence/localization claim additionally enters S4.  Its
+  `S2-relative` mode pins a corner/anchor and records four separate gates:
+  scalar relative signature, complete typed occurrence/interface equality,
+  exact tensor equality in the ambient 729 coordinates, and a signed or
+  rational coefficient correspondence with certified cost change.  Theorem
+  9.1 supplies only the first gate.
 - **S3 typed circuit/tensor network:** give copy/delete, equality, contraction,
   gauge, recoupling, and coherence generators explicit tensors and verify
   every proposed rewrite coefficientwise.
@@ -1431,6 +1666,7 @@ under an explicit theorem such as the all-flexible or disjoint-core lift.
 | clean sign | flat sign solution | charged dependency | fixed clean support or proven closed subtree |
 | flexible lift | explicit cellwise assignment | failure of exact residual table after core fixed | fixed flexible/core split |
 | rational toric fiber | rational point and factor reconstruction | localized ideal-unit identity | literal support/localization chart |
+| corner-relative molecule | exact endpoint correspondence and pinned boundary replay | projected separator or localized identity for that boundary | declared anchor, interface, active pool, and cost orientation |
 | deformation | tangent family | exactness/rigidity certificate | neighborhood of verified point |
 | orbit family | transported witness | transported certificate | only with full naturality contract |
 
@@ -1665,7 +1901,7 @@ their transport law is proved for the arrow class being claimed.
 
 ---
 
-## 10. Four independent entrances to the atlas
+## 10. Five independent entrances to the atlas
 
 No single entrance should carry the whole research program.
 
@@ -1769,6 +2005,67 @@ presentation.
 The output should still be chart information: excluded strata, forced
 intrinsic invariants, or new coordinate systems that can feed the finite
 atlas.
+
+### 10.5 Corner-first: anchor, interface, then word
+
+The fifth entrance fixes a coordinate corner before it fixes a full support
+word.  Let $C$ be its 64 physical tensor cells, and partition a word
+spatially as $W=P\sqcup J\sqcup M$ into pure, junction, and margin boxes.  In
+complete occurrence coordinates its equations are
+
+$$
+q_P(x_P)+q_J^C(x_J)=\Phi_C,
+\qquad
+q_J^{\bar C}(x_J)+q_M(x_M)=\Phi_{\bar C}.
+\tag{10.3}
+$$
+
+Writing $b=q_J^C(x_J)$ makes the general chart a fiber product over the
+corner leakage state.  The aggregate $b$ alone is not faithful gluing data:
+the same junction factors control both terms in (10.3), so the complete
+tagged occurrences, Segre constraints, orientations, and affine RHS remain
+on the interface.
+
+There are three nested entrances.
+
+1. **Strict all-margin anchor.**  Seven pure slots are independently checked
+   to sum to the embedded $M_2$, and every other box is disjoint from $C$.
+   Before quotienting, the realization fiber is the direct product
+   $$
+   \mathcal L_{\rm anchor}(M_2)\times
+   \mathcal L_{\rm margin}(M_3-M_2).
+   \tag{10.4}
+   $$
+2. **Zero-boundary junction anchor.**  Junction boxes are allowed but their
+   exact rational corner sum satisfies $q_J^C(x_J)=0$.  The anchor stays
+   fixed while the junction's inside and outside occurrences form one
+   coupled residual fiber.
+3. **Projected/leaking anchor.**  Seven full $U_3$ terms have nonzero
+   factorwise corner restrictions summing to $M_2$, but the same terms leak
+   outside.  The corpus census in D.2 shows this is not hypothetical.  The
+   base becomes the exact anchor-lift/leakage state and the sixteen remaining
+   terms must realize its complement.
+
+Merely selecting seven corner-pure boxes proves none of these conditions.
+Other junction terms may compensate their corner error; mod-two pairing does
+not imply exact rational cancellation.
+
+The strict tight branch exposes an exact deficit identity.  If the seven-term
+Strassen anchor contributes its one two-goal seed, and $s_{\rm res},z_{\rm
+res}$ count residual two- and zero-goal terms, then the global incidence law
+becomes
+
+$$
+s_{\rm res}-z_{\rm res}=26-r+2q.
+\tag{10.5}
+$$
+
+Thus at $r=23$ and $q=z=0$ there are exactly three residual seeds and thirteen
+one-goal terms.  The base of this branch is the weighted three-matching space
+of (A.7.3); the support word is assembled only after a seed tuple and its
+boundary fiber are chosen.  The corner is transported through 27 coset
+representatives, while all inner quotients use the stabilizer of the complete
+decorated anchor rather than the order-1,296 group.
 
 ---
 
@@ -2379,6 +2676,168 @@ embeddability, $\mathfrak o_8$, or knot type; S5a.1 may consume only
 PL-preserving subdivisions/bistellar changes or another proved
 obstruction-preserving transformation.
 
+### 14.5 Corner-relative molecules and the cost-pair semiring
+
+A corner-relative molecule is an open correspondence, not automatically a
+null move.  For two residual goals $u,v$ and a concrete two-goal seed $s$,
+write
+
+$$
+\mathcal M_{uv,s}:E_u+E_v\rightsquigarrow T_s,
+\qquad b_{uv,s}=T_s-E_u-E_v.
+\tag{14.5}
+$$
+
+The arrow saves one multiplication slot and emits the seed's exact signed
+junk tensor as its boundary.  For a three-matching $M$ with chosen seeds,
+
+$$
+b_M=\sum_{(uv,s)\in M}b_{uv,s},
+\tag{14.6}
+$$
+
+and the thirteen cover-one pieces must realize the unmatched exterior target
+minus $b_M$.  The natural fibration is therefore
+
+```text
+weighted three-matching and concrete seeds
+        -> literal open boundary b_M
+        -> thirteen pinned cover-one coefficient factors
+        -> Wave-B projected feasibility
+        -> flexible reconstruction or Wave-C nonlinear certificate.
+```
+
+Each residual goal has 655 cover-one dictionary columns.  Exactly twenty-five
+are flexible and margin; there are no flexible junction cover-one columns.
+The strict automatic-lift branch uses these flexible external choices.  The
+remaining nonlinear and junction choices enlarge the same boundary fibration
+but must enter the coupled core rather than being silently absorbed.
+
+The 27 embedded-U2 source corners give a finite proposal grammar around a
+fixed base corner.  By the number $d$ of changed index axes their intersections
+with it are
+
+$$
+222^1,\qquad221^6,\qquad211^{12},\qquad111^8,
+\tag{14.7}
+$$
+
+with multiplicities $\binom{3}{d}2^d$.  This is a Čech-style overlap atlas of
+coordinate corners, not the eight-sector $3=2+1$ block assembly.
+
+There is nevertheless a precise forgetful bridge.  On each index axis a
+neighbor is either unchanged or uses one of the two other coordinate pairs.
+Forgetting *which* changed pair was used gives
+
+$$
+\{\text{unchanged},\text{left change},\text{right change}\}^3
+\longrightarrow
+\{\text{inside},\text{outside}\}^3,
+\tag{14.7a}
+$$
+
+with fiber size $2^d$ on codimension $d$.  The resulting eight subset types
+have multiplicities $1,3,3,1$, exactly the profile of the block-sector cube.
+This is a typed combinatorial quotient from oriented corner overlaps to block
+interface types, not an identification of their tensors or assembly laws.
+
+Projection of the 34,500 certified atoms from one representative neighboring
+corner has the campaign census
+
+| overlap codimension | zero projection | projected weight 3 | projected weight 4 |
+|---:|---:|---:|---:|
+| 1 | 20,225 | 8,950 | 5,325 |
+| 2 | 31,296 | 2,880 | 324 |
+| 3 | 34,500 | 0 | 0 |
+
+No other projected support type occurs.  Among zero-projection atoms, the
+ones with at least one genuinely leaking box number respectively
+$840+7{,}740$, $630+7{,}464$, and $288+4{,}032$ by weight three plus four.
+These are bounded `S2-relative` candidates before stabilizer quotient and
+endpoint applicability checks.
+
+Every one of the 531 residual seeds occurs in the certified weight-three
+embedded shell.  This does **not** close its boundary (14.5): a null atom
+redistributes a representation inside the fiber over the same $b_{uv,s}$.
+A weight-three atom yields an oriented $1\leftrightarrow2$ cost change only
+when the required endpoint terms and signs are present.  The finite discovery
+ladder is consequently
+
+```text
+L0  531 open saving-one seed molecules
+L1  exact external weight-three atoms incident to them
+L2  221 crossing atoms from the six nearest corners
+L3  211 crossing atoms
+L4  111 crossing atoms
+L5  weight-four relations and critical-pair/coherence closures.
+```
+
+This is a generator *proposal order*.  It proves neither native-U3 kernel
+completeness nor connectivity, confluence, or cost optimality in a boundary
+fiber.
+
+For a closed same-target comparison arrow $X:B\Rightarrow R$, serialize the
+reference and realized costs together:
+
+$$
+C_{\rm slot}(X)=(B,R)=(|\operatorname{source}X|,
+|\operatorname{target}X|),\qquad \delta(X)=B-R.
+\tag{14.8}
+$$
+
+Parallel/block contexts add cost pairs and Kronecker contexts multiply them:
+
+$$
+(B_1,R_1)\oplus(B_2,R_2)=(B_1+B_2,R_1+R_2),
+$$
+
+$$
+(B_1,R_1)\otimes(B_2,R_2)=(B_1B_2,R_1R_2).
+\tag{14.9}
+$$
+
+Hence deficit is additive in the first law and a twisted derivation in the
+second:
+
+$$
+\delta_{\oplus}=\delta_1+\delta_2,
+\qquad
+\delta_{\otimes}
+=B_2\delta_1+B_1\delta_2-\delta_1\delta_2
+=\delta_1B_2+R_1\delta_2.
+\tag{14.10}
+$$
+
+For tensor powers,
+
+$$
+\delta(X^{\otimes k})
+=B^k-R^k
+=\delta\sum_{j=0}^{k-1}b^{k-1-j}r^j.
+\tag{14.11}
+$$
+
+Strassen's $(B,R)=(8,7)$ recovers $8^k-7^k$.  A certified
+block-26-to-23 arrow gives $26^k-23^k$, including saving 147 at $k=2$.
+These are constructible upper-bound arrows, not intrinsic lower bounds.
+The intermediate reference is part of the record: naive-27-to-block-26 and
+block-26-to-23 have deficits one and three and cannot be conflated.
+
+Four operations remain namespaced:
+
+| operation | object-level action | slot-cost law |
+|---|---|---:|
+| eight-sector block assembly | embed rectangular pieces in one shared $M_3$ ambient tensor and add | additive |
+| abstract tensor direct sum | enlarge all three tensor factors and form $T\oplus S$ | additive |
+| Kronecker/substitution | Kronecker coefficient forms and multiply formats | multiplicative |
+| canonical closed hub | insert/remove coefficientwise-zero linear plumbing | multiplicative slot count unchanged |
+
+The legacy `hub_composition.py` is an exact $7^2,7^3$ Kronecker regression;
+the newer typed closed-hub expansion/collapse has $\delta=0$.  Only an exact
+syzygy or directed reduction carries positive deficit.  Distribution/collect
+and PROP soundness can transport such a molecule through a Kronecker context,
+provided all boundary and support types survive the context lift.
+
 ---
 
 ## 15. Exploration constellation E — chart walls and deformation feedback
@@ -2455,6 +2914,28 @@ M2.26-to-Strassen coordinate permutation and replay
 $\operatorname{rank}J=61$, $\operatorname{rank}A=23$, $JA=0$, and
 $\ker J=\operatorname{im}A$ using determinant-$\pm1$ minors. Numerical rank
 agreement without that coordinate binding is not a deformation certificate.
+
+The six directions in (5.8)/(A10b) are off-diagonal motions in the internal
+$GL_2^3$ sandwich group.  After embedding, they remain inside the selected
+two-dimensional coordinate planes; they can reveal new *corner-pure* support
+strata but do not push a term into the complementary index.  Their exact
+generator pipeline is
+
+```text
+choose E with E^2=0 -> U(s)=I+sE, U(s)^{-1}=I-sE
+-> transform the verified factors symbolically
+-> solve exact coordinate/minor vanishing conditions
+-> retain every parameter stratum and coefficient family
+-> replay endpoints and any parameterized correspondence.
+```
+
+Numerical integration followed by rounding is not a move constructor.  True
+corner-to-margin infinitesimal directions lie in the off-block parts of the
+ambient $GL_3$ sandwiches and are a different tangent layer; generic such
+flows can leave the cap-two chart.  The cap-two mixed-block fixture in A.7
+instead comes from certified isotropies internal to the small rectangular
+sectors.  Each of these sources has a separate support-wall and exactness
+gate.
 
 ---
 
@@ -3287,7 +3768,15 @@ ground sets remain separately typed even when they have similar names.
 ### 20.3 Support-orbit record
 
 - canonical word/multiset and exact chart action;
+- optional corner ID, spatial `pure/junction/margin` tag for every complete
+  box, independent flexible/nonlinear tag, and the exact restriction map;
+- anchor-template authority (`fixed section`, `GF(2) orbit`, `local rigid
+  orbit`, `literature global orbit`, or `open`), projected active slots,
+  leakage/interface type, and decorated stabilizer;
 - matching, concrete seed tuple, stabilizers, and raw coverage;
+- reference presentation and slot-cost pair $(B,R)$, relative deficit
+  $\delta_B$, junction count $j_c$, and the separately measured
+  $(\iota,\operatorname{tw}_{\rm core})$;
 - multiplicity-labeled overlap hypergraph;
 - coupled-curvature key (6.4);
 - residual, active domains, closure, and decoder intervals; and
@@ -3297,6 +3786,11 @@ ground sets remain separately typed even when they have similar names.
 
 - literal occurrence order and $Q_W$;
 - flexible/core split;
+- corner equations (10.3), complete junction variables, aggregate boundary
+  only as a derived field, and every matched port/orientation/RHS;
+- molecule source and target, scalar defect, physical occurrence defect,
+  729-coordinate equality, factor witness, cost effect, endpoint
+  applicability, and source-corner provenance;
 - localized ideal and chart-cover data;
 - sign classes, charged dependencies, or rational components;
 - factor reconstruction torsors;
@@ -3315,6 +3809,12 @@ ground sets remain separately typed even when they have similar names.
 ### 20.6 Rewrite, convex, network, and enrichment record
 
 - rewrite component and declared move catalog;
+- operation namespace (`block assembly`, `tensor direct sum`, `Kronecker`,
+  `closed hub`, or `syzygy/reduction`), with its correct cost law;
+- molecule-catalog declaration: field, anchor/core templates, corner and
+  support cap, junction/margin bounds, interface alphabet, localization
+  cover, symmetry/gauge, cost orientation, and separate soundness,
+  generation, confluence, and optimality statuses;
 - path barrier, junk buffer, and fiber monodromy/endorelations;
 - semantic macrocomplex, mesh map, carrier dimension/purity/$f$-vector,
   attaching maps, stabilization/correction cells, occurrence-port bijection,
@@ -3349,7 +3849,8 @@ ground sets remain separately typed even when they have similar names.
   versus skein states, category/fusion size versus contraction width, and
   norm-optimization degree/precision versus certificate bit length;
 - an execution-role tag—`bounded fixture`, `search`, `post-hit verifier`, or
-  `corpus classifier`—with the resource cap and `unknown` policy; and
+  `corpus classifier/grammar teacher`—with the resource cap and `unknown`
+  policy; and
 - only theorem-certified topological or categorical invariants.
 
 ### 20.7 Evidence and proof-engineering record
@@ -3363,6 +3864,12 @@ ground sets remain separately typed even when they have similar names.
   separately;
 - validate-before-canonicalize result and complete quotient/decorated state;
 - mutation identifier and the inner acceptance gate actually reached; and
+- solver exit chosen from `verified-rational-composition`,
+  `no-completion-for-fixed-core-boundary`,
+  `no-point-in-declared-localized-chart`, `support-only-hit`,
+  `outside-declared-grammar`, `family-excluded`, or `unknown`, with
+  `family-excluded` permitted only after complete core, interface, symmetry,
+  active-pool, and localization coverage;
 - for embedding and knot branches, the coefficient module, $C_2$ action,
   disjoint-pair census by dimension and $C_2$ orbit, obstruction-construction
   witness, cochain ranks/nnz/torsion, zero/nonzero cohomology witness,
@@ -3394,13 +3901,18 @@ exploration without silently becoming a prune.
 ### 21.2 Known orbits to chart search
 
 - a Smirnov chart hit supplies a new root and expected intrinsic signature;
+- every checksum-verified corpus presentation may supply projected corner
+  anchors, leakage states, and exact global comparison arrows as grammar
+  teachers even when its full sandwich orbit misses the cap-two chart;
 - factor-rank and support-forced intrinsic contradictions can reject exact
   chart-intersection branches; and
 - known tangent directions suggest useful coordinate frames.
 
 ### 21.3 Finalization to dictionary design
 
-- chart-normal tangent directions identify missing supports;
+- exactly integrated chart-normal families and their support-wall equations
+  identify candidate missing supports; raw tangent vectors or rounded flows do
+  not;
 - support-wall valuations suggest controlled cap enlargement;
 - repeated fiber components suggest new canonicalization keys; and
 - singular points motivate alternate primes or coefficient charts.
@@ -3410,6 +3922,23 @@ exploration without silently becoming a prune.
 Presentation-relative convex, ribbon, or learned scores may order work. They
 gain pruning authority only after a monotonicity, descent, or exposed-face
 theorem covers the exact branch.
+
+### 21.5 Anchor, molecule, and tower feedback
+
+- the weighted $K_{19}$ base selects a literal boundary $b_M$ before any
+  coefficient solve, so Wave-B separators can reject that fixed boundary and
+  active pool without claiming a family-wide miss;
+- a verified coefficient point may expose which neighboring-corner atom is
+  actually applicable, growing the relative molecule groupoid from realized
+  endpoints rather than from support incidence alone;
+- corpus leakage states can be factorized against the local molecule catalog;
+  failure to factor one teacher is evidence that the grammar is incomplete,
+  not that the corpus presentation is invalid;
+- certified positive-deficit arrows can be lifted through parallel/block and
+  Kronecker contexts with (14.10), producing tower constructions and new
+  local contexts; and
+- only a proved extension-monotonicity or complete relative Markov/Graver
+  theorem lets a fixed-boundary exclusion prune unfinished anchored words.
 
 ---
 
@@ -3577,6 +4106,55 @@ theorem covers the exact branch.
     affine rank-one cone.  A secant variety is not a convex polar body.
     Norm-based rank authority needs the projective/scale fork and explicit
     compactification/convexification of §19.
+60. Seven corner-pure slots are not an $M_2$ anchor until their exact
+    coefficient sum is replayed; junction terms may otherwise compensate
+    their corner error.
+61. Even multiplicity or GF(2) pairing on a corner is not exact rational
+    zero-boundary.  The complete signed occurrence sum and factor witnesses
+    must be checked.
+62. Four GF(2) chart leaders and eight gauge-quotient sign classes do not make
+    the rational $M_2$ coefficient fiber finite.  Local unit-minor rigidity
+    is not a global orbit cover.
+63. The grading $\delta_B=B-|W|$ does not bound junction count, $\iota$,
+    molecule size, core treewidth, or solver width without a separate
+    positive-deficit factorization theorem.
+64. The six A10b directions are internal $GL_2$ chart-normal motions, not
+    ambient $GL_3$ corner-to-margin flows.  Tangent integration and numerical
+    rounding do not manufacture a discrete exact move.
+65. Eight-sector block assembly, abstract tensor direct sum, Kronecker
+    substitution, canonical closed-hub plumbing, and a rank-changing syzygy
+    are five typed operations.  Sharing an informal word such as `hub` does
+    not identify their cost laws.
+66. The formula $7+12+6+1=26$ reconstructs the existing singleton block-26
+    fixture when its rectangular pieces are coordinate-naive.  A second root
+    needs explicit transformed piece presentations and a common-target
+    certificate.
+67. A corpus corner pattern is unavailable until complete checksum-pinned
+    import and replay.  Once verified, it is a grammar teacher, not a local
+    rule or chart hit until the relevant comparison gates pass.
+68. An embedded U2 atom is a certified partial U3-kernel move, not native U3
+    kernel completeness.  Projection incidence does not prove signed
+    applicability at a chosen endpoint.
+69. The saving-one seed arrow $E_u+E_v\rightsquigarrow T_s$ is open: its junk
+    boundary is generally nonzero.  Zero-boundary atoms act inside that
+    boundary fiber and do not automatically close it.
+70. Scalar S2 equality, typed occurrence equality, and existence of a
+    rational Segre correspondence are three different authorities.
+71. A junction box is never truncated at the corner before checking its full
+    Segre factor.  Its inside and outside occurrences share variables.
+72. A separator or unit identity for one fixed anchor/boundary/active pool
+    cannot reject another core template, another boundary, or an unfinished
+    extension without complete coverage or monotonicity.
+73. The order-48 corner stabilizer, order-12 fixed-leader support stabilizer,
+    and the stabilizer of a signing, coefficient point, or interface are
+    different groups.  Orbit counts are always namespaced by the decorated
+    object actually fixed.
+74. The $f_p\ge2$ absorption freedom is rational and flexible.  It does not
+    transfer unchanged to integral, sign-only, finite-field, or nonlinear
+    margin terms.
+75. A verified 26-slot block presentation is an upper-bound witness with
+    reference cost 26.  The block-sector sum does not prove tensor-rank
+    additivity or exact rank 26.
 
 ### 22.1 Deferred, not rejected
 
@@ -3642,10 +4220,11 @@ it in advance.
 | P8-G | A, including A.6; C for rational block-fiber claims | S1; may build S3; S5b.1-C or S5b.1-V optional under its own crossing theory |
 | P8-H | A.6 for H.0; A for leader/carrier comparisons | H.0 may build S5b.0-V/C without S3; H.1 may build S5a.0--S5a.1; H.2 may build S5a.2; S3+S5b.0-C may build S5b.1-C, while S3+S5b.0-V may build S5b.1-V; S2 and the named S6 lane only for claims that use them |
 | P8-I | none for P8-I.0 or a global theorem; A/C when importing cap-two evidence; C-contract whenever emitting fixed-chart arithmetic rational UNSAT | none |
+| P8-J | A.4--A.7; B for projected boundaries; C-contract for nonlinear enlargements; $\to$D.3 | S1--S2-relative for molecule semantics; S3 only for context-lift/coherence claims |
 
 These dependencies remove false cycles: P8-S does not require the stages it
 builds; P8-A and P8-E own D.1 and D.2; P8-B may construct a nonlinear solver;
-P8-F may perform Wave E; P8-G may bootstrap S3; and P8-H may bootstrap
+P8-J owns D.3; P8-F may perform Wave E; P8-G may bootstrap S3; and P8-H may bootstrap
 S5a.0--S5a.2 or S5b.0-V/C.  In particular, the bounded virtual/classical
 diagram fixture does not wait for S3, while a ribbon-category interpretation
 does.
@@ -3750,6 +4329,10 @@ Acceptance proves connectivity or
 completeness on the declared fiber, coefficientwise span identities, and any
 relative correction/coherence certificates. It cannot extend beyond the
 clean/unit chart or identify geometric and coefficient moves without a bridge.
+The corner-relative sublane starts from the finite shell (14.7), but reports
+soundness, endpoint applicability, generation, confluence, and cost
+optimality separately; an embedded-atom catalog cannot inherit native-U3
+completeness by construction.
 
 ### P8-E — Smirnov bidirectional atlas entry
 
@@ -3767,6 +4350,14 @@ support-pattern and localization coverage; timeout, a proper ideal, or a
 missing payload yields unknown. It cannot exclude other chart families or
 turn a 23-term presentation into an exact tensor-rank claim.
 
+Its independent grammar-teacher sublane projects every verified corpus term
+onto all coordinate corners, records each exact seven-active-term $M_2$
+restriction and its exterior leakage, and emits global block-26-to-corpus
+cost-three comparison witnesses.  These data can train or falsify P8-J's
+local factorization grammar without waiting for a cap-two common-sandwich hit.
+An extracted recurrent patch remains a proposal until its relative scalar,
+occurrence, coefficient, and endpoint certificates pass.
+
 ### P8-F — support-wall and deformation atlas
 
 Use verified points to map chart-normal sandwiches, tropical walls, and
@@ -3782,6 +4373,10 @@ exact-$\mathbb Q$ report; all-characteristic rigidity additionally needs
 (15.1) and its unit/integral/primitive hypotheses. Failed unit minors neither
 reject the point nor provide a pre-hit feasibility prior or global component
 classification.
+For a fixed verified U2 anchor it may integrate the six internal unipotent
+flows exactly and emit parameterized corner-pure support strata.  Ambient
+off-block $GL_3$ flows are separately typed and may leave cap two; neither
+family is rounded into a move.
 
 ### P8-G — higher-multiplicity monoidal cancellation
 
@@ -3807,6 +4402,11 @@ $F/6j$ data, and categorical trace.  It cannot assume canonical pairings,
 clean-graph closure, bracket multiplicativity, rank multiplicativity, or a
 cabling theorem from diagrammatic resemblance.  Descent through a declared
 P8-D move fiber uses the squares of §14.4.
+It also owns the cost-pair semiring (14.8)--(14.11), namespaced block,
+Kronecker, direct-sum, and closed-hub operations, and context lifting of
+certified deficit arrows.  The $8^k-7^k$ and $26^k-23^k$ laws are accepted as
+construction accounting only after endpoint equality and typed PROP replay;
+they do not acquire lower-bound authority.
 
 ### P8-H — dual-cell/ribbon calibration
 
@@ -3880,6 +4480,62 @@ theorem, or another field- and closure-correct certificate satisfying §19. A
 scoped chart miss, presentation fingerprint, Newton obstruction alone, or
 unsuccessful lower-bound attempt cannot be promoted to the payoff.
 
+### P8-J — anchored deficit grammar and solution-gadget combinations
+
+Reverse the usual cap-two fibration on the declared corner-anchored locus.
+Instead of enumerating a full word and then attaching its coefficient fiber,
+enumerate
+
+$$
+(\text{anchor},\ \text{weighted residual matching},\
+ \text{open boundary},\ \delta_B)
+$$
+
+and regard compatible support words as outputs of boundary completion.  The
+scientific question is whether short algorithms are generated by oracle-known
+block pieces plus a finite grammar of positive-deficit molecules and
+zero-deficit rearrangements.
+
+P8-J has four nested, independently reportable sublanes.
+
+1. **J.0 automatic-lift lane.**  Fix the exact pure Strassen corner, take one
+   of the 7,633 all-distance-one residual three-matchings, use its three
+   unique curvature-one margin seeds, and complete with thirteen flexible
+   margin one-goal terms.  The known-core theorem and disjointness give a
+   deterministic exact rational lift for every GF(2)-valid completed word.
+2. **J.1 fixed-zero-boundary lane.**  Admit nonlinear margin terms and
+   junction terms whose complete rational corner sum is zero.  The matching
+   still grades the base, but Wave B owns projected interface feasibility and
+   Wave C owns nonlinear points or chart-local exclusions.
+3. **J.2 leakage lane.**  Let seven active projected terms realize $M_2$ while
+   leaking outside.  Mine exact templates from the checksum-pinned corpus and
+   from transformed rectangular block roots.  Solve a fiber product over the
+   complete leakage state, not over a support hash.
+4. **J.3 relative-generation lane.**  Organize open seed molecules and the
+   $222/221/211/111$ embedded-atom shells into a graded partial groupoid.  Ask
+   separately whether it is generating, confluent, or cost-complete on a
+   declared `(field, anchor templates, interface alphabet, support cap,
+   localization, symmetry, cost)` fiber.  Lift only certified arrows through
+   block or Kronecker contexts.
+
+**Viable payoff:** first, a bounded rational 23-term discovery family whose
+lift is theorem-driven rather than solver-driven; then a finite and reusable
+grammar explaining how three units of saving can be distributed across
+rectangular pieces and junction boundaries; finally, tower constructions
+obtained by context-lifting verified reductions.
+
+**Readiness contract:** J.0 consumes A.4--A.7 and emits D.3.  J.1 additionally
+consumes B and the C-contract.  J.2 consumes the complete corpus before using
+its teachers.  J.3 consumes S2-relative, coefficient correspondences, and S3
+only when PROP context closure is claimed.  Every accepted molecule stores
+its literal boundary and endpoint witnesses.  Every negative is scoped to one
+declared core/boundary/localization cover.
+
+**Non-payoffs:** a J.0 miss is not a miss for all corner anchors; a global
+cost-three teacher is not a factorization into three local cost-one
+molecules; the embedded atom shell is not a native U3 Markov basis; and no
+small-deficit observation proves a bound on junction width or tensor rank.
+
 ---
 
 ## 24. Final picture
@@ -3889,12 +4545,14 @@ the readiness DAGs; scientific choice branches across the research shapes.
 
 ```text
 CORE READINESS
-A.1--A.6 exact regressions and typed U2 crosswalk
+A.1--A.7 exact regressions, typed U2 crosswalk, corner/block packet
 ├─> B projected compiler
 ├─> C literal nonlinear certificates
 ├─> D.1 direct; B may accelerate/project it
 ├─> pinned corpus -> D.2 verified hit
 ├─> C + pinned corpus -> D.2 certified miss
+├─> A.7 -> D.3 strict corner-first lane
+├─> A.7 + B + C-contract -> D.3 junction enlargement
 └─> verified hit -> E exact deformation finalizer
 
 SEMANTIC READINESS
@@ -3914,7 +4572,7 @@ S3 + S5b.0-C --------------------------> S5b.1-C ribbon / RT
 S3 + S5b.0-V --------------------------> S5b.1-V virtual-tangle theory
 certified inputs ----------------------> S6-K-C / S6-K-V / S6-TV / S6-C
 
-Both readiness rails feed P8-S, P8-A, ..., P8-I through declared contracts;
+Both readiness rails feed P8-S, P8-A, ..., P8-J through declared contracts;
 the scientific programs are unordered, but their proof dependencies are not.
 ```
 
@@ -3943,6 +4601,26 @@ essential fixed-target rank-one addition fiber
                            enrichments, each behind its own descent gate
 ```
 
+Inside this global atlas, the anchored subatlas resolves the most structured
+$2+1$ locus in the opposite direction:
+
+```text
+coordinate corner / projected M2 anchor
+├─ pure fixed section
+├─ zero-boundary junction anchor
+└─ leaking seven-active-term anchor
+          |
+   weighted residual K19 matching and open boundary b_M
+          |
+   thirteen cover-one coefficient factors
+      ├─ flexible external absorption -> automatic rational lift
+      └─ coupled junction/nonlinear core -> Wave B / Wave C
+          |
+   exact 23-term point or scoped boundary certificate
+          |
+   relative molecule groupoid -> block/Kronecker context closure.
+```
+
 The scalar inverted theory sits underneath this picture as a compositional
 verifier:
 
@@ -3957,6 +4635,10 @@ carrier -> c_K -> Phi -> N(K) in Z[X] -> fixed target
 This arrangement gives each existing idea its strongest lawful role.
 
 - Plan 7 supplies the finite support base and exact bounded services.
+- The anchor campaign supplies a second base for one declared subatlas: the
+  exact $M_2$ restriction, $K_{19}$ seed matching, boundary state, and
+  reference deficit.  It does not globally demote support words from the
+  master atlas.
 - The cross-project audit supplies the coefficient fiber, curvature
   elimination, exact readiness waves, transport contracts, independent
   certificate architecture, and deformation targets.
@@ -3996,3 +4678,331 @@ coupling disappears—the disjoint low-seed core of §7. The broader research
 program is to classify exactly when it disappears, when it has bounded
 complexity, and when its residual interactions create new families,
 obstructions, or moduli of Strassen-like algorithms.
+
+Section 25 sharpens that conclusion: the disjoint-core and fixed-anchor paths
+are two instances of one oracle-known-core theorem, and their strongest
+composition is a fixed Strassen corner plus three disjoint residual seeds and
+flexible absorption.  That is the first place where the atlas now predicts an
+actual solution-gadget combination mechanism rather than only another search
+coordinate.
+
+---
+
+## 25. Focused synthesis — rigid anchors, open deficit, and absorption fringe
+
+This amendment is the campaign's strongest proposed composition.  It does not
+alter the master object $\mathfrak D_r(M_3)=\Sigma_r^{-1}(M_3)$.  It identifies
+one structured locus on which the order of enumeration can be changed without
+losing proof authority.
+
+### 25.1 Two atlases, one fixed-target fiber
+
+| global cap-two atlas | corner-anchored subatlas |
+|---|---|
+| base: complete support word $W$ | base: anchor, interface/leakage type, weighted residual matching, reference deficit |
+| coefficient fiber attached after word selection | compatible words arise inside the boundary-completion fiber |
+| quotient by the full action, then object stabilizers | fix one corner, then quotient by its decorated anchor stabilizer |
+| broad Lane A/B entrances | narrow P8-J entrance |
+| rigidity finalizes an unknown $U_3$ hit | a verified $U_2$ section may be frozen before the residual search |
+| generic moves sought in the native kernel | certified corner-overlap atoms seed a relative partial groupoid |
+
+Neither column subsumes the other.  The right column is valuable because the
+known algorithms and the $2+1$ block decomposition already place meaningful
+points in it; the left column remains necessary for all algorithms lacking
+such an anchor.
+
+### 25.2 The anchor/interface factorization
+
+For a pure/junction/margin split $P\sqcup J\sqcup M$, the two equations in
+(10.3) exhibit the exact obstruction to factorization.  There are three
+important cases.
+
+```text
+J empty
+  -> literal product: exact M2 anchor x exterior residual fiber
+
+J nonempty, q_J^C = 0
+  -> anchor factor remains fixed;
+     complete junction factors couple zero corner boundary to exterior state
+
+q_J^C = b nonzero, or seven projected active terms leak
+  -> fiber product over the complete leakage state;
+     corner target is M2-b until the active projected anchor is packaged whole.
+```
+
+The last case is the most general and the one seen in the verified corpus
+census.  A faithful interface contains the junction variables and their Segre
+relations, not only the aggregate vector $b$.  Conversely, the first case is
+the clean place to seek a theorem-driven discovery before solving the general
+fiber product.
+
+The word `rigid` has an authority flag throughout this subatlas:
+
+- `fixed`: use the supplied exact rational Strassen factors;
+- `GF2-classified`: use the 36-presentation field orbit and four chart
+  leaders only over $\mathbb F_2$;
+- `locally rigid`: use A.5's unit-minor orbit statement near the bound point;
+- `globally classified`: invoke the precise de Groote-type seven-essential
+  equivalence theorem and a constructive normalizer; or
+- `open`: retain all core parameters.
+
+Only the first flag is needed for the initial discovery lane.
+
+### 25.3 The weighted $K_{19}$ residual base
+
+Removing the eight corner goals leaves nineteen vertices in layers
+
+$$
+12+6+1,
+$$
+
+according as one, two, or three indices use the complementary coordinate.
+Every pair is seedable.  The induced graph is the complete $K_{19}$ with nine
+columns on each of its 45 distance-one edges and one column on each of the
+other 126 edges.  In the tight all-margin branch, subtracting the anchor's
+one seed from the global incidence identity gives
+
+$$
+s_{\rm res}=\delta_{26}=26-r
+\qquad(q=z=0).
+\tag{25.1}
+$$
+
+Thus a 23-term presentation is not initially a 23-slot subset problem here.
+It is:
+
+```text
+choose three disjoint edges of K19
+-> choose one seed over each edge
+-> expose their exact open junk boundary
+-> choose thirteen one-goal pieces
+-> close the boundary and reconstruct coefficients.
+```
+
+The formula changes to $s_{\rm res}-z_{\rm res}=\delta_{26}+2q$ outside the
+tight branch.  The tuple $(\delta_{26},q,z)$ must therefore accompany every
+search record; $\delta_{26}$ alone is not sufficient.
+
+### 25.4 The flagship automatic-lift theorem
+
+**Anchored disjoint-seed lift theorem [Campaign-derived].**  Fix the exact
+seven-term Strassen presentation on $c_0$.  Let three vertex-disjoint
+distance-one edges of the residual $K_{19}$ use their unique
+minimum-curvature seeds, and let all thirteen remaining terms be flexible
+margin one-goal columns.  If the resulting distinct-support word is GF(2)
+valid, then it has an exact integral, hence rational, realization on the same
+support.
+
+**Reason.**  The Strassen terms already sum exactly to $M_2$ and have no
+exterior occurrence.  Every residual seed box is disjoint from the complete
+64-cell corner, and the three minimum-curvature seed boxes are mutually
+disjoint by the theorem of §7.  Give those seed boxes their all-one rank-one
+sections.  The only unknown occurrences now belong to flexible boxes.  GF(2)
+validity supplies the cellwise parity conditions, and the
+$f_p=0,1,\ge2$ table reconstructs nonzero rational values exactly as in
+§7.2--§7.5.  The fixed core need not itself be disjoint because its
+coefficient point is already known.  $\square$
+
+The finite base has 7,633 residual all-distance-one matchings.  Each seed is
+forced at minimum curvature; each of the thirteen unmatched goals has exactly
+twenty-five flexible external one-goal columns available.  A completion can
+be screened without nonlinear algebra by the equivalent residual conditions:
+
+- every seed-junk cell has flexible multiplicity at least one;
+- a zero-residual exterior cell never has flexible multiplicity exactly one;
+- multiplicity at least two is absorbable over $\mathbb Q$;
+- each unmatched goal receives its required nonzero residual; and
+- the anchor and matched goals remain sealed.
+
+This theorem is the exact bridge between the former flagship disjoint-core
+lane and the newly exposed corner lane.  One endpoint supplies explicit
+all-one sections; the other supplies a fixed classified section.  The same
+absorption fringe completes both.
+
+### 25.5 Block roots are sources; corpus algorithms are teachers
+
+The eight-sector block assembly supplies a reference object, not a uniqueness
+claim.  Its coordinate section is the current singleton block-26 fixture.
+The sheared fixture (A.7.5) proves that the same
+$7+3\cdot4+3\cdot2+1$ sector budget has a nontrivial cap-two family of
+internal rectangular presentations.  Exploring those small piece fibers can
+seed Lane A with interaction-rich roots while keeping cross-sector leakage
+zero and all endpoint equations exact.
+
+A bounded companion atlas should classify the minimal-presentation fibers of
+the $221$, $211$, and $111$ rectangular sectors, retain their internal
+isotropy actions, and expose compatible boundary states.  Flattening ranks
+certify the reference costs four, two, and one, but do not by themselves
+classify all optimal decompositions.  The fixed coordinate and sheared
+sections are available now; orbit/tangent completeness of the small fibers is
+an explicit future theorem, not an inherited fact.
+
+The checksum-verified corpus supplies the complementary, leakage-rich end.
+The campaign census found exact rank-seven corner restrictions in all four
+23-term presentations, with counts $1,4,1,4$.  At the cap-two restrictions,
+the Courtois--Bard--Hulme anchor uses two pure and five leaking active terms;
+the two Smirnov restrictions use three pure and four leaking active terms;
+sixteen other terms vanish under the full corner projection.  Therefore the
+natural known-algorithm pattern is not seven pure original terms but
+
+```text
+seven active projections summing to M2
+       + their shared exterior leakage
+       + sixteen residual terms closing that leakage.
+```
+
+Every verified corpus presentation and block-26 are equal-target integral
+presentations, so together they give exact global cost-three comparison
+arrows.  These are teacher examples for how savings can cross block
+interfaces.  They do not prove that the arrow factors into three local
+saving-one molecules, and the three factor-rank-excluded corpus schemes do
+not thereby enter the cap-two chart.  Failure of the local grammar to factor
+one of these teachers is a diagnostic of grammar incompleteness.
+
+### 25.6 The relative molecule groupoid
+
+The molecule library has two kinds of arrows.
+
+1. **Open positive-deficit molecules** replace two goal singletons by one
+   seed and expose the boundary (14.5).  Three of them establish the desired
+   reference deficit but do not close their own junk.
+2. **Zero-boundary correspondences** come from exact signed atoms,
+   parameterized sandwich identities, or later nonlinear spans.  They move
+   inside one fixed boundary fiber and may reorganize which cover-one pieces
+   can absorb it.
+
+The 27-corner overlap shells give the bounded proposal order
+
+$$
+222\longrightarrow221\longrightarrow211\longrightarrow111,
+\tag{25.2}
+$$
+
+but no generation implication between successive shells.  The first search
+uses external weight-three atoms incident to the chosen residual seeds; the
+six codimension-one neighboring corners then supply crossing $221$ atoms.
+The forgetful map (14.7a) sends these oriented overlap shells to the eight
+block-interface types, explaining the grammar's sector labels while retaining
+the orientation data needed to reconstruct a move.
+Only if those fail to connect the declared boundary fiber does one enlarge to
+$211$, $111$, weight-four, or native-U3 relations.  Every step retains
+source-corner provenance because different declared corners can yield the
+same global move.
+
+The ambitious finite conjecture to test is:
+
+> **Relative graded-generation conjecture.**  After fixing a field, decorated
+> anchor-template atlas, interface alphabet, cap/profile bounds,
+> localization cover, symmetry/gauge, and a reducedness condition excluding
+> zero-deficit buffers, every point in the declared anchored deficit-$d$
+> fiber is represented by $d$ matched open seed molecules, oracle-known
+> small-block pieces, and the certified zero-boundary molecule groupoid,
+> followed by flexible absorption.
+
+Soundness of every generator, connectivity/generation, confluence, and cost
+optimality are four separate questions.  A counterexample should enlarge the
+grammar or falsify the conjecture; it must not be discarded as `outside the
+intended shape` after the class has been declared.
+
+### 25.7 Context closure and the tower atlas
+
+Once a relative molecule is certified, the typed PROP supplies contexts in
+which it can recur.  Parallel/block contexts preserve its saving; a
+Kronecker context scales it by the cost of the other factor, producing the
+twisted law (14.10).  The identity
+
+$$
+B^k-R^k=(B-R)(B^{k-1}+B^{k-2}R+\cdots+R^{k-1})
+\tag{25.3}
+$$
+
+has a constructive interpretation: the summands locate the tensor positions
+at which one local replacement is inserted.  This consolidates
+`hub_composition.py` as a Kronecker-tower regression while leaving canonical
+closed hubs in their correct zero-deficit plumbing role.
+
+Three shadows then calibrate the lifted tower:
+
+- block-separated roots should show the Gram contribution of their embedded
+  rectangular pieces;
+- a cross-block deficit arrow should record exactly where that block structure
+  is lost or coupled; and
+- Kronecker powers must reproduce the definition-bound Gram tensor law and
+  determinant power from §16.1.
+
+These comparisons can reveal reusable recoupling data.  They remain
+presentation invariants until descent is proved and yield upper constructions,
+not lower bounds.
+
+### 25.8 What dissolves, and what remains hard
+
+On J.0, four sources of apparent hardness disappear.
+
+- The seven-term corner coefficients are supplied, not solved.
+- The residual saving base is a finite three-matching problem, not a generic
+  23-subset choice.
+- The three minimum-curvature nonlinear boxes have explicit disjoint
+  sections.
+- The thirteen-term coefficient fiber is eliminated by rational flexible
+  absorption after GF(2) validity.
+
+Symmetry also shrinks from the full order-1,296 action to a decorated subgroup
+of the order-48 corner stabilizer.  The actual quotient is taken on the joint
+anchor/matching/seed/interface object; separate orbit counts are not
+multiplied.
+
+What remains genuinely hard is now sharply located:
+
+- exact completion of the flexible exterior boxes against the three open
+  junk boundaries;
+- nonlinear or junction cover-one pieces outside J.0;
+- rational points and denominator boundaries in the leakage fiber product;
+- completeness and coherence of the relative molecule groupoid;
+- large coupled cores that survive all reductions; and
+- algorithms outside every declared corner-anchor stratum.
+
+In particular, no theorem currently gives
+$j_c,\iota,\operatorname{tw}_{\rm core}=O(\delta)$.  The desired theorem is a
+normal-form or positive-deficit factorization result on a reduced relative
+fiber, not a numerical inference from $26-23=3$.
+
+### 25.9 Bounded artifacts implied by the map
+
+The architecture suggests small, independently useful artifacts without
+turning this seed into their execution schedule.
+
+1. `corner_split_report`: spatial/relation tags, all A.7 counts, action and
+   stabilizer transport, and mutation tests.
+2. `BlockAssemblyCertificate`: canonical and sheared block roots rebuilt from
+   rectangular pieces and replayed against all 729 equations.
+3. `anchored_seed_census`: the $K_{19}$ edge, matching, concrete-seed, and
+   decorated-orbit counts through an independent Burnside route and literal
+   XOR replay.
+4. `anchor_oracle`: fixed/GF2/local/global authority, exact factors, orbit
+   parameters, sign locus, interface state, and actual stabilizer.
+5. `relative_molecule_record`: source/target ports, scalar defect, physical
+   boundary, factor correspondence, cost pair, cap/profile change,
+   localization, endpoint applicability, and independent replay.
+6. `corpus_grammar_report`: complete-cache proof, all corner restrictions,
+   leakage states, global comparison witnesses, and mined-pattern provenance.
+7. `context_lift_record`: typed PROP context, endpoint reconstruction,
+   cost-pair calculation, support/cap changes, and Gram/cancellation shadow.
+
+Together these artifacts support a principled widening ladder:
+
+```text
+J.0 fixed pure anchor + low seeds + flexible fringe
+  -> transformed block roots
+  -> fixed zero-boundary junction fibers
+  -> corpus-derived leaking anchors
+  -> broader nonlinear core templates
+  -> native-U3 relation discovery
+  -> global fixed-target atlas.
+```
+
+Each arrow widens a declared class and preserves the previous negative at its
+original scope.  This is the proposed mechanism for discovering solution
+gadget combinations: establish savings on a finite matching base, carry their
+open defects as typed interfaces, use exact relations to reorganize those
+interfaces, and invoke absorption only when the remaining factors are truly
+flexible.
