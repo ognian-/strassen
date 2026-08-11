@@ -21,6 +21,11 @@ or extend it.
 - `plan-8.md` defines the first fixed-corner implementation lane;
   `u3_plan8.md` records its completed exact J.0 exclusion and the next
   nonlinear-margin direction.
+- `plan-9.md` scopes the next implementation to the universal minimum-core
+  $J.1m_6$ lane: six nonlinear port repairs followed by seven flexible
+  margin domains, exact coefficient probes, and deficit-component steering;
+  `u3_plan9.md` records its completed all-root exclusion and the bounded
+  higher-margin recommendation.
 
 ## Current experiment entry points
 
@@ -48,6 +53,14 @@ or extend it.
 | `python u3_plan7.py status` | report implemented phases and the honest current scientific status |
 | `python u3_plan8.py check` | replay the flexible lift, fixed anchor, all 7,633 anchored roots, exact boundary exclusion, solver controls, and steering result |
 | `python u3_plan8.py status` | report the completed strict-J.0 result and selected next lane |
+| `python u3_plan9.py domains` | compile and summarize the 19 widened margin domains with exact mask preimages |
+| `python u3_plan9.py port-census` | replay the all-root six-port feasibility theorem and workload spectra |
+| `python u3_plan9.py pilot --start 300 --stop 301` | solve and emit one literal typed campaign shard for the selected half-open root interval |
+| `python u3_plan9.py coefficients` | replay the three-valued coefficient controls and nonlinear positive lift |
+| `python u3_plan9.py atlas` | replay the exact root-300 residual control and scoped deficit-component atlas |
+| `python u3_plan9.py check` | run the fast Plan-8-to-Plan-9 vertical integration slice |
+| `python u3_plan9.py report` | rerun, decode, and combine all three exact campaign shards before emitting terminal steering |
+| `python u3_plan9.py status` | report the measured completed $J.1m_6$ result without starting $h=7$ |
 | `python u3_search.py verify --indices ...` | reconstruct and fully verify a candidate word |
 | `python u3_search.py search --weight 23 --z 0 --max-nodes 100000` | replay the measured deterministic tight-branch prefix and retain its exact frontier |
 | `python u3_search_check.py` | check branch/residual search, clean realization, all-flexible dirty lifting, and scoped-result controls |
@@ -59,6 +72,8 @@ or extend it.
 | `python -m unittest -v test_plan7_partial_sign.py test_plan7_live.py test_plan7_live_search.py` | run partial-sign, propagation, and connected vertical-slice controls |
 | `python -m unittest -v test_plan7_benchmark.py test_plan7_lp.py test_plan7_coordinator.py` | run ordering/viability, conditional-LP, and gate-locked widening controls |
 | `python -m unittest -v test_plan8_flexible_lift.py test_plan8_anchor.py test_plan8_completion.py test_plan8_campaign.py` | run the complete Plan-8 acceptance tier |
+| `python -m unittest -v test_plan9_records.py test_plan9_margin_core.py test_plan9_j1m6.py test_plan9_coefficients.py test_plan9_deficit_atlas.py test_plan9_coordinator.py` | run the focused Plan-9 record/compiler/solver/coefficient/atlas/coordinator tier |
+| `PLAN9_EXTENDED=1 python -m unittest -v test_plan9_margin_core.py` | additionally replay the independent all-root port-census construction |
 | `PLAN7_EXTENDED=1 python -m unittest -v test_plan7_phase1.py` | additionally replay the global 12,238,382-orbit concrete tuple census |
 | `PLAN6_EXTENDED=1 python -m unittest -v test_plan6_extended.py` | replay the deterministic clean-word census and assertion-bearing extended controls |
 | `python gf2_exhaustion.py` | check the cap-free GF(2) (2\times2) classification certificate |
