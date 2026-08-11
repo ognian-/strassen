@@ -43,6 +43,9 @@ EMBEDDED_SOURCE_COUNT = U2_ATOM_COUNT * CORNER_COUNT
 # directions use only a single index.  This is the exact count after that
 # required deduplication.
 UNIQUE_EMBEDDED_MOVE_COUNT = 858_600
+EMBEDDED_CATALOG_SHA256 = (
+    "dafe2664db5ecd1c5733bf5d6ae67106e978e521a6c74f558cbc40e0c71b78b2"
+)
 BASE_CORNER = ((0, 1), (0, 1), (0, 1))
 
 
@@ -562,6 +565,8 @@ def build_null_move_catalog() -> NullMoveCatalog:
     representatives_tuple = tuple(representatives)
     payload = _catalog_payload(representatives_tuple)
     digest = sha256(_canonical_json(payload)).hexdigest()
+    _require(digest == EMBEDDED_CATALOG_SHA256,
+             "embedded move-catalog payload changed")
     catalog = NullMoveCatalog(
         representatives_tuple,
         EMBEDDED_SOURCE_COUNT,
@@ -727,7 +732,8 @@ def bounded_native_shell_search(
 
 
 __all__ = [
-    "BASE_CORNER", "EMBEDDED_SOURCE_COUNT", "UNIQUE_EMBEDDED_MOVE_COUNT",
+    "BASE_CORNER", "EMBEDDED_CATALOG_SHA256", "EMBEDDED_SOURCE_COUNT",
+    "UNIQUE_EMBEDDED_MOVE_COUNT",
     "EmbeddedNullMove",
     "NullMoveCatalog", "SignedMoveTerm", "U3MoveError", "base_corner_stabilizer",
     "bounded_native_shell_search", "build_null_move_catalog",

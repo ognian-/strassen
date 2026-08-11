@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 from gadget_universe import build_universe
+from plan6_fixtures import u2_leader_indices
 from u3_branch import q_goal_zero_strata, scalar_inventory, tight_q_goal_zero_branch
 from u3_completion import bounded_q_goal_zero_search, decode_residual
 from u3_results import build_search_result, gate_candidate
@@ -41,25 +42,58 @@ def run_checks() -> dict[str, object]:
     require(len(inventory) == 55 and max(row.q_goal for row in inventory) == 9,
             "weight-23 scalar inventory changed")
 
-    first = decode_residual((10, 20, 30), (1, 2, 3), 3, 2, 2)
-    require(first.hits == ((10, 20),)
-            and (first.interval_start, first.interval_stop, first.total_subsets)
-            == (0, 2, 3)
-            and not first.completed,
-            "residual decoder first interval changed")
-    second = decode_residual((10, 20, 30), (1, 2, 3), 3, 2, 2,
-                             start_ordinal=first.interval_stop)
-    require(second.completed and second.interval_start == 2 and not second.hits,
-            "residual decoder exact resume frontier changed")
+    cursor = None
+    resumed_hits = []
+    intervals = 0
+    while True:
+        interval = decode_residual(
+            (10, 20, 30), (1, 2, 3), 3, 2, 2, cursor=cursor,
+        )
+        intervals += 1
+        resumed_hits.extend(interval.hits)
+        if interval.completed:
+            break
+        require(interval.end_cursor is not None,
+                "hash decoder stopped without its exact resume cursor")
+        cursor = interval.end_cursor
+    require(tuple(resumed_hits) == ((10, 20),) and intervals == 3,
+            "hash decoder split/resume frontier changed")
+    require(not interval.completed_full_pool
+            and interval.to_data()["completed_remaining_suffix_from_start_cursor"]
+            is True
+            and interval.to_data()["completed_atomic_shard"] is False,
+            "a resumed decoder suffix was promoted to full-pool completion")
+    unsplit_interval = decode_residual(
+        (10, 20, 30), (1, 2, 3), 3, 2, 100,
+    )
+    require(unsplit_interval.completed_full_pool
+            and unsplit_interval.hits == tuple(resumed_hits)
+            and unsplit_interval.pool_sha256 == unsplit_interval.candidate_sha256
+            and unsplit_interval.total_subsets == 3
+            and (unsplit_interval.interval_start, unsplit_interval.interval_stop)
+            == (0, 3),
+            "hash decoder compatibility aliases or unsplit control changed")
 
-    _, u2_masks, u2_goal, u2_naive, *_ = build_universe(2, cap=2)
-    u2_pool = tuple(sorted(u2_naive))
+    _, u2_masks, u2_goal, *_ = build_universe(2, cap=2)
+    u2_seed = 666
+    u2_leader = next(row for row in u2_leader_indices() if u2_seed in row)
+    u2_ports = u2_masks[u2_seed] & ~u2_goal
+    u2_seed_goals = u2_masks[u2_seed] & u2_goal
+    u2_pool = tuple(
+        index for index, mask in enumerate(u2_masks)
+        if (mask & u2_goal).bit_count() == 1
+        and not (mask & u2_seed_goals)
+        and mask & u2_ports
+    )
+    require(len(u2_pool) == 42, "U2 port control no longer has 42 columns")
     u2_decode = decode_residual(
         u2_pool, tuple(u2_masks[index] for index in u2_pool),
-        u2_goal, len(u2_pool), 1,
+        u2_goal ^ u2_masks[u2_seed], 6, 1_000_000,
     )
-    require(u2_decode.completed and u2_decode.hits == (u2_pool,),
-            "dimension-independent decoder missed the U2 singleton control")
+    require(u2_decode.completed_full_pool
+            and u2_decode.hits
+            == (tuple(index for index in u2_leader if index != u2_seed),),
+            "dimension-independent hash/MITM missed the U2 port control")
 
     _, _, _, naive = dictionary()
     naive_domain = tuple(sorted(naive))
@@ -137,7 +171,7 @@ def run_checks() -> dict[str, object]:
     return {
         "weight23_q_goal_zero_strata": len(rows),
         "weight23_scalar_inventory_rows": len(inventory),
-        "residual_decoder_u2_control": "recovered",
+        "residual_decoder_u2_42_column_control": "unique_completion_recovered",
         "naive27_restricted_branch_completed": True,
         "naive27_clean_unit_realization": True,
         "dirty_export_fixture_weight": len(DIRTY_EXPORT_FIXTURE),

@@ -12,7 +12,12 @@ or extend it.
   ports, incidence buckets, exact $U_2$ classification, and the $U_3$
   search constraints.
 - `u3_incidence_proof.md` proves the general cap-two incidence formula.
-- `plan-6.md` is the lean execution path for the next $U_3$ search.
+- `plan-7.md` is the current orbit-first execution path for the next $U_3$
+  search; `u3_phase1.md` records its exact positional quotient census.
+- `plan7_phase0.md` records the frozen baseline/proof contracts and the first
+  bounded block-26 move-descent layer.
+- `u3_plan7.md` describes the connected decoder-backed implementation, exact
+  findings, production gate, and current scientific limits.
 
 ## Current experiment entry points
 
@@ -24,11 +29,31 @@ or extend it.
 | `python u3_search.py symmetry-check` | verify the order-1,296 target action, full-dictionary equivariance, and orbit controls |
 | `python u3_search.py closure-check` | replay conservative U2 and bounded-U3 closure controls |
 | `python u3_search.py moves-check` | verify the orbit-reduced embedded-U2 move catalog and a bounded native prefix |
+| `python plan7_phase0.py manifest` | print the frozen resource/scientific-domain declarations and proof-record schema |
+| `python plan7_phase0.py baseline` | replay the exact 100,000-node Plan-6 dictionary-order control and full cursor |
+| `python plan7_phase0.py block26-layer` | traverse the first catalog/start/barrier-scoped block-26 move-descent layer |
+| `python plan7_phase0.py check` | run all Phase-0 acceptance controls without starting production search |
+| `python u3_phase1.py matching-census` | exhaust the lazy tight-row matching quotient and cross-check it by Burnside |
+| `python u3_phase1.py tuple-census` | exhaust the concrete seed-tuple quotient under matching stabilizers |
+| `python u3_phase1.py pilot` | run a deterministic, explicitly non-exhaustive seed-conditioned pilot |
+| `python u3_plan7.py vertical-slice` | run the force/closure/hash/gate block-26 integration slice |
+| `python u3_plan7.py mode-audit` | compare matched clean-signable and clean-complete vertical slices |
+| `python u3_plan7.py lp-kill-switch` | verify that the palindromic U2 counter-witness stops the conditional LP lane |
+| `python u3_plan7.py lane-a-plan` | print the gate-locked block-26 widening and naive-27 records without running them |
+| `python u3_plan7.py widening-schedule` | print the locked Plan-7 widening order and prerequisites |
+| `python u3_plan7.py restricted-viability-control` | run all seven policies comparably and confirm that a restricted pilot cannot authorize production |
+| `python u3_plan7.py status` | report implemented phases and the honest current scientific status |
 | `python u3_search.py verify --indices ...` | reconstruct and fully verify a candidate word |
 | `python u3_search.py search --weight 23 --z 0 --max-nodes 100000` | replay the measured deterministic tight-branch prefix and retain its exact frontier |
 | `python u3_search_check.py` | check branch/residual search, clean realization, dirty export, and scoped-result controls |
 | `python -m unittest -v test_signed_incidence.py` | run the fast signed-incidence and exact U3 fixture tier |
 | `python -m unittest -v test_u3_phase2.py` | run the fast Phase-2 compiler/symmetry/closure/move regression tier |
+| `python -m unittest -v test_plan7_phase0.py` | run the focused Plan-7 baseline/record/move-descent acceptance tier |
+| `python -m unittest -v test_plan7_phase1.py` | run the exact matching census and focused tuple-record controls |
+| `python -m unittest -v test_plan7_fringe_decoder.py` | run the deterministic hash/fringe decoder acceptance tier |
+| `python -m unittest -v test_plan7_partial_sign.py test_plan7_live.py test_plan7_live_search.py` | run partial-sign, propagation, and connected vertical-slice controls |
+| `python -m unittest -v test_plan7_benchmark.py test_plan7_lp.py test_plan7_coordinator.py` | run ordering/viability, conditional-LP, and gate-locked widening controls |
+| `PLAN7_EXTENDED=1 python -m unittest -v test_plan7_phase1.py` | additionally replay the global 12,238,382-orbit concrete tuple census |
 | `PLAN6_EXTENDED=1 python -m unittest -v test_plan6_extended.py` | replay the deterministic clean-word census and assertion-bearing extended controls |
 | `python gf2_exhaustion.py` | check the cap-free GF(2) (2\times2) classification certificate |
 | `python uniform_search.py 1` | reproduce the exact $U_2$ weight-six/seven control |
@@ -43,9 +68,10 @@ manifest. Generated reports and raw logs should be regenerated rather than
 committed.
 
 `n3_experiment.py` is optional external-corpus tooling. Missing third-party
-coefficient payloads do not block the structure-first search in `plan-6.md`.
-See `u3_search.md` for the bounded modes, cursor semantics, realization gate,
-current calibration outcome, and honest remaining limits.
+coefficient payloads do not block the structure-first search in `plan-7.md`.
+See `u3_search.md` for the legacy bounded modes and realization gate,
+`plan7_phase0.md` for the frozen Plan-7 control and first Lane-A traversal,
+and `u3_plan7.md` for the connected live path and its honest remaining limits.
 
 ## Result discipline
 

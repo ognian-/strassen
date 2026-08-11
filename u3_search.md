@@ -2,6 +2,10 @@
 
 `u3_search.py` now exposes deterministic Plan-6 search plumbing without
 claiming that a practical bounded run exhausts the 91,125-column chart.
+That legacy `search` command remains the frozen dictionary-order control.  The
+Plan-7 orbit-first path is `u3_live_search.bounded_live_search`, whose DFS
+stops before every state with at most two remaining columns and transfers the
+whole fringe to the typed hash decoder.
 
 The implemented structural backend covers every support in a declared
 `q_goal=0` scalar stratum and candidate domain exactly once. It covers the
@@ -37,11 +41,32 @@ python u3_search.py dirty-export --indices 0,9,11,...
 Every stopped structural run returns a compact DFS cursor consisting of its
 selected path and the next-choice ordinal at each active frame. Reusing that
 object with `--cursor-json` resumes the exact deterministic frontier. The
-residual decoder separately ranks fixed-size subsets lexicographically and
-returns the first unvisited ordinal and remaining exact interval. A resumed
-run that reaches the end completes only the suffix after its start cursor;
-whole-branch completion or exclusion requires an interval that started at the
+residual decoder uses deterministic hash lookup for zero-, one-, and
+two-column fringes and a canonical middle split for larger bounded controls.
+The one-/two-column path builds only singleton records, so its work is linear
+in the two active domains plus returned mask collisions; it does not enumerate
+candidate pairs. Table keys use first occurrence in the declared canonical
+record order, and each collision list inherits that order, avoiding a hidden
+comparison sort. Prefix shards filter buckets during materialization while
+sharing a digest of the full canonical record stream. Typed quotas,
+distinctness, same-domain `j>i` order, and cell caps are independently replayed
+for every hit from one prebuilt replay map. Its cursor binds the typed
+candidates, split, canonical table, table-key prefix, probe interval, and exact
+build/probe collision offset. A resumed run that reaches the end completes
+only the suffix after its start cursor; `completed_atomic_shard` and
+`completed_full_pool` are true only when that outcome also began at the real
+shard start. Completed prefix/probe shards can be concatenated only when their
+intervals have neither gaps, overlaps, nor duplicate hits.
+Whole-branch completion or exclusion requires an interval that started at the
 root (or a separately verified merge of disjoint intervals).
+
+`--start-ordinal` is retained only so older invocations still parse. It now
+means a coarse canonical probe-list start, not the old lexicographic
+combination ordinal. Exact continuation passes the emitted
+`work_interval.end_cursor` object back through `--cursor-json`; the Python
+result keeps the old read-only display aliases (`pool_sha256`,
+`total_subsets`, and interval properties) with their documented hash-decoder
+meaning.
 
 Every hit is replayed through both the bit-packed dictionary and the typed
 729-coordinate Brent expansion before it reaches the realization gate. A
@@ -121,8 +146,8 @@ work-bounded and does not claim native kernel or shell completeness.
 
 - all ten weight-23 `q_goal=0` scalar strata and 55 feasible weight-23 scalar
   inventory rows;
-- exact residual-decoder interval/resume behavior and recovery of the U2
-  singleton control;
+- exact hash-decoder interval/resume behavior and recovery of the unique
+  completion in the 42-column U2 port control;
 - completion of the explicitly restricted naive-27 domain in 27 DFS nodes,
   followed by an exact all-positive unit realization and second-path lift
   verification;
@@ -135,11 +160,12 @@ work-bounded and does not claim native kernel or shell completeness.
 
 That last item is a bounded negative experiment only. It excludes neither the
 branch nor weight 23, and it supplies no unrestricted rational-rank lower
-bound. The measurement identifies late goal-cover branching before the final
-two parity choices as the immediate bottleneck; the next search refinement is
-therefore residual MITM/closure propagation at that frontier, not a larger
-unstructured DFS prefix. Exhaustive widening and positional `q_goal>0`
-enumeration remain open work and are not asserted from this run.
+bound. The measurement identified late goal-cover branching before the final
+two parity choices as the immediate bottleneck and motivated the now-live
+closure/propagation path plus mandatory hash takeover. It remains the frozen
+dictionary-order baseline, not a reason to enlarge an unstructured DFS prefix.
+Exhaustive widening and positional `q_goal>0` enumeration remain open work and
+are not asserted from this run.
 
 ## Review findings incorporated
 

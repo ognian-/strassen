@@ -317,7 +317,7 @@ def main(argv: Sequence[str] | None = None) -> int:
         default="gf2-complete",
     )
     decode = commands.add_parser(
-        "decode", help="decode one exact ranked interval of a residual candidate pool"
+        "decode", help="decode one deterministic hash/MITM residual interval"
     )
     decode.add_argument("--candidate-indices", required=True,
                         help="sorted comma-separated dictionary indices")
@@ -325,7 +325,13 @@ def main(argv: Sequence[str] | None = None) -> int:
                         help="phi or a nonnegative decimal/0x integer mask")
     decode.add_argument("--target-weight", type=int, required=True)
     decode.add_argument("--work-bound", type=int, required=True)
-    decode.add_argument("--start-ordinal", type=int, default=0)
+    decode.add_argument("--start-ordinal", type=int, default=0,
+                        help=(
+                            "legacy option now interpreted as a coarse canonical "
+                            "probe-list start; use --cursor-json for exact resume"
+                        ))
+    decode.add_argument("--cursor-json",
+                        help="exact serialized hash-decoder resume cursor")
     search = commands.add_parser(
         "search", help="run a deterministic bounded q_goal=0 structural DFS interval"
     )
@@ -433,13 +439,23 @@ def main(argv: Sequence[str] | None = None) -> int:
         }
         status = 0
     elif args.command == "decode":
-        from u3_completion import decode_residual
+        from u3_completion import HashDecoderCursor, decode_residual
 
         indices = _parse_indices(args.candidate_indices)
         _, masks, goal, _ = dictionary()
         residual = goal if args.residual == "phi" else _parse_nonnegative_int(
             args.residual, label="residual"
         )
+        decode_cursor = None
+        if args.cursor_json:
+            try:
+                decode_cursor = HashDecoderCursor.from_data(
+                    json.loads(args.cursor_json)
+                )
+            except json.JSONDecodeError as exc:
+                raise U3SearchError("decoder cursor JSON is malformed") from exc
+        require(not (decode_cursor is not None and args.start_ordinal),
+                "use either --cursor-json or --start-ordinal")
         outcome = decode_residual(
             indices,
             tuple(masks[index] for index in indices),
@@ -447,6 +463,7 @@ def main(argv: Sequence[str] | None = None) -> int:
             args.target_weight,
             args.work_bound,
             start_ordinal=args.start_ordinal,
+            cursor=decode_cursor,
         )
         result = outcome.to_data()
         status = 0
