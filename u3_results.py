@@ -176,8 +176,9 @@ def gate_candidate(
 
     Every input first passes both the bit-mask verifier and the independent
     typed 729-equation verifier.  Clean supports use the complete linear sign
-    engine.  Dirty supports are export-only when no real adapter is supplied;
-    solver absence never becomes UNSAT or rational unliftability.
+    engine.  All-flexible dirty supports use their exact cellwise adapter;
+    other dirty supports are export-only when no real adapter is supplied.
+    Solver absence never becomes UNSAT or rational unliftability.
     """
 
     from u3_search import candidate_summary
@@ -298,6 +299,27 @@ def gate_candidate(
         })
         base["realization_gate"] = common
         return CandidateGate(base, source, signed, export)
+
+    # Flexible boxes carry no cross-cell Segre relation.  This exact adapter
+    # closes the formerly export-only all-flexible dirty locus without making
+    # any claim about dirty words containing a curvature-core term.
+    from u3_compiler import compile_columns
+    from u3_flexible_lift import FLEXIBLE_PROFILES, all_flexible_lift
+
+    records = compile_columns()
+    if all(records[index].profile in FLEXIBLE_PROFILES for index in selected):
+        lifted = all_flexible_lift(selected)
+        base["realization_gate"] = {
+            "status": "verified_dirty_flexible_realization",
+            "lane": "deterministic_cellwise_flexible_absorption",
+            "lift_sha256": lifted.lift_sha256,
+            "exact_rational_Brent_coordinates_verified": 729,
+            "unit_coefficients": lifted.unit_coefficients,
+            "fixed_support_rational_liftable": True,
+            "general_dirty_lift_proved": False,
+            "claim_scope": "this all-flexible fixed support word",
+        }
+        return CandidateGate(base, source, lifted.decomposition)
 
     # Dirty words retain nonlinear magnitude equations.  The current typed
     # exporter is deliberately positive-certificate-only.

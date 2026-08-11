@@ -18,6 +18,9 @@ or extend it.
   bounded block-26 move-descent layer.
 - `u3_plan7.md` describes the connected decoder-backed implementation, exact
   findings, production gate, and current scientific limits.
+- `plan-8.md` defines the first fixed-corner implementation lane;
+  `u3_plan8.md` records its completed exact J.0 exclusion and the next
+  nonlinear-margin direction.
 
 ## Current experiment entry points
 
@@ -43,9 +46,11 @@ or extend it.
 | `python u3_plan7.py widening-schedule` | print the locked Plan-7 widening order and prerequisites |
 | `python u3_plan7.py restricted-viability-control` | run all seven policies comparably and confirm that a restricted pilot cannot authorize production |
 | `python u3_plan7.py status` | report implemented phases and the honest current scientific status |
+| `python u3_plan8.py check` | replay the flexible lift, fixed anchor, all 7,633 anchored roots, exact boundary exclusion, solver controls, and steering result |
+| `python u3_plan8.py status` | report the completed strict-J.0 result and selected next lane |
 | `python u3_search.py verify --indices ...` | reconstruct and fully verify a candidate word |
 | `python u3_search.py search --weight 23 --z 0 --max-nodes 100000` | replay the measured deterministic tight-branch prefix and retain its exact frontier |
-| `python u3_search_check.py` | check branch/residual search, clean realization, dirty export, and scoped-result controls |
+| `python u3_search_check.py` | check branch/residual search, clean realization, all-flexible dirty lifting, and scoped-result controls |
 | `python -m unittest -v test_signed_incidence.py` | run the fast signed-incidence and exact U3 fixture tier |
 | `python -m unittest -v test_u3_phase2.py` | run the fast Phase-2 compiler/symmetry/closure/move regression tier |
 | `python -m unittest -v test_plan7_phase0.py` | run the focused Plan-7 baseline/record/move-descent acceptance tier |
@@ -53,6 +58,7 @@ or extend it.
 | `python -m unittest -v test_plan7_fringe_decoder.py` | run the deterministic hash/fringe decoder acceptance tier |
 | `python -m unittest -v test_plan7_partial_sign.py test_plan7_live.py test_plan7_live_search.py` | run partial-sign, propagation, and connected vertical-slice controls |
 | `python -m unittest -v test_plan7_benchmark.py test_plan7_lp.py test_plan7_coordinator.py` | run ordering/viability, conditional-LP, and gate-locked widening controls |
+| `python -m unittest -v test_plan8_flexible_lift.py test_plan8_anchor.py test_plan8_completion.py test_plan8_campaign.py` | run the complete Plan-8 acceptance tier |
 | `PLAN7_EXTENDED=1 python -m unittest -v test_plan7_phase1.py` | additionally replay the global 12,238,382-orbit concrete tuple census |
 | `PLAN6_EXTENDED=1 python -m unittest -v test_plan6_extended.py` | replay the deterministic clean-word census and assertion-bearing extended controls |
 | `python gf2_exhaustion.py` | check the cap-free GF(2) (2\times2) classification certificate |

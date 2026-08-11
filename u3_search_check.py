@@ -21,10 +21,19 @@ def require(condition: bool, message: str) -> None:
 
 
 # This is naive-27 toggled by one independently verified embedded U2 null
-# move.  It is a coefficientwise valid dirty GF(2) word (q_goal=1), used only
-# to test export-only routing; it is not a low-weight discovery.
+# move.  It is a coefficientwise valid all-flexible dirty GF(2) word
+# (q_goal=1), now used as the positive flexible-lift regression; it is not a
+# low-weight discovery.
 DIRTY_EXPORT_FIXTURE = (
     0, 9, 11, 18, 46, 92, 2160, 2206, 2252, 4320, 4366, 4412,
+    6078, 6124, 6170, 8238, 8284, 8330, 10398, 10444, 10490,
+    12156, 12202, 12248, 14316, 14362, 14408, 16476, 16522, 16568,
+)
+# Naive-27 toggled by embedded U2 atom 32.  Unlike the fixture above, this
+# word contains a 122 term, so the flexible theorem must not consume it.  It
+# remains the positive GF(2), genuinely nonlinear export/unknown control.
+NONLINEAR_DIRTY_EXPORT_FIXTURE = (
+    0, 9, 46, 54, 92, 414, 2160, 2206, 2252, 4320, 4366, 4412,
     6078, 6124, 6170, 8238, 8284, 8330, 10398, 10444, 10490,
     12156, 12202, 12248, 14316, 14362, 14408, 16476, 16522, 16568,
 )
@@ -137,11 +146,22 @@ def run_checks() -> dict[str, object]:
     dirty = gate_candidate(DIRTY_EXPORT_FIXTURE)
     dirty_gate = dirty.record["realization_gate"]
     require(dirty.record["incidence"]["clean"] is False
-            and dirty_gate["status"] == "export_only"
-            and dirty_gate["rational_liftability"] == "unknown"
-            and dirty_gate["unsat_proved"] is False
-            and dirty.lift_export is not None,
-            "dirty support was not conservatively routed to export-only")
+            and dirty_gate["status"] == "verified_dirty_flexible_realization"
+            and dirty_gate["fixed_support_rational_liftable"] is True
+            and dirty_gate["exact_rational_Brent_coordinates_verified"] == 729
+            and dirty.exact_realization is not None,
+            "all-flexible dirty support did not receive its exact lift")
+
+    nonlinear_summary = candidate_summary(NONLINEAR_DIRTY_EXPORT_FIXTURE)
+    nonlinear = gate_candidate(NONLINEAR_DIRTY_EXPORT_FIXTURE)
+    nonlinear_gate = nonlinear.record["realization_gate"]
+    require(nonlinear_summary["target_equal"] is True
+            and nonlinear_summary["profile_histogram"][3] == 1
+            and nonlinear.record["incidence"]["clean"] is False
+            and nonlinear_gate["status"] == "export_only"
+            and nonlinear_gate["rational_liftability"] == "unknown"
+            and nonlinear.exact_realization is None,
+            "genuinely nonlinear dirty fixture escaped its export/unknown gate")
 
     bounded = bounded_q_goal_zero_search(
         tight_q_goal_zero_branch(weight=23, z=0, mode="clean-complete"),
@@ -175,7 +195,9 @@ def run_checks() -> dict[str, object]:
         "naive27_restricted_branch_completed": True,
         "naive27_clean_unit_realization": True,
         "dirty_export_fixture_weight": len(DIRTY_EXPORT_FIXTURE),
-        "dirty_lane": "export_only_unknown",
+        "dirty_lane": "verified_flexible_realization",
+        "nonlinear_dirty_fixture_weight": len(NONLINEAR_DIRTY_EXPORT_FIXTURE),
+        "nonlinear_dirty_lane": "export_only_unknown",
         "weight23_z0_full_domain_nodes_visited": bounded.nodes_visited,
         "weight23_z0_residual_bound_prunes": dict(
             bounded.pruning_counts
