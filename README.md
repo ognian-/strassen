@@ -36,6 +36,10 @@ or extend it.
   decorated XOR convolution at residual threshold 18; `u3_plan11.md` records
   the measured pilots, the reusable sparse backend, and the honest remaining
   representative-coverage frontier.
+- `plan-12.md` compiles Plan 11's first-buffer obstruction into the exact
+  two-sided radius-11 precursor code over all 653 fixed-anchor leaders;
+  `u3_plan12.md` records the completed sharp minimum-13 theorem, exact
+  `J.1m8-2B` GF(2) exclusion, and the selected repeated-port `h=8` sibling.
 
 ## Current experiment entry points
 
@@ -97,6 +101,16 @@ or extend it.
 | `python u3_plan11.py report` | emit the single evidence-bound current Plan-11 steering decision |
 | `python u3_plan11.py status` | report measured Plan-11 state without launching census or join work |
 | `/home/ogi/miniforge3/bin/conda run --no-capture-output -n apoly python plan11_apoly_check.py` | run the read-only NetworkX/SymPy Plan-11 cross-check in the shared `apoly` environment |
+| `python u3_plan12.py check` | replay the generic overlap theorem, frozen leader order, and root-300 empty bounded integration control |
+| `python u3_plan12.py index --root 0` | compile one root-local size/goal/cell buffer incidence index without running a core census |
+| `python u3_plan12.py direct-control --root 0` | compare the bitset, direct-mask, and subset-posting routes on one complete literal root |
+| `python u3_plan12.py pilot --leader-start 0 --leader-stop 1` | run an explicit streamed representative-root shard under frozen caps |
+| `python u3_plan12.py campaign --leader-start 0 --leader-stop 653 --workers N` | regenerate the streamed complete representative campaign explicitly |
+| `python u3_plan12.py campaign-summary` | read the frozen complete campaign sidecar without starting a producer |
+| `python u3_plan12.py atlas` | report the completed seven-level distance atlas read-only |
+| `python u3_plan12.py report` | emit the single evidence-bound repeated-port steering decision read-only |
+| `python u3_plan12.py status` | report the completed Plan-12 result read-only |
+| `/home/ogi/miniforge3/bin/conda run --no-capture-output -n apoly python -B plan12_apoly_check.py` | run the optional packed-NumPy/NetworkX/SymPy precursor cross-check in the shared `apoly` environment |
 | `python u3_search.py verify --indices ...` | reconstruct and fully verify a candidate word |
 | `python u3_search.py search --weight 23 --z 0 --max-nodes 100000` | replay the measured deterministic tight-branch prefix and retain its exact frontier |
 | `python u3_search_check.py` | check branch/residual search, clean realization, all-flexible dirty lifting, and scoped-result controls |
@@ -113,6 +127,8 @@ or extend it.
 | `/home/ogi/miniforge3/bin/conda run --no-capture-output -n apoly python -m unittest -v test_plan10_apoly.py` | run the focused optional independent-backend Plan-10 tests read-only |
 | `python -m unittest -v test_plan11_records.py test_plan11_core.py test_plan11_factors.py test_plan11_conservation.py test_plan11_two_buffer.py test_plan11_campaign.py test_plan11_coefficients.py test_plan11_atlas.py test_plan11_transport.py test_plan11_coordinator.py` | run the focused standard-library Plan-11 record/core/factor/conservation/convolution/campaign/coefficient/atlas/transport/coordinator tier |
 | `/home/ogi/miniforge3/bin/conda run --no-capture-output -n apoly python -m unittest -v test_plan11_apoly.py` | run the optional read-only NetworkX/SymPy Plan-11 test |
+| `python -m unittest -v test_plan12_records.py test_plan12_precursor.py test_plan12_campaign.py test_plan12_transport.py test_plan12_atlas.py test_plan12_coordinator.py` | run the focused standard-library Plan-12 record/precursor/campaign/transport/atlas/coordinator tier |
+| `/home/ogi/miniforge3/bin/conda run --no-capture-output -n apoly python -B -m unittest -v test_plan12_apoly.py` | run the optional independent-backend Plan-12 tests read-only |
 | `PLAN10_EXTENDED=1 python -m unittest -v test_plan10_buffers.py test_plan10_campaign.py test_plan10_h8_projection.py test_plan10_transport.py` | additionally replay the all-root buffer and projected inventories, the port-spectrum/near-core bridge, all representative pair oracles, and every deep root transport |
 | `PLAN9_EXTENDED=1 python -m unittest -v test_plan9_margin_core.py` | additionally replay the independent all-root port-census construction |
 | `PLAN7_EXTENDED=1 python -m unittest -v test_plan7_phase1.py` | additionally replay the global 12,238,382-orbit concrete tuple census |
