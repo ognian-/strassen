@@ -26,6 +26,12 @@ or extend it.
   margin domains, exact coefficient probes, and deficit-component steering;
   `u3_plan9.md` records its completed all-root exclusion and the bounded
   higher-margin recommendation.
+- `plan-10.md` turns that recommendation into the next bounded implementation:
+  the $J.1m_7$ seed-boundary-zero buffer mechanism, a near-residual atlas, and
+  a separated projected preview of the two $h=8$ modes without solving them;
+  `u3_plan10.md` records the completed exact $J.1m_7$ exclusion, its exact
+  bridge to Plan 9's minimum spectrum, and the structurally selected
+  two-buffer $h=8$ direction.
 
 ## Current experiment entry points
 
@@ -61,6 +67,19 @@ or extend it.
 | `python u3_plan9.py check` | run the fast Plan-8-to-Plan-9 vertical integration slice |
 | `python u3_plan9.py report` | rerun, decode, and combine all three exact campaign shards before emitting terminal steering |
 | `python u3_plan9.py status` | report the measured completed $J.1m_6$ result without starting $h=7$ |
+| `python u3_plan10.py phase0` | replay the completed Plan-9 boundary and verify the frozen Plan-10 inheritance |
+| `python u3_plan10.py check` | run bounded Plan-10 integration controls without replaying an extended producer or support campaign |
+| `python u3_plan10.py manifest` | print the frozen Plan-10 family, ordering, buffer-catalog, and campaign-cap bindings |
+| `python u3_plan10.py buffers` | replay the literal buffer dictionary and report the frozen two-route all-root catalog summary |
+| `python u3_plan10.py near-cores --start 300 --stop 301` | run the threshold-12 six-core traversal on a selected half-open raw-root interval without joining buffers |
+| `python u3_plan10.py pilot --start 300 --stop 301` | run one exact selected-root $J.1m_7$ support pilot with atomic cap/frontier semantics |
+| `python u3_plan10.py campaign-summary` | report the frozen exact 653-leader campaign and its verified transport cover of all 7,633 raw roots without relaunching work |
+| `python u3_plan10.py coefficients` | replay the ordered $7+6$ coefficient control and keep real attempts gated by literal support words |
+| `python u3_plan10.py atlas --start 300 --stop 301` | build the five-level literal near-core/buffer atlas for a selected root interval and retain the non-blocking teacher |
+| `python u3_plan10.py h8-inventory` | print the frozen separated projected $h=8$ inventory and capacity-only sidecar without constructing full-mask words |
+| `python u3_plan10.py report` | bind the completed Plan-10 layers and emit the single structurally selected two-buffer $h=8$ steering decision |
+| `python u3_plan10.py status` | report the cheap completed $J.1m_7$ result without running a compiler or solver |
+| `/home/ogi/miniforge3/bin/conda run --no-capture-output -n apoly python plan10_apoly_check.py` | run the optional read-only NetworkX/SymPy checker in the shared `apoly` environment |
 | `python u3_search.py verify --indices ...` | reconstruct and fully verify a candidate word |
 | `python u3_search.py search --weight 23 --z 0 --max-nodes 100000` | replay the measured deterministic tight-branch prefix and retain its exact frontier |
 | `python u3_search_check.py` | check branch/residual search, clean realization, all-flexible dirty lifting, and scoped-result controls |
@@ -73,6 +92,9 @@ or extend it.
 | `python -m unittest -v test_plan7_benchmark.py test_plan7_lp.py test_plan7_coordinator.py` | run ordering/viability, conditional-LP, and gate-locked widening controls |
 | `python -m unittest -v test_plan8_flexible_lift.py test_plan8_anchor.py test_plan8_completion.py test_plan8_campaign.py` | run the complete Plan-8 acceptance tier |
 | `python -m unittest -v test_plan9_records.py test_plan9_margin_core.py test_plan9_j1m6.py test_plan9_coefficients.py test_plan9_deficit_atlas.py test_plan9_coordinator.py` | run the focused Plan-9 record/compiler/solver/coefficient/atlas/coordinator tier |
+| `python -m unittest -v test_plan10_records.py test_plan10_buffers.py test_plan10_near_core.py test_plan10_j1m7.py test_plan10_campaign.py test_plan10_coefficients.py test_plan10_atlas.py test_plan10_h8_projection.py test_plan10_transport.py test_plan10_coordinator.py` | run the focused standard-library Plan-10 record/compiler/solver/campaign/coefficient/atlas/projection/coordinator tier |
+| `/home/ogi/miniforge3/bin/conda run --no-capture-output -n apoly python -m unittest -v test_plan10_apoly.py` | run the focused optional independent-backend Plan-10 tests read-only |
+| `PLAN10_EXTENDED=1 python -m unittest -v test_plan10_buffers.py test_plan10_campaign.py test_plan10_h8_projection.py test_plan10_transport.py` | additionally replay the all-root buffer and projected inventories, the port-spectrum/near-core bridge, all representative pair oracles, and every deep root transport |
 | `PLAN9_EXTENDED=1 python -m unittest -v test_plan9_margin_core.py` | additionally replay the independent all-root port-census construction |
 | `PLAN7_EXTENDED=1 python -m unittest -v test_plan7_phase1.py` | additionally replay the global 12,238,382-orbit concrete tuple census |
 | `PLAN6_EXTENDED=1 python -m unittest -v test_plan6_extended.py` | replay the deterministic clean-word census and assertion-bearing extended controls |

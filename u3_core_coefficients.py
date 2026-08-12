@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Exact coefficient gates for Plan 9's fixed-corner nonlinear cores.
+"""Exact coefficient gates for fixed-corner nonlinear cores.
 
 This module keeps three levels deliberately separate:
 
@@ -27,6 +27,7 @@ from typing import Iterable, Mapping, Sequence
 from exact_linalg import Q
 from tensor_scheme import RankOneTerm, MatrixFormat
 from u3_anchor import fixed_anchor, spatial_class
+from u3_branch import stable_digest
 from u3_compiler import ColumnRecord, compile_columns, raw_dictionary
 from u3_flexible_lift import (
     FLEXIBLE_PROFILES,
@@ -38,6 +39,9 @@ from u3_search import decomposition_from_indices
 
 
 NONLINEAR_PROFILES = frozenset(("122", "212", "221", "222"))
+COMPLETION_GOAL_COUNT = 13
+PLAN9_NONLINEAR_COUNT = 6
+PLAN9_FLEXIBLE_COUNT = 7
 SIGN_RATIO_GRID = (Fraction(1), Fraction(-1))
 RATIONAL_RATIO_GRID = (
     Fraction(1),
@@ -50,7 +54,7 @@ RATIONAL_RATIO_GRID = (
 
 
 class CoreCoefficientError(ValueError):
-    """A Plan-9 coefficient chart, point, or replay is malformed."""
+    """A fixed-corner coefficient chart, point, or replay is malformed."""
 
 
 def _require(condition: bool, message: str) -> None:
@@ -664,7 +668,14 @@ class AffineOccurrenceSystem:
 
 @dataclass(frozen=True, slots=True)
 class CoreCoefficientProblem:
-    """One strict fixed-anchor 7+3+6+7 coefficient work item."""
+    """One strict fixed-anchor coefficient work item.
+
+    The seven anchor and three seed terms are fixed.  ``nonlinear_indices``
+    and ``flexible_indices`` are the canonical profile partition of the
+    remaining thirteen goal-pinned terms.  Plan 9 uses the 6+7 partition;
+    Plan 10 uses 7+6.  The literal compiler below is deliberately independent
+    of that campaign-level grading.
+    """
 
     word: tuple[int, ...]
     fixed: FixedKnownPoint
@@ -676,10 +687,16 @@ class CoreCoefficientProblem:
 
     def __post_init__(self) -> None:
         _canonical_columns(self.word, length=23, label="coefficient word")
-        _canonical_columns(self.nonlinear_indices, length=6,
-                           label="nonlinear core")
-        _canonical_columns(self.flexible_indices, length=7,
-                           label="flexible fringe")
+        _canonical_columns(self.nonlinear_indices, label="nonlinear core")
+        _canonical_columns(self.flexible_indices, label="flexible fringe")
+        _require(
+            self.nonlinear_indices
+            and self.flexible_indices
+            and len(self.nonlinear_indices) + len(self.flexible_indices)
+            == COMPLETION_GOAL_COUNT,
+            "coefficient completion must split thirteen terms into nonempty "
+            "nonlinear and flexible parts",
+        )
         fixed_indices = set(self.fixed.anchor_indices + self.fixed.seed_indices)
         _require(
             fixed_indices.isdisjoint(self.nonlinear_indices)
@@ -702,6 +719,12 @@ class CoreCoefficientProblem:
     @property
     def ratio_count(self) -> int:
         return sum(chart.ratio_count for chart in self.charts)
+
+    @property
+    def completion_partition(self) -> tuple[int, int]:
+        """Return ``(nonlinear, flexible)`` without campaign assumptions."""
+
+        return len(self.nonlinear_indices), len(self.flexible_indices)
 
 
 def _known_cell_sums(terms: Mapping[int, RankOneTerm]) -> tuple[Fraction, ...]:
@@ -767,7 +790,7 @@ def compile_coefficient_problem(
     *,
     require_support: bool = True,
 ) -> CoreCoefficientProblem:
-    """Compile one strict ``J.1m_6`` coefficient problem from literal columns.
+    """Compile one strict fixed-corner problem from literal columns.
 
     ``require_support=False`` exists only for negative/mutation controls.  No
     positive route will lift such a problem unless its full 729-bit syndrome
@@ -775,10 +798,17 @@ def compile_coefficient_problem(
     """
 
     seeds = _canonicalize_columns(seed_indices, length=3, label="seed indices")
-    nonlinear = _canonicalize_columns(nonlinear_indices, length=6,
+    nonlinear = _canonicalize_columns(nonlinear_indices,
                                       label="nonlinear core")
-    flexible = _canonicalize_columns(flexible_indices, length=7,
+    flexible = _canonicalize_columns(flexible_indices,
                                      label="flexible fringe")
+    _require(
+        nonlinear
+        and flexible
+        and len(nonlinear) + len(flexible) == COMPLETION_GOAL_COUNT,
+        "coefficient completion must split thirteen terms into nonempty "
+        "nonlinear and flexible parts",
+    )
     records = compile_columns()
     _require(all(records[index].goal_bucket == 1
                  and records[index].profile in NONLINEAR_PROFILES
@@ -796,9 +826,10 @@ def compile_coefficient_problem(
     _require(len(set(seed_goals)) == 6
              and all(seed_boxes[left].isdisjoint(seed_boxes[right])
                      for left in range(3) for right in range(left + 1, 3))
-             and len(set(goal_pins)) == 13
+             and len(set(goal_pins)) == COMPLETION_GOAL_COUNT
              and set(goal_pins).isdisjoint(seed_goals),
-             "seeds/completions do not form the strict disjoint 6+13 goal split")
+             "seeds/completions do not form the strict disjoint "
+             "seed-boundary plus thirteen-goal split")
     fixed = fixed_known_point(seeds)
     word = tuple(sorted(fixed.anchor_indices + seeds + nonlinear + flexible))
     _require(len(word) == 23, "coefficient word repeats a fixed or completion term")
@@ -812,9 +843,10 @@ def compile_coefficient_problem(
                  "coefficient work requires a literal 729-bit GF(2) support hit")
     charts = tuple(normalized_term_chart(index) for index in nonlinear)
     _require(sum(chart.ratio_count for chart in charts)
-             == 12 + sum(chart.profile == "222" for chart in charts)
-             <= 18,
-             "J.1m_6 normalized torus dimension changed")
+             == 2 * len(charts)
+             + sum(chart.profile == "222" for chart in charts)
+             <= 3 * len(charts),
+             "normalized nonlinear torus dimension changed")
     affine = _compile_affine_system(fixed, charts, flexible)
     result = CoreCoefficientProblem(
         word, fixed, nonlinear, flexible, charts, affine, support_verified
@@ -828,7 +860,7 @@ def compile_word_coefficient_problem(
     *,
     require_support: bool = True,
 ) -> CoreCoefficientProblem:
-    """Derive the six-core/seven-fringe partition of one concrete word."""
+    """Derive the canonical nonlinear/flexible partition of a concrete word."""
 
     selected = _canonicalize_columns(word, length=23, label="coefficient word")
     seeds = _canonicalize_columns(seed_indices, length=3, label="seed indices")
@@ -842,8 +874,13 @@ def compile_word_coefficient_problem(
                       if records[index].profile in NONLINEAR_PROFILES)
     flexible = tuple(index for index in completion
                      if records[index].profile in FLEXIBLE_PROFILES)
-    _require(len(nonlinear) == 6 and len(flexible) == 7,
-             "word is outside the strict six-nonlinear/seven-flexible stratum")
+    _require(
+        nonlinear
+        and flexible
+        and len(nonlinear) + len(flexible) == COMPLETION_GOAL_COUNT,
+        "word does not have a complete nonempty nonlinear/flexible "
+        "partition of its thirteen completion terms",
+    )
     result = compile_coefficient_problem(
         seeds, nonlinear, flexible, require_support=require_support
     )
@@ -885,7 +922,7 @@ def normalized_terms(
     problem: CoreCoefficientProblem,
     ratios: Sequence[int | Fraction],
 ) -> Mapping[int, RankOneTerm]:
-    """Reconstruct all six nonlinear terms from one concatenated ratio point."""
+    """Reconstruct every nonlinear term from one concatenated ratio point."""
 
     values = tuple(Fraction(value) for value in ratios)
     _require(len(values) == problem.ratio_count and all(values),
@@ -921,7 +958,7 @@ def absorption_check(
 
     supplied = dict(core_terms)
     _require(set(supplied) == set(problem.nonlinear_indices),
-             "core point does not cover exactly the six nonlinear columns")
+             "core point does not cover exactly the nonlinear columns")
     records = compile_columns()
     core_sums = [Fraction(0)] * 729
     tagged: dict[tuple[int, int], Fraction] = {}
@@ -1008,11 +1045,29 @@ class CoefficientProbeResult:
         _require(type(self.assignments_tested) is int
                  and self.assignments_tested >= 0,
                  "coefficient assignment count is malformed")
+        _require(
+            type(self.core_terms) is tuple
+            and tuple(column for column, _ in self.core_terms)
+            == tuple(sorted(set(column for column, _ in self.core_terms)))
+            and all(
+                type(column) is int
+                and 0 <= column < 91_125
+                and type(term) is RankOneTerm
+                for column, term in self.core_terms
+            ),
+            "coefficient core point is malformed or noncanonical",
+        )
         if self.outcome == "positive":
             _require(self.route != "affine_separator" and self.reason is None
                      and self.lift is not None
                      and self.lift.equations_verified == 729
-                     and len(self.core_terms) == 6,
+                     and len(self.lift.indices) == 23
+                     and len(self.lift.known_indices)
+                     == 10 + len(self.core_terms)
+                     and len(self.lift.flexible_indices)
+                     == COMPLETION_GOAL_COUNT - len(self.core_terms)
+                     and set(column for column, _ in self.core_terms)
+                     <= set(self.lift.known_indices),
                      "positive coefficient result lacks its 729-equation lift")
         elif self.outcome == "negative":
             _require(self.route == "affine_separator" and self.reason
@@ -1278,6 +1333,11 @@ def build_attempt_record(
     _require(not (result.route == "affine_separator"
                   and result.outcome != "negative"),
              "a consistent affine gate is not a persisted coefficient attempt")
+    _require(
+        problem.completion_partition
+        == (PLAN9_NONLINEAR_COUNT, PLAN9_FLEXIBLE_COUNT),
+        "Plan-9 coefficient records require the frozen 6+7 partition",
+    )
 
     fixed_point = tuple(
         (index, _term_factor_data(term)) for index, term in problem.fixed.terms
@@ -1319,16 +1379,151 @@ def build_attempt_record(
     )
 
 
+def run_plan10_coefficient_routes(
+    problem: CoreCoefficientProblem,
+    *,
+    maximum_rational_assignments: int = 100_000,
+    allow_unsupported_control: bool = False,
+) -> tuple[CoefficientProbeResult, ...]:
+    """Run the ordered Plan-10 7+6 route bundle on one literal word.
+
+    A charged affine separator is already terminal for its stated occurrence
+    branch.  Otherwise the all-one section, complete sign slice, and bounded
+    exact rational probe are retained with their three-valued outcomes.  The
+    unsupported escape hatch is only for deterministic controls; scientific
+    attempts must enter through a replayed GF(2) support word.
+    """
+
+    _require(type(problem) is CoreCoefficientProblem
+             and problem.completion_partition == (7, 6),
+             "Plan-10 coefficient routing requires the frozen 7+6 partition")
+    _require(type(allow_unsupported_control) is bool
+             and (problem.support_verified or allow_unsupported_control),
+             "Plan-10 coefficient routing requires a 729-bit support replay")
+    _require(type(maximum_rational_assignments) is int
+             and maximum_rational_assignments > 0,
+             "Plan-10 rational-probe cap must be positive")
+    affine = affine_separator_gate(problem)
+    if affine.outcome == "negative":
+        return (affine,)
+    return (
+        affine,
+        all_one_gate(problem),
+        finite_sign_gate(problem),
+        bounded_rational_probe(
+            problem, maximum_assignments=maximum_rational_assignments,
+        ),
+    )
+
+
+def plan10_attempt_data(
+    problem: CoreCoefficientProblem,
+    results: Sequence[CoefficientProbeResult],
+    *,
+    manifest_id: str,
+    support_witness_sha256: str,
+    root_sha256: str,
+    allow_unsupported_control: bool = False,
+) -> dict[str, object]:
+    """Return a compact, rebuildable Plan-10 coefficient-attempt record.
+
+    The concrete word is the replay address.  Exact affine equations and
+    factor points are rebuilt by :func:`verify_coefficient_problem`; hashes
+    authenticate that address but never replace a 729-equation positive
+    replay.  This intentionally avoids cloning the much larger Plan-9 record
+    schema merely to change the completion partition from 6+7 to 7+6.
+    """
+
+    _require(type(problem) is CoreCoefficientProblem
+             and problem.completion_partition == (7, 6),
+             "Plan-10 attempt record requires a 7+6 coefficient problem")
+    verify_coefficient_problem(problem)
+    _require(type(allow_unsupported_control) is bool
+             and (problem.support_verified or allow_unsupported_control),
+             "scientific Plan-10 attempts require verified GF(2) support")
+    for label, value in (
+        ("manifest", manifest_id),
+        ("support witness", support_witness_sha256),
+        ("root", root_sha256),
+    ):
+        _require(type(value) is str and len(value) == 64
+                 and all(character in "0123456789abcdef"
+                         for character in value),
+                 f"Plan-10 {label} digest is malformed")
+    typed = tuple(results)
+    _require(typed
+             and all(type(result) is CoefficientProbeResult
+                     for result in typed)
+             and typed[0].route == "affine_separator",
+             "Plan-10 coefficient route bundle is untyped or reordered")
+    expected_routes = (
+        ("affine_separator",)
+        if typed[0].outcome == "negative"
+        else ("affine_separator", "all_one", "finite_sign",
+              "rational_probe")
+    )
+    _require(tuple(result.route for result in typed) == expected_routes,
+             "Plan-10 coefficient route bundle is incomplete or reordered")
+    positives = tuple(result for result in typed if result.outcome == "positive")
+    _require(all(result.lift is not None
+                 and result.lift.equations_verified == 729
+                 for result in positives),
+             "Plan-10 positive lacks its 729-equation lift")
+
+    affine = problem.affine
+    payload: dict[str, object] = {
+        "schema": "plan10_coefficient_attempt_v1",
+        "manifest_id": manifest_id,
+        "support_witness_sha256": support_witness_sha256,
+        "root_sha256": root_sha256,
+        "word": list(problem.word),
+        "nonlinear_indices": list(problem.nonlinear_indices),
+        "flexible_indices": list(problem.flexible_indices),
+        "completion_partition": [7, 6],
+        "ratio_count": problem.ratio_count,
+        "support_verified": problem.support_verified,
+        "unsupported_control": not problem.support_verified,
+        "affine": {
+            "row_count": len(affine.rows),
+            "column_count": len(affine.occurrence_order),
+            "rank": affine.solution.rank,
+            "consistent": affine.solution.consistent,
+            "kernel_dimension": len(affine.solution.kernel),
+            "f1_cell_count": len(affine.f1_cells),
+            "separator_present": affine.solution.separator is not None,
+        },
+        "routes": [{
+            "route": result.route,
+            "outcome": result.outcome,
+            "reason": result.reason,
+            "assignments_tested": result.assignments_tested,
+            "grid_exhausted": result.grid_exhausted,
+            "lift_sha256": (
+                None if result.lift is None else result.lift.lift_sha256
+            ),
+            "equations_verified": (
+                0 if result.lift is None else result.lift.equations_verified
+            ),
+        } for result in typed],
+        "general_rational_unsat_claimed": False,
+    }
+    payload["attempt_id"] = stable_digest(payload)
+    return payload
+
+
 __all__ = [
     "AbsorptionCheck", "AffineOccurrenceSystem", "AffineSolution",
+    "COMPLETION_GOAL_COUNT",
     "CoefficientProbeResult", "CoreCoefficientError", "CoreCoefficientProblem",
     "FixedKnownPoint", "NONLINEAR_PROFILES", "NormalizedTermChart",
-    "OccurrenceMonomial", "RATIONAL_RATIO_GRID", "RatioVariable",
+    "OccurrenceMonomial", "PLAN9_FLEXIBLE_COUNT", "PLAN9_NONLINEAR_COUNT",
+    "RATIONAL_RATIO_GRID", "RatioVariable",
     "SIGN_RATIO_GRID", "absorption_check", "affine_separator_gate",
     "all_one_gate", "bounded_rational_probe", "build_attempt_record",
     "compile_coefficient_problem", "finite_sign_gate", "fixed_known_point",
     "compile_word_coefficient_problem", "lift_known_core",
     "nonlinear_components", "normalized_term_chart",
+    "plan10_attempt_data", "run_plan10_coefficient_routes",
     "normalized_terms", "solve_affine_system", "verify_affine_solution",
     "verify_coefficient_problem",
 ]

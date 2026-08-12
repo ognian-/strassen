@@ -1286,14 +1286,569 @@ def combine_results(
     )
 
 
+# ---------------------------------------------------------------------------
+# Reusable six-port residual traversal
+# ---------------------------------------------------------------------------
+
+
+def _accepted_residual_weights(
+    residual_threshold: int,
+    accepted_weights: Sequence[int] | None,
+) -> tuple[int, ...]:
+    """Normalize the exact leaf weights retained by a residual traversal."""
+
+    _require(type(residual_threshold) is int and residual_threshold >= 0,
+             "six-port residual threshold must be a nonnegative integer")
+    if accepted_weights is None:
+        return tuple(range(residual_threshold + 1))
+    typed = tuple(accepted_weights)
+    _require(all(type(weight) is int
+                 and 0 <= weight <= residual_threshold for weight in typed),
+             "accepted residual weights lie outside the threshold")
+    _require(typed == tuple(sorted(set(typed))),
+             "accepted residual weights are not canonical")
+    return typed
+
+
+@dataclass(frozen=True, slots=True)
+class SixPortResidualFrontier:
+    """First-unvisited core for one replayable residual-threshold segment."""
+
+    problem_sha256: str
+    shard_start: int
+    shard_stop: int
+    next_ordinal: int
+    residual_threshold: int
+    accepted_weights: tuple[int, ...]
+    use_permanent_prune: bool
+    segment_sha256: str
+
+    def __post_init__(self) -> None:
+        _require(_is_digest(self.problem_sha256)
+                 and _is_digest(self.segment_sha256),
+                 "six-port residual frontier digest is malformed")
+        _require(type(self.shard_start) is int
+                 and type(self.shard_stop) is int
+                 and type(self.next_ordinal) is int
+                 and self.shard_start <= self.next_ordinal < self.shard_stop,
+                 "six-port residual frontier cursor is out of range")
+        normalized = _accepted_residual_weights(
+            self.residual_threshold, self.accepted_weights,
+        )
+        _require(normalized == self.accepted_weights,
+                 "six-port residual frontier weights changed")
+        _require(type(self.use_permanent_prune) is bool,
+                 "six-port residual frontier prune flag is malformed")
+
+
+@dataclass(frozen=True, slots=True)
+class SixPortResidualResult:
+    """Exact coverage ledger and retained concrete leaves of a traversal.
+
+    Every item of ``emitted_cores`` is one concrete six-column transversal,
+    hence has concrete multiplicity one.  Compression by residual mask or
+    structural signature belongs downstream; this record deliberately keeps
+    core ordinals, goal pins, columns, profiles, and off-port masks lossless.
+    """
+
+    problem_sha256: str
+    shard: J1M6Shard
+    end: int
+    total_core_count: int
+    residual_threshold: int
+    accepted_weights: tuple[int, ...]
+    use_permanent_prune: bool
+    processed_core_count: int
+    visited_leaf_count: int
+    permanent_pruned_core_count: int
+    emitted_core_count: int
+    emitted_cores: tuple[J1M6Core, ...]
+    visited_residual_weight_histogram: tuple[tuple[int, int], ...]
+    minimum_visited_residual_weight: int | None
+    transitions: int
+    stop_reason: str | None
+
+    def __post_init__(self) -> None:
+        _require(_is_digest(self.problem_sha256)
+                 and self.shard.problem_sha256 == self.problem_sha256,
+                 "six-port residual result belongs to another problem")
+        _require(self.shard.start <= self.end <= self.shard.stop
+                 and self.processed_core_count == self.end - self.shard.start,
+                 "six-port residual coverage interval is inconsistent")
+        _require(type(self.total_core_count) is int
+                 and self.shard.stop <= self.total_core_count,
+                 "six-port residual total population is malformed")
+        normalized = _accepted_residual_weights(
+            self.residual_threshold, self.accepted_weights,
+        )
+        _require(normalized == self.accepted_weights
+                 and type(self.use_permanent_prune) is bool,
+                 "six-port residual configuration is malformed")
+        _require(type(self.visited_leaf_count) is int
+                 and type(self.permanent_pruned_core_count) is int
+                 and self.visited_leaf_count >= 0
+                 and self.permanent_pruned_core_count >= 0
+                 and self.visited_leaf_count
+                 + self.permanent_pruned_core_count
+                 == self.processed_core_count,
+                 "visited and pruned populations do not cover the segment")
+        _require(type(self.emitted_core_count) is int
+                 and self.emitted_core_count == len(self.emitted_cores)
+                 and self.emitted_core_count <= self.visited_leaf_count,
+                 "six-port emitted-core count is inconsistent")
+        _require(all(type(core) is J1M6Core
+                     and core.problem_sha256 == self.problem_sha256
+                     and core.root_ordinal
+                     == self.emitted_cores[0].root_ordinal
+                     for core in self.emitted_cores)
+                 if self.emitted_cores else True,
+                 "six-port emitted cores are untyped or cross-root")
+        ordinals = tuple(core.ordinal for core in self.emitted_cores)
+        _require(ordinals == tuple(sorted(set(ordinals)))
+                 and all(self.shard.start <= ordinal < self.end
+                         for ordinal in ordinals),
+                 "six-port emitted core ordinals are not a covered subsequence")
+        _require(all(core.rho_mask.bit_count() in self.accepted_weights
+                     and core.rho_mask.bit_count() <= self.residual_threshold
+                     for core in self.emitted_cores),
+                 "six-port traversal emitted a residual outside its filter")
+        histogram = self.visited_residual_weight_histogram
+        _require(tuple(weight for weight, _ in histogram)
+                 == tuple(sorted({weight for weight, _ in histogram}))
+                 and all(type(weight) is int and weight >= 0
+                         and type(count) is int and count > 0
+                         for weight, count in histogram)
+                 and sum(count for _, count in histogram)
+                 == self.visited_leaf_count,
+                 "six-port visited residual histogram is malformed")
+        observed = None if not histogram else min(weight for weight, _ in histogram)
+        _require(self.minimum_visited_residual_weight == observed,
+                 "six-port minimum visited residual is inconsistent")
+        _require(type(self.transitions) is int and self.transitions >= 0,
+                 "six-port transition count is malformed")
+        _require(self.stop_reason in (
+            None, "core_cap", "transition_cap", "emitted_cap", "time_cap",
+        ), "six-port residual stop reason is unknown")
+        _require((self.completed and self.stop_reason is None)
+                 or (not self.completed and self.stop_reason is not None),
+                 "six-port completion and stop reason disagree")
+
+    @property
+    def completed(self) -> bool:
+        return self.end == self.shard.stop
+
+    def _segment_payload(self) -> dict[str, object]:
+        return {
+            "schema": "u3_six_port_residual_segment_v1",
+            "problem_sha256": self.problem_sha256,
+            "shard_start": self.shard.start,
+            "shard_stop": self.shard.stop,
+            "end": self.end,
+            "total_core_count": self.total_core_count,
+            "residual_threshold": self.residual_threshold,
+            "accepted_weights": list(self.accepted_weights),
+            "use_permanent_prune": self.use_permanent_prune,
+            "processed_core_count": self.processed_core_count,
+            "visited_leaf_count": self.visited_leaf_count,
+            "permanent_pruned_core_count": self.permanent_pruned_core_count,
+            "emitted_core_count": self.emitted_core_count,
+            "emitted_core_sha256": [core.core_sha256
+                                     for core in self.emitted_cores],
+            "visited_residual_weight_histogram": [
+                list(row) for row in self.visited_residual_weight_histogram
+            ],
+            "minimum_visited_residual_weight": (
+                self.minimum_visited_residual_weight
+            ),
+            # Resource caps, transition counts, and wall-clock behavior are
+            # operational metadata and do not change the mathematical prefix.
+        }
+
+    @property
+    def segment_sha256(self) -> str:
+        return stable_digest(self._segment_payload())
+
+    @property
+    def frontier(self) -> SixPortResidualFrontier | None:
+        if self.completed:
+            return None
+        return SixPortResidualFrontier(
+            self.problem_sha256,
+            self.shard.start,
+            self.shard.stop,
+            self.end,
+            self.residual_threshold,
+            self.accepted_weights,
+            self.use_permanent_prune,
+            self.segment_sha256,
+        )
+
+
+def traverse_six_port_cores(
+    problem: J1M6Problem,
+    shard: J1M6Shard,
+    *,
+    residual_threshold: int,
+    accepted_weights: Sequence[int] | None = None,
+    max_cores: int | None = None,
+    max_transitions: int | None = None,
+    max_emitted: int | None = None,
+    max_seconds: float | None = None,
+    use_permanent_prune: bool = True,
+) -> SixPortResidualResult:
+    """Traverse canonical six-port cores and retain selected low residuals.
+
+    The permanent-bit test uses only complete *off-port* masks.  A pruned
+    subtree contributes its exact collision-aware suffix population without
+    materializing its leaves.  A core is the atomic commit unit: if a cap is
+    reached at an emitted leaf, neither that leaf nor its counters enter the
+    result and the frontier points back to its ordinal.
+    """
+
+    _require(type(problem) is J1M6Problem and type(shard) is J1M6Shard,
+             "six-port traversal received untyped inputs")
+    problem_sha256 = problem.problem_sha256
+    total = transversal_count(problem)
+    _require(shard.problem_sha256 == problem_sha256 and shard.stop <= total,
+             "six-port shard belongs to another problem or exceeds population")
+    weights = _accepted_residual_weights(residual_threshold, accepted_weights)
+    _require(max_cores is None
+             or (type(max_cores) is int and max_cores >= 0),
+             "six-port core cap must be null or nonnegative")
+    _require(max_transitions is None
+             or (type(max_transitions) is int and max_transitions >= 0),
+             "six-port transition cap must be null or nonnegative")
+    _require(max_emitted is None
+             or (type(max_emitted) is int and max_emitted >= 0),
+             "six-port emitted-core cap must be null or nonnegative")
+    _require(max_seconds is None
+             or (type(max_seconds) in (int, float) and max_seconds >= 0),
+             "six-port time cap must be null or nonnegative")
+    _require(type(use_permanent_prune) is bool,
+             "six-port permanent-prune flag is malformed")
+    requested_end = shard.stop if max_cores is None else min(
+        shard.stop, shard.start + max_cores
+    )
+
+    goal_bit, suffix_count = _suffix_counter(problem)
+    suffix_union = [0] * (len(problem.port_domains) + 1)
+    for layer in range(len(problem.port_domains) - 1, -1, -1):
+        suffix_union[layer] = suffix_union[layer + 1] | _xor_union(
+            option.off_port_mask
+            for option in problem.port_domains[layer].options
+        )
+
+    ordinal = 0
+    processed = 0
+    visited = 0
+    pruned = 0
+    emitted: list[J1M6Core] = []
+    histogram: dict[int, int] = defaultdict(int)
+    choices: list[NonlinearPortOption] = []
+    transitions = 0
+    stopped = False
+    stop_reason: str | None = None
+    started = monotonic()
+
+    def stop(reason: str) -> None:
+        nonlocal stopped, stop_reason
+        if not stopped:
+            stopped = True
+            stop_reason = reason
+
+    def time_exhausted() -> bool:
+        if max_seconds is not None and monotonic() - started >= max_seconds:
+            stop("time_cap")
+            return True
+        return False
+
+    def visit(layer: int, used: int, partial_xor: int) -> None:
+        nonlocal ordinal, processed, visited, pruned, transitions
+        if stopped or ordinal >= requested_end:
+            return
+        if layer == len(problem.port_domains):
+            current = ordinal
+            if current < shard.start:
+                ordinal += 1
+                return
+            if time_exhausted():
+                return
+            weight = partial_xor.bit_count()
+            retain = weight in weights
+            if retain and max_emitted is not None and len(emitted) >= max_emitted:
+                stop("emitted_cap")
+                return
+            core = None
+            if retain:
+                core = J1M6Core(
+                    problem_sha256,
+                    problem.root_ordinal,
+                    current,
+                    tuple(choices),
+                    partial_xor,
+                )
+
+            # Atomic leaf commit: all resource gates above have passed.
+            ordinal += 1
+            processed += 1
+            visited += 1
+            histogram[weight] += 1
+            if core is not None:
+                emitted.append(core)
+            return
+
+        domain = problem.port_domains[layer]
+        for option in domain.options:
+            bit = goal_bit[option.goal]
+            if used & bit:
+                continue
+            next_used = used | bit
+            branch_size = suffix_count(layer + 1, next_used)
+            branch_start = ordinal
+            branch_stop = branch_start + branch_size
+            if branch_stop <= shard.start:
+                ordinal = branch_stop
+                continue
+            if branch_start >= requested_end:
+                return
+            next_xor = partial_xor ^ option.off_port_mask
+            covered = max(0, min(branch_stop, requested_end)
+                          - max(branch_start, shard.start))
+            # A branch crossing the left shard boundary can itself be the
+            # first committed (pruned) population.  Apply operational caps
+            # before that commit, not merely when ``branch_start`` already
+            # lies inside the interval.
+            if covered:
+                if time_exhausted():
+                    return
+                if (max_transitions is not None
+                        and transitions + 1 > max_transitions):
+                    stop("transition_cap")
+                    return
+                transitions += 1
+            if (use_permanent_prune
+                    and permanent_residual_lower_bound(
+                        next_xor, suffix_union[layer + 1]
+                    ) > residual_threshold):
+                processed += covered
+                pruned += covered
+                ordinal = branch_stop
+                if ordinal >= requested_end:
+                    return
+                continue
+            choices.append(option)
+            visit(layer + 1, next_used, next_xor)
+            choices.pop()
+            if stopped or ordinal >= requested_end:
+                return
+
+    # Let the canonical traversal skip to a nonzero shard start before its
+    # first time check.  Stopping before that skip would produce an ordinal
+    # outside the half-open shard rather than its first unvisited core.
+    if requested_end == shard.start:
+        ordinal = shard.start
+    else:
+        visit(0, 0, 0)
+    # ``processed`` is the authoritative contiguous coverage ledger.  During
+    # an operational stop the traversal cursor may already name a containing
+    # branch boundary beyond a nonzero shard start; no core in that branch was
+    # committed.  Deriving ``end`` from committed population preserves the
+    # exact first-unvisited ordinal.
+    end = shard.start + processed if stopped else requested_end
+    _require(processed == end - shard.start,
+             "six-port traversal did not cover its ordinal segment")
+    if end == shard.stop:
+        stop_reason = None
+    elif stop_reason is None:
+        stop_reason = "core_cap"
+    histogram_rows = tuple(sorted(histogram.items()))
+    minimum = None if not histogram_rows else min(
+        weight for weight, _ in histogram_rows
+    )
+    return SixPortResidualResult(
+        problem_sha256,
+        shard,
+        end,
+        total,
+        residual_threshold,
+        weights,
+        use_permanent_prune,
+        processed,
+        visited,
+        pruned,
+        len(emitted),
+        tuple(emitted),
+        histogram_rows,
+        minimum,
+        transitions,
+        stop_reason,
+    )
+
+
+def brute_force_residual_cores(
+    problem: J1M6Problem,
+    shard: J1M6Shard,
+    *,
+    residual_threshold: int,
+    accepted_weights: Sequence[int] | None = None,
+) -> tuple[J1M6Core, ...]:
+    """Independent ordinal-unranking control for a bounded core interval."""
+
+    _require(type(problem) is J1M6Problem and type(shard) is J1M6Shard
+             and shard.problem_sha256 == problem.problem_sha256
+             and shard.stop <= transversal_count(problem),
+             "brute residual control received a foreign shard")
+    weights = _accepted_residual_weights(residual_threshold, accepted_weights)
+    return tuple(
+        core for ordinal in range(shard.start, shard.stop)
+        for core in (core_at(problem, ordinal),)
+        if core.rho_mask.bit_count() in weights
+    )
+
+
+def verify_six_port_frontier(
+    problem: J1M6Problem, frontier: SixPortResidualFrontier
+) -> bool:
+    """Replay the exact mathematical prefix bound into a residual frontier."""
+
+    _require(type(frontier) is SixPortResidualFrontier
+             and frontier.problem_sha256 == problem.problem_sha256,
+             "six-port residual frontier belongs to another problem")
+    shard = make_shard(
+        problem, start=frontier.shard_start, stop=frontier.shard_stop
+    )
+    replay = traverse_six_port_cores(
+        problem,
+        shard,
+        residual_threshold=frontier.residual_threshold,
+        accepted_weights=frontier.accepted_weights,
+        max_cores=frontier.next_ordinal - frontier.shard_start,
+        use_permanent_prune=frontier.use_permanent_prune,
+    )
+    _require(replay.segment_sha256 == frontier.segment_sha256,
+             "six-port frontier differs from its completed-prefix replay")
+    return True
+
+
+def verify_six_port_result(
+    problem: J1M6Problem, result: SixPortResidualResult
+) -> bool:
+    """Replay a covered segment and every retained concrete core literally."""
+
+    _require(type(result) is SixPortResidualResult
+             and result.problem_sha256 == problem.problem_sha256,
+             "six-port residual result belongs to another problem")
+    for core in result.emitted_cores:
+        _validate_core(problem, core)
+        _require(core_at(problem, core.ordinal).core_sha256 == core.core_sha256,
+                 "emitted core differs from canonical ordinal unranking")
+    replay = traverse_six_port_cores(
+        problem,
+        result.shard,
+        residual_threshold=result.residual_threshold,
+        accepted_weights=result.accepted_weights,
+        max_cores=result.end - result.shard.start,
+        use_permanent_prune=result.use_permanent_prune,
+    )
+    _require(replay.segment_sha256 == result.segment_sha256,
+             "six-port result differs from its literal segment replay")
+    return True
+
+
+def resume_six_port_traversal(
+    problem: J1M6Problem,
+    frontier: SixPortResidualFrontier,
+    *,
+    max_cores: int | None = None,
+    max_transitions: int | None = None,
+    max_emitted: int | None = None,
+    max_seconds: float | None = None,
+    verify: bool = True,
+) -> SixPortResidualResult:
+    """Resume the first unvisited core of a checked residual frontier."""
+
+    _require(type(verify) is bool,
+             "six-port frontier verification flag is malformed")
+    if verify:
+        verify_six_port_frontier(problem, frontier)
+    remaining = make_shard(
+        problem, start=frontier.next_ordinal, stop=frontier.shard_stop
+    )
+    return traverse_six_port_cores(
+        problem,
+        remaining,
+        residual_threshold=frontier.residual_threshold,
+        accepted_weights=frontier.accepted_weights,
+        max_cores=max_cores,
+        max_transitions=max_transitions,
+        max_emitted=max_emitted,
+        max_seconds=max_seconds,
+        use_permanent_prune=frontier.use_permanent_prune,
+    )
+
+
+def combine_six_port_results(
+    left: SixPortResidualResult,
+    right: SixPortResidualResult,
+) -> SixPortResidualResult:
+    """Combine adjacent residual segments, rejecting any mode drift."""
+
+    _require(type(left) is SixPortResidualResult
+             and type(right) is SixPortResidualResult,
+             "six-port combiner requires typed results")
+    _require(left.problem_sha256 == right.problem_sha256
+             and left.total_core_count == right.total_core_count,
+             "six-port segments belong to different problems")
+    _require(left.end == right.shard.start,
+             "six-port segments have a gap or overlap")
+    _require(left.residual_threshold == right.residual_threshold
+             and left.accepted_weights == right.accepted_weights
+             and left.use_permanent_prune == right.use_permanent_prune,
+             "six-port segments used different mathematical modes")
+    histogram: dict[int, int] = defaultdict(int)
+    for weight, count in (left.visited_residual_weight_histogram
+                          + right.visited_residual_weight_histogram):
+        histogram[weight] += count
+    rows = tuple(sorted(histogram.items()))
+    minimum = None if not rows else min(weight for weight, _ in rows)
+    shard = J1M6Shard(
+        left.problem_sha256, left.shard.start, right.shard.stop
+    )
+    end = right.end
+    return SixPortResidualResult(
+        left.problem_sha256,
+        shard,
+        end,
+        left.total_core_count,
+        left.residual_threshold,
+        left.accepted_weights,
+        left.use_permanent_prune,
+        left.processed_core_count + right.processed_core_count,
+        left.visited_leaf_count + right.visited_leaf_count,
+        left.permanent_pruned_core_count
+        + right.permanent_pruned_core_count,
+        left.emitted_core_count + right.emitted_core_count,
+        left.emitted_cores + right.emitted_cores,
+        rows,
+        minimum,
+        left.transitions + right.transitions,
+        None if end == shard.stop else right.stop_reason,
+    )
+
+
 __all__ = [
     "CoreSupportResult", "FlexibleDomain", "FlexibleOption",
     "FlexibleSolveResult", "J1M6Core", "J1M6Error", "J1M6Frontier",
     "J1M6Problem", "J1M6Shard", "J1M6SolveResult", "J1M6SupportWitness",
     "NONLINEAR_PROFILES", "NonlinearPortDomain", "NonlinearPortOption",
-    "combine_results", "core_at", "generic_core_reference", "generic_problem_for_core",
+    "SixPortResidualFrontier", "SixPortResidualResult",
+    "brute_force_residual_cores", "combine_results",
+    "combine_six_port_results", "core_at", "generic_core_reference",
+    "generic_problem_for_core",
     "make_shard", "permanent_residual_lower_bound", "problem_from_root",
     "replay_flexible_witness", "replay_support_witness", "resume_shard",
     "singleton_parity_problem", "solve_core", "solve_flexible", "solve_shard",
-    "transversal_count", "verify_frontier",
+    "transversal_count", "traverse_six_port_cores", "verify_frontier",
+    "verify_six_port_frontier", "verify_six_port_result",
+    "resume_six_port_traversal",
 ]
