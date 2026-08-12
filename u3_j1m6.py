@@ -338,7 +338,15 @@ def problem_from_root(root: AnchoredRoot) -> J1M6Problem:
     return problem
 
 
+@lru_cache(maxsize=256)
 def _suffix_counter(problem: J1M6Problem):
+    """Return the reusable exact suffix counter for one immutable problem.
+
+    Plan 11 replays many retained aggregate buckets from the same root.  The
+    former per-call closure rebuilt the identical goal-subset table for every
+    replay; caching the closure preserves the canonical recurrence while
+    making ordinal witnesses genuinely cheap to revisit.
+    """
     goal_bit = {goal: 1 << ordinal
                 for ordinal, goal in enumerate(problem.unmatched_goals)}
 
