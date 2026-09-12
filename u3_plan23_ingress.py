@@ -652,17 +652,27 @@ class ExistingIngressAtlas:
             for row in self.adaptations
         ):
             return False
-        expected_by_service: dict[str, tuple[str, ...]] = {}
-        for service_id in service_ids:
-            expected_by_service[service_id] = tuple(sorted(
-                row.adaptation_id for row in self.adaptations
-                if row.service_id == service_id
+        # Build the inverse ledger once.  The previous validation rescanned
+        # all 66,020 adaptations for each of 37,030 services (more than two
+        # billion predicate evaluations) even though the same partition had
+        # already been established above.  This linear grouping checks the
+        # identical semantic condition and makes downstream bounded campaigns
+        # able to reconstruct the inherited shelf without a hardware-sized
+        # historical prelude.
+        rows_by_service: dict[str, list[ExistingServiceAdaptation]] = {
+            service_id: [] for service_id in service_ids
+        }
+        for adaptation in self.adaptations:
+            if adaptation.service_id is not None:
+                rows_by_service[adaptation.service_id].append(adaptation)
+        expected_by_service = {
+            service_id: tuple(sorted(
+                row.adaptation_id for row in source_rows
             ))
+            for service_id, source_rows in rows_by_service.items()
+        }
         for service in self.services:
-            source_rows = tuple(
-                row for row in self.adaptations
-                if row.service_id == service.service_id
-            )
+            source_rows = tuple(rows_by_service[service.service_id])
             adaptation_ids = expected_by_service[service.service_id]
             source_ids = tuple(sorted(set(
                 row.source_id for row in source_rows

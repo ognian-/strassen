@@ -82,8 +82,10 @@ The Plan 27 goal is paused.  At the 2026-09-12 pause snapshot:
 - the producer-side schedule, presentation, replay, and analysis tables are
   finalized;
 - the independent checker is not complete and contains zero checked rows;
-- the uncommitted Plan 27 implementation and tests remain in the worktree;
-- no final `u3_plan27.md` acceptance report or Plan 27 commit exists.
+- the Plan 27 implementation and partial status are frozen in commit
+  `bb6def84fd6dcb9a062a76675f8f1261ae218994`;
+- no final `u3_plan27.md` acceptance report exists, and that partial commit is
+  not a scientific acceptance of Plan 27.
 
 The pause is intentional.  Plan 28 must not resume the massive checker as an
 implicit prerequisite, background task, reviewer request, or “quick” test.
@@ -218,7 +220,7 @@ The following original acceptance work is explicitly deferred:
 4. completing the full Environment-A acceptance run;
 5. obtaining the three final independent reviews;
 6. writing the final measured `u3_plan27.md`; and
-7. committing the Plan 27 implementation.
+7. promoting the partial Plan 27 commit into a final accepted campaign.
 
 Plan 28 neither declares these complete nor makes them prerequisites.  Its
 own conclusions are bounded to the compact frozen handoff, explicitly selected
@@ -354,6 +356,12 @@ existing internal subpresentation costs nothing.  Producing an additional
 rank-one tensor occurrence is a physical cooutput and remains in the exterior
 counter.
 
+Every dynamically admitted flexible closing production retains its complete
+bounded attempt specification: reference presentation, support word, known
+core, demanded residual, outstanding physical cooutputs, lift payload and
+digest, result node, disposition, and multiplicity.  Counts alone do not make
+an absorption independently replayable.
+
 An algebraic splitting without this joint DAG is not a cost-saving gadget.
 
 ---
@@ -465,6 +473,13 @@ For every parameterized family:
 - retain the full endpoint factors for exact replay.
 
 Do not attempt to parameterize the complete U3 decomposition fiber.
+
+An open `delta=1` molecule is a nonzero boundary presentation, not an exact
+bridge operation.  The executable relative alphabet is obtained only by
+pairing two complete presentations of the same boundary and expanding
+`P_source + V_target = P_target + V_source` literally.  Both orientations and
+all derivation preimages are retained; the raw boundary defect is never
+relabelled as a byproduct.
 
 **Phase-1 gate:** every family reconstructs its literal boundary from factors,
 and every gauge-fixed point lifts back to the ungauged presentation.
@@ -639,8 +654,11 @@ No task may initiate a sequential scan of the Plan 27 presentation, replay,
 or analysis database merely to fill the time budget.
 
 **Phase-4 gate:** all 75 selector classes receive a result record—exact bridge,
-strict improvement, algebraic deficiency, interface-width exit, or explicit
-budget exhaustion—and every claimed bridge replays from its actual source.
+strict improvement, finite declared-grammar hole, proved algebraic deficiency,
+interface-width exit, or explicit budget exhaustion—and every claimed bridge
+replays from its actual source.  A `grammar_hole` disposition means only that
+the complete declared supplier incidence is empty at the named port; it is
+neither a cokernel theorem nor an unbounded nonexistence claim.
 
 ---
 
@@ -678,6 +696,12 @@ The difference between the two views is an output.  It identifies whether an
 attractive family is mathematically inapplicable to the current coordinate
 block or merely lacks a source supplier.
 
+Terminal ingress obeys the same complete-preimage bound as binary
+composition: either every derivation preimage of a merged terminal is kept or
+the chart exits explicitly at its preimage capacity.  A diagnostic
+presentation shared by several symmetry selectors is one terminal when its
+expanded content and selector ledger are identical.
+
 **Phase-5 gate:** the parser reconstructs every positive control, preserves
 all expanded preimages of a merged state, and explains every Plan 28 bridge
 failure at the first causal/algebraic/applicability layer.
@@ -700,8 +724,10 @@ sequence:
 Do not resume the full Plan 27 prefix checker around a hit.  The Plan 28
 checker reconstructs that candidate and its bounded ancestry directly.
 
-If no bridge is source-ready, retain the closest causal boundary state and its
-decoder/cokernel data.  Do not fabricate a downstream failure population.
+Here `source-ready` means executable and coordinate-applicable, not merely
+that the reduced exterior counter has no missing term.  If no such bridge is
+source-ready, retain the closest causal boundary state and its decoder/cokernel
+data.  Do not fabricate a downstream failure population.
 
 ---
 
@@ -714,12 +740,12 @@ F  parameterized/fixed port families compiled
 U  globally unit- or unimodular-decoded families
 R  localized rational decoder charts
 C  rank-deficient families with exact cokernel data
-W  smallest successful/failed interface bag widths
+W  smallest proved successful or explicit failed interface bag width
 B  exact fused bridge presentations
 S  externally source-ready bridges
 M  literal d602 materializations
 Z  complete target/chart routes
-L  nontrivial same-state ambiguity relations
+L  nontrivial critical-pair ambiguity relations (order aliases are separate)
 X  selector classes ending in explicit resource exhaustion
 ```
 
@@ -777,14 +803,16 @@ plan29_solve_first_post_bridge_endpoint_frontier
 Do not widen the bridge grammar simultaneously.
 
 ### C. `S = 0`, but a unit-decoded family strictly improves every member of a
-selected demand stratum
+selected demand stratum, or gives useful bounded partial compression that H
+would otherwise misclassify as unhelpful
 
 ```text
 plan29_extend_one_causal_bridge_interface_shell
 ```
 
 Choose the smallest measured missing shell or bag and keep the decoder
-calculus fixed.
+calculus fixed.  The report distinguishes a full-stratum improvement from the
+weaker partial-compression trigger.
 
 ### D. The best family is localized and the required boundary lies on its
 exceptional divisor
@@ -816,8 +844,9 @@ plan29_build_tree_bag_parser_for_smallest_junction_core
 
 Bind the exact measured separator and widen only its interface width.
 
-### G. Every selected class reaches an honest resource boundary before a
-scientific disposition
+### G. At least one otherwise unresolved selected class, literal replay, or
+filtered-parser branch reaches an honest resource boundary before a scientific
+disposition
 
 ```text
 plan29_optimize_or_retarget_bounded_causal_port_search
@@ -826,6 +855,11 @@ plan29_optimize_or_retarget_bounded_causal_port_search
 Report which dimension—state count, symbolic expansion, bag width, memory, or
 time—was limiting.  This is neither a negative result nor permission to resume
 Plan 27.
+
+A finite exact-incidence hole with zero suppliers is an algebraic diagnostic,
+not a resource exit and not a cokernel theorem.  It is reported separately and
+does not trigger G unless another still-unresolved branch actually reaches a
+declared operational limit.
 
 ### H. The calculus works on controls but yields no useful compression,
 improvement, separator, or bounded route on the Plan 27 teachers
@@ -929,6 +963,13 @@ The checker independently rebuilds only:
 It does not independently replay all Plan 27 rows.  Its report must continue
 to label the inherited Plan 27 zero as producer-complete/checker-incomplete.
 
+The durable JSON artifact must also be consumable by this checker.  A narrow
+wire loader may restore JSON rational pairs and fields that are redundant with
+checked counters or identities, but it must fail closed, must not repair a
+semantic mutation, and must reproduce the embedded independent-check report
+exactly.  This replay reconstructs the compact local source graph; it does not
+authorize a Plan-27 population-table read.
+
 ### 17.3 Review questions
 
 Use three focused reviews after implementation fixes:
@@ -963,8 +1004,8 @@ Plan 28 is complete when:
 7. the parser reports abstract versus coordinate-applicable results
    separately;
 8. resource exits remain `unknown/budget_exhausted`;
-9. the independent Plan 28 checker and focused reviews accept the bounded
-   artifacts after repairs;
+9. the in-memory and durable-wire forms of the independent Plan 28 checker,
+   plus focused reviews, accept the bounded artifacts after repairs;
 10. Environment A and the neighboring repository are unchanged; and
 11. exactly one Plan 29 recommendation is emitted.
 
