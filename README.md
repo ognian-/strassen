@@ -6,6 +6,11 @@ or extend it.
 
 ## Read first
 
+- [poly_complex and arithmetic tensor geometry](poly_complex_atg.md)
+  compares the two research programs, follows connections across the
+  mathematical work, and identifies tests for future research here.
+  The [source register](poly_complex_sources.md) links all 442 numbered
+  Theories in the pinned continuation.
 - [Arithmetic tensor geometry and the gadget calculus](atg_comparison.md)
   compares the OpenAI manuscripts with this project and `poly_complex`,
   reproduces the gadget record calculations, and picks up the research
