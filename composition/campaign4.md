@@ -15,6 +15,12 @@ Start here before increasing the search space. For each comparison, specify inpu
 
 The first deliverable is a proof or a counterexample for replacing full sign verification by smaller tests on a declared class of supports. Reproduce the 584 integer false positives for squaring alone and the 16 remaining modulo four after one direction. Start with the two cyclic recipes responsible for the latter. Seek an explanation for the absence of the corresponding integer errors, then test on additional presentations. Until a sufficient condition is proved, replay the full tensor for every accepted result.
 
+**Preliminary result.** The [Work2 comparison](pascal_routes.md#4-a-work2-transformation-on-the-actual-loops)
+proves that the square and the directions $(1,1,1,1)$ and $(1,1,0,0)$
+suffice on all 36 fixed supports over any commutative ring. Use this as a
+positive control. Why one direction alone sufficed for the normalized
+integer signings, and whether the test is cheaper than replay, remain open.
+
 ## 2. Arithmetic lifts
 
 Retain the [two distinct second-order questions](campaign3.md#the-fixed-family-stops-at-four). A coefficient correction can be available for arbitrary odd entries and unavailable when the factors must be signs. Neither is the transverse input derivative from Section 1.

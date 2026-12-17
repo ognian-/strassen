@@ -2,6 +2,11 @@
 
 **Research note before [Campaign IV](campaign4.md)**
 
+The [follow-up on height, angles, Gamma and Work2](pascal_routes.md)
+transports the cycle invariant through an actual Work2 graph contraction.
+It also resolves the 16 remaining modulo-four errors in Section 6 with
+a second marked direction.
+
 **Has `poly_complex` already studied this?** Yes for the coefficient homomorphism, and in considerable generality. [Theory 134][assign] expands a product of different linear forms by grouping assignments of rows to variables. Equal unit weights give the Pascal simplex exactly. [Theory 1][conv] already gives the multiplication law on labelled faces. There are also results on Euclidean metrics, homology of occurrence quotients and geometric cycle computations. I found no single construction in the reviewed material carrying all of these structures through a signed matrix-multiplication gadget.
 
 The distinction matters in practice. On the [36 minimum binary supports](#6-what-happens-on-actual-gadgets) for two-by-two matrix multiplication, **872** normalized signings compute every matrix square correctly. Only **288** compute every product correctly. One marked direction separates the two sets on this panel. [Section 4](#4-an-integral-inverse-for-bilinear-gadgets) explains exactly when such a test suffices for arbitrary coefficients on a given support.

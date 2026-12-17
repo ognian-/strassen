@@ -6,6 +6,10 @@ that test and extend it.
 
 ## Read first
 
+- [Pascal height, angles, Gamma and the Work2 loops](composition/pascal_routes.md)
+  compares multiplying copies of a sum with copying a summand, tracks
+  the angles of fourteen recorded loops and derives an exact two-direction
+  test for the existing two-by-two supports.
 - [From gadget occurrences to the Pascal simplex](composition/pascal.md)
   traces the construction in `poly_complex`, derives an inverse using
   graph cycles and checks which seven-product formulas can distinguish

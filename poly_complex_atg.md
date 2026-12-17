@@ -376,6 +376,11 @@ This is exactly the multiplicity problem of Section 4 with the Boolean cube as d
 
 ## 6. Work2 and proof geometry
 
+The [Pascal and Work2 follow-up](composition/pascal_routes.md) constructs
+a marked map from the prism graph to gadget cycles. It checks which
+angle and cochain data survive the map and computes the induced inner
+product for independent Gamma inputs.
+
 ### Which loop is being discussed
 
 There are several distinct sources of loops. [Work 2][w2] in the continuation is an early rewrite log. [Work 145][w145] uses the [frozen predecessor][oldpc] as a separate source of Work2 evidence. Its selected records come from Works 41, 46 and [50][old50] on that predecessor. The adapter can compare schemas, counts and digests for rows that were never serialized. It cannot enumerate the original in-memory witnesses. The later route graph, group comparison and cochain corrections have their own spaces. Even matching ranks do not canonically identify the generators.
