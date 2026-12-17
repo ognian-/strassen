@@ -6,6 +6,10 @@ or extend it.
 
 ## Read first
 
+- [Arithmetic tensor geometry and the gadget calculus](atg_comparison.md)
+  compares the OpenAI manuscripts with this project and `poly_complex`,
+  reproduces the gadget record calculations, and picks up the research
+  from [Plan 29](u3_plan29.md).
 - `theory.md` develops the gadget model and records the original computed
   facts.
 - `theory-2.md` gives the current reduction theory: complements, seeds,
