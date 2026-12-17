@@ -2,6 +2,10 @@
 
 **Follow-up to [From gadget occurrences to the Pascal simplex](pascal.md)**
 
+[Campaign IV-B](campaign4b.md) extends these measurements to unequal shapes
+and correlated inputs, and follows the based Work2 paths through their
+attaching words and lifted cube boundaries.
+
 The earlier note counted ordered choices by total degree. It gave a metric on coefficients and a graph whose cycles are invisible to squaring and one derivative. Four questions remained.
 
 | Question | Earlier work | Result here |

@@ -6,6 +6,10 @@ that test and extend it.
 
 ## Read first
 
+- [Gadget composition IV-B](composition/campaign4b.md) recovers a minimum
+  binary two-by-two product from a single admissible gadget. It also
+  follows ordered slots through Pascal substitution, Work2 paths and
+  Gamma measurements, and tests whether angles predict a cheaper circuit.
 - [Gadget composition IV](composition/campaign4.md) proves a sign recovery
   criterion, constructs five-output tables whose rank jumps at any chosen
   binary precision, and finds a cheaper Oh–Kim–Moon edit when signed
@@ -82,6 +86,9 @@ that test and extend it.
 
 | command | purpose |
 |---|---|
+| `python -B -m composition.campaign4b geometry` | check Pascal grafts, Work2 attachments and Gamma angle changes |
+| `python -B -m composition.campaign4b prediction` | reconstruct binary recipes from individual atoms and compare rankings for composition and signing |
+| `python -B -m composition.campaign4b edits` | test geometric scores on circuit edits, with optional `--cache` for the four imported hosts |
 | `python -B -m composition.campaign4 marks` | check marked jets, cycle maps, signing certificates and replay costs |
 | `python -B -m composition.campaign4 arithmetic` | replay the rank jump at eight and 143 selected five-output lifts |
 | `python -B -m composition.campaign4 shared` | optimize signed disjoint sums on the local host, with optional `--cache` for the four imported hosts |

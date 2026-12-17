@@ -1,0 +1,1562 @@
+{
+  "pascal": {
+    "counts": {
+      "tested": 3136,
+      "square": 872,
+      "ordered": 288,
+      "top_cycles": 288,
+      "radial": 872,
+      "matrix": 428,
+      "tagged": 288
+    },
+    "pentagon": [
+      {
+        "support": 8,
+        "arity": 2,
+        "exposed": 12,
+        "eliminated": 0,
+        "chain": 1,
+        "coherence": 0,
+        "carrier": "ordered input join",
+        "height": 2,
+        "layer_dimension": 3
+      },
+      {
+        "support": 16,
+        "arity": 3,
+        "exposed": 16,
+        "eliminated": 4,
+        "chain": 2,
+        "coherence": 1,
+        "carrier": "ordered input join",
+        "height": 3,
+        "layer_dimension": 3
+      },
+      {
+        "support": 32,
+        "arity": 4,
+        "exposed": 20,
+        "eliminated": 8,
+        "chain": 3,
+        "coherence": 2,
+        "carrier": "ordered input join",
+        "height": 4,
+        "layer_dimension": 3
+      },
+      {
+        "support": 32,
+        "arity": 4,
+        "exposed": 20,
+        "eliminated": 8,
+        "chain": 3,
+        "coherence": 2,
+        "carrier": "ordered input join",
+        "height": 15,
+        "layer_dimension": 3
+      }
+    ],
+    "cycle": {
+      "outer": {
+        "support": 6,
+        "arity": 2,
+        "exposed": 9,
+        "eliminated": 0,
+        "chain": 1,
+        "coherence": 0,
+        "carrier": "ordered input join",
+        "height": 2,
+        "layer_dimension": 2
+      },
+      "inner": {
+        "support": 8,
+        "arity": 2,
+        "exposed": 9,
+        "eliminated": 0,
+        "chain": 1,
+        "coherence": 0,
+        "carrier": "ordered input join",
+        "height": 2,
+        "layer_dimension": 2
+      },
+      "joined": {
+        "support": 14,
+        "arity": 3,
+        "exposed": 12,
+        "eliminated": 3,
+        "chain": 2,
+        "coherence": 0,
+        "carrier": "ordered input join",
+        "height": 3,
+        "layer_dimension": 2
+      },
+      "coefficients": [
+        [
+          [
+            [
+              0,
+              1,
+              2
+            ],
+            0
+          ],
+          -1
+        ],
+        [
+          [
+            [
+              0,
+              2,
+              1
+            ],
+            0
+          ],
+          1
+        ],
+        [
+          [
+            [
+              1,
+              0,
+              2
+            ],
+            0
+          ],
+          1
+        ],
+        [
+          [
+            [
+              1,
+              2,
+              0
+            ],
+            0
+          ],
+          -1
+        ],
+        [
+          [
+            [
+              2,
+              0,
+              1
+            ],
+            0
+          ],
+          -1
+        ],
+        [
+          [
+            [
+              2,
+              1,
+              0
+            ],
+            0
+          ],
+          1
+        ]
+      ]
+    }
+  },
+  "gamma": {
+    "iid": {
+      "before": {
+        "2": {
+          "nonorthogonal": 3,
+          "signed_cos2_49_519": "1/16",
+          "norm2_49": "8"
+        },
+        "3": {
+          "nonorthogonal": 3,
+          "signed_cos2_49_519": "1/16",
+          "norm2_49": "15136"
+        },
+        "4": {
+          "nonorthogonal": 3,
+          "signed_cos2_49_519": "1/16",
+          "norm2_49": "31331520"
+        },
+        "8": {
+          "nonorthogonal": 3,
+          "signed_cos2_49_519": "1/16",
+          "norm2_49": "1314406788254816256000"
+        },
+        "changed": 0,
+        "coefficients": [
+          "2",
+          "0",
+          "0"
+        ]
+      },
+      "after": {
+        "2": {
+          "nonorthogonal": 0,
+          "signed_cos2_49_519": "0",
+          "norm2_49": "630"
+        },
+        "3": {
+          "nonorthogonal": 0,
+          "signed_cos2_49_519": "0",
+          "norm2_49": "1191960"
+        },
+        "4": {
+          "nonorthogonal": 0,
+          "signed_cos2_49_519": "0",
+          "norm2_49": "2467357200"
+        },
+        "8": {
+          "nonorthogonal": 0,
+          "signed_cos2_49_519": "0",
+          "norm2_49": "103509534575066780160000"
+        },
+        "changed": 0,
+        "coefficients": [
+          "0",
+          "0",
+          "0"
+        ]
+      }
+    },
+    "unequal": {
+      "before": {
+        "2": {
+          "nonorthogonal": 77,
+          "signed_cos2_49_519": "169/2664",
+          "norm2_49": "72"
+        },
+        "3": {
+          "nonorthogonal": 77,
+          "signed_cos2_49_519": "169/2664",
+          "norm2_49": "501984"
+        },
+        "4": {
+          "nonorthogonal": 77,
+          "signed_cos2_49_519": "169/2664",
+          "norm2_49": "3669503040"
+        },
+        "8": {
+          "nonorthogonal": 77,
+          "signed_cos2_49_519": "169/2664",
+          "norm2_49": "16469549296999352051097600"
+        },
+        "changed": 0,
+        "coefficients": [
+          "26",
+          "0",
+          "0"
+        ]
+      },
+      "after": {
+        "2": {
+          "nonorthogonal": 91,
+          "signed_cos2_49_519": "-889249/194239884",
+          "norm2_49": "9502"
+        },
+        "3": {
+          "nonorthogonal": 91,
+          "signed_cos2_49_519": "-889249/194239884",
+          "norm2_49": "66247944"
+        },
+        "4": {
+          "nonorthogonal": 91,
+          "signed_cos2_49_519": "-889249/194239884",
+          "norm2_49": "484272470640"
+        },
+        "8": {
+          "nonorthogonal": 91,
+          "signed_cos2_49_519": "-889249/194239884",
+          "norm2_49": "2173523019723442266521241600"
+        },
+        "changed": 0,
+        "coefficients": [
+          "-943",
+          "0",
+          "0"
+        ]
+      }
+    },
+    "shared": {
+      "before": {
+        "2": {
+          "nonorthogonal": 79,
+          "signed_cos2_49_519": "10609/167620",
+          "norm2_49": "289/4"
+        },
+        "3": {
+          "nonorthogonal": 91,
+          "signed_cos2_49_519": "130041735769/2039217143691",
+          "norm2_49": "1009407/2"
+        },
+        "4": {
+          "nonorthogonal": 91,
+          "signed_cos2_49_519": "1821785522/28356928271",
+          "norm2_49": "3696827820"
+        },
+        "8": {
+          "nonorthogonal": 91,
+          "signed_cos2_49_519": "471367808/7131182737",
+          "norm2_49": "16739632267398605146982400"
+        },
+        "changed": 91,
+        "coefficients": [
+          "171/8",
+          "33/8",
+          "1/4"
+        ]
+      },
+      "after": {
+        "2": {
+          "nonorthogonal": 91,
+          "signed_cos2_49_519": "-3523129/683167625",
+          "norm2_49": "17375/2"
+        },
+        "3": {
+          "nonorthogonal": 91,
+          "signed_cos2_49_519": "-17363613979089/3698020337214064",
+          "norm2_49": "60723924"
+        },
+        "4": {
+          "nonorthogonal": 91,
+          "signed_cos2_49_519": "-3944938798969/926647306842000",
+          "norm2_49": "445052902500"
+        },
+        "8": {
+          "nonorthogonal": 91,
+          "signed_cos2_49_519": "-2559811203481/936019314468536",
+          "norm2_49": "2019702697088511965603673600"
+        },
+        "changed": 91,
+        "coefficients": [
+          "-11171/4",
+          "3929/2",
+          "-441/4"
+        ]
+      }
+    },
+    "normalized_mixture": [
+      "1/24",
+      "17/240",
+      "1/10"
+    ]
+  },
+  "work2": {
+    "verified": true,
+    "transports": [
+      561,
+      519,
+      49,
+      100,
+      98,
+      101,
+      107,
+      99,
+      563,
+      562,
+      50,
+      568,
+      564,
+      47
+    ],
+    "deep": {
+      "word": [
+        1,
+        2,
+        -1,
+        -2,
+        3,
+        4,
+        -3,
+        -4,
+        2,
+        1,
+        -2,
+        -1,
+        4,
+        3,
+        -4,
+        -3
+      ],
+      "degree": 4,
+      "sites": [
+        [
+          [
+            4,
+            8,
+            2,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            8,
+            4,
+            2,
+            1
+          ],
+          -1
+        ],
+        [
+          [
+            4,
+            8,
+            1,
+            2
+          ],
+          -1
+        ],
+        [
+          [
+            8,
+            4,
+            1,
+            2
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            1,
+            8,
+            4
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            1,
+            4,
+            8
+          ],
+          -1
+        ],
+        [
+          [
+            1,
+            2,
+            8,
+            4
+          ],
+          -1
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8
+          ],
+          1
+        ]
+      ],
+      "minimum": 7,
+      "choices": [
+        [
+          1,
+          2,
+          1,
+          3
+        ],
+        [
+          1,
+          2,
+          3,
+          1
+        ],
+        [
+          1,
+          3,
+          1,
+          2
+        ],
+        [
+          1,
+          3,
+          2,
+          1
+        ],
+        [
+          2,
+          1,
+          1,
+          3
+        ],
+        [
+          2,
+          1,
+          3,
+          1
+        ],
+        [
+          3,
+          1,
+          1,
+          2
+        ],
+        [
+          3,
+          1,
+          2,
+          1
+        ]
+      ]
+    },
+    "native_faces": [
+      54,
+      54,
+      54,
+      54,
+      216
+    ]
+  },
+  "prediction": {
+    "binary": {
+      "frames": 36,
+      "seeds": 252,
+      "example": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          4,
+          15
+        ],
+        [
+          4,
+          15,
+          4
+        ],
+        [
+          10,
+          10,
+          12
+        ],
+        [
+          12,
+          12,
+          10
+        ],
+        [
+          14,
+          14,
+          14
+        ],
+        [
+          15,
+          2,
+          2
+        ]
+      ]
+    },
+    "completion": {
+      "recipes": 36,
+      "atoms": 252,
+      "pairs": {
+        "total": 31626,
+        "positives": 756,
+        "scores": {
+          "light": {
+            "auc": "487066/972405",
+            "top": [
+              0,
+              28
+            ]
+          },
+          "reuse": {
+            "auc": "148847/324135",
+            "top": [
+              0,
+              28
+            ]
+          },
+          "align": {
+            "auc": "399358/972405",
+            "top": [
+              0,
+              432
+            ]
+          },
+          "sharp": {
+            "auc": "367742/972405",
+            "top": [
+              0,
+              432
+            ]
+          },
+          "tensor": {
+            "auc": "1000919/1944810",
+            "top": [
+              0,
+              432
+            ]
+          },
+          "tangent": {
+            "auc": "176821/388962",
+            "top": [
+              0,
+              972
+            ]
+          },
+          "gamma": {
+            "auc": "177986/416745",
+            "top": [
+              0,
+              144
+            ]
+          },
+          "planes": {
+            "auc": "404839/972405",
+            "top": [
+              0,
+              432
+            ]
+          },
+          "mass": {
+            "auc": "9872/12005",
+            "top": [
+              324,
+              648
+            ]
+          },
+          "moment2": {
+            "auc": "9833/12005",
+            "top": [
+              324,
+              324
+            ]
+          },
+          "frame": {
+            "auc": "1",
+            "top": [
+              756,
+              756
+            ]
+          }
+        }
+      },
+      "root": {
+        "total": 251,
+        "positives": 6,
+        "scores": {
+          "light": {
+            "auc": "248/735",
+            "top": [
+              0,
+              7
+            ]
+          },
+          "reuse": {
+            "auc": "114/245",
+            "top": [
+              0,
+              7
+            ]
+          },
+          "align": {
+            "auc": "159/980",
+            "top": [
+              0,
+              6
+            ]
+          },
+          "sharp": {
+            "auc": "159/980",
+            "top": [
+              0,
+              6
+            ]
+          },
+          "tensor": {
+            "auc": "104/245",
+            "top": [
+              0,
+              6
+            ]
+          },
+          "tangent": {
+            "auc": "13/49",
+            "top": [
+              0,
+              9
+            ]
+          },
+          "gamma": {
+            "auc": "46/245",
+            "top": [
+              0,
+              6
+            ]
+          },
+          "planes": {
+            "auc": "159/980",
+            "top": [
+              0,
+              6
+            ]
+          },
+          "mass": {
+            "auc": "2543/2940",
+            "top": [
+              3,
+              6
+            ]
+          },
+          "moment2": {
+            "auc": "253/294",
+            "top": [
+              3,
+              3
+            ]
+          },
+          "frame": {
+            "auc": "1",
+            "top": [
+              6,
+              6
+            ]
+          }
+        }
+      }
+    },
+    "lifts": {
+      "10001720585": {
+        "total": 5616,
+        "positives": 4492,
+        "scores": {
+          "light": {
+            "auc": "1392401/2524504",
+            "top": [
+              10,
+              10
+            ]
+          },
+          "reuse": {
+            "auc": "862337/1262252",
+            "top": [
+              4,
+              4
+            ]
+          },
+          "align": {
+            "auc": "627055/1262252",
+            "top": [
+              4,
+              4
+            ]
+          },
+          "sharp": {
+            "auc": "631711/1262252",
+            "top": [
+              4,
+              4
+            ]
+          },
+          "tensor": {
+            "auc": "330041/631126",
+            "top": [
+              4,
+              4
+            ]
+          },
+          "tangent": {
+            "auc": "1243847/2524504",
+            "top": [
+              4,
+              4
+            ]
+          },
+          "gamma": {
+            "auc": "600007/1262252",
+            "top": [
+              4,
+              4
+            ]
+          },
+          "planes": {
+            "auc": "1249263/2524504",
+            "top": [
+              4,
+              4
+            ]
+          }
+        }
+      },
+      "10001978130": {
+        "total": 1280,
+        "positives": 1056,
+        "scores": {
+          "light": {
+            "auc": "158519/236544",
+            "top": [
+              4,
+              4
+            ]
+          },
+          "reuse": {
+            "auc": "16171/21504",
+            "top": [
+              25,
+              25
+            ]
+          },
+          "align": {
+            "auc": "16157/39424",
+            "top": [
+              1,
+              1
+            ]
+          },
+          "sharp": {
+            "auc": "197303/473088",
+            "top": [
+              1,
+              1
+            ]
+          },
+          "tensor": {
+            "auc": "186161/473088",
+            "top": [
+              1,
+              1
+            ]
+          },
+          "tangent": {
+            "auc": "26885/67584",
+            "top": [
+              1,
+              1
+            ]
+          },
+          "gamma": {
+            "auc": "181105/473088",
+            "top": [
+              1,
+              1
+            ]
+          },
+          "planes": {
+            "auc": "11827/29568",
+            "top": [
+              1,
+              1
+            ]
+          }
+        }
+      },
+      "size_7": {
+        "total": 114,
+        "positives": 92,
+        "scores": {
+          "light": {
+            "auc": "1315/2024",
+            "top": [
+              1,
+              1
+            ]
+          },
+          "reuse": {
+            "auc": "1369/2024",
+            "top": [
+              2,
+              2
+            ]
+          },
+          "align": {
+            "auc": "789/2024",
+            "top": [
+              1,
+              1
+            ]
+          },
+          "sharp": {
+            "auc": "1835/4048",
+            "top": [
+              1,
+              1
+            ]
+          },
+          "tensor": {
+            "auc": "1399/4048",
+            "top": [
+              1,
+              1
+            ]
+          },
+          "tangent": {
+            "auc": "761/2024",
+            "top": [
+              1,
+              1
+            ]
+          },
+          "gamma": {
+            "auc": "705/2024",
+            "top": [
+              1,
+              1
+            ]
+          },
+          "planes": {
+            "auc": "745/2024",
+            "top": [
+              1,
+              1
+            ]
+          }
+        }
+      },
+      "size_6": {
+        "total": 29,
+        "positives": 27,
+        "scores": {
+          "light": {
+            "auc": "17/36",
+            "top": [
+              1,
+              1
+            ]
+          },
+          "reuse": {
+            "auc": "14/27",
+            "top": [
+              1,
+              1
+            ]
+          },
+          "align": {
+            "auc": "71/108",
+            "top": [
+              1,
+              1
+            ]
+          },
+          "sharp": {
+            "auc": "13/18",
+            "top": [
+              1,
+              1
+            ]
+          },
+          "tensor": {
+            "auc": "49/108",
+            "top": [
+              1,
+              1
+            ]
+          },
+          "tangent": {
+            "auc": "29/54",
+            "top": [
+              1,
+              1
+            ]
+          },
+          "gamma": {
+            "auc": "31/54",
+            "top": [
+              1,
+              1
+            ]
+          },
+          "planes": {
+            "auc": "11/18",
+            "top": [
+              1,
+              1
+            ]
+          }
+        }
+      },
+      "sample": {
+        "total": 143,
+        "positives": 119,
+        "scores": {
+          "light": {
+            "auc": "1283/1904",
+            "top": [
+              1,
+              1
+            ]
+          },
+          "reuse": {
+            "auc": "3925/5712",
+            "top": [
+              1,
+              1
+            ]
+          },
+          "align": {
+            "auc": "673/1904",
+            "top": [
+              1,
+              1
+            ]
+          },
+          "sharp": {
+            "auc": "329/816",
+            "top": [
+              1,
+              1
+            ]
+          },
+          "tensor": {
+            "auc": "317/952",
+            "top": [
+              1,
+              1
+            ]
+          },
+          "tangent": {
+            "auc": "251/714",
+            "top": [
+              1,
+              1
+            ]
+          },
+          "gamma": {
+            "auc": "115/357",
+            "top": [
+              1,
+              1
+            ]
+          },
+          "planes": {
+            "auc": "19/56",
+            "top": [
+              1,
+              1
+            ]
+          }
+        }
+      }
+    }
+  },
+  "edits": {
+    "flips": {
+      "block26": {
+        "cost": 32,
+        "ranking": {
+          "total": 204,
+          "positives": 0,
+          "scores": {}
+        },
+        "saving_histogram": {
+          "-2": 180,
+          "-1": 24
+        }
+      },
+      "courtois-bard-hulme": {
+        "cost": 77,
+        "ranking": {
+          "total": 6,
+          "positives": 1,
+          "scores": {
+            "light": {
+              "auc": "1",
+              "top": [
+                1,
+                1
+              ]
+            },
+            "reuse": {
+              "auc": "1/2",
+              "top": [
+                1,
+                6
+              ]
+            },
+            "align": {
+              "auc": "1/5",
+              "top": [
+                0,
+                1
+              ]
+            },
+            "sharp": {
+              "auc": "3/5",
+              "top": [
+                0,
+                1
+              ]
+            },
+            "tensor": {
+              "auc": "0",
+              "top": [
+                0,
+                1
+              ]
+            },
+            "tangent": {
+              "auc": "0",
+              "top": [
+                0,
+                1
+              ]
+            },
+            "gamma": {
+              "auc": "4/5",
+              "top": [
+                0,
+                1
+              ]
+            },
+            "planes": {
+              "auc": "1/5",
+              "top": [
+                0,
+                1
+              ]
+            }
+          }
+        },
+        "saving_histogram": {
+          "-2": 3,
+          "-1": 1,
+          "0": 1,
+          "2": 1
+        }
+      },
+      "laderman": {
+        "cost": 62,
+        "ranking": {
+          "total": 0,
+          "positives": 0,
+          "scores": {}
+        },
+        "saving_histogram": {}
+      },
+      "oh-kim-moon": {
+        "cost": 74,
+        "ranking": {
+          "total": 12,
+          "positives": 1,
+          "scores": {
+            "light": {
+              "auc": "19/22",
+              "top": [
+                1,
+                4
+              ]
+            },
+            "reuse": {
+              "auc": "19/22",
+              "top": [
+                1,
+                4
+              ]
+            },
+            "align": {
+              "auc": "1",
+              "top": [
+                1,
+                1
+              ]
+            },
+            "sharp": {
+              "auc": "1",
+              "top": [
+                1,
+                1
+              ]
+            },
+            "tensor": {
+              "auc": "4/11",
+              "top": [
+                0,
+                1
+              ]
+            },
+            "tangent": {
+              "auc": "7/11",
+              "top": [
+                0,
+                1
+              ]
+            },
+            "gamma": {
+              "auc": "1",
+              "top": [
+                1,
+                1
+              ]
+            },
+            "planes": {
+              "auc": "10/11",
+              "top": [
+                0,
+                1
+              ]
+            }
+          }
+        },
+        "saving_histogram": {
+          "-2": 6,
+          "-1": 3,
+          "0": 2,
+          "1": 1
+        }
+      },
+      "smirnov": {
+        "cost": 68,
+        "ranking": {
+          "total": 16,
+          "positives": 0,
+          "scores": {}
+        },
+        "saving_histogram": {
+          "-2": 6,
+          "-1": 6,
+          "0": 4
+        }
+      }
+    },
+    "second": {
+      "courtois-bard-hulme": {
+        "cost": 77,
+        "ranking": {
+          "total": 10,
+          "positives": 3,
+          "scores": {
+            "light": {
+              "auc": "5/7",
+              "top": [
+                2,
+                5
+              ]
+            },
+            "reuse": {
+              "auc": "1/2",
+              "top": [
+                3,
+                10
+              ]
+            },
+            "align": {
+              "auc": "17/21",
+              "top": [
+                1,
+                1
+              ]
+            },
+            "sharp": {
+              "auc": "16/21",
+              "top": [
+                0,
+                1
+              ]
+            },
+            "tensor": {
+              "auc": "1/7",
+              "top": [
+                0,
+                1
+              ]
+            },
+            "tangent": {
+              "auc": "10/21",
+              "top": [
+                0,
+                1
+              ]
+            },
+            "gamma": {
+              "auc": "3/7",
+              "top": [
+                1,
+                1
+              ]
+            },
+            "planes": {
+              "auc": "4/7",
+              "top": [
+                0,
+                1
+              ]
+            }
+          }
+        },
+        "saving_histogram": {
+          "-2": 3,
+          "-1": 1,
+          "0": 3,
+          "1": 3
+        }
+      },
+      "laderman": {
+        "cost": 62,
+        "ranking": {
+          "total": 0,
+          "positives": 0,
+          "scores": {}
+        },
+        "saving_histogram": {}
+      },
+      "oh-kim-moon": {
+        "cost": 74,
+        "ranking": {
+          "total": 57,
+          "positives": 1,
+          "scores": {
+            "light": {
+              "auc": "19/28",
+              "top": [
+                0,
+                4
+              ]
+            },
+            "reuse": {
+              "auc": "109/112",
+              "top": [
+                1,
+                4
+              ]
+            },
+            "align": {
+              "auc": "55/56",
+              "top": [
+                0,
+                1
+              ]
+            },
+            "sharp": {
+              "auc": "55/56",
+              "top": [
+                0,
+                1
+              ]
+            },
+            "tensor": {
+              "auc": "1/7",
+              "top": [
+                0,
+                4
+              ]
+            },
+            "tangent": {
+              "auc": "5/8",
+              "top": [
+                0,
+                1
+              ]
+            },
+            "gamma": {
+              "auc": "33/56",
+              "top": [
+                0,
+                1
+              ]
+            },
+            "planes": {
+              "auc": "45/56",
+              "top": [
+                0,
+                1
+              ]
+            }
+          }
+        },
+        "saving_histogram": {
+          "-4": 8,
+          "-3": 19,
+          "-2": 16,
+          "-1": 11,
+          "0": 2,
+          "1": 1
+        }
+      },
+      "smirnov": {
+        "cost": 68,
+        "ranking": {
+          "total": 110,
+          "positives": 0,
+          "scores": {}
+        },
+        "saving_histogram": {
+          "-4": 9,
+          "-3": 28,
+          "-2": 47,
+          "-1": 22,
+          "0": 4
+        }
+      }
+    },
+    "windows": {
+      "block26": {
+        "counts": {
+          "identical_maps": 534,
+          "cyclic": 0,
+          "gram_entries": 0
+        },
+        "ranking": {
+          "total": 534,
+          "positives": 0,
+          "scores": {}
+        }
+      },
+      "courtois-bard-hulme": {
+        "counts": {
+          "identical_maps": 7,
+          "cyclic": 0,
+          "gram_entries": 0
+        },
+        "ranking": {
+          "total": 7,
+          "positives": 6,
+          "scores": {
+            "light": {
+              "auc": "1",
+              "top": [
+                6,
+                6
+              ]
+            },
+            "reuse": {
+              "auc": "1/2",
+              "top": [
+                6,
+                7
+              ]
+            },
+            "align": {
+              "auc": "0",
+              "top": [
+                0,
+                1
+              ]
+            },
+            "sharp": {
+              "auc": "0",
+              "top": [
+                0,
+                1
+              ]
+            },
+            "tensor": {
+              "auc": "0",
+              "top": [
+                0,
+                1
+              ]
+            },
+            "tangent": {
+              "auc": "0",
+              "top": [
+                0,
+                1
+              ]
+            },
+            "gamma": {
+              "auc": "1",
+              "top": [
+                6,
+                6
+              ]
+            },
+            "planes": {
+              "auc": "0",
+              "top": [
+                0,
+                1
+              ]
+            }
+          }
+        }
+      },
+      "laderman": {
+        "counts": {},
+        "ranking": {
+          "total": 0,
+          "positives": 0,
+          "scores": {}
+        }
+      },
+      "oh-kim-moon": {
+        "counts": {
+          "identical_maps": 5,
+          "cyclic": 5,
+          "gram_entries": 1680
+        },
+        "ranking": {
+          "total": 5,
+          "positives": 4,
+          "scores": {
+            "light": {
+              "auc": "1",
+              "top": [
+                4,
+                4
+              ]
+            },
+            "reuse": {
+              "auc": "1",
+              "top": [
+                4,
+                4
+              ]
+            },
+            "align": {
+              "auc": "1",
+              "top": [
+                4,
+                4
+              ]
+            },
+            "sharp": {
+              "auc": "1",
+              "top": [
+                4,
+                4
+              ]
+            },
+            "tensor": {
+              "auc": "0",
+              "top": [
+                0,
+                1
+              ]
+            },
+            "tangent": {
+              "auc": "1",
+              "top": [
+                4,
+                4
+              ]
+            },
+            "gamma": {
+              "auc": "1",
+              "top": [
+                4,
+                4
+              ]
+            },
+            "planes": {
+              "auc": "1",
+              "top": [
+                4,
+                4
+              ]
+            }
+          }
+        }
+      },
+      "smirnov": {
+        "counts": {
+          "identical_maps": 11,
+          "cyclic": 0,
+          "gram_entries": 0
+        },
+        "ranking": {
+          "total": 11,
+          "positives": 0,
+          "scores": {}
+        }
+      }
+    }
+  }
+}

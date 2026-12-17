@@ -2,6 +2,9 @@
 
 **17 December 2026** · [Original scope](campaign4_plan.md) · [Research overview](../README.md) · [Reproduction](#6-reproduction)
 
+The [Campaign IV-B extension](campaign4b.md) investigates Pascal composition,
+Gamma laws, angles and Work2 relations, then tests their value for search.
+
 Three decisions follow from this campaign.
 
 * **Keep ordered replay in the compiler.** The square and one transverse direction certify integer signings on the 36 small supports and five side-three presentations. Two exceptional supports need a quadratic parity identity in the proof. Constructing and using the marks cost more than replay on the matched panel.
