@@ -87,9 +87,9 @@ class PlaneTests(unittest.TestCase):
         self.assertEqual(list(minimum_recipes((1,)*3, 0, 2)), [()])
         self.assertEqual(list(minimum_recipes(SHAPE, 19441825, 4)), [])
         with self.assertRaises(ValueError):
-            list(minimum_recipes(SHAPE, 19441825, 6))
+            list(minimum_recipes(SHAPE, 19441825, 7))
         with self.assertRaises(ValueError):
-            complete(SHAPE, 1, 2, max_slack=3)
+            complete(SHAPE, 1, 2, max_slack=4)
         atoms = ((1, 1, 1), (2, 1, 1), (4, 1, 1))
         self.assertEqual(set(complete((3, 1, 1), 7, 3, cap=1)), set(atoms))
         self.assertEqual(set(complete((3, 1, 1), 7, 3, dictionary=atoms)), set(atoms))

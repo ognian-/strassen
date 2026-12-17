@@ -1,4 +1,4 @@
-"""Exact binary residual search with constructive closure through two extra dimensions."""
+"""Exact binary residual search with optional three-dimensional closure."""
 from __future__ import annotations
 
 from dataclasses import dataclass, field
@@ -89,7 +89,7 @@ def _one_extra(shape: Shape, tensor: int, mode: int, *, all_bases: bool) -> Iter
 
 def minimum_recipes(shape: Shape, tensor: int, budget: int,
                     stats: PlaneStats | None = None) -> Iterator[Recipe]:
-    """All unordered binary minima when budget is at most max cut rank + 2.
+    """All unordered binary minima when budget is at most max cut rank + 3.
 
     No solutions means none within budget. A minimum presentation has
     independent companion matrices on every cut. This enumeration is
@@ -104,7 +104,7 @@ def minimum_recipes(shape: Shape, tensor: int, budget: int,
 
 
 def lower_bound_recipes(shape: Shape, tensor: int) -> Iterator[Recipe]:
-    """All recipes attaining the profile bound through two extra dimensions.
+    """All recipes attaining the profile bound through three extra dimensions.
 
     Minimality makes the companion matrices independent on every cut,
     hence the factors of every minimum decomposition lie in the active
@@ -133,8 +133,8 @@ def complete(shape: Shape, tensor: int, budget: int, *, cap: int | None = None,
         raise ValueError("invalid budget")
     if cap is not None and (type(cap) is not int or cap < 1):
         raise ValueError("invalid support bound")
-    if type(max_slack) is not int or max_slack not in (1, 2):
-        raise ValueError("max_slack must be 1 or 2")
+    if type(max_slack) is not int or max_slack not in (1, 2, 3):
+        raise ValueError("max_slack must be 1, 2 or 3")
     if steering not in ("mass", "moments", "weight"):
         raise ValueError("unknown steering rule")
     stats = Stats() if stats is None else stats
@@ -178,7 +178,7 @@ def complete(shape: Shape, tensor: int, budget: int, *, cap: int | None = None,
             # A dependent set of k allowed rows may sum to a tight r-space.
             # Even enumerating its bases would not cover these witnesses.
 
-        if k == r+2 and max_slack == 2:
+        if r+2 <= k <= r+max_slack:
             stats.span_tests += 1
             recipes = minimum_recipes(shape, t, k, stats.planes)
             first = next(recipes, None)

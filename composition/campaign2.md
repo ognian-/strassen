@@ -297,6 +297,9 @@ The tests also check a missing third bucket, a larger restricted budget requirin
 
 ## 8. Next questions
 
+[Campaign III](campaign3.md) follows up both questions. It finds fixed-support
+counterexamples on rectangular tables and computes the second error explicitly.
+
 **Compiler.** When a changed repair exists, minimize its addition count across alternative planes and require the actual host checks before accepting it. The current blind run stops at the first successful signing. For three extra dimensions a quotient has seven nonzero keys. Compare a partial-plane extension with ordinary branching on matched exclusions before making it the default.
 
 **Arithmetic.** Test the two modulo-four equivalences on a new family with an independently known binary optimum, such as rectangular basis tables. Keep separate records for failure of a basis, failure of a correction and failure of the entire target. The affine kernel already supplies explicit parameters for finding which first corrections extend another digit. A useful next calculation is the induced second error on those parameters modulo the image of the same Jacobian.

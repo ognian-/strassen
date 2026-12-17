@@ -1,4 +1,4 @@
-"""Rank-one generators in zero-, one- and two-dimensional binary quotients."""
+"""Rank-one generators in binary quotients through dimension three."""
 from __future__ import annotations
 
 from dataclasses import dataclass
@@ -15,6 +15,9 @@ class PlaneStats:
     pairs_visited: int = 0
     plane_rank_tests: int = 0
     spanning_planes: int = 0
+    triples_visited: int = 0
+    three_space_rank_tests: int = 0
+    spanning_three_spaces: int = 0
     bases: int = 0
 
 
@@ -77,8 +80,40 @@ def _bases(points, dimension, stats):
     yield from extend(0, ())
 
 
-def minimum_bases(shape: Shape, tensor: int, budget: int, stats: PlaneStats):
-    """Yield every independent companion basis at the first successful level.
+def three_keys(buckets, need, stats):
+    """Extend the plane of the first two occupied keys by the first outside it."""
+    sizes = {x: len(ys) for x, ys in buckets.items() if x and ys}
+    keys = sorted(sizes, key=lambda x: (-sizes[x], x))
+    order = {x: i for i, x in enumerate(keys)}
+    n = len(keys)
+    for i, a in enumerate(keys):
+        if 7*sizes[a] < need:
+            break
+        for j in range(i+1, n):
+            b = keys[j]
+            if sizes[a] + 6*sizes[b] < need:
+                break
+            ab = a ^ b
+            if order.get(ab, n) < j:
+                continue
+            count = sizes[a]+sizes[b]+sizes.get(ab, 0)
+            for k in range(j+1, n):
+                c = keys[k]
+                if count + 4*sizes[c] < need:
+                    break
+                if c == ab:
+                    continue
+                stats.triples_visited += 1
+                ac, bc, abc = a ^ c, b ^ c, ab ^ c
+                if min(order.get(ac, n), order.get(bc, n), order.get(abc, n)) < k:
+                    continue
+                outside = sizes[c]+sizes.get(ac, 0)+sizes.get(bc, 0)+sizes.get(abc, 0)
+                if outside+count >= need:
+                    yield a, b, ab, c, ac, bc, abc
+
+
+def minimum_spaces(shape: Shape, tensor: int, budget: int, stats: PlaneStats):
+    """Yield the ground sets of all first-successful companion spaces.
 
     The largest cut has rank r. Exhaust W and its lines before its planes.
     If no basis exists at any tested level the iterator is empty. Existence
@@ -89,8 +124,8 @@ def minimum_bases(shape: Shape, tensor: int, budget: int, stats: PlaneStats):
     mode = max(range(3), key=lambda m: len(pivots[m]))
     descending = sorted(pivots[mode], reverse=True)
     r = len(descending)
-    if type(budget) is not int or budget < 0 or budget > r + 2:
-        raise ValueError("budget must be nonnegative and at most two above the largest cut")
+    if type(budget) is not int or budget < 0 or budget > r + 3:
+        raise ValueError("budget must be nonnegative and at most three above the largest cut")
     if budget < r:
         return
     j, k = (mode+1) % 3, (mode+2) % 3
@@ -105,17 +140,15 @@ def minimum_bases(shape: Shape, tensor: int, budget: int, stats: PlaneStats):
     inside = buckets[0]
     d = len(basis(inside))
     if d == r:
-        for chosen in _bases(inside, r, stats):
-            yield cuts[mode], mode, chosen, points
+        yield cuts[mode], mode, r, inside, points
         return
     if budget == r:
         return
     found = False
     for key, block in buckets.items():
         if key and d + len(block) >= r + 1 and len(basis(inside + block)) == r + 1:
-            for chosen in _bases(inside + block, r+1, stats):
-                found = True
-                yield cuts[mode], mode, chosen, points
+            found = True
+            yield cuts[mode], mode, r+1, inside + block, points
     if found or budget == r + 1:
         return
     for a, b, c in plane_keys(buckets, r+2-d, stats):
@@ -128,5 +161,20 @@ def minimum_bases(shape: Shape, tensor: int, budget: int, stats: PlaneStats):
         if len(basis(candidates)) != r+2:
             continue
         stats.spanning_planes += 1
-        for chosen in _bases(candidates, r+2, stats):
-            yield cuts[mode], mode, chosen, points
+        found = True
+        yield cuts[mode], mode, r+2, candidates, points
+    if found or budget == r+2:
+        return
+    for keys in three_keys(buckets, r+3-d, stats):
+        candidates = inside + [y for key in keys for y in buckets.get(key, ())]
+        stats.three_space_rank_tests += 1
+        if len(basis(candidates)) == r+3:
+            stats.spanning_three_spaces += 1
+            yield cuts[mode], mode, r+3, candidates, points
+
+
+def minimum_bases(shape: Shape, tensor: int, budget: int, stats: PlaneStats):
+    """Enumerate independent bases of every minimum companion space."""
+    for rows, mode, size, candidates, points in minimum_spaces(shape, tensor, budget, stats):
+        for chosen in _bases(candidates, size, stats):
+            yield rows, mode, chosen, points

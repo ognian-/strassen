@@ -6,6 +6,9 @@ that test and extend it.
 
 ## Read first
 
+- [Gadget composition III](composition/campaign3.md) tests the two lifting
+  criteria on rectangular operations, derives a quadratic sign test and
+  minimizes addition costs across signed repairs of matrix products.
 - [Gadget composition II](composition/campaign2.md) completes residuals
   through two extra dimensions and tests arithmetic lifts independently.
   It classifies the binary, integer and signed ranks of all 19,683
@@ -62,6 +65,9 @@ that test and extend it.
 
 | command | purpose |
 |---|---|
+| `python -B -m composition.campaign3 rectangular` | classify four families of rectangular tables and certify their rank gaps |
+| `python -B -m composition.campaign3 optimize` | minimize the cost of changed supports in the local side-three host |
+| `python -B -m composition.campaign3 three` | compare the three-dimensional extension with branching on matched inputs |
 | `python -B -m composition.campaign2 planes` | compare the two completion methods on identical binary decisions |
 | `python -B -m composition.campaign2 matrix` | recover and lift all 36 seven-product presentations for side two |
 | `python -B -m composition.campaign2 deep` | install blind signed repairs with up to ten missing products |

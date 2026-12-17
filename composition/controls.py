@@ -35,19 +35,23 @@ def _span3(rows):
     return pivots
 
 
-def ternary_cut(t):
+def ternary_cut(t, shape=THREE, mode=0):
     """Projective rank-one points inside W and on each quotient line over F_3."""
-    rows = unfold(THREE, t)[0]
-    space = _span3(bits((1, 3, 3), row) for row in rows)
-    vectors = [v for v in product(range(3), repeat=3) if any(v) and v == _normalize3(v)]
+    rows = unfold(shape, t)[mode]
+    a, b = shape[(mode+1) % 3], shape[(mode+2) % 3]
+    space = _span3(bits((1, a, b), row) for row in rows)
+
+    def vectors(d):
+        return [v for v in product(range(3), repeat=d) if any(v) and v == _normalize3(v)]
+
     groups = {}
-    for u, v in product(vectors, repeat=2):
+    for u, v in product(vectors(a), vectors(b)):
         point = tuple(i*j % 3 for i in u for j in v)
         key = _normalize3(_reduce3(point, space))
         groups.setdefault(key, []).append(point)
-    inside = groups.pop((0,)*9, [])
+    inside = groups.pop((0,)*(a*b), [])
     return dict(cut=len(space), inside=len(_span3(inside)), lines=len(groups),
-                best_line=max(len(_span3(inside + g)) for g in groups.values()))
+                best_line=max((len(_span3(inside + g)) for g in groups.values()), default=0))
 
 
 def cyclic_four():
