@@ -1,11 +1,15 @@
 # Gadget calculus experiments
 
-This repository contains two things: the mathematical theory of gadget
-decompositions for matrix multiplication, and executable experiments that test
-or extend it.
+This repository develops the theory of gadget decompositions for matrix
+multiplication and other finite operations, with executable experiments
+that test and extend it.
 
 ## Read first
 
+- [Gadget composition I](composition/README.md) develops residual search,
+  exact reconstruction and signed lifts for finite operations. It covers
+  exhaustive three-symbol tests, Strassen recovery, local side-three edits
+  and executable Plan 29 prerequisites.
 - [poly_complex and arithmetic tensor geometry](poly_complex_atg.md)
   compares the two research programs, follows connections across the
   mathematical work, and identifies tests for future research here.
@@ -54,6 +58,11 @@ or extend it.
 
 | command | purpose |
 |---|---|
+| `python -B -m composition examples` | solve finite operation, convolution and matrix targets from their tensors |
+| `python -B -m composition strassen` | reproduce the short six-product exclusion and compare second choices |
+| `python -B -m composition recovery` | repair deleted products and search for signed local improvements in the offline 3×3 fixture |
+| `python -B -m composition hosts` | check signed prerequisites and replay the recorded Plan 29 host trials |
+| `python -B -m unittest -v test_composition` | run composition checks including the three-symbol census when g++ is available |
 | `python theory2_exact.py` | recompute the exact $U_2$ seed/port layer and $U_3$ incidence calibration |
 | `python u3_search.py summary` | build the 91,125-column $U_3$ dictionary and report its exact branch capacities |
 | `python u3_search.py compile` | compile immutable column records and all eight exact local-state tables |
