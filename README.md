@@ -6,6 +6,14 @@ that test and extend it.
 
 ## Read first
 
+- [Gadget composition V](composition/campaign5.md) proves a rank jump
+  from five products modulo four to six modulo eight using a single
+  contraction. It also recovers minima from two-leg marks and gives
+  an executable 23-product circuit with 71 additions or subtractions.
+- [Campaign V on prime formulas and EML](composition/campaign5_primes.md)
+  tests when intersection geometry determines an execution order,
+  compares screening rules on held-out inputs, and compiles fourteen
+  simultaneous polynomial constraints.
 - [Gadget composition IV-B](composition/campaign4b.md) recovers a minimum
   binary two-by-two product from a single admissible gadget. It also
   follows ordered slots through Pascal substitution, Work2 paths and

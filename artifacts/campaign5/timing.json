@@ -1,0 +1,322 @@
+[
+  {
+    "name": "quadratic",
+    "start": 1448,
+    "method": "constant",
+    "planning_ns": 2933,
+    "total_ns": 1542794,
+    "interval_total_ns": 1072623,
+    "interval_ns": 1049645,
+    "plain_ns": 1494743
+  },
+  {
+    "name": "quadratic",
+    "start": 1448,
+    "method": "root",
+    "planning_ns": 177118,
+    "total_ns": 3890160,
+    "interval_total_ns": 1218452,
+    "interval_ns": 1040636,
+    "plain_ns": 3697886
+  },
+  {
+    "name": "quadratic",
+    "start": 1448,
+    "method": "single",
+    "planning_ns": 355841,
+    "total_ns": 3853912,
+    "interval_total_ns": 1384673,
+    "interval_ns": 1082330,
+    "plain_ns": 3752363
+  },
+  {
+    "name": "quadratic",
+    "start": 1448,
+    "method": "pair",
+    "planning_ns": 610063,
+    "total_ns": 3877030,
+    "interval_total_ns": 1675563,
+    "interval_ns": 1027855,
+    "plain_ns": 3480750
+  },
+  {
+    "name": "quadratic",
+    "start": 1448,
+    "method": "triple",
+    "planning_ns": 1022406,
+    "total_ns": 4571251,
+    "interval_total_ns": 2176813,
+    "interval_ns": 1539860,
+    "plain_ns": 3885900
+  },
+  {
+    "name": "quadratic",
+    "start": 1448,
+    "method": "spectral",
+    "planning_ns": 3844902,
+    "total_ns": 4541639,
+    "interval_total_ns": 4821353,
+    "interval_ns": 1047340,
+    "plain_ns": 951657
+  },
+  {
+    "name": "quadratic",
+    "start": 1448,
+    "method": "squares",
+    "planning_ns": 643937,
+    "total_ns": 1389981,
+    "interval_total_ns": 1742750,
+    "interval_ns": 1055581,
+    "plain_ns": 789974
+  },
+  {
+    "name": "quadratic",
+    "start": 1448,
+    "method": "union",
+    "planning_ns": 349975,
+    "total_ns": 4008401,
+    "interval_total_ns": 1486782,
+    "interval_ns": 1065428,
+    "plain_ns": 3908039
+  },
+  {
+    "name": "quadratic",
+    "start": 2660,
+    "method": "constant",
+    "planning_ns": 2863,
+    "total_ns": 2608502,
+    "interval_total_ns": 1851004,
+    "interval_ns": 1705175,
+    "plain_ns": 2499061
+  },
+  {
+    "name": "quadratic",
+    "start": 2660,
+    "method": "root",
+    "planning_ns": 184172,
+    "total_ns": 6323919,
+    "interval_total_ns": 2021416,
+    "interval_ns": 1752527,
+    "plain_ns": 5911646
+  },
+  {
+    "name": "quadratic",
+    "start": 2660,
+    "method": "single",
+    "planning_ns": 353188,
+    "total_ns": 5929315,
+    "interval_total_ns": 2079035,
+    "interval_ns": 1685689,
+    "plain_ns": 5796407
+  },
+  {
+    "name": "quadratic",
+    "start": 2660,
+    "method": "pair",
+    "planning_ns": 598820,
+    "total_ns": 6659926,
+    "interval_total_ns": 2385568,
+    "interval_ns": 1747638,
+    "plain_ns": 5807722
+  },
+  {
+    "name": "quadratic",
+    "start": 2660,
+    "method": "triple",
+    "planning_ns": 1051251,
+    "total_ns": 6692751,
+    "interval_total_ns": 2728350,
+    "interval_ns": 1696026,
+    "plain_ns": 5845995
+  },
+  {
+    "name": "quadratic",
+    "start": 2660,
+    "method": "spectral",
+    "planning_ns": 3708991,
+    "total_ns": 4657785,
+    "interval_total_ns": 5540230,
+    "interval_ns": 1706502,
+    "plain_ns": 1074089
+  },
+  {
+    "name": "quadratic",
+    "start": 2660,
+    "method": "squares",
+    "planning_ns": 615790,
+    "total_ns": 1507036,
+    "interval_total_ns": 2303785,
+    "interval_ns": 1663969,
+    "plain_ns": 975682
+  },
+  {
+    "name": "quadratic",
+    "start": 2660,
+    "method": "union",
+    "planning_ns": 341943,
+    "total_ns": 5755271,
+    "interval_total_ns": 1987055,
+    "interval_ns": 1640223,
+    "plain_ns": 5720141
+  },
+  {
+    "name": "cubic",
+    "start": 128,
+    "method": "constant",
+    "planning_ns": 2864,
+    "total_ns": 1653912,
+    "interval_total_ns": 17577794,
+    "interval_ns": 17171248,
+    "plain_ns": 1664528
+  },
+  {
+    "name": "cubic",
+    "start": 128,
+    "method": "root",
+    "planning_ns": 179771,
+    "total_ns": 5067823,
+    "interval_total_ns": 17339566,
+    "interval_ns": 16859267,
+    "plain_ns": 4950280
+  },
+  {
+    "name": "cubic",
+    "start": 128,
+    "method": "single",
+    "planning_ns": 353466,
+    "total_ns": 5013906,
+    "interval_total_ns": 17487629,
+    "interval_ns": 17036035,
+    "plain_ns": 4801728
+  },
+  {
+    "name": "cubic",
+    "start": 128,
+    "method": "pair",
+    "planning_ns": 659581,
+    "total_ns": 5354382,
+    "interval_total_ns": 17543223,
+    "interval_ns": 16952645,
+    "plain_ns": 4880160
+  },
+  {
+    "name": "cubic",
+    "start": 128,
+    "method": "triple",
+    "planning_ns": 1203715,
+    "total_ns": 5754991,
+    "interval_total_ns": 18151261,
+    "interval_ns": 16904035,
+    "plain_ns": 4818001
+  },
+  {
+    "name": "cubic",
+    "start": 128,
+    "method": "spectral",
+    "planning_ns": 4336305,
+    "total_ns": 4587595,
+    "interval_total_ns": 21452589,
+    "interval_ns": 17261274,
+    "plain_ns": 370089
+  },
+  {
+    "name": "cubic",
+    "start": 128,
+    "method": "squares",
+    "planning_ns": 689683,
+    "total_ns": 1000756,
+    "interval_total_ns": 17523737,
+    "interval_ns": 16803394,
+    "plain_ns": 359263
+  },
+  {
+    "name": "cubic",
+    "start": 128,
+    "method": "union",
+    "planning_ns": 337264,
+    "total_ns": 4986598,
+    "interval_total_ns": 17334119,
+    "interval_ns": 16943287,
+    "plain_ns": 4894408
+  },
+  {
+    "name": "cubic",
+    "start": 192,
+    "method": "constant",
+    "planning_ns": 2863,
+    "total_ns": 2516172,
+    "interval_total_ns": 36386890,
+    "interval_ns": 36121913,
+    "plain_ns": 2514776
+  },
+  {
+    "name": "cubic",
+    "start": 192,
+    "method": "root",
+    "planning_ns": 173695,
+    "total_ns": 6858973,
+    "interval_total_ns": 36650053,
+    "interval_ns": 36817672,
+    "plain_ns": 6667538
+  },
+  {
+    "name": "cubic",
+    "start": 192,
+    "method": "single",
+    "planning_ns": 358216,
+    "total_ns": 6938452,
+    "interval_total_ns": 37158986,
+    "interval_ns": 36306573,
+    "plain_ns": 6806383
+  },
+  {
+    "name": "cubic",
+    "start": 192,
+    "method": "pair",
+    "planning_ns": 663981,
+    "total_ns": 7021214,
+    "interval_total_ns": 37247685,
+    "interval_ns": 36569455,
+    "plain_ns": 6670052
+  },
+  {
+    "name": "cubic",
+    "start": 192,
+    "method": "triple",
+    "planning_ns": 1215797,
+    "total_ns": 7679468,
+    "interval_total_ns": 37960974,
+    "interval_ns": 35817685,
+    "plain_ns": 6677316
+  },
+  {
+    "name": "cubic",
+    "start": 192,
+    "method": "spectral",
+    "planning_ns": 4223582,
+    "total_ns": 4683487,
+    "interval_total_ns": 41986415,
+    "interval_ns": 36475519,
+    "plain_ns": 415975
+  },
+  {
+    "name": "cubic",
+    "start": 192,
+    "method": "squares",
+    "planning_ns": 696667,
+    "total_ns": 1104750,
+    "interval_total_ns": 37485913,
+    "interval_ns": 38184676,
+    "plain_ns": 400260
+  },
+  {
+    "name": "cubic",
+    "start": 192,
+    "method": "union",
+    "planning_ns": 345296,
+    "total_ns": 6880135,
+    "interval_total_ns": 38139488,
+    "interval_ns": 36562821,
+    "plain_ns": 6684160
+  }
+]

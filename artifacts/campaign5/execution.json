@@ -1,0 +1,1206 @@
+{
+  "execution": {
+    "euler": {
+      "direct": {
+        "arithmetic": {
+          "shared": 3,
+          "loads": 2,
+          "ops": {
+            "*": 1,
+            "+": 2
+          },
+          "expanded": 3,
+          "depth": 3
+        },
+        "eml": {
+          "shared": 92,
+          "loads": 3,
+          "ops": {
+            "E": 92
+          },
+          "expanded": 3317,
+          "depth": 53
+        },
+        "peak_bits": 15,
+        "slots": 5,
+        "operations": 384
+      },
+      "horner": {
+        "arithmetic": {
+          "shared": 3,
+          "loads": 3,
+          "ops": {
+            "+": 2,
+            "*": 1
+          },
+          "expanded": 3,
+          "depth": 3
+        },
+        "eml": {
+          "shared": 95,
+          "loads": 3,
+          "ops": {
+            "E": 95
+          },
+          "expanded": 2630,
+          "depth": 53
+        },
+        "peak_bits": 15,
+        "slots": 6,
+        "operations": 384
+      },
+      "difference": {
+        "initial": [
+          1681,
+          82,
+          2
+        ],
+        "setup": 12,
+        "updates": 254,
+        "peak_bits": 15,
+        "registers": 3,
+        "step": {
+          "arithmetic": {
+            "shared": 2,
+            "loads": 3,
+            "ops": {
+              "+": 2
+            },
+            "expanded": 2,
+            "depth": 1
+          },
+          "eml": {
+            "shared": 23,
+            "loads": 4,
+            "ops": {
+              "E": 23
+            },
+            "expanded": 34,
+            "depth": 11
+          }
+        }
+      },
+      "verification": {
+        "divisions": 3012,
+        "hits": 93
+      }
+    },
+    "dress": {
+      "direct": {
+        "arithmetic": {
+          "shared": 17,
+          "loads": 8,
+          "ops": {
+            "*": 11,
+            "+": 6
+          },
+          "expanded": 27,
+          "depth": 11
+        },
+        "eml": {
+          "shared": 771,
+          "loads": 9,
+          "ops": {
+            "E": 771
+          },
+          "expanded": 113623239301,
+          "depth": 214
+        },
+        "peak_bits": 43,
+        "slots": 25,
+        "operations": 2176
+      },
+      "horner": {
+        "arithmetic": {
+          "shared": 12,
+          "loads": 8,
+          "ops": {
+            "+": 6,
+            "*": 6
+          },
+          "expanded": 12,
+          "depth": 12
+        },
+        "eml": {
+          "shared": 498,
+          "loads": 9,
+          "ops": {
+            "E": 498
+          },
+          "expanded": 5200956303361,
+          "depth": 252
+        },
+        "peak_bits": 43,
+        "slots": 20,
+        "operations": 1536
+      },
+      "difference": {
+        "initial": [
+          521077,
+          -60978,
+          -33282,
+          -2816,
+          674,
+          160,
+          10
+        ],
+        "setup": 105,
+        "updates": 762,
+        "peak_bits": 37,
+        "registers": 7,
+        "step": {
+          "arithmetic": {
+            "shared": 6,
+            "loads": 7,
+            "ops": {
+              "+": 6
+            },
+            "expanded": 6,
+            "depth": 1
+          },
+          "eml": {
+            "shared": 67,
+            "loads": 8,
+            "ops": {
+              "E": 67
+            },
+            "expanded": 102,
+            "depth": 11
+          }
+        }
+      },
+      "verification": {
+        "divisions": 454167,
+        "hits": 52
+      }
+    },
+    "nth": {
+      "range_checked": 1024,
+      "primes": 172,
+      "runs": {
+        "1": {
+          "willans": {
+            "value": 2,
+            "candidates": 1,
+            "products": 1,
+            "reductions": 1,
+            "peak_bits": 1,
+            "count_updates": 1
+          },
+          "jones": {
+            "value": 2,
+            "candidates": 1,
+            "products": 2,
+            "reductions": 1,
+            "peak_bits": 1,
+            "count_updates": 1
+          },
+          "wilson_early": {
+            "value": 2,
+            "candidates": 1,
+            "products": 1,
+            "reductions": 1,
+            "peak_bits": 1,
+            "count_updates": 1
+          },
+          "jones_early": {
+            "value": 2,
+            "candidates": 1,
+            "products": 2,
+            "reductions": 1,
+            "peak_bits": 1,
+            "count_updates": 1
+          },
+          "modular_early": {
+            "value": 2,
+            "candidates": 1,
+            "products": 2,
+            "reductions": 2,
+            "peak_bits": 1,
+            "count_updates": 1
+          },
+          "incremental_early": {
+            "value": 2,
+            "candidates": 1,
+            "products": 2,
+            "reductions": 1,
+            "peak_bits": 1,
+            "count_updates": 1
+          },
+          "sieve": {
+            "value": 2,
+            "flag_bytes": 3,
+            "writes": 0
+          }
+        },
+        "2": {
+          "willans": {
+            "value": 3,
+            "candidates": 3,
+            "products": 6,
+            "reductions": 3,
+            "peak_bits": 3,
+            "count_updates": 3
+          },
+          "jones": {
+            "value": 3,
+            "candidates": 3,
+            "products": 9,
+            "reductions": 3,
+            "peak_bits": 6,
+            "count_updates": 3
+          },
+          "wilson_early": {
+            "value": 3,
+            "candidates": 2,
+            "products": 3,
+            "reductions": 2,
+            "peak_bits": 2,
+            "count_updates": 2
+          },
+          "jones_early": {
+            "value": 3,
+            "candidates": 2,
+            "products": 5,
+            "reductions": 2,
+            "peak_bits": 3,
+            "count_updates": 2
+          },
+          "modular_early": {
+            "value": 3,
+            "candidates": 2,
+            "products": 5,
+            "reductions": 5,
+            "peak_bits": 3,
+            "count_updates": 2
+          },
+          "incremental_early": {
+            "value": 3,
+            "candidates": 2,
+            "products": 4,
+            "reductions": 2,
+            "peak_bits": 3,
+            "count_updates": 2
+          },
+          "sieve": {
+            "value": 3,
+            "flag_bytes": 5,
+            "writes": 1
+          }
+        },
+        "3": {
+          "willans": {
+            "value": 5,
+            "candidates": 7,
+            "products": 28,
+            "reductions": 7,
+            "peak_bits": 13,
+            "count_updates": 7
+          },
+          "jones": {
+            "value": 5,
+            "candidates": 8,
+            "products": 44,
+            "reductions": 8,
+            "peak_bits": 31,
+            "count_updates": 8
+          },
+          "wilson_early": {
+            "value": 5,
+            "candidates": 4,
+            "products": 10,
+            "reductions": 4,
+            "peak_bits": 5,
+            "count_updates": 4
+          },
+          "jones_early": {
+            "value": 5,
+            "candidates": 4,
+            "products": 14,
+            "reductions": 4,
+            "peak_bits": 10,
+            "count_updates": 4
+          },
+          "modular_early": {
+            "value": 5,
+            "candidates": 4,
+            "products": 14,
+            "reductions": 14,
+            "peak_bits": 5,
+            "count_updates": 4
+          },
+          "incremental_early": {
+            "value": 5,
+            "candidates": 4,
+            "products": 8,
+            "reductions": 4,
+            "peak_bits": 10,
+            "count_updates": 4
+          },
+          "sieve": {
+            "value": 5,
+            "flag_bytes": 10,
+            "writes": 4
+          }
+        },
+        "4": {
+          "willans": {
+            "value": 7,
+            "candidates": 15,
+            "products": 120,
+            "reductions": 15,
+            "peak_bits": 41,
+            "count_updates": 15
+          },
+          "jones": {
+            "value": 7,
+            "candidates": 15,
+            "products": 135,
+            "reductions": 15,
+            "peak_bits": 81,
+            "count_updates": 15
+          },
+          "wilson_early": {
+            "value": 7,
+            "candidates": 6,
+            "products": 21,
+            "reductions": 6,
+            "peak_bits": 10,
+            "count_updates": 6
+          },
+          "jones_early": {
+            "value": 7,
+            "candidates": 6,
+            "products": 27,
+            "reductions": 6,
+            "peak_bits": 19,
+            "count_updates": 6
+          },
+          "modular_early": {
+            "value": 7,
+            "candidates": 6,
+            "products": 27,
+            "reductions": 27,
+            "peak_bits": 6,
+            "count_updates": 6
+          },
+          "incremental_early": {
+            "value": 7,
+            "candidates": 6,
+            "products": 12,
+            "reductions": 6,
+            "peak_bits": 19,
+            "count_updates": 6
+          },
+          "sieve": {
+            "value": 7,
+            "flag_bytes": 17,
+            "writes": 10
+          }
+        },
+        "5": {
+          "willans": {
+            "value": 11,
+            "candidates": 31,
+            "products": 496,
+            "reductions": 31,
+            "peak_bits": 113,
+            "count_updates": 31
+          },
+          "jones": {
+            "value": 11,
+            "candidates": 24,
+            "products": 324,
+            "reductions": 24,
+            "peak_bits": 159,
+            "count_updates": 24
+          },
+          "wilson_early": {
+            "value": 11,
+            "candidates": 10,
+            "products": 55,
+            "reductions": 10,
+            "peak_bits": 22,
+            "count_updates": 10
+          },
+          "jones_early": {
+            "value": 11,
+            "candidates": 10,
+            "products": 65,
+            "reductions": 10,
+            "peak_bits": 44,
+            "count_updates": 10
+          },
+          "modular_early": {
+            "value": 11,
+            "candidates": 10,
+            "products": 65,
+            "reductions": 65,
+            "peak_bits": 7,
+            "count_updates": 10
+          },
+          "incremental_early": {
+            "value": 11,
+            "candidates": 10,
+            "products": 20,
+            "reductions": 10,
+            "peak_bits": 44,
+            "count_updates": 10
+          },
+          "sieve": {
+            "value": 11,
+            "flag_bytes": 26,
+            "writes": 18
+          }
+        },
+        "6": {
+          "willans": {
+            "value": 13,
+            "candidates": 63,
+            "products": 2016,
+            "reductions": 63,
+            "peak_bits": 290,
+            "count_updates": 63
+          },
+          "jones": {
+            "value": 13,
+            "candidates": 35,
+            "products": 665,
+            "reductions": 35,
+            "peak_bits": 266,
+            "count_updates": 35
+          },
+          "wilson_early": {
+            "value": 13,
+            "candidates": 12,
+            "products": 78,
+            "reductions": 12,
+            "peak_bits": 29,
+            "count_updates": 12
+          },
+          "jones_early": {
+            "value": 13,
+            "candidates": 12,
+            "products": 90,
+            "reductions": 12,
+            "peak_bits": 58,
+            "count_updates": 12
+          },
+          "modular_early": {
+            "value": 13,
+            "candidates": 12,
+            "products": 90,
+            "reductions": 90,
+            "peak_bits": 8,
+            "count_updates": 12
+          },
+          "incremental_early": {
+            "value": 13,
+            "candidates": 12,
+            "products": 24,
+            "reductions": 12,
+            "peak_bits": 58,
+            "count_updates": 12
+          },
+          "sieve": {
+            "value": 13,
+            "flag_bytes": 37,
+            "writes": 30
+          }
+        },
+        "7": {
+          "willans": {
+            "value": 17,
+            "candidates": 127,
+            "products": 8128,
+            "reductions": 127,
+            "peak_bits": 710,
+            "count_updates": 127
+          },
+          "jones": {
+            "value": 17,
+            "candidates": 48,
+            "products": 1224,
+            "reductions": 48,
+            "peak_bits": 406,
+            "count_updates": 48
+          },
+          "wilson_early": {
+            "value": 17,
+            "candidates": 16,
+            "products": 136,
+            "reductions": 16,
+            "peak_bits": 45,
+            "count_updates": 16
+          },
+          "jones_early": {
+            "value": 17,
+            "candidates": 16,
+            "products": 152,
+            "reductions": 16,
+            "peak_bits": 89,
+            "count_updates": 16
+          },
+          "modular_early": {
+            "value": 17,
+            "candidates": 16,
+            "products": 152,
+            "reductions": 152,
+            "peak_bits": 9,
+            "count_updates": 16
+          },
+          "incremental_early": {
+            "value": 17,
+            "candidates": 16,
+            "products": 32,
+            "reductions": 16,
+            "peak_bits": 89,
+            "count_updates": 16
+          },
+          "sieve": {
+            "value": 17,
+            "flag_bytes": 50,
+            "writes": 43
+          }
+        },
+        "8": {
+          "willans": {
+            "value": 19,
+            "candidates": 255,
+            "products": 32640,
+            "reductions": 255,
+            "peak_bits": 1676,
+            "count_updates": 255
+          },
+          "jones": {
+            "value": 19,
+            "candidates": 63,
+            "products": 2079,
+            "reductions": 63,
+            "peak_bits": 580,
+            "count_updates": 63
+          },
+          "wilson_early": {
+            "value": 19,
+            "candidates": 18,
+            "products": 171,
+            "reductions": 18,
+            "peak_bits": 53,
+            "count_updates": 18
+          },
+          "jones_early": {
+            "value": 19,
+            "candidates": 18,
+            "products": 189,
+            "reductions": 18,
+            "peak_bits": 106,
+            "count_updates": 18
+          },
+          "modular_early": {
+            "value": 19,
+            "candidates": 18,
+            "products": 189,
+            "reductions": 189,
+            "peak_bits": 9,
+            "count_updates": 18
+          },
+          "incremental_early": {
+            "value": 19,
+            "candidates": 18,
+            "products": 36,
+            "reductions": 18,
+            "peak_bits": 106,
+            "count_updates": 18
+          },
+          "sieve": {
+            "value": 19,
+            "flag_bytes": 65,
+            "writes": 61
+          }
+        },
+        "9": {
+          "willans": {
+            "value": 23,
+            "candidates": 511,
+            "products": 130816,
+            "reductions": 511,
+            "peak_bits": 3867,
+            "count_updates": 511
+          },
+          "jones": {
+            "value": 23,
+            "candidates": 80,
+            "products": 3320,
+            "reductions": 80,
+            "peak_bits": 790,
+            "count_updates": 80
+          },
+          "wilson_early": {
+            "value": 23,
+            "candidates": 22,
+            "products": 253,
+            "reductions": 22,
+            "peak_bits": 70,
+            "count_updates": 22
+          },
+          "jones_early": {
+            "value": 23,
+            "candidates": 22,
+            "products": 275,
+            "reductions": 22,
+            "peak_bits": 140,
+            "count_updates": 22
+          },
+          "modular_early": {
+            "value": 23,
+            "candidates": 22,
+            "products": 275,
+            "reductions": 275,
+            "peak_bits": 9,
+            "count_updates": 22
+          },
+          "incremental_early": {
+            "value": 23,
+            "candidates": 22,
+            "products": 44,
+            "reductions": 22,
+            "peak_bits": 140,
+            "count_updates": 22
+          },
+          "sieve": {
+            "value": 23,
+            "flag_bytes": 82,
+            "writes": 81
+          }
+        },
+        "10": {
+          "willans": {
+            "value": 29,
+            "candidates": 1023,
+            "products": 523776,
+            "reductions": 1023,
+            "peak_bits": 8760,
+            "count_updates": 1023
+          },
+          "jones": {
+            "value": 29,
+            "candidates": 99,
+            "products": 5049,
+            "reductions": 99,
+            "peak_bits": 1037,
+            "count_updates": 99
+          },
+          "wilson_early": {
+            "value": 29,
+            "candidates": 28,
+            "products": 406,
+            "reductions": 28,
+            "peak_bits": 98,
+            "count_updates": 28
+          },
+          "jones_early": {
+            "value": 29,
+            "candidates": 28,
+            "products": 434,
+            "reductions": 28,
+            "peak_bits": 196,
+            "count_updates": 28
+          },
+          "modular_early": {
+            "value": 29,
+            "candidates": 28,
+            "products": 434,
+            "reductions": 434,
+            "peak_bits": 10,
+            "count_updates": 28
+          },
+          "incremental_early": {
+            "value": 29,
+            "candidates": 28,
+            "products": 56,
+            "reductions": 28,
+            "peak_bits": 196,
+            "count_updates": 28
+          },
+          "sieve": {
+            "value": 29,
+            "flag_bytes": 101,
+            "writes": 104
+          }
+        }
+      }
+    }
+  },
+  "constraints": {
+    "minimum_f": 17,
+    "residuals": {
+      "arithmetic": {
+        "shared": 120,
+        "loads": 30,
+        "ops": {
+          "*": 54,
+          "+": 36,
+          "-": 30
+        },
+        "expanded": 150,
+        "depth": 9
+      },
+      "eml": {
+        "shared": 4434,
+        "loads": 30,
+        "ops": {
+          "E": 4434
+        },
+        "expanded": 9170997928,
+        "depth": 188
+      }
+    },
+    "polynomial": {
+      "arithmetic": {
+        "shared": 149,
+        "loads": 30,
+        "ops": {
+          "*": 69,
+          "+": 49,
+          "-": 31
+        },
+        "expanded": 330,
+        "depth": 23
+      },
+      "eml": {
+        "shared": 5639,
+        "loads": 30,
+        "ops": {
+          "E": 5639
+        },
+        "expanded": 2142785904936649447,
+        "depth": 383
+      }
+    },
+    "populations": {
+      "box": {
+        "n": 256,
+        "maximum_input_bits": 5,
+        "peak_bits": 105,
+        "accepted": 0,
+        "distinct": 0,
+        "violations": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          17,
+          239
+        ],
+        "full_tests": 41984,
+        "full_polynomial": 45824,
+        "costs": {
+          "printed": 2560,
+          "unit": 2560,
+          "optimal": 2048
+        },
+        "optimal": {
+          "cost": 2048,
+          "order": [
+            7,
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "newly_rejected": [
+            256,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "remaining": 0,
+          "transitions": 114688
+        },
+        "unit": {
+          "cost": 256,
+          "order": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "newly_rejected": [
+            256,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "remaining": 0,
+          "transitions": 114688
+        }
+      },
+      "first_four": {
+        "n": 256,
+        "maximum_input_bits": 8,
+        "peak_bits": 66,
+        "accepted": 0,
+        "distinct": 0,
+        "violations": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          12,
+          37,
+          83,
+          122,
+          0,
+          0,
+          0,
+          0
+        ],
+        "full_tests": 41984,
+        "full_polynomial": 45824,
+        "costs": {
+          "printed": 15616,
+          "unit": 4096,
+          "optimal": 2117,
+          "previous": 2408
+        },
+        "optimal": {
+          "cost": 2117,
+          "order": [
+            7,
+            9,
+            8,
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            10,
+            11,
+            12,
+            13
+          ],
+          "newly_rejected": [
+            250,
+            5,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "remaining": 0,
+          "transitions": 114688
+        },
+        "unit": {
+          "cost": 256,
+          "order": [
+            4,
+            0,
+            1,
+            2,
+            3,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "newly_rejected": [
+            256,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "remaining": 0,
+          "transitions": 114688
+        }
+      },
+      "thirteen": {
+        "n": 2,
+        "maximum_input_bits": 366,
+        "peak_bits": 1464,
+        "accepted": 0,
+        "distinct": 0,
+        "violations": [
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "full_tests": 328,
+        "full_polynomial": 358,
+        "costs": {
+          "printed": 182,
+          "unit": 56,
+          "optimal": 56,
+          "previous": 205
+        },
+        "optimal": {
+          "cost": 56,
+          "order": [
+            4,
+            10,
+            0,
+            1,
+            2,
+            3,
+            5,
+            6,
+            7,
+            8,
+            9,
+            11,
+            12,
+            13
+          ],
+          "newly_rejected": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "remaining": 0,
+          "transitions": 114688
+        },
+        "unit": {
+          "cost": 3,
+          "order": [
+            4,
+            10,
+            0,
+            1,
+            2,
+            3,
+            5,
+            6,
+            7,
+            8,
+            9,
+            11,
+            12,
+            13
+          ],
+          "newly_rejected": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "remaining": 0,
+          "transitions": 114688
+        }
+      },
+      "mixture": {
+        "n": 22,
+        "maximum_input_bits": 366,
+        "peak_bits": 1464,
+        "accepted": 0,
+        "distinct": 0,
+        "violations": [
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          4,
+          9,
+          5,
+          0,
+          0,
+          0,
+          0
+        ],
+        "full_tests": 3608,
+        "full_polynomial": 3938,
+        "costs": {
+          "printed": 1402,
+          "unit": 376,
+          "optimal": 262,
+          "previous": 376
+        },
+        "optimal": {
+          "cost": 262,
+          "order": [
+            7,
+            4,
+            10,
+            0,
+            1,
+            2,
+            3,
+            5,
+            6,
+            8,
+            9,
+            11,
+            12,
+            13
+          ],
+          "newly_rejected": [
+            18,
+            3,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "remaining": 0,
+          "transitions": 114688
+        },
+        "unit": {
+          "cost": 23,
+          "order": [
+            4,
+            10,
+            0,
+            1,
+            2,
+            3,
+            5,
+            6,
+            7,
+            8,
+            9,
+            11,
+            12,
+            13
+          ],
+          "newly_rejected": [
+            21,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "remaining": 0,
+          "transitions": 114688
+        }
+      }
+    }
+  }
+}
