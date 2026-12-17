@@ -252,4 +252,8 @@ print(profile(shape, target), recipe, restricted)
 
 ## 8. Next experiment
 
+The two-dimensional search and a separate arithmetic study are now in
+[Gadget composition II](campaign2.md). The examples command keeps the
+one-dimensional baseline for the comparisons above.
+
 Study residuals with **two** dimensions of slack. Quotient by $W$ and index rank-one matrices by their cosets. A binary plane contributes three nonzero cosets $a,b,a+b$. The union must supply $r+2$ independent rank-one rows when that full dimension is necessary. A candidate plane can be rejected by counts or rank before solving for the labels. Compare the work with direct branching on the same blinded residuals, including unsatisfiable examples. Preserve the signed and host checks. The present side-three results largely measure tight cuts, so a larger number of similar small deletions would tell us little about this next question.

@@ -5,6 +5,7 @@
 #include <cstdint>
 #include <cstdio>
 #include <stdexcept>
+#include <string_view>
 #include <unordered_map>
 #include <vector>
 
@@ -79,6 +80,7 @@ struct Distance {
 
 struct Outcome {
     bool first, every;
+    int pick = -1;
 };
 
 struct Greedy {
@@ -130,8 +132,9 @@ struct Greedy {
             return found->second;
         Key best{1000, 0};
         std::vector<Tensor> tied;
-        for (auto atom : atoms) {
-            auto child = add(t, atom);
+        int pick = -1;
+        for (size_t j = 0; j < atoms.size(); ++j) {
+            auto child = add(t, atoms[j]);
             if (budget <= 3 && std::any_of(child.begin(), child.end(), [budget](Word z) {
                     return rank3(z, 9) >= budget;
                 }))
@@ -140,11 +143,12 @@ struct Greedy {
             if (current < best) {
                 tied.clear();
                 best = current;
+                pick = static_cast<int>(j);
             }
             if (current == best)
                 tied.push_back(child);
         }
-        Outcome result{false, !tied.empty()};
+        Outcome result{false, !tied.empty(), pick};
         for (size_t i = 0; i < tied.size(); i++) {
             auto child = run(tied[i], budget - 1);
             if (!i)
@@ -157,7 +161,7 @@ struct Greedy {
     }
 };
 
-int main() {
+int main(int argc, char **argv) {
     std::vector<Tensor> atoms, targets;
     for (int a = 1; a < 8; a++)
         for (int b = 1; b < 8; b++)
@@ -177,6 +181,26 @@ int main() {
         budgets.push_back(k);
         histogram[k]++;
     }
+    if (argc == 2 && std::string_view(argv[1]) == "--mass-paths") {
+        Greedy search(atoms, Mass);
+        for (size_t i = 0; i < targets.size(); ++i) {
+            Tensor t = targets[i];
+            std::printf("%u", t[0]);
+            for (int k = budgets[i]; k > 0; --k) {
+                auto result = search.run(t, k);
+                if (!result.first || result.pick < 0)
+                    throw std::runtime_error("missing minimum path");
+                std::printf(" %d", result.pick);
+                t = add(t, atoms[result.pick]);
+            }
+            if (t[0])
+                throw std::runtime_error("nonzero residual");
+            std::puts("");
+        }
+        return 0;
+    }
+    if (argc != 1)
+        throw std::invalid_argument("expected no arguments or --mass-paths");
     for (int i = 1; i <= 5; i++)
         std::printf("rank %d  %d\n", i, histogram[i]);
     for (Rule rule : {Weight, Gram, Mass, Moments}) {

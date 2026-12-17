@@ -6,6 +6,10 @@ that test and extend it.
 
 ## Read first
 
+- [Gadget composition II](composition/campaign2.md) completes residuals
+  through two extra dimensions and tests arithmetic lifts independently.
+  It classifies the binary, integer and signed ranks of all 19,683
+  three-symbol operations and checks every minimum binary presentation.
 - [Gadget composition I](composition/README.md) develops residual search,
   exact reconstruction and signed lifts for finite operations. It covers
   exhaustive three-symbol tests, Strassen recovery, local side-three edits
@@ -58,6 +62,11 @@ that test and extend it.
 
 | command | purpose |
 |---|---|
+| `python -B -m composition.campaign2 planes` | compare the two completion methods on identical binary decisions |
+| `python -B -m composition.campaign2 matrix` | recover and lift all 36 seven-product presentations for side two |
+| `python -B -m composition.campaign2 deep` | install blind signed repairs with up to ten missing products |
+| `python -B -m composition.campaign2 arithmetic` | replay the Witt, deformation and two-prime controls |
+| `python -B -m composition.campaign2 census` | certify three-symbol ranks and liftability across all minimum recipes |
 | `python -B -m composition examples` | solve finite operation, convolution and matrix targets from their tensors |
 | `python -B -m composition strassen` | reproduce the short six-product exclusion and compare second choices |
 | `python -B -m composition recovery` | repair deleted products and search for signed local improvements in the offline 3×3 fixture |

@@ -30,7 +30,7 @@ def named_targets():
 def examples():
     report = {}
     for name, shape, t in named_targets():
-        witness, trace = minimum(shape, t)
+        witness, trace = minimum(shape, t, max_slack=1)
         target = tuple((t >> i) & 1 for i in range(prod(shape)))
         p = profile(shape, t)
         row = dict(shape=shape, profile=asdict(p), lower=p.lower, rank=len(witness),
@@ -49,7 +49,7 @@ def examples():
             row["ordering"] = {}
             for rule in ("weight", "mass", "moments"):
                 stats = Stats()
-                if complete(shape, t, len(witness), stats=stats, steering=rule) is None:
+                if complete(shape, t, len(witness), stats=stats, steering=rule, max_slack=1) is None:
                     raise ArithmeticError("steering lost a solution")
                 row["ordering"][rule] = asdict(stats)
             capped = complete(shape, t, len(witness), cap=2)
