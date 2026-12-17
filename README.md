@@ -6,6 +6,10 @@ that test and extend it.
 
 ## Read first
 
+- [Gadget composition IV](composition/campaign4.md) proves a sign recovery
+  criterion, constructs five-output tables whose rank jumps at any chosen
+  binary precision, and finds a cheaper Oh–Kim–Moon edit when signed
+  subforms can be shared through disjoint sums.
 - [Pascal height, angles, Gamma and the Work2 loops](composition/pascal_routes.md)
   compares multiplying copies of a sum with copying a summand, tracks
   the angles of fourteen recorded loops and derives an exact two-direction
@@ -14,8 +18,6 @@ that test and extend it.
   traces the construction in `poly_complex`, derives an inverse using
   graph cycles and checks which seven-product formulas can distinguish
   matrix squaring from multiplication.
-- The [Campaign IV plan](composition/campaign4.md) adds jets and marked
-  transformations to the arithmetic lift and shared-cost questions.
 - [Buildings, moment maps and perfectoid coefficients](poly_complex_atg_global.md)
   revisits the three lines in `poly_complex`, relates them to ATG, and
   shows how a first derivative separates two extensions with identical
@@ -80,6 +82,9 @@ that test and extend it.
 
 | command | purpose |
 |---|---|
+| `python -B -m composition.campaign4 marks` | check marked jets, cycle maps, signing certificates and replay costs |
+| `python -B -m composition.campaign4 arithmetic` | replay the rank jump at eight and 143 selected five-output lifts |
+| `python -B -m composition.campaign4 shared` | optimize signed disjoint sums on the local host, with optional `--cache` for the four imported hosts |
 | `python -B -m composition.campaign3 rectangular` | classify four families of rectangular tables and certify their rank gaps |
 | `python -B -m composition.campaign3 optimize` | minimize the cost of changed supports in the local side-three host |
 | `python -B -m composition.campaign3 three` | compare the three-dimensional extension with branching on matched inputs |

@@ -246,7 +246,7 @@ The projected problem has one root. The sign problem has none. [Tests](../test_c
 
 ## 8. Next questions
 
-The [Campaign IV plan](campaign4.md) carries both questions forward and adds
+The [Campaign IV plan](campaign4_plan.md) carries both questions forward and adds
 jets and marked transformations. The [Pascal simplex study](pascal.md)
 gives the first reconstruction theorem and finite controls for that line.
 
