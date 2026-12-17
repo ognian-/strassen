@@ -6,6 +6,11 @@ that test and extend it.
 
 ## Read first
 
+- [Buildings, moment maps and perfectoid coefficients](poly_complex_atg_global.md)
+  revisits the three lines in `poly_complex`, relates them to ATG, and
+  shows how a first derivative separates two extensions with identical
+  local prices at every scalar specialization. [Finite checks](test_global_comparison.py)
+  reproduce the examples.
 - [Gadget composition III](composition/campaign3.md) tests the two lifting
   criteria on rectangular operations, derives a quadratic sign test and
   minimizes addition costs across signed repairs of matrix products.

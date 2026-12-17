@@ -20,6 +20,7 @@ One result of that approach is an [exact finite cost of restoring a label](#when
 | Factorization, Pascal carries, primes or Fourier analysis | [5. Arithmetic](#5-factorization-carries-and-primality) | [7. RDIC and spectra](#7-rdic-metrics-and-spectra) |
 | Operators, noncommutative products or spectral geometry | [7. RDIC and spectra](#7-rdic-metrics-and-spectra) | [9. Mellin transforms](#9-fox-h-functions-clocks-and-inverse-data) |
 | The geometric compiler, K3 or octic examples | [11. Cycle construction](#11-the-geometric-compiler) | [12. Other receiving theories](#12-other-receiving-theories) |
+| Discrete Lie groups, categorical Kähler geometry or condensed and perfectoid coefficients | [Second comparison](poly_complex_atg_global.md) | [One building example through all three lines](poly_complex_atg_global.md#7-one-example-through-all-three-lines) |
 | Discovering a connection or designing a test | [13. Discovery and verification](#13-discovery-and-verification) | [14. Research agenda](#14-research-agenda) |
 | Matrix multiplication, exact visits or Plan 29 | [8. Expression languages](#8-expression-languages-and-execution) | [The gadget comparison](atg_comparison.md) |
 | Locating an earlier result by number | [Register of Theories 1–442](poly_complex_sources.md) | [The original polynomial model][t1] |
@@ -632,6 +633,8 @@ The last two rows have equal rational rank. The middle mass is $41+1/2+1/8$, and
 In particular **5,882 rational Hodge directions**, **344 plane directions**, the **37-dimensional saturated sector** and the **six fixed directions** should never be combined as counts of interchangeable objects. They refer to different test spaces, sublattices and actions. To combine producers one needs explicit maps into the same marked lattice and the intersection of their images.
 
 ## 12. Other receiving theories
+
+The [second comparison](poly_complex_atg_global.md) develops these three lines in detail. It connects the determinant lemma to building distances, tests which loop moments a placement can detect and distinguishes ordinary completion from Theory 271's positive solid result. The [first-order calculation](poly_complex_atg_global.md#5-a-first-jet-separates-two-extensions) separates two extensions from Theory 432 that have identical local prices at every scalar specialization.
 
 The atlas returns repeatedly to four large questions. Classical Hodge theory is covered above. The other three, together with the auxiliary theories below, make good controls on what a placement or a price might omit. [Theory 433][t433] explicitly leaves the broad benchmark obligations open.
 
