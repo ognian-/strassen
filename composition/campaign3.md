@@ -246,6 +246,10 @@ The projected problem has one root. The sign problem has none. [Tests](../test_c
 
 ## 8. Next questions
 
+The [Campaign IV plan](campaign4.md) carries both questions forward and adds
+jets and marked transformations. The [Pascal simplex study](pascal.md)
+gives the first reconstruction theorem and finite controls for that line.
+
 **Arithmetic.** A fifth output or a four-by-four input grid could separate a first free lift from an exact localized solution. Start with presentations having a nonzero cokernel and study the full quadratic before attempting long digit paths. A rootless free quadratic would already be a certificate against any exact lift over $\mathbb Z[1/3]$. A failed reconstruction heuristic would leave the question open.
 
 **Compiler.** Replace independent evaluation with a specified model of shared linear forms. Then sign choices and the unchanged part of the host can affect the saving. A sound lower bound for shared evaluation would let the compiler compare those alternatives without importing the independent-cost exclusions into a different model.

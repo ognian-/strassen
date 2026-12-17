@@ -6,6 +6,12 @@ that test and extend it.
 
 ## Read first
 
+- [From gadget occurrences to the Pascal simplex](composition/pascal.md)
+  traces the construction in `poly_complex`, derives an inverse using
+  graph cycles and checks which seven-product formulas can distinguish
+  matrix squaring from multiplication.
+- The [Campaign IV plan](composition/campaign4.md) adds jets and marked
+  transformations to the arithmetic lift and shared-cost questions.
 - [Buildings, moment maps and perfectoid coefficients](poly_complex_atg_global.md)
   revisits the three lines in `poly_complex`, relates them to ATG, and
   shows how a first derivative separates two extensions with identical

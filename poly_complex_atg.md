@@ -349,6 +349,10 @@ Here $\mathcal H$ and $h$ are Shannon and binary entropies in nats. Reduction gi
 
 ### From Pascal rows to a measured tensor
 
+The [Pascal simplex study](composition/pascal.md) generalizes this calculation
+to any number of letters, traces the assignment formula back to Theory 134
+and computes which ordered gadget coefficients disappear on the diagonal.
+
 [Theory 191][t191] assigns $\rho_p(n,k)=v_p(\binom nk)\log p$ from carries. At an interior Pascal addition $u+v$, the nonnegative excess $v_p(u+v)-\min(v_p(u),v_p(v))$ is an addressed cancellation statistic. [Theory 192][t192] keeps all finite places in one divisor vector and uses the scalar product formula. These data include which parent contributed where.
 
 Start from $n$ copies of the shared binary label. Independently at each site map each basis word to the basis vector for its Hamming weight. By the scalar and full block rules,
