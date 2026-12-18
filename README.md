@@ -6,6 +6,9 @@ that test and extend it.
 
 ## Read first
 
+- [Campaign VII plan and parsimony pilot](composition/campaign7_plan.md)
+  connects changes on a tree to legal circuit paths and uses a Walsh
+  transform to select equivalent arrangements of signed sums.
 - [Gadget composition VI](composition/campaign6.md) excludes every
   23-to-22 replacement of up to eight products in four starting schemes.
   It proves a rank jump at any binary digit, prices internal cancellation
