@@ -6,6 +6,10 @@ that test and extend it.
 
 ## Read first
 
+- [Campaign IX proposal on prime digits](composition/campaign9_digits.md)
+  follows the same prime through six bases and tests which patterns
+  survive a sieve. A Walsh pilot counts prime neighbours across four
+  radices and shows why signed interactions matter.
 - [Gadget composition VIII](composition/campaign8.md) excludes ten-product
   substitutions on ten hosts, separates 13 basis orbits and reaches
   Laderman's 62-addition floor by sharing sums across a forest. It also

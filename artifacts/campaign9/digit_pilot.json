@@ -1,0 +1,127 @@
+{
+  "centre": 294001,
+  "stars": [
+    {"base": 2, "singles": 18, "prime_neighbours": [], "survive31": 3, "faces": [[1, 125], [2, 28]], "return_example": [294001, 294003, 294129, 294131]},
+    {"base": 4, "singles": 29, "prime_neighbours": [294013], "survive31": 6, "faces": [[0, 22], [1, 308], [2, 48]], "return_example": [294001, 294003, 294065, 294067]},
+    {"base": 8, "singles": 48, "prime_neighbours": [273521, 1080433], "survive31": 9, "faces": [[-1, 1], [0, 73], [1, 798], [2, 115]], "return_example": [294001, 294005, 293953, 293957]},
+    {"base": 10, "singles": 53, "prime_neighbours": [], "survive31": 13, "faces": [[1, 974], [2, 196]], "return_example": [294001, 294003, 294011, 294013]},
+    {
+      "base": 12,
+      "singles": 65,
+      "prime_neighbours": [293941, 293989, 294013, 294289, 295153, 295441, 297457, 335473, 1289329],
+      "survive31": 24,
+      "faces": [[-1, 24], [0, 360], [1, 1148], [2, 228]],
+      "return_example": [294001, 294005, 293953, 293957]
+    },
+    {"base": 16, "singles": 74, "prime_neighbours": [273521, 294013], "survive31": 12, "faces": [[-1, 1], [0, 94], [1, 1846], [2, 249]], "return_example": [294001, 294003, 294065, 294067]}
+  ],
+  "matched": [
+    {"vertices": [262901, 262907, 262931, 262937], "divisors": [0, 283, 241, 0], "walsh": [2, 0, 0, 2]},
+    {"vertices": [264001, 264007, 264031, 264037], "divisors": [227, 0, 0, 229], "walsh": [2, 0, 0, -2]}
+  ],
+  "width": 12,
+  "panels": [
+    {
+      "interval": [262144, 524288],
+      "blocks": 64,
+      "primes": 20390,
+      "rows": [
+        {
+          "base": 2,
+          "edges": 11494,
+          "power_by_order": [6503426, 6611796, 778152, 2991516, 7358906, 12243848, 14880416, 13693048, 9613078, 5377380, 2478264, 841132, 146478],
+          "controls": [
+            {"screen": 2, "expected": 17419.002, "sd": 111.21, "standardized": -53.278},
+            {"screen": 31, "expected": 11588.999, "sd": 81.751, "standardized": -1.162},
+            {"screen": 97, "expected": 11542.839, "sd": 73.391, "standardized": -0.665},
+            {"screen": 251, "expected": 11516.907, "sd": 59.16, "standardized": -0.387}
+          ]
+        },
+        {
+          "base": 4,
+          "edges": 19391,
+          "power_by_order": [6503426, 6664172, 1654726, 7898888, 18786030, 24759884, 17250314],
+          "controls": [
+            {"screen": 2, "expected": 25336.731, "sd": 133.959, "standardized": -44.385},
+            {"screen": 31, "expected": 19479.29, "sd": 98.36, "standardized": -0.898},
+            {"screen": 97, "expected": 19381.156, "sd": 88.719, "standardized": 0.111},
+            {"screen": 251, "expected": 19393.943, "sd": 72.39, "standardized": -0.041}
+          ]
+        },
+        {
+          "base": 8,
+          "edges": 32123,
+          "power_by_order": [6503426, 6775224, 3899340, 20514616, 45824834],
+          "controls": [
+            {"screen": 2, "expected": 38005.096, "sd": 163.742, "standardized": -35.923},
+            {"screen": 31, "expected": 32280.728, "sd": 119.554, "standardized": -1.319},
+            {"screen": 97, "expected": 32101.299, "sd": 108.342, "standardized": 0.2},
+            {"screen": 251, "expected": 32074.114, "sd": 88.244, "standardized": 0.554}
+          ]
+        },
+        {
+          "base": 16,
+          "edges": 52467,
+          "power_by_order": [6503426, 6963066, 9086214, 60964734],
+          "controls": [
+            {"screen": 2, "expected": 58591.19, "sd": 202.654, "standardized": -30.22},
+            {"screen": 31, "expected": 52821.742, "sd": 145.021, "standardized": -2.446},
+            {"screen": 97, "expected": 52534.472, "sd": 131.789, "standardized": -0.512},
+            {"screen": 251, "expected": 52465.802, "sd": 108.515, "standardized": 0.011}
+          ]
+        }
+      ]
+    },
+    {
+      "interval": [524288, 1048576],
+      "blocks": 128,
+      "primes": 38635,
+      "rows": [
+        {
+          "base": 2,
+          "edges": 20636,
+          "power_by_order": [11672889, 11896672, 1552118, 5795304, 14100563, 23622688, 28770980, 26224240, 18209071, 10015296, 4519494, 1570280, 299365],
+          "controls": [
+            {"screen": 2, "expected": 31259.598, "sd": 150.433, "standardized": -70.62},
+            {"screen": 31, "expected": 20793.523, "sd": 112.054, "standardized": -1.406},
+            {"screen": 97, "expected": 20721.622, "sd": 101.911, "standardized": -0.84},
+            {"screen": 251, "expected": 20642.019, "sd": 87.388, "standardized": -0.069}
+          ]
+        },
+        {
+          "base": 4,
+          "edges": 34912,
+          "power_by_order": [11672889, 12027746, 3208079, 15183100, 36186247, 47943042, 32027857],
+          "controls": [
+            {"screen": 2, "expected": 45468.506, "sd": 181.206, "standardized": -58.257},
+            {"screen": 31, "expected": 34945.338, "sd": 135.634, "standardized": -0.246},
+            {"screen": 97, "expected": 34847.273, "sd": 124.275, "standardized": 0.521},
+            {"screen": 251, "expected": 34730.246, "sd": 106.851, "standardized": 1.701}
+          ]
+        },
+        {
+          "base": 8,
+          "edges": 57542,
+          "power_by_order": [11672889, 12228012, 7547942, 39576012, 87224105],
+          "controls": [
+            {"screen": 2, "expected": 68202.759, "sd": 221.493, "standardized": -48.131},
+            {"screen": 31, "expected": 57926.449, "sd": 165.255, "standardized": -2.326},
+            {"screen": 97, "expected": 57694.984, "sd": 151.684, "standardized": -1.009},
+            {"screen": 251, "expected": 57482.041, "sd": 131.235, "standardized": 0.457}
+          ]
+        },
+        {
+          "base": 16,
+          "edges": 94208,
+          "power_by_order": [11672889, 12600101, 17687307, 116288663],
+          "controls": [
+            {"screen": 2, "expected": 105145.92, "sd": 274.129, "standardized": -39.901},
+            {"screen": 31, "expected": 94750.463, "sd": 200.044, "standardized": -2.712},
+            {"screen": 97, "expected": 94357.864, "sd": 184.745, "standardized": -0.811},
+            {"screen": 251, "expected": 94156.928, "sd": 160.263, "standardized": 0.319}
+          ]
+        }
+      ]
+    }
+  ]
+}
