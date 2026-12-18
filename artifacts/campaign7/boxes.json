@@ -1,0 +1,650 @@
+[
+  {
+    "host": "courtois-bard-hulme",
+    "mask": 199774,
+    "requests": 1770,
+    "order": [0, 1, 2],
+    "independent": 28512,
+    "shared": 12450,
+    "local": 12450,
+    "index_entries": 10589,
+    "updates": [
+      {
+        "winner": 1048,
+        "score": 8,
+        "atom": [[0, 0, 0, 0, 1, 0, 1, 0, 0], [0, 0, 0, 0, 1, 0, 0, 0, 1], [0, 1, 1, 0, 0, 0, 0, 0, 0]],
+        "cold": {"adds": 8947, "compares": 1814, "transformed": 6, "reads": 10633},
+        "warm": {"reads": 10633, "adds": 8947, "dirty": 1770, "bound_tests": 1770, "transformed": 6, "entries": 44}
+      },
+      {
+        "winner": 256,
+        "score": 5,
+        "atom": [[-1, 0, 0, 0, 0, -1, 0, 0, 0], [0, 0, 0, 0, 0, 0, 1, 0, -1], [1, -1, 0, 0, 0, 0, 0, 0, 0]],
+        "cold": {"adds": 8899, "compares": 1798, "transformed": 4, "reads": 10617},
+        "warm": {"weight_tests": 729, "reads": 2408, "adds": 2061, "dirty": 363, "bound_tests": 1770, "transformed": 1, "entries": 8}
+      },
+      {
+        "winner": 108,
+        "score": 4,
+        "atom": [[-1, 0, 1, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 1, 0, 1], [1, 0, 1, 0, 0, 0, 0, 0, 0]],
+        "cold": {"adds": 8875, "compares": 1790, "transformed": 3, "reads": 10609},
+        "warm": {"weight_tests": 729, "reads": 2046, "adds": 1791, "dirty": 303, "bound_tests": 1770, "transformed": 3, "entries": 24}
+      },
+      {
+        "winner": 108,
+        "score": 4,
+        "atom": [[1, 0, -1, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 1, 0, 1], [1, 0, 1, 0, 0, 0, 0, 0, 0]],
+        "cold": {"adds": 8875, "compares": 1790, "transformed": 3, "reads": 10609},
+        "warm": {"weight_tests": 729, "reads": 1652, "adds": 1425, "dirty": 243, "bound_tests": 1770, "transformed": 1, "entries": 8}
+      },
+      {
+        "winner": 108,
+        "score": 4,
+        "atom": [[-1, 0, 1, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 1, 0, 1], [1, 0, 1, 0, 0, 0, 0, 0, 0]],
+        "cold": {"adds": 8875, "compares": 1790, "transformed": 3, "reads": 10609},
+        "warm": {"weight_tests": 729, "reads": 1652, "adds": 1425, "dirty": 243, "bound_tests": 1770, "transformed": 1, "entries": 8}
+      },
+      {
+        "winner": 108,
+        "score": 4,
+        "atom": [[1, 0, -1, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 1, 0, 1], [1, 0, 1, 0, 0, 0, 0, 0, 0]],
+        "cold": {"adds": 8875, "compares": 1790, "transformed": 3, "reads": 10609},
+        "warm": {"weight_tests": 729, "reads": 1652, "adds": 1425, "dirty": 243, "bound_tests": 1770, "transformed": 1, "entries": 8}
+      }
+    ]
+  },
+  {
+    "host": "courtois-bard-hulme",
+    "mask": 4244149,
+    "requests": 573,
+    "order": [1, 0, 2],
+    "independent": 8814,
+    "shared": 4056,
+    "local": 3996,
+    "index_entries": 3321,
+    "updates": [
+      {
+        "winner": 394,
+        "score": 5,
+        "atom": [[0, 0, 0, -1, 0, 0, 1, 0, 0], [0, 1, -1, 0, 0, 0, 0, 0, 0], [0, 0, 0, 1, -1, 0, 0, 0, 0]],
+        "cold": {"adds": 2806, "compares": 595, "transformed": 4, "reads": 3343},
+        "warm": {"reads": 3343, "adds": 2806, "dirty": 573, "bound_tests": 573, "transformed": 4, "entries": 22}
+      },
+      {
+        "winner": 58,
+        "score": 4,
+        "atom": [[1, 0, 0, -1, 0, 0, 0, 0, 0], [1, 0, 0, -1, 0, 0, 0, 0, 0], [1, 0, 0, -1, 0, 0, 0, 0, 0]],
+        "cold": {"adds": 2782, "compares": 587, "transformed": 3, "reads": 3335},
+        "warm": {"weight_tests": 729, "reads": 1276, "adds": 1090, "dirty": 202, "bound_tests": 573, "transformed": 1, "entries": 8}
+      },
+      {
+        "winner": 58,
+        "score": 4,
+        "atom": [[-1, 0, 0, 1, 0, 0, 0, 0, 0], [1, 0, 0, -1, 0, 0, 0, 0, 0], [1, 0, 0, -1, 0, 0, 0, 0, 0]],
+        "cold": {"adds": 2798, "compares": 595, "transformed": 5, "reads": 3343},
+        "warm": {"weight_tests": 729, "reads": 406, "adds": 359, "dirty": 63, "bound_tests": 573, "transformed": 1, "entries": 8}
+      },
+      {
+        "winner": 58,
+        "score": 4,
+        "atom": [[1, 0, 0, -1, 0, 0, 0, 0, 0], [1, 0, 0, -1, 0, 0, 0, 0, 0], [1, 0, 0, -1, 0, 0, 0, 0, 0]],
+        "cold": {"adds": 2782, "compares": 587, "transformed": 3, "reads": 3335},
+        "warm": {"weight_tests": 729, "reads": 406, "adds": 359, "dirty": 63, "bound_tests": 573, "transformed": 1, "entries": 8}
+      },
+      {
+        "winner": 58,
+        "score": 4,
+        "atom": [[-1, 0, 0, 1, 0, 0, 0, 0, 0], [1, 0, 0, -1, 0, 0, 0, 0, 0], [1, 0, 0, -1, 0, 0, 0, 0, 0]],
+        "cold": {"adds": 2798, "compares": 595, "transformed": 5, "reads": 3343},
+        "warm": {"weight_tests": 729, "reads": 406, "adds": 359, "dirty": 63, "bound_tests": 573, "transformed": 1, "entries": 8}
+      },
+      {
+        "winner": 58,
+        "score": 4,
+        "atom": [[1, 0, 0, -1, 0, 0, 0, 0, 0], [1, 0, 0, -1, 0, 0, 0, 0, 0], [1, 0, 0, -1, 0, 0, 0, 0, 0]],
+        "cold": {"adds": 2782, "compares": 587, "transformed": 3, "reads": 3335},
+        "warm": {"weight_tests": 729, "reads": 406, "adds": 359, "dirty": 63, "bound_tests": 573, "transformed": 1, "entries": 8}
+      }
+    ]
+  },
+  {
+    "host": "courtois-bard-hulme",
+    "mask": 7104256,
+    "requests": 553,
+    "order": [0, 1, 2],
+    "independent": 7444,
+    "shared": 3694,
+    "local": 3614,
+    "index_entries": 2925,
+    "updates": [
+      {
+        "winner": 445,
+        "score": 8,
+        "atom": [[0, 0, 0, 0, -1, 0, -1, 0, 0], [0, 0, 1, 0, 0, 0, 0, 0, 1], [0, 1, 1, 0, 0, 0, 0, 0, 0]],
+        "cold": {"adds": 2486, "compares": 595, "transformed": 7, "reads": 2967},
+        "warm": {"reads": 2967, "adds": 2486, "dirty": 553, "bound_tests": 553, "transformed": 7, "entries": 42}
+      },
+      {
+        "winner": 95,
+        "score": 6,
+        "atom": [[1, 0, 0, 0, 0, 1, 0, 0, 0], [0, 1, 0, 0, 0, 0, -1, 0, 0], [0, 1, 0, -1, 0, 0, 0, 0, 0]],
+        "cold": {"adds": 2462, "compares": 587, "transformed": 6, "reads": 2959},
+        "warm": {"weight_tests": 729, "reads": 776, "adds": 657, "dirty": 135, "bound_tests": 553, "transformed": 1, "entries": 8}
+      },
+      {
+        "winner": 198,
+        "score": 5,
+        "atom": [[0, -1, 0, 0, 0, 0, 0, 0, -1], [0, 0, 0, 1, 0, 0, 0, 0, 1], [0, 1, 0, 0, 0, 0, 0, 0, -1]],
+        "cold": {"adds": 2438, "compares": 579, "transformed": 5, "reads": 2951},
+        "warm": {"weight_tests": 729, "reads": 386, "adds": 370, "dirty": 72, "bound_tests": 553, "transformed": 5, "entries": 32}
+      },
+      {
+        "winner": 128,
+        "score": 4,
+        "atom": [[1, 0, 0, 0, 0, -1, 0, 0, 0], [0, 0, 1, 0, 0, 0, 0, 0, 1], [0, 1, 1, 0, 0, 0, 0, 0, 0]],
+        "cold": {"adds": 2414, "compares": 571, "transformed": 4, "reads": 2943},
+        "warm": {"weight_tests": 729, "reads": 246, "adds": 221, "dirty": 41, "bound_tests": 553, "transformed": 1, "entries": 8}
+      },
+      {
+        "winner": 128,
+        "score": 4,
+        "atom": [[-1, 0, 0, 0, 0, 1, 0, 0, 0], [0, 0, 1, 0, 0, 0, 0, 0, 1], [0, 1, 1, 0, 0, 0, 0, 0, 0]],
+        "cold": {"adds": 2414, "compares": 571, "transformed": 4, "reads": 2943},
+        "warm": {"weight_tests": 729, "reads": 426, "adds": 342, "dirty": 100, "bound_tests": 553, "transformed": 1, "entries": 8}
+      },
+      {
+        "winner": 128,
+        "score": 4,
+        "atom": [[1, 0, 0, 0, 0, -1, 0, 0, 0], [0, 0, 1, 0, 0, 0, 0, 0, 1], [0, 1, 1, 0, 0, 0, 0, 0, 0]],
+        "cold": {"adds": 2414, "compares": 571, "transformed": 4, "reads": 2943},
+        "warm": {"weight_tests": 729, "reads": 426, "adds": 342, "dirty": 100, "bound_tests": 553, "transformed": 1, "entries": 8}
+      }
+    ]
+  },
+  {
+    "host": "laderman",
+    "mask": 621585,
+    "requests": 312,
+    "order": [1, 0, 2],
+    "independent": 4180,
+    "shared": 2454,
+    "local": 2286,
+    "index_entries": 1641,
+    "updates": [
+      {
+        "winner": 40,
+        "score": 8,
+        "atom": [[0, 0, -1, 0, 0, 1, 0, 0, 0], [0, 0, 0, 0, 0, 1, 0, 0, 1], [0, 0, 0, 1, 0, 1, 0, 0, 0]],
+        "cold": {"adds": 1363, "compares": 326, "transformed": 3, "reads": 1655},
+        "warm": {"reads": 1655, "adds": 1363, "dirty": 312, "bound_tests": 312, "transformed": 3, "entries": 14}
+      },
+      {
+        "winner": 136,
+        "score": 8,
+        "atom": [[0, 0, 0, 1, -1, 0, 0, 0, 0], [1, -1, 0, 0, 0, 0, 0, 0, 0], [0, 1, 0, 0, -1, 0, 0, 0, 0]],
+        "cold": {"adds": 1363, "compares": 326, "transformed": 3, "reads": 1655},
+        "warm": {"weight_tests": 729, "reads": 68, "adds": 97, "dirty": 7, "bound_tests": 312, "transformed": 3, "entries": 20}
+      },
+      {
+        "winner": 0,
+        "score": 2,
+        "atom": [[-1, 1, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 1, 0, 0, 0, 0], [0, 1, 0, 0, 0, 0, 0, 0, 0]],
+        "cold": {"adds": 1331, "compares": 314, "transformed": 1, "reads": 1643},
+        "warm": {"weight_tests": 729, "reads": 56, "adds": 65, "dirty": 7, "bound_tests": 312, "transformed": 1, "entries": 8}
+      },
+      {
+        "winner": 12,
+        "score": 2,
+        "atom": [[0, 0, 1, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 1, 0, 1, 0, 0], [1, 0, 1, 0, 0, 0, 0, 0, 0]],
+        "cold": {"adds": 1339, "compares": 318, "transformed": 2, "reads": 1647},
+        "warm": {"weight_tests": 729, "reads": 76, "adds": 68, "dirty": 12, "bound_tests": 312, "transformed": 2, "entries": 6}
+      },
+      {
+        "winner": 12,
+        "score": 2,
+        "atom": [[0, 0, -1, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 1, 0, 1, 0, 0], [1, 0, 1, 0, 0, 0, 0, 0, 0]],
+        "cold": {"adds": 1339, "compares": 318, "transformed": 2, "reads": 1647},
+        "warm": {"weight_tests": 729, "reads": 74, "adds": 66, "dirty": 12, "bound_tests": 312, "transformed": 1, "entries": 4}
+      },
+      {
+        "winner": 12,
+        "score": 2,
+        "atom": [[0, 0, 1, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 1, 0, 1, 0, 0], [1, 0, 1, 0, 0, 0, 0, 0, 0]],
+        "cold": {"adds": 1339, "compares": 318, "transformed": 2, "reads": 1647},
+        "warm": {"weight_tests": 729, "reads": 74, "adds": 66, "dirty": 12, "bound_tests": 312, "transformed": 1, "entries": 4}
+      }
+    ]
+  },
+  {
+    "host": "laderman",
+    "mask": 3278816,
+    "requests": 512,
+    "order": [0, 1, 2],
+    "independent": 7334,
+    "shared": 3860,
+    "local": 3790,
+    "index_entries": 2820,
+    "updates": [
+      {
+        "winner": 347,
+        "score": 8,
+        "atom": [[0, 0, 0, 0, 1, -1, 0, 0, 0], [0, 0, 0, 0, 0, 0, 1, 0, -1], [0, 0, 1, 0, 0, 1, 0, 0, 0]],
+        "cold": {"adds": 2366, "compares": 534, "transformed": 4, "reads": 2842},
+        "warm": {"reads": 2842, "adds": 2366, "dirty": 512, "bound_tests": 512, "transformed": 4, "entries": 22}
+      },
+      {
+        "winner": 21,
+        "score": 2,
+        "atom": [[1, 0, 0, 1, 0, 0, 0, 0, 0], [1, 0, 1, 0, 0, 0, 0, 0, 0], [0, 0, 1, 0, 0, 1, 0, 0, 0]],
+        "cold": {"adds": 2334, "compares": 522, "transformed": 2, "reads": 2830},
+        "warm": {"weight_tests": 729, "reads": 72, "adds": 79, "dirty": 9, "bound_tests": 512, "transformed": 1, "entries": 8}
+      },
+      {
+        "winner": 21,
+        "score": 6,
+        "atom": [[-1, 0, 0, -1, 0, 0, 0, 0, 0], [1, 0, 1, 0, 0, 0, 0, 0, 0], [0, 0, 1, 0, 0, 1, 0, 0, 0]],
+        "cold": {"adds": 2342, "compares": 526, "transformed": 3, "reads": 2834},
+        "warm": {"weight_tests": 729, "reads": 1110, "adds": 936, "dirty": 190, "bound_tests": 512, "transformed": 1, "entries": 8}
+      },
+      {
+        "winner": 21,
+        "score": 2,
+        "atom": [[1, 0, 0, 1, 0, 0, 0, 0, 0], [1, 0, 1, 0, 0, 0, 0, 0, 0], [0, 0, 1, 0, 0, 1, 0, 0, 0]],
+        "cold": {"adds": 2334, "compares": 522, "transformed": 2, "reads": 2830},
+        "warm": {"weight_tests": 729, "reads": 1110, "adds": 936, "dirty": 190, "bound_tests": 512, "transformed": 1, "entries": 8}
+      },
+      {
+        "winner": 21,
+        "score": 6,
+        "atom": [[-1, 0, 0, -1, 0, 0, 0, 0, 0], [1, 0, 1, 0, 0, 0, 0, 0, 0], [0, 0, 1, 0, 0, 1, 0, 0, 0]],
+        "cold": {"adds": 2342, "compares": 526, "transformed": 3, "reads": 2834},
+        "warm": {"weight_tests": 729, "reads": 1110, "adds": 936, "dirty": 190, "bound_tests": 512, "transformed": 1, "entries": 8}
+      },
+      {
+        "winner": 21,
+        "score": 2,
+        "atom": [[1, 0, 0, 1, 0, 0, 0, 0, 0], [1, 0, 1, 0, 0, 0, 0, 0, 0], [0, 0, 1, 0, 0, 1, 0, 0, 0]],
+        "cold": {"adds": 2334, "compares": 522, "transformed": 2, "reads": 2830},
+        "warm": {"weight_tests": 729, "reads": 1110, "adds": 936, "dirty": 190, "bound_tests": 512, "transformed": 1, "entries": 8}
+      }
+    ]
+  },
+  {
+    "host": "laderman",
+    "mask": 7342048,
+    "requests": 818,
+    "order": [0, 1, 2],
+    "independent": 12384,
+    "shared": 6418,
+    "local": 6338,
+    "index_entries": 4683,
+    "updates": [
+      {
+        "winner": 26,
+        "score": 2,
+        "atom": [[1, 0, 0, 1, 0, 0, 0, 0, 0], [1, 0, 1, 0, 0, 0, 0, 0, 0], [0, 0, 1, 0, 0, 1, 0, 0, 0]],
+        "cold": {"adds": 3891, "compares": 828, "transformed": 2, "reads": 4693},
+        "warm": {"reads": 4693, "adds": 3891, "dirty": 818, "bound_tests": 818, "transformed": 2, "entries": 10}
+      },
+      {
+        "winner": 26,
+        "score": 6,
+        "atom": [[-1, 0, 0, -1, 0, 0, 0, 0, 0], [1, 0, 1, 0, 0, 0, 0, 0, 0], [0, 0, 1, 0, 0, 1, 0, 0, 0]],
+        "cold": {"adds": 3899, "compares": 832, "transformed": 3, "reads": 4697},
+        "warm": {"weight_tests": 729, "reads": 1774, "adds": 1499, "dirty": 291, "bound_tests": 818, "transformed": 1, "entries": 8}
+      },
+      {
+        "winner": 26,
+        "score": 2,
+        "atom": [[1, 0, 0, 1, 0, 0, 0, 0, 0], [1, 0, 1, 0, 0, 0, 0, 0, 0], [0, 0, 1, 0, 0, 1, 0, 0, 0]],
+        "cold": {"adds": 3891, "compares": 828, "transformed": 2, "reads": 4693},
+        "warm": {"weight_tests": 729, "reads": 1774, "adds": 1499, "dirty": 291, "bound_tests": 818, "transformed": 1, "entries": 8}
+      },
+      {
+        "winner": 26,
+        "score": 6,
+        "atom": [[-1, 0, 0, -1, 0, 0, 0, 0, 0], [1, 0, 1, 0, 0, 0, 0, 0, 0], [0, 0, 1, 0, 0, 1, 0, 0, 0]],
+        "cold": {"adds": 3899, "compares": 832, "transformed": 3, "reads": 4697},
+        "warm": {"weight_tests": 729, "reads": 1774, "adds": 1499, "dirty": 291, "bound_tests": 818, "transformed": 1, "entries": 8}
+      },
+      {
+        "winner": 26,
+        "score": 2,
+        "atom": [[1, 0, 0, 1, 0, 0, 0, 0, 0], [1, 0, 1, 0, 0, 0, 0, 0, 0], [0, 0, 1, 0, 0, 1, 0, 0, 0]],
+        "cold": {"adds": 3891, "compares": 828, "transformed": 2, "reads": 4693},
+        "warm": {"weight_tests": 729, "reads": 1774, "adds": 1499, "dirty": 291, "bound_tests": 818, "transformed": 1, "entries": 8}
+      },
+      {
+        "winner": 26,
+        "score": 6,
+        "atom": [[-1, 0, 0, -1, 0, 0, 0, 0, 0], [1, 0, 1, 0, 0, 0, 0, 0, 0], [0, 0, 1, 0, 0, 1, 0, 0, 0]],
+        "cold": {"adds": 3899, "compares": 832, "transformed": 3, "reads": 4697},
+        "warm": {"weight_tests": 729, "reads": 1774, "adds": 1499, "dirty": 291, "bound_tests": 818, "transformed": 1, "entries": 8}
+      }
+    ]
+  },
+  {
+    "host": "oh-kim-moon",
+    "mask": 193112,
+    "requests": 1376,
+    "order": [0, 2, 1],
+    "independent": 19670,
+    "shared": 8472,
+    "local": 8352,
+    "index_entries": 7578,
+    "updates": [
+      {
+        "winner": 320,
+        "score": 8,
+        "atom": [[-1, 0, 0, 0, 0, -1, 0, 0, 0], [1, 0, 0, 0, 0, 0, 1, 0, 0], [0, 0, 1, 0, 0, -1, 0, 0, 0]],
+        "cold": {"adds": 6332, "compares": 1422, "transformed": 7, "reads": 7624},
+        "warm": {"reads": 7624, "adds": 6332, "dirty": 1376, "bound_tests": 1376, "transformed": 7, "entries": 46}
+      },
+      {
+        "winner": 1180,
+        "score": 8,
+        "atom": [[0, 0, 0, 0, 0, 0, -1, 0, 1], [1, 0, 1, 0, 0, 0, 0, 0, 0], [1, 0, -1, 0, 0, 0, 0, 0, 0]],
+        "cold": {"adds": 6324, "compares": 1418, "transformed": 6, "reads": 7620},
+        "warm": {"weight_tests": 729, "reads": 2448, "adds": 2159, "dirty": 385, "bound_tests": 1376, "transformed": 6, "entries": 48}
+      },
+      {
+        "winner": 1187,
+        "score": 8,
+        "atom": [[0, 0, 0, 0, 0, 0, 1, 0, -1], [1, 0, 1, 0, 0, 0, 0, 0, 0], [0, 0, 0, 1, 0, -1, 0, 0, 0]],
+        "cold": {"adds": 6324, "compares": 1418, "transformed": 6, "reads": 7620},
+        "warm": {"weight_tests": 729, "reads": 496, "adds": 451, "dirty": 77, "bound_tests": 1376, "transformed": 2, "entries": 16}
+      },
+      {
+        "winner": 1297,
+        "score": 8,
+        "atom": [[0, 0, 0, 0, 0, 0, 1, 0, -1], [0, 0, 0, 1, 0, 1, 0, 0, 0], [1, 0, 0, -1, 0, 0, 0, 0, 0]],
+        "cold": {"adds": 6348, "compares": 1426, "transformed": 7, "reads": 7628},
+        "warm": {"weight_tests": 729, "reads": 504, "adds": 475, "dirty": 77, "bound_tests": 1376, "transformed": 3, "entries": 24}
+      },
+      {
+        "winner": 1366,
+        "score": 8,
+        "atom": [[0, 0, 0, 0, 0, 0, 1, 0, -1], [0, 0, 0, 0, 0, 0, 1, 0, 1], [0, 0, 1, 0, 0, -1, 0, 0, 0]],
+        "cold": {"adds": 6348, "compares": 1426, "transformed": 7, "reads": 7628},
+        "warm": {"weight_tests": 729, "reads": 496, "adds": 451, "dirty": 77, "bound_tests": 1376, "transformed": 2, "entries": 16}
+      },
+      {
+        "winner": 1253,
+        "score": 6,
+        "atom": [[0, 0, 0, 0, 0, 0, -1, 0, 1], [0, 0, 1, -1, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 1, 0, -1]],
+        "cold": {"adds": 6324, "compares": 1418, "transformed": 6, "reads": 7620},
+        "warm": {"weight_tests": 729, "reads": 488, "adds": 427, "dirty": 77, "bound_tests": 1376, "transformed": 1, "entries": 8}
+      }
+    ]
+  },
+  {
+    "host": "oh-kim-moon",
+    "mask": 3415173,
+    "requests": 599,
+    "order": [1, 2, 0],
+    "independent": 8494,
+    "shared": 3970,
+    "local": 3818,
+    "index_entries": 3277,
+    "updates": [
+      {
+        "winner": 63,
+        "score": 8,
+        "atom": [[1, 0, 0, 0, 0, 0, -1, 0, 0], [1, 0, 1, 0, 0, 0, 0, 0, 0], [0, 0, 1, 0, 0, -1, 0, 0, 0]],
+        "cold": {"adds": 2710, "compares": 611, "transformed": 2, "reads": 3289},
+        "warm": {"reads": 3289, "adds": 2710, "dirty": 599, "bound_tests": 599, "transformed": 2, "entries": 12}
+      },
+      {
+        "winner": 87,
+        "score": 8,
+        "atom": [[1, 0, 0, 0, 0, 0, -1, 0, 0], [0, 0, 0, 0, 0, 0, 1, 0, 1], [0, 0, 1, 0, 0, -1, 0, 0, 0]],
+        "cold": {"adds": 2722, "compares": 619, "transformed": 5, "reads": 3297},
+        "warm": {"weight_tests": 729, "reads": 108, "adds": 137, "dirty": 11, "bound_tests": 599, "transformed": 6, "entries": 28}
+      },
+      {
+        "winner": 211,
+        "score": 8,
+        "atom": [[0, -1, 0, 0, 0, 0, -1, 0, 0], [0, 0, 0, 1, 0, 1, 0, 0, 0], [0, 0, 0, 0, 1, 0, 0, -1, 0]],
+        "cold": {"adds": 2762, "compares": 631, "transformed": 6, "reads": 3309},
+        "warm": {"weight_tests": 729, "reads": 112, "adds": 165, "dirty": 11, "bound_tests": 599, "transformed": 4, "entries": 32}
+      },
+      {
+        "winner": 459,
+        "score": 8,
+        "atom": [[0, 0, 0, 0, 0, 0, -1, 0, 1], [1, 0, 1, 0, 0, 0, 0, 0, 0], [0, 0, 0, 1, 0, 0, -1, 0, 0]],
+        "cold": {"adds": 2762, "compares": 631, "transformed": 6, "reads": 3309},
+        "warm": {"weight_tests": 729, "reads": 96, "adds": 117, "dirty": 11, "bound_tests": 599, "transformed": 2, "entries": 16}
+      },
+      {
+        "winner": 474,
+        "score": 8,
+        "atom": [[0, 0, 0, 0, 0, 0, -1, 0, 1], [0, 0, 0, 1, 0, 1, 0, 0, 0], [1, -1, 0, 0, 0, 0, 0, 0, 0]],
+        "cold": {"adds": 2762, "compares": 631, "transformed": 6, "reads": 3309},
+        "warm": {"weight_tests": 729, "reads": 96, "adds": 117, "dirty": 11, "bound_tests": 599, "transformed": 2, "entries": 16}
+      },
+      {
+        "winner": 478,
+        "score": 8,
+        "atom": [[0, 0, 0, 0, 0, 0, 1, 0, -1], [0, 0, 0, 1, 0, 1, 0, 0, 0], [0, 0, 0, 1, 0, 0, -1, 0, 0]],
+        "cold": {"adds": 2762, "compares": 631, "transformed": 6, "reads": 3309},
+        "warm": {"weight_tests": 729, "reads": 336, "adds": 313, "dirty": 55, "bound_tests": 599, "transformed": 2, "entries": 16}
+      }
+    ]
+  },
+  {
+    "host": "oh-kim-moon",
+    "mask": 7351489,
+    "requests": 556,
+    "order": [1, 0, 2],
+    "independent": 7926,
+    "shared": 4014,
+    "local": 3914,
+    "index_entries": 3053,
+    "updates": [
+      {
+        "winner": 148,
+        "score": 6,
+        "atom": [[0, 1, 0, 0, 0, 0, 1, 0, 0], [0, 0, 0, 1, 0, 1, 0, 0, 0], [0, 0, 1, 0, 0, 0, 0, 0, 1]],
+        "cold": {"adds": 2595, "compares": 590, "transformed": 5, "reads": 3087},
+        "warm": {"reads": 3087, "adds": 2595, "dirty": 556, "bound_tests": 556, "transformed": 5, "entries": 34}
+      },
+      {
+        "winner": 72,
+        "score": 4,
+        "atom": [[1, 0, 0, 0, 0, 0, -1, 0, 0], [0, 0, 0, 0, 1, 0, 0, 0, 1], [0, 0, 1, 0, 0, -1, 0, 0, 0]],
+        "cold": {"adds": 2571, "compares": 582, "transformed": 4, "reads": 3079},
+        "warm": {"weight_tests": 729, "reads": 236, "adds": 236, "dirty": 32, "bound_tests": 556, "transformed": 2, "entries": 16}
+      },
+      {
+        "winner": 72,
+        "score": 4,
+        "atom": [[-1, 0, 0, 0, 0, 0, 1, 0, 0], [0, 0, 0, 0, 1, 0, 0, 0, 1], [0, 0, 1, 0, 0, -1, 0, 0, 0]],
+        "cold": {"adds": 2571, "compares": 582, "transformed": 4, "reads": 3079},
+        "warm": {"weight_tests": 729, "reads": 552, "adds": 490, "dirty": 78, "bound_tests": 556, "transformed": 1, "entries": 8}
+      },
+      {
+        "winner": 72,
+        "score": 4,
+        "atom": [[1, 0, 0, 0, 0, 0, -1, 0, 0], [0, 0, 0, 0, 1, 0, 0, 0, 1], [0, 0, 1, 0, 0, -1, 0, 0, 0]],
+        "cold": {"adds": 2571, "compares": 582, "transformed": 4, "reads": 3079},
+        "warm": {"weight_tests": 729, "reads": 552, "adds": 490, "dirty": 78, "bound_tests": 556, "transformed": 1, "entries": 8}
+      },
+      {
+        "winner": 72,
+        "score": 4,
+        "atom": [[-1, 0, 0, 0, 0, 0, 1, 0, 0], [0, 0, 0, 0, 1, 0, 0, 0, 1], [0, 0, 1, 0, 0, -1, 0, 0, 0]],
+        "cold": {"adds": 2571, "compares": 582, "transformed": 4, "reads": 3079},
+        "warm": {"weight_tests": 729, "reads": 552, "adds": 490, "dirty": 78, "bound_tests": 556, "transformed": 1, "entries": 8}
+      },
+      {
+        "winner": 72,
+        "score": 4,
+        "atom": [[1, 0, 0, 0, 0, 0, -1, 0, 0], [0, 0, 0, 0, 1, 0, 0, 0, 1], [0, 0, 1, 0, 0, -1, 0, 0, 0]],
+        "cold": {"adds": 2571, "compares": 582, "transformed": 4, "reads": 3079},
+        "warm": {"weight_tests": 729, "reads": 552, "adds": 490, "dirty": 78, "bound_tests": 556, "transformed": 1, "entries": 8}
+      }
+    ]
+  },
+  {
+    "host": "smirnov",
+    "mask": 135011,
+    "requests": 1077,
+    "order": [1, 2, 0],
+    "independent": 16370,
+    "shared": 8004,
+    "local": 7702,
+    "index_entries": 6180,
+    "updates": [
+      {
+        "winner": 116,
+        "score": 8,
+        "atom": [[0, 0, -1, 0, 0, 1, 0, 0, 0], [0, 0, 0, 0, 1, 1, 0, 0, 0], [0, 1, 0, 0, 0, 1, 0, 0, 0]],
+        "cold": {"adds": 5199, "compares": 1113, "transformed": 6, "reads": 6216},
+        "warm": {"reads": 6216, "adds": 5199, "dirty": 1077, "bound_tests": 1077, "transformed": 6, "entries": 36}
+      },
+      {
+        "winner": 197,
+        "score": 4,
+        "atom": [[0, 0, 1, 0, 0, 0, 0, 0, 1], [1, 0, 0, 0, 0, 0, -1, 0, 0], [1, 0, 0, 0, 0, 0, -1, 0, 0]],
+        "cold": {"adds": 5167, "compares": 1101, "transformed": 4, "reads": 6204},
+        "warm": {"weight_tests": 729, "reads": 744, "adds": 693, "dirty": 99, "bound_tests": 1077, "transformed": 3, "entries": 24}
+      },
+      {
+        "winner": 197,
+        "score": 4,
+        "atom": [[0, 0, -1, 0, 0, 0, 0, 0, -1], [1, 0, 0, 0, 0, 0, -1, 0, 0], [1, 0, 0, 0, 0, 0, -1, 0, 0]],
+        "cold": {"adds": 5167, "compares": 1101, "transformed": 4, "reads": 6204},
+        "warm": {"weight_tests": 729, "reads": 1792, "adds": 1486, "dirty": 322, "bound_tests": 1077, "transformed": 1, "entries": 8}
+      },
+      {
+        "winner": 197,
+        "score": 4,
+        "atom": [[0, 0, 1, 0, 0, 0, 0, 0, 1], [1, 0, 0, 0, 0, 0, -1, 0, 0], [1, 0, 0, 0, 0, 0, -1, 0, 0]],
+        "cold": {"adds": 5167, "compares": 1101, "transformed": 4, "reads": 6204},
+        "warm": {"weight_tests": 729, "reads": 1792, "adds": 1486, "dirty": 322, "bound_tests": 1077, "transformed": 1, "entries": 8}
+      },
+      {
+        "winner": 197,
+        "score": 4,
+        "atom": [[0, 0, -1, 0, 0, 0, 0, 0, -1], [1, 0, 0, 0, 0, 0, -1, 0, 0], [1, 0, 0, 0, 0, 0, -1, 0, 0]],
+        "cold": {"adds": 5167, "compares": 1101, "transformed": 4, "reads": 6204},
+        "warm": {"weight_tests": 729, "reads": 1792, "adds": 1486, "dirty": 322, "bound_tests": 1077, "transformed": 1, "entries": 8}
+      },
+      {
+        "winner": 197,
+        "score": 4,
+        "atom": [[0, 0, 1, 0, 0, 0, 0, 0, 1], [1, 0, 0, 0, 0, 0, -1, 0, 0], [1, 0, 0, 0, 0, 0, -1, 0, 0]],
+        "cold": {"adds": 5167, "compares": 1101, "transformed": 4, "reads": 6204},
+        "warm": {"weight_tests": 729, "reads": 1792, "adds": 1486, "dirty": 322, "bound_tests": 1077, "transformed": 1, "entries": 8}
+      }
+    ]
+  },
+  {
+    "host": "smirnov",
+    "mask": 4202275,
+    "requests": 743,
+    "order": [1, 2, 0],
+    "independent": 11426,
+    "shared": 5590,
+    "local": 5530,
+    "index_entries": 4300,
+    "updates": [
+      {
+        "winner": 253,
+        "score": 8,
+        "atom": [[0, 0, -1, 0, 0, 1, 0, 0, 0], [0, 0, 0, 0, 1, 1, 0, 0, 0], [0, 1, 0, 0, 0, 1, 0, 0, 0]],
+        "cold": {"adds": 3677, "compares": 784, "transformed": 6, "reads": 4341},
+        "warm": {"reads": 4341, "adds": 3677, "dirty": 743, "bound_tests": 743, "transformed": 6, "entries": 41}
+      },
+      {
+        "winner": 127,
+        "score": 4,
+        "atom": [[0, -1, 0, 0, 0, 0, 0, 0, -1], [1, 0, 0, 0, 0, 0, -1, 0, 0], [0, 0, 0, 1, 0, 0, 1, 0, 0]],
+        "cold": {"adds": 3629, "compares": 768, "transformed": 4, "reads": 4325},
+        "warm": {"weight_tests": 729, "reads": 752, "adds": 717, "dirty": 99, "bound_tests": 743, "transformed": 4, "entries": 32}
+      },
+      {
+        "winner": 127,
+        "score": 4,
+        "atom": [[0, 1, 0, 0, 0, 0, 0, 0, 1], [1, 0, 0, 0, 0, 0, -1, 0, 0], [0, 0, 0, 1, 0, 0, 1, 0, 0]],
+        "cold": {"adds": 3605, "compares": 760, "transformed": 3, "reads": 4317},
+        "warm": {"weight_tests": 729, "reads": 848, "adds": 732, "dirty": 132, "bound_tests": 743, "transformed": 1, "entries": 8}
+      },
+      {
+        "winner": 127,
+        "score": 4,
+        "atom": [[0, -1, 0, 0, 0, 0, 0, 0, -1], [1, 0, 0, 0, 0, 0, -1, 0, 0], [0, 0, 0, 1, 0, 0, 1, 0, 0]],
+        "cold": {"adds": 3629, "compares": 768, "transformed": 4, "reads": 4325},
+        "warm": {"weight_tests": 729, "reads": 848, "adds": 732, "dirty": 132, "bound_tests": 743, "transformed": 1, "entries": 8}
+      },
+      {
+        "winner": 127,
+        "score": 4,
+        "atom": [[0, 1, 0, 0, 0, 0, 0, 0, 1], [1, 0, 0, 0, 0, 0, -1, 0, 0], [0, 0, 0, 1, 0, 0, 1, 0, 0]],
+        "cold": {"adds": 3605, "compares": 760, "transformed": 3, "reads": 4317},
+        "warm": {"weight_tests": 729, "reads": 848, "adds": 732, "dirty": 132, "bound_tests": 743, "transformed": 1, "entries": 8}
+      },
+      {
+        "winner": 127,
+        "score": 4,
+        "atom": [[0, -1, 0, 0, 0, 0, 0, 0, -1], [1, 0, 0, 0, 0, 0, -1, 0, 0], [0, 0, 0, 1, 0, 0, 1, 0, 0]],
+        "cold": {"adds": 3629, "compares": 768, "transformed": 4, "reads": 4325},
+        "warm": {"weight_tests": 729, "reads": 848, "adds": 732, "dirty": 132, "bound_tests": 743, "transformed": 1, "entries": 8}
+      }
+    ]
+  },
+  {
+    "host": "smirnov",
+    "mask": 7637272,
+    "requests": 700,
+    "order": [0, 1, 2],
+    "independent": 9920,
+    "shared": 5236,
+    "local": 4984,
+    "index_entries": 3828,
+    "updates": [
+      {
+        "winner": 39,
+        "score": 4,
+        "atom": [[1, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 1, 0, 0, -1, 0, 0, 0], [0, 0, 1, 0, 0, 0, 0, 0, -1]],
+        "cold": {"adds": 3146, "compares": 710, "transformed": 3, "reads": 3838},
+        "warm": {"reads": 3838, "adds": 3146, "dirty": 700, "bound_tests": 700, "transformed": 3, "entries": 10}
+      },
+      {
+        "winner": 229,
+        "score": 4,
+        "atom": [[1, 0, 0, 0, 1, 0, 0, 0, 0], [0, 1, 0, 0, 0, 1, 0, 0, 0], [0, 1, 0, 0, 0, 1, 0, 0, 0]],
+        "cold": {"adds": 3186, "compares": 722, "transformed": 4, "reads": 3850},
+        "warm": {"weight_tests": 729, "reads": 184, "adds": 197, "dirty": 27, "bound_tests": 700, "transformed": 4, "entries": 24}
+      },
+      {
+        "winner": 229,
+        "score": 4,
+        "atom": [[-1, 0, 0, 0, -1, 0, 0, 0, 0], [0, 1, 0, 0, 0, 1, 0, 0, 0], [0, 1, 0, 0, 0, 1, 0, 0, 0]],
+        "cold": {"adds": 3188, "compares": 724, "transformed": 5, "reads": 3852},
+        "warm": {"weight_tests": 729, "reads": 1654, "adds": 1364, "dirty": 306, "bound_tests": 700, "transformed": 1, "entries": 8}
+      },
+      {
+        "winner": 229,
+        "score": 4,
+        "atom": [[1, 0, 0, 0, 1, 0, 0, 0, 0], [0, 1, 0, 0, 0, 1, 0, 0, 0], [0, 1, 0, 0, 0, 1, 0, 0, 0]],
+        "cold": {"adds": 3186, "compares": 722, "transformed": 4, "reads": 3850},
+        "warm": {"weight_tests": 729, "reads": 1654, "adds": 1364, "dirty": 306, "bound_tests": 700, "transformed": 1, "entries": 8}
+      },
+      {
+        "winner": 229,
+        "score": 4,
+        "atom": [[-1, 0, 0, 0, -1, 0, 0, 0, 0], [0, 1, 0, 0, 0, 1, 0, 0, 0], [0, 1, 0, 0, 0, 1, 0, 0, 0]],
+        "cold": {"adds": 3188, "compares": 724, "transformed": 5, "reads": 3852},
+        "warm": {"weight_tests": 729, "reads": 1654, "adds": 1364, "dirty": 306, "bound_tests": 700, "transformed": 1, "entries": 8}
+      },
+      {
+        "winner": 229,
+        "score": 4,
+        "atom": [[1, 0, 0, 0, 1, 0, 0, 0, 0], [0, 1, 0, 0, 0, 1, 0, 0, 0], [0, 1, 0, 0, 0, 1, 0, 0, 0]],
+        "cold": {"adds": 3186, "compares": 722, "transformed": 4, "reads": 3850},
+        "warm": {"weight_tests": 729, "reads": 1654, "adds": 1364, "dirty": 306, "bound_tests": 700, "transformed": 1, "entries": 8}
+      }
+    ]
+  }
+]

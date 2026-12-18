@@ -1,0 +1,434 @@
+{
+  "transfer": [
+    {
+      "seed": 701,
+      "width": 4,
+      "n": 128,
+      "costs": {
+        "printed": {"hits": 0, "unit": 498, "nodes": 5853, "width": 10672928},
+        "previous": {"hits": 0, "unit": 457, "nodes": 5169, "width": 1880606},
+        "frozen_unit": {"hits": 0, "unit": 156, "nodes": 3720, "width": 4681250},
+        "unit": {"hits": 0, "unit": 156, "nodes": 3720, "width": 4681250},
+        "frozen_nodes": {"hits": 0, "unit": 215, "nodes": 2578, "width": 6364827},
+        "nodes": {"hits": 0, "unit": 215, "nodes": 2578, "width": 6364827},
+        "frozen_width": {"hits": 0, "unit": 447, "nodes": 5541, "width": 2243940},
+        "width": {"hits": 0, "unit": 439, "nodes": 5349, "width": 1853914},
+        "frozen_greedy": {"hits": 0, "unit": 489, "nodes": 5657, "width": 2520374},
+        "greedy": {"hits": 0, "unit": 473, "nodes": 5631, "width": 2519120}
+      },
+      "plans": {
+        "unit": {"order": [10, 4, 0, 1, 2, 3, 5, 6, 7, 8, 9, 11, 12, 13], "cost": 156, "transitions": 114688, "charged_terms": 0},
+        "nodes": {"order": [7, 4, 10, 0, 1, 2, 3, 5, 6, 8, 9, 11, 12, 13], "cost": 2578, "transitions": 114688, "charged_terms": 0},
+        "width": {"order": [9, 1, 3, 0, 2, 7, 11, 12, 10, 13, 4, 5, 6, 8], "cost": 1853914, "transitions": 114688, "charged_terms": 9434825},
+        "greedy": {"order": [3, 9, 1, 0, 2, 7, 13, 11, 12, 4, 10, 5, 6, 8], "cost": 2519120, "transitions": 119, "charged_terms": 78664}
+      },
+      "orders": {
+        "printed": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13],
+        "previous": [7, 0, 1, 3, 2, 9, 11, 13, 12, 10, 4, 5, 6, 8],
+        "frozen_unit": [10, 4, 0, 1, 2, 3, 5, 6, 7, 8, 9, 11, 12, 13],
+        "unit": [10, 4, 0, 1, 2, 3, 5, 6, 7, 8, 9, 11, 12, 13],
+        "frozen_nodes": [7, 4, 10, 0, 1, 2, 3, 5, 6, 8, 9, 11, 12, 13],
+        "nodes": [7, 4, 10, 0, 1, 2, 3, 5, 6, 8, 9, 11, 12, 13],
+        "frozen_width": [9, 0, 1, 2, 7, 13, 11, 12, 10, 3, 4, 5, 6, 8],
+        "width": [9, 1, 3, 0, 2, 7, 11, 12, 10, 13, 4, 5, 6, 8],
+        "frozen_greedy": [0, 9, 1, 2, 3, 7, 13, 11, 12, 4, 10, 5, 6, 8],
+        "greedy": [3, 9, 1, 0, 2, 7, 13, 11, 12, 4, 10, 5, 6, 8]
+      },
+      "profile_nodes": 22912
+    },
+    {
+      "seed": 702,
+      "width": 16,
+      "n": 128,
+      "costs": {
+        "printed": {"hits": 0, "unit": 507, "nodes": 5941, "width": 12512148},
+        "previous": {"hits": 0, "unit": 418, "nodes": 5040, "width": 1535217},
+        "frozen_unit": {"hits": 0, "unit": 155, "nodes": 3706, "width": 5413649},
+        "unit": {"hits": 0, "unit": 155, "nodes": 3706, "width": 5413649},
+        "frozen_nodes": {"hits": 0, "unit": 206, "nodes": 2428, "width": 5728555},
+        "nodes": {"hits": 0, "unit": 206, "nodes": 2428, "width": 5728555},
+        "frozen_width": {"hits": 0, "unit": 422, "nodes": 5165, "width": 1250444},
+        "width": {"hits": 0, "unit": 331, "nodes": 3915, "width": 1193825},
+        "frozen_greedy": {"hits": 0, "unit": 463, "nodes": 5305, "width": 1628241},
+        "greedy": {"hits": 0, "unit": 396, "nodes": 4637, "width": 1590940}
+      },
+      "plans": {
+        "unit": {"order": [10, 4, 0, 1, 2, 3, 5, 6, 7, 8, 9, 11, 12, 13], "cost": 155, "transitions": 114688, "charged_terms": 0},
+        "nodes": {"order": [7, 4, 10, 0, 1, 2, 3, 5, 6, 8, 9, 11, 12, 13], "cost": 2428, "transitions": 114688, "charged_terms": 0},
+        "width": {"order": [7, 3, 1, 11, 13, 12, 10, 0, 4, 2, 5, 6, 8, 9], "cost": 1193825, "transitions": 114688, "charged_terms": 5398648},
+        "greedy": {"order": [3, 7, 0, 1, 2, 13, 11, 12, 4, 10, 5, 6, 8, 9], "cost": 1590940, "transitions": 119, "charged_terms": 71362}
+      },
+      "orders": {
+        "printed": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13],
+        "previous": [9, 1, 3, 0, 2, 7, 11, 12, 10, 13, 4, 5, 6, 8],
+        "frozen_unit": [10, 4, 0, 1, 2, 3, 5, 6, 7, 8, 9, 11, 12, 13],
+        "unit": [10, 4, 0, 1, 2, 3, 5, 6, 7, 8, 9, 11, 12, 13],
+        "frozen_nodes": [7, 4, 10, 0, 1, 2, 3, 5, 6, 8, 9, 11, 12, 13],
+        "nodes": [7, 4, 10, 0, 1, 2, 3, 5, 6, 8, 9, 11, 12, 13],
+        "frozen_width": [9, 0, 1, 2, 7, 13, 11, 12, 10, 3, 4, 5, 6, 8],
+        "width": [7, 3, 1, 11, 13, 12, 10, 0, 4, 2, 5, 6, 8, 9],
+        "frozen_greedy": [0, 9, 1, 2, 3, 7, 13, 11, 12, 4, 10, 5, 6, 8],
+        "greedy": [3, 7, 0, 1, 2, 13, 11, 12, 4, 10, 5, 6, 8, 9]
+      },
+      "profile_nodes": 22912
+    },
+    {
+      "seed": 703,
+      "width": 64,
+      "n": 128,
+      "costs": {
+        "printed": {"hits": 0, "unit": 496, "nodes": 5801, "width": 21410776},
+        "previous": {"hits": 0, "unit": 334, "nodes": 3963, "width": 2299651},
+        "frozen_unit": {"hits": 0, "unit": 159, "nodes": 3762, "width": 21081698},
+        "unit": {"hits": 0, "unit": 157, "nodes": 2744, "width": 19413620},
+        "frozen_nodes": {"hits": 0, "unit": 208, "nodes": 2454, "width": 6163111},
+        "nodes": {"hits": 0, "unit": 208, "nodes": 2454, "width": 6163111},
+        "frozen_width": {"hits": 0, "unit": 417, "nodes": 5094, "width": 2447448},
+        "width": {"hits": 0, "unit": 356, "nodes": 3776, "width": 1711684},
+        "frozen_greedy": {"hits": 0, "unit": 449, "nodes": 5133, "width": 2794768},
+        "greedy": {"hits": 0, "unit": 382, "nodes": 4129, "width": 2340620}
+      },
+      "plans": {
+        "unit": {"order": [4, 10, 0, 1, 2, 3, 5, 6, 7, 8, 9, 11, 12, 13], "cost": 157, "transitions": 114688, "charged_terms": 0},
+        "nodes": {"order": [7, 4, 10, 0, 1, 2, 3, 5, 6, 8, 9, 11, 12, 13], "cost": 2454, "transitions": 114688, "charged_terms": 0},
+        "width": {"order": [7, 0, 3, 1, 9, 11, 13, 10, 4, 2, 5, 6, 8, 12], "cost": 1711684, "transitions": 114688, "charged_terms": 8540163},
+        "greedy": {"order": [7, 3, 0, 1, 2, 13, 9, 11, 4, 12, 10, 5, 6, 8], "cost": 2340620, "transitions": 119, "charged_terms": 68413}
+      },
+      "orders": {
+        "printed": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13],
+        "previous": [7, 3, 1, 11, 13, 12, 10, 0, 4, 2, 5, 6, 8, 9],
+        "frozen_unit": [10, 4, 0, 1, 2, 3, 5, 6, 7, 8, 9, 11, 12, 13],
+        "unit": [4, 10, 0, 1, 2, 3, 5, 6, 7, 8, 9, 11, 12, 13],
+        "frozen_nodes": [7, 4, 10, 0, 1, 2, 3, 5, 6, 8, 9, 11, 12, 13],
+        "nodes": [7, 4, 10, 0, 1, 2, 3, 5, 6, 8, 9, 11, 12, 13],
+        "frozen_width": [9, 0, 1, 2, 7, 13, 11, 12, 10, 3, 4, 5, 6, 8],
+        "width": [7, 0, 3, 1, 9, 11, 13, 10, 4, 2, 5, 6, 8, 12],
+        "frozen_greedy": [0, 9, 1, 2, 3, 7, 13, 11, 12, 4, 10, 5, 6, 8],
+        "greedy": [7, 3, 0, 1, 2, 13, 9, 11, 4, 12, 10, 5, 6, 8]
+      },
+      "profile_nodes": 22912
+    },
+    {
+      "seed": 704,
+      "width": 128,
+      "n": 128,
+      "costs": {
+        "printed": {"hits": 0, "unit": 466, "nodes": 5442, "width": 55300245},
+        "previous": {"hits": 0, "unit": 354, "nodes": 3823, "width": 2791355},
+        "frozen_unit": {"hits": 0, "unit": 158, "nodes": 3748, "width": 71173538},
+        "unit": {"hits": 0, "unit": 158, "nodes": 2768, "width": 57305622},
+        "frozen_nodes": {"hits": 0, "unit": 207, "nodes": 2444, "width": 6492671},
+        "nodes": {"hits": 0, "unit": 207, "nodes": 2444, "width": 6492671},
+        "frozen_width": {"hits": 0, "unit": 364, "nodes": 4421, "width": 3850332},
+        "width": {"hits": 0, "unit": 362, "nodes": 3878, "width": 2646196},
+        "frozen_greedy": {"hits": 0, "unit": 410, "nodes": 4691, "width": 4928008},
+        "greedy": {"hits": 0, "unit": 370, "nodes": 4039, "width": 2691506}
+      },
+      "plans": {
+        "unit": {"order": [4, 10, 0, 1, 2, 3, 5, 6, 7, 8, 9, 11, 12, 13], "cost": 158, "transitions": 114688, "charged_terms": 0},
+        "nodes": {"order": [7, 4, 10, 0, 1, 2, 3, 5, 6, 8, 9, 11, 12, 13], "cost": 2444, "transitions": 114688, "charged_terms": 0},
+        "width": {"order": [7, 0, 9, 1, 3, 2, 13, 12, 10, 4, 5, 6, 8, 11], "cost": 2646196, "transitions": 114688, "charged_terms": 7118448},
+        "greedy": {"order": [7, 0, 1, 3, 11, 2, 9, 13, 12, 4, 10, 5, 6, 8], "cost": 2691506, "transitions": 119, "charged_terms": 65383}
+      },
+      "orders": {
+        "printed": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13],
+        "previous": [7, 0, 3, 1, 9, 11, 13, 10, 4, 2, 5, 6, 8, 12],
+        "frozen_unit": [10, 4, 0, 1, 2, 3, 5, 6, 7, 8, 9, 11, 12, 13],
+        "unit": [4, 10, 0, 1, 2, 3, 5, 6, 7, 8, 9, 11, 12, 13],
+        "frozen_nodes": [7, 4, 10, 0, 1, 2, 3, 5, 6, 8, 9, 11, 12, 13],
+        "nodes": [7, 4, 10, 0, 1, 2, 3, 5, 6, 8, 9, 11, 12, 13],
+        "frozen_width": [9, 0, 1, 2, 7, 13, 11, 12, 10, 3, 4, 5, 6, 8],
+        "width": [7, 0, 9, 1, 3, 2, 13, 12, 10, 4, 5, 6, 8, 11],
+        "frozen_greedy": [0, 9, 1, 2, 3, 7, 13, 11, 12, 4, 10, 5, 6, 8],
+        "greedy": [7, 0, 1, 3, 11, 2, 9, 13, 12, 4, 10, 5, 6, 8]
+      },
+      "profile_nodes": 22912
+    },
+    {
+      "seed": 705,
+      "width": 4,
+      "n": 128,
+      "costs": {
+        "printed": {"hits": 0, "unit": 471, "nodes": 5541, "width": 9504836},
+        "previous": {"hits": 0, "unit": 380, "nodes": 4069, "width": 1448253},
+        "frozen_unit": {"hits": 0, "unit": 155, "nodes": 3706, "width": 4531564},
+        "unit": {"hits": 0, "unit": 155, "nodes": 3706, "width": 4531564},
+        "frozen_nodes": {"hits": 0, "unit": 205, "nodes": 2394, "width": 5501398},
+        "nodes": {"hits": 0, "unit": 205, "nodes": 2394, "width": 5501398},
+        "frozen_width": {"hits": 0, "unit": 392, "nodes": 4777, "width": 1642310},
+        "width": {"hits": 0, "unit": 391, "nodes": 4615, "width": 1390702},
+        "frozen_greedy": {"hits": 0, "unit": 443, "nodes": 5070, "width": 1885969},
+        "greedy": {"hits": 0, "unit": 443, "nodes": 5021, "width": 1885286}
+      },
+      "plans": {
+        "unit": {"order": [10, 4, 0, 1, 2, 3, 5, 6, 7, 8, 9, 11, 12, 13], "cost": 155, "transitions": 114688, "charged_terms": 0},
+        "nodes": {"order": [7, 4, 10, 0, 1, 2, 3, 5, 6, 8, 9, 11, 12, 13], "cost": 2394, "transitions": 114688, "charged_terms": 0},
+        "width": {"order": [9, 0, 1, 3, 2, 13, 7, 10, 12, 11, 4, 5, 6, 8], "cost": 1390702, "transitions": 114688, "charged_terms": 7660474},
+        "greedy": {"order": [0, 9, 1, 3, 2, 7, 13, 11, 12, 4, 10, 5, 6, 8], "cost": 1885286, "transitions": 119, "charged_terms": 78213}
+      },
+      "orders": {
+        "printed": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13],
+        "previous": [7, 0, 9, 1, 3, 2, 13, 12, 10, 4, 5, 6, 8, 11],
+        "frozen_unit": [10, 4, 0, 1, 2, 3, 5, 6, 7, 8, 9, 11, 12, 13],
+        "unit": [10, 4, 0, 1, 2, 3, 5, 6, 7, 8, 9, 11, 12, 13],
+        "frozen_nodes": [7, 4, 10, 0, 1, 2, 3, 5, 6, 8, 9, 11, 12, 13],
+        "nodes": [7, 4, 10, 0, 1, 2, 3, 5, 6, 8, 9, 11, 12, 13],
+        "frozen_width": [9, 0, 1, 2, 7, 13, 11, 12, 10, 3, 4, 5, 6, 8],
+        "width": [9, 0, 1, 3, 2, 13, 7, 10, 12, 11, 4, 5, 6, 8],
+        "frozen_greedy": [0, 9, 1, 2, 3, 7, 13, 11, 12, 4, 10, 5, 6, 8],
+        "greedy": [0, 9, 1, 3, 2, 7, 13, 11, 12, 4, 10, 5, 6, 8]
+      },
+      "profile_nodes": 22912
+    }
+  ],
+  "polynomials": {
+    "4": {
+      "panels": [
+        {
+          "matched_through_13": {"pair": {"tie": 16, "loss": 6, "win": 11}, "spectral": {"tie": 13, "loss": 8, "win": 12}, "union": {"tie": 19, "loss": 5, "win": 9}},
+          "degree": 4,
+          "start": 112,
+          "fixed": {"1": 256},
+          "full": {"hits": 847, "divisions": 2009239, "skipped": 0},
+          "selected": {
+            "raw": {"constants": [1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 21, 23, 25, 27, 29, 31], "hits": 51, "divisions": 120921, "skipped": 0},
+            "fixed": {"constants": [1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 21, 23, 25, 27, 29, 31], "hits": 51, "divisions": 120921, "skipped": 0},
+            "oracle": {"constants": [317, 149, 89, 269, 289, 347, 467, 53, 83, 137, 155, 179, 407, 449, 29, 47], "hits": 142, "divisions": 313798, "skipped": 0},
+            "transfer": {"constants": [149, 179, 269, 431, 29, 239, 89, 317, 419, 509, 53, 79, 107, 233, 263, 347], "hits": 117, "divisions": 277879, "skipped": 0},
+            "single": {"constants": [149, 179, 29, 431, 269, 113, 317, 379, 419, 443, 509, 53, 79, 89, 239, 449], "hits": 122, "divisions": 284581, "skipped": 160},
+            "pair": {"constants": [149, 179, 29, 431, 269, 53, 113, 311, 317, 449, 239, 385, 419, 89, 101, 117], "hits": 115, "divisions": 263972, "skipped": 193},
+            "spectral": {"constants": [45, 117, 455, 101, 385, 21, 147, 289, 441, 511, 349, 381, 301, 465, 225, 49], "hits": 38, "divisions": 90608, "skipped": 411},
+            "union": {"constants": [149, 179, 29, 431, 269, 53, 113, 317, 419, 449, 89, 239, 379, 443, 509, 79], "hits": 122, "divisions": 284581, "skipped": 160}
+          },
+          "conditioned": {
+            "single": {"pair": {"win": 306, "loss": 184, "tie": 72}, "spectral": {"win": 312, "loss": 249, "tie": 1}, "union": {"win": 274, "loss": 178, "tie": 110}},
+            "vector": {"pair": {}, "spectral": {}, "union": {}}
+          },
+          "graphs": {
+            "raw": {"arithmetic": {"shared": 19, "loads": 17, "ops": {"*": 2, "+": 17}, "expanded": 80, "depth": 4}, "eml": {"shared": 221, "loads": 18, "ops": {"E": 221}, "expanded": 2236400, "depth": 84}},
+            "init": {"arithmetic": {"shared": 25, "loads": 5, "ops": {"*": 10, "+": 5, "-": 10}, "expanded": 150, "depth": 7}, "eml": {"shared": 917, "loads": 6, "ops": {"E": 917}, "expanded": 72450220, "depth": 125}},
+            "step": {"arithmetic": {"shared": 20, "loads": 21, "ops": {"+": 20}, "expanded": 20, "depth": 1}, "eml": {"shared": 109, "loads": 22, "ops": {"E": 109}, "expanded": 340, "depth": 11}},
+            "last": {"arithmetic": {"shared": 16, "loads": 17, "ops": {"+": 16}, "expanded": 16, "depth": 1}, "eml": {"shared": 72, "loads": 18, "ops": {"E": 72}, "expanded": 272, "depth": 11}},
+            "totals": {"arithmetic": {"repeated": 608, "state": 661}, "eml": {"repeated": 7072, "state": 4368}},
+            "peak_bits": 29,
+            "host": {"registers": 5, "advances": 31, "register_writes": 129, "input_positions": 5, "outputs": 512}
+          },
+          "same_verifier": {
+            "frozen": {"constants": [149, 29, 179, 431, 269, 419, 89, 311, 509, 79, 317, 359, 71, 107, 233, 239], "hits": 111, "divisions": 265937},
+            "rolling": {"constants": [149, 179, 269, 431, 29, 239, 89, 317, 419, 509, 53, 79, 107, 233, 263, 347], "hits": 117, "divisions": 277879},
+            "new": {"constants": [149, 179, 29, 431, 269, 53, 113, 317, 419, 449, 89, 239, 379, 443, 509, 79], "hits": 122, "divisions": 285460}
+          },
+          "planning": {"residues_per_x": 11, "mask_lookups": 2816, "ranked": 256, "constants_checked": 256}
+        },
+        {
+          "matched_through_13": {"pair": {"loss": 22, "tie": 38, "win": 18}, "spectral": {"loss": 23, "tie": 37, "win": 18}, "union": {"tie": 45, "win": 18, "loss": 15}},
+          "degree": 4,
+          "start": 144,
+          "fixed": {"1": 256},
+          "full": {"hits": 840, "divisions": 2910421, "skipped": 0},
+          "selected": {
+            "raw": {"constants": [1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 21, 23, 25, 27, 29, 31], "hits": 53, "divisions": 198950, "skipped": 0},
+            "fixed": {"constants": [1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 21, 23, 25, 27, 29, 31], "hits": 53, "divisions": 198950, "skipped": 0},
+            "oracle": {"constants": [269, 509, 209, 239, 347, 491, 179, 281, 317, 419, 467, 95, 107, 137, 311, 443], "hits": 149, "divisions": 484617, "skipped": 0},
+            "transfer": {"constants": [149, 179, 29, 431, 269, 53, 113, 317, 419, 449, 89, 239, 379, 443, 509, 79], "hits": 120, "divisions": 416593, "skipped": 0},
+            "single": {"constants": [149, 431, 269, 179, 29, 113, 79, 347, 379, 419, 443, 509, 239, 311, 317, 89], "hits": 127, "divisions": 435467, "skipped": 163},
+            "pair": {"constants": [149, 179, 23, 431, 269, 273, 347, 29, 443, 509, 113, 147, 239, 385, 419, 71], "hits": 110, "divisions": 383199, "skipped": 211},
+            "spectral": {"constants": [23, 273, 385, 147, 105, 441, 465, 315, 153, 21, 285, 475, 423, 117, 7, 95], "hits": 35, "divisions": 117563, "skipped": 430},
+            "union": {"constants": [149, 179, 431, 269, 347, 29, 509, 23, 113, 239, 419, 443, 71, 379, 79, 83], "hits": 122, "divisions": 426178, "skipped": 159}
+          },
+          "conditioned": {
+            "single": {"pair": {"loss": 191, "win": 325, "tie": 57}, "spectral": {"loss": 223, "win": 349, "tie": 1}, "union": {"win": 306, "loss": 168, "tie": 99}},
+            "vector": {"pair": {}, "spectral": {}, "union": {}}
+          },
+          "graphs": {
+            "raw": {"arithmetic": {"shared": 19, "loads": 17, "ops": {"*": 2, "+": 17}, "expanded": 80, "depth": 4}, "eml": {"shared": 221, "loads": 18, "ops": {"E": 221}, "expanded": 2236400, "depth": 84}},
+            "init": {"arithmetic": {"shared": 25, "loads": 5, "ops": {"*": 10, "+": 5, "-": 10}, "expanded": 150, "depth": 7}, "eml": {"shared": 917, "loads": 6, "ops": {"E": 917}, "expanded": 72450220, "depth": 125}},
+            "step": {"arithmetic": {"shared": 20, "loads": 21, "ops": {"+": 20}, "expanded": 20, "depth": 1}, "eml": {"shared": 109, "loads": 22, "ops": {"E": 109}, "expanded": 340, "depth": 11}},
+            "last": {"arithmetic": {"shared": 16, "loads": 17, "ops": {"+": 16}, "expanded": 16, "depth": 1}, "eml": {"shared": 72, "loads": 18, "ops": {"E": 72}, "expanded": 272, "depth": 11}},
+            "totals": {"arithmetic": {"repeated": 608, "state": 661}, "eml": {"repeated": 7072, "state": 4368}},
+            "peak_bits": 30,
+            "host": {"registers": 5, "advances": 31, "register_writes": 129, "input_positions": 5, "outputs": 512}
+          },
+          "same_verifier": {
+            "frozen": {"constants": [149, 29, 179, 431, 269, 419, 89, 311, 509, 79, 317, 359, 71, 107, 233, 239], "hits": 119, "divisions": 415588},
+            "rolling": {"constants": [149, 179, 29, 431, 269, 53, 113, 317, 419, 449, 89, 239, 379, 443, 509, 79], "hits": 120, "divisions": 416593},
+            "new": {"constants": [149, 179, 431, 269, 347, 29, 509, 23, 113, 239, 419, 443, 71, 379, 79, 83], "hits": 122, "divisions": 427026}
+          },
+          "planning": {"residues_per_x": 11, "mask_lookups": 2816, "ranked": 256, "constants_checked": 256}
+        },
+        {
+          "matched_through_13": {"pair": {"tie": 30, "win": 21, "loss": 8}, "spectral": {"tie": 27, "win": 22, "loss": 10}, "union": {"tie": 28, "win": 24, "loss": 7}},
+          "degree": 4,
+          "start": 176,
+          "fixed": {"1": 256},
+          "full": {"hits": 796, "divisions": 3835109, "skipped": 0},
+          "selected": {
+            "raw": {"constants": [1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 21, 23, 25, 27, 29, 31], "hits": 37, "divisions": 201388, "skipped": 0},
+            "fixed": {"constants": [1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 21, 23, 25, 27, 29, 31], "hits": 37, "divisions": 201388, "skipped": 0},
+            "oracle": {"constants": [269, 443, 53, 149, 365, 89, 239, 263, 317, 319, 359, 361, 227, 347, 401, 503], "hits": 131, "divisions": 600160, "skipped": 0},
+            "transfer": {"constants": [149, 179, 431, 269, 347, 29, 509, 23, 113, 239, 419, 443, 71, 379, 79, 83], "hits": 97, "divisions": 493987, "skipped": 0},
+            "single": {"constants": [149, 431, 29, 179, 269, 379, 419, 509, 79, 239, 317, 89, 113, 443, 449, 53], "hits": 106, "divisions": 525333, "skipped": 167},
+            "pair": {"constants": [149, 179, 431, 29, 269, 89, 401, 419, 79, 113, 239, 53, 107, 317, 359, 365], "hits": 109, "divisions": 529718, "skipped": 165},
+            "spectral": {"constants": [231, 75, 363, 325, 381, 415, 441, 21, 147, 329, 63, 279, 33, 375, 195, 285], "hits": 25, "divisions": 117606, "skipped": 442},
+            "union": {"constants": [149, 179, 431, 29, 269, 419, 79, 89, 113, 239, 401, 53, 107, 317, 365, 379], "hits": 107, "divisions": 525874, "skipped": 163}
+          },
+          "conditioned": {
+            "single": {"pair": {"loss": 210, "win": 319, "tie": 75}, "spectral": {"win": 323, "loss": 280, "tie": 1}, "union": {"loss": 164, "win": 319, "tie": 121}},
+            "vector": {"pair": {}, "spectral": {}, "union": {}}
+          },
+          "graphs": {
+            "raw": {"arithmetic": {"shared": 19, "loads": 17, "ops": {"*": 2, "+": 17}, "expanded": 80, "depth": 4}, "eml": {"shared": 221, "loads": 18, "ops": {"E": 221}, "expanded": 2236400, "depth": 84}},
+            "init": {"arithmetic": {"shared": 25, "loads": 5, "ops": {"*": 10, "+": 5, "-": 10}, "expanded": 150, "depth": 7}, "eml": {"shared": 917, "loads": 6, "ops": {"E": 917}, "expanded": 72450220, "depth": 125}},
+            "step": {"arithmetic": {"shared": 20, "loads": 21, "ops": {"+": 20}, "expanded": 20, "depth": 1}, "eml": {"shared": 109, "loads": 22, "ops": {"E": 109}, "expanded": 340, "depth": 11}},
+            "last": {"arithmetic": {"shared": 16, "loads": 17, "ops": {"+": 16}, "expanded": 16, "depth": 1}, "eml": {"shared": 72, "loads": 18, "ops": {"E": 72}, "expanded": 272, "depth": 11}},
+            "totals": {"arithmetic": {"repeated": 608, "state": 661}, "eml": {"repeated": 7072, "state": 4368}},
+            "peak_bits": 31,
+            "host": {"registers": 5, "advances": 31, "register_writes": 129, "input_positions": 5, "outputs": 512}
+          },
+          "same_verifier": {
+            "frozen": {"constants": [149, 29, 179, 431, 269, 419, 89, 311, 509, 79, 317, 359, 71, 107, 233, 239], "hits": 98, "divisions": 492158},
+            "rolling": {"constants": [149, 179, 431, 269, 347, 29, 509, 23, 113, 239, 419, 443, 71, 379, 79, 83], "hits": 97, "divisions": 493987},
+            "new": {"constants": [149, 179, 431, 29, 269, 419, 79, 89, 113, 239, 401, 53, 107, 317, 365, 379], "hits": 107, "divisions": 526689}
+          },
+          "planning": {"residues_per_x": 11, "mask_lookups": 2816, "ranked": 256, "constants_checked": 256}
+        }
+      ],
+      "state": {
+        "arithmetic_restart": 1983,
+        "arithmetic_direct": 1824,
+        "arithmetic_carry": 1941,
+        "eml_restart": 13104,
+        "eml_direct": 21216,
+        "eml_carry": 11344,
+        "registers": 5,
+        "writes": 385,
+        "outputs": 1536,
+        "final": [1836037008, 35736896, 519170, 5004, 24]
+      }
+    },
+    "5": {
+      "panels": [
+        {
+          "matched_through_13": {"pair": {"tie": 319, "win": 18, "loss": 6}, "spectral": {"tie": 318, "win": 19, "loss": 6}, "union": {"tie": 318, "win": 19, "loss": 6}},
+          "degree": 5,
+          "start": 112,
+          "fixed": {"1": 137, "3": 68, "5": 34, "15": 17},
+          "full": {"hits": 670, "divisions": 13441158, "skipped": 0},
+          "selected": {
+            "raw": {"constants": [1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 21, 23, 25, 27, 29, 31], "hits": 38, "divisions": 834132, "skipped": 0},
+            "fixed": {"constants": [1, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 49, 53, 59], "hits": 84, "divisions": 1724943, "skipped": 0},
+            "oracle": {"constants": [43, 97, 199, 379, 461, 193, 67, 101, 151, 29, 41, 127, 167, 181, 211, 241], "hits": 152, "divisions": 2912336, "skipped": 0},
+            "transfer": {"constants": [181, 71, 73, 109, 127, 193, 197, 211, 419, 43, 83, 379, 389, 1, 41, 67], "hits": 113, "divisions": 2317569, "skipped": 0},
+            "single": {"constants": [181, 127, 193, 67, 109, 347, 379, 419, 73, 211, 479, 41, 43, 71, 337, 389], "hits": 118, "divisions": 2370921, "skipped": 85},
+            "pair": {"constants": [181, 193, 127, 419, 67, 109, 211, 347, 367, 379, 73, 479, 41, 43, 71, 83], "hits": 119, "divisions": 2387613, "skipped": 84},
+            "spectral": {"constants": [341, 107, 497, 287, 113, 293, 367, 413, 169, 77, 353, 239, 91, 319, 503, 251], "hits": 65, "divisions": 1321488, "skipped": 243},
+            "union": {"constants": [181, 193, 127, 419, 67, 109, 211, 347, 379, 73, 367, 479, 41, 43, 71, 83], "hits": 119, "divisions": 2387613, "skipped": 84}
+          },
+          "conditioned": {
+            "single": {"pair": {"tie": 83, "win": 125, "loss": 60}, "spectral": {"tie": 27, "win": 135, "loss": 106}, "union": {"tie": 94, "win": 117, "loss": 57}},
+            "vector": {"pair": {}, "spectral": {}, "union": {}}
+          },
+          "graphs": {
+            "raw": {"arithmetic": {"shared": 20, "loads": 17, "ops": {"*": 3, "-": 1, "+": 16}, "expanded": 96, "depth": 5}, "eml": {"shared": 293, "loads": 18, "ops": {"E": 293}, "expanded": 67113008, "depth": 115}},
+            "init": {"arithmetic": {"shared": 39, "loads": 6, "ops": {"*": 18, "-": 21}, "expanded": 372, "depth": 9}, "eml": {"shared": 1576, "loads": 7, "ops": {"E": 1576}, "expanded": 13046490327, "depth": 169}},
+            "step": {"arithmetic": {"shared": 21, "loads": 22, "ops": {"+": 21}, "expanded": 21, "depth": 1}, "eml": {"shared": 120, "loads": 23, "ops": {"E": 120}, "expanded": 357, "depth": 11}},
+            "last": {"arithmetic": {"shared": 16, "loads": 17, "ops": {"+": 16}, "expanded": 16, "depth": 1}, "eml": {"shared": 72, "loads": 18, "ops": {"E": 72}, "expanded": 272, "depth": 11}},
+            "totals": {"arithmetic": {"repeated": 640, "state": 706}, "eml": {"repeated": 9376, "state": 5368}},
+            "peak_bits": 36,
+            "host": {"registers": 6, "advances": 31, "register_writes": 161, "input_positions": 6, "outputs": 512}
+          },
+          "same_verifier": {
+            "frozen": {"constants": [181, 127, 193, 379, 67, 71, 211, 419, 73, 83, 109, 347, 479, 41, 43, 101], "hits": 124, "divisions": 2443061},
+            "rolling": {"constants": [181, 71, 73, 109, 127, 193, 197, 211, 419, 43, 83, 379, 389, 1, 41, 67], "hits": 113, "divisions": 2317569},
+            "new": {"constants": [181, 193, 127, 419, 67, 109, 211, 347, 379, 73, 367, 479, 41, 43, 71, 83], "hits": 119, "divisions": 2388277}
+          },
+          "planning": {"residues_per_x": 11, "mask_lookups": 1507, "ranked": 137, "constants_checked": 256}
+        },
+        {
+          "matched_through_13": {"pair": {"tie": 326, "loss": 11, "win": 14}, "spectral": {"tie": 326, "loss": 11, "win": 14}, "union": {"tie": 326, "loss": 11, "win": 14}},
+          "degree": 5,
+          "start": 144,
+          "fixed": {"1": 137, "3": 68, "5": 34, "15": 17},
+          "full": {"hits": 644, "divisions": 21200154, "skipped": 0},
+          "selected": {
+            "raw": {"constants": [1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 21, 23, 25, 27, 29, 31], "hits": 46, "divisions": 1573948, "skipped": 0},
+            "fixed": {"constants": [1, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 49, 53, 59], "hits": 88, "divisions": 2848623, "skipped": 0},
+            "oracle": {"constants": [223, 43, 283, 31, 211, 281, 379, 109, 131, 199, 239, 241, 271, 463, 41, 49], "hits": 144, "divisions": 4435653, "skipped": 0},
+            "transfer": {"constants": [181, 193, 127, 419, 67, 109, 211, 347, 379, 73, 367, 479, 41, 43, 71, 83], "hits": 103, "divisions": 3281064, "skipped": 0},
+            "single": {"constants": [181, 419, 67, 71, 127, 193, 109, 211, 347, 379, 41, 43, 73, 269, 281, 337], "hits": 111, "divisions": 3458639, "skipped": 89},
+            "pair": {"constants": [181, 419, 67, 71, 127, 193, 269, 41, 73, 109, 211, 347, 379, 43, 97, 281], "hits": 107, "divisions": 3318507, "skipped": 89},
+            "spectral": {"constants": [133, 217, 289, 191, 53, 203, 259, 253, 61, 77, 293, 19, 229, 241, 341, 169], "hits": 68, "divisions": 2230687, "skipped": 275},
+            "union": {"constants": [181, 419, 67, 71, 127, 193, 269, 41, 73, 109, 211, 347, 379, 43, 97, 281], "hits": 107, "divisions": 3318507, "skipped": 89}
+          },
+          "conditioned": {
+            "single": {"pair": {"tie": 62, "win": 112, "loss": 77}, "spectral": {"win": 134, "loss": 89, "tie": 28}, "union": {"tie": 70, "win": 111, "loss": 70}},
+            "vector": {"pair": {}, "spectral": {}, "union": {}}
+          },
+          "graphs": {
+            "raw": {"arithmetic": {"shared": 20, "loads": 17, "ops": {"*": 3, "-": 1, "+": 16}, "expanded": 96, "depth": 5}, "eml": {"shared": 293, "loads": 18, "ops": {"E": 293}, "expanded": 67113008, "depth": 115}},
+            "init": {"arithmetic": {"shared": 39, "loads": 6, "ops": {"*": 18, "-": 21}, "expanded": 372, "depth": 9}, "eml": {"shared": 1576, "loads": 7, "ops": {"E": 1576}, "expanded": 13046490327, "depth": 169}},
+            "step": {"arithmetic": {"shared": 21, "loads": 22, "ops": {"+": 21}, "expanded": 21, "depth": 1}, "eml": {"shared": 120, "loads": 23, "ops": {"E": 120}, "expanded": 357, "depth": 11}},
+            "last": {"arithmetic": {"shared": 16, "loads": 17, "ops": {"+": 16}, "expanded": 16, "depth": 1}, "eml": {"shared": 72, "loads": 18, "ops": {"E": 72}, "expanded": 272, "depth": 11}},
+            "totals": {"arithmetic": {"repeated": 640, "state": 706}, "eml": {"repeated": 9376, "state": 5368}},
+            "peak_bits": 38,
+            "host": {"registers": 6, "advances": 31, "register_writes": 161, "input_positions": 6, "outputs": 512}
+          },
+          "same_verifier": {
+            "frozen": {"constants": [181, 127, 193, 379, 67, 71, 211, 419, 73, 83, 109, 347, 479, 41, 43, 101], "hits": 104, "divisions": 3300594},
+            "rolling": {"constants": [181, 193, 127, 419, 67, 109, 211, 347, 379, 73, 367, 479, 41, 43, 71, 83], "hits": 103, "divisions": 3281064},
+            "new": {"constants": [181, 419, 67, 71, 127, 193, 269, 41, 73, 109, 211, 347, 379, 43, 97, 281], "hits": 107, "divisions": 3319196}
+          },
+          "planning": {"residues_per_x": 11, "mask_lookups": 1507, "ranked": 137, "constants_checked": 256}
+        },
+        {
+          "matched_through_13": {"pair": {"tie": 313, "loss": 20, "win": 13}, "spectral": {"tie": 313, "loss": 20, "win": 13}, "union": {"tie": 313, "loss": 20, "win": 13}},
+          "degree": 5,
+          "start": 176,
+          "fixed": {"1": 137, "3": 68, "5": 34, "15": 17},
+          "full": {"hits": 623, "divisions": 31389976, "skipped": 0},
+          "selected": {
+            "raw": {"constants": [1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 21, 23, 25, 27, 29, 31], "hits": 40, "divisions": 1952841, "skipped": 0},
+            "fixed": {"constants": [1, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 49, 53, 59], "hits": 80, "divisions": 3980231, "skipped": 0},
+            "oracle": {"constants": [43, 193, 379, 419, 181, 109, 239, 269, 293, 497, 433, 449, 17, 37, 71, 121], "hits": 145, "divisions": 6667954, "skipped": 0},
+            "transfer": {"constants": [181, 419, 67, 71, 127, 193, 269, 41, 73, 109, 211, 347, 379, 43, 97, 281], "hits": 118, "divisions": 5892729, "skipped": 0},
+            "single": {"constants": [181, 127, 193, 109, 211, 419, 67, 73, 379, 41, 43, 71, 83, 197, 269, 337], "hits": 116, "divisions": 5812025, "skipped": 85},
+            "pair": {"constants": [181, 419, 109, 127, 193, 211, 379, 67, 73, 83, 197, 347, 41, 43, 71, 269], "hits": 119, "divisions": 5950902, "skipped": 84},
+            "spectral": {"constants": [443, 331, 383, 467, 77, 377, 233, 91, 17, 83, 293, 403, 19, 481, 493, 61], "hits": 58, "divisions": 2711029, "skipped": 268},
+            "union": {"constants": [181, 419, 109, 127, 193, 211, 379, 67, 73, 83, 197, 347, 41, 43, 71, 269], "hits": 119, "divisions": 5950902, "skipped": 84}
+          },
+          "conditioned": {
+            "single": {"pair": {"tie": 82, "loss": 100, "win": 98}, "spectral": {"tie": 41, "loss": 99, "win": 140}, "union": {"tie": 96, "loss": 91, "win": 93}},
+            "vector": {"pair": {}, "spectral": {}, "union": {}}
+          },
+          "graphs": {
+            "raw": {"arithmetic": {"shared": 20, "loads": 17, "ops": {"*": 3, "-": 1, "+": 16}, "expanded": 96, "depth": 5}, "eml": {"shared": 293, "loads": 18, "ops": {"E": 293}, "expanded": 67113008, "depth": 115}},
+            "init": {"arithmetic": {"shared": 39, "loads": 6, "ops": {"*": 18, "-": 21}, "expanded": 372, "depth": 9}, "eml": {"shared": 1576, "loads": 7, "ops": {"E": 1576}, "expanded": 13046490327, "depth": 169}},
+            "step": {"arithmetic": {"shared": 21, "loads": 22, "ops": {"+": 21}, "expanded": 21, "depth": 1}, "eml": {"shared": 120, "loads": 23, "ops": {"E": 120}, "expanded": 357, "depth": 11}},
+            "last": {"arithmetic": {"shared": 16, "loads": 17, "ops": {"+": 16}, "expanded": 16, "depth": 1}, "eml": {"shared": 72, "loads": 18, "ops": {"E": 72}, "expanded": 272, "depth": 11}},
+            "totals": {"arithmetic": {"repeated": 640, "state": 706}, "eml": {"repeated": 9376, "state": 5368}},
+            "peak_bits": 39,
+            "host": {"registers": 6, "advances": 31, "register_writes": 161, "input_positions": 6, "outputs": 512}
+          },
+          "same_verifier": {
+            "frozen": {"constants": [181, 127, 193, 379, 67, 71, 211, 419, 73, 83, 109, 347, 479, 41, 43, 101], "hits": 110, "divisions": 5630993},
+            "rolling": {"constants": [181, 419, 67, 71, 127, 193, 269, 41, 73, 109, 211, 347, 379, 43, 97, 281], "hits": 118, "divisions": 5892729},
+            "new": {"constants": [181, 419, 109, 127, 193, 211, 379, 67, 73, 83, 197, 347, 41, 43, 71, 269], "hits": 119, "divisions": 5951554}
+          },
+          "planning": {"residues_per_x": 11, "mask_lookups": 1507, "ranked": 137, "constants_checked": 256}
+        }
+      ],
+      "state": {
+        "arithmetic_restart": 2118,
+        "arithmetic_direct": 1920,
+        "arithmetic_carry": 2050,
+        "eml_restart": 16104,
+        "eml_direct": 28128,
+        "eml_carry": 13048,
+        "registers": 6,
+        "writes": 481,
+        "outputs": 1536,
+        "final": [380059617600, 9269310960, 179980320, 2608350, 25080, 120]
+      }
+    }
+  }
+}

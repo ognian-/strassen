@@ -6,6 +6,14 @@ that test and extend it.
 
 ## Read first
 
+- [Gadget composition VII](composition/campaign7.md) excludes nine-product
+  substitutions on ten hosts and proves a 62-addition floor for Laderman
+  under invertible binary changes of basis. It also tests common lifting
+  obstructions, nested signed sums and plan reuse on fresh inputs.
+- [Campaign VII on parsimony and Walsh circuits](composition/campaign7_walsh.md)
+  compares all 23 eight-leaf tree shapes, gives lower-bound certificates
+  for 24,576 sixteen-point placements and tests which path distinctions
+  survive the Work2 relations.
 - [Campaign VII plan and parsimony pilot](composition/campaign7_plan.md)
   connects changes on a tree to legal circuit paths and uses a Walsh
   transform to select equivalent arrangements of signed sums.

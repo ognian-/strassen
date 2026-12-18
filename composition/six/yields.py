@@ -227,8 +227,11 @@ def arithmetic(d, start, cs):
 
 
 def transform(blocks):
+    return lower_transform(build(blocks))
+
+
+def lower_transform(p):
     """Track free signs to minimize explicit negations. Charge output signs here."""
-    p = build(blocks)
     g = Graph()
     wires = [None] + [(g.load(str(i)), 1) for i in range(p.n)]
 

@@ -2,7 +2,7 @@
 
 **18 December 2026** · [Campaign VI](campaign6.md#8-next-experiments) · [Walsh baseline](campaign6_walsh.md) · [New pilot](parsimony.py) · [Exact results](../artifacts/campaign7/parsimony_pilot.json)
 
-**Add a separate line on trees of state changes.** A geometric arrangement specifies which changes are legal, which intermediate results can branch and which outputs have to be reached together. A Walsh transform can score many equivalent placements of the same target. Then replay a connected realization to determine the actual cost. The pilot below tests both directions. The rest of Campaign VII remains proposed.
+**Add a separate line on trees of state changes.** A geometric arrangement specifies which changes are legal, which intermediate results can branch and which outputs have to be reached together. A Walsh transform can score many equivalent placements of the same target. Then replay a connected realization to determine the actual cost. The pilot below tests both directions. The completed [Campaign VII report](campaign7.md) and [Walsh and geometry results](campaign7_walsh.md) follow this plan.
 
 ## Scope
 
