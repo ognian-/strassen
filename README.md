@@ -6,6 +6,9 @@ that test and extend it.
 
 ## Read first
 
+- [Campaign VI plan](composition/campaign6_plan.md) adds an exact
+  Walsh–Hadamard search and a benchmark for sharing work across the
+  overlapping signed boxes used in matrix multiplication.
 - [Gadget composition V](composition/campaign5.md) proves a rank jump
   from five products modulo four to six modulo eight using a single
   contraction. It also recovers minima from two-leg marks and gives
