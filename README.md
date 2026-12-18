@@ -6,9 +6,18 @@ that test and extend it.
 
 ## Read first
 
-- [Campaign VI plan](composition/campaign6_plan.md) adds an exact
-  Walsh–Hadamard search and a benchmark for sharing work across the
-  overlapping signed boxes used in matrix multiplication.
+- [Gadget composition VI](composition/campaign6.md) excludes every
+  23-to-22 replacement of up to eight products in four starting schemes.
+  It proves a rank jump at any binary digit, prices internal cancellation
+  and tests which Pascal and Work2 data survive changes of representation.
+- [Campaign VI on Walsh circuits](composition/campaign6_walsh.md) searches
+  for small exact transforms and uses shared partial transforms to cut
+  arithmetic by 53.2% on 48 matrix search workloads.
+- [Campaign VI on prime polynomials and EML](composition/campaign6_arithmetic.md)
+  compares two new polynomial families, shared and stateful computation,
+  and evaluation orders trained on the operand widths of fourteen constraints.
+- [Campaign VI plan](composition/campaign6_plan.md) gives the initial
+  questions and the disjoint-support Walsh lower bound.
 - [Gadget composition V](composition/campaign5.md) proves a rank jump
   from five products modulo four to six modulo eight using a single
   contraction. It also recovers minima from two-leg marks and gives

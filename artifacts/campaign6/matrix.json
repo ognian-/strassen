@@ -1,0 +1,157 @@
+{
+  "courtois-bard-hulme": {
+    "companions": [
+      [1, 2, 4, 8, 16, 32, 64, 128, 256, 512, 1024, 2048, 4096, 8192, 16384, 32768, 65536, 131072, 262144, 524288, 524544, 1048576, 2097152, 4194304],
+      [1, 2, 4, 8, 16, 32, 64, 128, 256, 512, 1024, 2048, 4096, 8192, 16384, 32768, 32896, 65536, 131072, 262144, 524288, 1048576, 2097152, 4194304],
+      [1, 2, 4, 8, 16, 32, 64, 128, 256, 512, 1024, 2048, 4096, 8192, 16384, 32768, 32896, 65536, 131072, 262144, 524288, 524544, 1048576, 2097152, 4194304]
+    ],
+    "windows": {
+      "2": {"counts": {"cut": 253}, "examples": []},
+      "3": {"counts": {"cut": 1771}, "examples": []},
+      "4": {"counts": {"cut": 8855}, "examples": []},
+      "5": {"counts": {"cut": 33600, "tight": 49}, "examples": []},
+      "6": {"counts": {"cut": 99467, "tight": 1479, "extension": 1}, "examples": [{"slots": [0, 2, 4, 5, 9, 22], "ranks": [4, 4, 4], "reason": "extension"}]},
+      "7": {
+        "counts": {"cut": 226002, "tight": 19115, "extension": 39, "low_rank": 1},
+        "examples": [
+          {"slots": [0, 1, 2, 4, 5, 9, 22], "ranks": [5, 5, 5], "reason": "extension"},
+          {"slots": [0, 2, 3, 4, 5, 9, 22], "ranks": [5, 5, 5], "reason": "extension"},
+          {"slots": [0, 2, 3, 4, 5, 14, 22], "ranks": [5, 5, 5], "reason": "extension"},
+          {"slots": [0, 2, 3, 4, 7, 14, 22], "ranks": [5, 5, 5], "reason": "extension"},
+          {"slots": [0, 2, 4, 5, 6, 9, 22], "ranks": [5, 5, 5], "reason": "extension"},
+          {"slots": [0, 2, 4, 5, 7, 9, 14], "ranks": [5, 5, 5], "reason": "low_rank"}
+        ]
+      },
+      "8": {
+        "counts": {"tight": 133909, "cut": 354853, "low_rank": 184, "extension": 1368},
+        "examples": [
+          {"slots": [0, 1, 2, 3, 4, 5, 9, 14], "ranks": [6, 6, 6], "reason": "low_rank"},
+          {"slots": [0, 1, 2, 3, 4, 5, 9, 22], "ranks": [6, 5, 6], "reason": "extension"},
+          {"slots": [0, 1, 2, 3, 4, 5, 14, 22], "ranks": [6, 5, 6], "reason": "extension"},
+          {"slots": [0, 1, 2, 3, 4, 7, 14, 22], "ranks": [6, 5, 6], "reason": "extension"},
+          {"slots": [0, 1, 2, 3, 4, 9, 14, 22], "ranks": [6, 6, 6], "reason": "extension"},
+          {"slots": [0, 1, 2, 3, 4, 14, 17, 22], "ranks": [6, 6, 6], "reason": "extension"}
+        ]
+      }
+    }
+  },
+  "laderman": {
+    "companions": [
+      [1, 2, 4, 8, 16, 32, 64, 128, 256, 512, 1024, 2048, 4096, 8192, 16384, 32768, 65536, 131072, 262144, 524288, 1048576, 2097152, 4194304],
+      [1, 2, 4, 8, 16, 32, 64, 128, 256, 512, 1024, 2048, 4096, 8192, 16384, 32768, 65536, 131072, 262144, 524288, 1048576, 2097152, 4194304],
+      [1, 2, 4, 8, 16, 32, 64, 128, 256, 512, 1024, 2048, 4096, 8192, 16384, 32768, 65536, 131072, 262144, 524288, 1048576, 2097152, 4194304]
+    ],
+    "windows": {
+      "2": {"counts": {"cut": 253}, "examples": []},
+      "3": {"counts": {"cut": 1771}, "examples": []},
+      "4": {"counts": {"cut": 8855}, "examples": []},
+      "5": {"counts": {"tight": 60, "cut": 33589}, "examples": []},
+      "6": {
+        "counts": {"extension": 4, "tight": 1536, "cut": 99407},
+        "examples": [
+          {"slots": [0, 1, 2, 3, 4, 5], "ranks": [4, 4, 4], "reason": "extension"},
+          {"slots": [0, 10, 11, 12, 13, 14], "ranks": [4, 4, 4], "reason": "extension"},
+          {"slots": [2, 9, 13, 15, 16, 17], "ranks": [4, 4, 4], "reason": "extension"},
+          {"slots": [5, 6, 7, 8, 9, 10], "ranks": [4, 4, 4], "reason": "extension"}
+        ]
+      },
+      "7": {
+        "counts": {"extension": 104, "tight": 18344, "cut": 226709},
+        "examples": [
+          {"slots": [0, 1, 2, 3, 4, 5, 6], "ranks": [5, 5, 5], "reason": "extension"},
+          {"slots": [0, 1, 2, 3, 4, 5, 7], "ranks": [5, 5, 5], "reason": "extension"},
+          {"slots": [0, 1, 2, 3, 4, 5, 8], "ranks": [5, 5, 5], "reason": "extension"},
+          {"slots": [0, 1, 2, 3, 4, 5, 9], "ranks": [5, 5, 5], "reason": "extension"},
+          {"slots": [0, 1, 2, 3, 4, 5, 10], "ranks": [5, 5, 5], "reason": "extension"},
+          {"slots": [0, 1, 2, 3, 4, 5, 11], "ranks": [5, 5, 5], "reason": "extension"}
+        ]
+      },
+      "8": {
+        "counts": {"extension": 1644, "tight": 122030, "low_rank": 72, "cut": 366568},
+        "examples": [
+          {"slots": [0, 1, 2, 3, 4, 5, 6, 7], "ranks": [6, 5, 6], "reason": "extension"},
+          {"slots": [0, 1, 2, 3, 4, 5, 6, 8], "ranks": [5, 6, 6], "reason": "extension"},
+          {"slots": [0, 1, 2, 3, 4, 5, 6, 9], "ranks": [6, 6, 6], "reason": "extension"},
+          {"slots": [0, 1, 2, 3, 4, 5, 6, 10], "ranks": [6, 6, 6], "reason": "extension"},
+          {"slots": [0, 1, 2, 3, 4, 5, 6, 11], "ranks": [6, 6, 6], "reason": "extension"},
+          {"slots": [0, 1, 2, 3, 4, 5, 6, 12], "ranks": [6, 6, 6], "reason": "extension"}
+        ]
+      }
+    }
+  },
+  "oh-kim-moon": {
+    "companions": [
+      [1, 2, 4, 8, 16, 32, 64, 128, 132, 256, 512, 1024, 2048, 4096, 8192, 16384, 32768, 49152, 65536, 131072, 262144, 524288, 524416, 589824, 1048576, 2097152, 4194304],
+      [1, 2, 4, 8, 16, 32, 64, 128, 132, 256, 512, 1024, 2048, 4096, 4228, 8192, 16384, 32768, 49152, 65536, 131072, 262144, 524288, 589824, 1048576, 2097152, 4194304],
+      [1, 2, 4, 8, 16, 32, 64, 128, 256, 512, 1024, 2048, 4096, 8192, 16384, 32768, 65536, 131072, 262144, 524288, 524416, 1048576, 2097152, 4194304]
+    ],
+    "windows": {
+      "2": {"counts": {"cut": 253}, "examples": []},
+      "3": {"counts": {"cut": 1771}, "examples": []},
+      "4": {"counts": {"cut": 8854, "tight": 1}, "examples": []},
+      "5": {"counts": {"cut": 33550, "tight": 99}, "examples": []},
+      "6": {
+        "counts": {"cut": 98838, "tight": 2107, "extension": 2},
+        "examples": [{"slots": [0, 7, 10, 11, 13, 21], "ranks": [4, 4, 4], "reason": "extension"}, {"slots": [0, 7, 10, 11, 20, 21], "ranks": [4, 4, 4], "reason": "extension"}]
+      },
+      "7": {
+        "counts": {"cut": 222442, "tight": 22632, "extension": 80, "low_rank": 3},
+        "examples": [
+          {"slots": [0, 1, 2, 7, 10, 20, 21], "ranks": [5, 5, 5], "reason": "extension"},
+          {"slots": [0, 1, 2, 10, 11, 13, 21], "ranks": [5, 5, 5], "reason": "extension"},
+          {"slots": [0, 1, 7, 10, 11, 13, 21], "ranks": [5, 5, 5], "reason": "extension"},
+          {"slots": [0, 1, 7, 10, 11, 20, 21], "ranks": [5, 5, 5], "reason": "extension"},
+          {"slots": [0, 2, 7, 10, 11, 13, 20], "ranks": [5, 5, 5], "reason": "extension"},
+          {"slots": [0, 2, 7, 10, 11, 13, 21], "ranks": [5, 5, 4], "reason": "extension"}
+        ]
+      },
+      "8": {
+        "counts": {"cut": 345464, "tight": 142621, "extension": 2039, "low_rank": 190},
+        "examples": [
+          {"slots": [0, 1, 2, 3, 7, 10, 20, 21], "ranks": [6, 6, 6], "reason": "extension"},
+          {"slots": [0, 1, 2, 3, 10, 11, 13, 21], "ranks": [6, 6, 6], "reason": "extension"},
+          {"slots": [0, 1, 2, 3, 10, 12, 20, 21], "ranks": [6, 6, 6], "reason": "extension"},
+          {"slots": [0, 1, 2, 4, 5, 7, 16, 22], "ranks": [6, 6, 6], "reason": "extension"},
+          {"slots": [0, 1, 2, 4, 5, 8, 16, 21], "ranks": [6, 6, 6], "reason": "low_rank"},
+          {"slots": [0, 1, 2, 4, 5, 8, 16, 22], "ranks": [5, 6, 6], "reason": "extension"}
+        ]
+      }
+    }
+  },
+  "smirnov": {
+    "companions": [
+      [1, 2, 4, 8, 16, 32, 64, 128, 192, 256, 512, 1024, 2048, 4096, 8192, 16384, 32768, 32776, 65536, 131072, 131136, 262144, 524288, 1048576, 2097152, 2097168, 4194304, 4195328, 4198400],
+      [1, 2, 4, 8, 16, 32, 64, 128, 256, 512, 1024, 2048, 4096, 8192, 16384, 32768, 32776, 65536, 131072, 131136, 262144, 524288, 1048576, 2097152, 4194304, 4198400],
+      [1, 2, 4, 8, 16, 32, 64, 128, 192, 256, 512, 1024, 2048, 4096, 8192, 16384, 32768, 65536, 131072, 262144, 524288, 1048576, 2097152, 2097168, 4194304, 4195328]
+    ],
+    "windows": {
+      "2": {"counts": {"cut": 253}, "examples": []},
+      "3": {"counts": {"cut": 1771}, "examples": []},
+      "4": {"counts": {"cut": 8855}, "examples": []},
+      "5": {"counts": {"cut": 33543, "tight": 106}, "examples": []},
+      "6": {"counts": {"cut": 98486, "tight": 2461}, "examples": []},
+      "7": {
+        "counts": {"cut": 218886, "tight": 26199, "extension": 72},
+        "examples": [
+          {"slots": [0, 1, 4, 6, 8, 9, 21], "ranks": [5, 5, 5], "reason": "extension"},
+          {"slots": [0, 1, 4, 6, 8, 17, 21], "ranks": [5, 5, 5], "reason": "extension"},
+          {"slots": [0, 1, 5, 6, 8, 9, 17], "ranks": [5, 5, 5], "reason": "extension"},
+          {"slots": [0, 1, 5, 6, 9, 10, 17], "ranks": [5, 5, 5], "reason": "extension"},
+          {"slots": [0, 1, 5, 9, 10, 17, 22], "ranks": [5, 5, 5], "reason": "extension"},
+          {"slots": [0, 1, 6, 7, 8, 9, 21], "ranks": [5, 5, 5], "reason": "extension"}
+        ]
+      },
+      "8": {
+        "counts": {"cut": 330032, "tight": 157524, "extension": 2457, "low_rank": 301},
+        "examples": [
+          {"slots": [0, 1, 2, 4, 6, 8, 9, 21], "ranks": [6, 6, 6], "reason": "extension"},
+          {"slots": [0, 1, 2, 4, 6, 8, 17, 21], "ranks": [6, 6, 6], "reason": "extension"},
+          {"slots": [0, 1, 2, 4, 6, 8, 18, 21], "ranks": [6, 6, 6], "reason": "low_rank"},
+          {"slots": [0, 1, 2, 4, 7, 10, 18, 22], "ranks": [6, 6, 6], "reason": "extension"},
+          {"slots": [0, 1, 2, 4, 8, 9, 13, 18], "ranks": [6, 6, 6], "reason": "extension"},
+          {"slots": [0, 1, 2, 4, 9, 10, 18, 22], "ranks": [6, 6, 6], "reason": "extension"}
+        ]
+      }
+    }
+  }
+}

@@ -1,6 +1,6 @@
 # Campaign VI plan · Gadget search and the Walsh–Hadamard transform
 
-**18 December 2026** · [Campaign V](campaign5.md) · [Prime and EML results](campaign5_primes.md)
+**18 December 2026** · [Completed experiments](campaign6.md) · [Campaign V](campaign5.md) · [Prime and EML results](campaign5_primes.md)
 
 The common question is which measurements suffice to reconstruct, price or exclude a configuration. The following are proposed experiments. Two preliminary bounds and a batch check for VI-K are recorded below.
 

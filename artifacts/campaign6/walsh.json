@@ -1,0 +1,116 @@
+{
+  "ternary_four": {
+    "gates": [[1, -2], [3, -4], [5, -6], [5, 6], [1, 2], [3, 4], [9, -10], [9, 10]],
+    "outputs": [12, 8, 11, 7],
+    "wires": [[1, 0, 0, 0], [0, 1, 0, 0], [0, 0, 1, 0], [0, 0, 0, 1], [1, -1, 0, 0], [0, 0, 1, -1], [1, -1, -1, 1], [1, -1, 1, -1], [1, 1, 0, 0], [0, 0, 1, 1], [1, 1, -1, -1], [1, 1, 1, 1]],
+    "core": 8,
+    "alphabet": 40,
+    "states": 112,
+    "depth": 2,
+    "overlapping": [],
+    "successive": 0,
+    "reversed": 8
+  },
+  "search": {
+    "4": {
+      "spaces": 1,
+      "cosets": 2,
+      "orbits": 2,
+      "prices": {"7": 2},
+      "best": {"order": [0, 1, 2, 3], "center": 0, "additions": 7, "moves": [[0, 3, 12], [0, 1, 1], [1, 5, 4], [1, 6, 8]], "terminals": [0, 3, 5, 6]}
+    },
+    "8": {
+      "spaces": 30,
+      "cosets": 480,
+      "orbits": 20,
+      "prices": {"22": 92, "21": 72, "19": 4, "23": 280, "24": 32},
+      "best": {
+        "order": [0, 1, 2, 3, 4, 5, 6, 7],
+        "center": 5,
+        "additions": 19,
+        "moves": [[0, 1, 1], [1, 5, 4], [5, 10, 240], [1, 9, 8], [9, 54, 192], [9, 57, 48], [0, 16, 16], [16, 80, 64], [80, 95, 15], [16, 111, 128], [111, 99, 12], [111, 108, 3]],
+        "terminals": [5, 10, 54, 57, 80, 95, 99, 108]
+      }
+    }
+  },
+  "layouts": {
+    "4": [
+      {"adds": 7, "charged": 11, "with_fma": 7, "depth": 4, "live": 5, "count": 2},
+      {"adds": 7, "charged": 12, "with_fma": 12, "depth": 6, "live": 5, "count": 2},
+      {"adds": 8, "charged": 8, "with_fma": 8, "depth": 2, "live": 5, "count": 2}
+    ],
+    "8": [
+      {"adds": 19, "charged": 28, "with_fma": 28, "depth": 8, "live": 13, "count": 6},
+      {"adds": 19, "charged": 31, "with_fma": 19, "depth": 6, "live": 13, "count": 6},
+      {"adds": 22, "charged": 30, "with_fma": 22, "depth": 5, "live": 9, "count": 12},
+      {"adds": 22, "charged": 32, "with_fma": 32, "depth": 7, "live": 9, "count": 12},
+      {"adds": 24, "charged": 24, "with_fma": 24, "depth": 3, "live": 9, "count": 6}
+    ],
+    "16": [
+      {"adds": 54, "charged": 72, "with_fma": 72, "depth": 9, "live": 21, "count": 48},
+      {"adds": 54, "charged": 78, "with_fma": 54, "depth": 7, "live": 21, "count": 48},
+      {"adds": 56, "charged": 80, "with_fma": 80, "depth": 11, "live": 17, "count": 24},
+      {"adds": 56, "charged": 88, "with_fma": 56, "depth": 8, "live": 17, "count": 24},
+      {"adds": 56, "charged": 92, "with_fma": 76, "depth": 10, "live": 17, "count": 48},
+      {"adds": 60, "charged": 76, "with_fma": 60, "depth": 6, "live": 17, "count": 72},
+      {"adds": 60, "charged": 80, "with_fma": 80, "depth": 8, "live": 17, "count": 72},
+      {"adds": 64, "charged": 64, "with_fma": 64, "depth": 4, "live": 17, "count": 24}
+    ]
+  },
+  "benchmarks": {
+    "4": {
+      "butterfly": {"adds": 8, "scalings": {}, "charged": 8, "add_only": 8, "with_fma": 8, "depth": 2, "live": 5, "reads": 16, "writes": 8, "max_coefficient": 1.0},
+      "half": {"adds": 7, "scalings": {"-1": 1, "1": 4}, "charged": 12, "add_only": null, "with_fma": 12, "depth": 6, "live": 5, "reads": 19, "writes": 12, "max_coefficient": 1.0},
+      "integer": {"adds": 7, "scalings": {"1": 4}, "charged": 11, "add_only": 11, "with_fma": 7, "depth": 4, "live": 5, "reads": 18, "writes": 11, "max_coefficient": 2.0},
+      "family_fma": {"adds": 7, "scalings": {"1": 4}, "charged": 11, "add_only": 11, "with_fma": 7, "depth": 4, "live": 5, "reads": 18, "writes": 11, "max_coefficient": 2.0},
+      "family_scaled": {"adds": 7, "scalings": {"-1": 1, "1": 4}, "charged": 12, "add_only": null, "with_fma": 12, "depth": 6, "live": 5, "reads": 19, "writes": 12, "max_coefficient": 1.0}
+    },
+    "8": {
+      "butterfly": {"adds": 24, "scalings": {}, "charged": 24, "add_only": 24, "with_fma": 24, "depth": 3, "live": 9, "reads": 48, "writes": 24, "max_coefficient": 1.0},
+      "ar": {"adds": 22, "scalings": {"1": 7, "-1": 1}, "charged": 30, "add_only": null, "with_fma": 30, "depth": 8, "live": 13, "reads": 52, "writes": 30, "max_coefficient": 2.0},
+      "sussman": {"adds": 19, "scalings": {"-1": 1, "1": 8}, "charged": 28, "add_only": null, "with_fma": 28, "depth": 8, "live": 13, "reads": 47, "writes": 28, "max_coefficient": 1.0},
+      "half": {"adds": 19, "scalings": {"-1": 1, "1": 8}, "charged": 28, "add_only": null, "with_fma": 28, "depth": 8, "live": 13, "reads": 47, "writes": 28, "max_coefficient": 1.0},
+      "integer": {"adds": 19, "scalings": {"1": 12}, "charged": 31, "add_only": 31, "with_fma": 19, "depth": 6, "live": 13, "reads": 50, "writes": 31, "max_coefficient": 2.0},
+      "family_fma": {"adds": 20, "scalings": {"1": 12}, "charged": 32, "add_only": 32, "with_fma": 20, "depth": 6, "live": 9, "reads": 52, "writes": 32, "max_coefficient": 2.0},
+      "family_scaled": {"adds": 20, "scalings": {"-1": 2, "1": 12}, "charged": 34, "add_only": null, "with_fma": 30, "depth": 8, "live": 9, "reads": 54, "writes": 34, "max_coefficient": 1.0}
+    },
+    "16": {
+      "butterfly": {"adds": 64, "scalings": {}, "charged": 64, "add_only": 64, "with_fma": 64, "depth": 4, "live": 17, "reads": 128, "writes": 64, "max_coefficient": 1.0},
+      "ar": {"adds": 60, "scalings": {"1": 14, "-1": 2}, "charged": 76, "add_only": null, "with_fma": 76, "depth": 9, "live": 21, "reads": 136, "writes": 76, "max_coefficient": 2.0},
+      "sussman": {"adds": 54, "scalings": {"-1": 2, "1": 16}, "charged": 72, "add_only": null, "with_fma": 72, "depth": 9, "live": 21, "reads": 126, "writes": 72, "max_coefficient": 1.0},
+      "half": {"adds": 54, "scalings": {"-1": 2, "1": 16}, "charged": 72, "add_only": null, "with_fma": 72, "depth": 9, "live": 21, "reads": 126, "writes": 72, "max_coefficient": 1.0},
+      "integer": {"adds": 54, "scalings": {"1": 24}, "charged": 78, "add_only": 78, "with_fma": 54, "depth": 7, "live": 21, "reads": 132, "writes": 78, "max_coefficient": 2.0},
+      "family_fma": {"adds": 52, "scalings": {"1": 32}, "charged": 84, "add_only": 84, "with_fma": 52, "depth": 8, "live": 17, "reads": 136, "writes": 84, "max_coefficient": 2.0},
+      "family_scaled": {"adds": 52, "scalings": {"-1": 8, "2": 16}, "charged": 76, "add_only": null, "with_fma": 76, "depth": 11, "live": 17, "reads": 128, "writes": 76, "max_coefficient": 1.0}
+    },
+    "64": {
+      "butterfly": {"adds": 384, "scalings": {}, "charged": 384, "add_only": 384, "with_fma": 384, "depth": 6, "live": 65, "reads": 768, "writes": 384, "max_coefficient": 1.0},
+      "ar": {"adds": 352, "scalings": {"1": 14, "2": 49, "-1": 16}, "charged": 431, "add_only": null, "with_fma": 431, "depth": 15, "live": 69, "reads": 783, "writes": 431, "max_coefficient": 4.0},
+      "sussman": {"adds": 304, "scalings": {"-1": 16, "2": 64}, "charged": 384, "add_only": null, "with_fma": 384, "depth": 15, "live": 69, "reads": 688, "writes": 384, "max_coefficient": 1.0},
+      "half": {"adds": 304, "scalings": {"-1": 16, "2": 64}, "charged": 384, "add_only": null, "with_fma": 384, "depth": 15, "live": 69, "reads": 688, "writes": 384, "max_coefficient": 1.0},
+      "integer": {"adds": 304, "scalings": {"1": 192}, "charged": 496, "add_only": 496, "with_fma": 304, "depth": 12, "live": 69, "reads": 800, "writes": 496, "max_coefficient": 2.0},
+      "family_fma": {"adds": 304, "scalings": {"1": 192}, "charged": 496, "add_only": 496, "with_fma": 304, "depth": 12, "live": 65, "reads": 800, "writes": 496, "max_coefficient": 2.0},
+      "family_scaled": {"adds": 304, "scalings": {"-1": 48, "3": 64}, "charged": 416, "add_only": null, "with_fma": 416, "depth": 16, "live": 65, "reads": 720, "writes": 416, "max_coefficient": 1.0}
+    },
+    "512": {
+      "butterfly": {"adds": 4608, "scalings": {}, "charged": 4608, "add_only": 4608, "with_fma": 4608, "depth": 9, "live": 513, "reads": 9216, "writes": 4608, "max_coefficient": 1.0},
+      "ar": {
+        "adds": 4224,
+        "scalings": {"1": 21, "2": 147, "3": 343, "-1": 192},
+        "charged": 4927,
+        "add_only": null,
+        "with_fma": 4927,
+        "depth": 22,
+        "live": 517,
+        "reads": 9151,
+        "writes": 4927,
+        "max_coefficient": 8.0
+      },
+      "sussman": {"adds": 3648, "scalings": {"-1": 192, "3": 512}, "charged": 4352, "add_only": null, "with_fma": 4352, "depth": 22, "live": 517, "reads": 8000, "writes": 4352, "max_coefficient": 1.0},
+      "half": {"adds": 3648, "scalings": {"-1": 192, "3": 512}, "charged": 4352, "add_only": null, "with_fma": 4352, "depth": 22, "live": 517, "reads": 8000, "writes": 4352, "max_coefficient": 1.0},
+      "integer": {"adds": 3648, "scalings": {"1": 2304}, "charged": 5952, "add_only": 5952, "with_fma": 3648, "depth": 18, "live": 517, "reads": 9600, "writes": 5952, "max_coefficient": 2.0},
+      "family_fma": {"adds": 3584, "scalings": {"1": 2304}, "charged": 5888, "add_only": 5888, "with_fma": 3584, "depth": 18, "live": 513, "reads": 9472, "writes": 5888, "max_coefficient": 2.0},
+      "family_scaled": {"adds": 3584, "scalings": {"-1": 512, "1": 256, "4": 512}, "charged": 4864, "add_only": null, "with_fma": 4608, "depth": 23, "live": 513, "reads": 8448, "writes": 4864, "max_coefficient": 1.0}
+    }
+  }
+}

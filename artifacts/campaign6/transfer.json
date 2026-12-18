@@ -1,0 +1,113 @@
+[
+  {
+    "seed": 601,
+    "width": 4,
+    "n": 128,
+    "max_input_bits": 366,
+    "plans": {
+      "unit": {"order": [10, 4, 0, 1, 2, 3, 5, 6, 7, 8, 9, 11, 12, 13], "cost": 156, "transitions": 114688, "charged_terms": 0},
+      "nodes": {"order": [7, 4, 10, 0, 1, 2, 3, 5, 6, 8, 9, 11, 12, 13], "cost": 2450, "transitions": 114688, "charged_terms": 0},
+      "width": {"order": [9, 0, 1, 2, 7, 13, 11, 12, 10, 3, 4, 5, 6, 8], "cost": 1414182, "transitions": 114688, "charged_terms": 8633138},
+      "greedy": {"order": [0, 9, 1, 2, 3, 7, 13, 11, 12, 4, 10, 5, 6, 8], "cost": 1894819, "transitions": 119, "charged_terms": 81038}
+    },
+    "costs": {
+      "printed": {"hits": 0, "unit": 519, "nodes": 6078, "width": 13124690},
+      "unit": {"hits": 0, "unit": 156, "nodes": 3720, "width": 4528324},
+      "nodes": {"hits": 0, "unit": 207, "nodes": 2450, "width": 6122632},
+      "width": {"hits": 0, "unit": 401, "nodes": 4887, "width": 1414182},
+      "greedy": {"hits": 0, "unit": 463, "nodes": 5294, "width": 1894819}
+    }
+  },
+  {
+    "seed": 602,
+    "width": 4,
+    "n": 128,
+    "max_input_bits": 366,
+    "plans": {
+      "unit": {"order": [10, 4, 0, 1, 2, 3, 5, 6, 7, 8, 9, 11, 12, 13], "cost": 154, "transitions": 114688, "charged_terms": 0},
+      "nodes": {"order": [7, 0, 4, 10, 1, 2, 3, 5, 6, 8, 9, 11, 12, 13], "cost": 2434, "transitions": 114688, "charged_terms": 0},
+      "width": {"order": [0, 1, 3, 7, 2, 11, 13, 10, 4, 5, 6, 8, 9, 12], "cost": 378006, "transitions": 114688, "charged_terms": 4767679},
+      "greedy": {"order": [0, 9, 1, 3, 7, 11, 2, 13, 4, 10, 5, 6, 8, 12], "cost": 541519, "transitions": 119, "charged_terms": 69540}
+    },
+    "costs": {
+      "printed": {"hits": 0, "unit": 436, "nodes": 5110, "width": 6079439},
+      "trained_unit": {"hits": 0, "unit": 154, "nodes": 3692, "width": 4490098},
+      "trained_nodes": {"hits": 0, "unit": 209, "nodes": 2464, "width": 5519228},
+      "trained_width": {"hits": 0, "unit": 365, "nodes": 4389, "width": 460907},
+      "trained_greedy": {"hits": 0, "unit": 402, "nodes": 4531, "width": 614315},
+      "unit": {"hits": 0, "unit": 154, "nodes": 3692, "width": 4490098},
+      "nodes": {"hits": 0, "unit": 233, "nodes": 2434, "width": 2915874},
+      "width": {"hits": 0, "unit": 415, "nodes": 4741, "width": 378006},
+      "greedy": {"hits": 0, "unit": 372, "nodes": 4069, "width": 541519}
+    }
+  },
+  {
+    "seed": 603,
+    "width": 4,
+    "n": 128,
+    "max_input_bits": 366,
+    "plans": {
+      "unit": {"order": [4, 10, 0, 1, 2, 3, 5, 6, 7, 8, 9, 11, 12, 13], "cost": 156, "transitions": 114688, "charged_terms": 0},
+      "nodes": {"order": [7, 4, 10, 0, 1, 2, 3, 5, 6, 8, 9, 11, 12, 13], "cost": 2340, "transitions": 114688, "charged_terms": 0},
+      "width": {"order": [3, 1, 7, 2, 11, 13, 12, 10, 4, 0, 5, 6, 8, 9], "cost": 1518494, "transitions": 114688, "charged_terms": 6786830},
+      "greedy": {"order": [0, 9, 3, 1, 2, 7, 11, 13, 4, 12, 10, 5, 6, 8], "cost": 1803529, "transitions": 119, "charged_terms": 82411}
+    },
+    "costs": {
+      "printed": {"hits": 0, "unit": 528, "nodes": 6182, "width": 12072230},
+      "trained_unit": {"hits": 0, "unit": 158, "nodes": 3748, "width": 4529553},
+      "trained_nodes": {"hits": 0, "unit": 202, "nodes": 2340, "width": 5200178},
+      "trained_width": {"hits": 0, "unit": 449, "nodes": 5537, "width": 1707089},
+      "trained_greedy": {"hits": 0, "unit": 493, "nodes": 5652, "width": 1674163},
+      "unit": {"hits": 0, "unit": 156, "nodes": 2720, "width": 6527493},
+      "nodes": {"hits": 0, "unit": 202, "nodes": 2340, "width": 5200178},
+      "width": {"hits": 0, "unit": 425, "nodes": 5520, "width": 1518494},
+      "greedy": {"hits": 0, "unit": 472, "nodes": 5331, "width": 1803529}
+    }
+  },
+  {
+    "seed": 604,
+    "width": 16,
+    "n": 128,
+    "max_input_bits": 366,
+    "plans": {
+      "unit": {"order": [4, 10, 0, 1, 2, 3, 5, 6, 7, 8, 9, 11, 12, 13], "cost": 155, "transitions": 114688, "charged_terms": 0},
+      "nodes": {"order": [7, 4, 10, 0, 1, 2, 3, 5, 6, 8, 9, 11, 12, 13], "cost": 2422, "transitions": 114688, "charged_terms": 0},
+      "width": {"order": [7, 0, 1, 3, 2, 9, 13, 11, 10, 4, 5, 6, 8, 12], "cost": 1453555, "transitions": 114688, "charged_terms": 6571019},
+      "greedy": {"order": [3, 7, 1, 0, 2, 9, 13, 11, 4, 12, 10, 5, 6, 8], "cost": 1714536, "transitions": 119, "charged_terms": 73705}
+    },
+    "costs": {
+      "printed": {"hits": 0, "unit": 498, "nodes": 5830, "width": 9744538},
+      "trained_unit": {"hits": 0, "unit": 158, "nodes": 3748, "width": 5445748},
+      "trained_nodes": {"hits": 0, "unit": 206, "nodes": 2422, "width": 5949047},
+      "trained_width": {"hits": 0, "unit": 403, "nodes": 4918, "width": 1542673},
+      "trained_greedy": {"hits": 0, "unit": 445, "nodes": 5079, "width": 1692237},
+      "unit": {"hits": 0, "unit": 155, "nodes": 2696, "width": 7117149},
+      "nodes": {"hits": 0, "unit": 206, "nodes": 2422, "width": 5949047},
+      "width": {"hits": 0, "unit": 387, "nodes": 4274, "width": 1453555},
+      "greedy": {"hits": 0, "unit": 415, "nodes": 4693, "width": 1714536}
+    }
+  },
+  {
+    "seed": 605,
+    "width": 64,
+    "n": 128,
+    "max_input_bits": 366,
+    "plans": {
+      "unit": {"order": [10, 4, 0, 1, 2, 3, 5, 6, 7, 8, 9, 11, 12, 13], "cost": 156, "transitions": 114688, "charged_terms": 0},
+      "nodes": {"order": [7, 4, 10, 0, 1, 2, 3, 5, 6, 8, 9, 11, 12, 13], "cost": 2514, "transitions": 114688, "charged_terms": 0},
+      "width": {"order": [7, 0, 1, 3, 2, 9, 11, 13, 12, 10, 4, 5, 6, 8], "cost": 1824941, "transitions": 114688, "charged_terms": 7418099},
+      "greedy": {"order": [7, 0, 3, 1, 2, 11, 9, 13, 12, 4, 10, 5, 6, 8], "cost": 2115151, "transitions": 119, "charged_terms": 74600}
+    },
+    "costs": {
+      "printed": {"hits": 0, "unit": 513, "nodes": 5985, "width": 22137220},
+      "trained_unit": {"hits": 0, "unit": 156, "nodes": 3720, "width": 20926881},
+      "trained_nodes": {"hits": 0, "unit": 211, "nodes": 2514, "width": 6529481},
+      "trained_width": {"hits": 0, "unit": 414, "nodes": 5105, "width": 2370716},
+      "trained_greedy": {"hits": 0, "unit": 457, "nodes": 5265, "width": 2679461},
+      "unit": {"hits": 0, "unit": 156, "nodes": 3720, "width": 20926881},
+      "nodes": {"hits": 0, "unit": 211, "nodes": 2514, "width": 6529481},
+      "width": {"hits": 0, "unit": 432, "nodes": 4820, "width": 1824941},
+      "greedy": {"hits": 0, "unit": 428, "nodes": 4729, "width": 2115151}
+    }
+  }
+]
