@@ -6,6 +6,15 @@ that test and extend it.
 
 ## Read first
 
+- [Gadget composition VIII](composition/campaign8.md) excludes ten-product
+  substitutions on ten hosts, separates 13 basis orbits and reaches
+  Laderman's 62-addition floor by sharing sums across a forest. It also
+  tests loop transport of lifting obstructions and schedules trained on
+  measured arithmetic costs.
+- [Campaign VIII on Walsh circuits](composition/campaign8_walsh.md) finds
+  four sixteen-point placements with matching lower bounds and circuits
+  at 57 operations before restoring scale. It tests extra sums and two
+  centres on 2,670,240 eight-point placements.
 - [Gadget composition VII](composition/campaign7.md) excludes nine-product
   substitutions on ten hosts and proves a 62-addition floor for Laderman
   under invertible binary changes of basis. It also tests common lifting

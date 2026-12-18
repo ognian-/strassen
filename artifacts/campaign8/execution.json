@@ -1,0 +1,131 @@
+[
+  {
+    "seed": 801,
+    "width": 8,
+    "n": 96,
+    "peak": 1463,
+    "model": {"order": [7, 0, 4, 9, 10, 1, 2, 3, 5, 6, 8, 11, 12, 13], "cost": 465757, "groups": 35, "coefficients": 573440},
+    "orders": {
+      "printed": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13],
+      "calibrated": [7, 0, 4, 9, 10, 1, 2, 3, 5, 6, 8, 11, 12, 13],
+      "width": [9, 0, 3, 2, 7, 13, 12, 10, 4, 1, 5, 6, 8, 11],
+      "nodes": [7, 4, 10, 0, 1, 2, 3, 5, 6, 8, 9, 11, 12, 13],
+      "greedy": [7, 0, 4, 9, 10, 1, 2, 3, 5, 6, 8, 11, 12, 13]
+    },
+    "costs": {
+      "printed": {"hits": 0, "tests": 365, "nodes": 4244, "width": 7339258, "ns": 1317167},
+      "calibrated": {"hits": 0, "tests": 183, "nodes": 1878, "width": 2385481, "ns": 465757},
+      "width": {"hits": 0, "tests": 262, "nodes": 3036, "width": 940674, "ns": 828124},
+      "nodes": {"hits": 0, "tests": 154, "nodes": 1804, "width": 4092410, "ns": 505365},
+      "greedy": {"hits": 0, "tests": 183, "nodes": 1878, "width": 2385481, "ns": 465757}
+    }
+  },
+  {
+    "seed": 802,
+    "width": 8,
+    "n": 96,
+    "peak": 2235,
+    "model": {"order": [7, 4, 0, 10, 1, 2, 3, 5, 6, 8, 9, 11, 12, 13], "cost": 485082, "groups": 35, "coefficients": 573440},
+    "orders": {
+      "printed": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13],
+      "frozen_calibrated": [7, 0, 4, 9, 10, 1, 2, 3, 5, 6, 8, 11, 12, 13],
+      "frozen_nodes": [7, 4, 10, 0, 1, 2, 3, 5, 6, 8, 9, 11, 12, 13],
+      "frozen_width": [9, 0, 3, 2, 7, 13, 12, 10, 4, 1, 5, 6, 8, 11],
+      "calibrated": [7, 4, 0, 10, 1, 2, 3, 5, 6, 8, 9, 11, 12, 13],
+      "width": [7, 0, 1, 3, 2, 13, 11, 12, 10, 4, 5, 6, 8, 9],
+      "nodes": [7, 4, 10, 0, 1, 2, 3, 5, 6, 8, 9, 11, 12, 13],
+      "greedy": [7, 4, 0, 10, 1, 2, 3, 5, 6, 8, 9, 11, 12, 13]
+    },
+    "costs": {
+      "printed": {"hits": 0, "tests": 391, "nodes": 4572, "width": 9525888, "ns": 1443385},
+      "frozen_calibrated": {"hits": 0, "tests": 191, "nodes": 2024, "width": 2918448, "ns": 515598},
+      "frozen_nodes": {"hits": 0, "tests": 152, "nodes": 1760, "width": 3783811, "ns": 487278},
+      "frozen_width": {"hits": 0, "tests": 309, "nodes": 3685, "width": 1609032, "ns": 1054275},
+      "calibrated": {"hits": 0, "tests": 164, "nodes": 1832, "width": 3236791, "ns": 485082},
+      "width": {"hits": 0, "tests": 313, "nodes": 3696, "width": 1460805, "ns": 1086329},
+      "nodes": {"hits": 0, "tests": 152, "nodes": 1760, "width": 3783811, "ns": 487278},
+      "greedy": {"hits": 0, "tests": 164, "nodes": 1832, "width": 3236791, "ns": 485082}
+    }
+  },
+  {
+    "seed": 803,
+    "width": 64,
+    "n": 96,
+    "peak": 1796,
+    "model": {"order": [7, 0, 4, 10, 1, 2, 3, 5, 6, 8, 9, 11, 12, 13], "cost": 435083, "groups": 35, "coefficients": 573440},
+    "orders": {
+      "printed": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13],
+      "frozen_calibrated": [7, 0, 4, 9, 10, 1, 2, 3, 5, 6, 8, 11, 12, 13],
+      "frozen_nodes": [7, 4, 10, 0, 1, 2, 3, 5, 6, 8, 9, 11, 12, 13],
+      "frozen_width": [9, 0, 3, 2, 7, 13, 12, 10, 4, 1, 5, 6, 8, 11],
+      "calibrated": [7, 0, 4, 10, 1, 2, 3, 5, 6, 8, 9, 11, 12, 13],
+      "width": [7, 0, 1, 13, 12, 10, 4, 2, 3, 5, 6, 8, 9, 11],
+      "nodes": [7, 0, 4, 10, 1, 2, 3, 5, 6, 8, 9, 11, 12, 13],
+      "greedy": [7, 0, 4, 10, 1, 2, 3, 5, 6, 8, 9, 11, 12, 13]
+    },
+    "costs": {
+      "printed": {"hits": 0, "tests": 356, "nodes": 4123, "width": 15777610, "ns": 1348463},
+      "frozen_calibrated": {"hits": 0, "tests": 175, "nodes": 1780, "width": 2242332, "ns": 452210},
+      "frozen_nodes": {"hits": 0, "tests": 153, "nodes": 1788, "width": 4188102, "ns": 515179},
+      "frozen_width": {"hits": 0, "tests": 269, "nodes": 3111, "width": 1473910, "ns": 881001},
+      "calibrated": {"hits": 0, "tests": 166, "nodes": 1708, "width": 2240622, "ns": 435083},
+      "width": {"hits": 0, "tests": 202, "nodes": 2233, "width": 1089076, "ns": 600140},
+      "nodes": {"hits": 0, "tests": 166, "nodes": 1708, "width": 2240622, "ns": 435083},
+      "greedy": {"hits": 0, "tests": 166, "nodes": 1708, "width": 2240622, "ns": 435083}
+    }
+  },
+  {
+    "seed": 804,
+    "width": 256,
+    "n": 96,
+    "peak": 7172,
+    "model": {"order": [7, 4, 0, 10, 1, 2, 3, 5, 6, 8, 9, 11, 12, 13], "cost": 452171, "groups": 35, "coefficients": 573440},
+    "orders": {
+      "printed": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13],
+      "frozen_calibrated": [7, 0, 4, 9, 10, 1, 2, 3, 5, 6, 8, 11, 12, 13],
+      "frozen_nodes": [7, 4, 10, 0, 1, 2, 3, 5, 6, 8, 9, 11, 12, 13],
+      "frozen_width": [9, 0, 3, 2, 7, 13, 12, 10, 4, 1, 5, 6, 8, 11],
+      "calibrated": [7, 4, 0, 10, 1, 2, 3, 5, 6, 8, 9, 11, 12, 13],
+      "width": [7, 0, 3, 11, 12, 4, 2, 1, 5, 6, 8, 9, 10, 13],
+      "nodes": [7, 4, 10, 0, 1, 2, 3, 5, 6, 8, 9, 11, 12, 13],
+      "greedy": [7, 4, 0, 10, 1, 2, 3, 5, 6, 8, 9, 11, 12, 13]
+    },
+    "costs": {
+      "printed": {"hits": 0, "tests": 358, "nodes": 4221, "width": 139016210, "ns": 1952315},
+      "frozen_calibrated": {"hits": 0, "tests": 177, "nodes": 1830, "width": 3695620, "ns": 473255},
+      "frozen_nodes": {"hits": 0, "tests": 146, "nodes": 1652, "width": 4766792, "ns": 466429},
+      "frozen_width": {"hits": 0, "tests": 268, "nodes": 3103, "width": 6950937, "ns": 870546},
+      "calibrated": {"hits": 0, "tests": 155, "nodes": 1682, "width": 4089283, "ns": 452171},
+      "width": {"hits": 0, "tests": 215, "nodes": 2298, "width": 749750, "ns": 604440},
+      "nodes": {"hits": 0, "tests": 146, "nodes": 1652, "width": 4766792, "ns": 466429},
+      "greedy": {"hits": 0, "tests": 155, "nodes": 1682, "width": 4089283, "ns": 452171}
+    }
+  },
+  {
+    "seed": 805,
+    "width": 1024,
+    "n": 96,
+    "peak": 28673,
+    "model": {"order": [7, 0, 4, 10, 1, 2, 3, 5, 6, 8, 9, 11, 12, 13], "cost": 523028, "groups": 35, "coefficients": 573440},
+    "orders": {
+      "printed": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13],
+      "frozen_calibrated": [7, 0, 4, 9, 10, 1, 2, 3, 5, 6, 8, 11, 12, 13],
+      "frozen_nodes": [7, 4, 10, 0, 1, 2, 3, 5, 6, 8, 9, 11, 12, 13],
+      "frozen_width": [9, 0, 3, 2, 7, 13, 12, 10, 4, 1, 5, 6, 8, 11],
+      "calibrated": [7, 0, 4, 10, 1, 2, 3, 5, 6, 8, 9, 11, 12, 13],
+      "width": [7, 0, 1, 3, 13, 4, 10, 2, 5, 6, 8, 9, 11, 12],
+      "nodes": [7, 4, 10, 0, 1, 2, 3, 5, 6, 8, 9, 11, 12, 13],
+      "greedy": [7, 0, 4, 10, 1, 2, 3, 5, 6, 8, 9, 11, 12, 13]
+    },
+    "costs": {
+      "printed": {"hits": 0, "tests": 349, "nodes": 4081, "width": 2141598875, "ns": 9119757},
+      "frozen_calibrated": {"hits": 0, "tests": 190, "nodes": 1994, "width": 5416019, "ns": 538928},
+      "frozen_nodes": {"hits": 0, "tests": 155, "nodes": 1820, "width": 6557592, "ns": 540401},
+      "frozen_width": {"hits": 0, "tests": 280, "nodes": 3287, "width": 56621872, "ns": 1127129},
+      "calibrated": {"hits": 0, "tests": 178, "nodes": 1912, "width": 5544319, "ns": 523028},
+      "width": {"hits": 0, "tests": 230, "nodes": 2404, "width": 2969861, "ns": 659692},
+      "nodes": {"hits": 0, "tests": 155, "nodes": 1820, "width": 6557592, "ns": 540401},
+      "greedy": {"hits": 0, "tests": 178, "nodes": 1912, "width": 5544319, "ns": 523028}
+    }
+  }
+]

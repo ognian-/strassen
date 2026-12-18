@@ -1,0 +1,116 @@
+{
+  "courtois-bard-hulme": {
+    "counts": [[7, 3, 18], [7, 6, 5678], [8, 3, 117949], [8, 4, 91398], [8, 5, 159214], [9, 2, 769809]],
+    "catalogue": {"rank_two": 36944, "productive": 90509, "planes": 752260, "three_productive": 5576, "one_short": 1230, "completed": 0, "single_checks": 0},
+    "three_spaces": []
+  },
+  "laderman": {
+    "counts": [[7, 6, 3886], [8, 3, 71330], [8, 4, 70476], [8, 5, 151652], [9, 2, 846722]],
+    "catalogue": {"rank_two": 26494, "productive": 60850, "planes": 527298, "three_productive": 7192, "one_short": 11472, "completed": 0, "single_checks": 0},
+    "three_spaces": []
+  },
+  "oh-kim-moon": {
+    "counts": [[6, 0, 2], [7, 3, 17], [7, 6, 6344], [8, 3, 110275], [8, 4, 95459], [8, 5, 162628], [9, 2, 769341]],
+    "catalogue": {"rank_two": 45164, "productive": 107733, "planes": 938946, "three_productive": 3961, "one_short": 948, "completed": 0, "single_checks": 0},
+    "three_spaces": [
+      {"mask": 3681477, "ranks": [6, 6, 6], "axis": 0, "tried": 971424, "rank_tests": 11198, "inside": 1, "weights": {"1": 3868, "2": 19}},
+      {"mask": 3747009, "ranks": [6, 6, 6], "axis": 2, "tried": 708004, "rank_tests": 3857, "inside": 0, "weights": {"1": 3906, "3": 1, "2": 30}}
+    ]
+  },
+  "smirnov": {
+    "counts": [[6, 0, 5], [7, 3, 4], [7, 6, 8692], [8, 3, 115174], [8, 4, 105205], [8, 5, 193380], [9, 2, 721606]],
+    "catalogue": {"rank_two": 62529, "productive": 148250, "planes": 1294714, "three_productive": 12009, "one_short": 1025, "completed": 0, "single_checks": 0},
+    "three_spaces": [
+      {"mask": 3508508, "ranks": [6, 6, 6], "axis": 0, "tried": 460793, "rank_tests": 2122, "inside": 0, "weights": {"1": 3915, "2": 27}},
+      {"mask": 4430626, "ranks": [6, 6, 6], "axis": 1, "tried": 193240, "rank_tests": 2085, "inside": 0, "weights": {"1": 3936, "3": 1, "2": 15}},
+      {"mask": 5796041, "ranks": [6, 6, 6], "axis": 0, "tried": 1466768, "rank_tests": 15506, "inside": 1, "weights": {"1": 3856, "2": 25}},
+      {"mask": 6055060, "ranks": [6, 6, 6], "axis": 1, "tried": 260744, "rank_tests": 1278, "inside": 0, "weights": {"2": 24, "1": 3921}},
+      {"mask": 6424419, "ranks": [6, 6, 6], "axis": 0, "tried": 1481363, "rank_tests": 15506, "inside": 1, "weights": {"1": 3856, "2": 25}}
+    ]
+  },
+  "smirnov-0": {
+    "counts": [[6, 0, 8], [7, 6, 6276], [8, 3, 93186], [8, 4, 101993], [8, 5, 160192], [9, 2, 782411]],
+    "catalogue": {"rank_two": 48007, "productive": 114368, "planes": 1046747, "three_productive": 14563, "one_short": 558, "completed": 0, "single_checks": 0},
+    "three_spaces": [
+      {"mask": 69483, "ranks": [6, 6, 6], "axis": 2, "tried": 766488, "rank_tests": 3700, "inside": 0, "weights": {"1": 3897, "2": 36}},
+      {"mask": 1757385, "ranks": [6, 6, 6], "axis": 0, "tried": 1332712, "rank_tests": 15518, "inside": 1, "weights": {"2": 24, "1": 3858}},
+      {"mask": 1765513, "ranks": [6, 6, 6], "axis": 0, "tried": 1184978, "rank_tests": 13526, "inside": 1, "weights": {"1": 3862, "2": 22}},
+      {"mask": 1765569, "ranks": [6, 6, 6], "axis": 0, "tried": 1181476, "rank_tests": 13516, "inside": 1, "weights": {"1": 3862, "2": 22}},
+      {"mask": 2230227, "ranks": [6, 6, 6], "axis": 0, "tried": 1323027, "rank_tests": 15518, "inside": 1, "weights": {"1": 3858, "2": 24}},
+      {"mask": 3508508, "ranks": [6, 6, 6], "axis": 0, "tried": 460793, "rank_tests": 2122, "inside": 0, "weights": {"1": 3915, "2": 27}},
+      {"mask": 4202339, "ranks": [6, 6, 6], "axis": 2, "tried": 856043, "rank_tests": 4897, "inside": 0, "weights": {"1": 3900, "2": 33, "3": 1}},
+      {"mask": 5959809, "ranks": [6, 6, 6], "axis": 0, "tried": 1087083, "rank_tests": 12841, "inside": 1, "weights": {"1": 3864, "2": 21}}
+    ]
+  },
+  "smirnov-1": {
+    "counts": [[6, 0, 9], [7, 6, 6446], [8, 3, 96968], [8, 4, 99841], [8, 5, 160189], [9, 2, 780613]],
+    "catalogue": {"rank_two": 49953, "productive": 117634, "planes": 1092118, "three_productive": 14102, "one_short": 413, "completed": 0, "single_checks": 0},
+    "three_spaces": [
+      {"mask": 69483, "ranks": [6, 6, 6], "axis": 2, "tried": 531460, "rank_tests": 2494, "inside": 0, "weights": {"1": 3909, "2": 30}},
+      {"mask": 1757385, "ranks": [6, 6, 6], "axis": 0, "tried": 1332712, "rank_tests": 15518, "inside": 1, "weights": {"2": 24, "1": 3858}},
+      {"mask": 1765513, "ranks": [6, 6, 6], "axis": 0, "tried": 1184978, "rank_tests": 13526, "inside": 1, "weights": {"1": 3862, "2": 22}},
+      {"mask": 1765569, "ranks": [6, 6, 6], "axis": 0, "tried": 1181476, "rank_tests": 13516, "inside": 1, "weights": {"1": 3862, "2": 22}},
+      {"mask": 1863829, "ranks": [6, 6, 6], "axis": 1, "tried": 766358, "rank_tests": 3700, "inside": 0, "weights": {"2": 36, "1": 3897}},
+      {"mask": 3508508, "ranks": [6, 6, 6], "axis": 0, "tried": 460793, "rank_tests": 2122, "inside": 0, "weights": {"1": 3915, "2": 27}},
+      {"mask": 4202339, "ranks": [6, 6, 6], "axis": 2, "tried": 856043, "rank_tests": 4897, "inside": 0, "weights": {"1": 3900, "2": 33, "3": 1}},
+      {"mask": 6059137, "ranks": [6, 6, 6], "axis": 1, "tried": 860609, "rank_tests": 4897, "inside": 0, "weights": {"2": 33, "1": 3900, "3": 1}},
+      {"mask": 6424419, "ranks": [6, 6, 6], "axis": 0, "tried": 1101044, "rank_tests": 12841, "inside": 1, "weights": {"1": 3864, "2": 21}}
+    ]
+  },
+  "smirnov-2": {
+    "counts": [[6, 0, 7], [7, 6, 5381], [8, 3, 84583], [8, 4, 101356], [8, 5, 150978], [9, 2, 801761]],
+    "catalogue": {"rank_two": 41932, "productive": 98946, "planes": 923667, "three_productive": 11678, "one_short": 345, "completed": 0, "single_checks": 0},
+    "three_spaces": [
+      {"mask": 69547, "ranks": [6, 6, 6], "axis": 2, "tried": 766488, "rank_tests": 3700, "inside": 0, "weights": {"1": 3897, "2": 36}},
+      {"mask": 2230195, "ranks": [6, 6, 6], "axis": 0, "tried": 1183732, "rank_tests": 13526, "inside": 1, "weights": {"1": 3862, "2": 22}},
+      {"mask": 2230227, "ranks": [6, 6, 6], "axis": 0, "tried": 1323027, "rank_tests": 15518, "inside": 1, "weights": {"1": 3858, "2": 24}},
+      {"mask": 3508508, "ranks": [6, 6, 6], "axis": 0, "tried": 460793, "rank_tests": 2122, "inside": 0, "weights": {"1": 3915, "2": 27}},
+      {"mask": 4202403, "ranks": [6, 6, 6], "axis": 2, "tried": 856043, "rank_tests": 4897, "inside": 0, "weights": {"1": 3900, "2": 33, "3": 1}},
+      {"mask": 5959745, "ranks": [6, 6, 6], "axis": 0, "tried": 1087083, "rank_tests": 12841, "inside": 1, "weights": {"1": 3864, "2": 21}},
+      {"mask": 6059073, "ranks": [6, 6, 6], "axis": 1, "tried": 860609, "rank_tests": 4897, "inside": 0, "weights": {"2": 33, "1": 3900, "3": 1}}
+    ]
+  },
+  "smirnov-3": {
+    "counts": [[6, 0, 9], [7, 6, 6974], [8, 3, 94480], [8, 4, 98886], [8, 5, 166111], [9, 2, 777606]],
+    "catalogue": {"rank_two": 53669, "productive": 127230, "planes": 1167017, "three_productive": 16563, "one_short": 501, "completed": 0, "single_checks": 0},
+    "three_spaces": [
+      {"mask": 69483, "ranks": [6, 6, 6], "axis": 2, "tried": 766488, "rank_tests": 3700, "inside": 0, "weights": {"1": 3897, "2": 36}},
+      {"mask": 1757385, "ranks": [6, 6, 6], "axis": 0, "tried": 1332712, "rank_tests": 15518, "inside": 1, "weights": {"2": 24, "1": 3858}},
+      {"mask": 1765513, "ranks": [6, 6, 6], "axis": 0, "tried": 1184978, "rank_tests": 13526, "inside": 1, "weights": {"1": 3862, "2": 22}},
+      {"mask": 1765569, "ranks": [6, 6, 6], "axis": 0, "tried": 1181476, "rank_tests": 13516, "inside": 1, "weights": {"1": 3862, "2": 22}},
+      {"mask": 2230227, "ranks": [6, 6, 6], "axis": 0, "tried": 1323027, "rank_tests": 15518, "inside": 1, "weights": {"1": 3858, "2": 24}},
+      {"mask": 2230243, "ranks": [6, 6, 6], "axis": 0, "tried": 1184573, "rank_tests": 13516, "inside": 1, "weights": {"1": 3862, "2": 22}},
+      {"mask": 3508508, "ranks": [6, 6, 6], "axis": 0, "tried": 460793, "rank_tests": 2122, "inside": 0, "weights": {"1": 3915, "2": 27}},
+      {"mask": 4202339, "ranks": [6, 6, 6], "axis": 2, "tried": 856043, "rank_tests": 4897, "inside": 0, "weights": {"1": 3900, "2": 33, "3": 1}},
+      {"mask": 5959809, "ranks": [6, 6, 6], "axis": 0, "tried": 1087083, "rank_tests": 12841, "inside": 1, "weights": {"1": 3864, "2": 21}}
+    ]
+  },
+  "smirnov-4": {
+    "counts": [[6, 0, 6], [7, 6, 5961], [8, 3, 86883], [8, 4, 103795], [8, 5, 156111], [9, 2, 791310]],
+    "catalogue": {"rank_two": 46591, "productive": 110154, "planes": 1023830, "three_productive": 13484, "one_short": 772, "completed": 0, "single_checks": 0},
+    "three_spaces": [
+      {"mask": 1757385, "ranks": [6, 6, 6], "axis": 0, "tried": 1332712, "rank_tests": 15518, "inside": 1, "weights": {"2": 24, "1": 3858}},
+      {"mask": 1765513, "ranks": [6, 6, 6], "axis": 0, "tried": 1184978, "rank_tests": 13526, "inside": 1, "weights": {"1": 3862, "2": 22}},
+      {"mask": 2230227, "ranks": [6, 6, 6], "axis": 0, "tried": 1323027, "rank_tests": 15518, "inside": 1, "weights": {"1": 3858, "2": 24}},
+      {"mask": 2230243, "ranks": [6, 6, 6], "axis": 0, "tried": 1184573, "rank_tests": 13516, "inside": 1, "weights": {"1": 3862, "2": 22}},
+      {"mask": 3508508, "ranks": [6, 6, 6], "axis": 0, "tried": 460793, "rank_tests": 2122, "inside": 0, "weights": {"1": 3915, "2": 27}},
+      {"mask": 4202339, "ranks": [6, 6, 6], "axis": 2, "tried": 856043, "rank_tests": 4897, "inside": 0, "weights": {"1": 3900, "2": 33, "3": 1}}
+    ]
+  },
+  "smirnov-5": {
+    "counts": [[6, 0, 10], [7, 6, 6838], [8, 3, 97781], [8, 4, 107270], [8, 5, 169310], [9, 2, 762857]],
+    "catalogue": {"rank_two": 53341, "productive": 125568, "planes": 1170158, "three_productive": 15886, "one_short": 660, "completed": 0, "single_checks": 0},
+    "three_spaces": [
+      {"mask": 69483, "ranks": [6, 6, 6], "axis": 2, "tried": 766488, "rank_tests": 3700, "inside": 0, "weights": {"1": 3897, "2": 36}},
+      {"mask": 1757385, "ranks": [6, 6, 6], "axis": 0, "tried": 1332712, "rank_tests": 15518, "inside": 1, "weights": {"2": 24, "1": 3858}},
+      {"mask": 1765513, "ranks": [6, 6, 6], "axis": 0, "tried": 1184978, "rank_tests": 13526, "inside": 1, "weights": {"1": 3862, "2": 22}},
+      {"mask": 1765569, "ranks": [6, 6, 6], "axis": 0, "tried": 1181476, "rank_tests": 13516, "inside": 1, "weights": {"1": 3862, "2": 22}},
+      {"mask": 2230131, "ranks": [6, 6, 6], "axis": 0, "tried": 1183732, "rank_tests": 13526, "inside": 1, "weights": {"1": 3862, "2": 22}},
+      {"mask": 2230227, "ranks": [6, 6, 6], "axis": 0, "tried": 1323027, "rank_tests": 15518, "inside": 1, "weights": {"1": 3858, "2": 24}},
+      {"mask": 3508508, "ranks": [6, 6, 6], "axis": 0, "tried": 460793, "rank_tests": 2122, "inside": 0, "weights": {"1": 3915, "2": 27}},
+      {"mask": 4202339, "ranks": [6, 6, 6], "axis": 2, "tried": 856043, "rank_tests": 4897, "inside": 0, "weights": {"1": 3900, "2": 33, "3": 1}},
+      {"mask": 5959809, "ranks": [6, 6, 6], "axis": 0, "tried": 1087083, "rank_tests": 12841, "inside": 1, "weights": {"1": 3864, "2": 21}},
+      {"mask": 6059137, "ranks": [6, 6, 6], "axis": 1, "tried": 860609, "rank_tests": 4897, "inside": 0, "weights": {"2": 33, "1": 3900, "3": 1}}
+    ]
+  }
+}
