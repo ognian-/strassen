@@ -87,7 +87,7 @@ def schedule(config, ts):
     return emit(label(shapes(8)[index]), order, z, y, patch, moves, describe(config)[0])
 
 
-def emit(t, order, z, y, patch, moves, expected):
+def emit(t, order, z, y, patch, moves, expected, *, centres=None):
     n = len(order)
     prog = Program(n)
     wires = {}
@@ -105,7 +105,7 @@ def emit(t, order, z, y, patch, moves, expected):
         return m
 
     roots = {}
-    for neg in (0, y) if y else (0,):
+    for neg in centres if centres is not None else ((0, y) if y else (0,)):
         make(t, neg)
         roots[neg] = prog.scale(wires[(1 << n) - 1, neg], -1)
     if patch:

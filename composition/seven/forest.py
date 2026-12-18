@@ -124,8 +124,13 @@ def optimize(forms, limit):
 
 def nested(rows, axis, limit=5):
     forms = sorted(set(map(orient, rows)))
+    return assemble(rows, axis, *optimize(forms, limit))
+
+
+def assemble(rows, axis, gain, forest, trials=0, other=()):
+    """Emit the signed forest once the component choices are fixed."""
+    forms = sorted(set(map(orient, rows)))
     width = len(forms[0])
-    gain, forest, trials, other = optimize(forms, limit)
     gates = []
 
     def add(a, b):

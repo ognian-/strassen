@@ -6,6 +6,15 @@ that test and extend it.
 
 ## Read first
 
+- [Gadget composition IX](composition/campaign9.md) excludes eleven-product
+  substitutions on ten hosts and constructs rank-two witnesses that
+  travel around every lifting loop in two examples. It improves twelve
+  forest circuits, tests crossing sums on Walsh trees and measures
+  the cost of planning arithmetic schedules.
+- [Campaign IX on prime digit geometry](composition/campaign9_digits_results.md)
+  certifies nine isolated decimal primes and tracks 85,704 labelled
+  squares across six bases. It distinguishes a surviving square from
+  a pair of endpoints that stay two digit changes apart.
 - [Campaign IX proposal on prime digits](composition/campaign9_digits.md)
   follows the same prime through six bases and tests which patterns
   survive a sieve. A Walsh pilot counts prime neighbours across four
