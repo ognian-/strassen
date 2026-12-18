@@ -29,9 +29,14 @@ def library(rows):
 def solve(rows, cap=200000, extra=()):
     """Minimize the number of additions over a closed alphabet, including internal overlaps."""
     base = compile_rows(rows)[0]
-    width = len(rows[0])
     vectors = library(rows)
     vectors += sorted(set(extra) - set(vectors))
+    return optimize_alphabet(rows, vectors, base, cap)
+
+
+def optimize_alphabet(rows, vectors, base, cap):
+    """Close a signed alphabet starting from a feasible incumbent circuit."""
+    width = len(rows[0])
     ids = {v: i for i, v in enumerate(vectors)}
     inputs = sum(1 << j for j, v in enumerate(vectors) if sum(map(abs, v)) == 1)
     if inputs.bit_count() != width:

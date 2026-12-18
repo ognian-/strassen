@@ -58,7 +58,7 @@ def radius(m):
     return best or [0] * 16
 
 
-def schedule(roots, patch, moves, setup, z, line):
+def schedule(roots, patch, moves, setup, z, line, *, tree=T):
     values = map(int, line.split())
     path = []
     for _ in range(next(values)):
@@ -67,7 +67,7 @@ def schedule(roots, patch, moves, setup, z, line):
         path.append((x, v, (x, v, m, s)))
     if list(values):
         raise ArithmeticError("path")
-    return emit(T, ORDER, z, 0, patch, path, setup, centres=roots)
+    return emit(tree, ORDER, z, 0, patch, path, setup, centres=roots)
 
 
 def experiment(exe, roots, patch):

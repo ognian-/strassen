@@ -13,10 +13,10 @@ from ..eight.corrections import orbit_signature
 from ..eight.matrix import encode, hosts
 
 
-def build(folder, stem):
+def build(folder, stem, source=Path(__file__).parent):
     exe = Path(folder) / stem
     command(
-        ["g++", "-O3", "-std=c++17", Path(__file__).with_name(stem + ".cpp"), "-o", exe], check=True
+        ["g++", "-O3", "-std=c++17", source / (stem + ".cpp"), "-o", exe], check=True
     )
     return exe
 

@@ -6,6 +6,13 @@ that test and extend it.
 
 ## Read first
 
+- [Gadget composition X](composition/campaign10.md) excludes twelve-product
+  substitutions on thirteen hosts and saves an addition on Smirnov walk 2.
+  It extends rank-two transport to nine presentations and rules out 55
+  operations in 110,592 Walsh tree placements.
+- [Campaign X on digit cycles and Work2](composition/campaign10_digits.md)
+  finds loops invisible to signed carry totals in six bases, computes
+  the integral carry map and tests which loops survive rotation relations.
 - [Gadget composition IX](composition/campaign9.md) excludes eleven-product
   substitutions on ten hosts and constructs rank-two witnesses that
   travel around every lifting loop in two examples. It improves twelve

@@ -1,0 +1,15 @@
+{
+  "courtois-bard-hulme": {"open": [], "low": 4117, "excluded": 1284907, "classes": 24522340, "pairs": 257234937, "joins": 808732, "triples": 196269},
+  "courtois-bard-hulme-edit": {"open": [], "low": 4388, "excluded": 1278181, "classes": 24084206, "pairs": 248785129, "joins": 736180, "triples": 179137},
+  "laderman": {"open": [], "low": 0, "excluded": 1325036, "classes": 28830004, "pairs": 344080044, "joins": 625008, "triples": 255960},
+  "oh-kim-moon": {"open": [], "low": 1231, "excluded": 1294629, "classes": 26150063, "pairs": 287779773, "joins": 800866, "triples": 227062},
+  "oh-kim-moon-edit": {"open": [], "low": 1482, "excluded": 1297888, "classes": 25860569, "pairs": 281390057, "joins": 549572, "triples": 152133},
+  "smirnov": {"open": [], "low": 1641, "excluded": 1274776, "classes": 25334128, "pairs": 273598505, "joins": 1108968, "triples": 363051},
+  "smirnov-edit": {"open": [], "low": 1817, "excluded": 1289652, "classes": 25913646, "pairs": 282715482, "joins": 983397, "triples": 312433},
+  "smirnov-0": {"open": [], "low": 979, "excluded": 1298949, "classes": 27582787, "pairs": 315379264, "joins": 858829, "triples": 277770},
+  "smirnov-1": {"open": [], "low": 779, "excluded": 1296951, "classes": 27365537, "pairs": 310064642, "joins": 801907, "triples": 254251},
+  "smirnov-2": {"open": [], "low": 515, "excluded": 1304963, "classes": 28116469, "pairs": 324000125, "joins": 716573, "triples": 217515},
+  "smirnov-3": {"open": [], "low": 578, "excluded": 1296199, "classes": 27297626, "pairs": 308822095, "joins": 867487, "triples": 277934},
+  "smirnov-4": {"open": [], "low": 529, "excluded": 1300865, "classes": 27769503, "pairs": 317852538, "joins": 860497, "triples": 278009},
+  "smirnov-5": {"open": [], "low": 439, "excluded": 1292639, "classes": 27511553, "pairs": 314928797, "joins": 929746, "triples": 309733}
+}

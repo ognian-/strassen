@@ -8,7 +8,9 @@ struct Work {
   long long classes = 0, pairs = 0, joins = 0, checks = 0;
 };
 using Row = std::pair<Matrix, Family>;
-int test(Cut &cut, Basis &b, Work &work) {
+int test(Cut &cut, Basis &b, Work &work, int budget = 10) {
+  int slack = budget - b.rank;
+  assert(slack >= 1);
   int r = b.rank, n = 1;
   U space[512] = {}, two[512];
   int count = 0;
@@ -19,7 +21,7 @@ int test(Cut &cut, Basis &b, Work &work) {
       for (int j = 0; j < n; j++) {
         U x = space[j + n] = space[j] ^ v;
         int rank = cut.rank(x);
-        if (rank <= 11 - r)
+        if (rank <= slack + 1)
           low.add(x);
         if (rank == 1)
           in.add(x);
@@ -30,12 +32,12 @@ int test(Cut &cut, Basis &b, Work &work) {
     }
   if (low.rank < r)
     return 3;
-  if (r < 8 || in.rank == r)
+  if (slack > 2 || in.rank == r)
     return 0;
   int need = r + 1 - in.rank;
-  if (r == 9 && count * 2 < need * (need - 1))
+  if (slack == 1 && count * 2 < need * (need - 1))
     return 4;
-  if (r == 8 && in.rank == r - 1)
+  if (slack == 2 && in.rank == r - 1)
     return 0;
   for (auto v : b.pivot)
     if (v) {
@@ -53,13 +55,13 @@ int test(Cut &cut, Basis &b, Work &work) {
     int d = a.differences.rank;
     if (d == r)
       return 0;
-    if (r == 8 && d == r - 1)
+    if (slack == 2 && d == r - 1)
       for (int i = 1; i < n; i++)
         if (outside(a.differences, space[i]) &&
             mrank(a.point ^ cut.matrix(space[i])) <= 2)
           return 0;
   }
-  if (r == 9)
+  if (slack == 1)
     return 5;
   std::vector<Row> rows(f.begin(), f.end());
   std::sort(rows.begin(), rows.end(), [](auto &a, auto &b) {

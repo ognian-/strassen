@@ -9,15 +9,15 @@ from ..prime_search import eligible_masks, score, segmented, sieve, verify
 from ..six.yields import BUDGET, CONSTANTS, LENGTH, SMALL, base, timeit
 
 
-def run(times, inputs):
-    old = json.loads((ARCHIVE / "primes.json").read_text())
+def run(times, inputs, *, archive=ARCHIVE, frozen_start=240, starts=(272, 304)):
+    old = json.loads((archive / "primes.json").read_text())
     data = []
     for degree in (4, 5):
-        frozen = next(x for x in old if x["degree"] == degree and x["start"] == 240)["selected"][
+        frozen = next(x for x in old if x["degree"] == degree and x["start"] == frozen_start)["selected"][
             "union"
         ]["constants"]
         good = [c for c in CONSTANTS if degree == 4 or gcd(c, 15) == 1]
-        for start in (272, 304):
+        for start in starts:
             t = Counter()
             bases = [base(degree, x) for x in range(start, start + LENGTH)]
 
