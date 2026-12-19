@@ -1,0 +1,20 @@
+[
+  {"batch": "box", "mode": "width", "base": 325786, "delta": -303696, "ties": 6227020800, "length": 98305, "nonzero": 16489, "bits": 25},
+  {"batch": "box", "mode": "calibrated", "base": 86724, "delta": -24092, "ties": 6227020800, "length": 98305, "nonzero": 16489, "bits": 19},
+  {"batch": "late", "mode": "width", "base": 34829904, "delta": -33623470, "ties": 39916800, "length": 98305, "nonzero": 89088, "bits": 24},
+  {"batch": "late", "mode": "calibrated", "base": 1654464, "delta": -1310256, "ties": 6227020800, "length": 98305, "nonzero": 89088, "bits": 19},
+  {"batch": "shift", "mode": "width", "base": 324103, "delta": 0, "ties": 6227020800, "length": 98305, "nonzero": 17495, "bits": 25},
+  {"batch": "shift", "mode": "calibrated", "base": 86582, "delta": 0, "ties": 6227020800, "length": 98305, "nonzero": 17495, "bits": 19},
+  {"batch": "mixed", "mode": "width", "base": 11794183, "delta": -11197638, "ties": 362880, "length": 98305, "nonzero": 90160, "bits": 24},
+  {"batch": "mixed", "mode": "calibrated", "base": 609378, "delta": -410768, "ties": 479001600, "length": 98305, "nonzero": 90160, "bits": 18},
+  {"batch": "perturb0", "mode": "width", "base": 2785278, "delta": -2771799, "ties": 40320, "length": 98305, "nonzero": 92801, "bits": 24},
+  {"batch": "perturb0", "mode": "calibrated", "base": 386031, "delta": -219542, "ties": 362880, "length": 98305, "nonzero": 92801, "bits": 19},
+  {"batch": "perturb1", "mode": "width", "base": 8971206, "delta": -8367707, "ties": 720, "length": 98305, "nonzero": 95001, "bits": 24},
+  {"batch": "perturb1", "mode": "calibrated", "base": 620347, "delta": -374334, "ties": 3628800, "length": 98305, "nonzero": 95032, "bits": 19},
+  {"batch": "perturb2", "mode": "width", "base": 2193373, "delta": -2023236, "ties": 720, "length": 98305, "nonzero": 94321, "bits": 23},
+  {"batch": "perturb2", "mode": "calibrated", "base": 387749, "delta": -191072, "ties": 362880, "length": 98305, "nonzero": 94408, "bits": 19},
+  {"batch": "perturb3", "mode": "width", "base": 2746366, "delta": -2446324, "ties": 120, "length": 98305, "nonzero": 94593, "bits": 23},
+  {"batch": "perturb3", "mode": "calibrated", "base": 367189, "delta": -170523, "ties": 362880, "length": 98305, "nonzero": 94553, "bits": 19},
+  {"batch": "perturb4", "mode": "width", "base": 5133789, "delta": -4689761, "ties": 720, "length": 98305, "nonzero": 94977, "bits": 23},
+  {"batch": "perturb4", "mode": "calibrated", "base": 495284, "delta": -284897, "ties": 362880, "length": 98305, "nonzero": 94977, "bits": 19}
+]

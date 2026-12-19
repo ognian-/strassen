@@ -6,6 +6,10 @@ that test and extend it.
 
 ## Read first
 
+- [Campaign XVII on recovering optimal plans](composition/campaign17.md)
+  proves that the Jones graph can require degree thirteen, compares
+  adaptive and fixed Hadamard measurements, and gives [exact direction
+  record costs](composition/campaign17_math.md) for all copy counts.
 - [Campaign XVII assessment of the four-line proposal](composition/campaign17_plan.md)
   finds two Jones batches that need different test orders despite matching
   pair counts. Two parity bits recover an optimal move tree across the
