@@ -6,6 +6,13 @@ that test and extend it.
 
 ## Read first
 
+- [Gadget composition XV](composition/campaign15.md) saves one product
+  on 31 partial output requests and excludes another 93,165 binary
+  substitution windows.
+- [Campaign XV on unequal direction groups, Fox H and restricted unions](composition/campaign15_math.md)
+  proves the two-copy cost of preserving records for every partition,
+  certifies a five-mode collision and finds an optimal shared decision
+  order for 240 union tables.
 - [Gadget composition XIV](composition/campaign14.md) compares 41 programs
   at 66 additions and excludes 12,952 more binary substitution windows.
 - [Campaign XIV on direction records, Fox H and restricted unions](composition/campaign14_math.md)

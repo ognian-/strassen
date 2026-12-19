@@ -51,7 +51,10 @@ bool gains(std::map<Matrix, Family> &f, const Basis &inside) {
   return std::adjacent_find(sums.begin(), sums.end()) != sums.end();
 }
 
-bool spans(Probe &q, bool flip, int rank, decltype(&gains) criterion = gains) {
+using ProjectedCheck = bool (*)(const std::map<Matrix, Family> &, const Basis &,
+                                const std::vector<Matrix> &, const Basis &);
+bool spans(Probe &q, bool flip, int rank, decltype(&gains) criterion = gains,
+           ProjectedCheck complete = nullptr) {
   auto point = [&](U x) {
     Matrix y = q.c.matrix(x);
     return flip ? transpose9(y) : y;
@@ -111,7 +114,7 @@ bool spans(Probe &q, bool flip, int rank, decltype(&gains) criterion = gains) {
       low.add(x);
     if (low.rank < 5)
       return false;
-    if (q.one_space.rank >= 2)
+    if (q.one_space.rank >= (complete ? 3 : 2))
       return true;
     auto project = [&](Matrix y) {
       return y ^ outer(v, (y >> (9 * __builtin_ctz(v))) & 511);
@@ -128,7 +131,7 @@ bool spans(Probe &q, bool flip, int rank, decltype(&gains) criterion = gains) {
     for (auto [x, z] : pairs)
       if (one(project(z)))
         inside.add(x);
-    if (inside.rank >= 2)
+    if (inside.rank >= (complete ? 3 : 2))
       return true;
     catalogues++;
     std::map<Matrix, Family> f;
@@ -136,7 +139,14 @@ bool spans(Probe &q, bool flip, int rank, decltype(&gains) criterion = gains) {
       for (auto [x, z] : *list)
         if (outside(inside, x))
           catalogue(project(z), x, piv, f, inside);
-    return criterion(f, inside);
+    if (inside.rank < 2 && !criterion(f, inside))
+      return false;
+    if (!complete)
+      return true;
+    std::vector<Matrix> projected;
+    for (auto y : rows)
+      projected.push_back(project(y));
+    return complete(f, inside, projected, q.b);
   };
   Basis accepted;
   U span[512] = {};
