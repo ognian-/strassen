@@ -6,6 +6,9 @@ that test and extend it.
 
 ## Read first
 
+- [Campaign XIV assessment of direction copying](composition/campaign14_wires.md)
+  closes both two-copy gaps and extends the wire calculation to
+  arbitrary partitions of the directions retained at the point site.
 - [Gadget composition XIII](composition/campaign13.md) reaches 66 additions
   with 23 products and supplies an evaluator for all 511 output requests.
 - [Campaign XIII on direction labels, set unions and Fox H](composition/campaign13_math.md)
