@@ -1,0 +1,282 @@
+{
+  "walsh": {
+    "comb_fixed_best": [[false, false, false, 549], [false, false, true, 286], [false, true, false, 172], [false, true, true, 88], [true, false, false, 132], [true, true, false, 60]],
+    "screens": {
+      "fixed": {"probes": [195, 216], "clique": [0, 2, 20], "required": 320, "differences": 37, "flagged": 1170},
+      "best": {"probes": [129, 90, 108], "clique": [0, 2, 4, 9, 57], "required": 374, "differences": 55, "flagged": 1157},
+      "either": {"probes": [129, 90, 108], "clique": [0, 2, 4, 9, 19], "required": 606, "differences": 63, "flagged": 1157},
+      "all": {"probes": [132, 10, 144, 34, 192], "clique": [0, 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 52, 116], "required": 1287, "differences": 91, "flagged": 1287}
+    },
+    "depth_classes": 85,
+    "unequal_cost_collisions": 758,
+    "collision": [[2, 5, 15, 15], [11, 5, 16, 15]]
+  },
+  "trees": [
+    {"leaves": 2, "trees": 1, "edges": 0, "squares": 0, "pentagons": 0, "combs_by_pair": [1], "changed_edges": 0, "equal_endpoint_edges": 0, "charts": 0, "grafts": 0, "comb_grafts": 0},
+    {"leaves": 3, "trees": 2, "edges": 1, "squares": 0, "pentagons": 0, "combs_by_pair": [1, 1], "changed_edges": 1, "equal_endpoint_edges": 0, "charts": 2, "grafts": 2, "comb_grafts": 2},
+    {"leaves": 4, "trees": 5, "edges": 5, "squares": 0, "pentagons": 1, "combs_by_pair": [1, 2, 1], "changed_edges": 4, "equal_endpoint_edges": 1, "charts": 5, "grafts": 10, "comb_grafts": 8},
+    {"leaves": 5, "trees": 14, "edges": 21, "squares": 3, "pentagons": 6, "combs_by_pair": [1, 3, 3, 1], "changed_edges": 12, "equal_endpoint_edges": 2, "charts": 9, "grafts": 42, "comb_grafts": 24},
+    {
+      "leaves": 6,
+      "trees": 42,
+      "edges": 84,
+      "squares": 28,
+      "pentagons": 28,
+      "combs_by_pair": [1, 4, 6, 4, 1],
+      "changed_edges": 32,
+      "equal_endpoint_edges": 5,
+      "charts": 14,
+      "grafts": 168,
+      "comb_grafts": 64
+    },
+    {
+      "leaves": 7,
+      "trees": 132,
+      "edges": 330,
+      "squares": 180,
+      "pentagons": 120,
+      "combs_by_pair": [1, 5, 10, 10, 5, 1],
+      "changed_edges": 80,
+      "equal_endpoint_edges": 14,
+      "charts": 20,
+      "grafts": 660,
+      "comb_grafts": 160
+    },
+    {
+      "leaves": 8,
+      "trees": 429,
+      "edges": 1287,
+      "squares": 990,
+      "pentagons": 495,
+      "combs_by_pair": [1, 6, 15, 20, 15, 6, 1],
+      "changed_edges": 192,
+      "equal_endpoint_edges": 42,
+      "charts": 27,
+      "grafts": 2574,
+      "comb_grafts": 384
+    }
+  ],
+  "trade": {
+    "unit": {"first_arity": 14, "difference_5_11": -2, "adjacent": [0, 0, 0, 1, -1, 0, 0, 0, 0, -1, 1, 0, 0], "common_plan_excess": 1},
+    "nodes": {"first_arity": 14, "difference_5_11": -31, "adjacent": [0, 0, 0, 12, -12, 0, 0, 0, 0, -19, 19, 0, 0], "common_plan_excess": 12}
+  },
+  "batches": [
+    {
+      "name": "box",
+      "mode": "width",
+      "cost": 22090,
+      "order": [7, 0, 1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13],
+      "ties": 6227020800,
+      "dense": 393220,
+      "anchored": 204,
+      "previous": 131916,
+      "current": 786444,
+      "local": 204
+    },
+    {
+      "name": "box",
+      "mode": "calibrated",
+      "cost": 62632,
+      "order": [7, 0, 1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13],
+      "ties": 6227020800,
+      "dense": 393220,
+      "anchored": 204,
+      "previous": 131916,
+      "current": 786444,
+      "local": 204
+    },
+    {
+      "name": "late",
+      "mode": "width",
+      "cost": 1206434,
+      "order": [13, 11, 12, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+      "ties": 39916800,
+      "dense": 393220,
+      "anchored": 1044,
+      "previous": 712708,
+      "current": 5508,
+      "local": 852
+    },
+    {
+      "name": "late",
+      "mode": "calibrated",
+      "cost": 344208,
+      "order": [10, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13],
+      "ties": 6227020800,
+      "dense": 393220,
+      "anchored": 1044,
+      "previous": 712708,
+      "current": 5508,
+      "local": 852
+    },
+    {
+      "name": "shift",
+      "mode": "width",
+      "cost": 324103,
+      "order": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13],
+      "ties": 6227020800,
+      "dense": 393220,
+      "anchored": 300,
+      "previous": 139964,
+      "current": 634892,
+      "local": 260
+    },
+    {
+      "name": "shift",
+      "mode": "calibrated",
+      "cost": 86582,
+      "order": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13],
+      "ties": 6227020800,
+      "dense": 393220,
+      "anchored": 260,
+      "previous": 139964,
+      "current": 580620,
+      "local": 212
+    },
+    {
+      "name": "mixed",
+      "mode": "width",
+      "cost": 596545,
+      "order": [3, 0, 13, 11, 12, 1, 2, 4, 5, 6, 7, 8, 9, 10],
+      "ties": 362880,
+      "dense": 393220,
+      "anchored": 1404,
+      "previous": 721284,
+      "current": 786444,
+      "local": 1164
+    },
+    {
+      "name": "mixed",
+      "mode": "calibrated",
+      "cost": 198610,
+      "order": [0, 10, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13],
+      "ties": 479001600,
+      "dense": 393220,
+      "anchored": 1364,
+      "previous": 721284,
+      "current": 782348,
+      "local": 1116
+    },
+    {
+      "name": "perturb0",
+      "mode": "width",
+      "cost": 13479,
+      "order": [3, 1, 7, 2, 11, 4, 0, 5, 6, 8, 9, 10, 12, 13],
+      "ties": 40320,
+      "dense": 393220,
+      "anchored": 15404,
+      "previous": 742412,
+      "current": 382460,
+      "local": 14852
+    },
+    {
+      "name": "perturb0",
+      "mode": "calibrated",
+      "cost": 166489,
+      "order": [7, 3, 4, 1, 2, 0, 5, 6, 8, 9, 10, 11, 12, 13],
+      "ties": 362880,
+      "dense": 393220,
+      "anchored": 15404,
+      "previous": 742412,
+      "current": 382308,
+      "local": 14852
+    },
+    {
+      "name": "perturb1",
+      "mode": "width",
+      "cost": 603499,
+      "order": [3, 0, 1, 2, 7, 13, 10, 12, 4, 5, 6, 8, 9, 11],
+      "ties": 720,
+      "dense": 393220,
+      "anchored": 14636,
+      "previous": 760012,
+      "current": 377980,
+      "local": 14316
+    },
+    {
+      "name": "perturb1",
+      "mode": "calibrated",
+      "cost": 246013,
+      "order": [7, 3, 10, 4, 0, 1, 2, 5, 6, 8, 9, 11, 12, 13],
+      "ties": 3628800,
+      "dense": 393220,
+      "anchored": 14596,
+      "previous": 760260,
+      "current": 377804,
+      "local": 14292
+    },
+    {
+      "name": "perturb2",
+      "mode": "width",
+      "cost": 170137,
+      "order": [3, 0, 1, 2, 13, 11, 10, 4, 5, 6, 7, 8, 9, 12],
+      "ties": 720,
+      "dense": 393220,
+      "anchored": 15932,
+      "previous": 754572,
+      "current": 382764,
+      "local": 15596
+    },
+    {
+      "name": "perturb2",
+      "mode": "calibrated",
+      "cost": 196677,
+      "order": [7, 3, 0, 4, 10, 1, 2, 5, 6, 8, 9, 11, 12, 13],
+      "ties": 362880,
+      "dense": 393220,
+      "anchored": 15940,
+      "previous": 755268,
+      "current": 382556,
+      "local": 15596
+    },
+    {
+      "name": "perturb3",
+      "mode": "width",
+      "cost": 300042,
+      "order": [3, 0, 1, 2, 7, 11, 10, 13, 4, 5, 6, 8, 9, 12],
+      "ties": 120,
+      "dense": 393220,
+      "anchored": 16572,
+      "previous": 756748,
+      "current": 397364,
+      "local": 15004
+    },
+    {
+      "name": "perturb3",
+      "mode": "calibrated",
+      "cost": 196666,
+      "order": [7, 3, 0, 4, 10, 1, 2, 5, 6, 8, 9, 11, 12, 13],
+      "ties": 362880,
+      "dense": 393220,
+      "anchored": 16492,
+      "previous": 756428,
+      "current": 397188,
+      "local": 14964
+    },
+    {
+      "name": "perturb4",
+      "mode": "width",
+      "cost": 444028,
+      "order": [3, 0, 1, 7, 2, 13, 10, 11, 4, 5, 6, 8, 9, 12],
+      "ties": 720,
+      "dense": 393220,
+      "anchored": 15228,
+      "previous": 759820,
+      "current": 378628,
+      "local": 15028
+    },
+    {
+      "name": "perturb4",
+      "mode": "calibrated",
+      "cost": 210387,
+      "order": [7, 3, 0, 10, 4, 1, 2, 5, 6, 8, 9, 11, 12, 13],
+      "ties": 362880,
+      "dense": 393220,
+      "anchored": 15204,
+      "previous": 759820,
+      "current": 378468,
+      "local": 15004
+    }
+  ],
+  "total_bytes": {"dense": 7077960, "previous": 10959496, "anchored": 161232, "current": 8205728, "local": 154368}
+}

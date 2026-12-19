@@ -6,6 +6,11 @@ that test and extend it.
 
 ## Read first
 
+- [Campaign XIX assessment of associahedra and chiral algebras](composition/campaign19_plan.md)
+  recovers all Jones order comparisons from iterated simple poles.
+  Three parity bits detect every single rotation that changes either
+  archived eight-leaf Walsh cost, with 551 false alarms.
+
 - [Campaign XVIII](composition/campaign18.md) closes all 10,623,470
   fourteen-slot binary windows on thirteen hosts and reduces the
   degree-thirteen Jones example to 552,339 rows per batch.
