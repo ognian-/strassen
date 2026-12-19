@@ -6,6 +6,13 @@ that test and extend it.
 
 ## Read first
 
+- [Campaign XVIII](composition/campaign18.md) closes all 10,623,470
+  fourteen-slot binary windows on thirteen hosts and reduces the
+  degree-thirteen Jones example to 552,339 rows per batch.
+  The [mathematical report](composition/campaign18_math.md) proves
+  two-order recovery for nonnegative rational five-mode products and
+  gives a mixed direction partition where every endpoint box falls short.
+
 - [Campaign XVII on recovering optimal plans](composition/campaign17.md)
   proves that the Jones graph can require degree thirteen, compares
   adaptive and fixed Hadamard measurements, and gives [exact direction

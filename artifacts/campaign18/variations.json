@@ -1,0 +1,8 @@
+{
+  "letters": {"2048": "b", "1024": "c", "4": "f", "2": "g", "512": "i", "16": "o", "64": "r", "4096": "s", "8192": "t", "128": "v", "1": "w"},
+  "changes": 80896,
+  "results": {
+    "width": {"nonzero": 80896, "private": 79360, "columns": 9728, "residual": 9728, "lower": 89088},
+    "calibrated": {"nonzero": 80896, "private": 79360, "columns": 9728, "residual": 8608, "lower": 87968, "expanded": [26368, 9256, 88616]}
+  }
+}

@@ -1,0 +1,20 @@
+[
+  {"name": "box", "mode": "width", "price": 22090, "extra": 0, "ties": 6227020800, "dense": 393220, "sparse": 131916},
+  {"name": "box", "mode": "calibrated", "price": 62632, "extra": 0, "ties": 6227020800, "dense": 393220, "sparse": 131916},
+  {"name": "late", "mode": "width", "price": 1206434, "extra": 4822, "ties": 39916800, "dense": 393220, "sparse": 712708},
+  {"name": "late", "mode": "calibrated", "price": 344208, "extra": 0, "ties": 6227020800, "dense": 393220, "sparse": 712708},
+  {"name": "shift", "mode": "width", "price": 324103, "extra": 0, "ties": 6227020800, "dense": 393220, "sparse": 139964},
+  {"name": "shift", "mode": "calibrated", "price": 86582, "extra": 0, "ties": 6227020800, "dense": 393220, "sparse": 139964},
+  {"name": "mixed", "mode": "width", "price": 596545, "extra": 0, "ties": 362880, "dense": 393220, "sparse": 721284},
+  {"name": "mixed", "mode": "calibrated", "price": 198610, "extra": 0, "ties": 479001600, "dense": 393220, "sparse": 721284},
+  {"name": "perturb0", "mode": "width", "price": 13479, "extra": 780, "ties": 40320, "dense": 393220, "sparse": 742412},
+  {"name": "perturb0", "mode": "calibrated", "price": 166489, "extra": 0, "ties": 362880, "dense": 393220, "sparse": 742412},
+  {"name": "perturb1", "mode": "width", "price": 603499, "extra": 0, "ties": 720, "dense": 393220, "sparse": 760012},
+  {"name": "perturb1", "mode": "calibrated", "price": 246013, "extra": 3976, "ties": 3628800, "dense": 393220, "sparse": 760260},
+  {"name": "perturb2", "mode": "width", "price": 170137, "extra": 81404, "ties": 720, "dense": 393220, "sparse": 754572},
+  {"name": "perturb2", "mode": "calibrated", "price": 196677, "extra": 0, "ties": 362880, "dense": 393220, "sparse": 755268},
+  {"name": "perturb3", "mode": "width", "price": 300042, "extra": 90, "ties": 120, "dense": 393220, "sparse": 756748},
+  {"name": "perturb3", "mode": "calibrated", "price": 196666, "extra": 0, "ties": 362880, "dense": 393220, "sparse": 756428},
+  {"name": "perturb4", "mode": "width", "price": 444028, "extra": 7157, "ties": 720, "dense": 393220, "sparse": 759820},
+  {"name": "perturb4", "mode": "calibrated", "price": 210387, "extra": 0, "ties": 362880, "dense": 393220, "sparse": 759820}
+]

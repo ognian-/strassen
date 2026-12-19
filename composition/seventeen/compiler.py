@@ -27,7 +27,7 @@ def targets(host, core, special, lib):
     return slots, tuple(tuple(w[j] for j in indices(mask)) for w in slots.values())
 
 
-def program(host, mask, core, path, lib):
+def program(host, mask, core, path, lib, synth=output):
     # Synthesize the complete transposed stage, including private dots.
     dots = dict(path)
     choices = [(j, dots.get(j, -1)) for j in indices(mask ^ core)]
@@ -57,7 +57,7 @@ def program(host, mask, core, path, lib):
             dict(zip(a.UNIT + need, units + stage(prepare(axis, need), units), strict=True))
         )
     products = [emit("*", inputs[0][u], inputs[1][v]) for u, v in slots]
-    outputs = stage(output(rows), products)
+    outputs = stage(synth(rows), products)
     record = dict(
         mask=mask,
         core=core,
@@ -79,7 +79,7 @@ def program(host, mask, core, path, lib):
     return record
 
 
-def run(times, inputs):
+def run(times, inputs, synth=output):
     panel = json.loads((ARCHIVE / "compiler.json").read_text())
     old = panel["curves"]
     hosts, _ = a.library()
@@ -169,10 +169,10 @@ def run(times, inputs):
                         if fixed + lower >= threshold:
                             continue
                         if stage is None:
-                            stage = len(output(rows)["gates"])
+                            stage = len(synth(rows)["gates"])
                             counts["outputs"] += 1
                             _, core_rows = targets(host, core, [], lib)
-                            gain = len(output(core_rows)["gates"]) + 2 * len(path) - stage
+                            gain = len(synth(core_rows)["gates"]) + 2 * len(path) - stage
                             if gain:
                                 changed.append([h, core, path, gain])
                         if fixed + stage >= threshold:
@@ -197,13 +197,13 @@ def run(times, inputs):
             counts["wins"] += 1
         for p, add, _, _, h, core, path, saved, *rest in after:
             if saved:
-                r = program(hosts[h], m, core, path, lib)
+                r = program(hosts[h], m, core, path, lib, synth)
                 if (r["products"], r["adds"]) != (p, add):
                     raise ArithmeticError("joint price")
                 witnesses[m, p] = dict(host=h, **r)
     h, core, path, gain = max(changed, key=lambda t: t[-1])
     mask = core | sum(1 << j for j, _ in path)
-    example = dict(host=h, gain=gain, **program(hosts[h], mask, core, path, lib))
+    example = dict(host=h, gain=gain, **program(hosts[h], mask, core, path, lib, synth))
     return dict(
         counts=counts,
         example=example,
