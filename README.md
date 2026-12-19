@@ -6,6 +6,13 @@ that test and extend it.
 
 ## Read first
 
+- [Campaign XIX](composition/campaign19.md) closes the calibrated Jones
+  comparison rank at 89,088 on the original family and raises the general
+  lower bound to 91,968. The [arithmetic report](composition/campaign19_math.md)
+  proves sharp three-order recovery on six nonnegative real Fox H modes.
+  The [Walsh proof](composition/campaign19_walsh.md) covers three early
+  mixed gates.
+
 - [Campaign XIX assessment of associahedra and chiral algebras](composition/campaign19_plan.md)
   recovers all Jones order comparisons from iterated simple poles.
   Three parity bits detect every single rotation that changes either

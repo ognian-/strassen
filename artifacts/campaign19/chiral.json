@@ -1,0 +1,19 @@
+{
+  "grafts": {"off": 12288, "repeat": 2048, "live": 6144},
+  "cofactor": 2025,
+  "records": 65,
+  "statistics": [
+    {"slots": 2, "trees": 16, "vanished": 4, "controls": 256, "symbols": 13, "sums": 13},
+    {"slots": 3, "trees": 128, "vanished": 32, "controls": 1024, "symbols": 37, "sums": 21},
+    {"slots": 4, "trees": 1280, "vanished": 512, "controls": 4096, "symbols": 49, "sums": 29},
+    {"slots": 5, "trees": 14336, "vanished": 8192, "controls": 16384, "symbols": 49, "sums": 29}
+  ],
+  "alphabet": 49,
+  "support_vectors": 49,
+  "bits": 6,
+  "interchange": {"disjoint": 360, "both_nonzero": 72, "jacobi": 360},
+  "trade": {
+    "unit": {"first_arity": 14, "difference_5_11": -2, "adjacent": [0, 0, 0, 1, -1, 0, 0, 0, 0, -1, 1, 0, 0], "common_plan_excess": 1},
+    "nodes": {"first_arity": 14, "difference_5_11": -31, "adjacent": [0, 0, 0, 12, -12, 0, 0, 0, 0, -19, 19, 0, 0], "common_plan_excess": 12}
+  }
+}

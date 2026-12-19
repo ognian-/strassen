@@ -57,6 +57,14 @@ def optimize_alphabet(rows, vectors, base, cap):
             e = next(x for x in t if x)
             rules[k].append(((1 << i) | (1 << j), i, j, e, sign * e))
 
+    return close_alphabet(rows, vectors, base, cap, inputs, required, rules)
+
+
+def close_alphabet(rows, vectors, base, cap, inputs, required, rules):
+    """Search a signed alphabet with eager or on-demand parent lists."""
+    width = len(rows[0])
+    ids = {v: i for i, v in enumerate(vectors)}
+
     def closure(state):
         available = inputs
         order = []

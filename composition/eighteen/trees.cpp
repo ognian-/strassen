@@ -25,6 +25,7 @@ Dist bfs(int a) {
   assert(q.size() == N);
   return d;
 }
+#ifndef XIX_TREES
 int main() {
   int h, p;
   while (cin >> h >> p) {
@@ -95,3 +96,4 @@ int main() {
          << largest << " " << sampled << "\n";
   }
 }
+#endif

@@ -2,7 +2,7 @@
 #include "matrix.cpp"
 // Work modulo internal products. Productive labels contribute some
 // nonzero difference there, isolated labels contribute one point at most.
-int diagnose(const Space &s, int &rank, int &labels, int &easy) {
+int diagnose(const Space &s, int &rank, int &labels, int &easy, long long *incident = nullptr) {
   Matrix w[512] = {};
   Basis in;
   std::vector<std::pair<int, U>> points;
@@ -117,6 +117,19 @@ int diagnose(const Space &s, int &rank, int &labels, int &easy) {
     Matrix key = reduce(pt, s.piv);
     if (!key || f.count(key) || !tested.insert(key).second)
       return false;
+    // Optional XIX filter for the seven isolated labels. Each point
+    // must support three independent incident lines modulo the inside.
+    if (incident && rank == 5 && two.rank < 9) {
+      incident[0]++;
+      Basis gain = in;
+      for (auto [r, j] : points)
+        if (r <= 3 && outside(gain, j) && mrank(pt ^ w[j]) <= 2)
+          gain.add(j);
+      if (gain.rank < 8) {
+        incident[1]++;
+        return false;
+      }
+    }
     cut.companion[9] = pt;
     std::fill(cut.cache.begin() + 512, cut.cache.end(), 0);
     Work work;
@@ -171,6 +184,7 @@ int diagnose(const Space &s, int &rank, int &labels, int &easy) {
     }
   return 8;
 }
+#ifndef XIX_LIBRARY
 int main() {
   Term a[23];
   for (auto &row : a)
@@ -204,3 +218,4 @@ int main() {
     }
   }
 }
+#endif

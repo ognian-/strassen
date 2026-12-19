@@ -9,7 +9,7 @@
 **The first two Fox H observation orders determine all fifteen quadratic product weights for any two nonnegative rational five-mode factors.** This includes arbitrarily large integer profiles. It does not identify a preferred ordering or scaling of the factors. Rationality matters. The [strictly positive real collision](campaign15_math.md#h-a-positive-real-collision-on-five-modes) still applies.
 
 Use the [four-dimensional kernel of XIV](campaign14_math.md#h-five-positive-modes) for the observation rows with formal radical coefficients of
-$$(i+j)^k(\sqrt i+\sqrt j-\sqrt{i+j}),\qquad k=1,2,\quad 1\le i\le j\le5.$$
+$$(i+j)^k(\sqrt i+\sqrt j-\sqrt{i+j}),\qquad k=0,1,\quad 1\le i\le j\le5.$$
 For a collision the difference of products of linear forms lies in this kernel. Write its coordinates as $(a,b,c,d)$ in the original order.
 
 ### From the binary block to one curve
