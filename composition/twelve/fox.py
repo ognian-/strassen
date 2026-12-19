@@ -30,11 +30,11 @@ def rank(rows):
     return len(pivots)
 
 
-def partial():
-    # Walsh 16 against itself. Zero modes may be omitted on both sides
+def clock_rows(modes):
+    # Zero modes may be omitted on both sides
     # because pairing a zero with any exponent gives identically zero gap.
-    types = list(combinations_with_replacement(range(1, 5), 2))
-    basis = sorted(set(radical(i)[0] for i in range(1, 9)))
+    types = list(combinations_with_replacement(range(1, modes + 1), 2))
+    basis = sorted(set(radical(i)[0] for i in range(1, 2 * modes + 1)))
     rows = []
     for n in range(x.ORDER + 1):
         for r in basis:
@@ -59,6 +59,11 @@ def partial():
             if t**a * t**b != t ** (a + b):
                 raise ArithmeticError("exponential control")
     ranks = [rank(rows[: i * len(basis)]) for i in range(1, x.ORDER + 2)]
+    return types, basis, rows, ranks
+
+
+def partial():
+    types, basis, rows, ranks = clock_rows(4)
     end = ranks.index(len(types)) + 1
     profiles = list(product(*(range(1 + comb(4, j)) for j in range(1, 5))))[1:]
     known = {}

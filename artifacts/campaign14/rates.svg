@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 488" width="1160" height="488" role="img">
+  <title>Minimum logarithmic wire dimension in bits per copy</title>
+  <desc>The unmarked fused rate reaches zero at 5/6 and the separate rate at 5/4. Among balanced splits with identical direction counts, the fused rate at half allowance varies with the full packet.</desc>
+  <rect width="1160" height="488" fill="white" />
+  <text x="32" y="40" font-family="DejaVu Sans, sans-serif" font-size="25" font-weight="700" text-anchor="start" fill="#182e40">Wire cost in bits per copy</text>
+  <line x1="832" y1="33" x2="868" y2="33" stroke="#006a76" stroke-width="3" />
+  <circle cx="850" cy="33" r="5" fill="#006a76" />
+  <text x="878" y="39" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#006a76">Separate</text>
+  <line x1="1002" y1="33" x2="1038" y2="33" stroke="#b84a16" stroke-width="3" />
+  <rect x="1015.5" y="28.5" width="9" height="9" fill="#b84a16" />
+  <text x="1048" y="39" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#b84a16">Fused</text>
+  <line x1="32" y1="62" x2="1128" y2="62" stroke="#dae3e8" stroke-width="1" />
+  <text x="32" y="97" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#182e40">Unmarked grid</text>
+  <text x="665" y="97" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#182e40">Balanced splits at half allowance</text>
+  <text x="32" y="121" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#40596c">Asymptotic rates by scalar allowance</text>
+  <text x="665" y="121" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#40596c">Rows give packet counts at valuations 0, 1, 2</text>
+  <line x1="636" y1="84" x2="636" y2="456" stroke="#dae3e8" stroke-width="1" />
+  <text x="51" y="410" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" text-anchor="end" fill="#40596c">0</text>
+  <line x1="65" y1="405" x2="590.0" y2="405" stroke="#dae3e8" stroke-width="1" />
+  <text x="51" y="362" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" text-anchor="end" fill="#40596c">1</text>
+  <line x1="65" y1="357" x2="590.0" y2="357" stroke="#dae3e8" stroke-width="1" />
+  <text x="51" y="314" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" text-anchor="end" fill="#40596c">2</text>
+  <line x1="65" y1="309" x2="590.0" y2="309" stroke="#dae3e8" stroke-width="1" />
+  <text x="51" y="266" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" text-anchor="end" fill="#40596c">3</text>
+  <line x1="65" y1="261" x2="590.0" y2="261" stroke="#dae3e8" stroke-width="1" />
+  <text x="51" y="218" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" text-anchor="end" fill="#40596c">4</text>
+  <line x1="65" y1="213" x2="590.0" y2="213" stroke="#dae3e8" stroke-width="1" />
+  <text x="51" y="170" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" text-anchor="end" fill="#40596c">5</text>
+  <line x1="65" y1="165" x2="590.0" y2="165" stroke="#dae3e8" stroke-width="1" />
+  <text x="65" y="431" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#40596c">0</text>
+  <text x="170.0" y="431" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#40596c">¼</text>
+  <text x="275.0" y="431" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#40596c">½</text>
+  <text x="380.0" y="431" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#40596c">¾</text>
+  <text x="485" y="431" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#40596c">1</text>
+  <text x="590.0" y="431" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#40596c">5/4</text>
+  <text x="330" y="467" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#182e40">Allowance per copy</text>
+  <polyline points="65.00,156.84 69.20,162.95 73.40,168.09 77.60,172.86 81.80,177.39 86.00,181.74 90.20,185.94 94.40,190.02 98.60,193.99 102.80,197.87 107.00,201.66 111.20,205.37 115.40,209.02 119.60,212.60 123.80,216.12 128.00,219.58 132.20,222.99 136.40,226.35 140.60,229.65 144.80,232.92 149.00,236.13 153.20,239.31 157.40,242.44 161.60,245.53 165.80,248.59 170.00,251.60 174.20,254.58 178.40,257.53 182.60,260.44 186.80,263.31 191.00,266.16 195.20,268.97 199.40,271.75 203.60,274.50 207.80,277.21 212.00,279.90 216.20,282.56 220.40,285.19 224.60,287.79 228.80,290.36 233.00,292.90 237.20,295.41 241.40,297.90 245.60,300.36 249.80,302.79 254.00,305.20 258.20,307.58 262.40,309.93 266.60,312.26 270.80,314.56 275.00,316.83 279.20,319.08 283.40,321.30 287.60,323.49 291.80,325.66 296.00,327.80 300.20,329.92 304.40,332.01 308.60,334.08 312.80,336.12 317.00,338.13 321.20,340.12 325.40,342.08 329.60,344.01 333.80,345.92 338.00,347.80 342.20,349.66 346.40,351.49 350.60,353.29 353.54,354.54 353.58,354.55 353.62,354.57 353.67,354.59 353.71,354.61 353.75,354.62 353.79,354.64 353.83,354.66 353.88,354.68 353.92,354.69 353.96,354.71 354.00,354.73 354.04,354.75 354.09,354.77 354.13,354.78 354.17,354.80 354.21,354.82 354.25,354.84 354.30,354.85 354.34,354.87 354.38,354.89 354.42,354.91 354.46,354.92 354.51,354.94 354.55,354.96 354.59,354.98 354.63,354.99 354.67,355.01 354.72,355.03 354.76,355.05 354.80,355.07 354.84,355.08 354.88,355.10 354.93,355.12 354.97,355.14 355.01,355.15 355.05,355.17 355.09,355.19 355.14,355.21 355.18,355.22 355.22,355.24 355.26,355.26 355.30,355.28 355.35,355.29 355.39,355.31 355.43,355.33 355.47,355.35 355.51,355.36 355.56,355.38 355.60,355.40 355.64,355.42 355.68,355.43 355.72,355.45 355.77,355.47 355.81,355.49 355.85,355.50 355.89,355.52 355.93,355.54 355.98,355.56 356.02,355.57 356.06,355.59 356.10,355.61 356.14,355.63 356.19,355.65 356.23,355.66 356.27,355.68 356.31,355.70 356.35,355.72 356.40,355.73 356.44,355.75 356.48,355.77 359.00,356.81 363.20,358.53 367.40,360.23 371.60,361.89 375.80,363.53 380.00,365.14 384.20,366.72 388.40,368.27 392.60,369.79 396.80,371.28 401.00,372.75 405.20,374.18 409.40,375.59 413.60,376.96 415.00,377.41 417.80,378.30 422.00,379.61 426.20,380.89 430.40,382.14 434.60,383.36 438.80,384.54 443.00,385.69 447.20,386.81 451.40,387.90 455.60,388.95 459.80,389.97 464.00,390.95 468.20,391.90 472.40,392.82 476.60,393.70 480.80,394.55 485.00,395.37 489.20,396.15 493.40,396.89 497.60,397.60 501.80,398.28 506.00,398.92 510.20,399.53 514.40,400.11 518.60,400.65 522.80,401.16 527.00,401.64 531.20,402.08 535.40,402.49 539.60,402.87 543.80,403.22 548.00,403.53 552.20,403.81 556.40,404.07 560.60,404.29 564.80,404.48 569.00,404.64 573.20,404.77 577.40,404.87 581.60,404.94 585.80,404.99 590.00,405.00" fill="none" stroke="#006a76" stroke-width="3.5" stroke-linejoin="round" />
+  <circle cx="590.0" cy="405" r="5" fill="#006a76" />
+  <polyline points="65.00,156.84 69.20,163.71 73.40,169.61 77.60,175.14 81.80,180.43 86.00,185.53 90.20,190.49 94.40,195.32 98.60,200.05 102.80,204.68 107.00,209.22 111.20,213.69 115.40,218.08 119.60,222.41 123.80,226.67 128.00,230.88 132.20,235.03 136.40,239.13 140.60,243.18 144.80,247.18 149.00,251.14 153.20,255.05 157.40,258.92 161.60,262.74 165.80,266.53 170.00,270.27 174.20,273.98 178.40,277.65 182.60,281.28 186.80,284.88 191.00,288.44 195.20,291.97 199.40,295.46 203.60,298.92 207.80,302.34 212.00,305.73 216.20,309.09 220.40,312.42 224.60,315.71 228.80,318.97 233.00,322.20 237.20,325.40 241.40,328.56 245.60,331.70 249.80,334.80 254.00,337.87 258.20,340.90 262.40,343.91 266.60,346.88 270.80,349.82 275.00,352.72 279.20,355.60 283.40,358.43 287.60,361.23 291.80,364.00 296.00,366.73 300.20,369.42 304.40,372.08 308.60,374.69 312.80,377.27 317.00,379.80 321.20,382.28 325.40,384.72 329.60,387.11 333.80,389.44 338.00,391.72 342.20,393.92 346.40,396.05 350.60,398.08 353.54,399.43 353.58,399.45 353.62,399.47 353.67,399.49 353.71,399.50 353.75,399.52 353.79,399.54 353.83,399.56 353.88,399.58 353.92,399.60 353.96,399.62 354.00,399.63 354.04,399.65 354.09,399.67 354.13,399.69 354.17,399.71 354.21,399.73 354.25,399.74 354.30,399.76 354.34,399.78 354.38,399.80 354.42,399.82 354.46,399.83 354.51,399.85 354.55,399.87 354.59,399.89 354.63,399.91 354.67,399.92 354.72,399.94 354.76,399.96 354.80,399.98 354.84,400.00 354.88,400.01 354.93,400.03 354.97,400.05 355.01,400.07 355.05,400.09 355.09,400.10 355.14,400.11 355.18,400.12 355.22,400.13 355.26,400.14 355.30,400.15 355.35,400.16 355.39,400.17 355.43,400.18 355.47,400.19 355.51,400.20 355.56,400.21 355.60,400.21 355.64,400.22 355.68,400.23 355.72,400.24 355.77,400.25 355.81,400.26 355.85,400.27 355.89,400.28 355.93,400.29 355.98,400.30 356.02,400.30 356.06,400.31 356.10,400.32 356.14,400.33 356.19,400.34 356.23,400.35 356.27,400.36 356.31,400.37 356.35,400.37 356.40,400.38 356.44,400.39 356.48,400.40 359.00,400.89 363.20,401.59 367.40,402.19 371.60,402.71 375.80,403.17 380.00,403.57 384.20,403.91 388.40,404.20 392.60,404.44 396.80,404.63 401.00,404.79 405.20,404.90 409.40,404.97 413.60,405.00 415.00,405.00" fill="none" stroke="#b84a16" stroke-width="3.5" stroke-linejoin="round" />
+  <rect x="410.5" y="400.5" width="9" height="9" fill="#b84a16" />
+  <line x1="415.0" y1="351" x2="415.0" y2="393" stroke="#b84a16" stroke-width="1" />
+  <text x="415.0" y="344" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#b84a16">5/6</text>
+  <circle cx="485" cy="395.36626189489294" r="5" fill="#006a76" />
+  <line x1="485" y1="386.36626189489294" x2="485" y2="353.36626189489294" stroke="#006a76" stroke-width="1" />
+  <text x="485" y="346.36626189489294" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#006a76">0.2007</text>
+  <text x="1000" y="160" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" text-anchor="end" fill="#b84a16">Fused</text>
+  <text x="1117" y="160" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" text-anchor="end" fill="#006a76">Separate</text>
+  <text x="665" y="160" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" text-anchor="start" fill="#182e40">Packet</text>
+  <text x="665" y="198" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#182e40">2, 122, 92</text>
+  <line x1="810.4575837297944" y1="193" x2="919.7274562217593" y2="193" stroke="#dae3e8" stroke-width="4" />
+  <circle cx="919.7274562217593" cy="193" r="5" fill="#006a76" />
+  <text x="1117" y="198" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" text-anchor="end" fill="#006a76">1.1671</text>
+  <rect x="805.9575837297944" y="188.5" width="9" height="9" fill="#b84a16" />
+  <text x="1000" y="198" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" text-anchor="end" fill="#b84a16">0.3266</text>
+  <text x="665" y="242" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#182e40">2, 130, 84</text>
+  <line x1="803.6640134747369" y1="237" x2="914.4051655062285" y2="237" stroke="#dae3e8" stroke-width="4" />
+  <circle cx="914.4051655062285" cy="237" r="5" fill="#006a76" />
+  <text x="1117" y="242" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" text-anchor="end" fill="#006a76">1.1262</text>
+  <rect x="799.1640134747369" y="232.5" width="9" height="9" fill="#b84a16" />
+  <text x="1000" y="242" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" text-anchor="end" fill="#b84a16">0.2743</text>
+  <text x="665" y="286" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#182e40">2, 134, 80</text>
+  <line x1="800.4307775184485" y1="281" x2="914.4051655062285" y2="281" stroke="#dae3e8" stroke-width="4" />
+  <circle cx="914.4051655062285" cy="281" r="5" fill="#006a76" />
+  <text x="1117" y="286" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" text-anchor="end" fill="#006a76">1.1262</text>
+  <rect x="795.9307775184485" y="276.5" width="9" height="9" fill="#b84a16" />
+  <text x="1000" y="286" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" text-anchor="end" fill="#b84a16">0.2495</text>
+  <text x="665" y="330" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#182e40">2, 136, 78</text>
+  <line x1="798.8523358645707" y1="325" x2="914.4051655062285" y2="325" stroke="#dae3e8" stroke-width="4" />
+  <circle cx="914.4051655062285" cy="325" r="5" fill="#006a76" />
+  <text x="1117" y="330" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" text-anchor="end" fill="#006a76">1.1262</text>
+  <rect x="794.3523358645707" y="320.5" width="9" height="9" fill="#b84a16" />
+  <text x="1000" y="330" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" text-anchor="end" fill="#b84a16">0.2373</text>
+  <text x="665" y="374" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#182e40">2, 138, 76</text>
+  <line x1="797.2983868635897" y1="369" x2="914.4051655062285" y2="369" stroke="#dae3e8" stroke-width="4" />
+  <circle cx="914.4051655062285" cy="369" r="5" fill="#006a76" />
+  <text x="1117" y="374" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" text-anchor="end" fill="#006a76">1.1262</text>
+  <rect x="792.7983868635897" y="364.5" width="9" height="9" fill="#b84a16" />
+  <text x="1000" y="374" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" text-anchor="end" fill="#b84a16">0.2254</text>
+  <line x1="665" y1="405" x2="1120" y2="405" stroke="#dae3e8" stroke-width="1" />
+  <text x="665" y="434" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#40596c">The last four splits share the same separate rate.</text>
+  <text x="665" y="458" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#40596c">Fusion distinguishes all five packet profiles.</text>
+</svg>

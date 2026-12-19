@@ -51,7 +51,7 @@ bool gains(std::map<Matrix, Family> &f, const Basis &inside) {
   return std::adjacent_find(sums.begin(), sums.end()) != sums.end();
 }
 
-bool spans(Probe &q, bool flip, int rank) {
+bool spans(Probe &q, bool flip, int rank, decltype(&gains) criterion = gains) {
   auto point = [&](U x) {
     Matrix y = q.c.matrix(x);
     return flip ? transpose9(y) : y;
@@ -136,7 +136,7 @@ bool spans(Probe &q, bool flip, int rank) {
       for (auto [x, z] : *list)
         if (outside(inside, x))
           catalogue(project(z), x, piv, f, inside);
-    return gains(f, inside);
+    return criterion(f, inside);
   };
   Basis accepted;
   U span[512] = {};

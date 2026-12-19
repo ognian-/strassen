@@ -13,7 +13,7 @@ def primes(times, inputs):
     return yields(times, inputs, archive=ARCHIVE, frozen_start=496, starts=(528, 560))
 
 
-def run(times, inputs):
+def run(times, inputs, *, start_seed=1301, switches=(12,)):
     table = json.loads((x.ARCHIVE / "calibration.json").read_text())
     g, roots, _ = x.graph()
     out = []
@@ -27,7 +27,8 @@ def run(times, inputs):
         ("mixed", "mixed"),
     ):
         for width in (256, 1024):
-            seed = 1301 + len(out)
+            seed = start_seed + len(out)
+            switch = switches[len(out) % len(switches)]
             rng = Random(seed)
 
             def draw(group, n):
@@ -49,7 +50,7 @@ def run(times, inputs):
             rows = []
             ledger = []
             for i in range(24):
-                group = before if i < 12 else after
+                group = before if i < switch else after
                 probe = draw(group, 4)
                 batch = draw(group, 64)
 

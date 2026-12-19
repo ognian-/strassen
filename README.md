@@ -6,6 +6,11 @@ that test and extend it.
 
 ## Read first
 
+- [Gadget composition XIV](composition/campaign14.md) compares 41 programs
+  at 66 additions and excludes 12,952 more binary substitution windows.
+- [Campaign XIV on direction records, Fox H and restricted unions](composition/campaign14_math.md)
+  classifies the balanced direction splits, proves the full wire rate
+  curves and identifies when a direction can keep its original record.
 - [Campaign XIV assessment of direction copying](composition/campaign14_wires.md)
   closes both two-copy gaps and extends the wire calculation to
   arbitrary partitions of the directions retained at the point site.
