@@ -6,6 +6,13 @@ that test and extend it.
 
 ## Read first
 
+- [Gadget composition XII](composition/campaign12.md) reaches 67 additions
+  with 23 products on Smirnov walk 2, finds twelve cycles that obstruct
+  rank-one transport, and tests fourteen-slot substitutions.
+- [Campaign XII on set unions, digits, RDIC and Fox H](composition/campaign12_math.md)
+  gives a parity class that lifts for every triple of four charts and
+  fails on the full set. It explains when inclusion–exclusion hides
+  such failures and uses exact unions to price shared computations.
 - [Gadget composition XI](composition/campaign11.md) excludes 13-to-12
   replacements in 14,872,858 binary windows, reaches 70 additions on
   Smirnov walk 2 and rules out 55 operations in 589,824 Walsh placements.

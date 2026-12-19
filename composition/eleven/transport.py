@@ -145,10 +145,10 @@ def equal(a, cols, overlaps, b, points):
     )
 
 
-def unequal(spaces, overlaps, b):
+def unequal(spaces, overlaps, b, seed=1101):
     # One shared map to the smaller dimension. Each right inverse
     # selects a subspace on which all round trips act identically.
-    rng = Random(1101)
+    rng = Random(seed)
     n = min(map(len, spaces))
     p = [b]
     for _ in range(20000):

@@ -224,11 +224,11 @@ def parity(row):
     return sum((v & 1) << j for j, v in enumerate(row))
 
 
-def layers(rows, width):
+def layers(rows, width, depth=3):
     """Integer row lattice saturation, retaining certificates in input row coordinates."""
     current = [(list(r), [int(i == j) for j in range(len(rows))]) for i, r in enumerate(rows)]
     levels, witnesses = [], []
-    for k in range(1, 4):
+    for k in range(1, depth + 1):
         pivots = {}
         next_rows = []
         for v, y in current:

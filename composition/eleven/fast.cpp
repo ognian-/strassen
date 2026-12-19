@@ -52,7 +52,7 @@ struct Survey {
     Work work;
     return !test(cut, unit, work, budget);
   }
-  bool quotient(Probe &q, U mask, U pair = 0) {
+  bool quotient(Probe &q, U mask, U pair = 0, int bound = 12) {
     int k = &q.c - c;
     Basis left, right;
     auto add = [&](Matrix v) {
@@ -72,7 +72,7 @@ struct Survey {
     if (pair)
       add(q.c.matrix(pair));
     int a = (k + 1) % 3, b = (k + 2) % 3;
-    int budget = 12 - q.one_space.rank - (pair ? 2 : 0);
+    int budget = bound - q.one_space.rank - (pair ? 2 : 0);
     return (ranks[a] + 2 < budget || possible(mask, b, right, budget)) &&
            (ranks[b] + 2 < budget || possible(mask, a, left, budget, true));
   }
