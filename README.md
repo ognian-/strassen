@@ -6,6 +6,14 @@ that test and extend it.
 
 ## Read first
 
+- [Gadget composition XI](composition/campaign11.md) excludes 13-to-12
+  replacements in 14,872,858 binary windows, reaches 70 additions on
+  Smirnov walk 2 and rules out 55 operations in 589,824 Walsh placements.
+- [Campaign XI on digit routes, RDIC and Fox H](composition/campaign11_math.md)
+  finds 32 failures of simultaneous lifting modulo eight and uses a
+  half-integer coefficient to detect a shared random scale. The
+  [proposal and pilot](composition/campaign11_rdic_fox.md) connect the
+  experiments to arithmetic tensor geometry.
 - [Gadget composition X](composition/campaign10.md) excludes twelve-product
   substitutions on thirteen hosts and saves an addition on Smirnov walk 2.
   It extends rank-two transport to nine presentations and rules out 55

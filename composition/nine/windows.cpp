@@ -12,7 +12,8 @@ int test(Cut &cut, Basis &b, Work &work, int budget = 10) {
   int slack = budget - b.rank;
   assert(slack >= 1);
   int r = b.rank, n = 1;
-  U space[512] = {}, two[512];
+  assert(r <= 10);
+  U space[1024] = {}, two[1024];
   int count = 0;
   Basis low, in;
   std::vector<Matrix> piv;

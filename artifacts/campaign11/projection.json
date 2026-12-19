@@ -1,0 +1,68 @@
+{
+  "lower": {
+    "hosts": {
+      "courtois-bard-hulme": {"8": {"reasons": [0, 6886, 0, 531, 0, 0], "empty": 481, "directions": 122155, "open": [], "examples": {"1": [318383, 2, 0], "3": [769379, 0, 127]}}},
+      "courtois-bard-hulme-edit": {"8": {"reasons": [0, 7957, 0, 572, 0, 0], "empty": 492, "directions": 132099, "open": [], "examples": {"1": [306111, 2, 0], "3": [769379, 0, 127]}}},
+      "laderman": {"8": {"reasons": [0, 1106, 0, 512, 0, 0], "empty": 512, "directions": 130560, "open": [], "examples": {"1": [296959, 3, 0], "3": [366847, 0, 255]}}},
+      "oh-kim-moon": {
+        "8": {"reasons": [0, 5643, 1, 594, 2, 0], "empty": 464, "directions": 140900, "open": [], "examples": {"1": [53183, 1, 0], "3": [118703, 0, 255], "4": [3751117, 3, 166], "2": [5219186, 4, 0]}},
+        "7": {"reasons": [0, 0, 0, 0, 0, 1], "empty": 1, "directions": 7571, "open": [], "examples": {"5": [3763405, 0, 7571]}}
+      },
+      "oh-kim-moon-edit": {
+        "8": {"reasons": [0, 5138, 0, 520, 6, 0], "empty": 400, "directions": 123046, "open": [], "examples": {"3": [53183, 0, 255], "1": [390715, 1, 0], "4": [6918002, 3, 149]}},
+        "7": {"reasons": [0, 0, 0, 0, 0, 1], "empty": 1, "directions": 7571, "open": [], "examples": {"5": [3763405, 0, 7571]}}
+      },
+      "smirnov": {
+        "8": {"reasons": [0, 7617, 25, 625, 2, 0], "empty": 411, "directions": 141914, "open": [], "examples": {"1": [32747, 1, 0], "3": [253591, 0, 255], "2": [6948851, 4, 0], "4": [6059213, 4, 39]}},
+        "7": {"reasons": [0, 0, 0, 0, 2, 0], "empty": 0, "directions": 189, "open": [], "examples": {"4": [4431715, 1, 84]}}
+      },
+      "smirnov-edit": {
+        "8": {"reasons": [0, 5466, 22, 424, 2, 0], "empty": 289, "directions": 95885, "open": [], "examples": {"1": [32747, 1, 0], "3": [777751, 0, 255], "2": [6948851, 4, 0], "4": [6059213, 4, 39]}},
+        "7": {"reasons": [0, 0, 0, 0, 1, 0], "empty": 0, "directions": 105, "open": [], "examples": {"4": [6059221, 1, 105]}}
+      },
+      "smirnov-0": {"8": {"reasons": [0, 4676, 32, 217, 2, 0], "empty": 145, "directions": 45520, "open": [], "examples": {"1": [65507, 2, 0], "3": [196521, 0, 255], "2": [6948851, 4, 0], "4": [4300651, 5, 38]}}},
+      "smirnov-1": {"8": {"reasons": [0, 5321, 21, 423, 8, 0], "empty": 325, "directions": 97715, "open": [], "examples": {"1": [245219, 2, 0], "3": [981643, 0, 127], "2": [6948851, 4, 0], "4": [6365035, 4, 34]}}},
+      "smirnov-2": {"8": {"reasons": [0, 4083, 21, 256, 4, 0], "empty": 159, "directions": 56898, "open": [], "examples": {"1": [241579, 3, 0], "3": [810979, 2, 127], "2": [6948851, 3, 0], "4": [4399019, 4, 34]}}},
+      "smirnov-3": {"8": {"reasons": [0, 5298, 31, 292, 5, 0], "empty": 209, "directions": 63876, "open": [], "examples": {"1": [65507, 2, 0], "3": [196521, 0, 255], "2": [6948851, 4, 0], "4": [6365035, 4, 34]}}},
+      "smirnov-4": {"8": {"reasons": [0, 4657, 31, 249, 2, 0], "empty": 172, "directions": 53523, "open": [], "examples": {"1": [65507, 3, 0], "3": [196521, 0, 255], "2": [6948851, 4, 0], "4": [4300651, 5, 38]}}},
+      "smirnov-5": {"8": {"reasons": [0, 5564, 33, 306, 4, 0], "empty": 185, "directions": 66870, "open": [], "examples": {"1": [65507, 2, 0], "3": [196521, 0, 255], "2": [6948851, 4, 0], "4": [4398955, 4, 34]}}}
+    },
+    "work": {"unique": 973095, "hits": 424860, "cross_host": 417494, "fano": 417, "directions": 1286397, "probes": 13509745, "planes": 4819211}
+  },
+  "nine": {
+    "hosts": {
+      "courtois-bard-hulme": {"9": {"reasons": [0, 498, 0, 0, 0, 0], "empty": 0, "directions": 0, "open": [], "examples": {"1": [993083, 6, 0]}}},
+      "courtois-bard-hulme-edit": {"9": {"reasons": [0, 484, 0, 0, 0, 0], "empty": 0, "directions": 0, "open": [], "examples": {"1": [993083, 6, 0]}}},
+      "laderman": {"9": {"reasons": [0, 612, 0, 0, 0, 0], "empty": 0, "directions": 0, "open": [], "examples": {"1": [780351, 8, 0]}}},
+      "oh-kim-moon": {"9": {"reasons": [0, 606, 3, 0, 0, 0], "empty": 0, "directions": 0, "open": [], "examples": {"1": [961246, 7, 0], "2": [7066022, 5, 0]}}},
+      "oh-kim-moon-edit": {"9": {"reasons": [0, 522, 5, 0, 0, 0], "empty": 0, "directions": 0, "open": [], "examples": {"1": [961246, 7, 0], "2": [6926192, 5, 0]}}},
+      "smirnov": {"9": {"reasons": [0, 814, 10, 0, 0, 0], "empty": 0, "directions": 0, "open": [], "examples": {"1": [1629914, 5, 0], "2": [6490099, 8, 0]}}},
+      "smirnov-edit": {"9": {"reasons": [0, 670, 8, 0, 0, 0], "empty": 0, "directions": 0, "open": [], "examples": {"1": [261027, 6, 0], "2": [6490099, 8, 0]}}},
+      "smirnov-0": {"9": {"reasons": [0, 698, 9, 0, 0, 0], "empty": 0, "directions": 0, "open": [], "examples": {"1": [687323, 6, 0], "2": [4163900, 6, 0]}}},
+      "smirnov-1": {"9": {"reasons": [0, 837, 15, 0, 0, 0], "empty": 0, "directions": 0, "open": [], "examples": {"1": [948467, 6, 0], "2": [6494059, 5, 0]}}},
+      "smirnov-2": {"9": {"reasons": [0, 749, 5, 0, 0, 0], "empty": 0, "directions": 0, "open": [], "examples": {"1": [505739, 6, 0], "2": [7711516, 6, 0]}}},
+      "smirnov-3": {"9": {"reasons": [0, 795, 14, 0, 0, 0], "empty": 0, "directions": 0, "open": [], "examples": {"1": [948467, 6, 0], "2": [4163900, 6, 0]}}},
+      "smirnov-4": {"9": {"reasons": [0, 728, 9, 0, 0, 0], "empty": 0, "directions": 0, "open": [], "examples": {"1": [948467, 6, 0], "2": [4163900, 6, 0]}}},
+      "smirnov-5": {"9": {"reasons": [0, 957, 8, 0, 0, 0], "empty": 0, "directions": 0, "open": [], "examples": {"1": [948467, 6, 0], "2": [1831117, 7, 0]}}}
+    },
+    "work": {"unique": 10298, "hits": 8352, "cross_host": 7816, "fano": 75, "directions": 0, "probes": 116692, "planes": 108519}
+  },
+  "control": {
+    "hosts": {
+      "courtois-bard-hulme": {"9": {"reasons": [0, 256, 0, 0, 0, 0], "empty": 0, "directions": 0, "open": [], "examples": {"1": [6132854, 5, 0]}}},
+      "courtois-bard-hulme-edit": {"9": {"reasons": [0, 254, 0, 2, 0, 0], "empty": 2, "directions": 1022, "open": [], "examples": {"1": [944892, 4, 0], "3": [261717, 0, 511]}}},
+      "laderman": {"9": {"reasons": [0, 250, 0, 6, 0, 0], "empty": 6, "directions": 2554, "open": [], "examples": {"1": [3594838, 3, 0], "3": [7631197, 0, 511]}}},
+      "oh-kim-moon": {"9": {"reasons": [0, 256, 0, 0, 0, 0], "empty": 0, "directions": 0, "open": [], "examples": {"1": [8266895, 3, 0]}}},
+      "oh-kim-moon-edit": {"9": {"reasons": [0, 254, 0, 2, 0, 0], "empty": 2, "directions": 1022, "open": [], "examples": {"1": [6922591, 6, 0], "3": [799231, 0, 511]}}},
+      "smirnov": {"9": {"reasons": [0, 255, 0, 1, 0, 0], "empty": 1, "directions": 511, "open": [], "examples": {"1": [6052566, 7, 0], "3": [4138269, 0, 511]}}},
+      "smirnov-edit": {"9": {"reasons": [0, 256, 0, 0, 0, 0], "empty": 0, "directions": 0, "open": [], "examples": {"1": [7357311, 4, 0]}}},
+      "smirnov-0": {"9": {"reasons": [0, 256, 0, 0, 0, 0], "empty": 0, "directions": 0, "open": [], "examples": {"1": [3242837, 5, 0]}}},
+      "smirnov-1": {"9": {"reasons": [0, 256, 0, 0, 0, 0], "empty": 0, "directions": 0, "open": [], "examples": {"1": [6007950, 3, 0]}}},
+      "smirnov-2": {"9": {"reasons": [0, 255, 0, 1, 0, 0], "empty": 1, "directions": 255, "open": [], "examples": {"1": [1422031, 2, 0], "3": [6446053, 0, 255]}}},
+      "smirnov-3": {"9": {"reasons": [0, 255, 0, 1, 0, 0], "empty": 1, "directions": 511, "open": [], "examples": {"1": [1473212, 7, 0], "3": [127989, 0, 511]}}},
+      "smirnov-4": {"9": {"reasons": [0, 256, 0, 0, 0, 0], "empty": 0, "directions": 0, "open": [], "examples": {"1": [6901596, 6, 0]}}},
+      "smirnov-5": {"9": {"reasons": [0, 255, 0, 1, 0, 0], "empty": 1, "directions": 511, "open": [], "examples": {"1": [3123406, 6, 0], "3": [3894349, 0, 511]}}}
+    },
+    "work": {"unique": 10176, "hits": 2, "cross_host": 0, "fano": 0, "directions": 6386, "probes": 23633, "planes": 15321}
+  }
+}
