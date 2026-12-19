@@ -31,13 +31,13 @@ def replay(lib):
     return best, dict(price=len(q.ops) - 16, ops=q.ops, outputs=q.outputs, ledger=q.ledger())
 
 
-def run(times, inputs):
+def run(times, inputs, directory=Path(__file__).parent, emit=replay):
     lib = x.library()
     names = sorted({w for a in lib for w in a.address})
     ids = {v: j for j, v in enumerate(names)}
     plans = []
     with TemporaryDirectory() as d:
-        exe = build(d, "walsh", Path(__file__).parent)
+        exe = build(d, "walsh", directory)
         body = Path(d) / "plans"
         with open(body, "w") as f:
             for v in names:
@@ -53,7 +53,7 @@ def run(times, inputs):
                     print(x.tail(a, e, c), len(need), *(ids[w] for w in need), file=f)
         args = f"{len(names)} {len(lib)} {len(plans)}\n" + body.read_text()
         result = list(map(int, check_output([exe], input=args, text=True).split()))
-    ordinary, example = replay(lib)
+    ordinary, example = emit(lib)
     return dict(
         boundaries=len(plans),
         raw=len(lib),

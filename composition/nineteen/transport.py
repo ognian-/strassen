@@ -8,7 +8,7 @@ from time import perf_counter
 from ..thirteen import transport as b
 
 
-def subgraphs(spaces, h):
+def subgraphs(spaces, h, first=0, last=3, full=4):
     for n in range(3, len(spaces) + 1):
         for ids in combinations(range(len(spaces)), n):
             if len({len(spaces[i]) for i in ids}) > 1:
@@ -17,9 +17,9 @@ def subgraphs(spaces, h):
             if n != 8 and n != len(spaces):
                 continue
             for m in (
-                range(max(n, len(local) - 3), len(local) + 1)
+                range(max(n, len(local) - last), len(local) - first + 1)
                 if n == 8
-                else range(max(n, len(local) - 4), len(local) - 3)
+                else range(max(n, len(local) - full), len(local) - full + 1)
             ):
                 for subset in combinations(local, m):
                     pairs = [list(h)[j] for j in subset]
@@ -50,7 +50,7 @@ def replay(job):
     return [ids, mask, cases]
 
 
-def run(times, inputs):
+def run(times, inputs, deletions=(0, 3, 4)):
     panel = json.loads((b.TEN / "transport.json").read_text())
     saved = json.loads((b.ARCHIVE / "transport.json").read_text())
     result = {}
@@ -59,7 +59,7 @@ def run(times, inputs):
         _, spaces, h = b.data(r)
         graphs = []
         seen = 0
-        for ids, mask, edges in subgraphs(spaces, h):
+        for ids, mask, edges in subgraphs(spaces, h, *deletions):
             opts = [saved[k]["options"][i] for i in ids]
             w = [spaces[i] for i in ids]
             choices = [(s, [g.index(x) for g, x in zip(opts, s)]) for s in b.sections(opts, edges)]

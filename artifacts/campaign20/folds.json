@@ -1,0 +1,146 @@
+[
+  {
+    "name": "box_width",
+    "updates": [
+      {"cost": 22002, "order": [7, 3, 0, 1, 2, 4, 5, 6, 8, 9, 10, 11, 12, 13], "ties": 479001600, "new": 512, "rebuild": 513, "edges": 4864, "changed": true, "owners": 0},
+      {"cost": 23982, "order": [7, 3, 0, 1, 2, 4, 5, 6, 8, 9, 10, 11, 12, 13], "ties": 479001600, "new": 4096, "rebuild": 4353, "edges": 32768, "changed": false, "owners": 0},
+      {"cost": 25845, "order": [7, 0, 3, 4, 1, 2, 5, 6, 8, 9, 10, 11, 12, 13], "ties": 3628800, "new": 8703, "rebuild": 10592, "edges": 65791, "changed": true, "owners": 0}
+    ]
+  },
+  {
+    "name": "box_calibrated",
+    "updates": [
+      {"cost": 64366, "order": [7, 3, 0, 1, 2, 4, 5, 6, 8, 9, 10, 11, 12, 13], "ties": 479001600, "new": 512, "rebuild": 513, "edges": 4864, "changed": true, "owners": 0},
+      {"cost": 64522, "order": [7, 3, 0, 1, 2, 4, 5, 6, 8, 9, 10, 11, 12, 13], "ties": 479001600, "new": 4096, "rebuild": 4353, "edges": 32768, "changed": false, "owners": 0},
+      {"cost": 74230, "order": [7, 0, 3, 4, 1, 2, 5, 6, 8, 9, 10, 11, 12, 13], "ties": 3628800, "new": 8703, "rebuild": 10592, "edges": 65791, "changed": true, "owners": 0}
+    ]
+  },
+  {
+    "name": "late_width",
+    "updates": [
+      {"cost": 1302853, "order": [13, 11, 7, 12, 0, 1, 2, 3, 4, 5, 6, 8, 9, 10], "ties": 3628800, "new": 6144, "rebuild": 7681, "edges": 48128, "changed": true, "owners": 13},
+      {"cost": 1184018, "order": [0, 13, 11, 7, 12, 1, 2, 3, 4, 5, 6, 8, 9, 10], "ties": 40320, "new": 8768, "rebuild": 9921, "edges": 67904, "changed": true, "owners": 55},
+      {"cost": 1039074, "order": [3, 0, 13, 11, 7, 12, 1, 2, 4, 5, 6, 8, 9, 10], "ties": 5040, "new": 7040, "rebuild": 9921, "edges": 55776, "changed": true, "owners": 200}
+    ]
+  },
+  {
+    "name": "late_calibrated",
+    "updates": [
+      {"cost": 344208, "order": [10, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13], "ties": 6227020800, "new": 6144, "rebuild": 7681, "edges": 48128, "changed": false, "owners": 0},
+      {"cost": 345376, "order": [10, 7, 4, 0, 1, 2, 3, 5, 6, 8, 9, 11, 12, 13], "ties": 39916800, "new": 8768, "rebuild": 9921, "edges": 67904, "changed": true, "owners": 0},
+      {"cost": 348724, "order": [10, 7, 4, 0, 1, 2, 3, 5, 6, 8, 9, 11, 12, 13], "ties": 39916800, "new": 7040, "rebuild": 9921, "edges": 55776, "changed": false, "owners": 0}
+    ]
+  },
+  {
+    "name": "shift_width",
+    "updates": [
+      {"cost": 390503, "order": [0, 3, 1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13], "ties": 479001600, "new": 1026, "rebuild": 1029, "edges": 9241, "changed": true, "owners": 0},
+      {"cost": 355267, "order": [0, 3, 1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13], "ties": 479001600, "new": 4224, "rebuild": 4225, "edges": 35392, "changed": false, "owners": 0},
+      {"cost": 319686, "order": [0, 3, 7, 1, 2, 4, 5, 6, 8, 9, 10, 11, 12, 13], "ties": 39916800, "new": 4481, "rebuild": 6849, "edges": 36300, "changed": true, "owners": 0}
+    ]
+  },
+  {
+    "name": "shift_calibrated",
+    "updates": [
+      {"cost": 89262, "order": [0, 3, 1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13], "ties": 479001600, "new": 1026, "rebuild": 1029, "edges": 9241, "changed": true, "owners": 0},
+      {"cost": 90510, "order": [0, 3, 1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13], "ties": 479001600, "new": 4224, "rebuild": 4225, "edges": 35392, "changed": false, "owners": 0},
+      {"cost": 97430, "order": [0, 3, 7, 1, 2, 4, 5, 6, 8, 9, 10, 11, 12, 13], "ties": 39916800, "new": 4481, "rebuild": 6849, "edges": 36300, "changed": true, "owners": 0}
+    ]
+  },
+  {
+    "name": "mixed_width",
+    "updates": [
+      {"cost": 540293, "order": [3, 0, 11, 13, 12, 1, 2, 4, 5, 6, 7, 8, 9, 10], "ties": 362880, "new": 1026, "rebuild": 7681, "edges": 9241, "changed": false, "owners": 0},
+      {"cost": 547210, "order": [3, 0, 11, 13, 12, 1, 2, 4, 5, 6, 7, 8, 9, 10], "ties": 362880, "new": 7424, "rebuild": 9473, "edges": 58368, "changed": false, "owners": 0},
+      {"cost": 548023, "order": [3, 0, 2, 11, 13, 12, 1, 4, 5, 6, 7, 8, 9, 10], "ties": 40320, "new": 3712, "rebuild": 9985, "edges": 31840, "changed": true, "owners": 12}
+    ]
+  },
+  {
+    "name": "mixed_calibrated",
+    "updates": [
+      {"cost": 177606, "order": [0, 10, 3, 1, 2, 4, 5, 6, 7, 8, 9, 11, 12, 13], "ties": 39916800, "new": 1026, "rebuild": 7681, "edges": 9241, "changed": true, "owners": 0},
+      {"cost": 191523, "order": [0, 10, 3, 1, 2, 4, 5, 6, 7, 8, 9, 11, 12, 13], "ties": 39916800, "new": 7424, "rebuild": 9473, "edges": 58368, "changed": false, "owners": 0},
+      {"cost": 213418, "order": [0, 10, 3, 7, 1, 2, 4, 5, 6, 8, 9, 11, 12, 13], "ties": 3628800, "new": 3712, "rebuild": 9985, "edges": 31840, "changed": true, "owners": 0}
+    ]
+  },
+  {
+    "name": "perturb0_width",
+    "updates": [
+      {"cost": 299652, "order": [3, 0, 7, 13, 10, 4, 1, 2, 5, 6, 8, 9, 11, 12], "ties": 40320, "new": 1472, "rebuild": 12287, "edges": 13376, "changed": false, "owners": 0},
+      {"cost": 299250, "order": [3, 0, 1, 7, 13, 10, 4, 2, 5, 6, 8, 9, 11, 12], "ties": 5040, "new": 8704, "rebuild": 12287, "edges": 67328, "changed": true, "owners": 8},
+      {"cost": 300208, "order": [3, 0, 1, 7, 13, 10, 4, 2, 5, 6, 8, 9, 11, 12], "ties": 5040, "new": 9535, "rebuild": 12287, "edges": 72191, "changed": false, "owners": 0}
+    ]
+  },
+  {
+    "name": "perturb0_calibrated",
+    "updates": [
+      {"cost": 170279, "order": [7, 3, 0, 4, 10, 1, 2, 5, 6, 8, 9, 11, 12, 13], "ties": 362880, "new": 1472, "rebuild": 12287, "edges": 13376, "changed": true, "owners": 0},
+      {"cost": 170347, "order": [7, 3, 0, 4, 10, 1, 2, 5, 6, 8, 9, 11, 12, 13], "ties": 362880, "new": 8704, "rebuild": 12287, "edges": 67328, "changed": false, "owners": 0},
+      {"cost": 178701, "order": [7, 3, 4, 0, 10, 1, 2, 5, 6, 8, 9, 11, 12, 13], "ties": 362880, "new": 9535, "rebuild": 12287, "edges": 72191, "changed": true, "owners": 0}
+    ]
+  },
+  {
+    "name": "perturb1_width",
+    "updates": [
+      {"cost": 860843, "order": [3, 0, 2, 7, 13, 10, 1, 4, 5, 6, 8, 9, 11, 12], "ties": 40320, "new": 10015, "rebuild": 11616, "edges": 75503, "changed": false, "owners": 0},
+      {"cost": 1001751, "order": [3, 0, 2, 7, 13, 10, 1, 4, 5, 6, 8, 9, 11, 12], "ties": 40320, "new": 10239, "rebuild": 11840, "edges": 76799, "changed": false, "owners": 0},
+      {"cost": 861300, "order": [3, 0, 2, 7, 13, 10, 1, 4, 5, 6, 8, 9, 11, 12], "ties": 40320, "new": 8704, "rebuild": 11936, "edges": 67968, "changed": false, "owners": 0}
+    ]
+  },
+  {
+    "name": "perturb1_calibrated",
+    "updates": [
+      {"cost": 199274, "order": [7, 3, 10, 0, 4, 1, 2, 5, 6, 8, 9, 11, 12, 13], "ties": 362880, "new": 10015, "rebuild": 11616, "edges": 75503, "changed": false, "owners": 0},
+      {"cost": 206233, "order": [7, 3, 10, 0, 4, 1, 2, 5, 6, 8, 9, 11, 12, 13], "ties": 362880, "new": 10239, "rebuild": 11840, "edges": 76799, "changed": false, "owners": 0},
+      {"cost": 202220, "order": [7, 3, 0, 10, 4, 1, 2, 5, 6, 8, 9, 11, 12, 13], "ties": 362880, "new": 8704, "rebuild": 11936, "edges": 67968, "changed": true, "owners": 0}
+    ]
+  },
+  {
+    "name": "perturb2_width",
+    "updates": [
+      {"cost": 21022, "order": [3, 0, 1, 7, 2, 11, 4, 5, 6, 8, 9, 10, 12, 13], "ties": 40320, "new": 1152, "rebuild": 11393, "edges": 10432, "changed": false, "owners": 0},
+      {"cost": 20531, "order": [3, 0, 7, 1, 2, 11, 4, 5, 6, 8, 9, 10, 12, 13], "ties": 5040, "new": 9471, "rebuild": 11808, "edges": 71679, "changed": true, "owners": 0},
+      {"cost": 21340, "order": [3, 0, 7, 1, 2, 11, 4, 5, 6, 8, 9, 10, 12, 13], "ties": 5040, "new": 6208, "rebuild": 11808, "edges": 50112, "changed": false, "owners": 0}
+    ]
+  },
+  {
+    "name": "perturb2_calibrated",
+    "updates": [
+      {"cost": 149593, "order": [7, 3, 4, 2, 11, 0, 1, 5, 6, 8, 9, 10, 12, 13], "ties": 362880, "new": 1152, "rebuild": 11393, "edges": 10432, "changed": false, "owners": 0},
+      {"cost": 156297, "order": [7, 3, 4, 2, 11, 0, 1, 5, 6, 8, 9, 10, 12, 13], "ties": 362880, "new": 9471, "rebuild": 11808, "edges": 71679, "changed": false, "owners": 0},
+      {"cost": 151383, "order": [7, 3, 4, 2, 11, 0, 1, 5, 6, 8, 9, 10, 12, 13], "ties": 362880, "new": 6208, "rebuild": 11808, "edges": 50112, "changed": false, "owners": 0}
+    ]
+  },
+  {
+    "name": "perturb3_width",
+    "updates": [
+      {"cost": 18755, "order": [3, 0, 1, 7, 13, 12, 4, 2, 5, 6, 8, 9, 10, 11], "ties": 5040, "new": 2432, "rebuild": 11872, "edges": 20928, "changed": false, "owners": 0},
+      {"cost": 18194, "order": [3, 0, 1, 7, 13, 12, 4, 2, 5, 6, 8, 9, 10, 11], "ties": 5040, "new": 7488, "rebuild": 11872, "edges": 59392, "changed": false, "owners": 0},
+      {"cost": 17975, "order": [3, 0, 1, 7, 13, 12, 4, 2, 5, 6, 8, 9, 10, 11], "ties": 5040, "new": 6528, "rebuild": 11744, "edges": 51776, "changed": false, "owners": 0}
+    ]
+  },
+  {
+    "name": "perturb3_calibrated",
+    "updates": [
+      {"cost": 159554, "order": [7, 3, 0, 4, 13, 1, 2, 5, 6, 8, 9, 10, 11, 12], "ties": 362880, "new": 2432, "rebuild": 11872, "edges": 20928, "changed": false, "owners": 0},
+      {"cost": 155018, "order": [7, 3, 0, 4, 13, 1, 2, 5, 6, 8, 9, 10, 11, 12], "ties": 362880, "new": 7488, "rebuild": 11872, "edges": 59392, "changed": false, "owners": 0},
+      {"cost": 154746, "order": [7, 3, 0, 4, 13, 1, 2, 5, 6, 8, 9, 10, 11, 12], "ties": 362880, "new": 6528, "rebuild": 11744, "edges": 51776, "changed": false, "owners": 0}
+    ]
+  },
+  {
+    "name": "stress0_calibrated",
+    "updates": [
+      {"cost": 193742, "order": [7, 4, 3, 0, 10, 1, 2, 5, 6, 8, 9, 11, 12, 13], "ties": 362880, "new": 2304, "rebuild": 12287, "edges": 19712, "changed": false, "owners": 0},
+      {"cost": 193860, "order": [7, 3, 4, 0, 10, 1, 2, 5, 6, 8, 9, 11, 12, 13], "ties": 362880, "new": 5312, "rebuild": 12287, "edges": 44096, "changed": true, "owners": 40},
+      {"cost": 186827, "order": [7, 3, 4, 0, 10, 1, 2, 5, 6, 8, 9, 11, 12, 13], "ties": 362880, "new": 10943, "rebuild": 12287, "edges": 82111, "changed": false, "owners": 0}
+    ]
+  },
+  {
+    "name": "stress1_calibrated",
+    "updates": [
+      {"cost": 179073, "order": [7, 3, 1, 10, 4, 0, 2, 5, 6, 8, 9, 11, 12, 13], "ties": 362880, "new": 8191, "rebuild": 12287, "edges": 61439, "changed": true, "owners": 10},
+      {"cost": 156860, "order": [7, 3, 1, 10, 0, 2, 4, 5, 6, 8, 9, 11, 12, 13], "ties": 3628800, "new": 11583, "rebuild": 11584, "edges": 86207, "changed": true, "owners": 0},
+      {"cost": 163544, "order": [7, 3, 1, 10, 0, 2, 4, 5, 6, 8, 9, 11, 12, 13], "ties": 3628800, "new": 6464, "rebuild": 11584, "edges": 51712, "changed": false, "owners": 0}
+    ]
+  }
+]

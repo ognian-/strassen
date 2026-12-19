@@ -21,13 +21,21 @@ def cases():
         yield h, x, y, label(shapes(16)[h])
 
 
-def solve(panel, mode):
+def solve(panel, mode, explicit=False):
     with TemporaryDirectory() as d:
         exe = build(d, "trees", Path(__file__).parent)
 
         def work(chunk):
             raw = "".join(
-                " ".join(map(str, [mode, x, y, *p.clades(tree)[:-1]])) + "\n"
+                " ".join(
+                    map(
+                        str,
+                        [len(tree), x, y, *tree]
+                        if explicit
+                        else [mode, x, y, *p.clades(tree)[:-1]],
+                    )
+                )
+                + "\n"
                 for h, x, y, tree in chunk
             )
             return [

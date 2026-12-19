@@ -64,6 +64,10 @@ def positive(t, rows):
     y = [v for j in range(4) for v in seed[j * 5 : j * 5 + 5] + [Q(1, 10**7)]]
     _, base = equations([Q(0) if i % 6 == 5 else v for i, v in enumerate(y)], t, R)
     cols, _ = inverse(base, [i for i in range(24) if i % 6 != 5] + [5, 11])
+    return certify(y, t, R, cols)
+
+
+def certify(y, t, R, cols):
     for _ in range(5):
         val, jac = equations(y, t, R)
         cols, inv = inverse(jac, cols)

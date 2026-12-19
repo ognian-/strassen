@@ -16,11 +16,11 @@ struct Type {
   int first;
 };
 int arrival(const Rows &a, const Rows &b, const Rows &c, unsigned target,
-            const Rows &d = {}) {
-  Vec pivot[21], pool[128];
+            const Rows &d = {}, const Rows &e = {}) {
+  Vec pivot[21], pool[160];
   unsigned used = 0;
   int n = 0;
-  for (auto rows : {&a, &b, &c, &d})
+  for (auto rows : {&a, &b, &c, &d, &e})
     for (auto v : *rows)
       pool[n++] = v;
   for (int k = 1; k <= 3; k++) {
@@ -69,6 +69,7 @@ void print(Wide a) {
     print(a / 10);
   cout << int(a % 10);
 }
+#ifndef FIVE_DIGITS
 int main() {
   int N;
   unsigned f;
@@ -89,6 +90,7 @@ int main() {
   vector<string> d(N);
   for (auto &row : d)
     cin >> row;
+
   struct Stats {
     Wide total[5][5] = {};
     long long cases = 0, solved = 0, minimal = 0;
@@ -200,3 +202,4 @@ int main() {
       cout << "\n";
     }
 }
+#endif

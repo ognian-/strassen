@@ -18,6 +18,7 @@ Poly extend(const Poly &p, int c, int r) {
 thread_local long long tried = 0;
 thread_local vector<int> path;
 thread_local vector<int> winner;
+#ifndef HETERO_WIRES
 bool scan(int n, int start, Poly p, long long size) {
   if (int(path.size()) < n - 2) {
     for (int i = start; i < int(fixedTypes.size()); i++) {
@@ -104,3 +105,4 @@ int main() {
     cout << "\n" << flush;
   }
 }
+#endif

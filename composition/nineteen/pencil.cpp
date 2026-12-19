@@ -37,7 +37,12 @@ int rank_mod(const Image &a, const Image &b, int stop) {
   }
   return rank;
 }
+#ifndef PENCIL_RADIX
+#define PENCIL_RADIX 5
+#endif
 int main() {
+  constexpr int q = PENCIL_RADIX;
+  vector<int> codes;
   int a[13][6][6];
   for (int i = 1; i < prime; i++) {
     inverses[i] =
@@ -53,10 +58,10 @@ int main() {
         row[k][j] = row[j][k];
       }
   vector<Image> images;
-  for (int m = 1; m < 15625; m++) {
+  for (int m = 1; m < q * q * q * q * q * q; m++) {
     int t[6], g = 0;
-    for (int j = 0, v = m; j < 6; j++, v /= 5)
-      g = gcd(g, t[j] = v % 5);
+    for (int j = 0, v = m; j < 6; j++, v /= q)
+      g = gcd(g, t[j] = v % q);
     if (g != 1)
       continue;
     Image b;
@@ -68,17 +73,25 @@ int main() {
       }
     assert(rank_mod(b, b, 6) == 6);
     images.push_back(b);
+    codes.push_back(m);
   }
   vector<thread> pool;
+  vector<vector<int>> drops(images.size());
   vector<int> counts(images.size());
   for (int h = 0; h < 8; h++)
     pool.emplace_back([&, h] {
       for (int i = h; i < int(images.size()); i += 8)
         for (int j = 0; j < i; j++)
-          counts[i] += rank_mod(images[i], images[j], 11) == 11;
+          if (rank_mod(images[i], images[j], 11) == 11)
+            counts[i]++;
+          else
+            drops[i].push_back(j);
     });
   for (auto &worker : pool)
     worker.join();
+  for (size_t i = 0; i < drops.size(); ++i)
+    for (int j : drops[i])
+      cout << codes[i] << " " << codes[j] << "\n";
   cout << images.size() << " " << accumulate(counts.begin(), counts.end(), 0)
        << "\n";
 }

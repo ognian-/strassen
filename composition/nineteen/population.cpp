@@ -50,10 +50,23 @@ int main() {
   std::mt19937 rng(1901);
   for (auto &[r, b] : bins) {
     std::cout << r[0] << r[1] << r[2] << " " << b.count << " " << b.rejected;
-    for (int i = 0; i < 64 && i < int(b.live.size()); i++) {
+    int cap = 64;
+#ifdef DEEP_SAMPLE
+    cap = r[2] == 8 ? b.live.size() : 128;
+    auto saved = rng;
+#endif
+    for (int i = 0; i < cap && i < int(b.live.size()); i++) {
+#ifdef DEEP_SAMPLE
+      if (i == 64)
+        saved = rng;
+#endif
       std::swap(b.live[i], b.live[i + rng() % (b.live.size() - i)]);
       std::cout << " " << b.live[i];
     }
+#ifdef DEEP_SAMPLE
+    if (cap > 64 && b.live.size() > 64)
+      rng = saved;
+#endif
     std::cout << "\n";
   }
 }

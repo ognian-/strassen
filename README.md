@@ -6,6 +6,14 @@ that test and extend it.
 
 ## Read first
 
+- [Campaign XX](composition/campaign20.md) raises the Jones comparison
+  bounds to 96,200 for width and 96,180 for calibrated charges.
+  The [arithmetic proofs](composition/campaign20_math.md) establish sharp
+  three-order recovery on seven nonnegative Fox H modes and an all-length
+  direction price formula for unequal cyclic nullities.
+  The [Walsh proof](composition/campaign20_walsh.md) covers a third
+  gate combining two mixed parents.
+
 - [Campaign XX assessment of folds](composition/campaign20_plan.md) traces
   the poly_complex results and tests which summaries survive later operations.
   Two additional readings suffice after two six-mode Fox H orders.

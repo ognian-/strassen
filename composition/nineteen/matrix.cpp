@@ -14,6 +14,9 @@ std::set<Direction> directions(const Tensor &t) {
     }
   return d;
 }
+#ifdef XX_LIBRARY
+#include "../twenty/projection.h"
+#else
 struct Record {
   int trials = 0, low = 0, high = 0;
   long long incident[2] = {};
@@ -59,6 +62,7 @@ struct Record {
     return 0;
   }
 };
+#endif
 int main() {
   Survey control;
   for (auto &row : control.a)
@@ -100,6 +104,11 @@ int main() {
       return 2;
     std::cout << m << " " << why << " " << r.trials << " " << r.low << " "
               << r.high << " " << r.incident[0] << " " << r.incident[1] << " "
-              << plant.trials << " " << plant.low << " " << plant.high << "\n";
+              << plant.trials << " " << plant.low << " " << plant.high;
+#ifdef XX_LIBRARY
+    r.extra();
+    plant.extra();
+#endif
+    std::cout << "\n";
   }
 }

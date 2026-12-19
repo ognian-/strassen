@@ -66,7 +66,7 @@ int main() {
   while (cin >> mode >> p >> q) {
     for (auto &a : g)
       a.clear();
-    for (int i = 0, m; i < 30; i++) {
+    for (int i = 0, m; i < (mode > 1 ? mode : 30); i++) {
       cin >> m;
       for (int x = 0; x < N; x++)
         if (!(m & x) || (m & x) == m)

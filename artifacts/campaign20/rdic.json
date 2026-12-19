@@ -1,0 +1,22 @@
+{
+  "proof": {"base": 48, "mask": 24, "gap": 1, "rows": [[10, 3], [12, 3], [48, 1]], "dual": [-3, -1, 1], "functional": 20, "arrival": 2},
+  "centre": 3085553,
+  "addresses": 50,
+  "columns": 46,
+  "records": [
+    {"drops": 0, "counts": [{"lost": 47, "literal": 16}, {"lost": 47, "literal": 16}], "examples": [{"lost": [1, []], "literal": [24, []]}, {"lost": [1, []], "literal": [24, []]}]},
+    {
+      "drops": 1,
+      "counts": [{"lost": 1229, "literal": 456, "alternate": 8}, {"lost": 1213, "literal": 456, "alternate": 24}],
+      "examples": [{"lost": [1, [[2, 0]]], "literal": [24, [[10, 0]]], "alternate": [25, [[10, 3]]]}, {"lost": [1, [[2, 0]]], "literal": [24, [[10, 0]]], "alternate": [25, [[10, 3]]]}]
+    },
+    {
+      "drops": 2,
+      "counts": [{"lost": 18221, "literal": 7180, "alternate": 276}, {"lost": 17701, "literal": 7180, "alternate": 796}],
+      "examples": [
+        {"lost": [1, [[2, 0], [2, 1]]], "literal": [24, [[10, 0], [10, 1]]], "alternate": [25, [[2, 0], [10, 3]]]},
+        {"lost": [1, [[2, 0], [2, 1]]], "literal": [24, [[10, 0], [10, 1]]], "alternate": [25, [[2, 0], [10, 3]]]}
+      ]
+    }
+  ]
+}
