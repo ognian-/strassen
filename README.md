@@ -6,6 +6,11 @@ that test and extend it.
 
 ## Read first
 
+- [Campaign XX assessment of folds](composition/campaign20_plan.md) traces
+  the poly_complex results and tests which summaries survive later operations.
+  Two additional readings suffice after two six-mode Fox H orders.
+  The Jones comparison lower bound reaches 92,336.
+
 - [Campaign XIX](composition/campaign19.md) closes the calibrated Jones
   comparison rank at 89,088 on the original family and raises the general
   lower bound to 91,968. The [arithmetic report](composition/campaign19_math.md)
