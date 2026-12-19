@@ -6,6 +6,10 @@ that test and extend it.
 
 ## Read first
 
+- [Campaign XVII assessment of the four-line proposal](composition/campaign17_plan.md)
+  finds two Jones batches that need different test orders despite matching
+  pair counts. Two parity bits recover an optimal move tree across the
+  eight-leaf census given labelled first steps and distances.
 - [Gadget composition XVI](composition/campaign16.md) excludes 55,009
   more binary substitution windows and tests joint input synthesis and
   one early mixed Walsh gate.
