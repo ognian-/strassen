@@ -6,6 +6,11 @@ that test and extend it.
 
 ## Read first
 
+- [Gadget composition XIII](composition/campaign13.md) reaches 66 additions
+  with 23 products and supplies an evaluator for all 511 output requests.
+- [Campaign XIII on direction labels, set unions and Fox H](composition/campaign13_math.md)
+  proves a gap between fused and separate local maps and shows why two
+  half orders suffice for product weights on four positive modes.
 - [Campaign XIII proposal on missing labels](composition/campaign13_labels.md)
   checks the Theory 150 direction example and finds an optimal
   three-state message for selecting a compiler from coverage totals.

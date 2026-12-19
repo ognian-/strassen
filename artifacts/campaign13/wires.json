@@ -1,0 +1,233 @@
+{
+  "partitions": {
+    "lines": {
+      "blocks": [
+        {
+          "directions": 6,
+          "packet": [1, 25, 10, 0],
+          "separately_saturated": [21, 15, 0, 0],
+          "cross_index_exponent": 15,
+          "decoder": {"rows": 36, "columns": 343, "max_entry": 51},
+          "keys": [[1, 1], [1, 2], [1, 3], [1, 4], [1, 5], [1, 6]]
+        },
+        {
+          "directions": 6,
+          "packet": [1, 25, 10, 0],
+          "separately_saturated": [21, 15, 0, 0],
+          "cross_index_exponent": 15,
+          "decoder": {"rows": 36, "columns": 343, "max_entry": 52},
+          "keys": [[2, 1], [2, 2], [2, 3], [2, 4], [2, 5], [2, 6]]
+        },
+        {
+          "directions": 6,
+          "packet": [1, 25, 10, 0],
+          "separately_saturated": [21, 15, 0, 0],
+          "cross_index_exponent": 15,
+          "decoder": {"rows": 36, "columns": 343, "max_entry": 52},
+          "keys": [[3, 1], [3, 2], [3, 3], [3, 4], [3, 5], [3, 6]]
+        },
+        {
+          "directions": 6,
+          "packet": [1, 25, 10, 0],
+          "separately_saturated": [21, 15, 0, 0],
+          "cross_index_exponent": 15,
+          "decoder": {"rows": 36, "columns": 343, "max_entry": 52},
+          "keys": [[4, 1], [4, 2], [4, 3], [4, 4], [4, 5], [4, 6]]
+        },
+        {
+          "directions": 6,
+          "packet": [1, 25, 10, 0],
+          "separately_saturated": [21, 15, 0, 0],
+          "cross_index_exponent": 15,
+          "decoder": {"rows": 36, "columns": 343, "max_entry": 52},
+          "keys": [[5, 1], [5, 2], [5, 3], [5, 4], [5, 5], [5, 6]]
+        },
+        {
+          "directions": 6,
+          "packet": [1, 25, 10, 0],
+          "separately_saturated": [21, 15, 0, 0],
+          "cross_index_exponent": 15,
+          "decoder": {"rows": 36, "columns": 343, "max_entry": 52},
+          "keys": [[6, 1], [6, 2], [6, 3], [6, 4], [6, 5], [6, 6]]
+        }
+      ],
+      "source": [6, 150, 60, 0],
+      "fused": [6, 1, 1],
+      "separate": [6, 1, 1],
+      "scaled_slope": 90,
+      "unit_ratio": 6
+    },
+    "parabolas": {
+      "blocks": [
+        {
+          "directions": 6,
+          "packet": [1, 31, 4, 0],
+          "separately_saturated": [27, 9, 0, 0],
+          "cross_index_exponent": 9,
+          "decoder": {"rows": 36, "columns": 343, "max_entry": 48},
+          "keys": [[1, 1], [2, 4], [3, 2], [4, 2], [5, 4], [6, 1]]
+        },
+        {
+          "directions": 6,
+          "packet": [1, 31, 4, 0],
+          "separately_saturated": [27, 9, 0, 0],
+          "cross_index_exponent": 9,
+          "decoder": {"rows": 36, "columns": 343, "max_entry": 49},
+          "keys": [[1, 2], [2, 1], [3, 4], [4, 4], [5, 1], [6, 2]]
+        },
+        {
+          "directions": 6,
+          "packet": [1, 31, 4, 0],
+          "separately_saturated": [27, 9, 0, 0],
+          "cross_index_exponent": 9,
+          "decoder": {"rows": 36, "columns": 343, "max_entry": 50},
+          "keys": [[1, 3], [2, 5], [3, 6], [4, 6], [5, 5], [6, 3]]
+        },
+        {
+          "directions": 6,
+          "packet": [1, 31, 4, 0],
+          "separately_saturated": [27, 9, 0, 0],
+          "cross_index_exponent": 9,
+          "decoder": {"rows": 36, "columns": 343, "max_entry": 48},
+          "keys": [[1, 4], [2, 2], [3, 1], [4, 1], [5, 2], [6, 4]]
+        },
+        {
+          "directions": 6,
+          "packet": [1, 31, 4, 0],
+          "separately_saturated": [27, 9, 0, 0],
+          "cross_index_exponent": 9,
+          "decoder": {"rows": 36, "columns": 343, "max_entry": 47},
+          "keys": [[1, 5], [2, 6], [3, 3], [4, 3], [5, 6], [6, 5]]
+        },
+        {
+          "directions": 6,
+          "packet": [1, 31, 4, 0],
+          "separately_saturated": [27, 9, 0, 0],
+          "cross_index_exponent": 9,
+          "decoder": {"rows": 36, "columns": 343, "max_entry": 49},
+          "keys": [[1, 6], [2, 3], [3, 5], [4, 5], [5, 3], [6, 6]]
+        }
+      ],
+      "source": [6, 186, 24, 0],
+      "fused": [6, 1, 1],
+      "separate": [6, 1, 1],
+      "scaled_slope": 126,
+      "unit_ratio": 6
+    },
+    "checker": {
+      "blocks": [
+        {
+          "directions": 18,
+          "packet": [1, 69, 38, 0],
+          "separately_saturated": [53, 55, 0, 0],
+          "cross_index_exponent": 55,
+          "decoder": {"rows": 108, "columns": 343, "max_entry": 60},
+          "keys": [[1, 1], [1, 3], [1, 5], [2, 2], [2, 4], [2, 6], [3, 1], [3, 3], [3, 5], [4, 2], [4, 4], [4, 6], [5, 1], [5, 3], [5, 5], [6, 2], [6, 4], [6, 6]]
+        },
+        {
+          "directions": 18,
+          "packet": [1, 69, 38, 0],
+          "separately_saturated": [53, 55, 0, 0],
+          "cross_index_exponent": 55,
+          "decoder": {"rows": 108, "columns": 343, "max_entry": 56},
+          "keys": [[1, 2], [1, 4], [1, 6], [2, 1], [2, 3], [2, 5], [3, 2], [3, 4], [3, 6], [4, 1], [4, 3], [4, 5], [5, 2], [5, 4], [5, 6], [6, 1], [6, 3], [6, 5]]
+        }
+      ],
+      "source": [2, 138, 76, 0],
+      "fused": [18, 1, 1],
+      "separate": [18, 1, 1],
+      "scaled_slope": 70,
+      "unit_ratio": 2
+    },
+    "strips": {
+      "blocks": [
+        {
+          "directions": 18,
+          "packet": [1, 61, 46, 0],
+          "separately_saturated": [46, 61, 1, 0],
+          "cross_index_exponent": 63,
+          "keys": [[1, 1], [1, 2], [1, 3], [1, 4], [1, 5], [1, 6], [2, 1], [2, 2], [2, 3], [2, 4], [2, 5], [2, 6], [3, 1], [3, 2], [3, 3], [3, 4], [3, 5], [3, 6]],
+          "relation": [1, 2, 3, 4, 5, 6, -1, -2, -3, -4, -5, -6, 0, 0, 0, 0, 0, 0],
+          "split": [{"rows": 54, "columns": 343, "max_entry": 49}, {"rows": 54, "columns": 343, "max_entry": 50}]
+        },
+        {
+          "directions": 18,
+          "packet": [1, 61, 46, 0],
+          "separately_saturated": [46, 61, 1, 0],
+          "cross_index_exponent": 63,
+          "keys": [[4, 1], [4, 2], [4, 3], [4, 4], [4, 5], [4, 6], [5, 1], [5, 2], [5, 3], [5, 4], [5, 5], [5, 6], [6, 1], [6, 2], [6, 3], [6, 4], [6, 5], [6, 6]],
+          "relation": [1, 2, 3, 4, 5, 6, -1, -2, -3, -4, -5, -6, 0, 0, 0, 0, 0, 0],
+          "split": [{"rows": 54, "columns": 343, "max_entry": 52}, {"rows": 54, "columns": 343, "max_entry": 50}]
+        }
+      ],
+      "source": [2, 122, 92, 0],
+      "fused": [18, 1, 1],
+      "separate": [18, 2, 1],
+      "scaled_slope": 54,
+      "unit_ratio": 2
+    },
+    "pairs": {
+      "blocks": [
+        {
+          "directions": 12,
+          "packet": [1, 46, 25, 0],
+          "separately_saturated": [36, 36, 0, 0],
+          "cross_index_exponent": 36,
+          "decoder": {"rows": 72, "columns": 343, "max_entry": 55},
+          "keys": [[1, 1], [1, 2], [1, 3], [1, 4], [1, 5], [1, 6], [2, 1], [2, 2], [2, 3], [2, 4], [2, 5], [2, 6]],
+          "relation": [1, 2, 3, 4, 5, 6, -1, -2, -3, -4, -5, -6]
+        },
+        {
+          "directions": 12,
+          "packet": [1, 46, 25, 0],
+          "separately_saturated": [36, 36, 0, 0],
+          "cross_index_exponent": 36,
+          "decoder": {"rows": 72, "columns": 343, "max_entry": 54},
+          "keys": [[3, 1], [3, 2], [3, 3], [3, 4], [3, 5], [3, 6], [4, 1], [4, 2], [4, 3], [4, 4], [4, 5], [4, 6]],
+          "relation": [1, 2, 3, 4, 5, 6, -1, -2, -3, -4, -5, -6]
+        },
+        {
+          "directions": 12,
+          "packet": [1, 46, 25, 0],
+          "separately_saturated": [36, 36, 0, 0],
+          "cross_index_exponent": 36,
+          "decoder": {"rows": 72, "columns": 343, "max_entry": 54},
+          "keys": [[5, 1], [5, 2], [5, 3], [5, 4], [5, 5], [5, 6], [6, 1], [6, 2], [6, 3], [6, 4], [6, 5], [6, 6]],
+          "relation": [1, 2, 3, 4, 5, 6, -1, -2, -3, -4, -5, -6]
+        }
+      ],
+      "source": [3, 138, 75, 0],
+      "fused": [12, 1, 1],
+      "separate": [12, 1, 1],
+      "scaled_slope": 72,
+      "unit_ratio": 3
+    }
+  },
+  "copies": [
+    {"n": 1, "source": [2, 122, 92, 0], "target": [36, 180], "fused": [18, 1, 1], "exact": {"0": 18, "1": 2, "2": 1}},
+    {"n": 2, "source": [6, 642, 17262, 21846, 6900, 0, 0], "target": [1296, 12960, 32400], "fused": [216, 2, 1, 1], "exact": {"0": 216, "2": 2, "3": 1}},
+    {"n": 3, "source": [18, 2754, 140832, 2495844, 4330098, 2590650, 517500, 0, 0, 0], "target": [46656, 699840, 3499200, 5832000], "fused": [2592, 17, 2, 1, 1], "exact": {"0": 2592, "3": 2, "4": 1}},
+    {
+      "n": 4,
+      "source": [54, 10746, 803898, 27128898, 367979166, 792513774, 683819550, 265713750, 38812500, 0, 0, 0, 0],
+      "target": [1679616, 33592320, 251942400, 839808000, 1049760000],
+      "fused": [31104, 156, 3, 2, 1, 1],
+      "exact": {"0": 31104, "4": 2, "5": 1}
+    },
+    {
+      "n": 5,
+      "source": [162, 39690, 3898692, 193130568, 4908017772, 55193333580, 139016796912, 154602772200, 88071401250, 25284656250, 2910937500, 0, 0, 0, 0, 0],
+      "target": [60466176, 1511654400, 15116544000, 75582720000, 188956800000, 188956800000],
+      "fused": [373248, 1518, 16, 2, 2, 1, 1],
+      "exact": {"0": 373248, "5": 2, "6": 1}
+    },
+    {
+      "n": 6,
+      "source": [486, 141426, 17185446, 1120387950, 41668473600, 857371245876, 8401831757676, 23787626308956, 32025656535750, 23824915256250, 10103370468750, 2298058593750, 218320312500, 0, 0, 0, 0, 0, 0],
+      "target": [2176782336, 65303470080, 816293376000, 5441955840000, 20407334400000, 40814668800000, 34012224000000],
+      "fused": [4478976, 15339, 126, 2, 2, 2, 1, 1],
+      "exact": {"0": 4478976, "6": 2, "7": 1}
+    }
+  ],
+  "unmarked_square": {"fused": [1296, 9, 2, 2, 1], "upper": [1296, 72, 4, 2, 1]}
+}

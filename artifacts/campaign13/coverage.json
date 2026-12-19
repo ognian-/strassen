@@ -1,0 +1,18 @@
+{
+  "hosts": {
+    "courtois-bard-hulme": {"cheap8": 15, "sample8": 255, "sample9": 14, "open8": 2430, "open9": 24207, "excluded": 790553},
+    "courtois-bard-hulme-edit": {"cheap8": 15, "sample8": 254, "sample9": 10, "open8": 2962, "open9": 24523, "excluded": 789705},
+    "laderman": {"cheap8": 0, "sample8": 256, "sample9": 11, "open8": 36, "open9": 41951, "excluded": 775203},
+    "oh-kim-moon": {"cheap8": 1, "sample8": 256, "sample9": 8, "open8": 1711, "open9": 30747, "excluded": 784732},
+    "oh-kim-moon-edit": {"cheap8": 1, "sample8": 255, "sample9": 9, "open8": 1553, "open9": 29737, "excluded": 785900},
+    "smirnov": {"cheap8": 0, "sample8": 256, "sample9": 5, "open8": 2910, "open9": 29096, "excluded": 785184},
+    "smirnov-edit": {"cheap8": 0, "sample8": 256, "sample9": 7, "open8": 1860, "open9": 27096, "excluded": 788234},
+    "smirnov-0": {"cheap8": 2, "sample8": 255, "sample9": 9, "open8": 1494, "open9": 24741, "excluded": 790955},
+    "smirnov-1": {"cheap8": 3, "sample8": 255, "sample9": 10, "open8": 1695, "open9": 27147, "excluded": 788348},
+    "smirnov-2": {"cheap8": 3, "sample8": 255, "sample9": 14, "open8": 1193, "open9": 24767, "excluded": 791230},
+    "smirnov-3": {"cheap8": 2, "sample8": 256, "sample9": 7, "open8": 1738, "open9": 26488, "excluded": 788964},
+    "smirnov-4": {"cheap8": 3, "sample8": 255, "sample9": 8, "open8": 1503, "open9": 25406, "excluded": 790281},
+    "smirnov-5": {"cheap8": 4, "sample8": 256, "sample9": 8, "open8": 1933, "open9": 26088, "excluded": 789169}
+  },
+  "totals": {"cheap8": 49, "sample8": 3320, "sample9": 120, "open8": 23018, "open9": 361994, "excluded": 10238458}
+}
