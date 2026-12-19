@@ -6,6 +6,9 @@ that test and extend it.
 
 ## Read first
 
+- [Campaign XIII proposal on missing labels](composition/campaign13_labels.md)
+  checks the Theory 150 direction example and finds an optimal
+  three-state message for selecting a compiler from coverage totals.
 - [Gadget composition XII](composition/campaign12.md) reaches 67 additions
   with 23 products on Smirnov walk 2, finds twelve cycles that obstruct
   rank-one transport, and tests fourteen-slot substitutions.

@@ -1,0 +1,41 @@
+{
+  "histories": [
+    {"sizes": [2, 10, 15, 33], "per_endpoint": 33, "bits": 6, "fixed_tensor": 15, "divisible_by_22": 0},
+    {"sizes": [3, 5, 22, 30], "per_endpoint": 30, "bits": 5, "fixed_tensor": 15, "divisible_by_22": 1}
+  ],
+  "gram": {"columns": 216, "squared_norm": 444528, "determinant_exponent": 828},
+  "joint": {"directions": 36, "packet": [1, 80, 125, 10], "separately_saturated": [56, 140, 20, 0], "cross_index_exponent": 180},
+  "single": {"directions": 1, "packet": [1, 5, 0, 0], "separately_saturated": [6, 0, 0, 0], "cross_index_exponent": 0},
+  "marked": [36, 180, 0, 0],
+  "partial": {
+    "lines": {"directions": 6, "packet": [1, 25, 10, 0], "separately_saturated": [21, 15, 0, 0], "cross_index_exponent": 15},
+    "parabolas": {"directions": 6, "packet": [1, 31, 4, 0], "separately_saturated": [27, 9, 0, 0], "cross_index_exponent": 9}
+  },
+  "halves": [
+    {"directions": 18, "packet": [1, 69, 38, 0], "separately_saturated": [53, 55, 0, 0], "cross_index_exponent": 55, "decoder": {"rows": 108, "columns": 343, "max_entry": 60}},
+    {"directions": 18, "packet": [1, 69, 38, 0], "separately_saturated": [53, 55, 0, 0], "cross_index_exponent": 55, "decoder": {"rows": 108, "columns": 343, "max_entry": 56}}
+  ],
+  "compiler": {
+    "reference": 74,
+    "table": {
+      "size": {"fibres": 9, "largest": 126, "first_optimum": 20, "any_optimum": 10},
+      "size_and_cost": {"fibres": 168, "largest": 12, "first_optimum": 8, "any_optimum": 6},
+      "singles": {"fibres": 173, "largest": 12, "first_optimum": 8, "any_optimum": 5},
+      "pairs": {"fibres": 479, "largest": 3, "first_optimum": 3, "any_optimum": 3},
+      "triples": {"fibres": 504, "largest": 3, "first_optimum": 3, "any_optimum": 3},
+      "all_orders": {"fibres": 505, "largest": 3, "first_optimum": 3, "any_optimum": 3},
+      "by_position": {"fibres": 509, "largest": 2, "first_optimum": 2, "any_optimum": 1},
+      "triples_and_code": {"fibres": 511, "largest": 1, "first_optimum": 1, "any_optimum": 1}
+    },
+    "witnesses": [
+      {"mask": 25, "intersections": [[22, 25, 11], [8, 0, 2], [0]], "reference": 48, "optimal": 40, "hosts": [106, 107, 110, 111], "label": 0},
+      {"mask": 49, "intersections": [[22, 11, 25], [0, 2, 8], [0]], "reference": 48, "optimal": 45, "hosts": [80], "label": 1},
+      {"mask": 97, "intersections": [[22, 25, 11], [2, 8, 0], [0]], "reference": 48, "optimal": 46, "hosts": [79], "label": 2}
+    ],
+    "pair_constraints": 23,
+    "linear_candidates": 19683,
+    "linear_survivors": 0,
+    "triple_collisions": [[8, 32], [16, 64], [25, 49, 97], [74, 98], [123, 159], [141, 165]]
+  },
+  "bounds": [36, 2, 1]
+}
