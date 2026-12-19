@@ -1,0 +1,9 @@
+[
+  {"k": 1, "queries": 240, "nonzero": 11, "tree": 251, "sparse": 1456, "wins": 206, "ties": 10},
+  {"k": 2, "queries": 480, "nonzero": 23, "tree": 474, "sparse": 2908, "wins": 415, "ties": 21},
+  {"k": 4, "queries": 960, "nonzero": 54, "tree": 991, "sparse": 5798, "wins": 822, "ties": 44},
+  {"k": 8, "queries": 1920, "nonzero": 95, "tree": 1928, "sparse": 11600, "wins": 1643, "ties": 95},
+  {"k": 16, "queries": 3840, "nonzero": 190, "tree": 3912, "sparse": 23252, "wins": 3290, "ties": 183},
+  {"k": 64, "queries": 15360, "nonzero": 753, "tree": 15265, "sparse": 92889, "wins": 13232, "ties": 720},
+  {"k": 256, "queries": 61440, "nonzero": 3151, "tree": 61506, "sparse": 371392, "wins": 52832, "ties": 2884}
+]

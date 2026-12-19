@@ -6,6 +6,13 @@ that test and extend it.
 
 ## Read first
 
+- [Gadget composition XVI](composition/campaign16.md) excludes 55,009
+  more binary substitution windows and tests joint input synthesis and
+  one early mixed Walsh gate.
+- [Campaign XVI on subset costs, RDIC and Fox H](composition/campaign16_math.md)
+  proves a seven-copy obstruction, gives exact direction-record costs
+  through twelve copies and derives the growth rate at every slope.
+  Two identities cover all 144 base-53 misses.
 - [Gadget composition XV](composition/campaign15.md) saves one product
   on 31 partial output requests and excludes another 93,165 binary
   substitution windows.
