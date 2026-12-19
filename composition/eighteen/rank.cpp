@@ -74,4 +74,24 @@ int main() {
     }
   }
   cout << rank << " " << width << endl;
+#ifdef XXI_NULLSPACE
+  // The unpivoted columns index a systematic basis of the right kernel.
+  vector<int> key(width);
+  for (int i = 0; i < int(columns.size()); ++i)
+    if (columns[i] >= 0)
+      key[columns[i]] = i;
+  for (int h = 0; h < width; ++h)
+    if (piv[h].empty()) {
+      vector<int> z(width);
+      z[h] = 1;
+      for (int i = h - 1; i >= 0; --i)
+        for (auto [j, x] : piv[i])
+          if (j != i)
+            z[i] = (z[i] + (p - x) * z[j]) % p;
+      for (int i = 0; i <= h; ++i)
+        if (z[i])
+          cout << key[i] << " " << z[i] << " ";
+      cout << "\n";
+    }
+#endif
 }

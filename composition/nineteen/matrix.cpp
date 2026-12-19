@@ -14,6 +14,7 @@ std::set<Direction> directions(const Tensor &t) {
     }
   return d;
 }
+#ifndef XXI_LIBRARY
 #ifdef XX_LIBRARY
 #include "../twenty/projection.h"
 #else
@@ -112,3 +113,4 @@ int main() {
     std::cout << "\n";
   }
 }
+#endif

@@ -6,6 +6,11 @@ that test and extend it.
 
 ## Read first
 
+- [Campaign XXI](composition/campaign21.md) raises both Jones comparison
+  bounds to 96,353 and rules out 74 more binary rank-eight windows.
+  The [proofs](composition/campaign21_math.md) cover every real combination
+  of the two six-mode Fox H readings, a three-position direction obstruction
+  and exact adaptive probe depths for signed currents.
 - [Campaign XX](composition/campaign20.md) raises the Jones comparison
   bounds to 96,200 for width and 96,180 for calibrated charges.
   The [arithmetic proofs](composition/campaign20_math.md) establish sharp

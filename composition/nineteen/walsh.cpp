@@ -124,6 +124,9 @@ int main() {
         assert(abs(names[i]) != 2 * abs(names[j]));
 #endif
     for (auto &a : arms) {
+#ifdef XXI_FOUR
+#include "../twentyone/four.h"
+#else
       int missing = 0;
       for (int i : need)
         if (a.deps[i] == absent && ++missing > 3)
@@ -324,9 +327,12 @@ int main() {
           }
         }
       }
+#endif
     }
   }
-#ifdef XX_MIXED
+#ifdef XXI_FOUR
+  for (int k = 0; k < 2; k++)
+#elif defined(XX_MIXED)
   for (int k = 9; k < 17; k++)
 #else
   for (int k = 0; k < 9; k++)

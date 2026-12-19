@@ -111,6 +111,12 @@ int main() {
         }
       }
   };
+#ifdef MEASURE_DIGITS
+  // The ith worker bucket belongs exclusively to sets with largest index i.
+  using Pair = array<Wide, 2>;
+  vector<vector<Pair>> mass(N, vector<Pair>(N)), firstHit = mass;
+  vector<int> priority;
+#endif
   auto five = [&](int i) {
     auto &s = results[i];
     for (int j = 3; j < i; j++)
@@ -163,6 +169,22 @@ int main() {
                                f, groups[l].rows, groups[m].rows);
               }
               assert(next <= t);
+#ifdef MEASURE_DIGITS
+              if (next < t) {
+                Wide q = Wide(groups[i].count) * groups[j].count *
+                         groups[k].count * groups[l].count * groups[m].count;
+                auto add = [&](Pair &a) {
+                  ++a[0];
+                  a[1] += q;
+                };
+                if (priority.empty()) {
+                  for (int x : {i, j, k, l, m})
+                    add(mass[i][x]);
+                } else
+                  add(firstHit[i][min({priority[i], priority[j], priority[k],
+                                       priority[l], priority[m]})]);
+              }
+#endif
               if (next < t && !s.total[t][next])
                 s.sample[t][next] = {groups[m].first, groups[l].first,
                                      groups[k].first, groups[j].first,
@@ -191,6 +213,36 @@ int main() {
   for (auto &s : results)
     s.solved = 0;
   batch(five);
+#ifdef MEASURE_DIGITS
+  vector<int> order(N);
+  vector<Pair> sums(N);
+  for (int i = 0; i < N; i++) {
+    order[i] = i;
+    for (auto &row : mass)
+      for (int j = 0; j < 2; j++)
+        sums[i][j] += row[i][j];
+  }
+  stable_sort(order.begin(), order.end(),
+              [&](int a, int b) { return sums[a][1] > sums[b][1]; });
+  priority.resize(N);
+  for (int i = 0; i < N; i++)
+    priority[order[i]] = i;
+  batch(five);
+  for (int i = 0; i < N; i++) {
+    Pair hit = {};
+    for (auto &row : firstHit)
+      for (int j = 0; j < 2; j++)
+        hit[j] += row[i][j];
+    int k = order[i];
+    cout << k << " " << groups[k].first << " " << groups[k].count;
+    for (auto a : {sums[k][0], sums[k][1], hit[0], hit[1]}) {
+      cout << " ";
+      print(a);
+    }
+    cout << "\n";
+  }
+  return 0;
+#endif
   Stats all;
   for (auto &s : results) {
     all.cases += s.cases;

@@ -61,6 +61,7 @@ void visit(int x, int s, bool first) {
     }
   assert(found);
 }
+#ifndef XXI_ROTATIONS
 int main() {
   int mode, p, q;
   while (cin >> mode >> p >> q) {
@@ -132,3 +133,4 @@ int main() {
     cout << "\n";
   }
 }
+#endif
