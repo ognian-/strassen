@@ -1,0 +1,180 @@
+// Directed search for the star ideal. Keep all backgrounds, including ties on
+// price, in the denominator. The Python pass certifies all ideals
+// independently.
+#include <array>
+#include <cassert>
+#include <iostream>
+#include <vector>
+using namespace std;
+using Z = __int128_t;
+using Poly = array<Z, 42>;
+vector<pair<int, int>> types;
+vector<int> path;
+long long backgrounds = 0, passing = 0, hits = 0, leaves = 0;
+Poly extend(const Poly &p, int r, int d) {
+  Poly q = p;
+  for (int j = 1; j < 42; j++)
+    q[j] += (r - 1) * p[j - 1] + (j > 1 ? d * p[j - 2] : 0);
+  return q;
+}
+const int M = 54;
+long long ways[M][13] = {};
+Poly lower[M][13], upper[M][13];
+void prepare(int m, int n) {
+  for (int i = 0; i < m; i++) {
+    if (i > 0) {
+      auto [c, r] = types[i];
+      auto [b, a] = types[i - 1];
+      assert(c >= b && (c - r) * b >= (b - a) * c);
+    }
+    Poly p = {1};
+    Z total = 1;
+    auto [c, r] = types[i];
+    for (int remaining = 0; remaining <= n - 7; remaining++) {
+      auto pair = extend(
+          extend(extend(extend(extend(p, 17, 1), 17, 1), 17, 1), 17, 1), 17, 1);
+      pair = extend(pair, 17, 1);
+      auto triple = extend(pair, 17, 1);
+      Z q = total * 34012224, s = q * 18;
+      for (int j = n; j >= 0; j--) {
+        s -= 2 * triple[n - j];
+        q -= 2 * (j == n ? 0 : pair[n - j - 1]);
+        lower[i][remaining][j] = s;
+        upper[i][remaining][j] = s + 63 * q;
+      }
+      p = extend(p, r, c - r);
+      total *= c;
+      ways[i][remaining] = (remaining ? ways[i][remaining - 1] *
+                                            (m - i + remaining - 1) / remaining
+                                      : 1);
+    }
+  }
+}
+
+vector<array<int, 7>> menus;
+
+long long trials = 0;
+bool limit = true;
+void scan(int n, int start, const Poly &p, Z total) {
+  if (int(path.size()) + 7 < n) {
+    if (limit) {
+      int remaining = n - 7 - path.size();
+      int last = types.size() - 1;
+      Z a = 0, b = 0;
+      for (int i = 0; i <= min(n, int(2 * path.size())); i++) {
+        a += p[i] * lower[start][remaining][i];
+        b += p[i] * upper[last][remaining][i];
+      }
+      // Degrees above n have zero capacity but contribute demand.
+      for (int i = n + 1; i <= int(2 * path.size()); i++) {
+        a += p[i] * (lower[start][remaining][n] + 2);
+        b += p[i] * (upper[last][remaining][n] + 2);
+      }
+      if (a > 0 || b <= 0) {
+        backgrounds += ways[start][remaining];
+        return;
+      }
+    }
+    for (int j = start; j < int(types.size()); j++) {
+      auto [c, r] = types[j];
+      path.push_back(j);
+      scan(n, j, extend(p, r, c - r), total * c);
+      path.pop_back();
+    }
+    return;
+  }
+  backgrounds++;
+  leaves++;
+  // One P for each number of cyclic factors, shifted by the remaining
+  // coloop positions. b=n is the central allowance throughout.
+  Z e[8], mass = total;
+  Poly q = p;
+  for (int j = 7; j >= 0; j--) {
+    Z cap = 0;
+    for (int i = 0; i <= n - j; i++)
+      cap += q[i];
+    e[j] = mass - 2 * cap;
+    if (j) {
+      q = extend(q, 17, 1);
+      mass *= 18;
+    }
+  }
+  if (e[0] > 0 || e[1] <= 0 || e[0] + 63 * e[1] <= 0)
+    return;
+  passing++;
+  if (e[2] >= 0)
+    return; // A free extension contains the star plus pairs.
+  for (auto &m : menus) {
+    int sum = 0;
+    for (int k : m)
+      sum += k;
+    if (e[0] + sum * e[1] <= 0 || e[0] + (sum - m[0]) * e[1] > 0)
+      continue;
+    trials++;
+    bool pass = true;
+    for (int k : m)
+      if (e[0] + k * e[1] + (sum - k) * (e[1] + k * e[2]) > 0)
+        pass = false;
+    if (!pass)
+      continue;
+
+    bool simple = true;
+    for (int j = 2; j <= 7; j++)
+      if (e[j] >= 0)
+        simple = false;
+    if (!simple) {
+      cout << "flow " << n;
+      for (int k : m)
+        cout << " " << k;
+      for (int j : path)
+        cout << " " << j;
+      cout << "\n";
+      continue;
+    }
+    // A strict negative sign on higher faces reduces every factored
+    // maximum to just its origin and eligible singleton contributions.
+    for (int k : m) {
+      Z q = e[1] + k * e[2];
+      if (e[0] + k * e[1] + (sum - k) * (q > 0 ? q : 0) > 0)
+        pass = false;
+    }
+    if (!pass)
+      continue;
+    hits++;
+    cout << "hit " << n;
+    for (int k : m)
+      cout << " " << k;
+    for (int j : path)
+      cout << " " << j;
+    cout << "\n";
+  }
+}
+int main() {
+  int m, end;
+  cin >> m >> end;
+  for (int i = 0; i < m; i++) {
+    int c, b;
+    cin >> c >> b;
+    types.emplace_back(c, b);
+  }
+  array<int, 7> t;
+  auto fill = [&](auto &self, int i, int k) -> void {
+    if (i == 7) {
+      menus.push_back(t);
+      return;
+    }
+    for (int j = k; j <= 9; j++) {
+      t[i] = j;
+      self(self, i + 1, j);
+    }
+  };
+  fill(fill, 0, 1);
+  assert(menus.size() == 6435);
+  for (int n = 7; n <= end; n++) {
+    backgrounds = passing = hits = leaves = trials = 0;
+    prepare(m, n);
+    scan(n, 0, Poly{1}, 1);
+    cout << n << " " << backgrounds << " " << leaves << " " << passing << " "
+         << trials << " " << hits << endl;
+  }
+}

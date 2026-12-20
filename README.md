@@ -6,6 +6,15 @@ that test and extend it.
 
 ## Read first
 
+- [Campaign XXVI](composition/campaign26.md) covers 41 lines in 58 panels.
+  The [four-copy CZ interval](composition/campaign26_extraction.md) narrows
+  to **44–60**. [Knot recovery](composition/campaign26_recovery.md) needs
+  14 total suffix crossings for four probes with one erasure and 22 for
+  five with one unknown error. Exactly half the unscaled Catalan probes
+  suffice and are necessary at every even size. The
+  [matrix study](composition/campaign26_matrix.md) excludes 2,744 more
+  rank-nine windows and tests 3,149 lifts. The
+  [XXVII plan](composition/campaign27_plan.md) continues all 41 lines.
 - [Campaign XXV](composition/campaign25.md) excludes the exact unassisted
   [four-copy CZ pair (8,8)](composition/campaign25_extraction.md) over the
   rationals. The product lies between **44 and 63**. One marked current
