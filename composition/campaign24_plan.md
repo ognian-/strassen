@@ -1,6 +1,6 @@
 # Campaign XXIV proposal · How far can a decision survive?
 
-20 December 2026 · [Completed XXIII](campaign23.md) · [Earlier scope](campaign23_plan.md) · [History](frontier.md)
+20 December 2026 · [Completed XXIII](campaign23.md) · [Earlier scope](campaign23_plan.md) · [History](frontier.md) · [Eto assessment](campaign24_eto.md)
 
 **Start with bounded futures.** The Jones proof can force two incompatible decisions by adding arbitrarily many legal records. The eight-toggle example gives an explicit common batch with large multiplicities. Find the cost of the shortest distinguishing continuation, counting records, total input bits and evaluations separately. At the same time determine which rows must physically survive two erasures at 3,085,553. These are concrete tests of whether the proofs behind a decision cost more than the decision itself.
 
@@ -16,6 +16,14 @@ The [digit](campaign23_digits.md#what-are-the-new-deep-connections-between-the-r
 4. **Witnesses at finite precision.** The marked jumps skip arbitrarily many exponents. Pooled readings can hide independent components even when their sum is known. Put repeated and independent lifts at the jump indices and reconstruct their separate coefficients. Conversely test whether the minimum separate observations change the jump when two endpoint parameters can vary. A common visible endpoint with incompatible tower maps is a decisive failure.
 5. **Observations and common signs.** The seven clocks price the grafted decoder with bounded errors. The 56 Walsh cases with correct signed averages still lack a single optimizer. Use clock-dependent weights in the Jones compatibility test and use that same intersection question for feasible decoder maps. Two admissible labelled products with common noisy readings but no common attaining map would separate price from construction.
 6. **Finite probes and first appearances.** Three-letter order costs need one-slot readings except at equal multiplicities. A missing current label obeys a Pascal recurrence with resets. Use it to schedule four-letter probes. In reverse, test the current brackets on the equal-content alternating kernel. Require a legal ordered bracket or a merged pair of signed histories.
+
+## Proposed additions from the arithmetic tensor geometry assessment
+
+The [source assessment and experiment matrix](campaign24_eto.md#c-recommended-xxiv-additions-in-priority-order) extend the existing assignments. The [extraction proof](campaign24_square.md) and [pilot](../artifacts/campaign24/eto_pilot.json) supply the initial controls.
+
+1. **Separate geometric value from exact extraction.** On the three-copy CZ case try dimensions $(4,4)$ and $(3,5)$ with one extra span dimension allowed on either side. Preserve the $(2,6)$ positive control and the $(4,5)$ and $(3,6)$ exclusions. Compare with a paid edge on the Theory 150 array and the actual quartic signs. Give all four maps, the coefficient ring and the precise scalar.
+2. **Test a common arithmetic witness.** Put the diagonal modulo-six example beside the two-parameter lift and protected-mark panels. Compare common support with per-prime solutions. Record the two residuals, dyadic heights and seed list when compiling signed maps. Keep the legal schedule and peak memory charge.
+3. **Check the operation that combines answers.** Start with the two-wire direct-sum defect and the seven-letter reciprocal rank controls. Test equal-count grid arrangements with exposed boundary words. Require fixed-order interpolation to survive common-optimizer checks before using it on a decision.
 
 ## Experiments and controls
 
