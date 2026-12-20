@@ -1,0 +1,33 @@
+{
+  "edited": {
+    "2": {
+      "decision": {"cost": 289019, "order": [3, 0, 1, 13, 11, 12, 4, 2, 5, 6, 7, 8, 9, 10], "ties": 5040},
+      "anchor": 994091,
+      "records": 398,
+      "negative": 160,
+      "digest": "a1d2ec872ff44f4ee4e801bd2825ecb5ae11160b73c6dbd15ca2a7b60912eff2",
+      "nonzero": 82417,
+      "centred": 485,
+      "counts": 98305
+    },
+    "3": {
+      "decision": {"cost": 243630, "order": [0, 7, 10, 3, 4, 1, 2, 5, 6, 8, 9, 11, 12, 13], "ties": 362880},
+      "anchor": 393162,
+      "records": 398,
+      "negative": 160,
+      "digest": "795b507caaa215760e61580bf472285e6babd0ad8ef0fbf9aa4d9d3386a47300",
+      "nonzero": 77206,
+      "centred": 478,
+      "counts": 98305
+    }
+  },
+  "collision": {
+    "optima": [[828509, [7, 0, 1, 2, 11, 12, 13, 6, 8, 9, 5, 3, 4, 10], 1], [828509, [7, 0, 1, 2, 11, 12, 13, 6, 8, 9, 5, 3, 10, 4], 1], [1657019, [7, 0, 1, 2, 11, 12, 13, 6, 8, 9, 5, 3, 4, 10], 2]],
+    "excess": 1,
+    "moments": [[15359, 1], [16367, -1]],
+    "trade": {
+      "unit": {"first_arity": 14, "difference_5_11": -2, "adjacent": [0, 0, 0, 1, -1, 0, 0, 0, 0, -1, 1, 0, 0], "common_plan_excess": 1},
+      "nodes": {"first_arity": 14, "difference_5_11": -31, "adjacent": [0, 0, 0, 12, -12, 0, 0, 0, 0, -19, 19, 0, 0], "common_plan_excess": 12}
+    }
+  }
+}

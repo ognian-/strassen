@@ -22,6 +22,7 @@ I compared the plans, main reports, mathematical companions and executable panel
 | [XVII](campaign17.md) → [XVIII](campaign18.md) | The [four representations and phylogeny proposal](campaign17_plan.md) put Jones scheduling and common Hadamard decisions together. [XVII](campaign17_math.md) established the ideal test. [XVIII](campaign18_math.md) separated ideals from boxes. XVIII closed fourteen-slot substitutions on thirteen hosts. |
 | [XIX](campaign19.md) → [XX](campaign20.md) | The [associahedral and chiral proposal](campaign19_plan.md) added an operation on ordered slots. [XIX](campaign19_math.md) and [XX](campaign20_math.md) enlarged the arithmetic panels. The [fold assessment](campaign20_plan.md) distinguished a present answer from a sufficient state for all future edits. XX split planner K from Jones J. Fifteen-slot search had two active strata. |
 | [XXI](campaign21.md) and [proofs](campaign21_math.md) | [Fifteen executable panels](campaign21.py) implement eleven letters. They are the inherited minimum. Two different questions share D, E, F and J. Several older experiments have no corresponding panel. |
+| [XXII](campaign22.md) → [XXIII proposal](campaign23_plan.md) | The first full run of the restored register covers all 39 identifiers. In particular route edits, separate rank-nine work and common versus projected lifts have independent evidence. |
 
 ## Decisions by question
 

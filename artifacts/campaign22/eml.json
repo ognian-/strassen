@@ -1,0 +1,62 @@
+[
+  {
+    "name": "degree4",
+    "rows": [
+      {"name": "direct", "registers": 0, "scales": 0, "source": {"ops": 2048, "loads": 1024, "live": 3, "depth": 4}, "eml": {"ops": 82432, "loads": 1536, "live": 12, "depth": 84}},
+      {"name": "shared", "registers": 0, "scales": 0, "source": {"ops": 608, "loads": 544, "live": 18, "depth": 4}, "eml": {"ops": 7072, "loads": 576, "live": 20, "depth": 84}},
+      {"name": "carry", "registers": 5, "scales": 0, "source": {"ops": 661, "loads": 673, "live": 22, "depth": 7}, "eml": {"ops": 4368, "loads": 706, "live": 25, "depth": 125}}
+    ],
+    "outputs": 512,
+    "peak_output_bits": 41
+  },
+  {
+    "name": "degree5",
+    "rows": [
+      {"name": "direct", "registers": 0, "scales": 0, "source": {"ops": 2560, "loads": 1024, "live": 3, "depth": 5}, "eml": {"ops": 119296, "loads": 1536, "live": 15, "depth": 115}},
+      {"name": "shared", "registers": 0, "scales": 0, "source": {"ops": 640, "loads": 544, "live": 18, "depth": 5}, "eml": {"ops": 9376, "loads": 576, "live": 20, "depth": 115}},
+      {"name": "carry", "registers": 6, "scales": 0, "source": {"ops": 706, "loads": 705, "live": 23, "depth": 9}, "eml": {"ops": 5368, "loads": 738, "live": 26, "depth": 169}}
+    ],
+    "outputs": 512,
+    "peak_output_bits": 51
+  },
+  {
+    "name": "walsh1",
+    "rows": [
+      {"name": "direct", "registers": 0, "scales": 0, "source": {"ops": 1792, "loads": 2048, "live": 9, "depth": 7}, "eml": {"ops": 30464, "loads": 2304, "live": 11, "depth": 79}},
+      {"name": "shared", "registers": 0, "scales": 288, "source": {"ops": 896, "loads": 320, "live": 15, "depth": 8}, "eml": {"ops": 27424, "loads": 352, "live": 25, "depth": 134}},
+      {"name": "carry", "registers": 16, "scales": 9, "source": {"ops": 307, "loads": 320, "live": 15, "depth": 8}, "eml": {"ops": 4568, "loads": 352, "live": 25, "depth": 134}}
+    ],
+    "outputs": 256,
+    "peak_output_bits": 9
+  },
+  {
+    "name": "walsh2",
+    "rows": [
+      {"name": "direct", "registers": 0, "scales": 0, "source": {"ops": 1792, "loads": 2048, "live": 9, "depth": 7}, "eml": {"ops": 30464, "loads": 2304, "live": 11, "depth": 79}},
+      {"name": "shared", "registers": 0, "scales": 288, "source": {"ops": 896, "loads": 320, "live": 15, "depth": 8}, "eml": {"ops": 27424, "loads": 352, "live": 25, "depth": 134}},
+      {"name": "carry", "registers": 16, "scales": 9, "source": {"ops": 586, "loads": 382, "live": 15, "depth": 8}, "eml": {"ops": 8279, "loads": 414, "live": 25, "depth": 134}}
+    ],
+    "outputs": 256,
+    "peak_output_bits": 10
+  },
+  {
+    "name": "walsh4",
+    "rows": [
+      {"name": "direct", "registers": 0, "scales": 0, "source": {"ops": 1792, "loads": 2048, "live": 9, "depth": 7}, "eml": {"ops": 30464, "loads": 2304, "live": 11, "depth": 79}},
+      {"name": "shared", "registers": 0, "scales": 288, "source": {"ops": 896, "loads": 320, "live": 15, "depth": 8}, "eml": {"ops": 27424, "loads": 352, "live": 25, "depth": 134}},
+      {"name": "carry", "registers": 16, "scales": 9, "source": {"ops": 1144, "loads": 506, "live": 17, "depth": 8}, "eml": {"ops": 15711, "loads": 538, "live": 25, "depth": 134}}
+    ],
+    "outputs": 256,
+    "peak_output_bits": 11
+  },
+  {
+    "name": "walsh8",
+    "rows": [
+      {"name": "direct", "registers": 0, "scales": 0, "source": {"ops": 1792, "loads": 2048, "live": 9, "depth": 7}, "eml": {"ops": 30464, "loads": 2304, "live": 11, "depth": 79}},
+      {"name": "shared", "registers": 0, "scales": 288, "source": {"ops": 896, "loads": 320, "live": 15, "depth": 8}, "eml": {"ops": 27424, "loads": 352, "live": 25, "depth": 134}},
+      {"name": "carry", "registers": 16, "scales": 9, "source": {"ops": 2260, "loads": 754, "live": 25, "depth": 9}, "eml": {"ops": 30555, "loads": 786, "live": 27, "depth": 134}}
+    ],
+    "outputs": 256,
+    "peak_output_bits": 12
+  }
+]

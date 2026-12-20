@@ -1,0 +1,57 @@
+{
+  "field": 7,
+  "cyclic": 3,
+  "auxiliary": 64,
+  "stage_dimension": 576,
+  "exchange_dimensions": [576, 2359296],
+  "pilot": {
+    "masks": [9, 17],
+    "support": [8, 9, 14, 15, 16, 17, 22, 23],
+    "toggle": 2,
+    "cases": {
+      "same_fixed": {"toggle": 0, "drop": -1, "rank_sum": 16, "raw": 8, "corrected": 8, "corank": 0, "error": [72, 72, 24], "types": [[0, 0, 0, 56], [1, 1, 0, 8]], "exchange": [48, 282624]},
+      "same_fixed_singular": {"toggle": 0, "drop": 0, "rank_sum": 16, "raw": 8, "corrected": 8, "corank": 1, "error": [72, 72, 33], "types": [[0, 0, 0, 55], [0, 0, 1, 1], [1, 1, 0, 8]], "exchange": [57, 382545]},
+      "same_moved": {"toggle": 2, "drop": -1, "rank_sum": 16, "raw": 8, "corrected": 16, "corank": 0, "error": [144, 144, 96], "types": [[0, 0, 0, 48], [0, 1, 0, 8], [1, 0, 0, 8]], "exchange": [96, 946176]},
+      "same_moved_singular": {
+        "toggle": 2,
+        "drop": 0,
+        "rank_sum": 16,
+        "raw": 8,
+        "corrected": 16,
+        "corank": 1,
+        "error": [144, 144, 105],
+        "types": [[0, 0, 0, 47], [0, 0, 1, 1], [0, 1, 0, 8], [1, 0, 0, 8]],
+        "exchange": [105, 1022313]
+      },
+      "disjoint_fixed": {"toggle": 0, "drop": -1, "rank_sum": 16, "raw": 16, "corrected": 16, "corank": 0, "error": [144, 144, 96], "types": [[0, 0, 0, 48], [0, 1, 0, 8], [1, 0, 0, 8]], "exchange": [96, 946176]},
+      "disjoint_fixed_singular": {
+        "toggle": 0,
+        "drop": 0,
+        "rank_sum": 16,
+        "raw": 16,
+        "corrected": 16,
+        "corank": 1,
+        "error": [144, 144, 105],
+        "types": [[0, 0, 0, 47], [0, 0, 1, 1], [0, 1, 0, 8], [1, 0, 0, 8]],
+        "exchange": [105, 1022313]
+      },
+      "disjoint_moved": {"toggle": 2, "drop": -1, "rank_sum": 16, "raw": 16, "corrected": 8, "corank": 0, "error": [72, 72, 24], "types": [[0, 0, 0, 56], [1, 1, 0, 8]], "exchange": [48, 282624]},
+      "disjoint_moved_singular": {"toggle": 2, "drop": 0, "rank_sum": 16, "raw": 16, "corrected": 8, "corank": 1, "error": [72, 72, 33], "types": [[0, 0, 0, 55], [0, 0, 1, 1], [1, 1, 0, 8]], "exchange": [57, 382545]}
+    }
+  },
+  "fresh": {
+    "masks": [6, 14],
+    "support": [0, 1, 2, 3, 4, 5, 6, 7, 16, 17, 18, 19, 20, 21, 22, 23, 32, 33, 34, 35, 36, 37, 38, 39, 48, 49, 50, 51, 52, 53, 54, 55],
+    "toggle": 8,
+    "cases": {
+      "same_fixed": {"toggle": 0, "drop": -1, "rank_sum": 64, "raw": 32, "corrected": 32, "corank": 0, "error": [288, 288, 96], "types": [[0, 0, 0, 32], [1, 1, 0, 32]], "exchange": [192, 983040]},
+      "same_fixed_singular": {"toggle": 0, "drop": 8, "rank_sum": 64, "raw": 32, "corrected": 32, "corank": 1, "error": [288, 288, 105], "types": [[0, 0, 0, 31], [0, 0, 1, 1], [1, 1, 0, 32]], "exchange": [201, 1058409]},
+      "same_moved": {"toggle": 8, "drop": -1, "rank_sum": 64, "raw": 32, "corrected": 64, "corank": 0, "error": [576, 576, 384], "types": [[0, 1, 0, 32], [1, 0, 0, 32]], "exchange": [384, 1572864]},
+      "same_moved_singular": {"toggle": 8, "drop": 0, "rank_sum": 63, "raw": 32, "corrected": 63, "corank": 1, "error": [567, 567, 387], "types": [[0, 1, 0, 31], [0, 1, 1, 1], [1, 0, 0, 32]], "exchange": [387, 1609155]},
+      "disjoint_fixed": {"toggle": 0, "drop": -1, "rank_sum": 64, "raw": 64, "corrected": 64, "corank": 0, "error": [576, 576, 384], "types": [[0, 1, 0, 32], [1, 0, 0, 32]], "exchange": [384, 1572864]},
+      "disjoint_fixed_singular": {"toggle": 0, "drop": 0, "rank_sum": 64, "raw": 64, "corrected": 64, "corank": 1, "error": [567, 567, 387], "types": [[0, 1, 0, 32], [1, 0, 0, 31], [1, 0, 1, 1]], "exchange": [387, 1609155]},
+      "disjoint_moved": {"toggle": 8, "drop": -1, "rank_sum": 64, "raw": 64, "corrected": 32, "corank": 0, "error": [288, 288, 96], "types": [[0, 0, 0, 32], [1, 1, 0, 32]], "exchange": [192, 983040]},
+      "disjoint_moved_singular": {"toggle": 8, "drop": 0, "rank_sum": 64, "raw": 64, "corrected": 32, "corank": 1, "error": [288, 288, 105], "types": [[0, 0, 0, 31], [0, 0, 1, 1], [1, 1, 0, 32]], "exchange": [201, 1058409]}
+    }
+  }
+}

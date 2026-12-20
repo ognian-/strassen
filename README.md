@@ -6,13 +6,14 @@ that test and extend it.
 
 ## Read first
 
-- [Proposed Campaign XXII](composition/campaign22_plan.md) keeps the 15 XXI
-  panels, restores work identified in the [scope history](composition/frontier.md)
-  and develops [four methods from OpenAI's December 19 papers](composition/campaign22_research.md).
-  The [assessment experiments](composition/campaign22_pilot.md) find a third-order
-  Walsh signal on real digit charts and a shared Fox H clock that changes the
-  winning direction ideal. Run `python -B -m composition.frontier` to check
-  recurring coverage.
+- [Campaign XXII](composition/campaign22.md) reaches the full Jones comparison
+  dimension of **98,305** in both price models. It gives a six-bit decoder
+  for choosing a pruned host after edits, a fourteen-copy direction obstruction
+  and a certified six-mode radius of 1/5000. It rules out 31 more rank-eight
+  and 1,317 more rank-nine windows on the binary matrix panels.
+  The [next plan](composition/campaign23_plan.md) retains all 39 lines from
+  the [scope history](composition/frontier.md) and [research assessment](composition/campaign22_research.md).
+  Run `python -B -m composition.frontier` to check recurring coverage.
 - [Campaign XXI](composition/campaign21.md) raises both Jones comparison
   bounds to 96,353 and rules out 74 more binary rank-eight windows.
   The [proofs](composition/campaign21_math.md) cover every real combination
