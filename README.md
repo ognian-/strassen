@@ -6,14 +6,19 @@ that test and extend it.
 
 ## Read first
 
+- [Campaign XXIII](composition/campaign23.md) proves that choosing one optimal
+  Jones order under arbitrary future additions requires the full comparison
+  profile. At 3,085,553 it separates **12 presence bits** from **31 physically
+  retained rows** for one erasure. It also finds a four-position wire gap
+  and excludes another 1,201 rank-eight and 6,683 rank-nine binary windows.
+  The [next plan](composition/campaign24_plan.md) keeps all 39 lines from
+  the [scope history](composition/frontier.md) and [research assessment](composition/campaign22_research.md).
+  Run `python -B -m composition.frontier` to check recurring coverage.
 - [Campaign XXII](composition/campaign22.md) reaches the full Jones comparison
   dimension of **98,305** in both price models. It gives a six-bit decoder
   for choosing a pruned host after edits, a fourteen-copy direction obstruction
   and a certified six-mode radius of 1/5000. It rules out 31 more rank-eight
   and 1,317 more rank-nine windows on the binary matrix panels.
-  The [next plan](composition/campaign23_plan.md) retains all 39 lines from
-  the [scope history](composition/frontier.md) and [research assessment](composition/campaign22_research.md).
-  Run `python -B -m composition.frontier` to check recurring coverage.
 - [Campaign XXI](composition/campaign21.md) raises both Jones comparison
   bounds to 96,353 and rules out 74 more binary rank-eight windows.
   The [proofs](composition/campaign21_math.md) cover every real combination

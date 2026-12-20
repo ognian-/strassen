@@ -1,0 +1,1507 @@
+{
+  "trial": "dc56932e42ebae44e3944a472ffe167a5863455eb20e248ec2f8e6debd6163cd",
+  "named": ["0bfdb35e8ec2fd34c34cd0e754cd72443779bcd3d97d5c21e819066719c11ce4"],
+  "base": [
+    "e4773b973fea4fae36620c24421192f54571d1c6db8679fea48e0bf2c29fb3ef",
+    "89667a0b2c12ab8d2754d94b7de2249b20db4754c1a44565c27d40d7aac29766",
+    "2166c22e1a59ffcb8cb8fcf805a5a4e9851de5d8e296f31628a4ccb64ce28ab4",
+    "b221770c422b8790ee21c0205694673d912bab8871182785322890474f36f83d"
+  ],
+  "minima": [
+    [["274745f39f824ab0e1661e8f951348ae880c3de10a1b5d457518b7dc650b9bc4", 1], ["48efe04b020261998ca46aa37a8f47209fb0d48b11429efc5ca75e2da8525f71", 1]],
+    [["48efe04b020261998ca46aa37a8f47209fb0d48b11429efc5ca75e2da8525f71", 1], ["df69b5f6d821050e66ac2951d68766dfb4deb32287b75ec829d5a9f85df5f82b", 1]]
+  ],
+  "ceiling": 32,
+  "r2": "476dcea0eeaef14cfdc59d934d6eba849093e301fabfc628e2f61dabe1963bf9",
+  "outer": [
+    {
+      "extra": ["0bfdb35e8ec2fd34c34cd0e754cd72443779bcd3d97d5c21e819066719c11ce4", "0eeafe06f065670f50921ea42ea51744bdbf26012ecb33cf7a3f6ae50d32756a"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 360], [5, 288], [6, 72]]
+    },
+    {
+      "extra": ["0bfdb35e8ec2fd34c34cd0e754cd72443779bcd3d97d5c21e819066719c11ce4", "119dab28d6026c225f80db34af94a326c01a9fc024c067db1b083e67955e7817"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": false,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 360], [5, 288], [6, 72]]
+    },
+    {
+      "extra": ["0bfdb35e8ec2fd34c34cd0e754cd72443779bcd3d97d5c21e819066719c11ce4", "13b46dbe63d923e8ac7b9c00a72dbee0676ed9f579502d5fa061a3c6cec7ba94"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 272], [5, 264], [6, 144], [7, 40]]
+    },
+    {
+      "extra": ["0bfdb35e8ec2fd34c34cd0e754cd72443779bcd3d97d5c21e819066719c11ce4", "187589ee6a1e11b816ec04bc97a074879f720830fecc7802250b30115d3ae292"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[5, 360], [6, 288], [7, 72]]
+    },
+    {
+      "extra": ["0bfdb35e8ec2fd34c34cd0e754cd72443779bcd3d97d5c21e819066719c11ce4", "195e3155f1387d373a05ff6ec2b067eee0314f378df23a198c837ac1c94aeca3"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": false,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[6, 360], [7, 288], [8, 72]]
+    },
+    {
+      "extra": ["0bfdb35e8ec2fd34c34cd0e754cd72443779bcd3d97d5c21e819066719c11ce4", "1c63eebe9603e841e1fc79fddd39b9f558eb4b4c23decad01cc01832bc400f3f"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 360], [5, 288], [6, 72]]
+    },
+    {
+      "extra": ["0bfdb35e8ec2fd34c34cd0e754cd72443779bcd3d97d5c21e819066719c11ce4", "3ca85fae62862dcff53f9ddca68c2320b07938c73e32406a0cd18aeccc4f074e"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 360], [5, 288], [6, 72]]
+    },
+    {
+      "extra": ["0bfdb35e8ec2fd34c34cd0e754cd72443779bcd3d97d5c21e819066719c11ce4", "42b352c1ad299f5cbb6efcd64bb05bb8e360e8e1cb983457248475b7d5b13e8d"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 360], [5, 288], [6, 72]]
+    },
+    {
+      "extra": ["0bfdb35e8ec2fd34c34cd0e754cd72443779bcd3d97d5c21e819066719c11ce4", "48c4af01f517a00b789c81c3933e4a42162925f992e08a4ef33dc057cbaeb3f4"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 360], [5, 288], [6, 72]]
+    },
+    {
+      "extra": ["0bfdb35e8ec2fd34c34cd0e754cd72443779bcd3d97d5c21e819066719c11ce4", "51a4e5ffa457935c7845d6126b6ff1e31069e06afe6a3820155a58a8bcdbdb07"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[2, 48], [3, 268], [4, 244], [5, 124], [6, 36]]
+    },
+    {
+      "extra": ["0bfdb35e8ec2fd34c34cd0e754cd72443779bcd3d97d5c21e819066719c11ce4", "5813299956767ea8f9746765da2b1690f4de79c162c6cddb7c617bcfb2f4873e"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[5, 360], [6, 288], [7, 72]]
+    },
+    {
+      "extra": ["0bfdb35e8ec2fd34c34cd0e754cd72443779bcd3d97d5c21e819066719c11ce4", "5d9df97ad270118cc1e7cb86d66cc5bb05abba8b0a0854143e81da40c101cc85"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": false,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[6, 360], [7, 288], [8, 72]]
+    },
+    {
+      "extra": ["0bfdb35e8ec2fd34c34cd0e754cd72443779bcd3d97d5c21e819066719c11ce4", "5db868386e69f04e1675dc586d4dc43fdebae3cee809d0b75ccc5d5874c58695"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": false,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[6, 360], [7, 288], [8, 72]]
+    },
+    {
+      "extra": ["0bfdb35e8ec2fd34c34cd0e754cd72443779bcd3d97d5c21e819066719c11ce4", "5ef221b63253994aa854c096be2d648b39bcff1bc36d5245129a73787c1b40f3"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 360], [5, 288], [6, 72]]
+    },
+    {
+      "extra": ["0bfdb35e8ec2fd34c34cd0e754cd72443779bcd3d97d5c21e819066719c11ce4", "60f03ee3eed9ddf0fcfc87697442241ea64806b6c6a3125fe5d1748b34aa453b"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 360], [5, 288], [6, 72]]
+    },
+    {
+      "extra": ["0bfdb35e8ec2fd34c34cd0e754cd72443779bcd3d97d5c21e819066719c11ce4", "7c7c23b25dbece72b8ffef51e8445ce2e57fcebd7bde8236a08ac20268cc19bd"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 360], [5, 288], [6, 72]]
+    },
+    {
+      "extra": ["0bfdb35e8ec2fd34c34cd0e754cd72443779bcd3d97d5c21e819066719c11ce4", "8ed99bf376ed644dc841a113104680e8732bc3979bfa526e1b37a20fd5021797"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 360], [5, 288], [6, 72]]
+    },
+    {
+      "extra": ["0bfdb35e8ec2fd34c34cd0e754cd72443779bcd3d97d5c21e819066719c11ce4", "ad9e54e9521dc43c333edbe20e7d3c6b89e0d9a692c91cd8663c34c27d19e058"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 272], [5, 264], [6, 144], [7, 40]]
+    },
+    {
+      "extra": ["0bfdb35e8ec2fd34c34cd0e754cd72443779bcd3d97d5c21e819066719c11ce4", "bbb3c28c4508a6a01d88538667417b297b4842351b65756a2aa7f8916c9964b8"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[5, 360], [6, 288], [7, 72]]
+    },
+    {
+      "extra": ["0bfdb35e8ec2fd34c34cd0e754cd72443779bcd3d97d5c21e819066719c11ce4", "f18434c65549ed93bf8a745c61634b263a3a20b0bbd8bee6898e9862e83b80ad"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 360], [5, 288], [6, 72]]
+    },
+    {
+      "extra": ["0eeafe06f065670f50921ea42ea51744bdbf26012ecb33cf7a3f6ae50d32756a", "119dab28d6026c225f80db34af94a326c01a9fc024c067db1b083e67955e7817"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": false,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[3, 120], [4, 300], [5, 240], [6, 60]]
+    },
+    {
+      "extra": ["0eeafe06f065670f50921ea42ea51744bdbf26012ecb33cf7a3f6ae50d32756a", "13b46dbe63d923e8ac7b9c00a72dbee0676ed9f579502d5fa061a3c6cec7ba94"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 396, "literal": 0, "hypothetical": 36, "hypothetical_ceiling": 36, "controls": 42},
+      "deficits": [[4, 156], [5, 252], [6, 228], [7, 84]]
+    },
+    {
+      "extra": ["0eeafe06f065670f50921ea42ea51744bdbf26012ecb33cf7a3f6ae50d32756a", "187589ee6a1e11b816ec04bc97a074879f720830fecc7802250b30115d3ae292"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 396, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[5, 240], [6, 360], [7, 120]]
+    },
+    {
+      "extra": ["0eeafe06f065670f50921ea42ea51744bdbf26012ecb33cf7a3f6ae50d32756a", "195e3155f1387d373a05ff6ec2b067eee0314f378df23a198c837ac1c94aeca3"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": false,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 396, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[6, 240], [7, 360], [8, 120]]
+    },
+    {
+      "extra": ["0eeafe06f065670f50921ea42ea51744bdbf26012ecb33cf7a3f6ae50d32756a", "1c63eebe9603e841e1fc79fddd39b9f558eb4b4c23decad01cc01832bc400f3f"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 240], [5, 360], [6, 120]]
+    },
+    {
+      "extra": ["0eeafe06f065670f50921ea42ea51744bdbf26012ecb33cf7a3f6ae50d32756a", "3ca85fae62862dcff53f9ddca68c2320b07938c73e32406a0cd18aeccc4f074e"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 240], [5, 360], [6, 120]]
+    },
+    {
+      "extra": ["0eeafe06f065670f50921ea42ea51744bdbf26012ecb33cf7a3f6ae50d32756a", "42b352c1ad299f5cbb6efcd64bb05bb8e360e8e1cb983457248475b7d5b13e8d"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 240], [5, 360], [6, 120]]
+    },
+    {
+      "extra": ["0eeafe06f065670f50921ea42ea51744bdbf26012ecb33cf7a3f6ae50d32756a", "48c4af01f517a00b789c81c3933e4a42162925f992e08a4ef33dc057cbaeb3f4"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 240], [5, 360], [6, 120]]
+    },
+    {
+      "extra": ["0eeafe06f065670f50921ea42ea51744bdbf26012ecb33cf7a3f6ae50d32756a", "51a4e5ffa457935c7845d6126b6ff1e31069e06afe6a3820155a58a8bcdbdb07"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 204, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 360], [5, 288], [6, 72]]
+    },
+    {
+      "extra": ["0eeafe06f065670f50921ea42ea51744bdbf26012ecb33cf7a3f6ae50d32756a", "5813299956767ea8f9746765da2b1690f4de79c162c6cddb7c617bcfb2f4873e"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 396, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[5, 240], [6, 360], [7, 120]]
+    },
+    {
+      "extra": ["0eeafe06f065670f50921ea42ea51744bdbf26012ecb33cf7a3f6ae50d32756a", "5d9df97ad270118cc1e7cb86d66cc5bb05abba8b0a0854143e81da40c101cc85"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": false,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 396, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 120], [5, 180], [6, 180], [7, 180], [8, 60]]
+    },
+    {
+      "extra": ["0eeafe06f065670f50921ea42ea51744bdbf26012ecb33cf7a3f6ae50d32756a", "5db868386e69f04e1675dc586d4dc43fdebae3cee809d0b75ccc5d5874c58695"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": false,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 396, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[6, 240], [7, 360], [8, 120]]
+    },
+    {
+      "extra": ["0eeafe06f065670f50921ea42ea51744bdbf26012ecb33cf7a3f6ae50d32756a", "5ef221b63253994aa854c096be2d648b39bcff1bc36d5245129a73787c1b40f3"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 240], [5, 360], [6, 120]]
+    },
+    {
+      "extra": ["0eeafe06f065670f50921ea42ea51744bdbf26012ecb33cf7a3f6ae50d32756a", "60f03ee3eed9ddf0fcfc87697442241ea64806b6c6a3125fe5d1748b34aa453b"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 396, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 240], [5, 360], [6, 120]]
+    },
+    {
+      "extra": ["0eeafe06f065670f50921ea42ea51744bdbf26012ecb33cf7a3f6ae50d32756a", "7c7c23b25dbece72b8ffef51e8445ce2e57fcebd7bde8236a08ac20268cc19bd"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 240], [5, 360], [6, 120]]
+    },
+    {
+      "extra": ["0eeafe06f065670f50921ea42ea51744bdbf26012ecb33cf7a3f6ae50d32756a", "8ed99bf376ed644dc841a113104680e8732bc3979bfa526e1b37a20fd5021797"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 396, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 240], [5, 360], [6, 120]]
+    },
+    {
+      "extra": ["0eeafe06f065670f50921ea42ea51744bdbf26012ecb33cf7a3f6ae50d32756a", "ad9e54e9521dc43c333edbe20e7d3c6b89e0d9a692c91cd8663c34c27d19e058"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 396, "literal": 0, "hypothetical": 36, "hypothetical_ceiling": 36, "controls": 42},
+      "deficits": [[4, 156], [5, 252], [6, 228], [7, 84]]
+    },
+    {
+      "extra": ["0eeafe06f065670f50921ea42ea51744bdbf26012ecb33cf7a3f6ae50d32756a", "bbb3c28c4508a6a01d88538667417b297b4842351b65756a2aa7f8916c9964b8"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 396, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[5, 240], [6, 360], [7, 120]]
+    },
+    {
+      "extra": ["0eeafe06f065670f50921ea42ea51744bdbf26012ecb33cf7a3f6ae50d32756a", "f18434c65549ed93bf8a745c61634b263a3a20b0bbd8bee6898e9862e83b80ad"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 240], [5, 360], [6, 120]]
+    },
+    {
+      "extra": ["119dab28d6026c225f80db34af94a326c01a9fc024c067db1b083e67955e7817", "13b46dbe63d923e8ac7b9c00a72dbee0676ed9f579502d5fa061a3c6cec7ba94"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": false,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 156], [5, 252], [6, 228], [7, 84]]
+    },
+    {
+      "extra": ["119dab28d6026c225f80db34af94a326c01a9fc024c067db1b083e67955e7817", "187589ee6a1e11b816ec04bc97a074879f720830fecc7802250b30115d3ae292"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": false,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[5, 240], [6, 360], [7, 120]]
+    },
+    {
+      "extra": ["119dab28d6026c225f80db34af94a326c01a9fc024c067db1b083e67955e7817", "195e3155f1387d373a05ff6ec2b067eee0314f378df23a198c837ac1c94aeca3"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": false,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[5, 240], [6, 360], [7, 120]]
+    },
+    {
+      "extra": ["119dab28d6026c225f80db34af94a326c01a9fc024c067db1b083e67955e7817", "1c63eebe9603e841e1fc79fddd39b9f558eb4b4c23decad01cc01832bc400f3f"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": false,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[3, 120], [4, 300], [5, 240], [6, 60]]
+    },
+    {
+      "extra": ["119dab28d6026c225f80db34af94a326c01a9fc024c067db1b083e67955e7817", "3ca85fae62862dcff53f9ddca68c2320b07938c73e32406a0cd18aeccc4f074e"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": false,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 240], [5, 360], [6, 120]]
+    },
+    {
+      "extra": ["119dab28d6026c225f80db34af94a326c01a9fc024c067db1b083e67955e7817", "42b352c1ad299f5cbb6efcd64bb05bb8e360e8e1cb983457248475b7d5b13e8d"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": false,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 240], [5, 360], [6, 120]]
+    },
+    {
+      "extra": ["119dab28d6026c225f80db34af94a326c01a9fc024c067db1b083e67955e7817", "48c4af01f517a00b789c81c3933e4a42162925f992e08a4ef33dc057cbaeb3f4"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": false,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 240], [5, 360], [6, 120]]
+    },
+    {
+      "extra": ["119dab28d6026c225f80db34af94a326c01a9fc024c067db1b083e67955e7817", "51a4e5ffa457935c7845d6126b6ff1e31069e06afe6a3820155a58a8bcdbdb07"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": false,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 360], [5, 288], [6, 72]]
+    },
+    {
+      "extra": ["119dab28d6026c225f80db34af94a326c01a9fc024c067db1b083e67955e7817", "5813299956767ea8f9746765da2b1690f4de79c162c6cddb7c617bcfb2f4873e"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": false,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[5, 240], [6, 360], [7, 120]]
+    },
+    {
+      "extra": ["119dab28d6026c225f80db34af94a326c01a9fc024c067db1b083e67955e7817", "5d9df97ad270118cc1e7cb86d66cc5bb05abba8b0a0854143e81da40c101cc85"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": false,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[5, 240], [6, 360], [7, 120]]
+    },
+    {
+      "extra": ["119dab28d6026c225f80db34af94a326c01a9fc024c067db1b083e67955e7817", "5db868386e69f04e1675dc586d4dc43fdebae3cee809d0b75ccc5d5874c58695"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": false,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[5, 240], [6, 360], [7, 120]]
+    },
+    {
+      "extra": ["119dab28d6026c225f80db34af94a326c01a9fc024c067db1b083e67955e7817", "5ef221b63253994aa854c096be2d648b39bcff1bc36d5245129a73787c1b40f3"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": false,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 240], [5, 360], [6, 120]]
+    },
+    {
+      "extra": ["119dab28d6026c225f80db34af94a326c01a9fc024c067db1b083e67955e7817", "60f03ee3eed9ddf0fcfc87697442241ea64806b6c6a3125fe5d1748b34aa453b"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": false,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 240], [5, 360], [6, 120]]
+    },
+    {
+      "extra": ["119dab28d6026c225f80db34af94a326c01a9fc024c067db1b083e67955e7817", "7c7c23b25dbece72b8ffef51e8445ce2e57fcebd7bde8236a08ac20268cc19bd"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": false,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[3, 120], [4, 300], [5, 240], [6, 60]]
+    },
+    {
+      "extra": ["119dab28d6026c225f80db34af94a326c01a9fc024c067db1b083e67955e7817", "8ed99bf376ed644dc841a113104680e8732bc3979bfa526e1b37a20fd5021797"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": false,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 240], [5, 360], [6, 120]]
+    },
+    {
+      "extra": ["119dab28d6026c225f80db34af94a326c01a9fc024c067db1b083e67955e7817", "ad9e54e9521dc43c333edbe20e7d3c6b89e0d9a692c91cd8663c34c27d19e058"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": false,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 156], [5, 252], [6, 228], [7, 84]]
+    },
+    {
+      "extra": ["119dab28d6026c225f80db34af94a326c01a9fc024c067db1b083e67955e7817", "bbb3c28c4508a6a01d88538667417b297b4842351b65756a2aa7f8916c9964b8"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": false,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[5, 240], [6, 360], [7, 120]]
+    },
+    {
+      "extra": ["119dab28d6026c225f80db34af94a326c01a9fc024c067db1b083e67955e7817", "f18434c65549ed93bf8a745c61634b263a3a20b0bbd8bee6898e9862e83b80ad"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": false,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 240], [5, 360], [6, 120]]
+    },
+    {
+      "extra": ["13b46dbe63d923e8ac7b9c00a72dbee0676ed9f579502d5fa061a3c6cec7ba94", "187589ee6a1e11b816ec04bc97a074879f720830fecc7802250b30115d3ae292"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 496, "literal": 0, "hypothetical": 9, "hypothetical_ceiling": 9, "controls": 15},
+      "deficits": [[5, 156], [6, 252], [7, 228], [8, 84]]
+    },
+    {
+      "extra": ["13b46dbe63d923e8ac7b9c00a72dbee0676ed9f579502d5fa061a3c6cec7ba94", "195e3155f1387d373a05ff6ec2b067eee0314f378df23a198c837ac1c94aeca3"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": false,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 496, "literal": 0, "hypothetical": 9, "hypothetical_ceiling": 9, "controls": 15},
+      "deficits": [[6, 156], [7, 252], [8, 228], [9, 84]]
+    },
+    {
+      "extra": ["13b46dbe63d923e8ac7b9c00a72dbee0676ed9f579502d5fa061a3c6cec7ba94", "1c63eebe9603e841e1fc79fddd39b9f558eb4b4c23decad01cc01832bc400f3f"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 396, "literal": 0, "hypothetical": 36, "hypothetical_ceiling": 36, "controls": 42},
+      "deficits": [[4, 156], [5, 252], [6, 228], [7, 84]]
+    },
+    {
+      "extra": ["13b46dbe63d923e8ac7b9c00a72dbee0676ed9f579502d5fa061a3c6cec7ba94", "3ca85fae62862dcff53f9ddca68c2320b07938c73e32406a0cd18aeccc4f074e"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 156], [5, 252], [6, 228], [7, 84]]
+    },
+    {
+      "extra": ["13b46dbe63d923e8ac7b9c00a72dbee0676ed9f579502d5fa061a3c6cec7ba94", "42b352c1ad299f5cbb6efcd64bb05bb8e360e8e1cb983457248475b7d5b13e8d"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 178], [5, 296], [6, 194], [7, 52]]
+    },
+    {
+      "extra": ["13b46dbe63d923e8ac7b9c00a72dbee0676ed9f579502d5fa061a3c6cec7ba94", "48c4af01f517a00b789c81c3933e4a42162925f992e08a4ef33dc057cbaeb3f4"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 156], [5, 252], [6, 228], [7, 84]]
+    },
+    {
+      "extra": ["13b46dbe63d923e8ac7b9c00a72dbee0676ed9f579502d5fa061a3c6cec7ba94", "51a4e5ffa457935c7845d6126b6ff1e31069e06afe6a3820155a58a8bcdbdb07"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 304, "literal": 0, "hypothetical": 6, "hypothetical_ceiling": 6, "controls": 12},
+      "deficits": [[4, 44], [5, 374], [6, 248], [7, 54]]
+    },
+    {
+      "extra": ["13b46dbe63d923e8ac7b9c00a72dbee0676ed9f579502d5fa061a3c6cec7ba94", "5813299956767ea8f9746765da2b1690f4de79c162c6cddb7c617bcfb2f4873e"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 496, "literal": 0, "hypothetical": 9, "hypothetical_ceiling": 9, "controls": 15},
+      "deficits": [[5, 156], [6, 252], [7, 228], [8, 84]]
+    },
+    {
+      "extra": ["13b46dbe63d923e8ac7b9c00a72dbee0676ed9f579502d5fa061a3c6cec7ba94", "5d9df97ad270118cc1e7cb86d66cc5bb05abba8b0a0854143e81da40c101cc85"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": false,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 496, "literal": 0, "hypothetical": 9, "hypothetical_ceiling": 9, "controls": 15},
+      "deficits": [[6, 156], [7, 252], [8, 228], [9, 84]]
+    },
+    {
+      "extra": ["13b46dbe63d923e8ac7b9c00a72dbee0676ed9f579502d5fa061a3c6cec7ba94", "5db868386e69f04e1675dc586d4dc43fdebae3cee809d0b75ccc5d5874c58695"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": false,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 496, "literal": 0, "hypothetical": 9, "hypothetical_ceiling": 9, "controls": 15},
+      "deficits": [[6, 156], [7, 252], [8, 228], [9, 84]]
+    },
+    {
+      "extra": ["13b46dbe63d923e8ac7b9c00a72dbee0676ed9f579502d5fa061a3c6cec7ba94", "5ef221b63253994aa854c096be2d648b39bcff1bc36d5245129a73787c1b40f3"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[3, 178], [4, 296], [5, 194], [6, 52]]
+    },
+    {
+      "extra": ["13b46dbe63d923e8ac7b9c00a72dbee0676ed9f579502d5fa061a3c6cec7ba94", "60f03ee3eed9ddf0fcfc87697442241ea64806b6c6a3125fe5d1748b34aa453b"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 496, "literal": 0, "hypothetical": 9, "hypothetical_ceiling": 9, "controls": 15},
+      "deficits": [[4, 156], [5, 252], [6, 228], [7, 84]]
+    },
+    {
+      "extra": ["13b46dbe63d923e8ac7b9c00a72dbee0676ed9f579502d5fa061a3c6cec7ba94", "7c7c23b25dbece72b8ffef51e8445ce2e57fcebd7bde8236a08ac20268cc19bd"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 396, "literal": 0, "hypothetical": 36, "hypothetical_ceiling": 36, "controls": 42},
+      "deficits": [[4, 156], [5, 252], [6, 228], [7, 84]]
+    },
+    {
+      "extra": ["13b46dbe63d923e8ac7b9c00a72dbee0676ed9f579502d5fa061a3c6cec7ba94", "8ed99bf376ed644dc841a113104680e8732bc3979bfa526e1b37a20fd5021797"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 496, "literal": 0, "hypothetical": 9, "hypothetical_ceiling": 9, "controls": 15},
+      "deficits": [[4, 156], [5, 252], [6, 228], [7, 84]]
+    },
+    {
+      "extra": ["13b46dbe63d923e8ac7b9c00a72dbee0676ed9f579502d5fa061a3c6cec7ba94", "ad9e54e9521dc43c333edbe20e7d3c6b89e0d9a692c91cd8663c34c27d19e058"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 496, "literal": 0, "hypothetical": 18, "hypothetical_ceiling": 18, "controls": 24},
+      "deficits": [[5, 196], [6, 272], [7, 188], [8, 64]]
+    },
+    {
+      "extra": ["13b46dbe63d923e8ac7b9c00a72dbee0676ed9f579502d5fa061a3c6cec7ba94", "bbb3c28c4508a6a01d88538667417b297b4842351b65756a2aa7f8916c9964b8"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 496, "literal": 0, "hypothetical": 9, "hypothetical_ceiling": 9, "controls": 15},
+      "deficits": [[5, 156], [6, 252], [7, 228], [8, 84]]
+    },
+    {
+      "extra": ["13b46dbe63d923e8ac7b9c00a72dbee0676ed9f579502d5fa061a3c6cec7ba94", "f18434c65549ed93bf8a745c61634b263a3a20b0bbd8bee6898e9862e83b80ad"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 156], [5, 252], [6, 228], [7, 84]]
+    },
+    {
+      "extra": ["187589ee6a1e11b816ec04bc97a074879f720830fecc7802250b30115d3ae292", "195e3155f1387d373a05ff6ec2b067eee0314f378df23a198c837ac1c94aeca3"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": false,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 496, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[7, 240], [8, 360], [9, 120]]
+    },
+    {
+      "extra": ["187589ee6a1e11b816ec04bc97a074879f720830fecc7802250b30115d3ae292", "1c63eebe9603e841e1fc79fddd39b9f558eb4b4c23decad01cc01832bc400f3f"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 396, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[5, 240], [6, 360], [7, 120]]
+    },
+    {
+      "extra": ["187589ee6a1e11b816ec04bc97a074879f720830fecc7802250b30115d3ae292", "3ca85fae62862dcff53f9ddca68c2320b07938c73e32406a0cd18aeccc4f074e"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 120], [5, 300], [6, 240], [7, 60]]
+    },
+    {
+      "extra": ["187589ee6a1e11b816ec04bc97a074879f720830fecc7802250b30115d3ae292", "42b352c1ad299f5cbb6efcd64bb05bb8e360e8e1cb983457248475b7d5b13e8d"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[5, 240], [6, 360], [7, 120]]
+    },
+    {
+      "extra": ["187589ee6a1e11b816ec04bc97a074879f720830fecc7802250b30115d3ae292", "48c4af01f517a00b789c81c3933e4a42162925f992e08a4ef33dc057cbaeb3f4"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[3, 120], [4, 300], [5, 240], [6, 60]]
+    },
+    {
+      "extra": ["187589ee6a1e11b816ec04bc97a074879f720830fecc7802250b30115d3ae292", "51a4e5ffa457935c7845d6126b6ff1e31069e06afe6a3820155a58a8bcdbdb07"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 304, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[5, 360], [6, 288], [7, 72]]
+    },
+    {
+      "extra": ["187589ee6a1e11b816ec04bc97a074879f720830fecc7802250b30115d3ae292", "5813299956767ea8f9746765da2b1690f4de79c162c6cddb7c617bcfb2f4873e"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 496, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[6, 240], [7, 360], [8, 120]]
+    },
+    {
+      "extra": ["187589ee6a1e11b816ec04bc97a074879f720830fecc7802250b30115d3ae292", "5d9df97ad270118cc1e7cb86d66cc5bb05abba8b0a0854143e81da40c101cc85"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": false,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 496, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[7, 240], [8, 360], [9, 120]]
+    },
+    {
+      "extra": ["187589ee6a1e11b816ec04bc97a074879f720830fecc7802250b30115d3ae292", "5db868386e69f04e1675dc586d4dc43fdebae3cee809d0b75ccc5d5874c58695"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": false,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 496, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[7, 240], [8, 360], [9, 120]]
+    },
+    {
+      "extra": ["187589ee6a1e11b816ec04bc97a074879f720830fecc7802250b30115d3ae292", "5ef221b63253994aa854c096be2d648b39bcff1bc36d5245129a73787c1b40f3"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[5, 240], [6, 360], [7, 120]]
+    },
+    {
+      "extra": ["187589ee6a1e11b816ec04bc97a074879f720830fecc7802250b30115d3ae292", "60f03ee3eed9ddf0fcfc87697442241ea64806b6c6a3125fe5d1748b34aa453b"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 496, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[5, 240], [6, 360], [7, 120]]
+    },
+    {
+      "extra": ["187589ee6a1e11b816ec04bc97a074879f720830fecc7802250b30115d3ae292", "7c7c23b25dbece72b8ffef51e8445ce2e57fcebd7bde8236a08ac20268cc19bd"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 396, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[5, 240], [6, 360], [7, 120]]
+    },
+    {
+      "extra": ["187589ee6a1e11b816ec04bc97a074879f720830fecc7802250b30115d3ae292", "8ed99bf376ed644dc841a113104680e8732bc3979bfa526e1b37a20fd5021797"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[5, 240], [6, 360], [7, 120]]
+    },
+    {
+      "extra": ["187589ee6a1e11b816ec04bc97a074879f720830fecc7802250b30115d3ae292", "ad9e54e9521dc43c333edbe20e7d3c6b89e0d9a692c91cd8663c34c27d19e058"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 496, "literal": 0, "hypothetical": 9, "hypothetical_ceiling": 9, "controls": 15},
+      "deficits": [[5, 156], [6, 252], [7, 228], [8, 84]]
+    },
+    {
+      "extra": ["187589ee6a1e11b816ec04bc97a074879f720830fecc7802250b30115d3ae292", "bbb3c28c4508a6a01d88538667417b297b4842351b65756a2aa7f8916c9964b8"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 496, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[6, 240], [7, 360], [8, 120]]
+    },
+    {
+      "extra": ["187589ee6a1e11b816ec04bc97a074879f720830fecc7802250b30115d3ae292", "f18434c65549ed93bf8a745c61634b263a3a20b0bbd8bee6898e9862e83b80ad"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 120], [5, 300], [6, 240], [7, 60]]
+    },
+    {
+      "extra": ["195e3155f1387d373a05ff6ec2b067eee0314f378df23a198c837ac1c94aeca3", "1c63eebe9603e841e1fc79fddd39b9f558eb4b4c23decad01cc01832bc400f3f"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": false,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 396, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[6, 240], [7, 360], [8, 120]]
+    },
+    {
+      "extra": ["195e3155f1387d373a05ff6ec2b067eee0314f378df23a198c837ac1c94aeca3", "3ca85fae62862dcff53f9ddca68c2320b07938c73e32406a0cd18aeccc4f074e"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": false,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[6, 240], [7, 360], [8, 120]]
+    },
+    {
+      "extra": ["195e3155f1387d373a05ff6ec2b067eee0314f378df23a198c837ac1c94aeca3", "42b352c1ad299f5cbb6efcd64bb05bb8e360e8e1cb983457248475b7d5b13e8d"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": false,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[6, 240], [7, 360], [8, 120]]
+    },
+    {
+      "extra": ["195e3155f1387d373a05ff6ec2b067eee0314f378df23a198c837ac1c94aeca3", "48c4af01f517a00b789c81c3933e4a42162925f992e08a4ef33dc057cbaeb3f4"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": false,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[6, 240], [7, 360], [8, 120]]
+    },
+    {
+      "extra": ["195e3155f1387d373a05ff6ec2b067eee0314f378df23a198c837ac1c94aeca3", "51a4e5ffa457935c7845d6126b6ff1e31069e06afe6a3820155a58a8bcdbdb07"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": false,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 304, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[6, 360], [7, 288], [8, 72]]
+    },
+    {
+      "extra": ["195e3155f1387d373a05ff6ec2b067eee0314f378df23a198c837ac1c94aeca3", "5813299956767ea8f9746765da2b1690f4de79c162c6cddb7c617bcfb2f4873e"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": false,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 496, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[7, 240], [8, 360], [9, 120]]
+    },
+    {
+      "extra": ["195e3155f1387d373a05ff6ec2b067eee0314f378df23a198c837ac1c94aeca3", "5d9df97ad270118cc1e7cb86d66cc5bb05abba8b0a0854143e81da40c101cc85"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": false,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[8, 240], [9, 360], [10, 120]]
+    },
+    {
+      "extra": ["195e3155f1387d373a05ff6ec2b067eee0314f378df23a198c837ac1c94aeca3", "5db868386e69f04e1675dc586d4dc43fdebae3cee809d0b75ccc5d5874c58695"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": false,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[8, 240], [9, 360], [10, 120]]
+    },
+    {
+      "extra": ["195e3155f1387d373a05ff6ec2b067eee0314f378df23a198c837ac1c94aeca3", "5ef221b63253994aa854c096be2d648b39bcff1bc36d5245129a73787c1b40f3"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": false,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[6, 240], [7, 360], [8, 120]]
+    },
+    {
+      "extra": ["195e3155f1387d373a05ff6ec2b067eee0314f378df23a198c837ac1c94aeca3", "60f03ee3eed9ddf0fcfc87697442241ea64806b6c6a3125fe5d1748b34aa453b"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": false,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 496, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[6, 240], [7, 360], [8, 120]]
+    },
+    {
+      "extra": ["195e3155f1387d373a05ff6ec2b067eee0314f378df23a198c837ac1c94aeca3", "7c7c23b25dbece72b8ffef51e8445ce2e57fcebd7bde8236a08ac20268cc19bd"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": false,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 396, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 120], [5, 180], [6, 180], [7, 180], [8, 60]]
+    },
+    {
+      "extra": ["195e3155f1387d373a05ff6ec2b067eee0314f378df23a198c837ac1c94aeca3", "8ed99bf376ed644dc841a113104680e8732bc3979bfa526e1b37a20fd5021797"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": false,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 496, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[6, 240], [7, 360], [8, 120]]
+    },
+    {
+      "extra": ["195e3155f1387d373a05ff6ec2b067eee0314f378df23a198c837ac1c94aeca3", "ad9e54e9521dc43c333edbe20e7d3c6b89e0d9a692c91cd8663c34c27d19e058"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": false,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 496, "literal": 0, "hypothetical": 9, "hypothetical_ceiling": 9, "controls": 15},
+      "deficits": [[6, 156], [7, 252], [8, 228], [9, 84]]
+    },
+    {
+      "extra": ["195e3155f1387d373a05ff6ec2b067eee0314f378df23a198c837ac1c94aeca3", "bbb3c28c4508a6a01d88538667417b297b4842351b65756a2aa7f8916c9964b8"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": false,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 496, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[7, 240], [8, 360], [9, 120]]
+    },
+    {
+      "extra": ["195e3155f1387d373a05ff6ec2b067eee0314f378df23a198c837ac1c94aeca3", "f18434c65549ed93bf8a745c61634b263a3a20b0bbd8bee6898e9862e83b80ad"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": false,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[6, 240], [7, 360], [8, 120]]
+    },
+    {
+      "extra": ["1c63eebe9603e841e1fc79fddd39b9f558eb4b4c23decad01cc01832bc400f3f", "3ca85fae62862dcff53f9ddca68c2320b07938c73e32406a0cd18aeccc4f074e"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 240], [5, 360], [6, 120]]
+    },
+    {
+      "extra": ["1c63eebe9603e841e1fc79fddd39b9f558eb4b4c23decad01cc01832bc400f3f", "42b352c1ad299f5cbb6efcd64bb05bb8e360e8e1cb983457248475b7d5b13e8d"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 240], [5, 360], [6, 120]]
+    },
+    {
+      "extra": ["1c63eebe9603e841e1fc79fddd39b9f558eb4b4c23decad01cc01832bc400f3f", "48c4af01f517a00b789c81c3933e4a42162925f992e08a4ef33dc057cbaeb3f4"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 240], [5, 360], [6, 120]]
+    },
+    {
+      "extra": ["1c63eebe9603e841e1fc79fddd39b9f558eb4b4c23decad01cc01832bc400f3f", "51a4e5ffa457935c7845d6126b6ff1e31069e06afe6a3820155a58a8bcdbdb07"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 204, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 360], [5, 288], [6, 72]]
+    },
+    {
+      "extra": ["1c63eebe9603e841e1fc79fddd39b9f558eb4b4c23decad01cc01832bc400f3f", "5813299956767ea8f9746765da2b1690f4de79c162c6cddb7c617bcfb2f4873e"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 396, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[5, 240], [6, 360], [7, 120]]
+    },
+    {
+      "extra": ["1c63eebe9603e841e1fc79fddd39b9f558eb4b4c23decad01cc01832bc400f3f", "5d9df97ad270118cc1e7cb86d66cc5bb05abba8b0a0854143e81da40c101cc85"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": false,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 396, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[6, 240], [7, 360], [8, 120]]
+    },
+    {
+      "extra": ["1c63eebe9603e841e1fc79fddd39b9f558eb4b4c23decad01cc01832bc400f3f", "5db868386e69f04e1675dc586d4dc43fdebae3cee809d0b75ccc5d5874c58695"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": false,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 396, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 120], [5, 180], [6, 180], [7, 180], [8, 60]]
+    },
+    {
+      "extra": ["1c63eebe9603e841e1fc79fddd39b9f558eb4b4c23decad01cc01832bc400f3f", "5ef221b63253994aa854c096be2d648b39bcff1bc36d5245129a73787c1b40f3"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 240], [5, 360], [6, 120]]
+    },
+    {
+      "extra": ["1c63eebe9603e841e1fc79fddd39b9f558eb4b4c23decad01cc01832bc400f3f", "60f03ee3eed9ddf0fcfc87697442241ea64806b6c6a3125fe5d1748b34aa453b"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 396, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 240], [5, 360], [6, 120]]
+    },
+    {
+      "extra": ["1c63eebe9603e841e1fc79fddd39b9f558eb4b4c23decad01cc01832bc400f3f", "7c7c23b25dbece72b8ffef51e8445ce2e57fcebd7bde8236a08ac20268cc19bd"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 240], [5, 360], [6, 120]]
+    },
+    {
+      "extra": ["1c63eebe9603e841e1fc79fddd39b9f558eb4b4c23decad01cc01832bc400f3f", "8ed99bf376ed644dc841a113104680e8732bc3979bfa526e1b37a20fd5021797"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 396, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 240], [5, 360], [6, 120]]
+    },
+    {
+      "extra": ["1c63eebe9603e841e1fc79fddd39b9f558eb4b4c23decad01cc01832bc400f3f", "ad9e54e9521dc43c333edbe20e7d3c6b89e0d9a692c91cd8663c34c27d19e058"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 396, "literal": 0, "hypothetical": 36, "hypothetical_ceiling": 36, "controls": 42},
+      "deficits": [[4, 156], [5, 252], [6, 228], [7, 84]]
+    },
+    {
+      "extra": ["1c63eebe9603e841e1fc79fddd39b9f558eb4b4c23decad01cc01832bc400f3f", "bbb3c28c4508a6a01d88538667417b297b4842351b65756a2aa7f8916c9964b8"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 396, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[5, 240], [6, 360], [7, 120]]
+    },
+    {
+      "extra": ["1c63eebe9603e841e1fc79fddd39b9f558eb4b4c23decad01cc01832bc400f3f", "f18434c65549ed93bf8a745c61634b263a3a20b0bbd8bee6898e9862e83b80ad"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 240], [5, 360], [6, 120]]
+    },
+    {
+      "extra": ["3ca85fae62862dcff53f9ddca68c2320b07938c73e32406a0cd18aeccc4f074e", "42b352c1ad299f5cbb6efcd64bb05bb8e360e8e1cb983457248475b7d5b13e8d"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 240], [5, 360], [6, 120]]
+    },
+    {
+      "extra": ["3ca85fae62862dcff53f9ddca68c2320b07938c73e32406a0cd18aeccc4f074e", "48c4af01f517a00b789c81c3933e4a42162925f992e08a4ef33dc057cbaeb3f4"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 240], [5, 360], [6, 120]]
+    },
+    {
+      "extra": ["3ca85fae62862dcff53f9ddca68c2320b07938c73e32406a0cd18aeccc4f074e", "51a4e5ffa457935c7845d6126b6ff1e31069e06afe6a3820155a58a8bcdbdb07"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 360], [5, 288], [6, 72]]
+    },
+    {
+      "extra": ["3ca85fae62862dcff53f9ddca68c2320b07938c73e32406a0cd18aeccc4f074e", "5813299956767ea8f9746765da2b1690f4de79c162c6cddb7c617bcfb2f4873e"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[3, 120], [4, 300], [5, 240], [6, 60]]
+    },
+    {
+      "extra": ["3ca85fae62862dcff53f9ddca68c2320b07938c73e32406a0cd18aeccc4f074e", "5d9df97ad270118cc1e7cb86d66cc5bb05abba8b0a0854143e81da40c101cc85"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": false,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[6, 240], [7, 360], [8, 120]]
+    },
+    {
+      "extra": ["3ca85fae62862dcff53f9ddca68c2320b07938c73e32406a0cd18aeccc4f074e", "5db868386e69f04e1675dc586d4dc43fdebae3cee809d0b75ccc5d5874c58695"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": false,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[6, 240], [7, 360], [8, 120]]
+    },
+    {
+      "extra": ["3ca85fae62862dcff53f9ddca68c2320b07938c73e32406a0cd18aeccc4f074e", "5ef221b63253994aa854c096be2d648b39bcff1bc36d5245129a73787c1b40f3"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 240], [5, 360], [6, 120]]
+    },
+    {
+      "extra": ["3ca85fae62862dcff53f9ddca68c2320b07938c73e32406a0cd18aeccc4f074e", "60f03ee3eed9ddf0fcfc87697442241ea64806b6c6a3125fe5d1748b34aa453b"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[3, 120], [4, 300], [5, 240], [6, 60]]
+    },
+    {
+      "extra": ["3ca85fae62862dcff53f9ddca68c2320b07938c73e32406a0cd18aeccc4f074e", "7c7c23b25dbece72b8ffef51e8445ce2e57fcebd7bde8236a08ac20268cc19bd"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 240], [5, 360], [6, 120]]
+    },
+    {
+      "extra": ["3ca85fae62862dcff53f9ddca68c2320b07938c73e32406a0cd18aeccc4f074e", "8ed99bf376ed644dc841a113104680e8732bc3979bfa526e1b37a20fd5021797"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[3, 120], [4, 300], [5, 240], [6, 60]]
+    },
+    {
+      "extra": ["3ca85fae62862dcff53f9ddca68c2320b07938c73e32406a0cd18aeccc4f074e", "ad9e54e9521dc43c333edbe20e7d3c6b89e0d9a692c91cd8663c34c27d19e058"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 156], [5, 252], [6, 228], [7, 84]]
+    },
+    {
+      "extra": ["3ca85fae62862dcff53f9ddca68c2320b07938c73e32406a0cd18aeccc4f074e", "bbb3c28c4508a6a01d88538667417b297b4842351b65756a2aa7f8916c9964b8"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 120], [5, 300], [6, 240], [7, 60]]
+    },
+    {
+      "extra": ["3ca85fae62862dcff53f9ddca68c2320b07938c73e32406a0cd18aeccc4f074e", "f18434c65549ed93bf8a745c61634b263a3a20b0bbd8bee6898e9862e83b80ad"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 240], [5, 360], [6, 120]]
+    },
+    {
+      "extra": ["42b352c1ad299f5cbb6efcd64bb05bb8e360e8e1cb983457248475b7d5b13e8d", "48c4af01f517a00b789c81c3933e4a42162925f992e08a4ef33dc057cbaeb3f4"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 240], [5, 360], [6, 120]]
+    },
+    {
+      "extra": ["42b352c1ad299f5cbb6efcd64bb05bb8e360e8e1cb983457248475b7d5b13e8d", "51a4e5ffa457935c7845d6126b6ff1e31069e06afe6a3820155a58a8bcdbdb07"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[3, 28], [4, 400], [5, 244], [6, 48]]
+    },
+    {
+      "extra": ["42b352c1ad299f5cbb6efcd64bb05bb8e360e8e1cb983457248475b7d5b13e8d", "5813299956767ea8f9746765da2b1690f4de79c162c6cddb7c617bcfb2f4873e"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[5, 240], [6, 360], [7, 120]]
+    },
+    {
+      "extra": ["42b352c1ad299f5cbb6efcd64bb05bb8e360e8e1cb983457248475b7d5b13e8d", "5d9df97ad270118cc1e7cb86d66cc5bb05abba8b0a0854143e81da40c101cc85"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": false,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[6, 240], [7, 360], [8, 120]]
+    },
+    {
+      "extra": ["42b352c1ad299f5cbb6efcd64bb05bb8e360e8e1cb983457248475b7d5b13e8d", "5db868386e69f04e1675dc586d4dc43fdebae3cee809d0b75ccc5d5874c58695"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": false,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[6, 240], [7, 360], [8, 120]]
+    },
+    {
+      "extra": ["42b352c1ad299f5cbb6efcd64bb05bb8e360e8e1cb983457248475b7d5b13e8d", "5ef221b63253994aa854c096be2d648b39bcff1bc36d5245129a73787c1b40f3"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 240], [5, 360], [6, 120]]
+    },
+    {
+      "extra": ["42b352c1ad299f5cbb6efcd64bb05bb8e360e8e1cb983457248475b7d5b13e8d", "60f03ee3eed9ddf0fcfc87697442241ea64806b6c6a3125fe5d1748b34aa453b"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 240], [5, 360], [6, 120]]
+    },
+    {
+      "extra": ["42b352c1ad299f5cbb6efcd64bb05bb8e360e8e1cb983457248475b7d5b13e8d", "7c7c23b25dbece72b8ffef51e8445ce2e57fcebd7bde8236a08ac20268cc19bd"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 240], [5, 360], [6, 120]]
+    },
+    {
+      "extra": ["42b352c1ad299f5cbb6efcd64bb05bb8e360e8e1cb983457248475b7d5b13e8d", "8ed99bf376ed644dc841a113104680e8732bc3979bfa526e1b37a20fd5021797"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 240], [5, 360], [6, 120]]
+    },
+    {
+      "extra": ["42b352c1ad299f5cbb6efcd64bb05bb8e360e8e1cb983457248475b7d5b13e8d", "ad9e54e9521dc43c333edbe20e7d3c6b89e0d9a692c91cd8663c34c27d19e058"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[3, 178], [4, 296], [5, 194], [6, 52]]
+    },
+    {
+      "extra": ["42b352c1ad299f5cbb6efcd64bb05bb8e360e8e1cb983457248475b7d5b13e8d", "bbb3c28c4508a6a01d88538667417b297b4842351b65756a2aa7f8916c9964b8"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[5, 240], [6, 360], [7, 120]]
+    },
+    {
+      "extra": ["42b352c1ad299f5cbb6efcd64bb05bb8e360e8e1cb983457248475b7d5b13e8d", "f18434c65549ed93bf8a745c61634b263a3a20b0bbd8bee6898e9862e83b80ad"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 240], [5, 360], [6, 120]]
+    },
+    {
+      "extra": ["48c4af01f517a00b789c81c3933e4a42162925f992e08a4ef33dc057cbaeb3f4", "51a4e5ffa457935c7845d6126b6ff1e31069e06afe6a3820155a58a8bcdbdb07"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 360], [5, 288], [6, 72]]
+    },
+    {
+      "extra": ["48c4af01f517a00b789c81c3933e4a42162925f992e08a4ef33dc057cbaeb3f4", "5813299956767ea8f9746765da2b1690f4de79c162c6cddb7c617bcfb2f4873e"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 120], [5, 300], [6, 240], [7, 60]]
+    },
+    {
+      "extra": ["48c4af01f517a00b789c81c3933e4a42162925f992e08a4ef33dc057cbaeb3f4", "5d9df97ad270118cc1e7cb86d66cc5bb05abba8b0a0854143e81da40c101cc85"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": false,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[6, 240], [7, 360], [8, 120]]
+    },
+    {
+      "extra": ["48c4af01f517a00b789c81c3933e4a42162925f992e08a4ef33dc057cbaeb3f4", "5db868386e69f04e1675dc586d4dc43fdebae3cee809d0b75ccc5d5874c58695"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": false,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[6, 240], [7, 360], [8, 120]]
+    },
+    {
+      "extra": ["48c4af01f517a00b789c81c3933e4a42162925f992e08a4ef33dc057cbaeb3f4", "5ef221b63253994aa854c096be2d648b39bcff1bc36d5245129a73787c1b40f3"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 240], [5, 360], [6, 120]]
+    },
+    {
+      "extra": ["48c4af01f517a00b789c81c3933e4a42162925f992e08a4ef33dc057cbaeb3f4", "60f03ee3eed9ddf0fcfc87697442241ea64806b6c6a3125fe5d1748b34aa453b"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[3, 120], [4, 300], [5, 240], [6, 60]]
+    },
+    {
+      "extra": ["48c4af01f517a00b789c81c3933e4a42162925f992e08a4ef33dc057cbaeb3f4", "7c7c23b25dbece72b8ffef51e8445ce2e57fcebd7bde8236a08ac20268cc19bd"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 240], [5, 360], [6, 120]]
+    },
+    {
+      "extra": ["48c4af01f517a00b789c81c3933e4a42162925f992e08a4ef33dc057cbaeb3f4", "8ed99bf376ed644dc841a113104680e8732bc3979bfa526e1b37a20fd5021797"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[3, 120], [4, 300], [5, 240], [6, 60]]
+    },
+    {
+      "extra": ["48c4af01f517a00b789c81c3933e4a42162925f992e08a4ef33dc057cbaeb3f4", "ad9e54e9521dc43c333edbe20e7d3c6b89e0d9a692c91cd8663c34c27d19e058"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 156], [5, 252], [6, 228], [7, 84]]
+    },
+    {
+      "extra": ["48c4af01f517a00b789c81c3933e4a42162925f992e08a4ef33dc057cbaeb3f4", "bbb3c28c4508a6a01d88538667417b297b4842351b65756a2aa7f8916c9964b8"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 120], [5, 300], [6, 240], [7, 60]]
+    },
+    {
+      "extra": ["48c4af01f517a00b789c81c3933e4a42162925f992e08a4ef33dc057cbaeb3f4", "f18434c65549ed93bf8a745c61634b263a3a20b0bbd8bee6898e9862e83b80ad"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 240], [5, 360], [6, 120]]
+    },
+    {
+      "extra": ["51a4e5ffa457935c7845d6126b6ff1e31069e06afe6a3820155a58a8bcdbdb07", "5813299956767ea8f9746765da2b1690f4de79c162c6cddb7c617bcfb2f4873e"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 304, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[5, 360], [6, 288], [7, 72]]
+    },
+    {
+      "extra": ["51a4e5ffa457935c7845d6126b6ff1e31069e06afe6a3820155a58a8bcdbdb07", "5d9df97ad270118cc1e7cb86d66cc5bb05abba8b0a0854143e81da40c101cc85"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": false,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 304, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[6, 360], [7, 288], [8, 72]]
+    },
+    {
+      "extra": ["51a4e5ffa457935c7845d6126b6ff1e31069e06afe6a3820155a58a8bcdbdb07", "5db868386e69f04e1675dc586d4dc43fdebae3cee809d0b75ccc5d5874c58695"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": false,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 304, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[6, 360], [7, 288], [8, 72]]
+    },
+    {
+      "extra": ["51a4e5ffa457935c7845d6126b6ff1e31069e06afe6a3820155a58a8bcdbdb07", "5ef221b63253994aa854c096be2d648b39bcff1bc36d5245129a73787c1b40f3"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[3, 28], [4, 400], [5, 244], [6, 48]]
+    },
+    {
+      "extra": ["51a4e5ffa457935c7845d6126b6ff1e31069e06afe6a3820155a58a8bcdbdb07", "60f03ee3eed9ddf0fcfc87697442241ea64806b6c6a3125fe5d1748b34aa453b"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 304, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 360], [5, 288], [6, 72]]
+    },
+    {
+      "extra": ["51a4e5ffa457935c7845d6126b6ff1e31069e06afe6a3820155a58a8bcdbdb07", "7c7c23b25dbece72b8ffef51e8445ce2e57fcebd7bde8236a08ac20268cc19bd"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 204, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 360], [5, 288], [6, 72]]
+    },
+    {
+      "extra": ["51a4e5ffa457935c7845d6126b6ff1e31069e06afe6a3820155a58a8bcdbdb07", "8ed99bf376ed644dc841a113104680e8732bc3979bfa526e1b37a20fd5021797"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 304, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 360], [5, 288], [6, 72]]
+    },
+    {
+      "extra": ["51a4e5ffa457935c7845d6126b6ff1e31069e06afe6a3820155a58a8bcdbdb07", "ad9e54e9521dc43c333edbe20e7d3c6b89e0d9a692c91cd8663c34c27d19e058"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 304, "literal": 0, "hypothetical": 6, "hypothetical_ceiling": 6, "controls": 12},
+      "deficits": [[4, 44], [5, 374], [6, 248], [7, 54]]
+    },
+    {
+      "extra": ["51a4e5ffa457935c7845d6126b6ff1e31069e06afe6a3820155a58a8bcdbdb07", "bbb3c28c4508a6a01d88538667417b297b4842351b65756a2aa7f8916c9964b8"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 304, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[5, 360], [6, 288], [7, 72]]
+    },
+    {
+      "extra": ["51a4e5ffa457935c7845d6126b6ff1e31069e06afe6a3820155a58a8bcdbdb07", "f18434c65549ed93bf8a745c61634b263a3a20b0bbd8bee6898e9862e83b80ad"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 360], [5, 288], [6, 72]]
+    },
+    {
+      "extra": ["5813299956767ea8f9746765da2b1690f4de79c162c6cddb7c617bcfb2f4873e", "5d9df97ad270118cc1e7cb86d66cc5bb05abba8b0a0854143e81da40c101cc85"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": false,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 496, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[7, 240], [8, 360], [9, 120]]
+    },
+    {
+      "extra": ["5813299956767ea8f9746765da2b1690f4de79c162c6cddb7c617bcfb2f4873e", "5db868386e69f04e1675dc586d4dc43fdebae3cee809d0b75ccc5d5874c58695"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": false,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 496, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[7, 240], [8, 360], [9, 120]]
+    },
+    {
+      "extra": ["5813299956767ea8f9746765da2b1690f4de79c162c6cddb7c617bcfb2f4873e", "5ef221b63253994aa854c096be2d648b39bcff1bc36d5245129a73787c1b40f3"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[5, 240], [6, 360], [7, 120]]
+    },
+    {
+      "extra": ["5813299956767ea8f9746765da2b1690f4de79c162c6cddb7c617bcfb2f4873e", "60f03ee3eed9ddf0fcfc87697442241ea64806b6c6a3125fe5d1748b34aa453b"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[5, 240], [6, 360], [7, 120]]
+    },
+    {
+      "extra": ["5813299956767ea8f9746765da2b1690f4de79c162c6cddb7c617bcfb2f4873e", "7c7c23b25dbece72b8ffef51e8445ce2e57fcebd7bde8236a08ac20268cc19bd"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 396, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[5, 240], [6, 360], [7, 120]]
+    },
+    {
+      "extra": ["5813299956767ea8f9746765da2b1690f4de79c162c6cddb7c617bcfb2f4873e", "8ed99bf376ed644dc841a113104680e8732bc3979bfa526e1b37a20fd5021797"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 496, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[5, 240], [6, 360], [7, 120]]
+    },
+    {
+      "extra": ["5813299956767ea8f9746765da2b1690f4de79c162c6cddb7c617bcfb2f4873e", "ad9e54e9521dc43c333edbe20e7d3c6b89e0d9a692c91cd8663c34c27d19e058"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 496, "literal": 0, "hypothetical": 9, "hypothetical_ceiling": 9, "controls": 15},
+      "deficits": [[5, 156], [6, 252], [7, 228], [8, 84]]
+    },
+    {
+      "extra": ["5813299956767ea8f9746765da2b1690f4de79c162c6cddb7c617bcfb2f4873e", "bbb3c28c4508a6a01d88538667417b297b4842351b65756a2aa7f8916c9964b8"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 496, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[6, 240], [7, 360], [8, 120]]
+    },
+    {
+      "extra": ["5813299956767ea8f9746765da2b1690f4de79c162c6cddb7c617bcfb2f4873e", "f18434c65549ed93bf8a745c61634b263a3a20b0bbd8bee6898e9862e83b80ad"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 120], [5, 300], [6, 240], [7, 60]]
+    },
+    {
+      "extra": ["5d9df97ad270118cc1e7cb86d66cc5bb05abba8b0a0854143e81da40c101cc85", "5db868386e69f04e1675dc586d4dc43fdebae3cee809d0b75ccc5d5874c58695"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": false,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[8, 240], [9, 360], [10, 120]]
+    },
+    {
+      "extra": ["5d9df97ad270118cc1e7cb86d66cc5bb05abba8b0a0854143e81da40c101cc85", "5ef221b63253994aa854c096be2d648b39bcff1bc36d5245129a73787c1b40f3"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": false,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[6, 240], [7, 360], [8, 120]]
+    },
+    {
+      "extra": ["5d9df97ad270118cc1e7cb86d66cc5bb05abba8b0a0854143e81da40c101cc85", "60f03ee3eed9ddf0fcfc87697442241ea64806b6c6a3125fe5d1748b34aa453b"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": false,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 496, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[6, 240], [7, 360], [8, 120]]
+    },
+    {
+      "extra": ["5d9df97ad270118cc1e7cb86d66cc5bb05abba8b0a0854143e81da40c101cc85", "7c7c23b25dbece72b8ffef51e8445ce2e57fcebd7bde8236a08ac20268cc19bd"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": false,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 396, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[6, 240], [7, 360], [8, 120]]
+    },
+    {
+      "extra": ["5d9df97ad270118cc1e7cb86d66cc5bb05abba8b0a0854143e81da40c101cc85", "8ed99bf376ed644dc841a113104680e8732bc3979bfa526e1b37a20fd5021797"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": false,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 496, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[6, 240], [7, 360], [8, 120]]
+    },
+    {
+      "extra": ["5d9df97ad270118cc1e7cb86d66cc5bb05abba8b0a0854143e81da40c101cc85", "ad9e54e9521dc43c333edbe20e7d3c6b89e0d9a692c91cd8663c34c27d19e058"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": false,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 496, "literal": 0, "hypothetical": 9, "hypothetical_ceiling": 9, "controls": 15},
+      "deficits": [[6, 156], [7, 252], [8, 228], [9, 84]]
+    },
+    {
+      "extra": ["5d9df97ad270118cc1e7cb86d66cc5bb05abba8b0a0854143e81da40c101cc85", "bbb3c28c4508a6a01d88538667417b297b4842351b65756a2aa7f8916c9964b8"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": false,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 496, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[7, 240], [8, 360], [9, 120]]
+    },
+    {
+      "extra": ["5d9df97ad270118cc1e7cb86d66cc5bb05abba8b0a0854143e81da40c101cc85", "f18434c65549ed93bf8a745c61634b263a3a20b0bbd8bee6898e9862e83b80ad"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": false,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[6, 240], [7, 360], [8, 120]]
+    },
+    {
+      "extra": ["5db868386e69f04e1675dc586d4dc43fdebae3cee809d0b75ccc5d5874c58695", "5ef221b63253994aa854c096be2d648b39bcff1bc36d5245129a73787c1b40f3"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": false,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[6, 240], [7, 360], [8, 120]]
+    },
+    {
+      "extra": ["5db868386e69f04e1675dc586d4dc43fdebae3cee809d0b75ccc5d5874c58695", "60f03ee3eed9ddf0fcfc87697442241ea64806b6c6a3125fe5d1748b34aa453b"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": false,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 496, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[6, 240], [7, 360], [8, 120]]
+    },
+    {
+      "extra": ["5db868386e69f04e1675dc586d4dc43fdebae3cee809d0b75ccc5d5874c58695", "7c7c23b25dbece72b8ffef51e8445ce2e57fcebd7bde8236a08ac20268cc19bd"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": false,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 396, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[6, 240], [7, 360], [8, 120]]
+    },
+    {
+      "extra": ["5db868386e69f04e1675dc586d4dc43fdebae3cee809d0b75ccc5d5874c58695", "8ed99bf376ed644dc841a113104680e8732bc3979bfa526e1b37a20fd5021797"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": false,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 496, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[6, 240], [7, 360], [8, 120]]
+    },
+    {
+      "extra": ["5db868386e69f04e1675dc586d4dc43fdebae3cee809d0b75ccc5d5874c58695", "ad9e54e9521dc43c333edbe20e7d3c6b89e0d9a692c91cd8663c34c27d19e058"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": false,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 496, "literal": 0, "hypothetical": 9, "hypothetical_ceiling": 9, "controls": 15},
+      "deficits": [[6, 156], [7, 252], [8, 228], [9, 84]]
+    },
+    {
+      "extra": ["5db868386e69f04e1675dc586d4dc43fdebae3cee809d0b75ccc5d5874c58695", "bbb3c28c4508a6a01d88538667417b297b4842351b65756a2aa7f8916c9964b8"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": false,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 496, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[7, 240], [8, 360], [9, 120]]
+    },
+    {
+      "extra": ["5db868386e69f04e1675dc586d4dc43fdebae3cee809d0b75ccc5d5874c58695", "f18434c65549ed93bf8a745c61634b263a3a20b0bbd8bee6898e9862e83b80ad"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": false,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[6, 240], [7, 360], [8, 120]]
+    },
+    {
+      "extra": ["5ef221b63253994aa854c096be2d648b39bcff1bc36d5245129a73787c1b40f3", "60f03ee3eed9ddf0fcfc87697442241ea64806b6c6a3125fe5d1748b34aa453b"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 240], [5, 360], [6, 120]]
+    },
+    {
+      "extra": ["5ef221b63253994aa854c096be2d648b39bcff1bc36d5245129a73787c1b40f3", "7c7c23b25dbece72b8ffef51e8445ce2e57fcebd7bde8236a08ac20268cc19bd"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 240], [5, 360], [6, 120]]
+    },
+    {
+      "extra": ["5ef221b63253994aa854c096be2d648b39bcff1bc36d5245129a73787c1b40f3", "8ed99bf376ed644dc841a113104680e8732bc3979bfa526e1b37a20fd5021797"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 240], [5, 360], [6, 120]]
+    },
+    {
+      "extra": ["5ef221b63253994aa854c096be2d648b39bcff1bc36d5245129a73787c1b40f3", "ad9e54e9521dc43c333edbe20e7d3c6b89e0d9a692c91cd8663c34c27d19e058"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 178], [5, 296], [6, 194], [7, 52]]
+    },
+    {
+      "extra": ["5ef221b63253994aa854c096be2d648b39bcff1bc36d5245129a73787c1b40f3", "bbb3c28c4508a6a01d88538667417b297b4842351b65756a2aa7f8916c9964b8"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[5, 240], [6, 360], [7, 120]]
+    },
+    {
+      "extra": ["5ef221b63253994aa854c096be2d648b39bcff1bc36d5245129a73787c1b40f3", "f18434c65549ed93bf8a745c61634b263a3a20b0bbd8bee6898e9862e83b80ad"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 240], [5, 360], [6, 120]]
+    },
+    {
+      "extra": ["60f03ee3eed9ddf0fcfc87697442241ea64806b6c6a3125fe5d1748b34aa453b", "7c7c23b25dbece72b8ffef51e8445ce2e57fcebd7bde8236a08ac20268cc19bd"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 396, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 240], [5, 360], [6, 120]]
+    },
+    {
+      "extra": ["60f03ee3eed9ddf0fcfc87697442241ea64806b6c6a3125fe5d1748b34aa453b", "8ed99bf376ed644dc841a113104680e8732bc3979bfa526e1b37a20fd5021797"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 496, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 240], [5, 360], [6, 120]]
+    },
+    {
+      "extra": ["60f03ee3eed9ddf0fcfc87697442241ea64806b6c6a3125fe5d1748b34aa453b", "ad9e54e9521dc43c333edbe20e7d3c6b89e0d9a692c91cd8663c34c27d19e058"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 496, "literal": 0, "hypothetical": 9, "hypothetical_ceiling": 9, "controls": 15},
+      "deficits": [[4, 156], [5, 252], [6, 228], [7, 84]]
+    },
+    {
+      "extra": ["60f03ee3eed9ddf0fcfc87697442241ea64806b6c6a3125fe5d1748b34aa453b", "bbb3c28c4508a6a01d88538667417b297b4842351b65756a2aa7f8916c9964b8"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 496, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[5, 240], [6, 360], [7, 120]]
+    },
+    {
+      "extra": ["60f03ee3eed9ddf0fcfc87697442241ea64806b6c6a3125fe5d1748b34aa453b", "f18434c65549ed93bf8a745c61634b263a3a20b0bbd8bee6898e9862e83b80ad"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[3, 120], [4, 300], [5, 240], [6, 60]]
+    },
+    {
+      "extra": ["7c7c23b25dbece72b8ffef51e8445ce2e57fcebd7bde8236a08ac20268cc19bd", "8ed99bf376ed644dc841a113104680e8732bc3979bfa526e1b37a20fd5021797"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 396, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 240], [5, 360], [6, 120]]
+    },
+    {
+      "extra": ["7c7c23b25dbece72b8ffef51e8445ce2e57fcebd7bde8236a08ac20268cc19bd", "ad9e54e9521dc43c333edbe20e7d3c6b89e0d9a692c91cd8663c34c27d19e058"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 396, "literal": 0, "hypothetical": 36, "hypothetical_ceiling": 36, "controls": 42},
+      "deficits": [[4, 156], [5, 252], [6, 228], [7, 84]]
+    },
+    {
+      "extra": ["7c7c23b25dbece72b8ffef51e8445ce2e57fcebd7bde8236a08ac20268cc19bd", "bbb3c28c4508a6a01d88538667417b297b4842351b65756a2aa7f8916c9964b8"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 396, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[5, 240], [6, 360], [7, 120]]
+    },
+    {
+      "extra": ["7c7c23b25dbece72b8ffef51e8445ce2e57fcebd7bde8236a08ac20268cc19bd", "f18434c65549ed93bf8a745c61634b263a3a20b0bbd8bee6898e9862e83b80ad"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 240], [5, 360], [6, 120]]
+    },
+    {
+      "extra": ["8ed99bf376ed644dc841a113104680e8732bc3979bfa526e1b37a20fd5021797", "ad9e54e9521dc43c333edbe20e7d3c6b89e0d9a692c91cd8663c34c27d19e058"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 496, "literal": 0, "hypothetical": 9, "hypothetical_ceiling": 9, "controls": 15},
+      "deficits": [[4, 156], [5, 252], [6, 228], [7, 84]]
+    },
+    {
+      "extra": ["8ed99bf376ed644dc841a113104680e8732bc3979bfa526e1b37a20fd5021797", "bbb3c28c4508a6a01d88538667417b297b4842351b65756a2aa7f8916c9964b8"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 496, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[5, 240], [6, 360], [7, 120]]
+    },
+    {
+      "extra": ["8ed99bf376ed644dc841a113104680e8732bc3979bfa526e1b37a20fd5021797", "f18434c65549ed93bf8a745c61634b263a3a20b0bbd8bee6898e9862e83b80ad"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[3, 120], [4, 300], [5, 240], [6, 60]]
+    },
+    {
+      "extra": ["ad9e54e9521dc43c333edbe20e7d3c6b89e0d9a692c91cd8663c34c27d19e058", "bbb3c28c4508a6a01d88538667417b297b4842351b65756a2aa7f8916c9964b8"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 496, "literal": 0, "hypothetical": 9, "hypothetical_ceiling": 9, "controls": 15},
+      "deficits": [[5, 156], [6, 252], [7, 228], [8, 84]]
+    },
+    {
+      "extra": ["ad9e54e9521dc43c333edbe20e7d3c6b89e0d9a692c91cd8663c34c27d19e058", "f18434c65549ed93bf8a745c61634b263a3a20b0bbd8bee6898e9862e83b80ad"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[4, 156], [5, 252], [6, 228], [7, 84]]
+    },
+    {
+      "extra": ["bbb3c28c4508a6a01d88538667417b297b4842351b65756a2aa7f8916c9964b8", "f18434c65549ed93bf8a745c61634b263a3a20b0bbd8bee6898e9862e83b80ad"],
+      "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": false},
+      "admitted": true,
+      "counts": {"orders": 720, "ready": 0, "collision_ceiling": 0, "literal": 0, "hypothetical": 0, "hypothetical_ceiling": 0, "controls": 6},
+      "deficits": [[3, 120], [4, 300], [5, 240], [6, 60]]
+    }
+  ],
+  "scans": [
+    [
+      "b125e5d9f7057aec5f304db93f5771d2e2fce60b463eb5a2bb6fae91d5d70464",
+      {
+        "services": 35623,
+        "counts": {"pairs": 634481253, "r2": 426846, "covered": 0},
+        "r2_needed": 1,
+        "orders": [],
+        "profiles": [[[], -1, 46], [[], 0, 35546], [[], 1, 12], [["274745f39f824ab0e1661e8f951348ae880c3de10a1b5d457518b7dc650b9bc4"], 0, 15], [["df69b5f6d821050e66ac2951d68766dfb4deb32287b75ec829d5a9f85df5f82b"], 0, 4]],
+        "layers": [25],
+        "absent": [
+          "274745f39f824ab0e1661e8f951348ae880c3de10a1b5d457518b7dc650b9bc4",
+          "476dcea0eeaef14cfdc59d934d6eba849093e301fabfc628e2f61dabe1963bf9",
+          "48efe04b020261998ca46aa37a8f47209fb0d48b11429efc5ca75e2da8525f71",
+          "df69b5f6d821050e66ac2951d68766dfb4deb32287b75ec829d5a9f85df5f82b"
+        ]
+      }
+    ]
+  ]
+}

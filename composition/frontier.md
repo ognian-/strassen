@@ -23,6 +23,7 @@ I compared the plans, main reports, mathematical companions and executable panel
 | [XIX](campaign19.md) → [XX](campaign20.md) | The [associahedral and chiral proposal](campaign19_plan.md) added an operation on ordered slots. [XIX](campaign19_math.md) and [XX](campaign20_math.md) enlarged the arithmetic panels. The [fold assessment](campaign20_plan.md) distinguished a present answer from a sufficient state for all future edits. XX split planner K from Jones J. Fifteen-slot search had two active strata. |
 | [XXI](campaign21.md) and [proofs](campaign21_math.md) | [Fifteen executable panels](campaign21.py) implement eleven letters. They are the inherited minimum. Two different questions share D, E, F and J. Several older experiments have no corresponding panel. |
 | [XXII](campaign22.md) → [XXIII proposal](campaign23_plan.md) | The first full run of the restored register covers all 39 identifiers. In particular route edits, separate rank-nine work and common versus projected lifts have independent evidence. |
+| [XXIII](campaign23.md) → [XXIV proposal](campaign24_plan.md) | All 39 lines continue in 49 executable panels. The Jones continuation proof and the distinction between sensing and physically retaining rows motivate bounded futures. Digit harmonics, both window populations and the literal supplier obstruction retain separate controls. |
 
 ## Decisions by question
 
