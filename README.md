@@ -12,7 +12,10 @@ that test and extend it.
   completes 23 pair readings at every equal multiplicity. A single record
   separates two 461-row Jones histories under both price laws. The campaign
   excludes 65 additional rank-eight and 3,056 rank-nine windows.
-  The [XXVI proposal](composition/campaign26_plan.md) retains all 39 lines.
+  The [XXVI proposal](composition/campaign26_plan.md) retains all 39 lines and
+  adds [knots and the mathematical theory of search](composition/campaign26_search.md).
+  The [assessment proofs](composition/campaign26_knots.md) give the exact
+  three-probe reconstruction and the Smith factors of the planar derivative.
 - [Campaign XXIV](composition/campaign24.md) settles the
   [three-copy CZ extraction frontier](composition/campaign24_extraction.md)
   over the rationals. Signed integer maps reach **4 by 4**. One record

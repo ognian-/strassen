@@ -80,6 +80,8 @@ python -B -m composition.frontier
 The tests use the archived files. Timings are local observations. The finite searches and algebraic certificates are reproducible computations, without proof-assistant formalization. Scope limits on the signs, alphabets, installed services and tree menus are part of the individual results.
 ## Validation
 
-The prior regression run passed 568 tests, including the pilot and standing register controls. The final targeted run passed 63, of which 53 are new XXV tests. The other ten rerun the register and Eto controls. The new tests cover [shared work](../test_composition25.py), [digit geometry](../test_composition25_digits.py), [histories and schedules](../test_composition25_history.py) and [arithmetic](../test_composition25_math.py). The standing check finds 39 identifiers in the assignment, completed report and XXVI proposal. It checks coverage only.
+The prior regression run passed 568 tests, including the pilot and standing register controls. The final targeted run passed 63, of which 53 are new XXV tests. The other ten rerun the register and Eto controls. The new tests cover [shared work](../test_composition25.py), [digit geometry](../test_composition25_digits.py), [histories and schedules](../test_composition25_history.py) and [arithmetic](../test_composition25_math.py). The standing check found 39 identifiers in the assignment, completed report and original XXVI proposal. It checks coverage only.
+
+The subsequent [knot and search assessment](campaign26_search.md) extends the XXVI proposal to 41 identifiers.
 
 For the four-copy result GCC and Clang produced identical support-search output on all 679 row-orbit tests. The second run also regenerated the reductions, compared them with the archive and verified the integer identities. The two builds share the same enumeration logic. The separate test multiplies the identities using a packed monomial representation.

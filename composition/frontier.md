@@ -26,6 +26,7 @@ I compared the plans, main reports, mathematical companions and executable panel
 | [XXIII](campaign23.md) → [XXIV proposal](campaign24_plan.md) | All 39 lines continue in 49 executable panels. The Jones continuation proof and the distinction between sensing and physically retaining rows motivate bounded futures. Digit harmonics, both window populations and the literal supplier obstruction retain separate controls. |
 | [XXIV](campaign24.md) → [XXV proposal](campaign25_plan.md) | All 39 lines continue in 52 panels alongside the [Eto pilot](campaign24_eto.md). The three-copy CZ frontier, a one-record Jones witness and the common decoder gap motivate four-copy extraction and shared proofs. The widened Walsh search corrects the earlier arm restriction. |
 | [XXV](campaign25.md) → [XXVI proposal](campaign26_plan.md) | All 39 lines continue in 48 panels. The four-copy exclusion, universal ordered current and separate decision-state bounds motivate tests of simultaneous compatibility and the first common edit. |
+| [XXVI scope extension](campaign26_search.md) and [proofs](campaign26_knots.md) | Restore `knots` for braid representations, closure recovery and integral planar geometry. Add `search` for sufficient information, transition rules and verifiable costs across domains. The proposed register grows from 39 to 41. The pilot leaves XXVI execution pending. |
 
 ## Decisions by question
 
