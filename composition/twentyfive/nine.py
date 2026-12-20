@@ -1,0 +1,65 @@
+"""Resume the deterministic population shuffle at the first uninspected mask."""
+
+import json
+from pathlib import Path
+from tempfile import TemporaryDirectory
+
+from ..campaign24 import ARCHIVE as XXIV
+from ..campaign22 import ARCHIVE
+from ..campaign23 import ARCHIVE as XXIII
+from ..twentytwo.nine import ARCHIVE as XX
+from ..twentytwo.nine import compile_sources, survey, variants
+
+
+def run(times, inputs):
+    old = json.loads((XX / "population.json").read_text())
+    prior = json.loads((ARCHIVE / "nine.json").read_text())
+    previous = json.loads((XXIII / "nine.json").read_text())
+    latest = json.loads((XXIV / "nine.json").read_text())
+    tags = {}
+    jobs = []
+    with TemporaryDirectory() as d:
+        path = Path(d)
+        compile_sources(path)
+        cpp = path / "more.cpp"
+        src = cpp.read_text()
+        assert src.count("b.live.size() : 192;") == 1
+        cpp.write_text(src.replace("b.live.size() : 192;", "b.live.size() : 384;"))
+        fresh = survey("more", [(k, []) for k, _ in variants()], times, 3, path)
+        for k, lines in fresh.items():
+            tags[k] = {}
+            prev = {m: tag for m, tag, earlier, *_ in prior[k] if not earlier}
+            last = {r[0]: r[1] for r in previous[k]}
+            seen = set()
+            for line in lines:
+                tag, n, r, *ms = line.split()
+                if not tag.endswith("9"):
+                    continue
+                a = list(map(int, ms))
+                b = old[k][tag]
+                assert (int(n), int(r)) == (b["count"], b["rejected"])
+                assert a[:128] == b["sample"] and len(set(a)) == len(a) == min(
+                    384, int(n) - int(r)
+                )
+                for m in a[128:192]:
+                    assert prev[m] == tag
+                    seen.add(m)
+                assert a[192:256] == [m for m in last if last[m] == tag]
+                assert a[256:320] == [r[0] for r in latest.get(k, []) if r[1] == tag]
+                for m in a[320:]:
+                    assert m not in prev
+                    tags[k][m] = tag
+            assert seen == prev.keys()
+            masks = list(tags[k])
+            jobs.extend((k, masks[j : j + 12]) for j in range(0, len(masks), 12))
+        answers = survey("nine", jobs, times, 3, path)
+    result = {}
+    for k, lines in answers.items():
+        result[k] = []
+        for m, line in zip(tags[k], lines, strict=True):
+            z = list(map(int, line.split()))
+            assert z[0] == m and len(z) == 22
+            result[k].append(
+                [m, tags[k][m], z[1], z[2] - z[17], *z[10:14], z[7] - z[21]]
+            )
+    return result

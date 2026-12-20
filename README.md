@@ -6,6 +6,13 @@ that test and extend it.
 
 ## Read first
 
+- [Campaign XXV](composition/campaign25.md) excludes the exact unassisted
+  [four-copy CZ pair (8,8)](composition/campaign25_extraction.md) over the
+  rationals. The product lies between **44 and 63**. One marked current
+  completes 23 pair readings at every equal multiplicity. A single record
+  separates two 461-row Jones histories under both price laws. The campaign
+  excludes 65 additional rank-eight and 3,056 rank-nine windows.
+  The [XXVI proposal](composition/campaign26_plan.md) retains all 39 lines.
 - [Campaign XXIV](composition/campaign24.md) settles the
   [three-copy CZ extraction frontier](composition/campaign24_extraction.md)
   over the rationals. Signed integer maps reach **4 by 4**. One record
