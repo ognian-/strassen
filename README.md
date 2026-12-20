@@ -6,6 +6,14 @@ that test and extend it.
 
 ## Read first
 
+- [Campaign XXVII](composition/campaign27.md) covers 41 lines in 72 panels.
+  Exactly [three count vectors](composition/campaign27_prices.md) attain
+  the 431-row Jones minimum. The [four-copy CZ interval](composition/campaign27_extraction.md)
+  narrows to **44–56**. [Knot recovery](composition/campaign27_recovery.md)
+  costs 28 suffix crossings for a known erasure plus one error and 36
+  for two errors. The [Pascal basis](composition/campaign27_history.md)
+  works on every positive four-letter content. The
+  [XXVIII proposal](composition/campaign28_plan.md) retains all 41 lines.
 - [Campaign XXVI](composition/campaign26.md) covers 41 lines in 58 panels.
   The [four-copy CZ interval](composition/campaign26_extraction.md) narrows
   to **44–60**. [Knot recovery](composition/campaign26_recovery.md) needs

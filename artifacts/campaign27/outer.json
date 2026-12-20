@@ -1,0 +1,18 @@
+{
+  "counts": [[[7, false], 2950], [[7, true], 74], [[23, false], 89], [[24, false], 8846], [[24, true], 16]],
+  "replays": {
+    "courtois-bard-hulme": [2424, 306696],
+    "courtois-bard-hulme-edit": [2680, 338248],
+    "laderman": [0, 0],
+    "oh-kim-moon": [2428, 308356],
+    "oh-kim-moon-edit": [1165, 147955],
+    "smirnov": [1969, 248024],
+    "smirnov-edit": [1758, 223011],
+    "smirnov-0": [1217, 145921],
+    "smirnov-1": [2141, 245881],
+    "smirnov-2": [1248, 144939],
+    "smirnov-3": [1615, 193209],
+    "smirnov-4": [892, 101574],
+    "smirnov-5": [1036, 126583]
+  }
+}
