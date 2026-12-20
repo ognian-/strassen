@@ -2,8 +2,8 @@
 
 **17 December 2026** · [Research overview](../README.md) · [Code and reproduction](#7-reproduce-the-campaign)
 
-For later campaigns see the [scope history](frontier.md), [completed Campaign XXIII](campaign23.md)
-and [XXIV register](campaign24_plan.md).
+For later campaigns see the [scope history](frontier.md), [completed Campaign XXIV](campaign24.md)
+and [XXV register](campaign25_plan.md).
 
 A good next gadget can force an entire family of compatible continuations. We search until a matrix row space leaves at most one dimension of freedom. Then we solve for the remaining gadgets together. The same procedure takes a truth table, a convolution or a matrix product as input.
 

@@ -1,5 +1,7 @@
 # What the square sees and what an exact decoder must pay
 
+**Follow-up.** [Campaign XXIV results](campaign24.md) implement the extension below, including [the complete three-copy frontier](campaign24_extraction.md).
+
 20 December 2026 · [Campaign XXIV proposal](campaign24_plan.md) · [Unassisted extraction proofs](campaign24_square.md) · [Pilot](eto_pilot.py) · [Results](../artifacts/campaign24/eto_pilot.json) · [Checks](../test_eto_pilot.py)
 
 **Adopt the square and the arithmetic comparison tests in XXIV.** The paper gives a family whose geometric values coincide. On that same family we can measure the exact cost of erasing coefficients, the cost of retaining a shared label and the consequences of allowing one more site. This gives independent tests for the distinction between an optimum and a common construction that ran through [XXIII](campaign23.md).

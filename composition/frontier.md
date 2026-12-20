@@ -24,6 +24,7 @@ I compared the plans, main reports, mathematical companions and executable panel
 | [XXI](campaign21.md) and [proofs](campaign21_math.md) | [Fifteen executable panels](campaign21.py) implement eleven letters. They are the inherited minimum. Two different questions share D, E, F and J. Several older experiments have no corresponding panel. |
 | [XXII](campaign22.md) → [XXIII proposal](campaign23_plan.md) | The first full run of the restored register covers all 39 identifiers. In particular route edits, separate rank-nine work and common versus projected lifts have independent evidence. |
 | [XXIII](campaign23.md) → [XXIV proposal](campaign24_plan.md) | All 39 lines continue in 49 executable panels. The Jones continuation proof and the distinction between sensing and physically retaining rows motivate bounded futures. Digit harmonics, both window populations and the literal supplier obstruction retain separate controls. |
+| [XXIV](campaign24.md) → [XXV proposal](campaign25_plan.md) | All 39 lines continue in 52 panels alongside the [Eto pilot](campaign24_eto.md). The three-copy CZ frontier, a one-record Jones witness and the common decoder gap motivate four-copy extraction and shared proofs. The widened Walsh search corrects the earlier arm restriction. |
 
 ## Decisions by question
 

@@ -1,0 +1,1625 @@
+{
+  "walsh": [
+    [
+      "partner",
+      75,
+      {
+        "windows": 67,
+        "boxes": 29878,
+        "coefficients": 79936,
+        "direct_adds": 133628,
+        "ring_adds": 17762,
+        "reads": 10484,
+        "incidence": 19368,
+        "wraps": 1596,
+        "negations": 2880,
+        "ties": 3250,
+        "tied": 56,
+        "winners": -200,
+        "placed": 3852,
+        "cap_survive": 3830,
+        "score": 1512,
+        "max_ties": 220
+      }
+    ],
+    [
+      "parent",
+      79,
+      {
+        "windows": 71,
+        "boxes": 32085,
+        "coefficients": 85534,
+        "direct_adds": 142580,
+        "ring_adds": 18834,
+        "reads": 11143,
+        "incidence": 20686,
+        "wraps": 1836,
+        "negations": 3264,
+        "ties": 3309,
+        "tied": 61,
+        "winners": 600,
+        "placed": 4107,
+        "cap_survive": 3994,
+        "score": 1640,
+        "max_ties": 220
+      }
+    ],
+    [
+      "attain",
+      72,
+      {
+        "windows": 64,
+        "boxes": 29488,
+        "coefficients": 78777,
+        "direct_adds": 131540,
+        "ring_adds": 17528,
+        "reads": 10353,
+        "incidence": 19106,
+        "wraps": 1632,
+        "negations": 2912,
+        "ties": 3236,
+        "tied": 55,
+        "winners": 20,
+        "placed": 3808,
+        "cap_survive": 3803,
+        "score": 1460,
+        "max_ties": 220
+      }
+    ]
+  ],
+  "rotation": [
+    {
+      "z": 9404,
+      "corners": [
+        [
+          22,
+          22,
+          242,
+          {
+            "windows": 4356,
+            "boxes": 1910348,
+            "coefficients": 5369738,
+            "direct_adds": 9339748,
+            "ring_adds": 1543960,
+            "reads": 879428,
+            "incidence": 1371656,
+            "wraps": 104544,
+            "negations": 193600,
+            "ties": 111628,
+            "tied": 4356,
+            "winners": 36784,
+            "placed": 309518,
+            "cap_survive": 180796,
+            "score": 40656,
+            "max_ties": 132
+          }
+        ],
+        [
+          22,
+          22,
+          242,
+          {
+            "windows": 4356,
+            "boxes": 1906960,
+            "coefficients": 5368528,
+            "direct_adds": 9359592,
+            "ring_adds": 1546380,
+            "reads": 879186,
+            "incidence": 1371172,
+            "wraps": 104544,
+            "negations": 193600,
+            "ties": 113696,
+            "tied": 4356,
+            "winners": 36784,
+            "placed": 309034,
+            "cap_survive": 191906,
+            "score": 40656,
+            "max_ties": 134
+          }
+        ],
+        [
+          22,
+          22,
+          242,
+          {
+            "windows": 4356,
+            "boxes": 1922932,
+            "coefficients": 5375062,
+            "direct_adds": 9301996,
+            "ring_adds": 1539120,
+            "reads": 879912,
+            "incidence": 1372624,
+            "wraps": 104544,
+            "negations": 193600,
+            "ties": 84656,
+            "tied": 4356,
+            "winners": 37752,
+            "placed": 310970,
+            "cap_survive": 171094,
+            "score": 41624,
+            "max_ties": 113
+          }
+        ],
+        [
+          22,
+          22,
+          242,
+          {
+            "windows": 4356,
+            "boxes": 1926320,
+            "coefficients": 5422736,
+            "direct_adds": 9444776,
+            "ring_adds": 1557028,
+            "reads": 885962,
+            "incidence": 1384724,
+            "wraps": 104544,
+            "negations": 193600,
+            "ties": 111144,
+            "tied": 4356,
+            "winners": 36784,
+            "placed": 311454,
+            "cap_survive": 183458,
+            "score": 40656,
+            "max_ties": 132
+          }
+        ]
+      ]
+    },
+    {
+      "z": 9436,
+      "corners": [
+        [
+          22,
+          22,
+          242,
+          {
+            "windows": 4356,
+            "boxes": 1910348,
+            "coefficients": 5369738,
+            "direct_adds": 9339748,
+            "ring_adds": 1543960,
+            "reads": 879428,
+            "incidence": 1371656,
+            "wraps": 104544,
+            "negations": 193600,
+            "ties": 112695,
+            "tied": 4356,
+            "winners": 36784,
+            "placed": 309518,
+            "cap_survive": 180796,
+            "score": 40656,
+            "max_ties": 132
+          }
+        ],
+        [
+          22,
+          22,
+          242,
+          {
+            "windows": 4356,
+            "boxes": 1906960,
+            "coefficients": 5368528,
+            "direct_adds": 9359592,
+            "ring_adds": 1546380,
+            "reads": 879186,
+            "incidence": 1371172,
+            "wraps": 104544,
+            "negations": 193600,
+            "ties": 114807,
+            "tied": 4356,
+            "winners": 36784,
+            "placed": 309034,
+            "cap_survive": 191906,
+            "score": 40656,
+            "max_ties": 134
+          }
+        ],
+        [
+          22,
+          22,
+          242,
+          {
+            "windows": 4356,
+            "boxes": 1922932,
+            "coefficients": 5375062,
+            "direct_adds": 9301996,
+            "ring_adds": 1539120,
+            "reads": 879912,
+            "incidence": 1372624,
+            "wraps": 104544,
+            "negations": 193600,
+            "ties": 85767,
+            "tied": 4356,
+            "winners": 37752,
+            "placed": 310970,
+            "cap_survive": 171094,
+            "score": 41624,
+            "max_ties": 113
+          }
+        ],
+        [
+          22,
+          22,
+          242,
+          {
+            "windows": 4356,
+            "boxes": 1926320,
+            "coefficients": 5422736,
+            "direct_adds": 9444776,
+            "ring_adds": 1557028,
+            "reads": 885962,
+            "incidence": 1384724,
+            "wraps": 104544,
+            "negations": 193600,
+            "ties": 112211,
+            "tied": 4356,
+            "winners": 36784,
+            "placed": 311454,
+            "cap_survive": 183458,
+            "score": 40656,
+            "max_ties": 132
+          }
+        ]
+      ]
+    },
+    {
+      "z": 16163,
+      "corners": [
+        [
+          22,
+          22,
+          242,
+          {
+            "windows": 4356,
+            "boxes": 1910348,
+            "coefficients": 5369738,
+            "direct_adds": 9339748,
+            "ring_adds": 1543960,
+            "reads": 879428,
+            "incidence": 1371656,
+            "wraps": 104544,
+            "negations": 193600,
+            "ties": 112321,
+            "tied": 4356,
+            "winners": 30448,
+            "placed": 309518,
+            "cap_survive": 181500,
+            "score": 40656,
+            "max_ties": 132
+          }
+        ],
+        [
+          22,
+          22,
+          242,
+          {
+            "windows": 4356,
+            "boxes": 1906960,
+            "coefficients": 5368528,
+            "direct_adds": 9359592,
+            "ring_adds": 1546380,
+            "reads": 879186,
+            "incidence": 1371172,
+            "wraps": 104544,
+            "negations": 193600,
+            "ties": 113157,
+            "tied": 4356,
+            "winners": 29040,
+            "placed": 309034,
+            "cap_survive": 192236,
+            "score": 40656,
+            "max_ties": 134
+          }
+        ],
+        [
+          22,
+          22,
+          242,
+          {
+            "windows": 4356,
+            "boxes": 1922932,
+            "coefficients": 5375062,
+            "direct_adds": 9301996,
+            "ring_adds": 1539120,
+            "reads": 879912,
+            "incidence": 1372624,
+            "wraps": 104544,
+            "negations": 193600,
+            "ties": 84117,
+            "tied": 4356,
+            "winners": 30008,
+            "placed": 310970,
+            "cap_survive": 171424,
+            "score": 41624,
+            "max_ties": 113
+          }
+        ],
+        [
+          22,
+          22,
+          242,
+          {
+            "windows": 4356,
+            "boxes": 1926320,
+            "coefficients": 5422736,
+            "direct_adds": 9444776,
+            "ring_adds": 1557028,
+            "reads": 885962,
+            "incidence": 1384724,
+            "wraps": 104544,
+            "negations": 193600,
+            "ties": 111837,
+            "tied": 4356,
+            "winners": 30448,
+            "placed": 311454,
+            "cap_survive": 184162,
+            "score": 40656,
+            "max_ties": 132
+          }
+        ]
+      ]
+    },
+    {
+      "z": 16180,
+      "corners": [
+        [
+          648,
+          648,
+          3429216,
+          {
+            "windows": 65155104,
+            "boxes": 29168911296,
+            "coefficients": 81577619424,
+            "direct_adds": 141345425088,
+            "ring_adds": 22975747200,
+            "reads": 13120180416,
+            "incidence": 20753615232,
+            "wraps": 1481421312,
+            "negations": 2743372800,
+            "ties": 1572126192,
+            "tied": 61725888,
+            "winners": 573060096,
+            "placed": 4632870816,
+            "cap_survive": 2767758336,
+            "score": 603542016,
+            "max_ties": 132
+          }
+        ],
+        [
+          648,
+          648,
+          3429216,
+          {
+            "windows": 65155104,
+            "boxes": 29120902272,
+            "coefficients": 81560473344,
+            "direct_adds": 141626620800,
+            "ring_adds": 23010039360,
+            "reads": 13116751200,
+            "incidence": 20746756800,
+            "wraps": 1481421312,
+            "negations": 2743372800,
+            "ties": 1592701488,
+            "tied": 61725888,
+            "winners": 573060096,
+            "placed": 4626012384,
+            "cap_survive": 2928931488,
+            "score": 603542016,
+            "max_ties": 134
+          }
+        ],
+        [
+          5292,
+          4928,
+          3429216,
+          {
+            "windows": 65155104,
+            "boxes": 29347230528,
+            "coefficients": 81653062176,
+            "direct_adds": 140810467392,
+            "ring_adds": 22907162880,
+            "reads": 13127038848,
+            "incidence": 20767332096,
+            "wraps": 1481421312,
+            "negations": 2743372800,
+            "ties": 1210594248,
+            "tied": 64408608,
+            "winners": 511049088,
+            "placed": 4653446112,
+            "cap_survive": 2593229904,
+            "score": 617258880,
+            "max_ties": 113
+          }
+        ],
+        [
+          5292,
+          4928,
+          3429216,
+          {
+            "windows": 65155104,
+            "boxes": 29395239552,
+            "coefficients": 82328617728,
+            "direct_adds": 142833704832,
+            "ring_adds": 23160924864,
+            "reads": 13212769248,
+            "incidence": 20938792896,
+            "wraps": 1481421312,
+            "negations": 2743372800,
+            "ties": 1594666440,
+            "tied": 64408608,
+            "winners": 497332224,
+            "placed": 4660304544,
+            "cap_survive": 2764690704,
+            "score": 603542016,
+            "max_ties": 132
+          }
+        ]
+      ]
+    },
+    {
+      "z": 16195,
+      "corners": [
+        [
+          22,
+          22,
+          242,
+          {
+            "windows": 4356,
+            "boxes": 1910348,
+            "coefficients": 5369738,
+            "direct_adds": 9339748,
+            "ring_adds": 1543960,
+            "reads": 879428,
+            "incidence": 1371656,
+            "wraps": 104544,
+            "negations": 193600,
+            "ties": 112189,
+            "tied": 4356,
+            "winners": 30448,
+            "placed": 309518,
+            "cap_survive": 181500,
+            "score": 40656,
+            "max_ties": 132
+          }
+        ],
+        [
+          22,
+          22,
+          242,
+          {
+            "windows": 4356,
+            "boxes": 1906960,
+            "coefficients": 5368528,
+            "direct_adds": 9359592,
+            "ring_adds": 1546380,
+            "reads": 879186,
+            "incidence": 1371172,
+            "wraps": 104544,
+            "negations": 193600,
+            "ties": 113157,
+            "tied": 4356,
+            "winners": 29040,
+            "placed": 309034,
+            "cap_survive": 192236,
+            "score": 40656,
+            "max_ties": 134
+          }
+        ],
+        [
+          22,
+          22,
+          242,
+          {
+            "windows": 4356,
+            "boxes": 1922932,
+            "coefficients": 5375062,
+            "direct_adds": 9301996,
+            "ring_adds": 1539120,
+            "reads": 879912,
+            "incidence": 1372624,
+            "wraps": 104544,
+            "negations": 193600,
+            "ties": 84117,
+            "tied": 4356,
+            "winners": 30008,
+            "placed": 310970,
+            "cap_survive": 171424,
+            "score": 41624,
+            "max_ties": 113
+          }
+        ],
+        [
+          22,
+          22,
+          242,
+          {
+            "windows": 4356,
+            "boxes": 1926320,
+            "coefficients": 5422736,
+            "direct_adds": 9444776,
+            "ring_adds": 1557028,
+            "reads": 885962,
+            "incidence": 1384724,
+            "wraps": 104544,
+            "negations": 193600,
+            "ties": 111705,
+            "tied": 4356,
+            "winners": 30448,
+            "placed": 311454,
+            "cap_survive": 184162,
+            "score": 40656,
+            "max_ties": 132
+          }
+        ]
+      ]
+    },
+    {
+      "z": 16212,
+      "corners": [
+        [
+          648,
+          648,
+          3429216,
+          {
+            "windows": 65155104,
+            "boxes": 29168911296,
+            "coefficients": 81577619424,
+            "direct_adds": 141345425088,
+            "ring_adds": 22975747200,
+            "reads": 13120180416,
+            "incidence": 20753615232,
+            "wraps": 1481421312,
+            "negations": 2743372800,
+            "ties": 1550143224,
+            "tied": 61725888,
+            "winners": 572890752,
+            "placed": 4632870816,
+            "cap_survive": 2767758336,
+            "score": 603542016,
+            "max_ties": 132
+          }
+        ],
+        [
+          648,
+          648,
+          3429216,
+          {
+            "windows": 65155104,
+            "boxes": 29120902272,
+            "coefficients": 81560473344,
+            "direct_adds": 141626620800,
+            "ring_adds": 23010039360,
+            "reads": 13116751200,
+            "incidence": 20746756800,
+            "wraps": 1481421312,
+            "negations": 2743372800,
+            "ties": 1570718520,
+            "tied": 61725888,
+            "winners": 572890752,
+            "placed": 4626012384,
+            "cap_survive": 2928931488,
+            "score": 603542016,
+            "max_ties": 134
+          }
+        ],
+        [
+          5292,
+          4928,
+          3429216,
+          {
+            "windows": 65155104,
+            "boxes": 29347230528,
+            "coefficients": 81653062176,
+            "direct_adds": 140810467392,
+            "ring_adds": 22907162880,
+            "reads": 13127038848,
+            "incidence": 20767332096,
+            "wraps": 1481421312,
+            "negations": 2743372800,
+            "ties": 1190916432,
+            "tied": 64408608,
+            "winners": 513827712,
+            "placed": 4653446112,
+            "cap_survive": 2594865456,
+            "score": 617258880,
+            "max_ties": 113
+          }
+        ],
+        [
+          5292,
+          4928,
+          3429216,
+          {
+            "windows": 65155104,
+            "boxes": 29395239552,
+            "coefficients": 82328617728,
+            "direct_adds": 142833704832,
+            "ring_adds": 23160924864,
+            "reads": 13212769248,
+            "incidence": 20938792896,
+            "wraps": 1481421312,
+            "negations": 2743372800,
+            "ties": 1574988624,
+            "tied": 64408608,
+            "winners": 500110848,
+            "placed": 4660304544,
+            "cap_survive": 2766326256,
+            "score": 603542016,
+            "max_ties": 132
+          }
+        ]
+      ]
+    },
+    {
+      "z": 17596,
+      "corners": [
+        [
+          22,
+          22,
+          242,
+          {
+            "windows": 4356,
+            "boxes": 1910348,
+            "coefficients": 5369738,
+            "direct_adds": 9339748,
+            "ring_adds": 1543960,
+            "reads": 879428,
+            "incidence": 1371656,
+            "wraps": 104544,
+            "negations": 193600,
+            "ties": 111606,
+            "tied": 4356,
+            "winners": 36784,
+            "placed": 309518,
+            "cap_survive": 180708,
+            "score": 40656,
+            "max_ties": 132
+          }
+        ],
+        [
+          22,
+          22,
+          242,
+          {
+            "windows": 4356,
+            "boxes": 1906960,
+            "coefficients": 5368528,
+            "direct_adds": 9359592,
+            "ring_adds": 1546380,
+            "reads": 879186,
+            "incidence": 1371172,
+            "wraps": 104544,
+            "negations": 193600,
+            "ties": 112420,
+            "tied": 4356,
+            "winners": 36784,
+            "placed": 309034,
+            "cap_survive": 191906,
+            "score": 40656,
+            "max_ties": 134
+          }
+        ],
+        [
+          22,
+          22,
+          242,
+          {
+            "windows": 4356,
+            "boxes": 1922932,
+            "coefficients": 5375062,
+            "direct_adds": 9301996,
+            "ring_adds": 1539120,
+            "reads": 879912,
+            "incidence": 1372624,
+            "wraps": 104544,
+            "negations": 193600,
+            "ties": 83380,
+            "tied": 4356,
+            "winners": 37752,
+            "placed": 310970,
+            "cap_survive": 171094,
+            "score": 41624,
+            "max_ties": 113
+          }
+        ],
+        [
+          22,
+          22,
+          242,
+          {
+            "windows": 4356,
+            "boxes": 1926320,
+            "coefficients": 5422736,
+            "direct_adds": 9444776,
+            "ring_adds": 1557028,
+            "reads": 885962,
+            "incidence": 1384724,
+            "wraps": 104544,
+            "negations": 193600,
+            "ties": 111122,
+            "tied": 4356,
+            "winners": 36784,
+            "placed": 311454,
+            "cap_survive": 183370,
+            "score": 40656,
+            "max_ties": 132
+          }
+        ]
+      ]
+    },
+    {
+      "z": 17628,
+      "corners": [
+        [
+          22,
+          22,
+          242,
+          {
+            "windows": 4356,
+            "boxes": 1910348,
+            "coefficients": 5369738,
+            "direct_adds": 9339748,
+            "ring_adds": 1543960,
+            "reads": 879428,
+            "incidence": 1371656,
+            "wraps": 104544,
+            "negations": 193600,
+            "ties": 111100,
+            "tied": 4356,
+            "winners": 36784,
+            "placed": 309518,
+            "cap_survive": 180708,
+            "score": 40656,
+            "max_ties": 132
+          }
+        ],
+        [
+          22,
+          22,
+          242,
+          {
+            "windows": 4356,
+            "boxes": 1906960,
+            "coefficients": 5368528,
+            "direct_adds": 9359592,
+            "ring_adds": 1546380,
+            "reads": 879186,
+            "incidence": 1371172,
+            "wraps": 104544,
+            "negations": 193600,
+            "ties": 112244,
+            "tied": 4356,
+            "winners": 36784,
+            "placed": 309034,
+            "cap_survive": 191906,
+            "score": 40656,
+            "max_ties": 134
+          }
+        ],
+        [
+          22,
+          22,
+          242,
+          {
+            "windows": 4356,
+            "boxes": 1922932,
+            "coefficients": 5375062,
+            "direct_adds": 9301996,
+            "ring_adds": 1539120,
+            "reads": 879912,
+            "incidence": 1372624,
+            "wraps": 104544,
+            "negations": 193600,
+            "ties": 83204,
+            "tied": 4356,
+            "winners": 37752,
+            "placed": 310970,
+            "cap_survive": 171094,
+            "score": 41624,
+            "max_ties": 113
+          }
+        ],
+        [
+          22,
+          22,
+          242,
+          {
+            "windows": 4356,
+            "boxes": 1926320,
+            "coefficients": 5422736,
+            "direct_adds": 9444776,
+            "ring_adds": 1557028,
+            "reads": 885962,
+            "incidence": 1384724,
+            "wraps": 104544,
+            "negations": 193600,
+            "ties": 110616,
+            "tied": 4356,
+            "winners": 36784,
+            "placed": 311454,
+            "cap_survive": 183370,
+            "score": 40656,
+            "max_ties": 132
+          }
+        ]
+      ]
+    },
+    {
+      "z": 24355,
+      "corners": [
+        [
+          22,
+          22,
+          242,
+          {
+            "windows": 4356,
+            "boxes": 1910348,
+            "coefficients": 5369738,
+            "direct_adds": 9339748,
+            "ring_adds": 1543960,
+            "reads": 879428,
+            "incidence": 1371656,
+            "wraps": 104544,
+            "negations": 193600,
+            "ties": 111441,
+            "tied": 4356,
+            "winners": 30448,
+            "placed": 309518,
+            "cap_survive": 181500,
+            "score": 40656,
+            "max_ties": 132
+          }
+        ],
+        [
+          22,
+          22,
+          242,
+          {
+            "windows": 4356,
+            "boxes": 1906960,
+            "coefficients": 5368528,
+            "direct_adds": 9359592,
+            "ring_adds": 1546380,
+            "reads": 879186,
+            "incidence": 1371172,
+            "wraps": 104544,
+            "negations": 193600,
+            "ties": 112079,
+            "tied": 4356,
+            "winners": 29040,
+            "placed": 309034,
+            "cap_survive": 192236,
+            "score": 40656,
+            "max_ties": 134
+          }
+        ],
+        [
+          22,
+          22,
+          242,
+          {
+            "windows": 4356,
+            "boxes": 1922932,
+            "coefficients": 5375062,
+            "direct_adds": 9301996,
+            "ring_adds": 1539120,
+            "reads": 879912,
+            "incidence": 1372624,
+            "wraps": 104544,
+            "negations": 193600,
+            "ties": 83039,
+            "tied": 4356,
+            "winners": 30008,
+            "placed": 310970,
+            "cap_survive": 171424,
+            "score": 41624,
+            "max_ties": 113
+          }
+        ],
+        [
+          22,
+          22,
+          242,
+          {
+            "windows": 4356,
+            "boxes": 1926320,
+            "coefficients": 5422736,
+            "direct_adds": 9444776,
+            "ring_adds": 1557028,
+            "reads": 885962,
+            "incidence": 1384724,
+            "wraps": 104544,
+            "negations": 193600,
+            "ties": 110957,
+            "tied": 4356,
+            "winners": 30448,
+            "placed": 311454,
+            "cap_survive": 184162,
+            "score": 40656,
+            "max_ties": 132
+          }
+        ]
+      ]
+    },
+    {
+      "z": 24372,
+      "corners": [
+        [
+          648,
+          648,
+          3429216,
+          {
+            "windows": 65155104,
+            "boxes": 29168911296,
+            "coefficients": 81577619424,
+            "direct_adds": 141345425088,
+            "ring_adds": 22975747200,
+            "reads": 13120180416,
+            "incidence": 20753615232,
+            "wraps": 1481421312,
+            "negations": 2743372800,
+            "ties": 1551286296,
+            "tied": 61725888,
+            "winners": 572890752,
+            "placed": 4632870816,
+            "cap_survive": 2767758336,
+            "score": 603542016,
+            "max_ties": 132
+          }
+        ],
+        [
+          648,
+          648,
+          3429216,
+          {
+            "windows": 65155104,
+            "boxes": 29120902272,
+            "coefficients": 81560473344,
+            "direct_adds": 141626620800,
+            "ring_adds": 23010039360,
+            "reads": 13116751200,
+            "incidence": 20746756800,
+            "wraps": 1481421312,
+            "negations": 2743372800,
+            "ties": 1571861592,
+            "tied": 61725888,
+            "winners": 572890752,
+            "placed": 4626012384,
+            "cap_survive": 2928931488,
+            "score": 603542016,
+            "max_ties": 134
+          }
+        ],
+        [
+          5292,
+          4928,
+          3429216,
+          {
+            "windows": 65155104,
+            "boxes": 29347230528,
+            "coefficients": 81653062176,
+            "direct_adds": 140810467392,
+            "ring_adds": 22907162880,
+            "reads": 13127038848,
+            "incidence": 20767332096,
+            "wraps": 1481421312,
+            "negations": 2743372800,
+            "ties": 1200655224,
+            "tied": 64408608,
+            "winners": 509162112,
+            "placed": 4653446112,
+            "cap_survive": 2593395792,
+            "score": 617258880,
+            "max_ties": 113
+          }
+        ],
+        [
+          5292,
+          4928,
+          3429216,
+          {
+            "windows": 65155104,
+            "boxes": 29395239552,
+            "coefficients": 82328617728,
+            "direct_adds": 142833704832,
+            "ring_adds": 23160924864,
+            "reads": 13212769248,
+            "incidence": 20938792896,
+            "wraps": 1481421312,
+            "negations": 2743372800,
+            "ties": 1584727416,
+            "tied": 64408608,
+            "winners": 495445248,
+            "placed": 4660304544,
+            "cap_survive": 2764856592,
+            "score": 603542016,
+            "max_ties": 132
+          }
+        ]
+      ]
+    },
+    {
+      "z": 24387,
+      "corners": [
+        [
+          22,
+          22,
+          242,
+          {
+            "windows": 4356,
+            "boxes": 1910348,
+            "coefficients": 5369738,
+            "direct_adds": 9339748,
+            "ring_adds": 1543960,
+            "reads": 879428,
+            "incidence": 1371656,
+            "wraps": 104544,
+            "negations": 193600,
+            "ties": 111573,
+            "tied": 4356,
+            "winners": 30448,
+            "placed": 309518,
+            "cap_survive": 181500,
+            "score": 40656,
+            "max_ties": 132
+          }
+        ],
+        [
+          22,
+          22,
+          242,
+          {
+            "windows": 4356,
+            "boxes": 1906960,
+            "coefficients": 5368528,
+            "direct_adds": 9359592,
+            "ring_adds": 1546380,
+            "reads": 879186,
+            "incidence": 1371172,
+            "wraps": 104544,
+            "negations": 193600,
+            "ties": 112079,
+            "tied": 4356,
+            "winners": 29040,
+            "placed": 309034,
+            "cap_survive": 192236,
+            "score": 40656,
+            "max_ties": 134
+          }
+        ],
+        [
+          22,
+          22,
+          242,
+          {
+            "windows": 4356,
+            "boxes": 1922932,
+            "coefficients": 5375062,
+            "direct_adds": 9301996,
+            "ring_adds": 1539120,
+            "reads": 879912,
+            "incidence": 1372624,
+            "wraps": 104544,
+            "negations": 193600,
+            "ties": 83039,
+            "tied": 4356,
+            "winners": 30008,
+            "placed": 310970,
+            "cap_survive": 171424,
+            "score": 41624,
+            "max_ties": 113
+          }
+        ],
+        [
+          22,
+          22,
+          242,
+          {
+            "windows": 4356,
+            "boxes": 1926320,
+            "coefficients": 5422736,
+            "direct_adds": 9444776,
+            "ring_adds": 1557028,
+            "reads": 885962,
+            "incidence": 1384724,
+            "wraps": 104544,
+            "negations": 193600,
+            "ties": 111089,
+            "tied": 4356,
+            "winners": 30448,
+            "placed": 311454,
+            "cap_survive": 184162,
+            "score": 40656,
+            "max_ties": 132
+          }
+        ]
+      ]
+    },
+    {
+      "z": 24404,
+      "corners": [
+        [
+          648,
+          648,
+          3429216,
+          {
+            "windows": 65155104,
+            "boxes": 29168911296,
+            "coefficients": 81577619424,
+            "direct_adds": 141345425088,
+            "ring_adds": 22975747200,
+            "reads": 13120180416,
+            "incidence": 20753615232,
+            "wraps": 1481421312,
+            "negations": 2743372800,
+            "ties": 1557985968,
+            "tied": 61725888,
+            "winners": 572721408,
+            "placed": 4632870816,
+            "cap_survive": 2767758336,
+            "score": 603542016,
+            "max_ties": 132
+          }
+        ],
+        [
+          648,
+          648,
+          3429216,
+          {
+            "windows": 65155104,
+            "boxes": 29120902272,
+            "coefficients": 81560473344,
+            "direct_adds": 141626620800,
+            "ring_adds": 23010039360,
+            "reads": 13116751200,
+            "incidence": 20746756800,
+            "wraps": 1481421312,
+            "negations": 2743372800,
+            "ties": 1578561264,
+            "tied": 61725888,
+            "winners": 572721408,
+            "placed": 4626012384,
+            "cap_survive": 2928931488,
+            "score": 603542016,
+            "max_ties": 134
+          }
+        ],
+        [
+          5292,
+          4928,
+          3429216,
+          {
+            "windows": 65155104,
+            "boxes": 29347230528,
+            "coefficients": 81653062176,
+            "direct_adds": 140810467392,
+            "ring_adds": 22907162880,
+            "reads": 13127038848,
+            "incidence": 20767332096,
+            "wraps": 1481421312,
+            "negations": 2743372800,
+            "ties": 1204334568,
+            "tied": 64408608,
+            "winners": 511940736,
+            "placed": 4653446112,
+            "cap_survive": 2595031344,
+            "score": 617258880,
+            "max_ties": 113
+          }
+        ],
+        [
+          5292,
+          4928,
+          3429216,
+          {
+            "windows": 65155104,
+            "boxes": 29395239552,
+            "coefficients": 82328617728,
+            "direct_adds": 142833704832,
+            "ring_adds": 23160924864,
+            "reads": 13212769248,
+            "incidence": 20938792896,
+            "wraps": 1481421312,
+            "negations": 2743372800,
+            "ties": 1588406760,
+            "tied": 64408608,
+            "winners": 498223872,
+            "placed": 4660304544,
+            "cap_survive": 2766492144,
+            "score": 603542016,
+            "max_ties": 132
+          }
+        ]
+      ]
+    },
+    {
+      "z": 24761,
+      "corners": [
+        [
+          432,
+          432,
+          1026432,
+          {
+            "windows": 19502208,
+            "boxes": 8730830592,
+            "coefficients": 24417790848,
+            "direct_adds": 42307474176,
+            "ring_adds": 6877094400,
+            "reads": 3927128832,
+            "incidence": 6211966464,
+            "wraps": 443418624,
+            "negations": 821145600,
+            "ties": 454162896,
+            "tied": 18416376,
+            "winners": 169960032,
+            "placed": 1386709632,
+            "cap_survive": 828672768,
+            "score": 180642528,
+            "max_ties": 132
+          }
+        ],
+        [
+          432,
+          432,
+          1026432,
+          {
+            "windows": 19502208,
+            "boxes": 8716460544,
+            "coefficients": 24412658688,
+            "direct_adds": 42391641600,
+            "ring_adds": 6887358720,
+            "reads": 3926102400,
+            "incidence": 6209913600,
+            "wraps": 443418624,
+            "negations": 821145600,
+            "ties": 460321488,
+            "tied": 18416376,
+            "winners": 169960032,
+            "placed": 1384656768,
+            "cap_survive": 876915072,
+            "score": 180642528,
+            "max_ties": 134
+          }
+        ],
+        [
+          2376,
+          2160,
+          1026432,
+          {
+            "windows": 19502208,
+            "boxes": 8784205056,
+            "coefficients": 24440372352,
+            "direct_adds": 42147350784,
+            "ring_adds": 6856565760,
+            "reads": 3929181696,
+            "incidence": 6216072192,
+            "wraps": 443418624,
+            "negations": 821145600,
+            "ties": 357275232,
+            "tied": 19502208,
+            "winners": 162508032,
+            "placed": 1392868224,
+            "cap_survive": 775531584,
+            "score": 184757760,
+            "max_ties": 113
+          }
+        ],
+        [
+          2376,
+          2160,
+          1026432,
+          {
+            "windows": 19502208,
+            "boxes": 8798575104,
+            "coefficients": 24642579456,
+            "direct_adds": 42752945664,
+            "ring_adds": 6932521728,
+            "reads": 3954842496,
+            "incidence": 6267393792,
+            "wraps": 443418624,
+            "negations": 821145600,
+            "ties": 472235616,
+            "tied": 19502208,
+            "winners": 158402304,
+            "placed": 1394921088,
+            "cap_survive": 826853184,
+            "score": 180652032,
+            "max_ties": 132
+          }
+        ]
+      ]
+    },
+    {
+      "z": 24762,
+      "corners": [
+        [
+          432,
+          432,
+          1026432,
+          {
+            "windows": 19502208,
+            "boxes": 8730830592,
+            "coefficients": 24417790848,
+            "direct_adds": 42307474176,
+            "ring_adds": 6877094400,
+            "reads": 3927128832,
+            "incidence": 6211966464,
+            "wraps": 443418624,
+            "negations": 821145600,
+            "ties": 454210416,
+            "tied": 18416376,
+            "winners": 169960032,
+            "placed": 1386709632,
+            "cap_survive": 828672768,
+            "score": 180642528,
+            "max_ties": 132
+          }
+        ],
+        [
+          432,
+          432,
+          1026432,
+          {
+            "windows": 19502208,
+            "boxes": 8716460544,
+            "coefficients": 24412658688,
+            "direct_adds": 42391641600,
+            "ring_adds": 6887358720,
+            "reads": 3926102400,
+            "incidence": 6209913600,
+            "wraps": 443418624,
+            "negations": 821145600,
+            "ties": 460369008,
+            "tied": 18416376,
+            "winners": 169960032,
+            "placed": 1384656768,
+            "cap_survive": 876915072,
+            "score": 180642528,
+            "max_ties": 134
+          }
+        ],
+        [
+          2376,
+          2160,
+          1026432,
+          {
+            "windows": 19502208,
+            "boxes": 8784205056,
+            "coefficients": 24440372352,
+            "direct_adds": 42147350784,
+            "ring_adds": 6856565760,
+            "reads": 3929181696,
+            "incidence": 6216072192,
+            "wraps": 443418624,
+            "negations": 821145600,
+            "ties": 356565024,
+            "tied": 19502208,
+            "winners": 162632448,
+            "placed": 1392868224,
+            "cap_survive": 775376064,
+            "score": 184757760,
+            "max_ties": 113
+          }
+        ],
+        [
+          2376,
+          2160,
+          1026432,
+          {
+            "windows": 19502208,
+            "boxes": 8798575104,
+            "coefficients": 24642579456,
+            "direct_adds": 42752945664,
+            "ring_adds": 6932521728,
+            "reads": 3954842496,
+            "incidence": 6267393792,
+            "wraps": 443418624,
+            "negations": 821145600,
+            "ties": 471525408,
+            "tied": 19502208,
+            "winners": 158526720,
+            "placed": 1394921088,
+            "cap_survive": 826697664,
+            "score": 180652032,
+            "max_ties": 132
+          }
+        ]
+      ]
+    },
+    {
+      "z": 24793,
+      "corners": [
+        [
+          432,
+          432,
+          1026432,
+          {
+            "windows": 19502208,
+            "boxes": 8730830592,
+            "coefficients": 24417790848,
+            "direct_adds": 42307474176,
+            "ring_adds": 6877094400,
+            "reads": 3927128832,
+            "incidence": 6211966464,
+            "wraps": 443418624,
+            "negations": 821145600,
+            "ties": 461984688,
+            "tied": 18418752,
+            "winners": 169922016,
+            "placed": 1386709632,
+            "cap_survive": 828672768,
+            "score": 180642528,
+            "max_ties": 132
+          }
+        ],
+        [
+          432,
+          432,
+          1026432,
+          {
+            "windows": 19502208,
+            "boxes": 8716460544,
+            "coefficients": 24412658688,
+            "direct_adds": 42391641600,
+            "ring_adds": 6887358720,
+            "reads": 3926102400,
+            "incidence": 6209913600,
+            "wraps": 443418624,
+            "negations": 821145600,
+            "ties": 468143280,
+            "tied": 18418752,
+            "winners": 169922016,
+            "placed": 1384656768,
+            "cap_survive": 876915072,
+            "score": 180642528,
+            "max_ties": 134
+          }
+        ],
+        [
+          2376,
+          2160,
+          1026432,
+          {
+            "windows": 19502208,
+            "boxes": 8784205056,
+            "coefficients": 24440372352,
+            "direct_adds": 42147350784,
+            "ring_adds": 6856565760,
+            "reads": 3929181696,
+            "incidence": 6216072192,
+            "wraps": 443418624,
+            "negations": 821145600,
+            "ties": 360297504,
+            "tied": 19502208,
+            "winners": 161678592,
+            "placed": 1392868224,
+            "cap_survive": 775661184,
+            "score": 184757760,
+            "max_ties": 113
+          }
+        ],
+        [
+          2376,
+          2160,
+          1026432,
+          {
+            "windows": 19502208,
+            "boxes": 8798575104,
+            "coefficients": 24642579456,
+            "direct_adds": 42752945664,
+            "ring_adds": 6932521728,
+            "reads": 3954842496,
+            "incidence": 6267393792,
+            "wraps": 443418624,
+            "negations": 821145600,
+            "ties": 475257888,
+            "tied": 19502208,
+            "winners": 157572864,
+            "placed": 1394921088,
+            "cap_survive": 826982784,
+            "score": 180652032,
+            "max_ties": 132
+          }
+        ]
+      ]
+    },
+    {
+      "z": 24794,
+      "corners": [
+        [
+          432,
+          432,
+          1026432,
+          {
+            "windows": 19502208,
+            "boxes": 8730830592,
+            "coefficients": 24417790848,
+            "direct_adds": 42307474176,
+            "ring_adds": 6877094400,
+            "reads": 3927128832,
+            "incidence": 6211966464,
+            "wraps": 443418624,
+            "negations": 821145600,
+            "ties": 461960928,
+            "tied": 18418752,
+            "winners": 169922016,
+            "placed": 1386709632,
+            "cap_survive": 828672768,
+            "score": 180642528,
+            "max_ties": 132
+          }
+        ],
+        [
+          432,
+          432,
+          1026432,
+          {
+            "windows": 19502208,
+            "boxes": 8716460544,
+            "coefficients": 24412658688,
+            "direct_adds": 42391641600,
+            "ring_adds": 6887358720,
+            "reads": 3926102400,
+            "incidence": 6209913600,
+            "wraps": 443418624,
+            "negations": 821145600,
+            "ties": 468119520,
+            "tied": 18418752,
+            "winners": 169922016,
+            "placed": 1384656768,
+            "cap_survive": 876915072,
+            "score": 180642528,
+            "max_ties": 134
+          }
+        ],
+        [
+          2376,
+          2160,
+          1026432,
+          {
+            "windows": 19502208,
+            "boxes": 8784205056,
+            "coefficients": 24440372352,
+            "direct_adds": 42147350784,
+            "ring_adds": 6856565760,
+            "reads": 3929181696,
+            "incidence": 6216072192,
+            "wraps": 443418624,
+            "negations": 821145600,
+            "ties": 359678016,
+            "tied": 19502208,
+            "winners": 161885952,
+            "placed": 1392868224,
+            "cap_survive": 775567872,
+            "score": 184757760,
+            "max_ties": 113
+          }
+        ],
+        [
+          2376,
+          2160,
+          1026432,
+          {
+            "windows": 19502208,
+            "boxes": 8798575104,
+            "coefficients": 24642579456,
+            "direct_adds": 42752945664,
+            "ring_adds": 6932521728,
+            "reads": 3954842496,
+            "incidence": 6267393792,
+            "wraps": 443418624,
+            "negations": 821145600,
+            "ties": 474638400,
+            "tied": 19502208,
+            "winners": 157780224,
+            "placed": 1394921088,
+            "cap_survive": 826889472,
+            "score": 180652032,
+            "max_ties": 132
+          }
+        ]
+      ]
+    }
+  ],
+  "unique": 66048
+}

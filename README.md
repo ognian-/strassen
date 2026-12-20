@@ -6,12 +6,19 @@ that test and extend it.
 
 ## Read first
 
+- [Campaign XXIV](composition/campaign24.md) settles the
+  [three-copy CZ extraction frontier](composition/campaign24_extraction.md)
+  over the rationals. Signed integer maps reach **4 by 4**. One record
+  separates two 532-row Jones histories under both price laws. Two erasures
+  require **40 physical rows** at 3,085,553. The campaign also excludes 217
+  further rank-eight and 3,455 rank-nine windows.
+  The [XXV plan](composition/campaign25_plan.md) keeps all 39 recurring lines.
 - [Campaign XXIII](composition/campaign23.md) proves that choosing one optimal
   Jones order under arbitrary future additions requires the full comparison
   profile. At 3,085,553 it separates **12 presence bits** from **31 physically
   retained rows** for one erasure. It also finds a four-position wire gap
   and excludes another 1,201 rank-eight and 6,683 rank-nine binary windows.
-  The [next plan](composition/campaign24_plan.md) keeps all 39 lines from
+  The [XXIV plan](composition/campaign24_plan.md) keeps all 39 lines from
   the [scope history](composition/frontier.md) and [research assessment](composition/campaign22_research.md).
   Run `python -B -m composition.frontier` to check recurring coverage.
 - [Campaign XXII](composition/campaign22.md) reaches the full Jones comparison

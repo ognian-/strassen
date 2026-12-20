@@ -1,5 +1,7 @@
 # Three CZ copies cannot supply diagonal dimensions four and five
 
+**Follow-up.** [Campaign XXIV](campaign24_extraction.md) now attains the three-copy upper bound of 16 and determines all maximal pairs. The table below records the starting bounds of the pilot.
+
 20 December 2026 · [Assessment](campaign24_eto.md) · [XXIV scope](campaign24_plan.md) · [Program](eto_pilot.py) · [Evidence](../artifacts/campaign24/eto_pilot.json) · [Independent checks](../test_eto_pilot.py)
 
 **The answer to the exact three-copy question on page 58 of [Eto's preprint][p58] is negative.** The proof below applies to arbitrary rational linear maps at the four original sites. Its key step is that equality in the dimension bound forces those maps to act by grouping on the surviving addresses. The balanced exclusion has a short proof without enumeration. I give an extra finite exclusion at dimensions three and six, and a four-copy bound. These are deductions in this project, open to independent review.
