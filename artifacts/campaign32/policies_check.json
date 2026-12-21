@@ -1,0 +1,218 @@
+[
+  {
+    "histories": 322,
+    "states": 5533,
+    "prefix": ["AAAb", "aB", "bbAb"],
+    "bills": [[2, 4695], [4, 453]],
+    "fixed": 101,
+    "count": 5148,
+    "digest": "5c447bd79c2362f71676562babf454482c9b8095ec490733b6ecf2efcf6119fb"
+  },
+  {
+    "histories": 322,
+    "states": 5225,
+    "prefix": ["AAbA", "aB", "bbbA"],
+    "bills": [[2, 4421], [4, 449]],
+    "fixed": 6,
+    "count": 4870,
+    "digest": "48513c5bfd1b72913dc83cf7ddc60a2543b7fb3e54c8a834a7488932a890db49"
+  },
+  {
+    "histories": 322,
+    "states": 5310,
+    "prefix": ["AAbA", "aB", "BBBA"],
+    "bills": [[2, 4440], [4, 526]],
+    "fixed": 6,
+    "count": 4966,
+    "digest": "06b35a8a110fe5991d945e67040c7763d960d3a0fbef9d59ea0f4fc13bc5eed2"
+  },
+  {
+    "histories": 322,
+    "states": 5533,
+    "prefix": ["AbAA", "Abbb", "aB"],
+    "bills": [[2, 4695], [4, 453]],
+    "fixed": 101,
+    "count": 5148,
+    "digest": "7258f1ac058ca97c48fe781ea76d2f7e4f5b50ee101c9204fa5fadaaae3930ee"
+  },
+  {
+    "histories": 322,
+    "states": 5310,
+    "prefix": ["baaa", "aB", "bAbb"],
+    "bills": [[2, 4440], [4, 526]],
+    "fixed": 6,
+    "count": 4966,
+    "digest": "4458804f199b14419b21fbaeb2f3fe9f3fc52f304212fc8a69dbad5f2ac8f122"
+  },
+  {
+    "histories": 322,
+    "states": 5225,
+    "prefix": ["bAAA", "aB", "bAbb"],
+    "bills": [[2, 4421], [4, 449]],
+    "fixed": 6,
+    "count": 4870,
+    "digest": "644e77476027da3cdefd3c320f8f21609032e4bf7580eadd75d0896d98da0ec7"
+  },
+  {
+    "histories": 322,
+    "states": 5533,
+    "prefix": ["Ab", "aaaB", "BBaB"],
+    "bills": [[2, 4695], [4, 453]],
+    "fixed": 101,
+    "count": 5148,
+    "digest": "b45d0ba3aa3c05649c5885767c4ee7f31d6d0061d1bdcf6d8e277fdea9f3ba15"
+  },
+  {
+    "histories": 322,
+    "states": 5310,
+    "prefix": ["Ab", "aaBa", "bbba"],
+    "bills": [[2, 4440], [4, 526]],
+    "fixed": 6,
+    "count": 4966,
+    "digest": "21ba5953afdd50e9a1587e283fa141806946e3be5cca8f07e4c9692f9ff57de3"
+  },
+  {
+    "histories": 322,
+    "states": 5225,
+    "prefix": ["Ab", "aaBa", "BBBa"],
+    "bills": [[2, 4421], [4, 449]],
+    "fixed": 6,
+    "count": 4870,
+    "digest": "8ef7af060b95918820bd9a74d70e4ca03f87a95ac0d489d5d5b24d1a2c799400"
+  },
+  {
+    "histories": 322,
+    "states": 5533,
+    "prefix": ["Ab", "aBaa", "aBBB"],
+    "bills": [[2, 4695], [4, 453]],
+    "fixed": 101,
+    "count": 5148,
+    "digest": "65bc014e1f22ac3d953f6fbf2e1c27d93bf67c9e26fd25230304386eea042531"
+  },
+  {
+    "histories": 322,
+    "states": 5225,
+    "prefix": ["Ab", "Baaa", "BaBB"],
+    "bills": [[2, 4421], [4, 449]],
+    "fixed": 6,
+    "count": 4870,
+    "digest": "d309f02f3a24ef37f908c9bcff18667d174108907c6a578420fad72a11cfe995"
+  },
+  {
+    "histories": 322,
+    "states": 5310,
+    "prefix": ["Ab", "BaBB", "BAAA"],
+    "bills": [[2, 4440], [4, 526]],
+    "fixed": 6,
+    "count": 4966,
+    "digest": "f6ed46c2c7892a2e6b60bde20b36aee73c64a33611c47524da30bfa0e03fae9f"
+  },
+  {
+    "histories": 322,
+    "states": 5225,
+    "prefix": ["bA", "aaaB", "BBaB"],
+    "bills": [[2, 4421], [4, 449]],
+    "fixed": 6,
+    "count": 4870,
+    "digest": "463fcb06c60b0ed3e43da42328fd6d8ee948cb5963ccf34c83131d0bafd3761c"
+  },
+  {
+    "histories": 322,
+    "states": 5533,
+    "prefix": ["bA", "aaBa", "BBBa"],
+    "bills": [[2, 4695], [4, 453]],
+    "fixed": 101,
+    "count": 5148,
+    "digest": "5dfda1466569383dfda2d93536daef317a096cd0902320fb59aec24183898dd2"
+  },
+  {
+    "histories": 322,
+    "states": 5310,
+    "prefix": ["bA", "abbb", "aBaa"],
+    "bills": [[2, 4440], [4, 526]],
+    "fixed": 6,
+    "count": 4966,
+    "digest": "27aab2ee3026573fac2b31c3f534e5b942f6a95ecd3d6aa2cc939a3240ee6110"
+  },
+  {
+    "histories": 322,
+    "states": 5225,
+    "prefix": ["bA", "aBaa", "aBBB"],
+    "bills": [[2, 4421], [4, 449]],
+    "fixed": 6,
+    "count": 4870,
+    "digest": "3bf665e8a71a81915b3e9810e9e8113ed893d56b4baf8807f1043951b9c95a98"
+  },
+  {
+    "histories": 322,
+    "states": 5310,
+    "prefix": ["bA", "AAAB", "BBaB"],
+    "bills": [[2, 4440], [4, 526]],
+    "fixed": 6,
+    "count": 4966,
+    "digest": "69d808fcb2865fc89ecf17db883916bd134afbac89d06e9ce3eab8e5e0b28ae7"
+  },
+  {
+    "histories": 322,
+    "states": 5533,
+    "prefix": ["bA", "Baaa", "BaBB"],
+    "bills": [[2, 4695], [4, 453]],
+    "fixed": 101,
+    "count": 5148,
+    "digest": "4027bf5fafd20669484393afb9ceb80803e3b675f44a5f61ddd6004b01a34846"
+  },
+  {
+    "histories": 322,
+    "states": 5310,
+    "prefix": ["Ba", "aaab", "bbAb"],
+    "bills": [[2, 4440], [4, 526]],
+    "fixed": 6,
+    "count": 4966,
+    "digest": "cbc705c5a9119c6af39e3121b80dcde8057572b8c259f6b4e6300b4a27c024b5"
+  },
+  {
+    "histories": 322,
+    "states": 5225,
+    "prefix": ["Ba", "AAAb", "bbAb"],
+    "bills": [[2, 4421], [4, 449]],
+    "fixed": 6,
+    "count": 4870,
+    "digest": "c80fa9e5b9e8b0bee832c693f0c000e20e7fcd2f372d08dddc622ee6eb67936f"
+  },
+  {
+    "histories": 322,
+    "states": 5533,
+    "prefix": ["Ba", "AAbA", "bbbA"],
+    "bills": [[2, 4695], [4, 453]],
+    "fixed": 101,
+    "count": 5148,
+    "digest": "9fe44b8ecff1c59bffa2afc9c13de65f0562b27816b20eecd2890add58983971"
+  },
+  {
+    "histories": 322,
+    "states": 5225,
+    "prefix": ["Ba", "Abbb", "AbAA"],
+    "bills": [[2, 4421], [4, 449]],
+    "fixed": 6,
+    "count": 4870,
+    "digest": "0844218fe892c3769e7f826611767c59d8d6e4c65ff4c68ae3e015ca5cf0f524"
+  },
+  {
+    "histories": 322,
+    "states": 5310,
+    "prefix": ["Ba", "AbAA", "ABBB"],
+    "bills": [[2, 4440], [4, 526]],
+    "fixed": 6,
+    "count": 4966,
+    "digest": "263ee036f710d5c1e909e83b72b82377d124805936ff56cabf667a2a233c8e2e"
+  },
+  {
+    "histories": 322,
+    "states": 5533,
+    "prefix": ["Ba", "bAAA", "bAbb"],
+    "bills": [[2, 4695], [4, 453]],
+    "fixed": 101,
+    "count": 5148,
+    "digest": "8a61225ea630880a09a844688f2ecbaf346c221b8d7a397c332b41b2cd210a8e"
+  }
+]
