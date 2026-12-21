@@ -51,8 +51,7 @@ def source():
     )
 
 
-def run(times, inputs):
-    budget, cap = 144, 1200000
+def search(times, budget, cap, edits):
     letters, info, laws = tables()
     v = old("representations")
     b = old("boundary")
@@ -101,4 +100,8 @@ def run(times, inputs):
             return result
 
         with ThreadPoolExecutor(4) as pool:
-            return dict(budget=budget, cap=cap, results=list(pool.map(one, EDITS)))
+            return dict(budget=budget, cap=cap, results=list(pool.map(one, edits)))
+
+
+def run(times, inputs):
+    return search(times, 144, 1200000, EDITS)

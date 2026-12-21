@@ -8,7 +8,7 @@ from ..twentyeight import rdic as prev
 from ..twentyseven import rdic as base
 
 
-def engine():
+def engine(credits=2):
     data, _ = prev.jobs()
     pred = base.old.masks(prev.get("rdic", prev.XXV)["keys"])
     splits, opt = base.engine(pred)
@@ -20,8 +20,10 @@ def engine():
             if c > 65:
                 continue
             u, v = base.children(k, x)
-            ts = tuple(c + max(opt(u, r - 1)[0], opt(v, r)[0]) for r in range(3))
-            if ts[2] <= 65:
+            ts = tuple(
+                c + max(opt(u, r - 1)[0], opt(v, r)[0]) for r in range(credits + 1)
+            )
+            if ts[credits] <= 65:
                 out.append(
                     (
                         x,
@@ -39,7 +41,7 @@ def engine():
 def reach(rows, offers, cap=65, credits=2):
     levels = [{} for _ in range(45)]
     for i, k, *_ in rows:
-        levels[44].setdefault((k, i), [0] * 3)[credits] |= 1 << cap
+        levels[44].setdefault((k, i), [0] * (credits + 1))[credits] |= 1 << cap
     for level in reversed(levels):
         for (k, i), bits in level.items():
             for x, c, u, v, ts in offers(k):
@@ -50,9 +52,9 @@ def reach(rows, offers, cap=65, credits=2):
                     for y, d in ((u, 1), (v, 0)):
                         if y:
                             assert r >= d
-                            levels[y[0].bit_count()].setdefault((y, i), [0] * 3)[
-                                r - d
-                            ] |= new
+                            levels[y[0].bit_count()].setdefault(
+                                (y, i), [0] * (credits + 1)
+                            )[r - d] |= new
     return {key: bits for level in levels for key, bits in level.items()}
 
 

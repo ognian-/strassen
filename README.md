@@ -6,6 +6,15 @@ that test and extend it.
 
 ## Read first
 
+- [Campaign XXX](composition/campaign30.md) closes two-error Fox recovery at
+  **eight extra coordinate readings** for the fixed bank. The
+  [proofs](composition/campaign30_proofs.md) also eliminate all thirteen
+  eleven-slot rank-four patterns, narrow the repeated-letter interval to
+  **315–316** and explain why the retained EML intersection needs slot 37.
+  The [Collatz extension](composition/campaign30_joins.md) gives a one-way
+  information bound for joining a supplied branch by a deadline.
+  [Replay the panels](composition/thirty/protocol.md) or see the
+  [42-line next scope](composition/campaign31_plan.md).
 - [Campaign XXIX](composition/campaign29.md) covers 41 lines in 39 new panels.
   The [two-reset RDIC controllers](composition/campaign29_geometry.md) attain
   **55,362** physical states and **44,736** sorted-role states. Fourteen

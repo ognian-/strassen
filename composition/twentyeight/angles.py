@@ -8,7 +8,7 @@ from ..twentysix.angles import a
 from .common import HERE, get
 
 
-def fresh(pos, start=24, stop=36):
+def fresh(pos, start=24, stop=36, *, regraft=False):
     pairs = list(a.cases())
 
     def ordered(n):
@@ -33,6 +33,17 @@ def fresh(pos, start=24, stop=36):
             after = (((v, ((6, 7), (8, 9))), x), y)
         if pos == 2:
             after = (((v, w), ((2, 3), (4, 5))), y)
+
+        if regraft:
+            v = (0, (1, 10))
+            y = a.label(ordered(5)[i % 14], 11)
+            before = (v, w), (x, y)
+            if pos == 0:
+                after = ((v, ((6, 7), (8, 9))), (((2, 3), (4, 5)), y))
+            if pos == 1:
+                after = (((v, ((6, 7), (8, 9))), x), y)
+            if pos == 2:
+                after = (((v, w), ((2, 3), (4, 5))), y)
 
         def edit(t):
             if isinstance(t, int):

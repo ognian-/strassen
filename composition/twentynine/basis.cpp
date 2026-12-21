@@ -63,6 +63,9 @@ int main(){
      return it->second=r;
    };
    vector<int> masks[8];for(int j=1;j<128;j++)masks[__builtin_popcount(j)].push_back(j);
+#ifdef FOURTH_EXCHANGE
+#include "../thirty/four.inc"
+#else
    int nprev;cin>>nprev;
    int count[8]={};
    vector<int> output;
@@ -100,5 +103,6 @@ int main(){
    for(int x:tested)cout<<" "<<x;
    for(int x:output)cout<<" "<<x;
    cout<<endl;
+#endif
  }
 }

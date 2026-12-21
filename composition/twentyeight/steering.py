@@ -54,7 +54,7 @@ def spill(t, cap=17, record=False):
     return reloads, [initial, trace]
 
 
-def train(cap, prior, other, weight=17):
+def train(cap, prior, other, weight=17, *, project=None):
     panel = get("compiler", XXV)
     from .common import XXVI
 
@@ -115,7 +115,10 @@ def train(cap, prior, other, weight=17):
     out = {}
     for (side, kind), sub in groups.items():
         train = "fit" if side in ("fit", "late") else "row/old"
-        w = fit(groups[train, kind].values())
+        if project:
+            w = project(groups[train, kind].values())
+        else:
+            w = fit(groups[train, kind].values())
         frozen = get("steering", XXVI)[f"32/{side}/{kind}"]
 
         def score(weights):

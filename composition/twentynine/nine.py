@@ -14,7 +14,8 @@ from ..twentytwo.nine import ARCHIVE as XX
 from ..twentytwo.nine import compile_sources, survey, variants
 
 
-def run(times, inputs):
+def extend(times, tail=None):
+    end = 640 if tail is None else 704
     old = json.loads((XX / "population.json").read_text())
     prior = json.loads((ARCHIVE / "nine.json").read_text())
     previous = json.loads((XXIII / "nine.json").read_text())
@@ -33,7 +34,7 @@ def run(times, inputs):
         cpp = path / "more.cpp"
         src = cpp.read_text()
         assert src.count("b.live.size() : 192;") == 1
-        cpp.write_text(src.replace("b.live.size() : 192;", "b.live.size() : 640;"))
+        cpp.write_text(src.replace("b.live.size() : 192;", f"b.live.size() : {end};"))
         fresh = survey("more", [(k, []) for k, _ in variants()], times, 3, path)
         for k, lines in fresh.items():
             tags[k] = {}
@@ -48,7 +49,7 @@ def run(times, inputs):
                 b = old[k][tag]
                 assert (int(n), int(r)) == (b["count"], b["rejected"])
                 assert a[:128] == b["sample"] and len(set(a)) == len(a) == min(
-                    640, int(n) - int(r)
+                    end, int(n) - int(r)
                 )
                 for m in a[128:192]:
                     assert prev[m] == tag
@@ -59,7 +60,9 @@ def run(times, inputs):
                 assert a[384:448] == [r[0] for r in prior26.get(k, []) if r[1] == tag]
                 assert a[448:512] == [r[0] for r in prior27.get(k, []) if r[1] == tag]
                 assert a[512:576] == [r[0] for r in prior28.get(k, []) if r[1] == tag]
-                for m in a[576:]:
+                if tail is not None:
+                    assert a[576:640] == [r[0] for r in tail.get(k, []) if r[1] == tag]
+                for m in a[end - 64 :]:
                     assert m not in prev
                     tags[k][m] = tag
             assert seen == prev.keys()
@@ -76,3 +79,7 @@ def run(times, inputs):
                 [m, tags[k][m], z[1], z[2] - z[17], *z[10:14], z[7] - z[21]]
             )
     return result
+
+
+def run(times, inputs):
+    return extend(times)

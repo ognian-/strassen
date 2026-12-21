@@ -22,7 +22,7 @@ def ok(g):
     return all(intersections(g, data()[0]))
 
 
-def initial(b, omit=False):
+def initial(b, omit=False, *, candidates=False):
     G = {tuple(sorted({x for t in f if t & b for x in (t, t ^ b)})) for f in data()[1]}
     yes = set()
 
@@ -47,7 +47,7 @@ def initial(b, omit=False):
         for t in yes:
             if len(t) < len(g) and set(t) <= set(g):
                 small.discard(t)
-    return cover(sorted(small))[0]
+    return sorted(small) if candidates else cover(sorted(small))[0]
 
 
 def build(b, split=False, spare=False, flex=True):

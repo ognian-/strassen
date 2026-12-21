@@ -29,7 +29,9 @@ def space(z):
     return tuple(sorted(piv.values()))
 
 
-def run(times, inputs):
+def extend(times, inputs, last=None):
+    target = 11 if last is None else 12
+
     def keys(name, index):
         tab = json.loads((inputs / (name + ".json")).read_text())
         return {
@@ -48,11 +50,17 @@ def run(times, inputs):
     base = old("ledger")
     left = pop - set.union(*wins)
     prev = {(k, m) for k, v in base["sampled_open9"].items() for m in v}
-    assert not pop & prev and len(prev) == 5772
+    assert len(prev) == 5772
+    remaining = base["open9"]
+    if last:
+        prev.update(map(tuple, last["survivors"]))
+        remaining = last["open"]
+        assert len(prev) == 6457
+    assert not pop & prev
     coverage = dict(
         new=len(pop),
         rejected=list(map(len, wins)),
-        open=base["open9"] - len(pop) + len(left),
+        open=remaining - len(pop) + len(left),
         sample=len(prev | left),
         survivors=sorted(left),
     )
@@ -87,9 +95,9 @@ def run(times, inputs):
                         done.add(tag)
                         h = space(z)
                         spaces[n, len(z), h] += 1
-                if n == 11:
+                if n == target:
                     second.setdefault(d.freeze(s), (a, b, s))
-        if n != 11:
+        if n != target:
             continue
         tests = []
         data = []
@@ -136,3 +144,7 @@ def run(times, inputs):
         small=small,
         records=records,
     )
+
+
+def run(times, inputs):
+    return extend(times, inputs)
