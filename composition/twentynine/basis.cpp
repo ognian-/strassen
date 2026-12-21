@@ -64,7 +64,11 @@ int main(){
    };
    vector<int> masks[8];for(int j=1;j<128;j++)masks[__builtin_popcount(j)].push_back(j);
 #ifdef FOURTH_EXCHANGE
+#ifdef XXXI_EXCHANGE
+#include "../thirtyone/five.inc"
+#else
 #include "../thirty/four.inc"
+#endif
 #else
    int nprev;cin>>nprev;
    int count[8]={};
