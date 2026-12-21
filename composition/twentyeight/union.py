@@ -282,7 +282,7 @@ def restricted(states, t):
     return floor, witnesses
 
 
-def augment(t, states, rules, improve=True):
+def augment(t, states, rules, improve=True, extend=None):
     """Absorb one group at a time, replaying all extra histories under each insertion."""
     votes = fields(rules)
     fibres = defaultdict(list)
@@ -358,6 +358,8 @@ def augment(t, states, rules, improve=True):
                 say.update(more)
                 move[r, i] = r, j
                 del held[r, i]
+    if extend is not None:
+        extend(held, steps, target, say, ask)
     # Check every insertion and reset and every vote in the resulting machine.
     extra = 0
     for k, f in held.items():

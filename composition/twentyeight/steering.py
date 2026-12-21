@@ -54,7 +54,7 @@ def spill(t, cap=17, record=False):
     return reloads, [initial, trace]
 
 
-def train(cap, prior, other):
+def train(cap, prior, other, weight=17):
     panel = get("compiler", XXV)
     from .common import XXVI
 
@@ -78,8 +78,8 @@ def train(cap, prior, other):
             verify(w)
             examples[side] = [pos, w, spill(w, cap, record=True)]
         if other:
-            price = min(c + 17 * d for c, d in zip(other[len(logs) - 1], costs))
-            return 18 * (32 * n + r) + price
+            price = min(c + weight * d for c, d in zip(other[len(logs) - 1], costs))
+            return (1 + weight) * (32 * n + r) + price
         return 32 * n + r + price
 
     masks = sorted({r[0] for r in panel["records"]})

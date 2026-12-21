@@ -8,7 +8,7 @@ from ..twentysix.angles import a
 from .common import HERE, get
 
 
-def fresh(pos):
+def fresh(pos, start=24, stop=36):
     pairs = list(a.cases())
 
     def ordered(n):
@@ -21,7 +21,7 @@ def fresh(pos):
             for r in ordered(n - k)
         ]
 
-    for i, shape in enumerate(ordered(6)[24:36], 24):
+    for i, shape in enumerate(ordered(6)[start:stop], start):
         v = (0, 1)
         w = (6, (7, (8, 9)))
         x = (2, (3, (4, 5)))

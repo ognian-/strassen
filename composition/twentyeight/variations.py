@@ -58,7 +58,7 @@ def rank_q(rows):
     return sorted(pivots)
 
 
-def run(times, inputs):
+def systems_for_exchange(times):
     started = perf_counter()
     priced, _ = get("variations", XXIII)
     from .common import XXVI
@@ -136,6 +136,13 @@ def run(times, inputs):
     # Check every cheaper row in the projected system, allowing all
     # ordinary directions freely. A support rank cut holds in characteristic zero.
     cheaper = [i for i, t in enumerate(pool) if exponent(t) < 32]
+    return pool, systems, cheaper, exponent, regular, previous, ordinary
+
+
+def run(times, inputs):
+    pool, systems, cheaper, exponent, regular, previous, ordinary = systems_for_exchange(
+        times
+    )
     old = [i for i, (a, q) in enumerate(pool) if list(a) in previous["chosen"]]
     ids, n, work = v.select(systems)
     with TemporaryDirectory() as d:
