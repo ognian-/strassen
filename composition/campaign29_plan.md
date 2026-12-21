@@ -4,6 +4,8 @@
 
 Retain all 41 assignments. Start with the one-refill controller gap, the six Jones restarts and the nine rescued rank-eight cases. Each gives a small, concrete test of which conditions can safely be combined. Carry the remaining lines through the same campaign. Freeze legal histories, commitments, cost conventions, permitted faults, fresh inputs and budgets before evaluating them. Preserve every capped branch by address. When an obstruction remains, give its smallest known instance and the range that is still open.
 
+The [piecewise RDIC assessment](campaign29_piecewise.md) proposes two additional checks within the existing assignments. Compare probe orders on attainable continuation costs in `rdic`, `union` and `fold`. In `pascal`, keep the valuation jump before and after collecting equal parents alongside the exact deletion tests.
+
 ## What are the new deep connections between the recurring lines that the past campaigns revealed?
 
 1. **A cover has to survive its own transitions.** The [union controllers](campaign28_digits.md#overlapping-insertion-controllers) beat the full-rectangle bill by 86, and [one-refill covers](campaign28_geometry.md#which-insertion-is-known-at-initialization) leave gaps up to 31. Push each candidate union block through the exact fold successor test. Reverse the transfer by allowing fold states to overlap and forcing their images as in union. Refute a merger with one legal request whose full image has no affordable destination, even when every pair fits.
