@@ -2,9 +2,9 @@
 
 **17 December 2026** · [Research overview](../README.md) · [Code and reproduction](#7-reproduce-the-campaign)
 
-For later campaigns see the [scope history](frontier.md), [completed Campaign XXVII](campaign27.md),
-[knot and search results](campaign27_recovery.md), [Jones minimizers](campaign27_prices.md)
-and [XXVIII register](campaign28_plan.md).
+For later campaigns see the [scope history](frontier.md), [completed Campaign XXVIII](campaign28.md),
+[knot and search results](campaign28_recovery.md), [Jones order bounds](campaign28_prices.md),
+[matrix ledger](campaign28_matrix.md) and [XXIX register](campaign29_plan.md).
 
 A good next gadget can force an entire family of compatible continuations. We search until a matrix row space leaves at most one dimension of freedom. Then we solve for the remaining gadgets together. The same procedure takes a truth table, a convolution or a matrix product as input.
 

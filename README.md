@@ -6,6 +6,14 @@ that test and extend it.
 
 ## Read first
 
+- [Campaign XXVIII](composition/campaign28.md) covers 41 lines in 76 panels.
+  Choosing only the fifth [knot reading](composition/campaign28_recovery.md)
+  adaptively reduces the one-error cost from 22 crossings to **16**.
+  The [Pascal erasure proof](composition/campaign28_history.md#pascal-erasure-beyond-equal-contents)
+  reaches unequal contents. [Two basis changes](composition/campaign28_matrix.md)
+  rescue nine stalled cases, and the rank-nine ledger excludes another
+  2,616 windows. [Campaign XXIX](composition/campaign29_plan.md) proposes
+  the next tests across the same 41 lines.
 - [Campaign XXVII](composition/campaign27.md) covers 41 lines in 72 panels.
   Exactly [three count vectors](composition/campaign27_prices.md) attain
   the 431-row Jones minimum. The [four-copy CZ interval](composition/campaign27_extraction.md)

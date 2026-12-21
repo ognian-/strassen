@@ -1,0 +1,2074 @@
+{
+  "result": {
+    "counts": {
+      "input2": 584,
+      "input3": 78,
+      "first": 858,
+      "two/generated": 2268,
+      "six/generated": 15876,
+      "input0": 242,
+      "literal/generated": 13492,
+      "literal/unique_rules": 4564,
+      "input1": 1904,
+      "six/unique_rules": 1706,
+      "two/unique_rules": 152,
+      "literal/inventory": 316,
+      "literal/distinct": 192,
+      "literal/states": 3764,
+      "two/inventory": 4,
+      "two/distinct": 2,
+      "two/states": 40,
+      "six/inventory": 4,
+      "six/distinct": 4,
+      "six/states": 32
+    },
+    "wins": {"literal/1": 536, "literal/0": 180, "two/2": 2},
+    "examples": {
+      "literal/1": [
+        {
+          "steps": [
+            {
+              "schema": "plan28_bridge_node_v2",
+              "node_id": "5117ef6cbef972612f2de92ba747492223641784ee3766937b39365b4a220bed",
+              "unit_id": "5117ef6cbef972612f2de92ba747492223641784ee3766937b39365b4a220bed",
+              "operation_id": "85a11f79d6b098e2c7ad78b6d3fa609ba56d5d421812d9407953bd4c12975aad",
+              "execution_ordinal": 0,
+              "role": "zero_relation",
+              "required_counter": [["ec661d27efda934413eacaf0d94950d22edb01d9f2c90267d715f4be99fcc94c", 1]],
+              "produced_counter": [["67a2e5b64d737f4c342ba3eec7cdf30399ed829c4820cebeaacdbf3413b1ce88", 1], ["e6cb9f27dd6e1d9b60fb386bb8c9fefcde56b4e2941c1d148b230d8a5bf78883", 1]],
+              "required_terms": [
+                {
+                  "column": 2252,
+                  "entries": [[128, 1]],
+                  "factors": [[0, 1, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 1, 0, 0, 0], [0, 0, 1, 0, 0, 0, 0, 0, 0]],
+                  "spatial_class": "margin",
+                  "profile": "111",
+                  "flexible": true,
+                  "term_sha256": "ec661d27efda934413eacaf0d94950d22edb01d9f2c90267d715f4be99fcc94c"
+                }
+              ],
+              "produced_terms": [
+                {
+                  "column": 8327,
+                  "entries": [[371, -1]],
+                  "factors": [[0, 0, 0, 0, -1, 0, 0, 0, 0], [0, 0, 0, 0, 0, -1, 0, 0, 0], [0, 0, -1, 0, 0, 0, 0, 0, 0]],
+                  "spatial_class": "margin",
+                  "profile": "111",
+                  "flexible": true,
+                  "term_sha256": "67a2e5b64d737f4c342ba3eec7cdf30399ed829c4820cebeaacdbf3413b1ce88"
+                },
+                {
+                  "column": 38702,
+                  "entries": [[128, 1], [371, 1]],
+                  "factors": [[0, -1, 0, 0, -1, 0, 0, 0, 0], [0, 0, 0, 0, 0, -1, 0, 0, 0], [0, 0, 1, 0, 0, 0, 0, 0, 0]],
+                  "spatial_class": "margin",
+                  "profile": "211",
+                  "flexible": true,
+                  "term_sha256": "e6cb9f27dd6e1d9b60fb386bb8c9fefcde56b4e2941c1d148b230d8a5bf78883"
+                }
+              ],
+              "resource_ids": [],
+              "provenance_ids": [],
+              "represented_service_ids": [],
+              "observational_byproducts": [],
+              "physical_cooutput_counter": [],
+              "joint_realization_id": null,
+              "interface_width": 1,
+              "family_id": null,
+              "decoder_id": null,
+              "source_parameters": [],
+              "target_parameters": [],
+              "member_slot_ids": ["5117ef6cbef972612f2de92ba747492223641784ee3766937b39365b4a220bed"]
+            },
+            {
+              "schema": "plan28_bridge_node_v2",
+              "node_id": "14b4852dac0e96904a4a6465b26f9e3b7841575c1b02d1dd98a5d4b2ffd9f64a",
+              "unit_id": "14b4852dac0e96904a4a6465b26f9e3b7841575c1b02d1dd98a5d4b2ffd9f64a",
+              "operation_id": "791273fdb43192c41130a188ab24651b60a98265a3aad82a3dbc2e54844fd91f",
+              "execution_ordinal": 1,
+              "role": "zero_relation",
+              "required_counter": [["67a2e5b64d737f4c342ba3eec7cdf30399ed829c4820cebeaacdbf3413b1ce88", 1]],
+              "produced_counter": [["7ca2e4365227289a2b85855e12a385ef51dc3275dedd54868a1dce5a54dedf36", 1], ["b71bc3bb5c2bc7ab20e78b2761a4fc1568a97e8f36931743493560b5c56b11c6", 1]],
+              "required_terms": [
+                {
+                  "column": 8327,
+                  "entries": [[371, -1]],
+                  "factors": [[0, 0, 0, 0, -1, 0, 0, 0, 0], [0, 0, 0, 0, 0, -1, 0, 0, 0], [0, 0, -1, 0, 0, 0, 0, 0, 0]],
+                  "spatial_class": "margin",
+                  "profile": "111",
+                  "flexible": true,
+                  "term_sha256": "67a2e5b64d737f4c342ba3eec7cdf30399ed829c4820cebeaacdbf3413b1ce88"
+                }
+              ],
+              "produced_terms": [
+                {
+                  "column": 8102,
+                  "entries": [[326, -1]],
+                  "factors": [[0, 0, 0, 0, -1, 0, 0, 0, 0], [-1, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, -1, 0, 0, 0, 0, 0, 0]],
+                  "spatial_class": "margin",
+                  "profile": "111",
+                  "flexible": true,
+                  "term_sha256": "7ca2e4365227289a2b85855e12a385ef51dc3275dedd54868a1dce5a54dedf36"
+                },
+                {
+                  "column": 8687,
+                  "entries": [[326, 1], [371, -1]],
+                  "factors": [[0, 0, 0, 0, -1, 0, 0, 0, 0], [-1, 0, 0, 0, 0, 1, 0, 0, 0], [0, 0, 1, 0, 0, 0, 0, 0, 0]],
+                  "spatial_class": "margin",
+                  "profile": "121",
+                  "flexible": true,
+                  "term_sha256": "b71bc3bb5c2bc7ab20e78b2761a4fc1568a97e8f36931743493560b5c56b11c6"
+                }
+              ],
+              "resource_ids": [],
+              "provenance_ids": [],
+              "represented_service_ids": [],
+              "observational_byproducts": [],
+              "physical_cooutput_counter": [],
+              "joint_realization_id": null,
+              "interface_width": 1,
+              "family_id": null,
+              "decoder_id": null,
+              "source_parameters": [],
+              "target_parameters": [],
+              "member_slot_ids": ["14b4852dac0e96904a4a6465b26f9e3b7841575c1b02d1dd98a5d4b2ffd9f64a"]
+            },
+            {
+              "schema": "plan28_bridge_node_v2",
+              "node_id": "eaa9feffb3ebf24b99bf0c81a61f1a16882661b329e8e64b76e3fa0bac87b098",
+              "unit_id": "eaa9feffb3ebf24b99bf0c81a61f1a16882661b329e8e64b76e3fa0bac87b098",
+              "operation_id": "ef792bb58cd3e0bd501f2923ce035c0c6acaad7cbd7b1962c4a9c94dd24dae3f",
+              "execution_ordinal": 2,
+              "role": "zero_relation",
+              "required_counter": [["b71bc3bb5c2bc7ab20e78b2761a4fc1568a97e8f36931743493560b5c56b11c6", 1]],
+              "produced_counter": [["0e76da919037d31f340141fc921ad21d61493bfa007e0fb747fbed84ef035a38", 1], ["f129326871102030d5c2a6584b2741b411e4b3c64ce8de36f2897eb16d675395", 1]],
+              "required_terms": [
+                {
+                  "column": 8687,
+                  "entries": [[326, 1], [371, -1]],
+                  "factors": [[0, 0, 0, 0, -1, 0, 0, 0, 0], [-1, 0, 0, 0, 0, 1, 0, 0, 0], [0, 0, 1, 0, 0, 0, 0, 0, 0]],
+                  "spatial_class": "margin",
+                  "profile": "121",
+                  "flexible": true,
+                  "term_sha256": "b71bc3bb5c2bc7ab20e78b2761a4fc1568a97e8f36931743493560b5c56b11c6"
+                }
+              ],
+              "produced_terms": [
+                {
+                  "column": 2612,
+                  "entries": [[83, -1], [128, 1]],
+                  "factors": [[0, -1, 0, 0, 0, 0, 0, 0, 0], [-1, 0, 0, 0, 0, 1, 0, 0, 0], [0, 0, -1, 0, 0, 0, 0, 0, 0]],
+                  "spatial_class": "margin",
+                  "profile": "121",
+                  "flexible": true,
+                  "term_sha256": "0e76da919037d31f340141fc921ad21d61493bfa007e0fb747fbed84ef035a38"
+                },
+                {
+                  "column": 39062,
+                  "entries": [[83, 1], [128, -1], [326, 1], [371, -1]],
+                  "factors": [[0, -1, 0, 0, -1, 0, 0, 0, 0], [-1, 0, 0, 0, 0, 1, 0, 0, 0], [0, 0, 1, 0, 0, 0, 0, 0, 0]],
+                  "spatial_class": "margin",
+                  "profile": "221",
+                  "flexible": false,
+                  "term_sha256": "f129326871102030d5c2a6584b2741b411e4b3c64ce8de36f2897eb16d675395"
+                }
+              ],
+              "resource_ids": [],
+              "provenance_ids": [],
+              "represented_service_ids": [],
+              "observational_byproducts": [],
+              "physical_cooutput_counter": [],
+              "joint_realization_id": null,
+              "interface_width": 1,
+              "family_id": null,
+              "decoder_id": null,
+              "source_parameters": [],
+              "target_parameters": [],
+              "member_slot_ids": ["eaa9feffb3ebf24b99bf0c81a61f1a16882661b329e8e64b76e3fa0bac87b098"]
+            },
+            {
+              "schema": "plan28_bridge_node_v2",
+              "node_id": "4bf0ad6edf59d6af6d00cde780de7543a6f68c3329723c1cf1c18ea473c90a43",
+              "unit_id": "4bf0ad6edf59d6af6d00cde780de7543a6f68c3329723c1cf1c18ea473c90a43",
+              "operation_id": "d99647356fe9fd3481a9257c9a76fa919fa09aeef710237663a3845cacbf85d0",
+              "execution_ordinal": 3,
+              "role": "zero_relation",
+              "required_counter": [["f129326871102030d5c2a6584b2741b411e4b3c64ce8de36f2897eb16d675395", 1]],
+              "produced_counter": [["ad0c4189a397ad2167433bedabfb22a2cc187c768f09cfd6746c9767fd687b0c", 1], ["df69b5f6d821050e66ac2951d68766dfb4deb32287b75ec829d5a9f85df5f82b", 1]],
+              "required_terms": [
+                {
+                  "column": 39062,
+                  "entries": [[83, 1], [128, -1], [326, 1], [371, -1]],
+                  "factors": [[0, -1, 0, 0, -1, 0, 0, 0, 0], [-1, 0, 0, 0, 0, 1, 0, 0, 0], [0, 0, 1, 0, 0, 0, 0, 0, 0]],
+                  "spatial_class": "margin",
+                  "profile": "221",
+                  "flexible": false,
+                  "term_sha256": "f129326871102030d5c2a6584b2741b411e4b3c64ce8de36f2897eb16d675395"
+                }
+              ],
+              "produced_terms": [
+                {
+                  "column": 39065,
+                  "entries": [[86, 1], [131, -1], [329, 1], [374, -1]],
+                  "factors": [[0, -1, 0, 0, -1, 0, 0, 0, 0], [-1, 0, 0, 0, 0, 1, 0, 0, 0], [0, 0, 0, 0, 0, 1, 0, 0, 0]],
+                  "spatial_class": "margin",
+                  "profile": "221",
+                  "flexible": false,
+                  "term_sha256": "ad0c4189a397ad2167433bedabfb22a2cc187c768f09cfd6746c9767fd687b0c"
+                },
+                {
+                  "column": 39086,
+                  "entries": [[83, 1], [86, -1], [128, -1], [131, 1], [326, 1], [329, -1], [371, -1], [374, 1]],
+                  "factors": [[0, 1, 0, 0, 1, 0, 0, 0, 0], [1, 0, 0, 0, 0, -1, 0, 0, 0], [0, 0, 1, 0, 0, -1, 0, 0, 0]],
+                  "spatial_class": "margin",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "df69b5f6d821050e66ac2951d68766dfb4deb32287b75ec829d5a9f85df5f82b"
+                }
+              ],
+              "resource_ids": [],
+              "provenance_ids": [],
+              "represented_service_ids": [],
+              "observational_byproducts": [],
+              "physical_cooutput_counter": [],
+              "joint_realization_id": null,
+              "interface_width": 1,
+              "family_id": null,
+              "decoder_id": null,
+              "source_parameters": [],
+              "target_parameters": [],
+              "member_slot_ids": ["4bf0ad6edf59d6af6d00cde780de7543a6f68c3329723c1cf1c18ea473c90a43"]
+            },
+            {
+              "schema": "plan28_bridge_node_v2",
+              "node_id": "b9ab6c00450cbf9ab60945aa6ffa2ad5ed9949b8ce82a3cdc78ff072a02562e8",
+              "unit_id": "b9ab6c00450cbf9ab60945aa6ffa2ad5ed9949b8ce82a3cdc78ff072a02562e8",
+              "operation_id": "a6a90185ec650c12d5e93fa624eab0e0547d9d331031705935ad51f920246ed9",
+              "execution_ordinal": 4,
+              "role": "zero_relation",
+              "required_counter": [["ad0c4189a397ad2167433bedabfb22a2cc187c768f09cfd6746c9767fd687b0c", 1]],
+              "produced_counter": [["c056b44eeb3f52f036e699051a7020924ad448421824cb517dcc0053d1831125", 1], ["d907bb38f09b5faa142cd3adf0c7a01833395e6ae66973da48474c4777645baa", 1]],
+              "required_terms": [
+                {
+                  "column": 39065,
+                  "entries": [[86, 1], [131, -1], [329, 1], [374, -1]],
+                  "factors": [[0, -1, 0, 0, -1, 0, 0, 0, 0], [-1, 0, 0, 0, 0, 1, 0, 0, 0], [0, 0, 0, 0, 0, 1, 0, 0, 0]],
+                  "spatial_class": "margin",
+                  "profile": "221",
+                  "flexible": false,
+                  "term_sha256": "ad0c4189a397ad2167433bedabfb22a2cc187c768f09cfd6746c9767fd687b0c"
+                }
+              ],
+              "produced_terms": [
+                {
+                  "column": 39060,
+                  "entries": [[81, -1], [126, 1], [324, -1], [369, 1]],
+                  "factors": [[0, -1, 0, 0, -1, 0, 0, 0, 0], [-1, 0, 0, 0, 0, 1, 0, 0, 0], [-1, 0, 0, 0, 0, 0, 0, 0, 0]],
+                  "spatial_class": "junction",
+                  "profile": "221",
+                  "flexible": false,
+                  "term_sha256": "d907bb38f09b5faa142cd3adf0c7a01833395e6ae66973da48474c4777645baa"
+                },
+                {
+                  "column": 39073,
+                  "entries": [[81, 1], [86, 1], [126, -1], [131, -1], [324, 1], [329, 1], [369, -1], [374, -1]],
+                  "factors": [[0, 1, 0, 0, 1, 0, 0, 0, 0], [1, 0, 0, 0, 0, -1, 0, 0, 0], [1, 0, 0, 0, 0, 1, 0, 0, 0]],
+                  "spatial_class": "junction",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "c056b44eeb3f52f036e699051a7020924ad448421824cb517dcc0053d1831125"
+                }
+              ],
+              "resource_ids": [],
+              "provenance_ids": [],
+              "represented_service_ids": [],
+              "observational_byproducts": [],
+              "physical_cooutput_counter": [],
+              "joint_realization_id": null,
+              "interface_width": 1,
+              "family_id": null,
+              "decoder_id": null,
+              "source_parameters": [],
+              "target_parameters": [],
+              "member_slot_ids": ["b9ab6c00450cbf9ab60945aa6ffa2ad5ed9949b8ce82a3cdc78ff072a02562e8"]
+            },
+            {
+              "schema": "plan28_bridge_node_v2",
+              "node_id": "cbbf5134d4a9ce57ce21fd8380c0850d4338c2cd1656cfc0d2ec07f86263d345",
+              "unit_id": "cbbf5134d4a9ce57ce21fd8380c0850d4338c2cd1656cfc0d2ec07f86263d345",
+              "operation_id": "0de789aca45f0e00854a2dc811f7f73184f0c9a2495c4537a97063481ef1fd38",
+              "execution_ordinal": 5,
+              "role": "zero_relation",
+              "required_counter": [["51a6474e21e527c812f9ca05fe326b6d2810f38dce052d6c2a135ab0917976ee", 1], ["e734ab0f4e53f04f702071535ec2f4644195a62d11b290805403935ee0846f82", 1]],
+              "produced_counter": [["a16f59ed3989ceb0c455ce00292944b3175948f1179026bbb7ab36e70476d63f", 1]],
+              "required_terms": [
+                {
+                  "column": 73427,
+                  "entries": [[327, 1], [330, 1], [354, 1], [357, 1], [489, 1], [492, 1], [516, 1], [519, 1]],
+                  "factors": [[0, 0, 0, 0, 1, 0, 1, 0, 0], [1, 0, 0, 1, 0, 0, 0, 0, 0], [0, 0, 0, 1, 0, 0, 1, 0, 0]],
+                  "spatial_class": "junction",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "e734ab0f4e53f04f702071535ec2f4644195a62d11b290805403935ee0846f82"
+                },
+                {
+                  "column": 73742,
+                  "entries": [[336, 1], [339, 1], [354, -1], [357, -1], [498, 1], [501, 1], [516, -1], [519, -1]],
+                  "factors": [[0, 0, 0, 0, 1, 0, 1, 0, 0], [0, 1, 0, -1, 0, 0, 0, 0, 0], [0, 0, 0, 1, 0, 0, 1, 0, 0]],
+                  "spatial_class": "junction",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "51a6474e21e527c812f9ca05fe326b6d2810f38dce052d6c2a135ab0917976ee"
+                }
+              ],
+              "produced_terms": [
+                {
+                  "column": 73337,
+                  "entries": [[327, 1], [330, 1], [336, 1], [339, 1], [489, 1], [492, 1], [498, 1], [501, 1]],
+                  "factors": [[0, 0, 0, 0, -1, 0, -1, 0, 0], [-1, -1, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 1, 0, 0, 1, 0, 0]],
+                  "spatial_class": "junction",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "a16f59ed3989ceb0c455ce00292944b3175948f1179026bbb7ab36e70476d63f"
+                }
+              ],
+              "resource_ids": [],
+              "provenance_ids": [],
+              "represented_service_ids": [],
+              "observational_byproducts": [],
+              "physical_cooutput_counter": [],
+              "joint_realization_id": null,
+              "interface_width": 1,
+              "family_id": null,
+              "decoder_id": null,
+              "source_parameters": [],
+              "target_parameters": [],
+              "member_slot_ids": ["cbbf5134d4a9ce57ce21fd8380c0850d4338c2cd1656cfc0d2ec07f86263d345"]
+            },
+            {
+              "schema": "plan28_bridge_node_v2",
+              "node_id": "e4f11a014033e9ada8c0f058488960bcc478c2292ebc1e150d4b828f1b5d0ec9",
+              "unit_id": "e4f11a014033e9ada8c0f058488960bcc478c2292ebc1e150d4b828f1b5d0ec9",
+              "operation_id": "ec3cffa49d93880c3b80d43fd83790c04e516eba981b113d0e201fc25f2e7c89",
+              "execution_ordinal": 6,
+              "role": "zero_relation",
+              "required_counter": [["1d9e81dc322c21dcc751554ec418228f529ffaa500144f56b1d9ca9bd8d567d3", 1], ["a16f59ed3989ceb0c455ce00292944b3175948f1179026bbb7ab36e70476d63f", 1]],
+              "produced_counter": [["4dc84b4c6f7e88a4675dbc65a83f47081020c8e216bde44b303929f9443ce2aa", 1]],
+              "required_terms": [
+                {
+                  "column": 73337,
+                  "entries": [[327, 1], [330, 1], [336, 1], [339, 1], [489, 1], [492, 1], [498, 1], [501, 1]],
+                  "factors": [[0, 0, 0, 0, -1, 0, -1, 0, 0], [-1, -1, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 1, 0, 0, 1, 0, 0]],
+                  "spatial_class": "junction",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "a16f59ed3989ceb0c455ce00292944b3175948f1179026bbb7ab36e70476d63f"
+                },
+                {
+                  "column": 73338,
+                  "entries": [[327, -1], [331, 1], [336, -1], [340, 1], [489, -1], [493, 1], [498, -1], [502, 1]],
+                  "factors": [[0, 0, 0, 0, -1, 0, -1, 0, 0], [1, 1, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 1, 0, 0, 0, -1, 0]],
+                  "spatial_class": "junction",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "1d9e81dc322c21dcc751554ec418228f529ffaa500144f56b1d9ca9bd8d567d3"
+                }
+              ],
+              "produced_terms": [
+                {
+                  "column": 73347,
+                  "entries": [[330, 1], [331, 1], [339, 1], [340, 1], [492, 1], [493, 1], [501, 1], [502, 1]],
+                  "factors": [[0, 0, 0, 0, -1, 0, -1, 0, 0], [-1, -1, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 1, 1, 0]],
+                  "spatial_class": "margin",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "4dc84b4c6f7e88a4675dbc65a83f47081020c8e216bde44b303929f9443ce2aa"
+                }
+              ],
+              "resource_ids": [],
+              "provenance_ids": [],
+              "represented_service_ids": [],
+              "observational_byproducts": [],
+              "physical_cooutput_counter": [],
+              "joint_realization_id": null,
+              "interface_width": 1,
+              "family_id": null,
+              "decoder_id": null,
+              "source_parameters": [],
+              "target_parameters": [],
+              "member_slot_ids": ["e4f11a014033e9ada8c0f058488960bcc478c2292ebc1e150d4b828f1b5d0ec9"]
+            },
+            {
+              "schema": "plan28_bridge_node_v2",
+              "node_id": "2166c22e1a59ffcb8cb8fcf805a5a4e9851de5d8e296f31628a4ccb64ce28ab4",
+              "unit_id": "2166c22e1a59ffcb8cb8fcf805a5a4e9851de5d8e296f31628a4ccb64ce28ab4",
+              "operation_id": "7f264c1a0d9433c6d4dabe2b64e658376376a2a7a1a5ace699f9e9eb630a6e08",
+              "execution_ordinal": 2,
+              "role": "fixed_service",
+              "required_counter": [["c056b44eeb3f52f036e699051a7020924ad448421824cb517dcc0053d1831125", 1], ["df69b5f6d821050e66ac2951d68766dfb4deb32287b75ec829d5a9f85df5f82b", 1]],
+              "produced_counter": [["274745f39f824ab0e1661e8f951348ae880c3de10a1b5d457518b7dc650b9bc4", 1]],
+              "required_terms": [
+                {
+                  "column": 39073,
+                  "entries": [[81, 1], [86, 1], [126, -1], [131, -1], [324, 1], [329, 1], [369, -1], [374, -1]],
+                  "factors": [[0, 1, 0, 0, 1, 0, 0, 0, 0], [1, 0, 0, 0, 0, -1, 0, 0, 0], [1, 0, 0, 0, 0, 1, 0, 0, 0]],
+                  "spatial_class": "junction",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "c056b44eeb3f52f036e699051a7020924ad448421824cb517dcc0053d1831125"
+                },
+                {
+                  "column": 39086,
+                  "entries": [[83, 1], [86, -1], [128, -1], [131, 1], [326, 1], [329, -1], [371, -1], [374, 1]],
+                  "factors": [[0, 1, 0, 0, 1, 0, 0, 0, 0], [1, 0, 0, 0, 0, -1, 0, 0, 0], [0, 0, 1, 0, 0, -1, 0, 0, 0]],
+                  "spatial_class": "margin",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "df69b5f6d821050e66ac2951d68766dfb4deb32287b75ec829d5a9f85df5f82b"
+                }
+              ],
+              "produced_terms": [
+                {
+                  "column": 39070,
+                  "entries": [[81, 1], [83, 1], [126, -1], [128, -1], [324, 1], [326, 1], [369, -1], [371, -1]],
+                  "factors": [[0, 1, 0, 0, 1, 0, 0, 0, 0], [1, 0, 0, 0, 0, -1, 0, 0, 0], [1, 0, 1, 0, 0, 0, 0, 0, 0]],
+                  "spatial_class": "junction",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "274745f39f824ab0e1661e8f951348ae880c3de10a1b5d457518b7dc650b9bc4"
+                }
+              ],
+              "resource_ids": [],
+              "provenance_ids": [
+                "5f498beb2ec9905339f6af14ce203739619b285d03d792fc1b526eaa06cdb02d",
+                "8e4bd70d262f1c80f17833c151520774068a3a47137fbdfe800a06a38814bac7",
+                "bc364f348f58f37672f92a299851a5eab255e7460f87ca5c5fb8dea218ee747a",
+                "ec09a83242e19664ed48fc0a8aac4600a195ec673c3d3955dd5e4e9c96101442"
+              ],
+              "represented_service_ids": ["e13ff9fd18c4de998472c0adc9fb099487fb676dbf5cbbf82392d3752191146e"],
+              "observational_byproducts": [],
+              "physical_cooutput_counter": [],
+              "joint_realization_id": null,
+              "interface_width": 0,
+              "family_id": null,
+              "decoder_id": null,
+              "source_parameters": [],
+              "target_parameters": [],
+              "member_slot_ids": ["2166c22e1a59ffcb8cb8fcf805a5a4e9851de5d8e296f31628a4ccb64ce28ab4"]
+            },
+            {
+              "schema": "plan28_bridge_node_v2",
+              "node_id": "89667a0b2c12ab8d2754d94b7de2249b20db4754c1a44565c27d40d7aac29766",
+              "unit_id": "89667a0b2c12ab8d2754d94b7de2249b20db4754c1a44565c27d40d7aac29766",
+              "operation_id": "d8f0d132cb6ce0016082d8b26727a4c44511cfeb29924e56ca6ebf96a61e05ba",
+              "execution_ordinal": 1,
+              "role": "fixed_service",
+              "required_counter": [["274745f39f824ab0e1661e8f951348ae880c3de10a1b5d457518b7dc650b9bc4", 1]],
+              "produced_counter": [["c056b44eeb3f52f036e699051a7020924ad448421824cb517dcc0053d1831125", 1], ["df69b5f6d821050e66ac2951d68766dfb4deb32287b75ec829d5a9f85df5f82b", 1]],
+              "required_terms": [
+                {
+                  "column": 39070,
+                  "entries": [[81, 1], [83, 1], [126, -1], [128, -1], [324, 1], [326, 1], [369, -1], [371, -1]],
+                  "factors": [[0, 1, 0, 0, 1, 0, 0, 0, 0], [1, 0, 0, 0, 0, -1, 0, 0, 0], [1, 0, 1, 0, 0, 0, 0, 0, 0]],
+                  "spatial_class": "junction",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "274745f39f824ab0e1661e8f951348ae880c3de10a1b5d457518b7dc650b9bc4"
+                }
+              ],
+              "produced_terms": [
+                {
+                  "column": 39073,
+                  "entries": [[81, 1], [86, 1], [126, -1], [131, -1], [324, 1], [329, 1], [369, -1], [374, -1]],
+                  "factors": [[0, 1, 0, 0, 1, 0, 0, 0, 0], [1, 0, 0, 0, 0, -1, 0, 0, 0], [1, 0, 0, 0, 0, 1, 0, 0, 0]],
+                  "spatial_class": "junction",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "c056b44eeb3f52f036e699051a7020924ad448421824cb517dcc0053d1831125"
+                },
+                {
+                  "column": 39086,
+                  "entries": [[83, 1], [86, -1], [128, -1], [131, 1], [326, 1], [329, -1], [371, -1], [374, 1]],
+                  "factors": [[0, 1, 0, 0, 1, 0, 0, 0, 0], [1, 0, 0, 0, 0, -1, 0, 0, 0], [0, 0, 1, 0, 0, -1, 0, 0, 0]],
+                  "spatial_class": "margin",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "df69b5f6d821050e66ac2951d68766dfb4deb32287b75ec829d5a9f85df5f82b"
+                }
+              ],
+              "resource_ids": [],
+              "provenance_ids": [
+                "5f498beb2ec9905339f6af14ce203739619b285d03d792fc1b526eaa06cdb02d",
+                "8e4bd70d262f1c80f17833c151520774068a3a47137fbdfe800a06a38814bac7",
+                "bc364f348f58f37672f92a299851a5eab255e7460f87ca5c5fb8dea218ee747a",
+                "ec09a83242e19664ed48fc0a8aac4600a195ec673c3d3955dd5e4e9c96101442"
+              ],
+              "represented_service_ids": ["e98b458234390ad51d6fbff49b400a5a9976de4a38248efbba9cddbdfebf6ede"],
+              "observational_byproducts": [],
+              "physical_cooutput_counter": [],
+              "joint_realization_id": null,
+              "interface_width": 0,
+              "family_id": null,
+              "decoder_id": null,
+              "source_parameters": [],
+              "target_parameters": [],
+              "member_slot_ids": ["89667a0b2c12ab8d2754d94b7de2249b20db4754c1a44565c27d40d7aac29766"]
+            },
+            {
+              "schema": "plan28_bridge_node_v2",
+              "node_id": "e4773b973fea4fae36620c24421192f54571d1c6db8679fea48e0bf2c29fb3ef",
+              "unit_id": "e4773b973fea4fae36620c24421192f54571d1c6db8679fea48e0bf2c29fb3ef",
+              "operation_id": "c07f0629d0c22c8b68b1d22dc14c45d83bcb9ab51a14992b80ff832a78926b6b",
+              "execution_ordinal": 0,
+              "role": "target_relation",
+              "required_counter": [["c056b44eeb3f52f036e699051a7020924ad448421824cb517dcc0053d1831125", 1]],
+              "produced_counter": [["4bf9aba0611a3ea260553c6e79df5cee4fd6df18558a46235b6e66de83a015e0", 1], ["d6029da89ea9a04a68df9c3b2e6e5d479dda9c6f6f06fd5853110830727721a7", 1]],
+              "required_terms": [
+                {
+                  "column": 39073,
+                  "entries": [[81, 1], [86, 1], [126, -1], [131, -1], [324, 1], [329, 1], [369, -1], [374, -1]],
+                  "factors": [[0, 1, 0, 0, 1, 0, 0, 0, 0], [1, 0, 0, 0, 0, -1, 0, 0, 0], [1, 0, 0, 0, 0, 1, 0, 0, 0]],
+                  "spatial_class": "junction",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "c056b44eeb3f52f036e699051a7020924ad448421824cb517dcc0053d1831125"
+                }
+              ],
+              "produced_terms": [
+                {
+                  "column": 37048,
+                  "entries": [[81, 1], [86, 1], [126, -1], [131, -1], [243, -1], [248, -1], [288, 1], [293, 1]],
+                  "factors": [[0, 1, 0, -1, 0, 0, 0, 0, 0], [1, 0, 0, 0, 0, -1, 0, 0, 0], [1, 0, 0, 0, 0, 1, 0, 0, 0]],
+                  "spatial_class": "junction",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "4bf9aba0611a3ea260553c6e79df5cee4fd6df18558a46235b6e66de83a015e0"
+                },
+                {
+                  "column": 61348,
+                  "entries": [[243, 1], [248, 1], [288, -1], [293, -1], [324, 1], [329, 1], [369, -1], [374, -1]],
+                  "factors": [[0, 0, 0, 1, 1, 0, 0, 0, 0], [1, 0, 0, 0, 0, -1, 0, 0, 0], [1, 0, 0, 0, 0, 1, 0, 0, 0]],
+                  "spatial_class": "junction",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "d6029da89ea9a04a68df9c3b2e6e5d479dda9c6f6f06fd5853110830727721a7"
+                }
+              ],
+              "resource_ids": [],
+              "provenance_ids": ["c07f0629d0c22c8b68b1d22dc14c45d83bcb9ab51a14992b80ff832a78926b6b"],
+              "represented_service_ids": [],
+              "observational_byproducts": [],
+              "physical_cooutput_counter": [["4bf9aba0611a3ea260553c6e79df5cee4fd6df18558a46235b6e66de83a015e0", 1]],
+              "joint_realization_id": null,
+              "interface_width": 0,
+              "family_id": null,
+              "decoder_id": null,
+              "source_parameters": [],
+              "target_parameters": [],
+              "member_slot_ids": ["c07f0629d0c22c8b68b1d22dc14c45d83bcb9ab51a14992b80ff832a78926b6b"]
+            },
+            {
+              "schema": "plan28_bridge_node_v2",
+              "node_id": "852de009a3b24a393441afa6711509d3c61494bdf53086f6eaafd6d8eb1c612d",
+              "unit_id": "852de009a3b24a393441afa6711509d3c61494bdf53086f6eaafd6d8eb1c612d",
+              "operation_id": "11e3866a01c9cbb4b1fe4fb16798990f60fc460a12f33cf3a1b8c9c96cefe092",
+              "execution_ordinal": 10,
+              "role": "zero_relation",
+              "required_counter": [["4bf9aba0611a3ea260553c6e79df5cee4fd6df18558a46235b6e66de83a015e0", 1]],
+              "produced_counter": [["5758597bdac0a6c1d26caec86cc6ce80f3fd08d00b88867b762e9cc5a4dd1cf3", 1], ["6343fc9138f0232c4579e3c87fc1a5d3ba338fbae6dcb28db19ebaea1977745b", 1]],
+              "required_terms": [
+                {
+                  "column": 37048,
+                  "entries": [[81, 1], [86, 1], [126, -1], [131, -1], [243, -1], [248, -1], [288, 1], [293, 1]],
+                  "factors": [[0, 1, 0, -1, 0, 0, 0, 0, 0], [1, 0, 0, 0, 0, -1, 0, 0, 0], [1, 0, 0, 0, 0, 1, 0, 0, 0]],
+                  "spatial_class": "junction",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "4bf9aba0611a3ea260553c6e79df5cee4fd6df18558a46235b6e66de83a015e0"
+                }
+              ],
+              "produced_terms": [
+                {
+                  "column": 36958,
+                  "entries": [[81, 1], [86, 1], [108, 1], [113, 1], [243, -1], [248, -1], [270, -1], [275, -1]],
+                  "factors": [[0, -1, 0, 1, 0, 0, 0, 0, 0], [-1, 0, 0, -1, 0, 0, 0, 0, 0], [1, 0, 0, 0, 0, 1, 0, 0, 0]],
+                  "spatial_class": "junction",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "6343fc9138f0232c4579e3c87fc1a5d3ba338fbae6dcb28db19ebaea1977745b"
+                },
+                {
+                  "column": 37858,
+                  "entries": [[108, -1], [113, -1], [126, -1], [131, -1], [270, 1], [275, 1], [288, 1], [293, 1]],
+                  "factors": [[0, -1, 0, 1, 0, 0, 0, 0, 0], [0, 0, 0, -1, 0, -1, 0, 0, 0], [-1, 0, 0, 0, 0, -1, 0, 0, 0]],
+                  "spatial_class": "junction",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "5758597bdac0a6c1d26caec86cc6ce80f3fd08d00b88867b762e9cc5a4dd1cf3"
+                }
+              ],
+              "resource_ids": [],
+              "provenance_ids": [],
+              "represented_service_ids": [],
+              "observational_byproducts": [],
+              "physical_cooutput_counter": [],
+              "joint_realization_id": null,
+              "interface_width": 1,
+              "family_id": null,
+              "decoder_id": null,
+              "source_parameters": [],
+              "target_parameters": [],
+              "member_slot_ids": ["852de009a3b24a393441afa6711509d3c61494bdf53086f6eaafd6d8eb1c612d"]
+            },
+            {
+              "schema": "plan28_bridge_node_v2",
+              "node_id": "e1a9202bb4d73c89e800f0c688ae82f5809af87be599cd21624ce655eea2d490",
+              "unit_id": "e1a9202bb4d73c89e800f0c688ae82f5809af87be599cd21624ce655eea2d490",
+              "operation_id": "cc02d6741c325b0e15b1e41595534e84e082a58bbc9b9f52b5c8e6f4d6283206",
+              "execution_ordinal": 11,
+              "role": "zero_relation",
+              "required_counter": [["5758597bdac0a6c1d26caec86cc6ce80f3fd08d00b88867b762e9cc5a4dd1cf3", 1]],
+              "produced_counter": [["476dcea0eeaef14cfdc59d934d6eba849093e301fabfc628e2f61dabe1963bf9", 1], ["c7f2719a830eca93ef817cab043f765177ced6cda5889bc6280d5532d07921c1", 1]],
+              "required_terms": [
+                {
+                  "column": 37858,
+                  "entries": [[108, -1], [113, -1], [126, -1], [131, -1], [270, 1], [275, 1], [288, 1], [293, 1]],
+                  "factors": [[0, -1, 0, 1, 0, 0, 0, 0, 0], [0, 0, 0, -1, 0, -1, 0, 0, 0], [-1, 0, 0, 0, 0, -1, 0, 0, 0]],
+                  "spatial_class": "junction",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "5758597bdac0a6c1d26caec86cc6ce80f3fd08d00b88867b762e9cc5a4dd1cf3"
+                }
+              ],
+              "produced_terms": [
+                {
+                  "column": 39883,
+                  "entries": [[108, -1], [113, -1], [126, -1], [131, -1], [351, -1], [356, -1], [369, -1], [374, -1]],
+                  "factors": [[0, -1, 0, 0, -1, 0, 0, 0, 0], [0, 0, 0, -1, 0, -1, 0, 0, 0], [-1, 0, 0, 0, 0, -1, 0, 0, 0]],
+                  "spatial_class": "junction",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "c7f2719a830eca93ef817cab043f765177ced6cda5889bc6280d5532d07921c1"
+                },
+                {
+                  "column": 62158,
+                  "entries": [[270, 1], [275, 1], [288, 1], [293, 1], [351, 1], [356, 1], [369, 1], [374, 1]],
+                  "factors": [[0, 0, 0, 1, 1, 0, 0, 0, 0], [0, 0, 0, 1, 0, 1, 0, 0, 0], [1, 0, 0, 0, 0, 1, 0, 0, 0]],
+                  "spatial_class": "junction",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "476dcea0eeaef14cfdc59d934d6eba849093e301fabfc628e2f61dabe1963bf9"
+                }
+              ],
+              "resource_ids": [],
+              "provenance_ids": [],
+              "represented_service_ids": [],
+              "observational_byproducts": [],
+              "physical_cooutput_counter": [],
+              "joint_realization_id": null,
+              "interface_width": 1,
+              "family_id": null,
+              "decoder_id": null,
+              "source_parameters": [],
+              "target_parameters": [],
+              "member_slot_ids": ["e1a9202bb4d73c89e800f0c688ae82f5809af87be599cd21624ce655eea2d490"]
+            }
+          ],
+          "heights": [26, 27, 28, 29, 30, 29, 28, 27, 28, 29, 30, 31],
+          "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": true},
+          "uses": [
+            [[[-1, 2252]], 26],
+            [[[0, 0]], 27],
+            [[[1, 1]], 28],
+            [[[2, 1]], 29],
+            [[[3, 0]], 30],
+            [[[-1, 73427], [-1, 73742]], 29],
+            [[[5, 0], [-1, 73338]], 28],
+            [[[4, 1], [3, 1]], 27],
+            [[[7, 0]], 28],
+            [[[8, 0]], 29],
+            [[[9, 0]], 30],
+            [[[10, 1]], 31]
+          ]
+        },
+        [
+          [
+            [[[0, 0, 0, 0, -1, 0, -1, 0, 0], [-1, 0, 0, -1, 0, 0, 0, 0, 0], [0, 0, 0, 1, 0, 0, 1, 0, 0]], [[0, 0, 0, 0, -1, 0, -1, 0, 0], [0, -1, 0, 1, 0, 0, 0, 0, 0], [0, 0, 0, 1, 0, 0, 1, 0, 0]]],
+            [[[0, 0, 0, 0, -1, 0, -1, 0, 0], [-1, -1, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 1, 0, 0, 1, 0, 0]]]
+          ],
+          [
+            [[[0, 0, 0, 0, -1, 0, -1, 0, 0], [-1, -1, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, -1, 0, 0, 0, 1, 0]], [[0, 0, 0, 0, -1, 0, -1, 0, 0], [-1, -1, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 1, 0, 0, 1, 0, 0]]],
+            [[[0, 0, 0, 0, -1, 0, -1, 0, 0], [-1, -1, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 1, 1, 0]]]
+          ]
+        ]
+      ],
+      "literal/0": [
+        {
+          "steps": [
+            {
+              "schema": "plan28_bridge_node_v2",
+              "node_id": "5977bd049a7d22773ba87cc7acfc57b3bd740a5325117db225c64b2849d35781",
+              "unit_id": "5977bd049a7d22773ba87cc7acfc57b3bd740a5325117db225c64b2849d35781",
+              "operation_id": "02a3001c25a718f495178523cf2b1159d85575bdb35ffc7d7fe5b665b822d215",
+              "execution_ordinal": 0,
+              "role": "zero_relation",
+              "required_counter": [["1d9e81dc322c21dcc751554ec418228f529ffaa500144f56b1d9ca9bd8d567d3", 1]],
+              "produced_counter": [["a484585c79b9ef8ca9eb75da0012973c56f28b82d40a751ac7c12aefe5d81950", 1], ["d60d064eca73013f9b714ce7e731f9fa67e101d9b3d9df3e9fefef23e9b77611", 1]],
+              "required_terms": [
+                {
+                  "column": 73338,
+                  "entries": [[327, -1], [331, 1], [336, -1], [340, 1], [489, -1], [493, 1], [498, -1], [502, 1]],
+                  "factors": [[0, 0, 0, 0, -1, 0, -1, 0, 0], [1, 1, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 1, 0, 0, 0, -1, 0]],
+                  "spatial_class": "junction",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "1d9e81dc322c21dcc751554ec418228f529ffaa500144f56b1d9ca9bd8d567d3"
+                }
+              ],
+              "produced_terms": [
+                {
+                  "column": 38913,
+                  "entries": [[84, -1], [88, 1], [93, -1], [97, 1], [327, -1], [331, 1], [336, -1], [340, 1]],
+                  "factors": [[0, -1, 0, 0, -1, 0, 0, 0, 0], [-1, -1, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, -1, 0, 0, 0, 1, 0]],
+                  "spatial_class": "junction",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "d60d064eca73013f9b714ce7e731f9fa67e101d9b3d9df3e9fefef23e9b77611"
+                },
+                {
+                  "column": 42963,
+                  "entries": [[84, 1], [88, -1], [93, 1], [97, -1], [489, -1], [493, 1], [498, -1], [502, 1]],
+                  "factors": [[0, -1, 0, 0, 0, 0, 1, 0, 0], [-1, -1, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 1, 0, 0, 0, -1, 0]],
+                  "spatial_class": "junction",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "a484585c79b9ef8ca9eb75da0012973c56f28b82d40a751ac7c12aefe5d81950"
+                }
+              ],
+              "resource_ids": [],
+              "provenance_ids": [],
+              "represented_service_ids": [],
+              "observational_byproducts": [],
+              "physical_cooutput_counter": [],
+              "joint_realization_id": null,
+              "interface_width": 1,
+              "family_id": null,
+              "decoder_id": null,
+              "source_parameters": [],
+              "target_parameters": [],
+              "member_slot_ids": ["5977bd049a7d22773ba87cc7acfc57b3bd740a5325117db225c64b2849d35781"]
+            },
+            {
+              "schema": "plan28_bridge_node_v2",
+              "node_id": "ac65eb136c28433ae551b45c6a10a8572cb0de80609ed0207752bec12d804fc8",
+              "unit_id": "ac65eb136c28433ae551b45c6a10a8572cb0de80609ed0207752bec12d804fc8",
+              "operation_id": "86808c1b14604012ec10a71dfd2e58dd383f36cc094290bacf0f1baae34a5a32",
+              "execution_ordinal": 1,
+              "role": "zero_relation",
+              "required_counter": [["d60d064eca73013f9b714ce7e731f9fa67e101d9b3d9df3e9fefef23e9b77611", 1]],
+              "produced_counter": [["bd69b20a622f5ac0b89ef06c14fc00d7538c17866d97d2424654c2d49b64bcff", 1], ["d660695f7ecf604f79abf81afccb7d2a61d6e69d8f57736425383c2680c31d25", 1]],
+              "required_terms": [
+                {
+                  "column": 38913,
+                  "entries": [[84, -1], [88, 1], [93, -1], [97, 1], [327, -1], [331, 1], [336, -1], [340, 1]],
+                  "factors": [[0, -1, 0, 0, -1, 0, 0, 0, 0], [-1, -1, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, -1, 0, 0, 0, 1, 0]],
+                  "spatial_class": "junction",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "d60d064eca73013f9b714ce7e731f9fa67e101d9b3d9df3e9fefef23e9b77611"
+                }
+              ],
+              "produced_terms": [
+                {
+                  "column": 39093,
+                  "entries": [[84, -1], [88, 1], [129, 1], [133, -1], [327, -1], [331, 1], [372, 1], [376, -1]],
+                  "factors": [[0, -1, 0, 0, -1, 0, 0, 0, 0], [-1, 0, 0, 0, 0, 1, 0, 0, 0], [0, 0, 0, -1, 0, 0, 0, 1, 0]],
+                  "spatial_class": "junction",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "d660695f7ecf604f79abf81afccb7d2a61d6e69d8f57736425383c2680c31d25"
+                },
+                {
+                  "column": 39408,
+                  "entries": [[93, -1], [97, 1], [129, -1], [133, 1], [336, -1], [340, 1], [372, -1], [376, 1]],
+                  "factors": [[0, -1, 0, 0, -1, 0, 0, 0, 0], [0, -1, 0, 0, 0, -1, 0, 0, 0], [0, 0, 0, -1, 0, 0, 0, 1, 0]],
+                  "spatial_class": "junction",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "bd69b20a622f5ac0b89ef06c14fc00d7538c17866d97d2424654c2d49b64bcff"
+                }
+              ],
+              "resource_ids": [],
+              "provenance_ids": [],
+              "represented_service_ids": [],
+              "observational_byproducts": [],
+              "physical_cooutput_counter": [],
+              "joint_realization_id": null,
+              "interface_width": 1,
+              "family_id": null,
+              "decoder_id": null,
+              "source_parameters": [],
+              "target_parameters": [],
+              "member_slot_ids": ["ac65eb136c28433ae551b45c6a10a8572cb0de80609ed0207752bec12d804fc8"]
+            },
+            {
+              "schema": "plan28_bridge_node_v2",
+              "node_id": "378ded5b0577e9c0ef618ea87f32fe8ddbf1423eff123e1da17758bfb631c259",
+              "unit_id": "378ded5b0577e9c0ef618ea87f32fe8ddbf1423eff123e1da17758bfb631c259",
+              "operation_id": "012e99eb06e44c2e1a90bb39cae33ead907e20253fb14a54b701655a3bd4326d",
+              "execution_ordinal": 2,
+              "role": "zero_relation",
+              "required_counter": [["d660695f7ecf604f79abf81afccb7d2a61d6e69d8f57736425383c2680c31d25", 1]],
+              "produced_counter": [["11fffd152978f8cd66128b51b8e11324e44186b54a2dcc9381bcf776a11b1db2", 1], ["8b3740d913d83ce548ce38ab8b5754690778572440f43e42721eaddd53647a4d", 1]],
+              "required_terms": [
+                {
+                  "column": 39093,
+                  "entries": [[84, -1], [88, 1], [129, 1], [133, -1], [327, -1], [331, 1], [372, 1], [376, -1]],
+                  "factors": [[0, -1, 0, 0, -1, 0, 0, 0, 0], [-1, 0, 0, 0, 0, 1, 0, 0, 0], [0, 0, 0, -1, 0, 0, 0, 1, 0]],
+                  "spatial_class": "junction",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "d660695f7ecf604f79abf81afccb7d2a61d6e69d8f57736425383c2680c31d25"
+                }
+              ],
+              "produced_terms": [
+                {
+                  "column": 39084,
+                  "entries": [[83, -1], [84, -1], [128, 1], [129, 1], [326, -1], [327, -1], [371, 1], [372, 1]],
+                  "factors": [[0, -1, 0, 0, -1, 0, 0, 0, 0], [-1, 0, 0, 0, 0, 1, 0, 0, 0], [0, 0, -1, -1, 0, 0, 0, 0, 0]],
+                  "spatial_class": "junction",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "11fffd152978f8cd66128b51b8e11324e44186b54a2dcc9381bcf776a11b1db2"
+                },
+                {
+                  "column": 39088,
+                  "entries": [[83, 1], [88, 1], [128, -1], [133, -1], [326, 1], [331, 1], [371, -1], [376, -1]],
+                  "factors": [[0, -1, 0, 0, -1, 0, 0, 0, 0], [-1, 0, 0, 0, 0, 1, 0, 0, 0], [0, 0, 1, 0, 0, 0, 0, 1, 0]],
+                  "spatial_class": "margin",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "8b3740d913d83ce548ce38ab8b5754690778572440f43e42721eaddd53647a4d"
+                }
+              ],
+              "resource_ids": [],
+              "provenance_ids": [],
+              "represented_service_ids": [],
+              "observational_byproducts": [],
+              "physical_cooutput_counter": [],
+              "joint_realization_id": null,
+              "interface_width": 1,
+              "family_id": null,
+              "decoder_id": null,
+              "source_parameters": [],
+              "target_parameters": [],
+              "member_slot_ids": ["378ded5b0577e9c0ef618ea87f32fe8ddbf1423eff123e1da17758bfb631c259"]
+            },
+            {
+              "schema": "plan28_bridge_node_v2",
+              "node_id": "c2435844dc300eb564c35f550542a95b3f4f877369e5a84edb124f5bb45465f1",
+              "unit_id": "c2435844dc300eb564c35f550542a95b3f4f877369e5a84edb124f5bb45465f1",
+              "operation_id": "bef7ed1a52d0af83e15ea6b9450db0823a961aece3deb234da62260343f6ab8c",
+              "execution_ordinal": 3,
+              "role": "zero_relation",
+              "required_counter": [["8b3740d913d83ce548ce38ab8b5754690778572440f43e42721eaddd53647a4d", 1]],
+              "produced_counter": [["003ecb0576787e7cf015fdac8ffd669430733055629a400a8366dcd4b0f26550", 1], ["df69b5f6d821050e66ac2951d68766dfb4deb32287b75ec829d5a9f85df5f82b", 1]],
+              "required_terms": [
+                {
+                  "column": 39088,
+                  "entries": [[83, 1], [88, 1], [128, -1], [133, -1], [326, 1], [331, 1], [371, -1], [376, -1]],
+                  "factors": [[0, -1, 0, 0, -1, 0, 0, 0, 0], [-1, 0, 0, 0, 0, 1, 0, 0, 0], [0, 0, 1, 0, 0, 0, 0, 1, 0]],
+                  "spatial_class": "margin",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "8b3740d913d83ce548ce38ab8b5754690778572440f43e42721eaddd53647a4d"
+                }
+              ],
+              "produced_terms": [
+                {
+                  "column": 39086,
+                  "entries": [[83, 1], [86, -1], [128, -1], [131, 1], [326, 1], [329, -1], [371, -1], [374, 1]],
+                  "factors": [[0, 1, 0, 0, 1, 0, 0, 0, 0], [1, 0, 0, 0, 0, -1, 0, 0, 0], [0, 0, 1, 0, 0, -1, 0, 0, 0]],
+                  "spatial_class": "margin",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "df69b5f6d821050e66ac2951d68766dfb4deb32287b75ec829d5a9f85df5f82b"
+                },
+                {
+                  "column": 39100,
+                  "entries": [[86, 1], [88, 1], [131, -1], [133, -1], [329, 1], [331, 1], [374, -1], [376, -1]],
+                  "factors": [[0, -1, 0, 0, -1, 0, 0, 0, 0], [-1, 0, 0, 0, 0, 1, 0, 0, 0], [0, 0, 0, 0, 0, 1, 0, 1, 0]],
+                  "spatial_class": "margin",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "003ecb0576787e7cf015fdac8ffd669430733055629a400a8366dcd4b0f26550"
+                }
+              ],
+              "resource_ids": [],
+              "provenance_ids": [],
+              "represented_service_ids": [],
+              "observational_byproducts": [],
+              "physical_cooutput_counter": [],
+              "joint_realization_id": null,
+              "interface_width": 1,
+              "family_id": null,
+              "decoder_id": null,
+              "source_parameters": [],
+              "target_parameters": [],
+              "member_slot_ids": ["c2435844dc300eb564c35f550542a95b3f4f877369e5a84edb124f5bb45465f1"]
+            },
+            {
+              "schema": "plan28_bridge_node_v2",
+              "node_id": "8652b44d27cf58b0bdc4e1c6f7cc1a3bf46774ba3ed8153c3d4729fb60710f49",
+              "unit_id": "8652b44d27cf58b0bdc4e1c6f7cc1a3bf46774ba3ed8153c3d4729fb60710f49",
+              "operation_id": "f2aa727b084cccf51c05bbf8e6e2dd9438975851f20ba76c755c347c7c90d6c9",
+              "execution_ordinal": 4,
+              "role": "zero_relation",
+              "required_counter": [["003ecb0576787e7cf015fdac8ffd669430733055629a400a8366dcd4b0f26550", 1]],
+              "produced_counter": [["c056b44eeb3f52f036e699051a7020924ad448421824cb517dcc0053d1831125", 1], ["ce8492c2fe0bf6f1256428e07740707ca6f57c1d62a2648a28272f1a125d1f54", 1]],
+              "required_terms": [
+                {
+                  "column": 39100,
+                  "entries": [[86, 1], [88, 1], [131, -1], [133, -1], [329, 1], [331, 1], [374, -1], [376, -1]],
+                  "factors": [[0, -1, 0, 0, -1, 0, 0, 0, 0], [-1, 0, 0, 0, 0, 1, 0, 0, 0], [0, 0, 0, 0, 0, 1, 0, 1, 0]],
+                  "spatial_class": "margin",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "003ecb0576787e7cf015fdac8ffd669430733055629a400a8366dcd4b0f26550"
+                }
+              ],
+              "produced_terms": [
+                {
+                  "column": 39073,
+                  "entries": [[81, 1], [86, 1], [126, -1], [131, -1], [324, 1], [329, 1], [369, -1], [374, -1]],
+                  "factors": [[0, 1, 0, 0, 1, 0, 0, 0, 0], [1, 0, 0, 0, 0, -1, 0, 0, 0], [1, 0, 0, 0, 0, 1, 0, 0, 0]],
+                  "spatial_class": "junction",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "c056b44eeb3f52f036e699051a7020924ad448421824cb517dcc0053d1831125"
+                },
+                {
+                  "column": 39075,
+                  "entries": [[81, -1], [88, 1], [126, 1], [133, -1], [324, -1], [331, 1], [369, 1], [376, -1]],
+                  "factors": [[0, -1, 0, 0, -1, 0, 0, 0, 0], [-1, 0, 0, 0, 0, 1, 0, 0, 0], [-1, 0, 0, 0, 0, 0, 0, 1, 0]],
+                  "spatial_class": "junction",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "ce8492c2fe0bf6f1256428e07740707ca6f57c1d62a2648a28272f1a125d1f54"
+                }
+              ],
+              "resource_ids": [],
+              "provenance_ids": [],
+              "represented_service_ids": [],
+              "observational_byproducts": [],
+              "physical_cooutput_counter": [],
+              "joint_realization_id": null,
+              "interface_width": 1,
+              "family_id": null,
+              "decoder_id": null,
+              "source_parameters": [],
+              "target_parameters": [],
+              "member_slot_ids": ["8652b44d27cf58b0bdc4e1c6f7cc1a3bf46774ba3ed8153c3d4729fb60710f49"]
+            },
+            {
+              "schema": "plan28_bridge_node_v2",
+              "node_id": "cbbf5134d4a9ce57ce21fd8380c0850d4338c2cd1656cfc0d2ec07f86263d345",
+              "unit_id": "cbbf5134d4a9ce57ce21fd8380c0850d4338c2cd1656cfc0d2ec07f86263d345",
+              "operation_id": "0de789aca45f0e00854a2dc811f7f73184f0c9a2495c4537a97063481ef1fd38",
+              "execution_ordinal": 5,
+              "role": "zero_relation",
+              "required_counter": [["51a6474e21e527c812f9ca05fe326b6d2810f38dce052d6c2a135ab0917976ee", 1], ["e734ab0f4e53f04f702071535ec2f4644195a62d11b290805403935ee0846f82", 1]],
+              "produced_counter": [["a16f59ed3989ceb0c455ce00292944b3175948f1179026bbb7ab36e70476d63f", 1]],
+              "required_terms": [
+                {
+                  "column": 73427,
+                  "entries": [[327, 1], [330, 1], [354, 1], [357, 1], [489, 1], [492, 1], [516, 1], [519, 1]],
+                  "factors": [[0, 0, 0, 0, 1, 0, 1, 0, 0], [1, 0, 0, 1, 0, 0, 0, 0, 0], [0, 0, 0, 1, 0, 0, 1, 0, 0]],
+                  "spatial_class": "junction",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "e734ab0f4e53f04f702071535ec2f4644195a62d11b290805403935ee0846f82"
+                },
+                {
+                  "column": 73742,
+                  "entries": [[336, 1], [339, 1], [354, -1], [357, -1], [498, 1], [501, 1], [516, -1], [519, -1]],
+                  "factors": [[0, 0, 0, 0, 1, 0, 1, 0, 0], [0, 1, 0, -1, 0, 0, 0, 0, 0], [0, 0, 0, 1, 0, 0, 1, 0, 0]],
+                  "spatial_class": "junction",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "51a6474e21e527c812f9ca05fe326b6d2810f38dce052d6c2a135ab0917976ee"
+                }
+              ],
+              "produced_terms": [
+                {
+                  "column": 73337,
+                  "entries": [[327, 1], [330, 1], [336, 1], [339, 1], [489, 1], [492, 1], [498, 1], [501, 1]],
+                  "factors": [[0, 0, 0, 0, -1, 0, -1, 0, 0], [-1, -1, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 1, 0, 0, 1, 0, 0]],
+                  "spatial_class": "junction",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "a16f59ed3989ceb0c455ce00292944b3175948f1179026bbb7ab36e70476d63f"
+                }
+              ],
+              "resource_ids": [],
+              "provenance_ids": [],
+              "represented_service_ids": [],
+              "observational_byproducts": [],
+              "physical_cooutput_counter": [],
+              "joint_realization_id": null,
+              "interface_width": 1,
+              "family_id": null,
+              "decoder_id": null,
+              "source_parameters": [],
+              "target_parameters": [],
+              "member_slot_ids": ["cbbf5134d4a9ce57ce21fd8380c0850d4338c2cd1656cfc0d2ec07f86263d345"]
+            },
+            {
+              "schema": "plan28_bridge_node_v2",
+              "node_id": "2166c22e1a59ffcb8cb8fcf805a5a4e9851de5d8e296f31628a4ccb64ce28ab4",
+              "unit_id": "2166c22e1a59ffcb8cb8fcf805a5a4e9851de5d8e296f31628a4ccb64ce28ab4",
+              "operation_id": "7f264c1a0d9433c6d4dabe2b64e658376376a2a7a1a5ace699f9e9eb630a6e08",
+              "execution_ordinal": 2,
+              "role": "fixed_service",
+              "required_counter": [["c056b44eeb3f52f036e699051a7020924ad448421824cb517dcc0053d1831125", 1], ["df69b5f6d821050e66ac2951d68766dfb4deb32287b75ec829d5a9f85df5f82b", 1]],
+              "produced_counter": [["274745f39f824ab0e1661e8f951348ae880c3de10a1b5d457518b7dc650b9bc4", 1]],
+              "required_terms": [
+                {
+                  "column": 39073,
+                  "entries": [[81, 1], [86, 1], [126, -1], [131, -1], [324, 1], [329, 1], [369, -1], [374, -1]],
+                  "factors": [[0, 1, 0, 0, 1, 0, 0, 0, 0], [1, 0, 0, 0, 0, -1, 0, 0, 0], [1, 0, 0, 0, 0, 1, 0, 0, 0]],
+                  "spatial_class": "junction",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "c056b44eeb3f52f036e699051a7020924ad448421824cb517dcc0053d1831125"
+                },
+                {
+                  "column": 39086,
+                  "entries": [[83, 1], [86, -1], [128, -1], [131, 1], [326, 1], [329, -1], [371, -1], [374, 1]],
+                  "factors": [[0, 1, 0, 0, 1, 0, 0, 0, 0], [1, 0, 0, 0, 0, -1, 0, 0, 0], [0, 0, 1, 0, 0, -1, 0, 0, 0]],
+                  "spatial_class": "margin",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "df69b5f6d821050e66ac2951d68766dfb4deb32287b75ec829d5a9f85df5f82b"
+                }
+              ],
+              "produced_terms": [
+                {
+                  "column": 39070,
+                  "entries": [[81, 1], [83, 1], [126, -1], [128, -1], [324, 1], [326, 1], [369, -1], [371, -1]],
+                  "factors": [[0, 1, 0, 0, 1, 0, 0, 0, 0], [1, 0, 0, 0, 0, -1, 0, 0, 0], [1, 0, 1, 0, 0, 0, 0, 0, 0]],
+                  "spatial_class": "junction",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "274745f39f824ab0e1661e8f951348ae880c3de10a1b5d457518b7dc650b9bc4"
+                }
+              ],
+              "resource_ids": [],
+              "provenance_ids": [
+                "5f498beb2ec9905339f6af14ce203739619b285d03d792fc1b526eaa06cdb02d",
+                "8e4bd70d262f1c80f17833c151520774068a3a47137fbdfe800a06a38814bac7",
+                "bc364f348f58f37672f92a299851a5eab255e7460f87ca5c5fb8dea218ee747a",
+                "ec09a83242e19664ed48fc0a8aac4600a195ec673c3d3955dd5e4e9c96101442"
+              ],
+              "represented_service_ids": ["e13ff9fd18c4de998472c0adc9fb099487fb676dbf5cbbf82392d3752191146e"],
+              "observational_byproducts": [],
+              "physical_cooutput_counter": [],
+              "joint_realization_id": null,
+              "interface_width": 0,
+              "family_id": null,
+              "decoder_id": null,
+              "source_parameters": [],
+              "target_parameters": [],
+              "member_slot_ids": ["2166c22e1a59ffcb8cb8fcf805a5a4e9851de5d8e296f31628a4ccb64ce28ab4"]
+            },
+            {
+              "schema": "plan28_bridge_node_v2",
+              "node_id": "89667a0b2c12ab8d2754d94b7de2249b20db4754c1a44565c27d40d7aac29766",
+              "unit_id": "89667a0b2c12ab8d2754d94b7de2249b20db4754c1a44565c27d40d7aac29766",
+              "operation_id": "d8f0d132cb6ce0016082d8b26727a4c44511cfeb29924e56ca6ebf96a61e05ba",
+              "execution_ordinal": 1,
+              "role": "fixed_service",
+              "required_counter": [["274745f39f824ab0e1661e8f951348ae880c3de10a1b5d457518b7dc650b9bc4", 1]],
+              "produced_counter": [["c056b44eeb3f52f036e699051a7020924ad448421824cb517dcc0053d1831125", 1], ["df69b5f6d821050e66ac2951d68766dfb4deb32287b75ec829d5a9f85df5f82b", 1]],
+              "required_terms": [
+                {
+                  "column": 39070,
+                  "entries": [[81, 1], [83, 1], [126, -1], [128, -1], [324, 1], [326, 1], [369, -1], [371, -1]],
+                  "factors": [[0, 1, 0, 0, 1, 0, 0, 0, 0], [1, 0, 0, 0, 0, -1, 0, 0, 0], [1, 0, 1, 0, 0, 0, 0, 0, 0]],
+                  "spatial_class": "junction",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "274745f39f824ab0e1661e8f951348ae880c3de10a1b5d457518b7dc650b9bc4"
+                }
+              ],
+              "produced_terms": [
+                {
+                  "column": 39073,
+                  "entries": [[81, 1], [86, 1], [126, -1], [131, -1], [324, 1], [329, 1], [369, -1], [374, -1]],
+                  "factors": [[0, 1, 0, 0, 1, 0, 0, 0, 0], [1, 0, 0, 0, 0, -1, 0, 0, 0], [1, 0, 0, 0, 0, 1, 0, 0, 0]],
+                  "spatial_class": "junction",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "c056b44eeb3f52f036e699051a7020924ad448421824cb517dcc0053d1831125"
+                },
+                {
+                  "column": 39086,
+                  "entries": [[83, 1], [86, -1], [128, -1], [131, 1], [326, 1], [329, -1], [371, -1], [374, 1]],
+                  "factors": [[0, 1, 0, 0, 1, 0, 0, 0, 0], [1, 0, 0, 0, 0, -1, 0, 0, 0], [0, 0, 1, 0, 0, -1, 0, 0, 0]],
+                  "spatial_class": "margin",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "df69b5f6d821050e66ac2951d68766dfb4deb32287b75ec829d5a9f85df5f82b"
+                }
+              ],
+              "resource_ids": [],
+              "provenance_ids": [
+                "5f498beb2ec9905339f6af14ce203739619b285d03d792fc1b526eaa06cdb02d",
+                "8e4bd70d262f1c80f17833c151520774068a3a47137fbdfe800a06a38814bac7",
+                "bc364f348f58f37672f92a299851a5eab255e7460f87ca5c5fb8dea218ee747a",
+                "ec09a83242e19664ed48fc0a8aac4600a195ec673c3d3955dd5e4e9c96101442"
+              ],
+              "represented_service_ids": ["e98b458234390ad51d6fbff49b400a5a9976de4a38248efbba9cddbdfebf6ede"],
+              "observational_byproducts": [],
+              "physical_cooutput_counter": [],
+              "joint_realization_id": null,
+              "interface_width": 0,
+              "family_id": null,
+              "decoder_id": null,
+              "source_parameters": [],
+              "target_parameters": [],
+              "member_slot_ids": ["89667a0b2c12ab8d2754d94b7de2249b20db4754c1a44565c27d40d7aac29766"]
+            },
+            {
+              "schema": "plan28_bridge_node_v2",
+              "node_id": "e2b4d0807927f5dd7d60fcd5855ebd9a8a13389d8fe130b1c8315b3eb08661f0",
+              "unit_id": "e2b4d0807927f5dd7d60fcd5855ebd9a8a13389d8fe130b1c8315b3eb08661f0",
+              "operation_id": "a81d7eff4d13717264ddd0dae865ca4a5e32155da2daab0315712115738e21d3",
+              "execution_ordinal": 8,
+              "role": "zero_relation",
+              "required_counter": [["11fffd152978f8cd66128b51b8e11324e44186b54a2dcc9381bcf776a11b1db2", 1], ["df69b5f6d821050e66ac2951d68766dfb4deb32287b75ec829d5a9f85df5f82b", 1]],
+              "produced_counter": [["c2afc456d0f3db6195e934db0eefbcf6cd0f23817842387dea7c939f4e3e95e8", 1]],
+              "required_terms": [
+                {
+                  "column": 39084,
+                  "entries": [[83, -1], [84, -1], [128, 1], [129, 1], [326, -1], [327, -1], [371, 1], [372, 1]],
+                  "factors": [[0, -1, 0, 0, -1, 0, 0, 0, 0], [-1, 0, 0, 0, 0, 1, 0, 0, 0], [0, 0, -1, -1, 0, 0, 0, 0, 0]],
+                  "spatial_class": "junction",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "11fffd152978f8cd66128b51b8e11324e44186b54a2dcc9381bcf776a11b1db2"
+                },
+                {
+                  "column": 39086,
+                  "entries": [[83, 1], [86, -1], [128, -1], [131, 1], [326, 1], [329, -1], [371, -1], [374, 1]],
+                  "factors": [[0, 1, 0, 0, 1, 0, 0, 0, 0], [1, 0, 0, 0, 0, -1, 0, 0, 0], [0, 0, 1, 0, 0, -1, 0, 0, 0]],
+                  "spatial_class": "margin",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "df69b5f6d821050e66ac2951d68766dfb4deb32287b75ec829d5a9f85df5f82b"
+                }
+              ],
+              "produced_terms": [
+                {
+                  "column": 39091,
+                  "entries": [[84, -1], [86, -1], [129, 1], [131, 1], [327, -1], [329, -1], [372, 1], [374, 1]],
+                  "factors": [[0, -1, 0, 0, -1, 0, 0, 0, 0], [-1, 0, 0, 0, 0, 1, 0, 0, 0], [0, 0, 0, -1, 0, -1, 0, 0, 0]],
+                  "spatial_class": "junction",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "c2afc456d0f3db6195e934db0eefbcf6cd0f23817842387dea7c939f4e3e95e8"
+                }
+              ],
+              "resource_ids": [],
+              "provenance_ids": [],
+              "represented_service_ids": [],
+              "observational_byproducts": [],
+              "physical_cooutput_counter": [],
+              "joint_realization_id": null,
+              "interface_width": 1,
+              "family_id": null,
+              "decoder_id": null,
+              "source_parameters": [],
+              "target_parameters": [],
+              "member_slot_ids": ["e2b4d0807927f5dd7d60fcd5855ebd9a8a13389d8fe130b1c8315b3eb08661f0"]
+            },
+            {
+              "schema": "plan28_bridge_node_v2",
+              "node_id": "e4773b973fea4fae36620c24421192f54571d1c6db8679fea48e0bf2c29fb3ef",
+              "unit_id": "e4773b973fea4fae36620c24421192f54571d1c6db8679fea48e0bf2c29fb3ef",
+              "operation_id": "c07f0629d0c22c8b68b1d22dc14c45d83bcb9ab51a14992b80ff832a78926b6b",
+              "execution_ordinal": 0,
+              "role": "target_relation",
+              "required_counter": [["c056b44eeb3f52f036e699051a7020924ad448421824cb517dcc0053d1831125", 1]],
+              "produced_counter": [["4bf9aba0611a3ea260553c6e79df5cee4fd6df18558a46235b6e66de83a015e0", 1], ["d6029da89ea9a04a68df9c3b2e6e5d479dda9c6f6f06fd5853110830727721a7", 1]],
+              "required_terms": [
+                {
+                  "column": 39073,
+                  "entries": [[81, 1], [86, 1], [126, -1], [131, -1], [324, 1], [329, 1], [369, -1], [374, -1]],
+                  "factors": [[0, 1, 0, 0, 1, 0, 0, 0, 0], [1, 0, 0, 0, 0, -1, 0, 0, 0], [1, 0, 0, 0, 0, 1, 0, 0, 0]],
+                  "spatial_class": "junction",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "c056b44eeb3f52f036e699051a7020924ad448421824cb517dcc0053d1831125"
+                }
+              ],
+              "produced_terms": [
+                {
+                  "column": 37048,
+                  "entries": [[81, 1], [86, 1], [126, -1], [131, -1], [243, -1], [248, -1], [288, 1], [293, 1]],
+                  "factors": [[0, 1, 0, -1, 0, 0, 0, 0, 0], [1, 0, 0, 0, 0, -1, 0, 0, 0], [1, 0, 0, 0, 0, 1, 0, 0, 0]],
+                  "spatial_class": "junction",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "4bf9aba0611a3ea260553c6e79df5cee4fd6df18558a46235b6e66de83a015e0"
+                },
+                {
+                  "column": 61348,
+                  "entries": [[243, 1], [248, 1], [288, -1], [293, -1], [324, 1], [329, 1], [369, -1], [374, -1]],
+                  "factors": [[0, 0, 0, 1, 1, 0, 0, 0, 0], [1, 0, 0, 0, 0, -1, 0, 0, 0], [1, 0, 0, 0, 0, 1, 0, 0, 0]],
+                  "spatial_class": "junction",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "d6029da89ea9a04a68df9c3b2e6e5d479dda9c6f6f06fd5853110830727721a7"
+                }
+              ],
+              "resource_ids": [],
+              "provenance_ids": ["c07f0629d0c22c8b68b1d22dc14c45d83bcb9ab51a14992b80ff832a78926b6b"],
+              "represented_service_ids": [],
+              "observational_byproducts": [],
+              "physical_cooutput_counter": [["4bf9aba0611a3ea260553c6e79df5cee4fd6df18558a46235b6e66de83a015e0", 1]],
+              "joint_realization_id": null,
+              "interface_width": 0,
+              "family_id": null,
+              "decoder_id": null,
+              "source_parameters": [],
+              "target_parameters": [],
+              "member_slot_ids": ["c07f0629d0c22c8b68b1d22dc14c45d83bcb9ab51a14992b80ff832a78926b6b"]
+            },
+            {
+              "schema": "plan28_bridge_node_v2",
+              "node_id": "852de009a3b24a393441afa6711509d3c61494bdf53086f6eaafd6d8eb1c612d",
+              "unit_id": "852de009a3b24a393441afa6711509d3c61494bdf53086f6eaafd6d8eb1c612d",
+              "operation_id": "11e3866a01c9cbb4b1fe4fb16798990f60fc460a12f33cf3a1b8c9c96cefe092",
+              "execution_ordinal": 10,
+              "role": "zero_relation",
+              "required_counter": [["4bf9aba0611a3ea260553c6e79df5cee4fd6df18558a46235b6e66de83a015e0", 1]],
+              "produced_counter": [["5758597bdac0a6c1d26caec86cc6ce80f3fd08d00b88867b762e9cc5a4dd1cf3", 1], ["6343fc9138f0232c4579e3c87fc1a5d3ba338fbae6dcb28db19ebaea1977745b", 1]],
+              "required_terms": [
+                {
+                  "column": 37048,
+                  "entries": [[81, 1], [86, 1], [126, -1], [131, -1], [243, -1], [248, -1], [288, 1], [293, 1]],
+                  "factors": [[0, 1, 0, -1, 0, 0, 0, 0, 0], [1, 0, 0, 0, 0, -1, 0, 0, 0], [1, 0, 0, 0, 0, 1, 0, 0, 0]],
+                  "spatial_class": "junction",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "4bf9aba0611a3ea260553c6e79df5cee4fd6df18558a46235b6e66de83a015e0"
+                }
+              ],
+              "produced_terms": [
+                {
+                  "column": 36958,
+                  "entries": [[81, 1], [86, 1], [108, 1], [113, 1], [243, -1], [248, -1], [270, -1], [275, -1]],
+                  "factors": [[0, -1, 0, 1, 0, 0, 0, 0, 0], [-1, 0, 0, -1, 0, 0, 0, 0, 0], [1, 0, 0, 0, 0, 1, 0, 0, 0]],
+                  "spatial_class": "junction",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "6343fc9138f0232c4579e3c87fc1a5d3ba338fbae6dcb28db19ebaea1977745b"
+                },
+                {
+                  "column": 37858,
+                  "entries": [[108, -1], [113, -1], [126, -1], [131, -1], [270, 1], [275, 1], [288, 1], [293, 1]],
+                  "factors": [[0, -1, 0, 1, 0, 0, 0, 0, 0], [0, 0, 0, -1, 0, -1, 0, 0, 0], [-1, 0, 0, 0, 0, -1, 0, 0, 0]],
+                  "spatial_class": "junction",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "5758597bdac0a6c1d26caec86cc6ce80f3fd08d00b88867b762e9cc5a4dd1cf3"
+                }
+              ],
+              "resource_ids": [],
+              "provenance_ids": [],
+              "represented_service_ids": [],
+              "observational_byproducts": [],
+              "physical_cooutput_counter": [],
+              "joint_realization_id": null,
+              "interface_width": 1,
+              "family_id": null,
+              "decoder_id": null,
+              "source_parameters": [],
+              "target_parameters": [],
+              "member_slot_ids": ["852de009a3b24a393441afa6711509d3c61494bdf53086f6eaafd6d8eb1c612d"]
+            },
+            {
+              "schema": "plan28_bridge_node_v2",
+              "node_id": "e1a9202bb4d73c89e800f0c688ae82f5809af87be599cd21624ce655eea2d490",
+              "unit_id": "e1a9202bb4d73c89e800f0c688ae82f5809af87be599cd21624ce655eea2d490",
+              "operation_id": "cc02d6741c325b0e15b1e41595534e84e082a58bbc9b9f52b5c8e6f4d6283206",
+              "execution_ordinal": 11,
+              "role": "zero_relation",
+              "required_counter": [["5758597bdac0a6c1d26caec86cc6ce80f3fd08d00b88867b762e9cc5a4dd1cf3", 1]],
+              "produced_counter": [["476dcea0eeaef14cfdc59d934d6eba849093e301fabfc628e2f61dabe1963bf9", 1], ["c7f2719a830eca93ef817cab043f765177ced6cda5889bc6280d5532d07921c1", 1]],
+              "required_terms": [
+                {
+                  "column": 37858,
+                  "entries": [[108, -1], [113, -1], [126, -1], [131, -1], [270, 1], [275, 1], [288, 1], [293, 1]],
+                  "factors": [[0, -1, 0, 1, 0, 0, 0, 0, 0], [0, 0, 0, -1, 0, -1, 0, 0, 0], [-1, 0, 0, 0, 0, -1, 0, 0, 0]],
+                  "spatial_class": "junction",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "5758597bdac0a6c1d26caec86cc6ce80f3fd08d00b88867b762e9cc5a4dd1cf3"
+                }
+              ],
+              "produced_terms": [
+                {
+                  "column": 39883,
+                  "entries": [[108, -1], [113, -1], [126, -1], [131, -1], [351, -1], [356, -1], [369, -1], [374, -1]],
+                  "factors": [[0, -1, 0, 0, -1, 0, 0, 0, 0], [0, 0, 0, -1, 0, -1, 0, 0, 0], [-1, 0, 0, 0, 0, -1, 0, 0, 0]],
+                  "spatial_class": "junction",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "c7f2719a830eca93ef817cab043f765177ced6cda5889bc6280d5532d07921c1"
+                },
+                {
+                  "column": 62158,
+                  "entries": [[270, 1], [275, 1], [288, 1], [293, 1], [351, 1], [356, 1], [369, 1], [374, 1]],
+                  "factors": [[0, 0, 0, 1, 1, 0, 0, 0, 0], [0, 0, 0, 1, 0, 1, 0, 0, 0], [1, 0, 0, 0, 0, 1, 0, 0, 0]],
+                  "spatial_class": "junction",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "476dcea0eeaef14cfdc59d934d6eba849093e301fabfc628e2f61dabe1963bf9"
+                }
+              ],
+              "resource_ids": [],
+              "provenance_ids": [],
+              "represented_service_ids": [],
+              "observational_byproducts": [],
+              "physical_cooutput_counter": [],
+              "joint_realization_id": null,
+              "interface_width": 1,
+              "family_id": null,
+              "decoder_id": null,
+              "source_parameters": [],
+              "target_parameters": [],
+              "member_slot_ids": ["e1a9202bb4d73c89e800f0c688ae82f5809af87be599cd21624ce655eea2d490"]
+            }
+          ],
+          "heights": [26, 27, 28, 29, 30, 29, 28, 29, 28, 29, 30, 31],
+          "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": true},
+          "uses": [
+            [[[-1, 73338]], 26],
+            [[[0, 0]], 27],
+            [[[1, 0]], 28],
+            [[[2, 1]], 29],
+            [[[3, 1]], 30],
+            [[[-1, 73427], [-1, 73742]], 29],
+            [[[4, 0], [3, 0]], 28],
+            [[[6, 0]], 29],
+            [[[2, 0], [7, 1]], 28],
+            [[[7, 0]], 29],
+            [[[9, 0]], 30],
+            [[[10, 1]], 31]
+          ]
+        },
+        [
+          [
+            [[[0, -1, 0, 0, -1, 0, 0, 0, 0], [-1, 0, 0, 0, 0, 1, 0, 0, 0], [0, 0, -1, -1, 0, 0, 0, 0, 0]], [[0, -1, 0, 0, -1, 0, 0, 0, 0], [-1, 0, 0, 0, 0, 1, 0, 0, 0], [0, 0, 1, 0, 0, -1, 0, 0, 0]]],
+            [[[0, -1, 0, 0, -1, 0, 0, 0, 0], [-1, 0, 0, 0, 0, 1, 0, 0, 0], [0, 0, 0, -1, 0, -1, 0, 0, 0]]]
+          ],
+          [
+            [[[0, 0, 0, 0, -1, 0, -1, 0, 0], [-1, 0, 0, -1, 0, 0, 0, 0, 0], [0, 0, 0, 1, 0, 0, 1, 0, 0]], [[0, 0, 0, 0, -1, 0, -1, 0, 0], [0, -1, 0, 1, 0, 0, 0, 0, 0], [0, 0, 0, 1, 0, 0, 1, 0, 0]]],
+            [[[0, 0, 0, 0, -1, 0, -1, 0, 0], [-1, -1, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 1, 0, 0, 1, 0, 0]]]
+          ]
+        ]
+      ],
+      "two/2": [
+        {
+          "steps": [
+            {
+              "schema": "plan28_bridge_node_v2",
+              "node_id": "fda663ffdb401a5af004c1d35252fccb1af68ca6234cd73020e70dde37f328f3",
+              "unit_id": "fda663ffdb401a5af004c1d35252fccb1af68ca6234cd73020e70dde37f328f3",
+              "operation_id": "0de789aca45f0e00854a2dc811f7f73184f0c9a2495c4537a97063481ef1fd38",
+              "execution_ordinal": 0,
+              "role": "zero_relation",
+              "required_counter": [["51a6474e21e527c812f9ca05fe326b6d2810f38dce052d6c2a135ab0917976ee", 1], ["e734ab0f4e53f04f702071535ec2f4644195a62d11b290805403935ee0846f82", 1]],
+              "produced_counter": [["a16f59ed3989ceb0c455ce00292944b3175948f1179026bbb7ab36e70476d63f", 1]],
+              "required_terms": [
+                {
+                  "column": 73427,
+                  "entries": [[327, 1], [330, 1], [354, 1], [357, 1], [489, 1], [492, 1], [516, 1], [519, 1]],
+                  "factors": [[0, 0, 0, 0, 1, 0, 1, 0, 0], [1, 0, 0, 1, 0, 0, 0, 0, 0], [0, 0, 0, 1, 0, 0, 1, 0, 0]],
+                  "spatial_class": "junction",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "e734ab0f4e53f04f702071535ec2f4644195a62d11b290805403935ee0846f82"
+                },
+                {
+                  "column": 73742,
+                  "entries": [[336, 1], [339, 1], [354, -1], [357, -1], [498, 1], [501, 1], [516, -1], [519, -1]],
+                  "factors": [[0, 0, 0, 0, 1, 0, 1, 0, 0], [0, 1, 0, -1, 0, 0, 0, 0, 0], [0, 0, 0, 1, 0, 0, 1, 0, 0]],
+                  "spatial_class": "junction",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "51a6474e21e527c812f9ca05fe326b6d2810f38dce052d6c2a135ab0917976ee"
+                }
+              ],
+              "produced_terms": [
+                {
+                  "column": 73337,
+                  "entries": [[327, 1], [330, 1], [336, 1], [339, 1], [489, 1], [492, 1], [498, 1], [501, 1]],
+                  "factors": [[0, 0, 0, 0, -1, 0, -1, 0, 0], [-1, -1, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 1, 0, 0, 1, 0, 0]],
+                  "spatial_class": "junction",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "a16f59ed3989ceb0c455ce00292944b3175948f1179026bbb7ab36e70476d63f"
+                }
+              ],
+              "resource_ids": [],
+              "provenance_ids": [],
+              "represented_service_ids": [],
+              "observational_byproducts": [],
+              "physical_cooutput_counter": [],
+              "joint_realization_id": null,
+              "interface_width": 1,
+              "family_id": null,
+              "decoder_id": null,
+              "source_parameters": [],
+              "target_parameters": [],
+              "member_slot_ids": ["fda663ffdb401a5af004c1d35252fccb1af68ca6234cd73020e70dde37f328f3"]
+            },
+            {
+              "schema": "plan28_bridge_node_v2",
+              "node_id": "06dd40fbbcf08c8652c8cab108f136c1c61f4a207ddf4a0d0dcb0b8ee42ad06d",
+              "unit_id": "06dd40fbbcf08c8652c8cab108f136c1c61f4a207ddf4a0d0dcb0b8ee42ad06d",
+              "operation_id": "88956b3bb0c57fc289476857209d866e1604b1357caaf5087769604bc53da8cd",
+              "execution_ordinal": 1,
+              "role": "zero_relation",
+              "required_counter": [["a16f59ed3989ceb0c455ce00292944b3175948f1179026bbb7ab36e70476d63f", 1]],
+              "produced_counter": [["2ba364aa109dddb9b96ea4c34b0ff7be53495b955faba26e0813c21760c88103", 1], ["37415abddc9e8c7a2f9e4b9ffb719fc45016aae56af009a6d95a383654f1c774", 1]],
+              "required_terms": [
+                {
+                  "column": 73337,
+                  "entries": [[327, 1], [330, 1], [336, 1], [339, 1], [489, 1], [492, 1], [498, 1], [501, 1]],
+                  "factors": [[0, 0, 0, 0, -1, 0, -1, 0, 0], [-1, -1, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 1, 0, 0, 1, 0, 0]],
+                  "spatial_class": "junction",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "a16f59ed3989ceb0c455ce00292944b3175948f1179026bbb7ab36e70476d63f"
+                }
+              ],
+              "produced_terms": [
+                {
+                  "column": 73517,
+                  "entries": [[327, 1], [330, 1], [372, -1], [375, -1], [489, 1], [492, 1], [534, -1], [537, -1]],
+                  "factors": [[0, 0, 0, 0, -1, 0, -1, 0, 0], [-1, 0, 0, 0, 0, 1, 0, 0, 0], [0, 0, 0, 1, 0, 0, 1, 0, 0]],
+                  "spatial_class": "junction",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "37415abddc9e8c7a2f9e4b9ffb719fc45016aae56af009a6d95a383654f1c774"
+                },
+                {
+                  "column": 73832,
+                  "entries": [[336, 1], [339, 1], [372, 1], [375, 1], [498, 1], [501, 1], [534, 1], [537, 1]],
+                  "factors": [[0, 0, 0, 0, -1, 0, -1, 0, 0], [0, -1, 0, 0, 0, -1, 0, 0, 0], [0, 0, 0, 1, 0, 0, 1, 0, 0]],
+                  "spatial_class": "junction",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "2ba364aa109dddb9b96ea4c34b0ff7be53495b955faba26e0813c21760c88103"
+                }
+              ],
+              "resource_ids": [],
+              "provenance_ids": [],
+              "represented_service_ids": [],
+              "observational_byproducts": [],
+              "physical_cooutput_counter": [],
+              "joint_realization_id": null,
+              "interface_width": 1,
+              "family_id": null,
+              "decoder_id": null,
+              "source_parameters": [],
+              "target_parameters": [],
+              "member_slot_ids": ["06dd40fbbcf08c8652c8cab108f136c1c61f4a207ddf4a0d0dcb0b8ee42ad06d"]
+            },
+            {
+              "schema": "plan28_bridge_node_v2",
+              "node_id": "e993d984f939be2c178b0dd641e579081dbae35ee42eafba09921e1e8a3eb32b",
+              "unit_id": "e993d984f939be2c178b0dd641e579081dbae35ee42eafba09921e1e8a3eb32b",
+              "operation_id": "4b407c7bb27d60a52710a55580a7e7aeb0537da67a53c066ca10cd17b4eebeb5",
+              "execution_ordinal": 2,
+              "role": "zero_relation",
+              "required_counter": [["37415abddc9e8c7a2f9e4b9ffb719fc45016aae56af009a6d95a383654f1c774", 1]],
+              "produced_counter": [["b2d3a076266f2f1370f71e93311f7625a0591e54121099caa3f982a50d94a8dd", 1], ["eaff79d0823583baeef8e8df342430024f623f2f3a37805c1f3f910c386f057a", 1]],
+              "required_terms": [
+                {
+                  "column": 73517,
+                  "entries": [[327, 1], [330, 1], [372, -1], [375, -1], [489, 1], [492, 1], [534, -1], [537, -1]],
+                  "factors": [[0, 0, 0, 0, -1, 0, -1, 0, 0], [-1, 0, 0, 0, 0, 1, 0, 0, 0], [0, 0, 0, 1, 0, 0, 1, 0, 0]],
+                  "spatial_class": "junction",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "37415abddc9e8c7a2f9e4b9ffb719fc45016aae56af009a6d95a383654f1c774"
+                }
+              ],
+              "produced_terms": [
+                {
+                  "column": 39092,
+                  "entries": [[84, 1], [87, 1], [129, -1], [132, -1], [327, 1], [330, 1], [372, -1], [375, -1]],
+                  "factors": [[0, -1, 0, 0, -1, 0, 0, 0, 0], [-1, 0, 0, 0, 0, 1, 0, 0, 0], [0, 0, 0, 1, 0, 0, 1, 0, 0]],
+                  "spatial_class": "junction",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "eaff79d0823583baeef8e8df342430024f623f2f3a37805c1f3f910c386f057a"
+                },
+                {
+                  "column": 43142,
+                  "entries": [[84, -1], [87, -1], [129, 1], [132, 1], [489, 1], [492, 1], [534, -1], [537, -1]],
+                  "factors": [[0, -1, 0, 0, 0, 0, 1, 0, 0], [-1, 0, 0, 0, 0, 1, 0, 0, 0], [0, 0, 0, -1, 0, 0, -1, 0, 0]],
+                  "spatial_class": "junction",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "b2d3a076266f2f1370f71e93311f7625a0591e54121099caa3f982a50d94a8dd"
+                }
+              ],
+              "resource_ids": [],
+              "provenance_ids": [],
+              "represented_service_ids": [],
+              "observational_byproducts": [],
+              "physical_cooutput_counter": [],
+              "joint_realization_id": null,
+              "interface_width": 1,
+              "family_id": null,
+              "decoder_id": null,
+              "source_parameters": [],
+              "target_parameters": [],
+              "member_slot_ids": ["e993d984f939be2c178b0dd641e579081dbae35ee42eafba09921e1e8a3eb32b"]
+            },
+            {
+              "schema": "plan28_bridge_node_v2",
+              "node_id": "a14fb1c4eb38e41898dbd3a883b88bfe18344e8ec02bff9b0bf0c49e0a80c02e",
+              "unit_id": "a14fb1c4eb38e41898dbd3a883b88bfe18344e8ec02bff9b0bf0c49e0a80c02e",
+              "operation_id": "1289741d9b7a2ee536c4e4684b963ceb954536a0eb68be3e7d2e1f636fa6431a",
+              "execution_ordinal": 3,
+              "role": "zero_relation",
+              "required_counter": [["eaff79d0823583baeef8e8df342430024f623f2f3a37805c1f3f910c386f057a", 1]],
+              "produced_counter": [["410d659e1c194dabaec906e128428e0530b31c486eab4e1ade740fed8d1932ab", 1], ["c95b7bb1edda8ccb648a20503c6a0f3257bae0e92bf054bf2eb819d088b7f139", 1]],
+              "required_terms": [
+                {
+                  "column": 39092,
+                  "entries": [[84, 1], [87, 1], [129, -1], [132, -1], [327, 1], [330, 1], [372, -1], [375, -1]],
+                  "factors": [[0, -1, 0, 0, -1, 0, 0, 0, 0], [-1, 0, 0, 0, 0, 1, 0, 0, 0], [0, 0, 0, 1, 0, 0, 1, 0, 0]],
+                  "spatial_class": "junction",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "eaff79d0823583baeef8e8df342430024f623f2f3a37805c1f3f910c386f057a"
+                }
+              ],
+              "produced_terms": [
+                {
+                  "column": 39084,
+                  "entries": [[83, -1], [84, 1], [128, 1], [129, -1], [326, -1], [327, 1], [371, 1], [372, -1]],
+                  "factors": [[0, -1, 0, 0, -1, 0, 0, 0, 0], [-1, 0, 0, 0, 0, 1, 0, 0, 0], [0, 0, -1, 1, 0, 0, 0, 0, 0]],
+                  "spatial_class": "junction",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "410d659e1c194dabaec906e128428e0530b31c486eab4e1ade740fed8d1932ab"
+                },
+                {
+                  "column": 39087,
+                  "entries": [[83, 1], [87, 1], [128, -1], [132, -1], [326, 1], [330, 1], [371, -1], [375, -1]],
+                  "factors": [[0, -1, 0, 0, -1, 0, 0, 0, 0], [-1, 0, 0, 0, 0, 1, 0, 0, 0], [0, 0, 1, 0, 0, 0, 1, 0, 0]],
+                  "spatial_class": "margin",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "c95b7bb1edda8ccb648a20503c6a0f3257bae0e92bf054bf2eb819d088b7f139"
+                }
+              ],
+              "resource_ids": [],
+              "provenance_ids": [],
+              "represented_service_ids": [],
+              "observational_byproducts": [],
+              "physical_cooutput_counter": [],
+              "joint_realization_id": null,
+              "interface_width": 1,
+              "family_id": null,
+              "decoder_id": null,
+              "source_parameters": [],
+              "target_parameters": [],
+              "member_slot_ids": ["a14fb1c4eb38e41898dbd3a883b88bfe18344e8ec02bff9b0bf0c49e0a80c02e"]
+            },
+            {
+              "schema": "plan28_bridge_node_v2",
+              "node_id": "e2367e11d0c7b092e4c86a6549b05dc7c02e14f9569ff36cbe8d15455a7059ce",
+              "unit_id": "e2367e11d0c7b092e4c86a6549b05dc7c02e14f9569ff36cbe8d15455a7059ce",
+              "operation_id": "adfe221b4de2f67b97b5347483cc30ae4f17c3f078fd8f741e99feb743f1c26f",
+              "execution_ordinal": 4,
+              "role": "zero_relation",
+              "required_counter": [["c95b7bb1edda8ccb648a20503c6a0f3257bae0e92bf054bf2eb819d088b7f139", 1]],
+              "produced_counter": [["274745f39f824ab0e1661e8f951348ae880c3de10a1b5d457518b7dc650b9bc4", 1], ["940d3235aa44bf825c56ef6788af73a88c7d8504642d81a99fe461c20623b8ea", 1]],
+              "required_terms": [
+                {
+                  "column": 39087,
+                  "entries": [[83, 1], [87, 1], [128, -1], [132, -1], [326, 1], [330, 1], [371, -1], [375, -1]],
+                  "factors": [[0, -1, 0, 0, -1, 0, 0, 0, 0], [-1, 0, 0, 0, 0, 1, 0, 0, 0], [0, 0, 1, 0, 0, 0, 1, 0, 0]],
+                  "spatial_class": "margin",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "c95b7bb1edda8ccb648a20503c6a0f3257bae0e92bf054bf2eb819d088b7f139"
+                }
+              ],
+              "produced_terms": [
+                {
+                  "column": 39070,
+                  "entries": [[81, 1], [83, 1], [126, -1], [128, -1], [324, 1], [326, 1], [369, -1], [371, -1]],
+                  "factors": [[0, 1, 0, 0, 1, 0, 0, 0, 0], [1, 0, 0, 0, 0, -1, 0, 0, 0], [1, 0, 1, 0, 0, 0, 0, 0, 0]],
+                  "spatial_class": "junction",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "274745f39f824ab0e1661e8f951348ae880c3de10a1b5d457518b7dc650b9bc4"
+                },
+                {
+                  "column": 39074,
+                  "entries": [[81, -1], [87, 1], [126, 1], [132, -1], [324, -1], [330, 1], [369, 1], [375, -1]],
+                  "factors": [[0, -1, 0, 0, -1, 0, 0, 0, 0], [-1, 0, 0, 0, 0, 1, 0, 0, 0], [-1, 0, 0, 0, 0, 0, 1, 0, 0]],
+                  "spatial_class": "junction",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "940d3235aa44bf825c56ef6788af73a88c7d8504642d81a99fe461c20623b8ea"
+                }
+              ],
+              "resource_ids": [],
+              "provenance_ids": [],
+              "represented_service_ids": [],
+              "observational_byproducts": [],
+              "physical_cooutput_counter": [],
+              "joint_realization_id": null,
+              "interface_width": 1,
+              "family_id": null,
+              "decoder_id": null,
+              "source_parameters": [],
+              "target_parameters": [],
+              "member_slot_ids": ["e2367e11d0c7b092e4c86a6549b05dc7c02e14f9569ff36cbe8d15455a7059ce"]
+            },
+            {
+              "schema": "plan28_bridge_node_v2",
+              "node_id": "89667a0b2c12ab8d2754d94b7de2249b20db4754c1a44565c27d40d7aac29766",
+              "unit_id": "89667a0b2c12ab8d2754d94b7de2249b20db4754c1a44565c27d40d7aac29766",
+              "operation_id": "d8f0d132cb6ce0016082d8b26727a4c44511cfeb29924e56ca6ebf96a61e05ba",
+              "execution_ordinal": 1,
+              "role": "fixed_service",
+              "required_counter": [["274745f39f824ab0e1661e8f951348ae880c3de10a1b5d457518b7dc650b9bc4", 1]],
+              "produced_counter": [["c056b44eeb3f52f036e699051a7020924ad448421824cb517dcc0053d1831125", 1], ["df69b5f6d821050e66ac2951d68766dfb4deb32287b75ec829d5a9f85df5f82b", 1]],
+              "required_terms": [
+                {
+                  "column": 39070,
+                  "entries": [[81, 1], [83, 1], [126, -1], [128, -1], [324, 1], [326, 1], [369, -1], [371, -1]],
+                  "factors": [[0, 1, 0, 0, 1, 0, 0, 0, 0], [1, 0, 0, 0, 0, -1, 0, 0, 0], [1, 0, 1, 0, 0, 0, 0, 0, 0]],
+                  "spatial_class": "junction",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "274745f39f824ab0e1661e8f951348ae880c3de10a1b5d457518b7dc650b9bc4"
+                }
+              ],
+              "produced_terms": [
+                {
+                  "column": 39073,
+                  "entries": [[81, 1], [86, 1], [126, -1], [131, -1], [324, 1], [329, 1], [369, -1], [374, -1]],
+                  "factors": [[0, 1, 0, 0, 1, 0, 0, 0, 0], [1, 0, 0, 0, 0, -1, 0, 0, 0], [1, 0, 0, 0, 0, 1, 0, 0, 0]],
+                  "spatial_class": "junction",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "c056b44eeb3f52f036e699051a7020924ad448421824cb517dcc0053d1831125"
+                },
+                {
+                  "column": 39086,
+                  "entries": [[83, 1], [86, -1], [128, -1], [131, 1], [326, 1], [329, -1], [371, -1], [374, 1]],
+                  "factors": [[0, 1, 0, 0, 1, 0, 0, 0, 0], [1, 0, 0, 0, 0, -1, 0, 0, 0], [0, 0, 1, 0, 0, -1, 0, 0, 0]],
+                  "spatial_class": "margin",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "df69b5f6d821050e66ac2951d68766dfb4deb32287b75ec829d5a9f85df5f82b"
+                }
+              ],
+              "resource_ids": [],
+              "provenance_ids": [
+                "5f498beb2ec9905339f6af14ce203739619b285d03d792fc1b526eaa06cdb02d",
+                "8e4bd70d262f1c80f17833c151520774068a3a47137fbdfe800a06a38814bac7",
+                "bc364f348f58f37672f92a299851a5eab255e7460f87ca5c5fb8dea218ee747a",
+                "ec09a83242e19664ed48fc0a8aac4600a195ec673c3d3955dd5e4e9c96101442"
+              ],
+              "represented_service_ids": ["e98b458234390ad51d6fbff49b400a5a9976de4a38248efbba9cddbdfebf6ede"],
+              "observational_byproducts": [],
+              "physical_cooutput_counter": [],
+              "joint_realization_id": null,
+              "interface_width": 0,
+              "family_id": null,
+              "decoder_id": null,
+              "source_parameters": [],
+              "target_parameters": [],
+              "member_slot_ids": ["89667a0b2c12ab8d2754d94b7de2249b20db4754c1a44565c27d40d7aac29766"]
+            },
+            {
+              "schema": "plan28_bridge_node_v2",
+              "node_id": "2166c22e1a59ffcb8cb8fcf805a5a4e9851de5d8e296f31628a4ccb64ce28ab4",
+              "unit_id": "2166c22e1a59ffcb8cb8fcf805a5a4e9851de5d8e296f31628a4ccb64ce28ab4",
+              "operation_id": "7f264c1a0d9433c6d4dabe2b64e658376376a2a7a1a5ace699f9e9eb630a6e08",
+              "execution_ordinal": 2,
+              "role": "fixed_service",
+              "required_counter": [["c056b44eeb3f52f036e699051a7020924ad448421824cb517dcc0053d1831125", 1], ["df69b5f6d821050e66ac2951d68766dfb4deb32287b75ec829d5a9f85df5f82b", 1]],
+              "produced_counter": [["274745f39f824ab0e1661e8f951348ae880c3de10a1b5d457518b7dc650b9bc4", 1]],
+              "required_terms": [
+                {
+                  "column": 39073,
+                  "entries": [[81, 1], [86, 1], [126, -1], [131, -1], [324, 1], [329, 1], [369, -1], [374, -1]],
+                  "factors": [[0, 1, 0, 0, 1, 0, 0, 0, 0], [1, 0, 0, 0, 0, -1, 0, 0, 0], [1, 0, 0, 0, 0, 1, 0, 0, 0]],
+                  "spatial_class": "junction",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "c056b44eeb3f52f036e699051a7020924ad448421824cb517dcc0053d1831125"
+                },
+                {
+                  "column": 39086,
+                  "entries": [[83, 1], [86, -1], [128, -1], [131, 1], [326, 1], [329, -1], [371, -1], [374, 1]],
+                  "factors": [[0, 1, 0, 0, 1, 0, 0, 0, 0], [1, 0, 0, 0, 0, -1, 0, 0, 0], [0, 0, 1, 0, 0, -1, 0, 0, 0]],
+                  "spatial_class": "margin",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "df69b5f6d821050e66ac2951d68766dfb4deb32287b75ec829d5a9f85df5f82b"
+                }
+              ],
+              "produced_terms": [
+                {
+                  "column": 39070,
+                  "entries": [[81, 1], [83, 1], [126, -1], [128, -1], [324, 1], [326, 1], [369, -1], [371, -1]],
+                  "factors": [[0, 1, 0, 0, 1, 0, 0, 0, 0], [1, 0, 0, 0, 0, -1, 0, 0, 0], [1, 0, 1, 0, 0, 0, 0, 0, 0]],
+                  "spatial_class": "junction",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "274745f39f824ab0e1661e8f951348ae880c3de10a1b5d457518b7dc650b9bc4"
+                }
+              ],
+              "resource_ids": [],
+              "provenance_ids": [
+                "5f498beb2ec9905339f6af14ce203739619b285d03d792fc1b526eaa06cdb02d",
+                "8e4bd70d262f1c80f17833c151520774068a3a47137fbdfe800a06a38814bac7",
+                "bc364f348f58f37672f92a299851a5eab255e7460f87ca5c5fb8dea218ee747a",
+                "ec09a83242e19664ed48fc0a8aac4600a195ec673c3d3955dd5e4e9c96101442"
+              ],
+              "represented_service_ids": ["e13ff9fd18c4de998472c0adc9fb099487fb676dbf5cbbf82392d3752191146e"],
+              "observational_byproducts": [],
+              "physical_cooutput_counter": [],
+              "joint_realization_id": null,
+              "interface_width": 0,
+              "family_id": null,
+              "decoder_id": null,
+              "source_parameters": [],
+              "target_parameters": [],
+              "member_slot_ids": ["2166c22e1a59ffcb8cb8fcf805a5a4e9851de5d8e296f31628a4ccb64ce28ab4"]
+            },
+            {
+              "schema": "plan28_bridge_node_v2",
+              "node_id": "f56e80a9468ad11a278e4723dec4077653fe8d0b3efc9b8579aafade27226b72",
+              "unit_id": "f56e80a9468ad11a278e4723dec4077653fe8d0b3efc9b8579aafade27226b72",
+              "operation_id": "dc18f22ccb94fb9fbb6d11055e9d49b0525a9f9476ee9482610a7009f6128806",
+              "execution_ordinal": 7,
+              "role": "zero_relation",
+              "required_counter": [["274745f39f824ab0e1661e8f951348ae880c3de10a1b5d457518b7dc650b9bc4", 1], ["410d659e1c194dabaec906e128428e0530b31c486eab4e1ade740fed8d1932ab", 1]],
+              "produced_counter": [["24738979c7d938b023a2d44f5f570e4fd63a0f68da0c7f7cffc025e8c1172a7c", 1]],
+              "required_terms": [
+                {
+                  "column": 39070,
+                  "entries": [[81, 1], [83, 1], [126, -1], [128, -1], [324, 1], [326, 1], [369, -1], [371, -1]],
+                  "factors": [[0, 1, 0, 0, 1, 0, 0, 0, 0], [1, 0, 0, 0, 0, -1, 0, 0, 0], [1, 0, 1, 0, 0, 0, 0, 0, 0]],
+                  "spatial_class": "junction",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "274745f39f824ab0e1661e8f951348ae880c3de10a1b5d457518b7dc650b9bc4"
+                },
+                {
+                  "column": 39084,
+                  "entries": [[83, -1], [84, 1], [128, 1], [129, -1], [326, -1], [327, 1], [371, 1], [372, -1]],
+                  "factors": [[0, -1, 0, 0, -1, 0, 0, 0, 0], [-1, 0, 0, 0, 0, 1, 0, 0, 0], [0, 0, -1, 1, 0, 0, 0, 0, 0]],
+                  "spatial_class": "junction",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "410d659e1c194dabaec906e128428e0530b31c486eab4e1ade740fed8d1932ab"
+                }
+              ],
+              "produced_terms": [
+                {
+                  "column": 39071,
+                  "entries": [[81, 1], [84, 1], [126, -1], [129, -1], [324, 1], [327, 1], [369, -1], [372, -1]],
+                  "factors": [[0, -1, 0, 0, -1, 0, 0, 0, 0], [-1, 0, 0, 0, 0, 1, 0, 0, 0], [1, 0, 0, 1, 0, 0, 0, 0, 0]],
+                  "spatial_class": "junction",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "24738979c7d938b023a2d44f5f570e4fd63a0f68da0c7f7cffc025e8c1172a7c"
+                }
+              ],
+              "resource_ids": [],
+              "provenance_ids": [],
+              "represented_service_ids": [],
+              "observational_byproducts": [],
+              "physical_cooutput_counter": [],
+              "joint_realization_id": null,
+              "interface_width": 1,
+              "family_id": null,
+              "decoder_id": null,
+              "source_parameters": [],
+              "target_parameters": [],
+              "member_slot_ids": ["f56e80a9468ad11a278e4723dec4077653fe8d0b3efc9b8579aafade27226b72"]
+            },
+            {
+              "schema": "plan28_bridge_node_v2",
+              "node_id": "1c294b4f05ba0690857936f1bbf4be8ddf41fe25feb8de7947edb2072a4e7fbb",
+              "unit_id": "1c294b4f05ba0690857936f1bbf4be8ddf41fe25feb8de7947edb2072a4e7fbb",
+              "operation_id": "56a227cf35c9b7b72d49b53eeac52a0e21d9e869476f29d17b7765bf8111c5fb",
+              "execution_ordinal": 8,
+              "role": "zero_relation",
+              "required_counter": [["24738979c7d938b023a2d44f5f570e4fd63a0f68da0c7f7cffc025e8c1172a7c", 1]],
+              "produced_counter": [["383f7e8837d0d5756ee18a4741762fa528196d437d6e7eb85c784c770380e0d5", 1], ["c056b44eeb3f52f036e699051a7020924ad448421824cb517dcc0053d1831125", 1]],
+              "required_terms": [
+                {
+                  "column": 39071,
+                  "entries": [[81, 1], [84, 1], [126, -1], [129, -1], [324, 1], [327, 1], [369, -1], [372, -1]],
+                  "factors": [[0, -1, 0, 0, -1, 0, 0, 0, 0], [-1, 0, 0, 0, 0, 1, 0, 0, 0], [1, 0, 0, 1, 0, 0, 0, 0, 0]],
+                  "spatial_class": "junction",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "24738979c7d938b023a2d44f5f570e4fd63a0f68da0c7f7cffc025e8c1172a7c"
+                }
+              ],
+              "produced_terms": [
+                {
+                  "column": 39073,
+                  "entries": [[81, 1], [86, 1], [126, -1], [131, -1], [324, 1], [329, 1], [369, -1], [374, -1]],
+                  "factors": [[0, 1, 0, 0, 1, 0, 0, 0, 0], [1, 0, 0, 0, 0, -1, 0, 0, 0], [1, 0, 0, 0, 0, 1, 0, 0, 0]],
+                  "spatial_class": "junction",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "c056b44eeb3f52f036e699051a7020924ad448421824cb517dcc0053d1831125"
+                },
+                {
+                  "column": 39091,
+                  "entries": [[84, 1], [86, -1], [129, -1], [131, 1], [327, 1], [329, -1], [372, -1], [374, 1]],
+                  "factors": [[0, -1, 0, 0, -1, 0, 0, 0, 0], [-1, 0, 0, 0, 0, 1, 0, 0, 0], [0, 0, 0, 1, 0, -1, 0, 0, 0]],
+                  "spatial_class": "junction",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "383f7e8837d0d5756ee18a4741762fa528196d437d6e7eb85c784c770380e0d5"
+                }
+              ],
+              "resource_ids": [],
+              "provenance_ids": [],
+              "represented_service_ids": [],
+              "observational_byproducts": [],
+              "physical_cooutput_counter": [],
+              "joint_realization_id": null,
+              "interface_width": 1,
+              "family_id": null,
+              "decoder_id": null,
+              "source_parameters": [],
+              "target_parameters": [],
+              "member_slot_ids": ["1c294b4f05ba0690857936f1bbf4be8ddf41fe25feb8de7947edb2072a4e7fbb"]
+            },
+            {
+              "schema": "plan28_bridge_node_v2",
+              "node_id": "e4773b973fea4fae36620c24421192f54571d1c6db8679fea48e0bf2c29fb3ef",
+              "unit_id": "e4773b973fea4fae36620c24421192f54571d1c6db8679fea48e0bf2c29fb3ef",
+              "operation_id": "c07f0629d0c22c8b68b1d22dc14c45d83bcb9ab51a14992b80ff832a78926b6b",
+              "execution_ordinal": 0,
+              "role": "target_relation",
+              "required_counter": [["c056b44eeb3f52f036e699051a7020924ad448421824cb517dcc0053d1831125", 1]],
+              "produced_counter": [["4bf9aba0611a3ea260553c6e79df5cee4fd6df18558a46235b6e66de83a015e0", 1], ["d6029da89ea9a04a68df9c3b2e6e5d479dda9c6f6f06fd5853110830727721a7", 1]],
+              "required_terms": [
+                {
+                  "column": 39073,
+                  "entries": [[81, 1], [86, 1], [126, -1], [131, -1], [324, 1], [329, 1], [369, -1], [374, -1]],
+                  "factors": [[0, 1, 0, 0, 1, 0, 0, 0, 0], [1, 0, 0, 0, 0, -1, 0, 0, 0], [1, 0, 0, 0, 0, 1, 0, 0, 0]],
+                  "spatial_class": "junction",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "c056b44eeb3f52f036e699051a7020924ad448421824cb517dcc0053d1831125"
+                }
+              ],
+              "produced_terms": [
+                {
+                  "column": 37048,
+                  "entries": [[81, 1], [86, 1], [126, -1], [131, -1], [243, -1], [248, -1], [288, 1], [293, 1]],
+                  "factors": [[0, 1, 0, -1, 0, 0, 0, 0, 0], [1, 0, 0, 0, 0, -1, 0, 0, 0], [1, 0, 0, 0, 0, 1, 0, 0, 0]],
+                  "spatial_class": "junction",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "4bf9aba0611a3ea260553c6e79df5cee4fd6df18558a46235b6e66de83a015e0"
+                },
+                {
+                  "column": 61348,
+                  "entries": [[243, 1], [248, 1], [288, -1], [293, -1], [324, 1], [329, 1], [369, -1], [374, -1]],
+                  "factors": [[0, 0, 0, 1, 1, 0, 0, 0, 0], [1, 0, 0, 0, 0, -1, 0, 0, 0], [1, 0, 0, 0, 0, 1, 0, 0, 0]],
+                  "spatial_class": "junction",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "d6029da89ea9a04a68df9c3b2e6e5d479dda9c6f6f06fd5853110830727721a7"
+                }
+              ],
+              "resource_ids": [],
+              "provenance_ids": ["c07f0629d0c22c8b68b1d22dc14c45d83bcb9ab51a14992b80ff832a78926b6b"],
+              "represented_service_ids": [],
+              "observational_byproducts": [],
+              "physical_cooutput_counter": [["4bf9aba0611a3ea260553c6e79df5cee4fd6df18558a46235b6e66de83a015e0", 1]],
+              "joint_realization_id": null,
+              "interface_width": 0,
+              "family_id": null,
+              "decoder_id": null,
+              "source_parameters": [],
+              "target_parameters": [],
+              "member_slot_ids": ["c07f0629d0c22c8b68b1d22dc14c45d83bcb9ab51a14992b80ff832a78926b6b"]
+            },
+            {
+              "schema": "plan28_bridge_node_v2",
+              "node_id": "852de009a3b24a393441afa6711509d3c61494bdf53086f6eaafd6d8eb1c612d",
+              "unit_id": "852de009a3b24a393441afa6711509d3c61494bdf53086f6eaafd6d8eb1c612d",
+              "operation_id": "11e3866a01c9cbb4b1fe4fb16798990f60fc460a12f33cf3a1b8c9c96cefe092",
+              "execution_ordinal": 10,
+              "role": "zero_relation",
+              "required_counter": [["4bf9aba0611a3ea260553c6e79df5cee4fd6df18558a46235b6e66de83a015e0", 1]],
+              "produced_counter": [["5758597bdac0a6c1d26caec86cc6ce80f3fd08d00b88867b762e9cc5a4dd1cf3", 1], ["6343fc9138f0232c4579e3c87fc1a5d3ba338fbae6dcb28db19ebaea1977745b", 1]],
+              "required_terms": [
+                {
+                  "column": 37048,
+                  "entries": [[81, 1], [86, 1], [126, -1], [131, -1], [243, -1], [248, -1], [288, 1], [293, 1]],
+                  "factors": [[0, 1, 0, -1, 0, 0, 0, 0, 0], [1, 0, 0, 0, 0, -1, 0, 0, 0], [1, 0, 0, 0, 0, 1, 0, 0, 0]],
+                  "spatial_class": "junction",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "4bf9aba0611a3ea260553c6e79df5cee4fd6df18558a46235b6e66de83a015e0"
+                }
+              ],
+              "produced_terms": [
+                {
+                  "column": 36958,
+                  "entries": [[81, 1], [86, 1], [108, 1], [113, 1], [243, -1], [248, -1], [270, -1], [275, -1]],
+                  "factors": [[0, -1, 0, 1, 0, 0, 0, 0, 0], [-1, 0, 0, -1, 0, 0, 0, 0, 0], [1, 0, 0, 0, 0, 1, 0, 0, 0]],
+                  "spatial_class": "junction",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "6343fc9138f0232c4579e3c87fc1a5d3ba338fbae6dcb28db19ebaea1977745b"
+                },
+                {
+                  "column": 37858,
+                  "entries": [[108, -1], [113, -1], [126, -1], [131, -1], [270, 1], [275, 1], [288, 1], [293, 1]],
+                  "factors": [[0, -1, 0, 1, 0, 0, 0, 0, 0], [0, 0, 0, -1, 0, -1, 0, 0, 0], [-1, 0, 0, 0, 0, -1, 0, 0, 0]],
+                  "spatial_class": "junction",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "5758597bdac0a6c1d26caec86cc6ce80f3fd08d00b88867b762e9cc5a4dd1cf3"
+                }
+              ],
+              "resource_ids": [],
+              "provenance_ids": [],
+              "represented_service_ids": [],
+              "observational_byproducts": [],
+              "physical_cooutput_counter": [],
+              "joint_realization_id": null,
+              "interface_width": 1,
+              "family_id": null,
+              "decoder_id": null,
+              "source_parameters": [],
+              "target_parameters": [],
+              "member_slot_ids": ["852de009a3b24a393441afa6711509d3c61494bdf53086f6eaafd6d8eb1c612d"]
+            },
+            {
+              "schema": "plan28_bridge_node_v2",
+              "node_id": "e1a9202bb4d73c89e800f0c688ae82f5809af87be599cd21624ce655eea2d490",
+              "unit_id": "e1a9202bb4d73c89e800f0c688ae82f5809af87be599cd21624ce655eea2d490",
+              "operation_id": "cc02d6741c325b0e15b1e41595534e84e082a58bbc9b9f52b5c8e6f4d6283206",
+              "execution_ordinal": 11,
+              "role": "zero_relation",
+              "required_counter": [["5758597bdac0a6c1d26caec86cc6ce80f3fd08d00b88867b762e9cc5a4dd1cf3", 1]],
+              "produced_counter": [["476dcea0eeaef14cfdc59d934d6eba849093e301fabfc628e2f61dabe1963bf9", 1], ["c7f2719a830eca93ef817cab043f765177ced6cda5889bc6280d5532d07921c1", 1]],
+              "required_terms": [
+                {
+                  "column": 37858,
+                  "entries": [[108, -1], [113, -1], [126, -1], [131, -1], [270, 1], [275, 1], [288, 1], [293, 1]],
+                  "factors": [[0, -1, 0, 1, 0, 0, 0, 0, 0], [0, 0, 0, -1, 0, -1, 0, 0, 0], [-1, 0, 0, 0, 0, -1, 0, 0, 0]],
+                  "spatial_class": "junction",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "5758597bdac0a6c1d26caec86cc6ce80f3fd08d00b88867b762e9cc5a4dd1cf3"
+                }
+              ],
+              "produced_terms": [
+                {
+                  "column": 39883,
+                  "entries": [[108, -1], [113, -1], [126, -1], [131, -1], [351, -1], [356, -1], [369, -1], [374, -1]],
+                  "factors": [[0, -1, 0, 0, -1, 0, 0, 0, 0], [0, 0, 0, -1, 0, -1, 0, 0, 0], [-1, 0, 0, 0, 0, -1, 0, 0, 0]],
+                  "spatial_class": "junction",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "c7f2719a830eca93ef817cab043f765177ced6cda5889bc6280d5532d07921c1"
+                },
+                {
+                  "column": 62158,
+                  "entries": [[270, 1], [275, 1], [288, 1], [293, 1], [351, 1], [356, 1], [369, 1], [374, 1]],
+                  "factors": [[0, 0, 0, 1, 1, 0, 0, 0, 0], [0, 0, 0, 1, 0, 1, 0, 0, 0], [1, 0, 0, 0, 0, 1, 0, 0, 0]],
+                  "spatial_class": "junction",
+                  "profile": "222",
+                  "flexible": false,
+                  "term_sha256": "476dcea0eeaef14cfdc59d934d6eba849093e301fabfc628e2f61dabe1963bf9"
+                }
+              ],
+              "resource_ids": [],
+              "provenance_ids": [],
+              "represented_service_ids": [],
+              "observational_byproducts": [],
+              "physical_cooutput_counter": [],
+              "joint_realization_id": null,
+              "interface_width": 1,
+              "family_id": null,
+              "decoder_id": null,
+              "source_parameters": [],
+              "target_parameters": [],
+              "member_slot_ids": ["e1a9202bb4d73c89e800f0c688ae82f5809af87be599cd21624ce655eea2d490"]
+            }
+          ],
+          "heights": [24, 25, 26, 27, 28, 29, 28, 27, 28, 29, 30, 31],
+          "guards": {"target_from_designated_g": true, "protected_preserved": true, "anchor_preserved": true, "resource_unique": true, "r2_ready": true},
+          "uses": [
+            [[[-1, 73427], [-1, 73742]], 24],
+            [[[0, 0]], 25],
+            [[[1, 0]], 26],
+            [[[2, 0]], 27],
+            [[[3, 1]], 28],
+            [[[4, 0]], 29],
+            [[[5, 0], [5, 1]], 28],
+            [[[6, 0], [3, 0]], 27],
+            [[[7, 0]], 28],
+            [[[8, 0]], 29],
+            [[[9, 0]], 30],
+            [[[10, 1]], 31]
+          ]
+        },
+        [
+          [
+            [[[0, -1, 0, 0, -1, 0, 0, 0, 0], [-1, 0, 0, 0, 0, 1, 0, 0, 0], [0, 0, -1, 1, 0, 0, 0, 0, 0]], [[0, -1, 0, 0, -1, 0, 0, 0, 0], [-1, 0, 0, 0, 0, 1, 0, 0, 0], [1, 0, 1, 0, 0, 0, 0, 0, 0]]],
+            [[[0, -1, 0, 0, -1, 0, 0, 0, 0], [-1, 0, 0, 0, 0, 1, 0, 0, 0], [1, 0, 0, 1, 0, 0, 0, 0, 0]]]
+          ],
+          [
+            [[[0, 0, 0, 0, -1, 0, -1, 0, 0], [-1, 0, 0, -1, 0, 0, 0, 0, 0], [0, 0, 0, 1, 0, 0, 1, 0, 0]], [[0, 0, 0, 0, -1, 0, -1, 0, 0], [0, -1, 0, 1, 0, 0, 0, 0, 0], [0, 0, 0, 1, 0, 0, 1, 0, 0]]],
+            [[[0, 0, 0, 0, -1, 0, -1, 0, 0], [-1, -1, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 1, 0, 0, 1, 0, 0]]]
+          ]
+        ]
+      ]
+    },
+    "drop": {"outside": 1522, "span": 180, "ready": 4}
+  },
+  "control": [[[1, 2, 3, 0], 4]],
+  "one": {
+    "YZQ": {"paths": 188, "unique": 188, "distinct": 48, "oriented": 672},
+    "YZP": {"paths": 28, "unique": 28},
+    "YQ-AZ": {"paths": 412, "unique": 412, "distinct": 64, "oriented": 896, "offered": 2},
+    "YZ-AP": {"paths": 56, "unique": 56, "distinct": 16, "oriented": 224},
+    "P-AYZ": {"paths": 1980, "unique": 1980, "distinct": 114, "oriented": 1596},
+    "Y-APZ": {"paths": 144, "unique": 144}
+  },
+  "logs": [["literal/1", [[5, 6], [6, null]]], ["literal/0", [[5, null], [8, null]]], ["two/2", [[0, 1], [7, 8]]]]
+}

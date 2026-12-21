@@ -1,0 +1,20 @@
+{
+  "counts": {"conflicts": 100580, "trials": 63608, "passed": 248},
+  "sizes": {"127": 93340, "63": 362},
+  "distinct": 93702,
+  "directions": 11876986,
+  "hosts": {
+    "courtois-bard-hulme": 16091,
+    "courtois-bard-hulme-edit": 17148,
+    "oh-kim-moon": 14435,
+    "oh-kim-moon-edit": 6454,
+    "smirnov": 7281,
+    "smirnov-edit": 6443,
+    "smirnov-0": 4068,
+    "smirnov-1": 7519,
+    "smirnov-2": 2801,
+    "smirnov-3": 4971,
+    "smirnov-4": 2917,
+    "smirnov-5": 3574
+  }
+}

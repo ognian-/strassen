@@ -1,0 +1,13 @@
+{
+  "budget": 56,
+  "cap": 500000,
+  "results": [
+    {"edit": 0, "possible": [92, 105], "trials": [0, 0, 0], "survivors": [], "remaining": []},
+    {"edit": 1, "possible": [152, 281], "trials": [0, 0, 0], "survivors": [], "remaining": []},
+    {"edit": 2, "possible": [152, 141], "trials": [0, 0, 0], "survivors": [], "remaining": []},
+    {"edit": 3, "possible": [110, 162], "trials": [0, 0, 0], "survivors": [], "remaining": [[99, 64]]},
+    {"edit": 4, "possible": [74, 122], "trials": [0, 0, 0], "survivors": [], "remaining": []},
+    {"edit": 6, "possible": [102, 120], "trials": [0, 0, 0], "survivors": [], "remaining": []},
+    {"edit": 7, "possible": [152, 193], "trials": [0, 0, 0], "survivors": [], "remaining": []}
+  ]
+}

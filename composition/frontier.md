@@ -29,6 +29,8 @@ I compared the plans, main reports, mathematical companions and executable panel
 | [XXVI scope extension](campaign26_search.md) and [proofs](campaign26_knots.md) | Restore `knots` for braid representations, closure recovery and integral planar geometry. Add `search` for sufficient information, transition rules and verifiable costs across domains. The register grows from 39 to 41. |
 | [XXVI](campaign26.md) → [XXVII proposal](campaign27_plan.md) | All 41 lines continue in 58 panels. Sharp crossing prices and the Catalan cover theorem connect closure measurements to decision costs. Conflicts between saved bases and the lift exclusions motivate changing quotient expressions. |
 | [XXVII](campaign27.md) → [XXVIII proposal](campaign28_plan.md) | All 41 lines continue in 72 panels. Three shortest Jones histories share a decision and lose their count label under every cyclic sum. Simultaneous successors close union menu eight. The next tests ask what remains achievable when a future probe, return or edit is externally forced. |
+| [XXVIII interruption checkpoint](campaign28_checkpoint.md) | The checkpoint records the 65 readable results and unfinished searches found during recovery. |
+| [XXVIII](campaign28.md) → [XXIX proposal](campaign29_plan.md) | All 41 lines continue in 76 panels. The adaptive knot bound, shared selector prices, pre-edit order tests and direct matrix replay distinguish a common present answer from one that survives a forced successor. Six one-refill controller cases close. |
 
 ## Decisions by question
 
