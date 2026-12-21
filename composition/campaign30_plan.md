@@ -4,6 +4,8 @@
 
 Begin with the four gaps in the repeated-letter tables, the six remaining Jones insertions and the extra slot paid by the shared EML intersection. For each, save a literal witness or an address for every open branch. Freeze the legal actions, tariffs, training and held-out populations before pricing. Separate physical feasibility, exclusion under a specified model and prediction on new data.
 
+The [Collatz pilot](campaign30_collatz.md) proposes an additional experiment across the existing assignments. Compare recognizing a supplied path with finding an attachment for a given integer. Keep the ordinary clock, integer range and possible parent sets fixed when comparing algorithms.
+
 ## What are the new deep connections between the recurring lines that the past campaigns revealed?
 
 1. **Can one state receive two different sets of histories?** The [RDIC overlap](campaign29_geometry.md) removes one physical and two role states. In contrast, forbidding the fold pair $\{391,422\}$ costs two states. Try packet coloring with that pair mandatory, then transfer a minimal conflicting set of requests back to RDIC with another reset. Reject a cover when any legal whole image cannot be routed. Compare with exhaustive small instances in both directions.
