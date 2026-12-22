@@ -124,6 +124,13 @@ def extend(times, tail=None, end=1024):
                         r[0] for r in control39("nine").get(k, []) if r[1] == tag
                     ]
                     start = 1664
+                if end > 1792:
+                    from ..fortyone.common import get as control40
+
+                    assert a[1664:1792] == [
+                        r[0] for r in control40("nine").get(k, []) if r[1] == tag
+                    ]
+                    start = 1792
                 for m in a[start:]:
                     assert m not in prev
                     tags[k][m] = tag

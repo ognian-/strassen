@@ -7,12 +7,13 @@ from operator import or_
 from ..thirty.union import maximal, u
 
 
-def solve(t, states, rules, catalogue=False):
+def solve(t, states, rules, catalogue=False, record_destinations=False):
     answers = []
 
     def extend(held, steps, target, say, ask):
         groups = defaultdict(list)
         arrivals = defaultdict(list)
+        destinations = defaultdict(list)
         graph = defaultdict(set)
         for k, r in held.items():
             a = k[0]
@@ -20,6 +21,8 @@ def solve(t, states, rules, catalogue=False):
             for i, h in enumerate(steps[k]):
                 b = target(h)[0]
                 if a != b:
+                    if record_destinations:
+                        destinations[b].append(target(h))
                     arrivals[b].append(
                         (a, tuple((m | 1 << i, v) for m, v in r.items()))
                     )
@@ -250,7 +253,10 @@ def solve(t, states, rules, catalogue=False):
 
                 if callable(catalogue):
                     answers.extend(
-                        catalogue(arrivals, groups, graph, domain, allowed, cover)
+                        catalogue(
+                            arrivals, groups, graph, domain, allowed, cover,
+                            *([destinations] if record_destinations else []),
+                        )
                     )
                     return
 
@@ -365,7 +371,7 @@ def solve(t, states, rules, catalogue=False):
     return dict(control=cert["states"], trials=len(answers), records=answers)
 
 
-def run(times, inputs, catalogue=False):
+def run(times, inputs, catalogue=False, record_destinations=False):
     roots = u.get("union", u.XXV)["rows"]
     with u.TemporaryDirectory() as d:
         raw = u.check_output(
@@ -388,6 +394,7 @@ def run(times, inputs, catalogue=False):
                 u.cover(t, rules),
                 rules,
                 catalogue[len(output)] if isinstance(catalogue, list) else catalogue,
+                record_destinations,
             )
         )
     return output

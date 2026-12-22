@@ -40,6 +40,7 @@ I compared the plans, main reports, mathematical companions and executable panel
 | [XXXVIII](campaign38.md) → [XXXIX proposal](campaign39_plan.md) | [Proofs](campaign38_proofs.md) settle all fold partitions per orientation, 21 reader triples, two reloads at cap 15 and integer Pascal spacing. The [protocol](thirtyeight/protocol.md) covers 61 panels across 52 lines. |
 | [XXXIX](campaign39.md) → [XL proposal](campaign40_plan.md) | The [geometry extension](campaign39_geometry.md) leads to [proofs](campaign39_proofs.md) of exact conditional price intervals, a 229-state shared table with order-dependent initialization, 18 reader triples and an arbitrary-error paired price. The [protocol](thirtynine/protocol.md) covers 72 panels across 52 lines. |
 | [XL](campaign40.md) → [XLI proposal](campaign41_plan.md) | The [deductions](campaign40_proofs.md) force a conditional price on all diagonal Pascal squares, give the exact 18 and 19 initializer exceptions, and exclude singleton centres in the sixteen-slot test. The [protocol](forty/protocol.md) covers 73 panels across 52 lines. |
+| [XLI](campaign41.md) → [XLII proposal](campaign42_plan.md) | [Response geometry](campaign41_geometry.md) forces the conditional price of every translated Pascal unit square. The [proofs](campaign41_proofs.md) exclude observed centres, bound disclosure width sharply at 24 and give 16 initializer differences at 233 hosts. The [protocol](fortyone/protocol.md) covers 69 panels across 52 lines. |
 
 ## Decisions by question
 
