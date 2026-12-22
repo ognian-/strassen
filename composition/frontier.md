@@ -39,6 +39,7 @@ I compared the plans, main reports, mathematical companions and executable panel
 | [XXXVII](campaign37.md) → [XXXVIII proposal](campaign38_plan.md) | [Proofs](campaign37_proofs.md) extend 229 to both full partition families, price arbitrary chiral faults, exclude 29 physical lifts and certify conditional 251/642. The [protocol](thirtyseven/protocol.md) covers 58 panels on 52 lines. |
 | [XXXVIII](campaign38.md) → [XXXIX proposal](campaign39_plan.md) | [Proofs](campaign38_proofs.md) settle all fold partitions per orientation, 21 reader triples, two reloads at cap 15 and integer Pascal spacing. The [protocol](thirtyeight/protocol.md) covers 61 panels across 52 lines. |
 | [XXXIX](campaign39.md) → [XL proposal](campaign40_plan.md) | The [geometry extension](campaign39_geometry.md) leads to [proofs](campaign39_proofs.md) of exact conditional price intervals, a 229-state shared table with order-dependent initialization, 18 reader triples and an arbitrary-error paired price. The [protocol](thirtynine/protocol.md) covers 72 panels across 52 lines. |
+| [XL](campaign40.md) → [XLI proposal](campaign41_plan.md) | The [deductions](campaign40_proofs.md) force a conditional price on all diagonal Pascal squares, give the exact 18 and 19 initializer exceptions, and exclude singleton centres in the sixteen-slot test. The [protocol](forty/protocol.md) covers 73 panels across 52 lines. |
 
 ## Decisions by question
 

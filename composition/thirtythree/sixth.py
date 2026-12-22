@@ -19,7 +19,12 @@ def run(times, inputs, depth_limit=6):
     assert (
         len(set.union(*win)) == sum(map(len, win)) and get("replay") == win[1] | win[2]
     )
-    if depth_limit == 12:
+    if depth_limit == 13:
+        from ..forty.common import get as p39
+
+        base = p39("eleventh")
+        sample, starts0, unvisited = 15311, 92, 5876942
+    elif depth_limit == 12:
         from ..thirtynine.common import get as p38
 
         base = p38("eleventh")

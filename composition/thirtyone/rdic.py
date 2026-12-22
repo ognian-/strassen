@@ -8,7 +8,13 @@ from ..thirty import rdic as prior
 from ..twentynine.rdic import base, engine, reach
 
 
-def solve(keys, offers, opt, accept=None, optimize=None, boundary=None):
+def solve(
+    keys, offers, opt, accept=None, optimize=None, boundary=None, coloring_cache=None
+):
+    """Scope coloring_cache to one fixed set of keys, offers and optimum costs."""
+    if coloring_cache is not None and accept is not None:
+        raise ValueError("Acceptance depends on the trial")
+
     @cache
     def menu(k, r):
         return tuple(x for x, c, u, v, ts in offers(k) if ts[r] == opt(k, r)[0])
@@ -71,56 +77,70 @@ def solve(keys, offers, opt, accept=None, optimize=None, boundary=None):
                 return tuple(x | y for x, y in zip(u, v, strict=True))
 
             groups = sorted(asks)
-            assert not any(collide(g) for g in groups)
-            adj = [[] for g in groups]
-            for a, b in combinations(range(len(groups)), 2):
-                if collide(union(groups[a], groups[b])):
-                    adj[a].append(b)
-                    adj[b].append(a)
-            # Lower bound from the largest actual balance per credit.
-            labels = [t for t, b in enumerate(bits) if b]
-            clique = max(
-                v
-                for v in range(2, len(labels) + 1)
-                if any(
-                    all(
-                        conflict(
-                            k, r, bits[r].bit_length() - 1, s, bits[s].bit_length() - 1
+            # A fixed catalogue determines the conflict graph and first colouring
+            # from the complete incoming groups. The caller still chooses a new
+            # colouring at every visit. Never cache that choice.
+            key = addr, tuple(groups)
+            if coloring_cache is not None and key in coloring_cache:
+                adj, clique, first = coloring_cache[key]
+                col = first.copy()
+            else:
+                assert not any(collide(g) for g in groups)
+                adj = [[] for g in groups]
+                for a, b in combinations(range(len(groups)), 2):
+                    if collide(union(groups[a], groups[b])):
+                        adj[a].append(b)
+                        adj[b].append(a)
+                # Lower bound from the largest actual balance per credit.
+                labels = [t for t, b in enumerate(bits) if b]
+                clique = max(
+                    v
+                    for v in range(2, len(labels) + 1)
+                    if any(
+                        all(
+                            conflict(
+                                k,
+                                r,
+                                bits[r].bit_length() - 1,
+                                s,
+                                bits[s].bit_length() - 1,
+                            )
+                            for r, s in combinations(g, 2)
                         )
-                        for r, s in combinations(g, 2)
+                        for g in combinations(labels, v)
                     )
-                    for g in combinations(labels, v)
                 )
-            )
+                col = {}
+
+                def color(n):
+                    if len(col) == len(groups):
+                        if accept is None:
+                            return True
+                        blocks = [(0,) * 4] * n
+                        for j, v in enumerate(groups):
+                            blocks[col[j]] = union(blocks[col[j]], v)
+                        return accept(k, blocks)
+
+                    def forbidden(j):
+                        return {col[h] for h in adj[j] if h in col}
+
+                    j = max(
+                        (j for j in range(len(groups)) if j not in col),
+                        key=lambda j: (len(forbidden(j)), len(adj[j])),
+                    )
+                    for c in range(min(n, len(set(col.values())) + 1)):
+                        if c in forbidden(j):
+                            continue
+                        col[j] = c
+                        if color(n):
+                            return True
+                        del col[j]
+                    return False
+
+                n = next(n for n in range(clique, len(groups) + 1) if color(n))
+                if coloring_cache is not None:
+                    coloring_cache[key] = adj, clique, col.copy()
             stats["lower_extra"] += clique - 1
-            col = {}
-
-            def color(n):
-                if len(col) == len(groups):
-                    if accept is None:
-                        return True
-                    blocks = [(0,) * 4] * n
-                    for j, v in enumerate(groups):
-                        blocks[col[j]] = union(blocks[col[j]], v)
-                    return accept(k, blocks)
-
-                def forbidden(j):
-                    return {col[h] for h in adj[j] if h in col}
-
-                j = max(
-                    (j for j in range(len(groups)) if j not in col),
-                    key=lambda j: (len(forbidden(j)), len(adj[j])),
-                )
-                for c in range(min(n, len(set(col.values())) + 1)):
-                    if c in forbidden(j):
-                        continue
-                    col[j] = c
-                    if color(n):
-                        return True
-                    del col[j]
-                return False
-
-            n = next(n for n in range(clique, len(groups) + 1) if color(n))
             if optimize is not None:
                 col = optimize(addr, groups, adj, col)
                 assert all(col[i] != col[j] for i in col for j in adj[i])

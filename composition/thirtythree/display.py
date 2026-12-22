@@ -9,7 +9,7 @@ from pathlib import Path
 from ..thirtytwo.larch import P, load, read
 
 
-def build(g, early=False, track=None):
+def build(g, early=False, track=None, threshold=32, measure=None):
     from b15_suffix import experiment
 
     circuit = experiment.Circuit()
@@ -203,9 +203,11 @@ def build(g, early=False, track=None):
                     0,
                 ]
             )
+        if measure is not None:
+            measure(probes)
         suffix = (
             batched()
-            if early == 5 or early == 6 and len(probes) >= 32
+            if early == 5 or early == 6 and len(probes) >= threshold
             else (
                 (probes.pop() for _ in range(len(probes)))
                 if early in (4, 6)

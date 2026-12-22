@@ -121,7 +121,7 @@ def controls(box, children, states, bans):
             raise AssertionError((box, arm, "no legal prefix"))
 
 
-def project(visit=None):
+def project(visit=None, held=None):
     sibling = (
         Path(os.environ.get("OGI_PHYLO", Path.home() / "github/ogi-phylo"))
         / "tests/topology_family"
@@ -280,6 +280,8 @@ def project(visit=None):
                     forbid,
                 ]
             )
+            if held is not None:
+                held(mode, box, kids, compact, ban, labels, classes)
             for arm, h, x, tail in controls(box, kids, compact, ban):
                 res, count = enumerate_bank(
                     h, tail, {**compact, h: x}, ban, labels, classes
