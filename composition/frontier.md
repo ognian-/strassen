@@ -35,6 +35,7 @@ I compared the plans, main reports, mathematical companions and executable panel
 | [XXXII](campaign32.md) → [XXXIII](campaign33.md) | Larch3 supplies named continuation problems and paid discovery controls. Hyperbolic transport and the rival-component experiment bring the register to 51 lines. |
 | [XXXIV](campaign34.md) → [XXXV proposal](campaign35_plan.md) | [Metasearch](campaign34_search.md) adds the 52nd line. Preserve the answer contract when comparing physical work. [Certificates](campaign34_proofs.md) include the 80-query lower bound, exact chiral 51 and conditional 7/18 delay. |
 | [XXXV](campaign35.md) → [XXXVI proposal](campaign36_plan.md) | [Proofs](campaign35_proofs.md) cover the fixed triangle, 705 orbit cover, 4+4 factor obstruction and conditional 59/151. [Protocol](thirtyfive/protocol.md) records 55 panels on the 52 continuing lines. |
+| [XXXVI](campaign36.md) → [XXXVII proposal](campaign37_plan.md) | [Proofs](campaign36_proofs.md) close both fixed 229 tables, exclude the twelve-slot wire embedding, settle two Pascal designs and certify conditional 163/417. The [protocol](thirtysix/protocol.md) covers 61 panels across 52 lines. |
 
 ## Decisions by question
 

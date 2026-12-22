@@ -101,7 +101,7 @@ def benchmark(size, times):
     return out
 
 
-def placements():
+def placements(third=False):
     req = earlier("probes")["joint"]["keyed"]["minimal"]
     graph = [set() for _ in range(132)]
     for edges in trees.edges(6).values():
@@ -135,19 +135,57 @@ def placements():
             return cost, key
 
         groups = {}
-        for count in range(3):
+        for count in range(4 if third else 3):
             for gone in combinations(sites, count):
                 stay = mask ^ sum(1 << i for i in gone)
                 need = [t for t in req if not t & stay]
-                for added in combinations(spare, count):
+
+                def feasible(left, unused, obligations, chosen):
+                    if not obligations:
+                        for more in combinations(sorted(unused), left):
+                            yield tuple(sorted((*chosen, *more)))
+                        return
+                    if not left:
+                        return
+                    t = min(obligations, key=lambda t: sum(t >> j & 1 for j in unused))
+                    avail = unused.copy()
+                    for j in sorted(unused):
+                        if t >> j & 1:
+                            avail.remove(j)
+                            yield from feasible(
+                                left - 1,
+                                avail,
+                                [v for v in obligations if not v >> j & 1],
+                                chosen + [j],
+                            )
+
+                for added in (
+                    feasible(count, set(spare), need, [])
+                    if count == 3
+                    else combinations(spare, count)
+                ):
                     add = sum(1 << i for i in added)
                     if any(not add & t for t in need):
                         continue
                     hist[count] += 1
                     groups.setdefault(price(stay | add), (gone, added))
         bests = []
+        shared = []
         for (c, key), edit in sorted(groups.items()):
             q = [(quotes(m), mult) for m, mult in key]
+            if third:
+                # The original depot stays fixed. Enumerate the movable
+                # warehouse and force at least two distinct failures there.
+                for j in range(132):
+                    if j == depot:
+                        continue
+                    rows = [(u[depot], u[j]) for u, n in q for _ in range(n)]
+                    lim = max(
+                        max(min(a, b) for a, b in rows), sorted(b for a, b in rows)[1]
+                    )
+                    bill = sum(min(a, b) for a, b in rows)
+                    extra = sorted(b - min(a, b) for a, b in rows if b <= lim)
+                    shared.append([c + lim, bill + sum(extra[:2]), depot, j, edit])
             # Precompute which warehouses serve each loss within the threshold.
             lb = max(min(u) for u, n in q)
             for lim in range(lb, lb + 25):
@@ -171,8 +209,16 @@ def placements():
                 tag,
                 hist,
                 len(groups),
-                min(bests),
+                min(bests, default=None),
                 min((x for x in bests if len(x[-1][0]) == 2), default=None),
+                *(
+                    [
+                        min(shared),
+                        min((x for x in shared if len(x[-1][0]) == 3), default=None),
+                    ]
+                    if third
+                    else []
+                ),
             ]
         )
     return out

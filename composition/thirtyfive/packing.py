@@ -5,9 +5,7 @@ from functools import cache
 from .common import get
 
 
-def run(times, inputs):
-    work, _, extra, _ = p.old.prepare()
-    probes, v = work[extra[204][1]]
+def assess(probes, v, fibre=0, expanded=False):
     a = tuple(p.old.old.first(v))
     b = tuple(sum(1 << z for z in range(3) if x & (73 << z)) for x in v)
 
@@ -124,9 +122,9 @@ def run(times, inputs):
         )
 
     result = []
-    bound = public(probes[0], 0, 0)[0]
-    for policy in [-2, -1, *range(len(probes) - 6)]:
-        rows = sorted(set(walk(probes[0], 0, 0)), key=lambda t: (-t[-1], t))
+    bound = public(probes[fibre], 0, 0)[0]
+    for policy in [-1] if expanded else [-2, -1, *range(len(probes) - 6)]:
+        rows = sorted(set(walk(probes[fibre], 0, 0)), key=lambda t: (-t[-1], t))
         if policy == -2:
             assert len(rows) == 34
         trials = []
@@ -136,4 +134,9 @@ def run(times, inputs):
             if z.get("parts"):
                 break
         result.append([policy, rows, trials])
-    return dict(bound=bound + 1, rows=result, control=get("packing")["reference"])
+    return dict(bound=bound + 1, rows=result)
+
+
+def run(times, inputs):
+    work, _, extra, _ = p.old.prepare()
+    return dict(**assess(*work[extra[204][1]]), control=get("packing")["reference"])

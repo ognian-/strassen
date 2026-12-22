@@ -130,7 +130,14 @@ int main() {
               break;
             worst = max(worst, popcount(unsigned(z)));
 #ifdef EXPECT
-            for(int i=0;i<3;i++)expected+=popcount(g[i]&h[i])*popcount(unsigned(z));
+#ifdef MIXTURE
+            for (int i = 0; i < 3; i++)
+              expected += (popcount(g[i]) + popcount(g[i] & h[i])) *
+                          max(1, popcount(unsigned(z)));
+#else
+            for (int i = 0; i < 3; i++)
+              expected += popcount(g[i] & h[i]) * popcount(unsigned(z));
+#endif
 #endif
             moves.push_back(z);
           }
@@ -138,6 +145,9 @@ int main() {
             continue;
 #ifdef EXPECT
           for(int i=0;i<3;i++)expected+=bits*popcount(h[i]);
+#ifdef MIXTURE
+          expected += bits * n;
+#endif
           if (expected>=paid)continue;
           paid=expected;
 #else

@@ -10,7 +10,7 @@ from ..thirtytwo.angles import reroot
 from random import Random
 
 
-def measure(root, permute=False, stratify=False, reorder=False, shift=0):
+def measure(root, permute=False, stratify=False, reorder=False, shift=0, offset=0):
     cases = Counter()
     exposures = Counter()
     examples = {}
@@ -45,7 +45,7 @@ def measure(root, permute=False, stratify=False, reorder=False, shift=0):
                         for j in range(15)
                         if bool((p ^ q) >> j & 1) == (shift < 0)
                     ]
-                    p ^= ids[0] | ids[1]
+                    p ^= ids[offset] | ids[offset + 1]
                     assert (p ^ q).bit_count() == 8 + shift
                 graphs = [sorted(L - R) + same, sorted(R - L) + same, same, same[1:]]
                 txt = "".join(

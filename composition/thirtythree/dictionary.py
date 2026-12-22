@@ -6,7 +6,7 @@ from math import gcd, lcm
 from ..thirty.common import earlier, old
 
 
-def run(times, inputs, fresh=1, prices=None):
+def run(times, inputs, fresh=1, prices=None, rescue=None):
     panel = earlier("paired")
     alphabet = panel["masks"]
     n = len(alphabet)
@@ -85,6 +85,11 @@ def run(times, inputs, fresh=1, prices=None):
             fees = [
                 price if fresh == 1 else (1 if j % 2 == 0 else price) for j in range(n)
             ]
+            if rescue:
+                out.append(
+                    rescue(alphabet, price, a, b, u, x, left, r, by_request, fees)
+                )
+                continue
             menus = {
                 (req, fee): [
                     quotes(d, x, req, fee) for d in (left, r, list(map(max, left, r)))

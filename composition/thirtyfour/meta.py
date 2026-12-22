@@ -7,7 +7,7 @@ from .. import metasearch_pilot as m
 from .common import get
 
 
-def try_bank(data, rule, retain, bill, lazy=False):
+def try_bank(data, rule, retain, bill, lazy=False, negative=None, mode=None):
     digits, start, states, ban, labels, n, idx = data
 
     def accept(x):
@@ -73,8 +73,39 @@ def try_bank(data, rule, retain, bill, lazy=False):
     # subsets. A true entry suffices for traversal, counts are unnecessary.
     bill["chart_calls"] += 1
 
+    if negative is not None:
+        # Exact restricted prohibition table, independent of digit names.
+        blocked = []
+        for mask in range(64):
+            bill["validation_unions"] += 1
+            if (
+                start | sum(t for i, t in enumerate(digits) if not mask >> i & 1)
+            ) in ban:
+                blocked.append(mask)
+
     @cache
     def possible(left, value):
+        if negative is None or not left:
+            return decide(left, value)
+        key = (
+            value,
+            tuple(states[t][idx] for i, t in enumerate(digits) if left >> i & 1),
+            left,
+            tuple(b for b in blocked if b != left and not b & ~left),
+        )
+        bill["validation_coordinates"] += left.bit_count()
+        bill["validation_tests"] += len(blocked)
+        bill["memo_probes"] += 1
+        if key in negative:
+            bill["hits"] += 1
+            bill["different_mode"] += negative[key] != mode
+            return False
+        ok = decide(left, value)
+        if not ok:
+            negative[key] = mode
+        return ok
+
+    def decide(left, value):
         bill["chart_states"] += 1
         if not left:
             return value == 8

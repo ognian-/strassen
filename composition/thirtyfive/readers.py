@@ -4,8 +4,9 @@ from .common import get, past
 from collections import defaultdict
 
 
-def cover():
-    q = get("readers")["readers"]
+def cover(q=None):
+    if q is None:
+        q = get("readers")["readers"]
     rows = [(i, set(v[:-1])) for i, (f, g) in enumerate(q["packs"]) for p, v in g]
     probes = defaultdict(list)
     for i, (_, g) in enumerate(rows):

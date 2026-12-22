@@ -7,7 +7,7 @@ from ..thirtytwo.common import earlier
 from .common import get
 
 
-def run(times, inputs, wide=False, right=False):
+def run(times, inputs, wide=False, right=False, *, moved=False):
     panel = earlier("supplier")
     old = {
         tuple([i, *s]): set((a, u, w) for a, u, w, *_ in q)
@@ -53,7 +53,7 @@ def run(times, inputs, wide=False, right=False):
         for k, raw in data.items():
             for (i, m, s, opts), (u, *r) in zip(refs[name, k], raw, strict=True):
                 assert m == u and len(r) == 2 * len(opts)
-                control = old[i, *s]
+                control = old.get((i, *s), set()) if moved else old[i, *s]
                 hist = Counter()
                 passed = []
                 for q, v, b in zip(opts, r[::2], r[1::2]):

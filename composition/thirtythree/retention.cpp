@@ -10,13 +10,13 @@ struct Game {
   unordered_map<Key, int, Hash> fails;
   int overlap = 0, charge, slots = 2, rent;
   Plan play(Set s, int stage, int d, int used, int resets, int warm, int cap,
-            vector<int> *trace = nullptr) {
+            vector<int> *trace = nullptr, int cert = 0) {
     auto &p = g[stage];
     if (stage == 2 && (g[3].done(s) || p.done(s))) {
       if (trace)
         trace->push_back(-2);
-      int a = play(s, 0, d, used, resets, warm, cap, trace).price;
-      int b = play(s, 1, d, used, resets, warm, cap, trace).price;
+      int a = play(s, 0, d, used, resets, warm, cap, trace, cert).price;
+      int b = play(s, 1, d, used, resets, warm, cap, trace, cert).price;
       return {max(a, b), -2};
     }
     if (stage != 2 && p.done(s)) {
@@ -34,8 +34,8 @@ struct Game {
       used = 0, resets = d - 1;
     used &= live | (p.digit >> 1);
 #endif
-    Key key{s, (stage << 22) | (int(warm) << 20) | (d << 15) | (resets << 12) |
-                   used};
+    Key key{s, (cert << 24) | (stage << 22) | (int(warm) << 20) | (d << 15) |
+                   (resets << 12) | used};
     auto q = memo.find(key);
     if (!trace && q != memo.end())
       return q->second;
@@ -53,7 +53,8 @@ struct Game {
       int price = a.n + (next != 0) + bool(need & ~warm) * charge +
                   ((need & ~warm) == 3 ? overlap : 0) + (next == 3 ? rent : 0);
 #ifdef PAID_TAGS
-      if(used & mask)price+=__builtin_popcount((need|next)&warm);
+      if (used & mask)
+        price += __builtin_popcount((need | next) & warm & ~cert);
 #endif
       int cost = price;
       if (w)
@@ -65,10 +66,14 @@ struct Game {
         if (Set u = s & piece; u) {
           if (u == s)
             return;
-          int v =
-              play(u, stage, d - 1, reset ? mask : used | mask, resets - reset,
-                   next, min(cap, best.price - 1) - price, w)
-                  .price;
+          int v = play(u, stage, d - 1, reset ? mask : used | mask,
+                       resets - reset, next, min(cap, best.price - 1) - price, w
+#ifdef EXTEND_TAGS
+                       ,
+                       (reset ? (warm & ~cert) : cert) & next
+#endif
+                       )
+                      .price;
           cost = max(cost, v + price);
           if (cost >= best.price || cost > cap)
             return;
@@ -116,8 +121,18 @@ int main() {
       t.fails.clear();
       t.charge = f;
       t.rent = rent;
+#ifdef EXTEND_TAGS
+      int bound;
+      cin >> bound;
+      auto r = t.play(t.g[0].init, 2, d, 0, 2, true, bound);
+      if (r.price > bound) {
+        cout << "-1 0" << endl;
+        continue;
+      }
+#else
       auto r = t.play(t.g[0].init, 2, d, 0, 2, true, cap + 2 * f);
       assert(r.price <= cap + 2 * f);
+#endif
       vector<int> w;
       t.play(t.g[0].init, 2, d, 0, 2, true, r.price, &w);
       cout << r.price << " " << w.size();

@@ -18,7 +18,7 @@ def execution(times, extended=False):
         from ..thirtyfour.common import get as control
 
         train += control("policies")["execution"]["rows"]
-    if extended == 2:
+    if extended >= 2:
         from ..thirtyfive.common import get as latest
 
         train += latest("policies")["execution"]["rows"]
@@ -30,7 +30,16 @@ def execution(times, extended=False):
         a, b, _ = r["groups"]
         fresh.append(
             e.stream(
-                (35000 if extended == 2 else 34000 if extended else 33000) + 3 * j,
+                (
+                    36000
+                    if extended == 3
+                    else 35000
+                    if extended >= 2
+                    else 34000
+                    if extended
+                    else 33000
+                )
+                + 3 * j,
                 a,
                 b,
                 r["width"],
@@ -114,13 +123,17 @@ def execution(times, extended=False):
             for q in menu + [None]:
                 costs = [trial(r, q, fee)[0] for r in train]
                 peak = max(t[-1] for t in costs)
-                if extended == 2 or peak <= cap:
+                if extended >= 2 or peak <= cap:
                     options.append((sum(map(sum, costs)), peak, q))
-            if extended == 2:
+            if extended >= 2:
                 baseline = options[-1][0]
                 candidates = [v for v in options if v[0] < baseline]
                 least = min((v[1] for v in candidates), default=None)
-                for limit in sorted({cap, 81964, least or cap}):
+                limits = {cap, 81964, least or cap}
+                if extended == 3:
+                    limits.add(85612)
+                    limits.update(t[1] for t in options if 81964 < t[1] < 85612)
+                for limit in sorted(limits):
                     bill, worst, q = min(
                         (v for v in options if v[1] <= limit),
                         default=(None, None, None),
@@ -216,7 +229,7 @@ def guarded(inputs, extended=False):
         from ..thirtyfour.common import get as control
 
         history += control("windows")
-    if extended == 2:
+    if extended >= 2:
         from ..thirtyfive.common import get as latest
 
         history += latest("windows")
@@ -233,7 +246,7 @@ def guarded(inputs, extended=False):
             first, check = train[::2], train[1::2]
             menu = fit(p.train(first, exe, 1))
 
-            if extended == 2:
+            if extended >= 2:
                 menu = [
                     ((x, y, (*q[:2], max(1, q[2] - 1), *q[3:])), w, n)
                     for (x, y, q), w, n in menu
@@ -284,7 +297,23 @@ def guarded(inputs, extended=False):
                         )
                         for j in range(3)
                     ]
-                    out.append([deg, q, verdict, trials])
+                    if extended == 3:
+                        safe = all(v[-1] <= 0 for v in valid + always)
+                        out.append(
+                            [
+                                deg,
+                                q,
+                                verdict,
+                                trials,
+                                safe,
+                                [safe and x for x in verdict],
+                                [deg == 4 and safe and x for x in verdict],
+                                valid,
+                                always,
+                            ]
+                        )
+                    else:
+                        out.append([deg, q, verdict, trials])
                 else:
                     out.append([deg, q, valid, always, go, trials])
     return out

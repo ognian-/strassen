@@ -250,6 +250,26 @@ def solve(t, states, rules, catalogue=False):
 
                 if isinstance(catalogue, dict):
                     entry = catalogue[orig][:]
+                    if any(len(r) == 8 for r in catalogue.values()):
+                        if entry[3] and {x[0] for x in entry[5]} in ({4}, {7}):
+                            targets = set(v[-1] for v in entry[5])
+                            trials = []
+                            for src in sorted({q[-1] for q in restrictions if q[1]}):
+                                todo = set(orig) | targets | {src}
+                                order = []
+                                while todo:
+                                    v = next(
+                                        v
+                                        for v in sorted(todo)
+                                        if not any(v in graph[w] for w in todo)
+                                    )
+                                    order.append(v)
+                                    todo.remove(v)
+                                trials.append([order, trial(tuple(order), ())])
+                            entry.append(trials)
+                        answers.append(entry)
+                        allowed.cache_clear()
+                        continue
                     if entry[3]:
                         todo = set(orig) | {h[-1] for h in restrictions if not h[1]}
                         order = []

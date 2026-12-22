@@ -6,7 +6,7 @@ from functools import cache
 from fractions import Fraction as F
 
 
-def run(times, inputs):
+def run(times, inputs, perturb=False):
     from mpmath import iv as I
 
     I.dps = 26
@@ -66,6 +66,42 @@ def run(times, inputs):
             a + c > 2 * b for a, b, c in zip(w, w[1:], w[2:])
         )
         designs.append([n, bound(w, arg)])
+    if perturb:
+        incumbents = dict(designs)
+
+        for n, _, _, (score, arg, w) in get("pascal")["area"]:
+            k = n // 2
+            seq = [1]
+            cuts = []
+            target = incumbents[n]
+            optimal = sorted([F(t) for t in target[-2:]])
+            upper = area(*optimal)
+
+            def corner(a, b):
+                return [F(-b - 2, 200 * (b - a)), F(-a - 2, 200 * (b - a))]
+
+            for i in range(1, k):
+                a = seq[-1]
+                b = a + 1
+                while True:
+                    z = corner(a, b)
+                    if z != optimal and z[0] > -F(1, 2) and area(*z) < upper:
+                        break
+                    b += 1
+                if b > a + 1:
+                    z = corner(a, b - 1)
+                    assert z == optimal or area(*z) > upper
+                    cuts.append(
+                        [
+                            a,
+                            b - 1,
+                            list(map(str, z)),
+                            str(area(*z) - base),
+                            z == optimal,
+                        ]
+                    )
+                seq.append(b)
+            designs.append([n, seq, sum(seq), 2 * (n - 1) ** 2, cuts])
     identity = [[I.mpf(int(i == j)) for j in range(3)] for i in range(3)]
 
     def mul(a, b):
@@ -73,9 +109,12 @@ def run(times, inputs):
 
     @cache
     def step(m, i):
-        x = [sqrt(I.mpf(v) / 2) for v in m]
-        h = sqrt(sum(I.mpf(v) / 2 for j, v in enumerate(m) if j != i))
-        a, b = x[i], sqrt(I.mpf(m[i] + 2) / 2)
+        def mass(v):
+            return I.mpf(v) / 2 + (I.mpf([-1, 1]) / 10**6 if perturb else 0)
+
+        x = [sqrt(mass(v)) for v in m]
+        h = sqrt(sum(mass(v) for j, v in enumerate(m) if j != i))
+        a, b = x[i], sqrt(mass(m[i] + 2))
         N = 512
         d = (b - a) / N
         theta = (
@@ -133,5 +172,12 @@ def run(times, inputs):
                 gap(R, identity),
                 gap(mul(A, B), mul(B, A)),
             ]
+        )
+    if perturb:
+        return dict(
+            designs=designs,
+            hexagons=rows,
+            square=gap(loop([1, 2, -1, -2]), identity),
+            braid=gap(loop([1, 2, 3, -1, -2, -3]), identity),
         )
     return dict(designs=designs, hexagons=rows)

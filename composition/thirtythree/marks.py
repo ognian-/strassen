@@ -13,12 +13,12 @@ def replay(game, depth, fee, seq, slots, rent=None, paid=False):
 
     prefetch = 0
 
-    def visit(s, p, d, r, used, warm):
+    def visit(s, p, d, r, used, warm, cert=0):
         nonlocal prefetch
         a = next(it)
         if a == -2:
             assert p == 2 and any(s & ~g == 0 for g in game[3][2] + game[2][2])
-            return max(visit(s, h, d, r, used, warm) for h in range(2))
+            return max(visit(s, h, d, r, used, warm, cert) for h in range(2))
         if a == 0:
             assert p < 2 and any(s & ~g == 0 for g in game[p][2])
             return 0
@@ -36,7 +36,7 @@ def replay(game, depth, fee, seq, slots, rent=None, paid=False):
         )
         if rent is not None:
             if paid and reset:
-                bill += ((need | next_warm) & warm).bit_count()
+                bill += ((need | next_warm) & warm & ~cert).bit_count()
             bill += ((fee + 1) // 2) * ((need & ~warm) == 3)
             if (
                 x & (bit >> 1)
@@ -50,7 +50,15 @@ def replay(game, depth, fee, seq, slots, rent=None, paid=False):
                 groups[(x & t).bit_count()] |= 1 << i
         assert len(groups) >= 2
         return bill + max(
-            visit(groups[y], p, d - 1, r - reset, x if reset else x | used, next_warm)
+            visit(
+                groups[y],
+                p,
+                d - 1,
+                r - reset,
+                x if reset else x | used,
+                next_warm,
+                ((warm & ~cert if reset else cert) & next_warm) if paid == 2 else 0,
+            )
             for y in sorted(groups)
         )
 
@@ -96,6 +104,7 @@ def run(times, inputs, paid=False):
                 "-I",
                 d,
                 *(["-DPAID_TAGS"] if paid else []),
+                *(["-DEXTEND_TAGS"] if paid == 2 else []),
                 Path(__file__).with_name("retention.cpp"),
                 "-o",
                 exe,
@@ -103,18 +112,31 @@ def run(times, inputs, paid=False):
         )
         from concurrent.futures import ThreadPoolExecutor
 
+        if paid == 2:
+            from ..thirtysix.common import get as control
+
+            refs = {
+                (i, d, f): [t[0] - 1 for t in S]
+                for i, d, f, _, _, S in control("marks")
+            }
+
         def solve(task):
             i, d, f, u, v = task
             txt = ["1", *m.encode([games[i]]).splitlines()[1:], f"{d} {f} {v}"]
+            if paid == 2:
+                txt.extend(map(str, refs[i, d, f]))
             steps = []
             for rent, line in enumerate(
                 check_output([exe], text=True, input="\n".join(txt)).splitlines(), -1
             ):
                 z, n, *words = map(int, line.split())
+                if paid == 2 and z == -1:
+                    steps.append([refs[i, d, f][rent + 1] + 1, None, None])
+                    continue
                 val, nc = replay(games[i], d, f, words, 2, rent, paid)
                 assert val == z and len(words) == n
                 steps.append([val, nc, words])
             return [*task, steps]
 
-        with ThreadPoolExecutor(2) as pool:
+        with ThreadPoolExecutor(6 if paid == 2 else 2) as pool:
             return list(pool.map(solve, work))

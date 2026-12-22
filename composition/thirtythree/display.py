@@ -89,8 +89,10 @@ def build(g, early=False):
         shape = []
         # At most 2^owners distinct masks. Require a strict
         # pigeonhole reduction on at least one child before a prepass.
-        gate_first = early and (
-            early != 2 or any(len(states[x]) >= (1 << len(owners)) for x in parts)
+        gate_first = (
+            early
+            and early != 3
+            and (early != 2 or any(len(states[x]) >= (1 << len(owners)) for x in parts))
         )
         selected += int(bool(gate_first))
         if gate_first:
@@ -141,6 +143,32 @@ def build(g, early=False):
                     yield col
 
             columns = stream()
+        elif early == 3:
+            # Backward suffix supports only, then emit one gate column.
+            probes = [tests[m]]
+            for x in reversed(parts[1:]):
+                masks = {allowed(owners, x, y) for y, _ in states[x].values()}
+                probes.append(
+                    basis(
+                        {
+                            v & t
+                            for v in probes[-1]
+                            for t in masks
+                            if not v.isdisjoint(t)
+                        }
+                    )
+                )
+
+            def emit():
+                for x in parts:
+                    col = {}
+                    for y, gate in states[x].values():
+                        a = allowed(owners, x, y)
+                        if a:
+                            col[a] = circuit.accumulate(col.get(a), gate)
+                    yield col
+
+            columns = emit()
         else:
             columns = []
             for x in parts:

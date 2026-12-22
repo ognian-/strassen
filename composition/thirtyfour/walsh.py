@@ -21,6 +21,15 @@ def run(times, inputs, fourth=False):
         if fourth:
             extra_label = next(j for j, q in new["choices"] if q and j not in free)
             free.append(extra_label)
+            if fourth == 2:
+                free.append(
+                    next(
+                        j
+                        for j, (a, b, _) in enumerate(record["ops"], 17)
+                        if extra_label in (abs(a), abs(b))
+                        and {abs(a), abs(b)} <= set(range(25)) | set(free)
+                    )
+                )
         radix = 9 + len(free)
         root, _, _, t, _, last = record["mixed"]
         assert (root, t, last) == (19, 22, 24)

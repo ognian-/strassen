@@ -152,7 +152,7 @@ def extend(problem, cuts):
     return price, n, A
 
 
-def search(problem, cap, stop=50000):
+def search(problem, cap, stop=50000, *, witness=None):
     import highspy as hi
     import numpy as np
 
@@ -188,6 +188,8 @@ def search(problem, cap, stop=50000):
             if h.getObjectiveValue() <= cap + 1e-6:
                 q, i = max((min(x, 1 - x), i) for i, x in enumerate(s.col_value))
                 if q < 1e-6:
+                    if witness is not None:
+                        witness.extend(j for j, x in enumerate(s.col_value) if x > 0.5)
                     raise ValueError(("feasible", h.getObjectiveValue()))
                 candidates = sorted(
                     (

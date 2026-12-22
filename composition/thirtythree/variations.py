@@ -56,7 +56,7 @@ def count(pool, systems, depth=24):
         ans.append([base, [[j, price(base + [j])] for j in extensions]])
     coords = set.union(*(set(v) for v in systems[0].values()))
     front = []
-    for delta in range(depth):
+    for delta in range(56 if depth > 56 else 0, depth):
         total = price(ids[:10]) + delta
         n = survived = 0
         wins = []
@@ -106,6 +106,23 @@ def count(pool, systems, depth=24):
                         if two(item):
                             offers.append((price(item), item))
             res.append(sorted(offers))
+    if depth > 56:
+        for base, res in ans:
+            joint = base + res[-3:-1]
+            pairs = 0
+            offers = []
+            for a, b in combinations(joint, 2):
+                survivors = [t for t in joint if t not in [a, b]]
+                if not valid(survivors):
+                    continue
+                for i, j in combinations([k for k in ids if k not in joint], 2):
+                    if cost[i] + cost[j] > cost[a] + cost[b]:
+                        continue
+                    pairs += 1
+                    item = survivors + [i, j]
+                    if two(item):
+                        offers.append((price(item), a, b, i, j))
+            res.append([pairs, sorted(offers)])
     return dict(ext=ans, front=front, checks=checks, eleven=price(ids[:11]))
 
 

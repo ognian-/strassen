@@ -3,7 +3,7 @@ from collections import Counter
 from functools import cache
 
 
-def run(times, inputs):
+def run(times, inputs, save=None):
     hist = Counter()
     examples = {}
 
@@ -50,6 +50,8 @@ def run(times, inputs):
         hist["images_changed"] += w
         if s and (w or t):
             hist["equal_changed"] += 1
+            if save is not None:
+                save.append([args[1:], ex])
             multi = args[-1][0] != args[-1][-1]
             hist["distinct_endpoints_changed"] += multi
             examples.setdefault(str((t, w, multi)), [args[1:], ex])

@@ -37,7 +37,8 @@ def run(times, inputs, pareto=False):
                 "g++",
                 "-O3",
                 *(["-DPARETO"] if pareto else []),
-                *(["-DEXPECT"] if pareto == 2 else []),
+                *(["-DEXPECT"] if pareto in (2, 3) else []),
+                *(["-DMIXTURE"] if pareto == 3 else []),
                 "-std=c++20",
                 Path(__file__).with_name("counts.cpp"),
                 "-o",
@@ -70,6 +71,8 @@ def run(times, inputs, pareto=False):
                 + (
                     [sum((x & p).bit_count() == s for x in states)]
                     if pareto == 2
+                    else [len(states) + sum((x & p).bit_count() == s for x in states)]
+                    if pareto == 3
                     else []
                 )
             )

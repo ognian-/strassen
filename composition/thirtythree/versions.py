@@ -239,13 +239,17 @@ def one(job):
                             [
                                 [
                                     [t, value(tuple(sorted(t)))]
-                                    for n0 in range(len(g) + 1)
+                                    for n0 in range(min(len(g), 4) + 1)
                                     for t in combinations(g, n0)
                                 ]
-                                for g in [ranked[:4], winner[1]]
+                                for g in (
+                                    [sorted(set(ranked[:4]) | set(winner[1]))]
+                                    if options == [3]
+                                    else [ranked[:4], winner[1]]
+                                )
                             ]
                         ]
-                        if options == [2]
+                        if options in ([2], [3])
                         else []
                     ),
                 ],
