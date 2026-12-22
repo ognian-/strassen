@@ -7,7 +7,7 @@ from operator import or_
 from ..thirty.union import maximal, u
 
 
-def solve(t, states, rules):
+def solve(t, states, rules, catalogue=False):
     answers = []
 
     def extend(held, steps, target, say, ask):
@@ -272,14 +272,41 @@ def solve(t, states, rules):
                         order.append(v)
                         todo.remove(v)
                     reopened = [order, trial(tuple(order), ())]
-                answers.append([orig, cap, len(restrictions), critical, reopened])
+                entry = [orig, cap, len(restrictions), critical, reopened]
+                if catalogue and critical:
+                    options = []
+                    for q in restrictions:
+                        v, kind, i, z = q
+                        if kind:
+                            continue
+                        if not trial(orig, tuple(h for h in restrictions if h != q)):
+                            edits = [j for part in domain(v)[5].values() for j in part]
+                            options.append([edits[i], v, z])
+                    assert options
+                    pairs = []
+                    for y in sorted(
+                        set(h[-1] for h in restrictions if not h[1]) - {critical[0][-1]}
+                    ):
+                        todo = set((*orig, critical[0][-1], y))
+                        order = []
+                        while todo:
+                            v = next(
+                                v
+                                for v in sorted(todo)
+                                if not any(v in graph[w] for w in todo)
+                            )
+                            order.append(v)
+                            todo.remove(v)
+                        pairs.append([order, trial(tuple(order), ())])
+                    entry.extend([options, pairs])
+                answers.append(entry)
                 allowed.cache_clear()
 
     cert = u.augment(t, states, rules, extend=extend)
     return dict(control=cert["states"], trials=len(answers), records=answers)
 
 
-def run(times, inputs):
+def run(times, inputs, catalogue=False):
     roots = u.get("union", u.XXV)["rows"]
     with u.TemporaryDirectory() as d:
         raw = u.check_output(
@@ -296,5 +323,5 @@ def run(times, inputs):
             while next(data) != "-1":
                 pass
         t, _ = u.old.partition(roots[j])
-        output.append(solve(t, u.cover(t, rules), rules))
+        output.append(solve(t, u.cover(t, rules), rules, catalogue))
     return output

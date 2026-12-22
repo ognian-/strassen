@@ -7,7 +7,7 @@ from ..twentyeight import double as d
 from .common import get as p31
 
 
-def run(times, inputs):
+def run(times, inputs, depth_limit=6):
     def get(name, index=None):
         data = json.loads((inputs / (name + ".json")).read_text())
         return {
@@ -19,14 +19,21 @@ def run(times, inputs):
     assert (
         len(set.union(*win)) == sum(map(len, win)) and get("replay") == win[1] | win[2]
     )
-    base = p31("fourth")
+    if depth_limit == 7:
+        from ..thirtyfour.common import get as p33
+
+        base = p33("sixth")
+        sample, starts0, unvisited = 9025, 2868, 5901611
+    else:
+        base = p31("fourth")
+        sample, starts0, unvisited = 8411, 2400, 5903814
     prev = base["coverage"]
     assert (
-        prev["sample"] == 8411
+        prev["sample"] == sample
         and not base["hits"]
-        and sum(base["sizes"].values()) == 2400
+        and sum(base["sizes"].values()) == starts0
     )
-    assert prev["open"] == 5903814
+    assert prev["open"] == unvisited
     fresh = sorted(pop - set.union(*win))
     coverage = dict(
         new=len(pop),
@@ -69,7 +76,7 @@ def run(times, inputs):
                         if stage == 2 and len(z) == 11:
                             after[tag] = (path + [a, mode], z)
             layer = after
-        for depth in (4, 5):
+        for depth in range(4, depth_limit):
             after = {}
             for path, r in layer.values():
                 for a, s in d.exchange(r):
@@ -100,7 +107,7 @@ def run(times, inputs):
         if tests:
             jobs.append((k, data))
             queue.setdefault(k, []).append((key, tests))
-    assert starts == 2400
+    assert starts == starts0
     hits = []
     records = []
     raw = d.batch("resplit", jobs, times, 3)

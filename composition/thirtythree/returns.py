@@ -8,7 +8,7 @@ from .common import get
 from itertools import combinations
 
 
-def run(times, inputs):
+def run(times, inputs, width=2):
     result = []
     for row, ref, control in zip(
         b.get("boxes")["rows"],
@@ -25,16 +25,26 @@ def run(times, inputs):
         deadlines = sorted({t for t, v in initial})
         idx = [j for j, (t, v) in enumerate(initial) if t != deadlines[-1]]
         options = []
-        for i, j in combinations(idx, 2):
+        for subset in combinations(idx, width):
             seq = [
-                (deadlines[deadlines.index(t) + 1] if a in (i, j) else t, v)
+                (deadlines[deadlines.index(t) + 1] if a in subset else t, v)
                 for a, (t, v) in enumerate(initial)
             ]
-            fee = 1 if seq[i][0] == seq[j][0] else 2
+            fee = len({seq[i][0] for i in subset})
             for h in range(max(pool.values()), peak + 1):
                 ans = solve(sorted(seq), pool, h)
                 if ans is not None:
-                    options.append([h, fee + ans[0], i, j, fee, ans[0], ans[1]])
+                    options.append(
+                        [
+                            h,
+                            fee + ans[0],
+                            subset[0],
+                            subset[1] if width == 2 else subset[1:],
+                            fee,
+                            ans[0],
+                            ans[1],
+                        ]
+                    )
         result.append(
             [
                 peak,
@@ -43,7 +53,7 @@ def run(times, inputs):
                 get("returns")[len(result)][3][:5],
                 *[
                     min((v for v in options if v[4] == fee), key=key, default=None)
-                    for fee in (1, 2)
+                    for fee in range(1, width + 1)
                     for key in (lambda v: v[:2], lambda v: v[:2][::-1])
                 ],
             ]

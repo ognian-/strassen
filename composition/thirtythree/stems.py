@@ -21,7 +21,7 @@ def regions(folder, box):
     return selected
 
 
-def named():
+def named(sample=None):
     load()
     from a15_stem_witness import Fitch, constraints, example, hierarchy
     from a15_stem_witness import inputs as panel
@@ -80,6 +80,8 @@ def named():
         if h != full:
             a, b = ch
             states[h], _ = f.join(states[a], states[b])
+    if sample:
+        return sample(children, fixed, states, f, cut, ban, must, keys)
     witnesses = {}
     tried = 0
     for size in range(6):

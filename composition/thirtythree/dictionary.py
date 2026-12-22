@@ -6,7 +6,7 @@ from math import gcd, lcm
 from ..thirty.common import earlier, old
 
 
-def run(times, inputs):
+def run(times, inputs, fresh=1):
     panel = earlier("paired")
     alphabet = panel["masks"]
     n = len(alphabet)
@@ -62,7 +62,7 @@ def run(times, inputs):
         return costs, installed
 
     out = []
-    for price in (1, 3):
+    for price in (1, 3) if fresh == 1 else (3,):
         for row in old("lifts")["results"][:15]:
             a, b = map(F, [row["x"], row["y"]])
             u = lcm(a.denominator, b.denominator)
@@ -71,16 +71,24 @@ def run(times, inputs):
             # Exact label, ambiguity on even first addresses, or no label
             # until installation. In an ambiguous branch price one common bank.
             by_request = [
-                sum(1 << j for j, v in enumerate(alphabet) if v & u and v & ~u)
+                sum(
+                    1 << j
+                    for j, v in enumerate(alphabet)
+                    if v & u and (v & ~u).bit_count() >= fresh
+                )
                 for u in alphabet
             ]
             impossible = [j for j, t in enumerate(by_request) if not t]
+            fees = [
+                price if fresh == 1 else (1 if j % 2 == 0 else price) for j in range(n)
+            ]
             menus = {
-                req: [
-                    quotes(d, x, req, price) for d in (left, r, list(map(max, left, r)))
+                (req, fee): [
+                    quotes(d, x, req, fee) for d in (left, r, list(map(max, left, r)))
                 ]
-                for req in sorted(set(by_request))
+                for req, fee in sorted(set(zip(by_request, fees)))
             }
+            by_request = list(zip(by_request, fees))
             exact = {t: list(map(max, q[0][0], q[1][0])) for t, q in menus.items()}
 
             def scenario(hidden):

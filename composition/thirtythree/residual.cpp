@@ -49,6 +49,9 @@ int main() {
       for (auto q : t)
         if (q[side])
           labels.insert(q[side]);
+#ifdef ALL_SUPPLIERS
+      if(side==h)for(U x=1;x<512;x++)labels.insert(x);
+#endif
       for (auto b : labels) {
         int mask = 0;
         for (int l = 0; l < 7; l++)

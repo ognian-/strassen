@@ -7,19 +7,19 @@ from ..thirtyone.attachments import held, next_step, spine, step
 from .common import get
 
 
-def options(y, k, H, limit, edits=(), start=0, D=0):
+def options(y, k, H, limit, edits=(), start=0, D=0, budget=3):
     for j in range(start, k - 1):
         if D + 2 * (k - j) > H:
             return
-        if len(edits) < 3:
+        if len(edits) < budget:
             x, a = next_step(y, False, 1)
-            yield from options(x, k, H, limit, edits + (j,), j + 1, D + a)
+            yield from options(x, k, H, limit, edits + (j,), j + 1, D + a, budget)
         y, a = next_step(y, False)
         D += a
     x, a = next_step(y, True)
     if D + a <= H and x < limit:
         yield D + a, x, edits
-    while len(edits) < 3 and D + a + 6 <= H:
+    while len(edits) < budget and D + a + 6 <= H:
         x = 64 * x + 21
         a += 6
         if x >= limit:
@@ -27,7 +27,7 @@ def options(y, k, H, limit, edits=(), start=0, D=0):
         yield D + a, x, edits + (k - 1,)
 
 
-def cohorts(k, t, low=5):
+def cohorts(k, t, low=5, budget=3):
     q = 3**t
     H = ceil(10.46 * log(q)) + 7
     pool = defaultdict(dict)
@@ -47,7 +47,7 @@ def cohorts(k, t, low=5):
             L += 1 + a
         if x != 1 or L + 2 * k > H:
             continue
-        for d, y, j in options(v, k, H - L, 6 * q):
+        for d, y, j in options(v, k, H - L, 6 * q, budget=budget):
             g = pool[d, L]
 
             if v not in g or priority(j) < priority(g[v][1]):

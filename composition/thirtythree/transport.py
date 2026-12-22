@@ -8,7 +8,7 @@ from ..twentyeight import transport as t
 from ..twentyeight.common import XXVI
 
 
-def optimize(r, prior, rows, exe, prior_front):
+def optimize(r, prior, rows, exe, prior_front, order=4):
     n = len(rows)
     full = (1 << n) - 1
     raw = reduce(or_, (a | b for h, a, b in r["pairs"]))
@@ -102,12 +102,14 @@ def optimize(r, prior, rows, exe, prior_front):
     # Nonzero restriction columns modulo GL(2,2) are unlabelled partitions.
     patterns = [
         p
-        for p in product(range(1, 4), repeat=4)
+        for p in product(range(1, 4), repeat=order)
         if all(t <= max(p[:j], default=0) + 1 for j, t in enumerate(p))
     ]
-    assert len(patterns) == 14
-    for bits4 in combinations(extra.values(), 4):
-        for p in patterns:
+    assert len(patterns) == (14 if order == 4 else 41)
+    for bits4 in (
+        q for h in range(4, order + 1) for q in combinations(extra.values(), h)
+    ):
+        for p in patterns if len(bits4) == order else sorted({q[:4] for q in patterns}):
             u, v = (sum(x for x, t in zip(bits4, p) if t & i) for i in [2, 1])
             for a, c in eligible(u):
                 if not a:
@@ -283,7 +285,7 @@ def optimize(r, prior, rows, exe, prior_front):
     )
 
 
-def run(times, inputs):
+def run(times, inputs, order=4):
     from collections import defaultdict
 
     from ..twentyeight.common import get
@@ -327,8 +329,17 @@ def run(times, inputs):
         from .common import get as control
 
         fronts = {tuple(k): v["front"] for k, v in control("transport")}
+        if order == 5:
+            from ..thirtyfour.common import get as nextdata
+
+            fronts.update({tuple(k): v["front"] for k, v in nextdata("transport")})
         return [
-            [key, optimize(latest[key], prior[key], together[key], exe, fronts[key])]
+            [
+                key,
+                optimize(
+                    latest[key], prior[key], together[key], exe, fronts[key], order
+                ),
+            ]
             for key in sorted(failed)
-            if key[1] == 170880
+            if key[1] == 170880 and (order == 4 or key[2] == 13)
         ]

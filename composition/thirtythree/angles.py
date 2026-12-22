@@ -10,7 +10,7 @@ from ..thirtytwo.angles import reroot
 from random import Random
 
 
-def measure(root, permute=False):
+def measure(root, permute=False, stratify=False, reorder=False):
     cases = Counter()
     exposures = Counter()
     examples = {}
@@ -23,7 +23,7 @@ def measure(root, permute=False):
                 reroot(pos) if root else fresh(pos, 14, 28, regraft=True)
             ):
                 same = sorted(L & R)
-                Random(33000 + i + pos * 100).shuffle(same)
+                Random((34000 if reorder else 33000) + i + pos * 100).shuffle(same)
                 if permute:
                     # Fix the complement convention by leaving the high tip fixed.
                     order = list(range(15))
@@ -68,7 +68,16 @@ def measure(root, permute=False):
                         key = pos, t, k, bill - x
                         cases[key] += 1
                         if t == 7:
-                            exposures[same[0].bit_count(), k == 3] += 1
+                            size = same[0].bit_count()
+                            if stratify:
+                                pair = tuple(
+                                    sorted(x.bit_count() for x in graphs[0][:2])
+                                )
+                                exposures[
+                                    pos, pair, (p ^ q).bit_count(), size == 1, k == 3
+                                ] += 1
+                            else:
+                                exposures[size, k == 3] += 1
                         if k == 3:
                             roles[same[0], same[0].bit_count(), len(same)] += 1
                             if not checked:

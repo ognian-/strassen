@@ -16,14 +16,14 @@ from ..twentyfive.primes import (
 )
 
 
-def run(times, inputs):
+def run(times, inputs, starts=(1904, 1936, 1968, 2000)):
     data = []
     old = json.loads((ARCHIVE / "primes.json").read_text())
     for d in (4, 5):
         frozen = next(x for x in old if x["degree"] == d and x["start"] == 1136)[
             "selected"
         ]["union"]["constants"]
-        for start in (1904, 1936, 1968, 2000):
+        for start in starts:
             bases = [base(d, i) for i in range(start, start + LENGTH)]
             good = [c for c in CONSTANTS if d == 4 or gcd(c, 15) == 1]
             masks = {c: eligible_masks([b + c for b in bases], SMALL) for c in good}

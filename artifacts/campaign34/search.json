@@ -1,0 +1,13 @@
+{
+  "small": {
+    "shared": {"skipped": 1960, "trials": 34584, "old1": 846936, "lazy1": 703388, "lazy-1": 703388, "old-1": 846936},
+    "rotation_only": {"skipped": 132, "trials": 4436, "old1": 30315, "lazy1": 19213, "lazy-1": 19213, "old-1": 30315},
+    "tl_only": {"skipped": 17424, "trials": 34584, "old1": 591764, "lazy1": 591764, "lazy-1": 591764, "old-1": 591764}
+  },
+  "large": {
+    "shared": {"skipped": 300, "trials": 458, "old1": 37132, "lazy1": 31212, "lazy-1": 31212, "old-1": 37132},
+    "rotation_only": {"skipped": 10, "trials": 52, "old1": 1225, "lazy1": 493, "lazy-1": 493, "old-1": 1225},
+    "tl_only": {"skipped": 4290, "trials": 458, "old1": 14940, "lazy1": 14940, "lazy-1": 14940, "old-1": 14940}
+  },
+  "placements": [["unit", {"0": 1, "1": 1}, 1, [89, 235, 0, 42, [[], []]], null], ["priced", {"0": 1, "1": 1}, 2, [549, 704, 0, 130, [[], []]], null]]
+}

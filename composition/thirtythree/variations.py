@@ -9,7 +9,7 @@ from .common import get
 from functools import cache
 
 
-def count(pool, systems):
+def count(pool, systems, depth=24):
     control = prev("variations")
     hist = control["hist"]
     assert (
@@ -56,7 +56,7 @@ def count(pool, systems):
         ans.append([base, [[j, price(base + [j])] for j in extensions]])
     coords = set.union(*(set(v) for v in systems[0].values()))
     front = []
-    for delta in range(24):
+    for delta in range(depth):
         total = price(ids[:10]) + delta
         n = survived = 0
         wins = []
@@ -72,10 +72,33 @@ def count(pool, systems):
         front.append([total, n, survived, wins])
         if wins:
             break
+    if depth > 24:
+        # Removing either new row leaves the robust base intact.
+        # For two old erasures at least one new row must repair that pair.
+        for base, res in ans:
+            extra = [i for i in ids if i not in base]
+            masks = {}
+            for i in extra:
+                masks[i] = sum(
+                    1 << j
+                    for j, q in enumerate(combinations(base, 2))
+                    if valid([u for u in base if u not in q] + [i])
+                )
+            ok = [
+                (price(base + [i, j]), i, j)
+                for i, j in combinations(extra, 2)
+                if masks[i] | masks[j] == (1 << 36) - 1
+            ]
+            if ok:
+                cost2, i, j = min(ok)
+                assert two(base + [i, j])
+                res.extend([len(ok), cost2, i, j])
+            else:
+                res.append(0)
     return dict(ext=ans, front=front, checks=checks, eleven=price(ids[:11]))
 
 
-def run(times, inputs):
+def run(times, inputs, depth=24):
     pool, systems, *_ = systems_for_exchange(times)
     data = old("variations")
     R = []
@@ -84,4 +107,4 @@ def run(times, inputs):
         for i in data["prefix"]:
             assert insert(t, sys[i])
         R.append({i: reduce_row(t, sys[i]) for i in data["live"]})
-    return count(pool, R)
+    return count(pool, R, depth)

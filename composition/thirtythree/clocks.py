@@ -6,7 +6,7 @@ from ..thirty.cones import c, f
 from ..thirtyone.fox import extra
 
 
-def margins():
+def margins(contrast=None):
     base = c.get("clocks", c.XXV)
     scale = base["scale"]
     obs = [base["observations"][i] for i in (0, 1, 4)]
@@ -57,6 +57,26 @@ def margins():
         def values(t):
             return [max(sum(a * b for a, b in zip(t, v)) for v in r) for r in rows]
 
+        if contrast:
+            i, j = contrast
+            # Lower/upper support of a signed interval, with the
+            # opposite endpoint used on negative components.
+            for r, entry in zip(rows, lines):
+                r[0] = (0, 0, 0, 0)
+                for k, v in enumerate(r[1:], 1):
+                    q = 1 if k % 2 else -1
+                    h = bound if q > 0 else 1 - bound
+                    z = entry[j][(k - 1) // 2][1 - h]
+                    r[k] = (*v, (v[i] - q * z) / 2)
+            vertices = [tuple(F(i == j) for i in range(4)) for j in range(4)]
+            val = list(map(values, vertices))
+            floor, point = max((min(y), v) for y, v in zip(val, vertices))
+            return dict(
+                lower=str(floor),
+                point=list(map(str, point)),
+                upper=str(min(map(max, zip(*val)))),
+                tested=len(vertices),
+            )
         todo = [[(F(1), 0, 0), (0, F(1), 0), (0, 0, F(1))]]
         best = (-1, ())
         for depth in range(17):

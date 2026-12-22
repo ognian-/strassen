@@ -9,7 +9,8 @@ from ..twentyeight import comparisons as c
 
 
 def one(job):
-    overlap, n, law, script, rows = job
+    overlap, n, law, script, rows, *options = job
+    weighted = bool(options)
     flags, work, z, w, _ = c.batch(list(c.population(28023, n, 6)))
     bills = z if law == 2 else w
     active = list(range(48))
@@ -129,9 +130,20 @@ def one(job):
                 for x in qs:
                     lost[tuple(sorted(x))].add(h)
 
+            def workbyte(h):
+                if not weighted:
+                    return h.bit_count()
+                return h.bit_count() * (1 + (h % 7)) + (
+                    128 if len(cuts.get(h, ())) > 1 else 0
+                )
+
+            if weighted:
+                gains = {m: sum(map(workbyte, lost[(m,)])) for m in candidates}
+                ranked = sorted(candidates, key=lambda m: (-gains[m], m))
+
             def value(t):
                 return sum(
-                    h.bit_count()
+                    workbyte(h)
                     for h in set().union(
                         *(
                             lost.get(z, ())
@@ -192,8 +204,8 @@ def one(job):
                     for i in range(14):
                         if m >> i & 1:
                             q.append(part[m ^ 1 << i])
-                costs.append([len(seen), sum(m.bit_count() for m in seen)])
-            assert costs[0] == counts[:2]
+                costs.append([len(seen), sum(workbyte(m) for m in seen)])
+            assert weighted or costs[0] == counts[:2]
             for m, (value, order, ties) in planner.memo.items():
                 assert (
                     value.bit_length() <= 63
@@ -227,6 +239,8 @@ def one(job):
         before, costs, root = cache[key]
         assert r[3] == (before if before < len(out) else -1)
         out.append([before, costs, root])
+    if weighted:
+        return [overlap, n, law, out]
     prices = []
     for field in [0, 1]:
         for cap in (1, 2, 3):

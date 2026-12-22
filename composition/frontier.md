@@ -31,6 +31,9 @@ I compared the plans, main reports, mathematical companions and executable panel
 | [XXVII](campaign27.md) → [XXVIII proposal](campaign28_plan.md) | All 41 lines continue in 72 panels. Three shortest Jones histories share a decision and lose their count label under every cyclic sum. Simultaneous successors close union menu eight. The next tests ask what remains achievable when a future probe, return or edit is externally forced. |
 | [XXVIII interruption checkpoint](campaign28_checkpoint.md) | The checkpoint records the 65 readable results and unfinished searches found during recovery. |
 | [XXVIII](campaign28.md) → [XXIX proposal](campaign29_plan.md) | All 41 lines continue in 76 panels. The adaptive knot bound, shared selector prices, pre-edit order tests and direct matrix replay distinguish a common present answer from one that survives a forced successor. Six one-refill controller cases close. |
+| [XXIX](campaign29.md) → [XXX](campaign30.md) → [XXXI](campaign31.md) | Piecewise RDIC, homogeneous coordinates, Collatz attachment and persistent homology enter the frontier. Fox recovery moves from eight additional individual readings to four mixed readings. |
+| [XXXII](campaign32.md) → [XXXIII](campaign33.md) | Larch3 supplies named continuation problems and paid discovery controls. Hyperbolic transport and the rival-component experiment bring the register to 51 lines. |
+| [XXXIV](campaign34.md) → [XXXV proposal](campaign35_plan.md) | [Metasearch](campaign34_search.md) adds the 52nd line. Preserve the answer contract when comparing physical work. [Certificates](campaign34_proofs.md) include the 80-query lower bound, exact chiral 51 and conditional 7/18 delay. |
 
 ## Decisions by question
 

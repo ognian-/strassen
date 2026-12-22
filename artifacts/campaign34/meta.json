@@ -1,0 +1,639 @@
+{
+  "paid": [
+    ["native", "identity", 0, 0, {"attempts": 862, "checks": 4791, "joins": 4410, "prices": 481, "price_coordinates": 399735}],
+    ["native", "normalized", 0, 0, {"names": 1848, "attempts": 308, "checks": 1848, "joins": 1848, "prices": 308, "price_coordinates": 256620}],
+    ["native", "uniform", 82, 82, {"attempts": 1075, "checks": 7473, "joins": 7181, "prices": 1189, "price_coordinates": 998515, "chart_calls": 82, "chart_states": 5768, "chart_edges": 17052}],
+    ["native", "neighbours", 37, 37, {"attempts": 765, "checks": 5305, "joins": 4991, "prices": 805, "price_coordinates": 661995, "chart_calls": 37, "chart_states": 2329, "chart_edges": 7061}],
+    ["native", "descent", 0, 0, {"attempts": 1008, "checks": 5408, "joins": 4768, "prices": 368, "price_coordinates": 298920}],
+    ["native", "suffix", 0, 0, {"attempts": 742, "checks": 4199, "joins": 3946, "prices": 489, "price_coordinates": 410075}],
+    ["native", "size", 20, 20, {"names": 1848, "attempts": 1023, "checks": 6130, "joins": 5974, "prices": 899, "price_coordinates": 785840, "chart_calls": 20, "chart_states": 1452, "chart_edges": 4264}],
+    [
+      "native",
+      "frequency",
+      10,
+      10,
+      {"names": 1848, "state_reads": 434280, "attempts": 644, "checks": 3884, "joins": 3854, "prices": 624, "price_coordinates": 516060, "chart_calls": 10, "chart_states": 1062, "chart_edges": 2909}
+    ],
+    [
+      "native",
+      "path",
+      121,
+      121,
+      {"attempts": 967, "checks": 8187, "joins": 7567, "prices": 1365, "price_coordinates": 1101915, "scores": 98229, "chart_calls": 121, "chart_states": 7618, "chart_edges": 23096}
+    ],
+    [
+      "native",
+      "walsh",
+      137,
+      137,
+      {"attempts": 999, "checks": 8779, "joins": 8095, "prices": 1493, "price_coordinates": 1282395, "scores": 98229, "chart_calls": 137, "chart_states": 8626, "chart_edges": 26152}
+    ],
+    ["shuffle", "identity", 88, 88, {"attempts": 1652, "checks": 244108, "joins": 223384, "prices": 75464, "price_coordinates": 3805936, "chart_calls": 252, "chart_states": 24152, "chart_edges": 66912}],
+    [
+      "shuffle",
+      "normalized",
+      74,
+      74,
+      {"names": 1848, "attempts": 1532, "checks": 242234, "joins": 221770, "prices": 75076, "price_coordinates": 3785436, "chart_calls": 238, "chart_states": 22845, "chart_edges": 63254}
+    ],
+    ["shuffle", "uniform", 91, 91, {"attempts": 1664, "checks": 244024, "joins": 223482, "prices": 75524, "price_coordinates": 3816653, "chart_calls": 255, "chart_states": 24496, "chart_edges": 67768}],
+    ["shuffle", "neighbours", 84, 85, {"attempts": 1632, "checks": 244964, "joins": 224226, "prices": 75795, "price_coordinates": 3823400, "chart_calls": 248, "chart_states": 23897, "chart_edges": 66086}],
+    ["shuffle", "descent", 102, 102, {"attempts": 1718, "checks": 249404, "joins": 228412, "prices": 77162, "price_coordinates": 3901466, "chart_calls": 266, "chart_states": 25346, "chart_edges": 70284}],
+    ["shuffle", "suffix", 90, 90, {"attempts": 1672, "checks": 248924, "joins": 227992, "prices": 77088, "price_coordinates": 3897508, "chart_calls": 254, "chart_states": 24284, "chart_edges": 67268}],
+    [
+      "shuffle",
+      "size",
+      72,
+      72,
+      {"names": 1848, "attempts": 1686, "checks": 242720, "joins": 222304, "prices": 75100, "price_coordinates": 3776020, "chart_calls": 236, "chart_states": 22807, "chart_edges": 63136}
+    ],
+    [
+      "shuffle",
+      "frequency",
+      59,
+      59,
+      {
+        "names": 1848,
+        "state_reads": 25176,
+        "attempts": 1586,
+        "checks": 239838,
+        "joins": 219204,
+        "prices": 74047,
+        "price_coordinates": 3750359,
+        "chart_calls": 223,
+        "chart_states": 21957,
+        "chart_edges": 60496
+      }
+    ],
+    [
+      "shuffle",
+      "path",
+      96,
+      96,
+      {"attempts": 1658, "checks": 244458, "joins": 223724, "prices": 75576, "price_coordinates": 3811820, "scores": 189288, "chart_calls": 260, "chart_states": 24890, "chart_edges": 68930}
+    ],
+    [
+      "shuffle",
+      "walsh",
+      94,
+      94,
+      {"attempts": 1658, "checks": 244438, "joins": 223706, "prices": 75572, "price_coordinates": 3811664, "scores": 189288, "chart_calls": 258, "chart_states": 24722, "chart_edges": 68464}
+    ],
+    ["rarity", "identity", 68, 68, {"attempts": 1811, "checks": 28533, "joins": 23647, "prices": 5641, "price_coordinates": 235735, "chart_calls": 298, "chart_states": 26126, "chart_edges": 73826}],
+    [
+      "rarity",
+      "normalized",
+      73,
+      73,
+      {"names": 1848, "attempts": 1824, "checks": 29347, "joins": 24211, "prices": 5822, "price_coordinates": 242572, "chart_calls": 303, "chart_states": 26628, "chart_edges": 75183}
+    ],
+    ["rarity", "uniform", 54, 54, {"attempts": 1786, "checks": 28416, "joins": 23375, "prices": 5546, "price_coordinates": 229835, "chart_calls": 284, "chart_states": 24748, "chart_edges": 70035}],
+    ["rarity", "neighbours", 65, 65, {"attempts": 1813, "checks": 29208, "joins": 24091, "prices": 5757, "price_coordinates": 239849, "chart_calls": 295, "chart_states": 25855, "chart_edges": 73042}],
+    ["rarity", "descent", 67, 67, {"attempts": 1805, "checks": 29752, "joins": 24810, "prices": 6072, "price_coordinates": 253996, "chart_calls": 297, "chart_states": 26026, "chart_edges": 73510}],
+    ["rarity", "suffix", 74, 74, {"attempts": 1832, "checks": 29672, "joins": 24406, "prices": 5795, "price_coordinates": 240890, "chart_calls": 304, "chart_states": 26732, "chart_edges": 75463}],
+    [
+      "rarity",
+      "size",
+      68,
+      68,
+      {"names": 1848, "attempts": 1829, "checks": 28700, "joins": 23623, "prices": 5559, "price_coordinates": 232361, "chart_calls": 298, "chart_states": 26124, "chart_edges": 73874}
+    ],
+    [
+      "rarity",
+      "frequency",
+      64,
+      64,
+      {"names": 1848, "state_reads": 25176, "attempts": 1803, "checks": 27813, "joins": 22892, "prices": 5370, "price_coordinates": 223811, "chart_calls": 294, "chart_states": 25745, "chart_edges": 72781}
+    ],
+    [
+      "rarity",
+      "path",
+      66,
+      66,
+      {"attempts": 1807, "checks": 28248, "joins": 23525, "prices": 5634, "price_coordinates": 238530, "scores": 213666, "chart_calls": 296, "chart_states": 25932, "chart_edges": 73300}
+    ],
+    [
+      "rarity",
+      "walsh",
+      68,
+      68,
+      {"attempts": 1811, "checks": 28632, "joins": 23829, "prices": 5724, "price_coordinates": 242040, "scores": 213666, "chart_calls": 298, "chart_states": 26126, "chart_edges": 73826}
+    ],
+    ["carriers", "identity", 35, 35, {"attempts": 1035, "checks": 199235, "joins": 186715, "prices": 64153, "price_coordinates": 3261105, "chart_calls": 137, "chart_states": 8666, "chart_edges": 26238}],
+    [
+      "carriers",
+      "normalized",
+      32,
+      32,
+      {"names": 1848, "attempts": 1008, "checks": 198829, "joins": 186347, "prices": 64062, "price_coordinates": 3255216, "chart_calls": 134, "chart_states": 8450, "chart_edges": 25602}
+    ],
+    ["carriers", "uniform", 70, 70, {"attempts": 1400, "checks": 202691, "joins": 190351, "prices": 65049, "price_coordinates": 3304413, "chart_calls": 172, "chart_states": 11563, "chart_edges": 34497}],
+    ["carriers", "neighbours", 24, 24, {"attempts": 1013, "checks": 198989, "joins": 186629, "prices": 64198, "price_coordinates": 3267447, "chart_calls": 126, "chart_states": 7998, "chart_edges": 24198}],
+    ["carriers", "descent", 45, 45, {"attempts": 1081, "checks": 203925, "joins": 190695, "prices": 65369, "price_coordinates": 3327289, "chart_calls": 147, "chart_states": 9296, "chart_edges": 28148}],
+    ["carriers", "suffix", 41, 41, {"attempts": 1051, "checks": 204061, "joins": 191275, "prices": 65739, "price_coordinates": 3346245, "chart_calls": 143, "chart_states": 9044, "chart_edges": 27384}],
+    [
+      "carriers",
+      "size",
+      39,
+      39,
+      {"names": 1848, "attempts": 1486, "checks": 203340, "joins": 190940, "prices": 65185, "price_coordinates": 3295576, "chart_calls": 141, "chart_states": 9513, "chart_edges": 28385}
+    ],
+    [
+      "carriers",
+      "frequency",
+      19,
+      19,
+      {
+        "names": 1848,
+        "state_reads": 25176,
+        "attempts": 1152,
+        "checks": 195566,
+        "joins": 183692,
+        "prices": 63075,
+        "price_coordinates": 3207962,
+        "chart_calls": 121,
+        "chart_states": 8040,
+        "chart_edges": 24068
+      }
+    ],
+    [
+      "carriers",
+      "path",
+      35,
+      35,
+      {"attempts": 1031, "checks": 199194, "joins": 186819, "prices": 64234, "price_coordinates": 3263422, "scores": 101097, "chart_calls": 137, "chart_states": 8720, "chart_edges": 26364}
+    ],
+    [
+      "carriers",
+      "walsh",
+      39,
+      39,
+      {"attempts": 1039, "checks": 199494, "joins": 187087, "prices": 64312, "price_coordinates": 3268804, "scores": 101097, "chart_calls": 141, "chart_states": 8972, "chart_edges": 27128}
+    ],
+    ["combined", "identity", 6, 6, {"attempts": 1016, "checks": 6091, "joins": 5522, "prices": 651, "price_coordinates": 29889, "chart_calls": 6, "chart_states": 378, "chart_edges": 1146}],
+    ["combined", "normalized", 0, 0, {"names": 1848, "attempts": 308, "checks": 1848, "joins": 1848, "prices": 308, "price_coordinates": 15252}],
+    ["combined", "uniform", 85, 85, {"attempts": 1139, "checks": 8026, "joins": 7651, "prices": 1262, "price_coordinates": 62738, "chart_calls": 85, "chart_states": 6006, "chart_edges": 17737}],
+    ["combined", "neighbours", 49, 49, {"attempts": 888, "checks": 6544, "joins": 6081, "prices": 1011, "price_coordinates": 46134, "chart_calls": 49, "chart_states": 3086, "chart_edges": 9356}],
+    ["combined", "descent", 9, 9, {"attempts": 1203, "checks": 7411, "joins": 6432, "prices": 650, "price_coordinates": 28590, "chart_calls": 9, "chart_states": 567, "chart_edges": 1719}],
+    ["combined", "suffix", 9, 9, {"attempts": 869, "checks": 5933, "joins": 5480, "prices": 842, "price_coordinates": 37674, "chart_calls": 9, "chart_states": 567, "chart_edges": 1719}],
+    ["combined", "size", 12, 12, {"names": 1848, "attempts": 1046, "checks": 6161, "joins": 5963, "prices": 866, "price_coordinates": 46182, "chart_calls": 12, "chart_states": 757, "chart_edges": 2293}],
+    [
+      "combined",
+      "frequency",
+      33,
+      33,
+      {"names": 1848, "state_reads": 25176, "attempts": 786, "checks": 4879, "joins": 4823, "prices": 771, "price_coordinates": 38462, "chart_calls": 33, "chart_states": 3111, "chart_edges": 8694}
+    ],
+    [
+      "combined",
+      "path",
+      129,
+      129,
+      {"attempts": 1096, "checks": 9531, "joins": 8680, "prices": 1559, "price_coordinates": 70341, "scores": 123324, "chart_calls": 129, "chart_states": 8123, "chart_edges": 24627}
+    ],
+    [
+      "combined",
+      "walsh",
+      172,
+      172,
+      {"attempts": 1182, "checks": 11417, "joins": 10364, "prices": 1993, "price_coordinates": 92307, "scores": 123324, "chart_calls": 172, "chart_states": 10832, "chart_edges": 32840}
+    ]
+  ],
+  "restored": [["native", 11088, 11088, 10908, 14784, 0], ["combined", 11088, 11088, 11034, 14784, 0], ["carriers", 5832, 5832, 5796, 7776, 0]],
+  "obligations": [
+    3978828725352989710326187699607203600701731138646753829470679236784958576047999667929088,
+    23871545701871199850475081027639694442304811526924898058003413410200044821011450302562304,
+    19922459569276203129493529797172011982439870847923520256,
+    6427776888549941590822983844401722166147858355895488336626688,
+    1973512646642595821140112192147336544025945231346209606221298397552005274508764723724425216,
+    1973512646642595821167719177534498799175684254795317702714191167214882311991151582848751616,
+    1942668892227523568674218251584399251325097669146974374549292918577576878533507545248,
+    1973512646642595821140112284488436824643633650488998709659002501189420475690801725193058465
+  ],
+  "panels": [[8, 10, 11, 104, 138], [8, 10, 11, 138, 291], [8, 11, 23, 104, 138], [8, 11, 23, 138, 291], [10, 11, 26, 104, 138], [10, 11, 26, 138, 291], [11, 23, 26, 104, 138], [11, 23, 26, 138, 291]],
+  "buckets": [
+    [2128, 14],
+    [2138, 2],
+    [2162, 12],
+    [2268, 14],
+    [2301, 2],
+    [2337, 12],
+    [2408, 56],
+    [2428, 2],
+    [2452, 2],
+    [2476, 8],
+    [2484, 4],
+    [2496, 3],
+    [2500, 32],
+    [2504, 5],
+    [2548, 252],
+    [2573, 8],
+    [2603, 8],
+    [2633, 36],
+    [2643, 12],
+    [2658, 7],
+    [2663, 144],
+    [2668, 37],
+    [2688, 1344],
+    [2718, 16],
+    [2754, 16],
+    [2790, 168],
+    [2802, 68],
+    [2820, 32],
+    [2826, 568],
+    [2832, 476]
+  ],
+  "rows": [
+    ["native", "chart", false, {"chart_calls": 308, "chart_states": 20470, "chart_edges": 61284, "checks": 4120, "joins": 3689, "prices": 941, "price_coordinates": 813335}, 308, 0],
+    ["native", 9, false, {"observed": 728, "attempts": 308, "checks": 1848, "joins": 1848, "prices": 308, "price_coordinates": 256620}, 308, 195],
+    ["native", "last", false, {"observed": 728, "attempts": 308, "checks": 1848, "joins": 1848, "prices": 308, "price_coordinates": 256620}, 308, 195],
+    ["native", [9, 10], false, {"attempts": 448, "checks": 2560, "joins": 2432, "prices": 320, "price_coordinates": 265080}, 308, 195],
+    ["native", [9, 10], true, {"attempts": 448, "checks": 2000, "joins": 1872, "written": 308, "peak_payload": 252, "restored": 560, "prices": 320, "price_coordinates": 265080}, 308, 195],
+    ["native", [9, 16], false, {"attempts": 448, "checks": 2560, "joins": 2432, "prices": 320, "price_coordinates": 265080}, 308, 308],
+    ["native", [9, 16], true, {"attempts": 448, "checks": 2280, "joins": 2152, "written": 308, "peak_payload": 252, "restored": 280, "prices": 320, "price_coordinates": 265080}, 308, 308],
+    ["native", [9, 52], false, {"attempts": 448, "checks": 2560, "joins": 2432, "prices": 320, "price_coordinates": 265080}, 308, 308],
+    ["native", [9, 52], true, {"attempts": 448, "checks": 2420, "joins": 2292, "written": 308, "peak_payload": 252, "restored": 140, "prices": 320, "price_coordinates": 265080}, 308, 308],
+    ["native", [9, 62], false, {"attempts": 448, "checks": 2560, "joins": 2432, "prices": 320, "price_coordinates": 265080}, 308, 308],
+    ["native", [9, 62], true, {"attempts": 448, "checks": 2420, "joins": 2292, "written": 308, "peak_payload": 252, "restored": 140, "prices": 320, "price_coordinates": 265080}, 308, 308],
+    ["native", [9, 130], false, {"attempts": 448, "checks": 2560, "joins": 2432, "prices": 320, "price_coordinates": 265080}, 308, 308],
+    ["native", [9, 130], true, {"attempts": 448, "checks": 2560, "joins": 2432, "prices": 320, "price_coordinates": 265080}, 308, 308],
+    ["native", [10, 9], false, {"attempts": 465, "checks": 2693, "joins": 2596, "prices": 368, "price_coordinates": 309495}, 308, 195],
+    ["native", [10, 9], true, {"attempts": 465, "checks": 2065, "joins": 1968, "written": 308, "peak_payload": 252, "prices": 368, "price_coordinates": 309495, "restored": 628}, 308, 195],
+    ["native", [15, 16], false, {"attempts": 448, "checks": 2560, "joins": 2432, "prices": 320, "price_coordinates": 265080}, 308, 308],
+    ["native", [15, 16], true, {"attempts": 448, "checks": 2000, "joins": 1872, "written": 308, "peak_payload": 252, "restored": 560, "prices": 320, "price_coordinates": 265080}, 308, 308],
+    ["native", [51, 52], false, {"attempts": 448, "checks": 2560, "joins": 2432, "prices": 320, "price_coordinates": 265080}, 308, 308],
+    ["native", [51, 52], true, {"attempts": 448, "checks": 2000, "joins": 1872, "written": 308, "peak_payload": 252, "restored": 560, "prices": 320, "price_coordinates": 265080}, 308, 308],
+    ["native", [61, 62], false, {"attempts": 448, "checks": 2560, "joins": 2432, "prices": 320, "price_coordinates": 265080}, 308, 308],
+    ["native", [61, 62], true, {"attempts": 448, "checks": 2000, "joins": 1872, "written": 308, "peak_payload": 252, "restored": 560, "prices": 320, "price_coordinates": 265080}, 308, 308],
+    ["native", [62, 9], false, {"attempts": 453, "checks": 2621, "joins": 2524, "prices": 356, "price_coordinates": 300330}, 308, 308],
+    ["native", [62, 9], true, {"attempts": 453, "checks": 2476, "joins": 2379, "written": 308, "peak_payload": 252, "prices": 356, "price_coordinates": 300330, "restored": 145}, 308, 308],
+    ["native", [75, 76], false, {"attempts": 448, "checks": 2560, "joins": 2432, "prices": 320, "price_coordinates": 265080}, 308, 308],
+    ["native", [75, 76], true, {"attempts": 448, "checks": 2000, "joins": 1872, "written": 308, "peak_payload": 252, "restored": 560, "prices": 320, "price_coordinates": 265080}, 308, 308],
+    ["native", [85, 86], false, {"attempts": 448, "checks": 2560, "joins": 2432, "prices": 320, "price_coordinates": 265080}, 308, 308],
+    ["native", [85, 86], true, {"attempts": 448, "checks": 2000, "joins": 1872, "written": 308, "peak_payload": 252, "restored": 560, "prices": 320, "price_coordinates": 265080}, 308, 308],
+    ["native", [129, 10], false, {"attempts": 448, "checks": 2560, "joins": 2432, "prices": 320, "price_coordinates": 265080}, 308, 195],
+    ["native", [129, 10], true, {"attempts": 448, "checks": 2560, "joins": 2432, "prices": 320, "price_coordinates": 265080}, 308, 195],
+    ["native", [129, 130], false, {"attempts": 448, "checks": 2560, "joins": 2432, "prices": 320, "price_coordinates": 265080}, 308, 308],
+    ["native", [129, 130], true, {"attempts": 448, "checks": 2000, "joins": 1872, "written": 308, "peak_payload": 252, "restored": 560, "prices": 320, "price_coordinates": 265080}, 308, 308],
+    ["native", [135, 136], false, {"attempts": 448, "checks": 2560, "joins": 2432, "prices": 320, "price_coordinates": 265080}, 308, 308],
+    ["native", [135, 136], true, {"attempts": 448, "checks": 2000, "joins": 1872, "written": 308, "peak_payload": 252, "restored": 560, "prices": 320, "price_coordinates": 265080}, 308, 308],
+    ["native", [171, 172], false, {"attempts": 448, "checks": 2560, "joins": 2432, "prices": 320, "price_coordinates": 265080}, 308, 308],
+    ["native", [171, 172], true, {"attempts": 448, "checks": 2000, "joins": 1872, "written": 308, "peak_payload": 252, "restored": 560, "prices": 320, "price_coordinates": 265080}, 308, 308],
+    ["native", [195, 196], false, {"attempts": 448, "checks": 2560, "joins": 2432, "prices": 320, "price_coordinates": 265080}, 308, 308],
+    ["native", [195, 196], true, {"attempts": 448, "checks": 2000, "joins": 1872, "written": 308, "peak_payload": 252, "restored": 560, "prices": 320, "price_coordinates": 265080}, 308, 308],
+    ["native", [363, 364], false, {"attempts": 448, "checks": 2560, "joins": 2432, "prices": 320, "price_coordinates": 265080}, 308, 308],
+    ["native", [363, 364], true, {"attempts": 448, "checks": 2000, "joins": 1872, "written": 308, "peak_payload": 252, "restored": 560, "prices": 320, "price_coordinates": 265080}, 308, 308],
+    ["native", [387, 388], false, {"attempts": 448, "checks": 2560, "joins": 2432, "prices": 320, "price_coordinates": 265080}, 308, 308],
+    ["native", [387, 388], true, {"attempts": 448, "checks": 2000, "joins": 1872, "written": 308, "peak_payload": 252, "restored": 560, "prices": 320, "price_coordinates": 265080}, 308, 308],
+    ["native", [483, 484], false, {"attempts": 448, "checks": 2560, "joins": 2432, "prices": 320, "price_coordinates": 265080}, 308, 308],
+    ["native", [483, 484], true, {"attempts": 448, "checks": 2000, "joins": 1872, "written": 308, "peak_payload": 252, "restored": 560, "prices": 320, "price_coordinates": 265080}, 308, 308],
+    ["native", [507, 508], false, {"attempts": 448, "checks": 2560, "joins": 2432, "prices": 320, "price_coordinates": 265080}, 308, 308],
+    ["native", [507, 508], true, {"attempts": 448, "checks": 2000, "joins": 1872, "written": 308, "peak_payload": 252, "restored": 560, "prices": 320, "price_coordinates": 265080}, 308, 308],
+    [
+      "native",
+      7,
+      false,
+      {"observed": 728, "attempts": 308, "checks": 1958, "joins": 1958, "prices": 338, "price_coordinates": 284820, "chart_calls": 10, "chart_states": 630, "chart_edges": 1910},
+      308,
+      298
+    ],
+    [
+      "native",
+      49,
+      false,
+      {"observed": 728, "attempts": 308, "checks": 1958, "joins": 1958, "prices": 338, "price_coordinates": 284820, "chart_calls": 10, "chart_states": 630, "chart_edges": 1910},
+      308,
+      298
+    ],
+    ["native", 51, false, {"observed": 728, "attempts": 308, "checks": 1848, "joins": 1848, "prices": 308, "price_coordinates": 256620}, 308, 308],
+    [
+      "native",
+      127,
+      false,
+      {"observed": 728, "attempts": 308, "checks": 1958, "joins": 1958, "prices": 338, "price_coordinates": 284820, "chart_calls": 10, "chart_states": 630, "chart_edges": 1910},
+      308,
+      298
+    ],
+    ["native", 129, false, {"observed": 728, "attempts": 308, "checks": 1848, "joins": 1848, "prices": 308, "price_coordinates": 256620}, 308, 308],
+    [
+      "native",
+      169,
+      false,
+      {"observed": 728, "attempts": 308, "checks": 1958, "joins": 1958, "prices": 338, "price_coordinates": 284820, "chart_calls": 10, "chart_states": 630, "chart_edges": 1910},
+      308,
+      298
+    ],
+    ["native", 171, false, {"observed": 728, "attempts": 308, "checks": 1848, "joins": 1848, "prices": 308, "price_coordinates": 256620}, 308, 308],
+    [
+      "native",
+      361,
+      false,
+      {"observed": 728, "attempts": 308, "checks": 1958, "joins": 1958, "prices": 338, "price_coordinates": 284820, "chart_calls": 10, "chart_states": 630, "chart_edges": 1910},
+      308,
+      298
+    ],
+    ["native", 363, false, {"observed": 728, "attempts": 308, "checks": 1848, "joins": 1848, "prices": 308, "price_coordinates": 256620}, 308, 308],
+    [
+      "native",
+      385,
+      false,
+      {"observed": 728, "attempts": 308, "checks": 1958, "joins": 1958, "prices": 338, "price_coordinates": 284820, "chart_calls": 10, "chart_states": 630, "chart_edges": 1910},
+      308,
+      298
+    ],
+    ["native", 387, false, {"observed": 728, "attempts": 308, "checks": 1848, "joins": 1848, "prices": 308, "price_coordinates": 256620}, 308, 308],
+    ["shuffle", "chart", false, {"chart_calls": 308, "chart_states": 29238, "chart_edges": 81132, "checks": 239944, "joins": 219110, "prices": 75816, "price_coordinates": 3832596}, 144, 0],
+    [
+      "shuffle",
+      9,
+      false,
+      {"observed": 1676, "chart_calls": 268, "chart_states": 25905, "chart_edges": 71686, "checks": 236658, "joins": 216078, "prices": 74698, "price_coordinates": 3755830, "attempts": 78},
+      144,
+      30
+    ],
+    [
+      "shuffle",
+      "last",
+      false,
+      {"observed": 1676, "chart_calls": 270, "chart_states": 26088, "chart_edges": 72164, "checks": 236838, "joins": 216260, "prices": 74764, "price_coordinates": 3765874, "attempts": 78},
+      144,
+      26
+    ],
+    [
+      "shuffle",
+      [9, 10],
+      false,
+      {"attempts": 592, "checks": 242900, "joins": 222046, "prices": 76210, "price_coordinates": 3852502, "chart_calls": 272, "chart_states": 25942, "chart_edges": 71898},
+      144,
+      20
+    ],
+    [
+      "shuffle",
+      [9, 10],
+      true,
+      {
+        "attempts": 592,
+        "checks": 241764,
+        "joins": 220910,
+        "written": 308,
+        "peak_payload": 38,
+        "prices": 76210,
+        "price_coordinates": 3852502,
+        "restored": 1136,
+        "chart_calls": 272,
+        "chart_states": 25942,
+        "chart_edges": 71898
+      },
+      144,
+      20
+    ],
+    ["rarity", "chart", false, {"chart_calls": 308, "chart_states": 27141, "chart_edges": 76591, "checks": 19168, "joins": 14358, "prices": 4427, "price_coordinates": 174668}, 78, 0],
+    [
+      "rarity",
+      9,
+      false,
+      {"observed": 1298, "attempts": 195, "checks": 20045, "joins": 15257, "prices": 4542, "price_coordinates": 182262, "chart_calls": 304, "chart_states": 26740, "chart_edges": 75486},
+      78,
+      2
+    ],
+    [
+      "rarity",
+      "last",
+      false,
+      {"observed": 1298, "attempts": 195, "checks": 20316, "joins": 15510, "prices": 4619, "price_coordinates": 185265, "chart_calls": 305, "chart_states": 26844, "chart_edges": 75766},
+      78,
+      1
+    ],
+    ["rarity", [9, 10], false, {"attempts": 613, "checks": 22686, "joins": 17742, "prices": 4899, "price_coordinates": 197216, "chart_calls": 305, "chart_states": 26844, "chart_edges": 75766}, 78, 1],
+    [
+      "rarity",
+      [9, 10],
+      true,
+      {
+        "attempts": 613,
+        "checks": 21466,
+        "joins": 16522,
+        "written": 308,
+        "peak_payload": 38,
+        "prices": 4899,
+        "price_coordinates": 197216,
+        "restored": 1220,
+        "chart_calls": 305,
+        "chart_states": 26844,
+        "chart_edges": 75766
+      },
+      78,
+      1
+    ],
+    ["carriers", "chart", false, {"chart_calls": 308, "chart_states": 20563, "chart_edges": 61387, "checks": 199178, "joins": 186646, "prices": 65177, "price_coordinates": 3318155}, 206, 0],
+    [
+      "carriers",
+      9,
+      false,
+      {"observed": 1065, "attempts": 162, "checks": 198893, "joins": 186399, "prices": 65090, "price_coordinates": 3312504, "chart_calls": 148, "chart_states": 9334, "chart_edges": 28278},
+      206,
+      158
+    ],
+    [
+      "carriers",
+      "last",
+      false,
+      {"observed": 1065, "attempts": 162, "checks": 198893, "joins": 186399, "prices": 65090, "price_coordinates": 3312504, "chart_calls": 148, "chart_states": 9334, "chart_edges": 28278},
+      206,
+      158
+    ],
+    [
+      "carriers",
+      [9, 10],
+      false,
+      {"attempts": 463, "checks": 200797, "joins": 188135, "prices": 65321, "price_coordinates": 3325253, "chart_calls": 149, "chart_states": 9424, "chart_edges": 28532},
+      206,
+      156
+    ],
+    [
+      "carriers",
+      [9, 10],
+      true,
+      {
+        "attempts": 463,
+        "checks": 200177,
+        "joins": 187515,
+        "written": 308,
+        "peak_payload": 38,
+        "prices": 65321,
+        "price_coordinates": 3325253,
+        "restored": 620,
+        "chart_calls": 149,
+        "chart_states": 9424,
+        "chart_edges": 28532
+      },
+      206,
+      156
+    ],
+    [
+      "carriers",
+      7,
+      false,
+      {"observed": 1065, "attempts": 162, "checks": 198881, "joins": 186387, "prices": 65088, "price_coordinates": 3312344, "chart_calls": 146, "chart_states": 9206, "chart_edges": 27894},
+      206,
+      162
+    ],
+    [
+      "carriers",
+      49,
+      false,
+      {"observed": 1065, "attempts": 162, "checks": 198881, "joins": 186387, "prices": 65088, "price_coordinates": 3312344, "chart_calls": 146, "chart_states": 9206, "chart_edges": 27894},
+      206,
+      162
+    ],
+    [
+      "carriers",
+      51,
+      false,
+      {"observed": 1065, "attempts": 162, "checks": 198893, "joins": 186399, "prices": 65090, "price_coordinates": 3312504, "chart_calls": 148, "chart_states": 9334, "chart_edges": 28278},
+      206,
+      160
+    ],
+    [
+      "carriers",
+      127,
+      false,
+      {"observed": 1065, "attempts": 162, "checks": 198881, "joins": 186387, "prices": 65088, "price_coordinates": 3312344, "chart_calls": 146, "chart_states": 9206, "chart_edges": 27894},
+      206,
+      162
+    ],
+    [
+      "carriers",
+      129,
+      false,
+      {"observed": 1065, "attempts": 162, "checks": 198893, "joins": 186399, "prices": 65090, "price_coordinates": 3312504, "chart_calls": 148, "chart_states": 9334, "chart_edges": 28278},
+      206,
+      160
+    ],
+    [
+      "carriers",
+      169,
+      false,
+      {"observed": 1065, "attempts": 162, "checks": 198881, "joins": 186387, "prices": 65088, "price_coordinates": 3312344, "chart_calls": 146, "chart_states": 9206, "chart_edges": 27894},
+      206,
+      162
+    ],
+    [
+      "carriers",
+      171,
+      false,
+      {"observed": 1065, "attempts": 162, "checks": 198893, "joins": 186399, "prices": 65090, "price_coordinates": 3312504, "chart_calls": 148, "chart_states": 9334, "chart_edges": 28278},
+      206,
+      160
+    ],
+    [
+      "carriers",
+      361,
+      false,
+      {"observed": 1065, "attempts": 162, "checks": 198881, "joins": 186387, "prices": 65088, "price_coordinates": 3312344, "chart_calls": 146, "chart_states": 9206, "chart_edges": 27894},
+      206,
+      162
+    ],
+    [
+      "carriers",
+      363,
+      false,
+      {"observed": 1065, "attempts": 162, "checks": 198893, "joins": 186399, "prices": 65090, "price_coordinates": 3312504, "chart_calls": 148, "chart_states": 9334, "chart_edges": 28278},
+      206,
+      160
+    ],
+    [
+      "carriers",
+      385,
+      false,
+      {"observed": 1065, "attempts": 162, "checks": 198881, "joins": 186387, "prices": 65088, "price_coordinates": 3312344, "chart_calls": 146, "chart_states": 9206, "chart_edges": 27894},
+      206,
+      162
+    ],
+    [
+      "carriers",
+      387,
+      false,
+      {"observed": 1065, "attempts": 162, "checks": 198893, "joins": 186399, "prices": 65090, "price_coordinates": 3312504, "chart_calls": 148, "chart_states": 9334, "chart_edges": 28278},
+      206,
+      160
+    ],
+    ["combined", "chart", false, {"chart_calls": 308, "chart_states": 20466, "chart_edges": 61282, "checks": 6104, "joins": 5339, "prices": 1488, "price_coordinates": 68088}, 308, 0],
+    ["combined", 9, false, {"observed": 861, "attempts": 308, "checks": 1848, "joins": 1848, "prices": 308, "price_coordinates": 15252}, 308, 142],
+    ["combined", "last", false, {"observed": 861, "attempts": 308, "checks": 1848, "joins": 1848, "prices": 308, "price_coordinates": 15252}, 308, 142],
+    ["combined", [9, 10], false, {"attempts": 487, "checks": 3815, "joins": 3536, "prices": 634, "price_coordinates": 27966, "chart_calls": 9, "chart_states": 567, "chart_edges": 1719}, 308, 131],
+    [
+      "combined",
+      [9, 10],
+      true,
+      {
+        "attempts": 487,
+        "checks": 3099,
+        "joins": 2820,
+        "written": 308,
+        "peak_payload": 38,
+        "restored": 716,
+        "prices": 634,
+        "price_coordinates": 27966,
+        "chart_calls": 9,
+        "chart_states": 567,
+        "chart_edges": 1719
+      },
+      308,
+      131
+    ],
+    [
+      "combined",
+      7,
+      false,
+      {"observed": 861, "attempts": 308, "checks": 1881, "joins": 1881, "prices": 317, "price_coordinates": 15972, "chart_calls": 3, "chart_states": 189, "chart_edges": 573},
+      308,
+      305
+    ],
+    [
+      "combined",
+      49,
+      false,
+      {"observed": 861, "attempts": 308, "checks": 1881, "joins": 1881, "prices": 317, "price_coordinates": 15972, "chart_calls": 3, "chart_states": 189, "chart_edges": 573},
+      308,
+      305
+    ],
+    ["combined", 51, false, {"observed": 861, "attempts": 308, "checks": 1848, "joins": 1848, "prices": 308, "price_coordinates": 15252}, 308, 308],
+    [
+      "combined",
+      127,
+      false,
+      {"observed": 861, "attempts": 308, "checks": 1881, "joins": 1881, "prices": 317, "price_coordinates": 15972, "chart_calls": 3, "chart_states": 189, "chart_edges": 573},
+      308,
+      305
+    ],
+    ["combined", 129, false, {"observed": 861, "attempts": 308, "checks": 1848, "joins": 1848, "prices": 308, "price_coordinates": 15252}, 308, 308],
+    [
+      "combined",
+      169,
+      false,
+      {"observed": 861, "attempts": 308, "checks": 1881, "joins": 1881, "prices": 317, "price_coordinates": 15972, "chart_calls": 3, "chart_states": 189, "chart_edges": 573},
+      308,
+      305
+    ],
+    ["combined", 171, false, {"observed": 861, "attempts": 308, "checks": 1848, "joins": 1848, "prices": 308, "price_coordinates": 15252}, 308, 308],
+    [
+      "combined",
+      361,
+      false,
+      {"observed": 861, "attempts": 308, "checks": 1881, "joins": 1881, "prices": 317, "price_coordinates": 15972, "chart_calls": 3, "chart_states": 189, "chart_edges": 573},
+      308,
+      305
+    ],
+    ["combined", 363, false, {"observed": 861, "attempts": 308, "checks": 1848, "joins": 1848, "prices": 308, "price_coordinates": 15252}, 308, 308],
+    [
+      "combined",
+      385,
+      false,
+      {"observed": 861, "attempts": 308, "checks": 1881, "joins": 1881, "prices": 317, "price_coordinates": 15972, "chart_calls": 3, "chart_states": 189, "chart_edges": 573},
+      308,
+      305
+    ],
+    ["combined", 387, false, {"observed": 861, "attempts": 308, "checks": 1848, "joins": 1848, "prices": 308, "price_coordinates": 15252}, 308, 308]
+  ]
+}

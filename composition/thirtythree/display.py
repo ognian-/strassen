@@ -9,7 +9,7 @@ from pathlib import Path
 from ..thirtytwo.larch import P, load, read
 
 
-def build(g):
+def build(g, early=False):
     from b15_suffix import experiment
 
     circuit = experiment.Circuit()
@@ -82,22 +82,72 @@ def build(g):
         rep, old = store.get(code, (accepted, None))
         store[code] = (rep, circuit.accumulate(old, gate))
 
-    width = 0
+    width = predicted = 0
     for m, parts in order:
         owners = parents[m, parts]
-        columns = []
-        for x in parts:
-            col = {}
-            for y, gate in states[x].values():
-                a = allowed(owners, x, y)
-                if a:
-                    col[a] = circuit.accumulate(col.get(a), gate)
-            columns.append(col)
-        probes = [tests[m]]
-        for col in reversed(columns[1:]):
-            probes.append(
-                {v & t for v in probes[-1] for t in col if not v.isdisjoint(t)}
-            )
+        shape = []
+        if early:
+            # Compute only owner masks. Test the suffix basis before
+            # allocating a child column or a product gate.
+            saved = []
+            for x in parts:
+                groups = defaultdict(list)
+                for y, gate in states[x].values():
+                    a = allowed(owners, x, y)
+                    if a:
+                        groups[a].append(gate)
+                shape.append(groups.keys())
+                saved.append(groups)
+            checks = [tests[m]]
+            for masks in reversed(shape[1:]):
+                checks.append(
+                    basis(
+                        {
+                            v & t
+                            for v in checks[-1]
+                            for t in masks
+                            if not v.isdisjoint(t)
+                        }
+                    )
+                )
+            viable = {frozenset(owners)}
+            for masks, probes0 in zip(shape, reversed(checks)):
+                reps = {}
+                for v in viable:
+                    for mask in masks:
+                        if v & mask:
+                            z = v & mask
+                            reps[
+                                frozenset(t for t in probes0 if not t.isdisjoint(z))
+                            ] = z
+                predicted = max(predicted, len(reps))
+                viable = set(reps.values())
+        if early:
+            probes = checks
+
+            def stream():
+                for masks in saved:
+                    col = {}
+                    for a, gates in masks.items():
+                        for gate in gates:
+                            col[a] = circuit.accumulate(col.get(a), gate)
+                    yield col
+
+            columns = stream()
+        else:
+            columns = []
+            for x in parts:
+                col = {}
+                for y, gate in states[x].values():
+                    a = allowed(owners, x, y)
+                    if a:
+                        col[a] = circuit.accumulate(col.get(a), gate)
+                columns.append(col)
+            probes = [tests[m]]
+            for col in reversed(columns[1:]):
+                probes.append(
+                    {v & t for v in probes[-1] for t in col if not v.isdisjoint(t)}
+                )
         rows = [(frozenset(owners), None)]
         for col, check in zip(columns, reversed(probes)):
             block = {}
@@ -117,6 +167,8 @@ def build(g):
         for _, q in d.values()
     ]
     ((_, root),) = states[0].values()
+    if early:
+        assert predicted == width
     return circuit.evaluate(root), dict(
         raw=raw,
         boolean_peak=peak,
@@ -127,7 +179,7 @@ def build(g):
     )
 
 
-def run(times, inputs):
+def run(times, inputs, early=False):
     load()
     from random import Random
 
@@ -158,6 +210,10 @@ def run(times, inputs):
             return values
 
         actual, log = measure(build)
+        if early:
+            fresh, stats0 = measure(lambda graph: build(graph, True))
+            assert fresh == actual
+            log["measured"] = stats0
         ctrl, _ = measure(prior)
         expected, stats = measure(truth_table)
         assert actual == ctrl
@@ -193,5 +249,5 @@ def run(times, inputs):
                 ]
             )
         )
-        assert build(g)[0] == truth_table(g)[0]
+        assert build(g, early)[0] == truth_table(g)[0]
     return dict(panels=out, controls=i + 1)

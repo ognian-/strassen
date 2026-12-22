@@ -102,6 +102,12 @@ int main() {
       };
       int best = 100, second = -1, cap = upper;
       vector<int> plan;
+#ifdef PARETO
+      Row everyone{};
+      for(int i=0;i<n;++i)everyone[i/64]|=1ull<<(i%64);
+      cap=costs.need(costs.code(everyone));
+      cout << cap << " " << 0 << " " << 0 << " ";
+#endif
       for (; cap > 0; cap--) {
         int paid = 100, win = -1;
         vector<int> temp;
@@ -127,10 +133,20 @@ int main() {
         }
         if (win < 0)
           break;
+#ifdef PARETO
+        {
+          cout << cap << " " << paid << " " << win << " ";
+          for(int q:temp)cout<<q<<" ";
+        }
+#endif
         best = paid;
         second = win;
         plan = temp;
       }
+#ifdef PARETO
+      cout<<endl;
+      continue;
+#endif
       assert(second > 0);
       cout << cap + 1 << " " << best << " " << second;
       for (auto z : plan)

@@ -18,7 +18,7 @@ class Cache(Tiles):
         return h
 
 
-def run(times, inputs):
+def run(times, inputs, partial=False):
     X, *_ = e.prior.prior.prior.old.prior.walsh_data()
     out = []
     for edits, n, (win, bef, i, j, a, b, c) in earlier("ownership")["eml"]:
@@ -63,6 +63,44 @@ def run(times, inputs):
                             for t in range(start + 1, end + 1)
                         )
                     )
+                if partial:
+                    versions = [
+                        z for _, _, _, z in g.events if all(v is not None for v in z)
+                    ]
+                    stable = [
+                        (t, j, x)
+                        for t, (one, two, three) in enumerate(
+                            zip(versions, versions[1:], versions[2:])
+                        )
+                        for j, x in enumerate(one)
+                        if x == two[j] == three[j]
+                    ]
+                    curve = []
+                    for count in (1, 4, 8, 12, 15):
+                        top = data["peak"]
+                        for (_, start, _, old), (_, end, _, new) in zip(
+                            g.events, g.events[1:]
+                        ):
+                            if sum(x != y for x, y in zip(old, new)) != 15:
+                                continue
+                            last = {x: start for x in old if x is not None}
+                            for tick, (x, y) in enumerate(g.code[start:end], start + 1):
+                                if x >= 0:
+                                    for q in (x, y):
+                                        if q in last:
+                                            last[q] = tick
+                            keep = sorted(last.values(), reverse=True)[:count]
+                            top = max(
+                                top,
+                                max(
+                                    data["trace"][j] + sum(h < j for h in keep)
+                                    for j in range(start + 1, end + 1)
+                                ),
+                            )
+                        curve.append(top)
+                    assert curve[-1] == max(data["peak"], *peaks)
+                    rows.append([life, size, curve, stable])
+                    continue
                 rows.append(
                     [
                         life,

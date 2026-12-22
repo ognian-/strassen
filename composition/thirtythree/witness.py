@@ -8,7 +8,7 @@ from ..twentynine.signed import m
 from .common import get
 
 
-def run(times, inputs):
+def run(times, inputs, pareto=False):
     _, trials = m.prepare()
     refs = iter(get("sensors")["damaged"])
     text = []
@@ -36,6 +36,7 @@ def run(times, inputs):
             [
                 "g++",
                 "-O3",
+                *(["-DPARETO"] if pareto else []),
                 "-std=c++20",
                 Path(__file__).with_name("counts.cpp"),
                 "-o",
@@ -47,6 +48,24 @@ def run(times, inputs):
         ).splitlines()
     out = []
     for (states, p, s, ref), line in zip(tests, lines, strict=True):
+        if pareto:
+            row = list(map(int, line.split()))
+            front = [row[:3]]
+            i = 3
+            while i < len(row):
+                k = i + 4 + row[i + 2].bit_count()
+                front.append(row[i:k])
+                i = k
+            assert i == len(row)
+            front = [
+                q
+                for q in front
+                if not any(
+                    t[:2] != q[:2] and t[0] <= q[0] and t[1] <= q[1] for t in front
+                )
+            ]
+            out.append([p, s, front])
+            continue
         cap, paid, u, *after = map(int, line.split())
         assert len(after) == u.bit_count() + 1 and cap <= ref[5][0]
         parts = [

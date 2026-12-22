@@ -8,7 +8,7 @@ from ..thirty import rdic as prior
 from ..twentynine.rdic import base, engine, reach
 
 
-def solve(keys, offers, opt, accept=None):
+def solve(keys, offers, opt, accept=None, optimize=None):
     @cache
     def menu(k, r):
         return tuple(x for x, c, u, v, ts in offers(k) if ts[r] == opt(k, r)[0])
@@ -112,6 +112,9 @@ def solve(keys, offers, opt, accept=None):
                 return False
 
             n = next(n for n in range(clique, len(groups) + 1) if color(n))
+            if optimize is not None:
+                col = optimize(addr, groups, adj, col)
+                assert all(col[i] != col[j] for i in col for j in adj[i])
             blocks = [(0,) * 4] * n
             for n, g in enumerate(groups):
                 blocks[col[n]] = union(blocks[col[n]], g)

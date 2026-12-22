@@ -7,7 +7,7 @@ from ..thirtytwo.disclosure import h, coloring
 from .common import get, past
 
 
-def signals():
+def signals(extension=None):
     panel = h.get("harmonics", h.XXVI)["wire"]
     lo = h.lattice(6)[0]
     E = defaultdict(set)
@@ -43,6 +43,8 @@ def signals():
         return tuple(tuple(r for r in g if r[0] >> i & 1 == v) for v in range(2))
 
     universe = tuple(edges)
+    if extension:
+        return extension(universe, code, split)
     public = max(
         code(tuple(r for r in edges if r[0] == z))[0] for z in {r[0] for r in edges}
     )
@@ -169,11 +171,11 @@ def tariffs():
     return dict(path=path, changes=changes, base=base)
 
 
-def variable(q, count, common, upper=18):
+def variable(q, count, common, upper=18, distance=3):
     # The first symbol starts at zero. A received prefix must never
     # lie in both radius-one balls, including at the first stop.
     def words(cap, p=(), fee=0):
-        if len(p) >= 3:
+        if len(p) >= distance:
             yield fee + p[-1], p
         for x in range(q):
             c = fee + 1 + x + abs(x - (p[-1] if p else 0))
@@ -189,7 +191,7 @@ def variable(q, count, common, upper=18):
                     1 << j
                     for j, (_, v) in enumerate(pool[:i])
                     if (not common or len(w) == len(v))
-                    and sum(x != y for x, y in zip(w, v)) >= 3
+                    and sum(x != y for x, y in zip(w, v)) >= distance
                 )
             )
         best = None
@@ -204,6 +206,8 @@ def variable(q, count, common, upper=18):
                 b = 1 << (mask.bit_length() - 1)
                 mask -= b
                 i = b.bit_length() - 1
+                if mask.bit_count() + 1 < count - len(seq):
+                    break
                 if best and cost + pool[i][0] + 3 * (count - 1 - len(seq)) >= best[0]:
                     continue
                 choose((mask | b) & compatible[i], cost + pool[i][0], seq + [pool[i]])

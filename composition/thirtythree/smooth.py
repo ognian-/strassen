@@ -3,7 +3,7 @@ from functools import cache
 from itertools import combinations
 
 
-def run(times, inputs):
+def run(times, inputs, audit=None):
     from ..piecewise_rdic_pilot import solver
     from ..twentynine.rdic import engine, reach
 
@@ -95,6 +95,8 @@ def run(times, inputs):
                 z = bounds(w, r - a, limit - min(F.spent, G.spent)) if w else (0,)
                 if not z:
                     continue
+                if audit and w:
+                    audit(menu, F, G, w, r - a, limit, z)
                 out.update(check(F, G, append(p), append(q), z))
                 out["different_availability"] += int(
                     any((F.at(t) <= limit) != (G.at(t) <= limit) for t in z)

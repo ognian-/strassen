@@ -10,10 +10,14 @@ from ..thirtytwo.common import prev
 from .common import get
 
 
-def execution(times):
+def execution(times, extended=False):
     train = earlier("execution")["streams"] + old("calendar")["streams"]
     train += prev("policies")["execution"]["rows"]
     train += get("policies")["execution"]["rows"]
+    if extended:
+        from ..thirtyfour.common import get as control
+
+        train += control("policies")["execution"]["rows"]
     table = e.get("calibration", e.x.ARCHIVE)
     g, roots, _ = e.x.graph()
     seen = set()
@@ -22,7 +26,7 @@ def execution(times):
         a, b, _ = r["groups"]
         fresh.append(
             e.stream(
-                33000 + 3 * j,
+                (34000 if extended else 33000) + 3 * j,
                 a,
                 b,
                 r["width"],
@@ -66,6 +70,8 @@ def execution(times):
                 and i + factor * fee * r["training"] // max(1, last) >= 24
             ):
                 k = 24
+            if extended and factor == 3 and k == i and i >= 18:
+                k = 24
             if k == i:
                 if hits and i - hits[-1] > 1:
                     t += fee * r["training"]
@@ -91,11 +97,47 @@ def execution(times):
         if q[0] != q[1] and h > q[2]
     ]
     menu = [(*q, f) for q in menu for f in (0, 1, 2)]
+    if extended:
+        menu.extend([(*t[:4], 3) for t in menu if not t[-1]])
     for fee in (0, 1, 4):
 
         def totals(rows, q, stay=False):
             return list(map(sum, zip(*(trial(r, q, fee, stay)[0] for r in rows))))
 
+        if extended:
+            cap = max(trial(r, None, fee)[0][-1] for r in train)
+            options = []
+            for q in menu + [None]:
+                costs = [trial(r, q, fee)[0] for r in train]
+                peak = max(t[-1] for t in costs)
+                if peak <= cap:
+                    options.append((sum(map(sum, costs)), peak, q))
+            for family in [0, 1, 3, None]:
+                selected = [
+                    v
+                    for v in options
+                    if (
+                        v[-1] is None
+                        if family is None
+                        else v[-1] and v[-1][-1] == family
+                    )
+                ]
+                if not selected:
+                    continue
+                bill, worst, q = min(selected)
+                result.append(
+                    [
+                        fee,
+                        family,
+                        bill,
+                        worst,
+                        cap,
+                        q,
+                        totals(fresh, q),
+                        max(trial(r, q, fee)[0][-1] for r in fresh),
+                    ]
+                )
+            continue
         costs = {q: totals(train, q) for q in menu}
         for target in (sum, max):
             q = min(menu, key=lambda q: target(costs[q]))
@@ -132,7 +174,7 @@ def execution(times):
     return dict(rows=fresh, results=result)
 
 
-def guarded(inputs):
+def guarded(inputs, extended=False):
     history = (
         p.get("primes", p.XXV)["windows"]
         + p.get("primes", p.XXVI)["fresh"]
@@ -142,6 +184,10 @@ def guarded(inputs):
         + get("windows")
     )
     out = []
+    if extended:
+        from ..thirtyfour.common import get as control
+
+        history += control("windows")
     with p.TemporaryDirectory() as d:
         exe = p.build(d, "primes", p.HERE)
         for deg in (4, 5):
@@ -189,7 +235,20 @@ def guarded(inputs):
                 always = [pair(r, q, True) for r in check]
                 go = dominates(valid) and dominates(always)
                 trials = [[r["start"], pair(r, q), pair(r, q, True)] for r in fresh]
-                out.append([deg, q, valid, always, go, trials])
+                if extended:
+                    verdict = [
+                        all(
+                            min(v[i][2][j] for i in [0, 1]) >= 0
+                            for v in zip(valid, always)
+                        )
+                        and all(
+                            any(v[2][j] > 0 for v in batch) for batch in [valid, always]
+                        )
+                        for j in range(3)
+                    ]
+                    out.append([deg, q, verdict, trials])
+                else:
+                    out.append([deg, q, valid, always, go, trials])
     return out
 
 

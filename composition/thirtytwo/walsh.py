@@ -9,7 +9,7 @@ from ..thirtyone.walsh import w
 from .common import prev
 
 
-def solve(record, panel, joint, exe):
+def solve(record, panel, joint, exe, audit=None):
     root, _, _, t, _, last = record["mixed"]
     assert joint["names"] == [t, t + 1, last]
     early = list(map(min, zip(*joint["times"])))
@@ -36,6 +36,8 @@ def solve(record, panel, joint, exe):
             continue
         groups.setdefault(deps, [key, 0])[1] += 1
     assert sum(n for k, n in groups.values()) == panel["live"]
+    if audit:
+        return audit(record, panel, groups, early)
     prices = Counter()
     examples = {}
     order_count = 0
@@ -126,7 +128,7 @@ def union(seq):
     return z
 
 
-def run(times, inputs):
+def run(times, inputs, audit=None):
     panel = prev("walsh")
     joint = prev("joint")["walsh"]
     with TemporaryDirectory() as d:
@@ -142,7 +144,7 @@ def run(times, inputs):
             ]
         )
         return [
-            solve(x, panel[j], joint[j], exe)
+            solve(x, panel[j], joint[j], exe, audit)
             for j, x in enumerate(w.examples())
             if j in (1, 3)
         ]
