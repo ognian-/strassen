@@ -96,6 +96,13 @@ def extend(times, tail=None, end=1024):
                         r[0] for r in control35("nine").get(k, []) if r[1] == tag
                     ]
                     start = 1152
+                if end > 1280:
+                    from ..thirtyseven.common import get as control36
+
+                    assert a[1152:1280] == [
+                        r[0] for r in control36("nine").get(k, []) if r[1] == tag
+                    ]
+                    start = 1280
                 for m in a[start:]:
                     assert m not in prev
                     tags[k][m] = tag

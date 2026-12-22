@@ -248,9 +248,17 @@ def solve(t, states, rules, catalogue=False):
                     size = sum(len(groups[v]) for v in r) - 1
                     return scan(len(r) - 1, size, {}, skip)
 
+                if callable(catalogue):
+                    answers.extend(
+                        catalogue(arrivals, groups, graph, domain, allowed, cover)
+                    )
+                    return
+
                 if isinstance(catalogue, dict):
                     entry = catalogue[orig][:]
-                    if any(len(r) == 8 for r in catalogue.values()):
+                    if any(
+                        len(r) == 8 for k0, r in catalogue.items() if k0 != "additional"
+                    ):
                         if entry[3] and {x[0] for x in entry[5]} in ({4}, {7}):
                             targets = set(v[-1] for v in entry[5])
                             trials = []
@@ -266,7 +274,21 @@ def solve(t, states, rules, catalogue=False):
                                     order.append(v)
                                     todo.remove(v)
                                 trials.append([order, trial(tuple(order), ())])
-                            entry.append(trials)
+                            if "additional" in catalogue:
+                                entry.append(
+                                    catalogue["additional"](
+                                        trials,
+                                        arrivals,
+                                        groups,
+                                        graph,
+                                        trial,
+                                        domain,
+                                        allowed,
+                                        cover,
+                                    )
+                                )
+                            else:
+                                entry.append(trials)
                         answers.append(entry)
                         allowed.cache_clear()
                         continue

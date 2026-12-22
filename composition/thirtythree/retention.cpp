@@ -70,7 +70,12 @@ struct Game {
                        resets - reset, next, min(cap, best.price - 1) - price, w
 #ifdef EXTEND_TAGS
                        ,
+#ifdef TWO_RESETS
+                       (reset ? ((warm&~cert&next)*5 | ((cert>>2)&next)) :
+                                cert&(next*5))
+#else
                        (reset ? (warm & ~cert) : cert) & next
+#endif
 #endif
                        )
                       .price;
@@ -111,6 +116,10 @@ int main() {
       p.read();
     int d;
     int f, cap;
+    int resets = 2;
+#ifdef LONG_GAME
+    cin >> resets;
+#endif
     cin >> d >> f >> cap;
 #ifdef PAID_TAGS
     cap+=4;
@@ -124,17 +133,17 @@ int main() {
 #ifdef EXTEND_TAGS
       int bound;
       cin >> bound;
-      auto r = t.play(t.g[0].init, 2, d, 0, 2, true, bound);
+      auto r = t.play(t.g[0].init, 2, d, 0, resets, true, bound);
       if (r.price > bound) {
         cout << "-1 0" << endl;
         continue;
       }
 #else
-      auto r = t.play(t.g[0].init, 2, d, 0, 2, true, cap + 2 * f);
+      auto r = t.play(t.g[0].init, 2, d, 0, resets, true, cap + 2 * f);
       assert(r.price <= cap + 2 * f);
 #endif
       vector<int> w;
-      t.play(t.g[0].init, 2, d, 0, 2, true, r.price, &w);
+      t.play(t.g[0].init, 2, d, 0, resets, true, r.price, &w);
       cout << r.price << " " << w.size();
       for (auto m : w)
         cout << " " << m;

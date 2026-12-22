@@ -7,7 +7,7 @@ from ..thirtythree.links import assess
 from .common import past
 
 
-def run(times, inputs):
+def run(times, inputs, inspect=None):
     result = []
     examples = list(w.examples())
     for item, arch in zip(past(33, "links")["walsh"], past(32, "walsh")):
@@ -138,6 +138,8 @@ def run(times, inputs):
                         current = current | {j}
                     assert len(live(current) - {missing}) <= 21
                 assert missing is None and current == small.keys()
+        if inspect:
+            inspect("reload", paid, live, full, small, arch["suffix"])
         if result:
             small, need = local(free + [third])
             path = list(prefix["order"])
@@ -163,7 +165,7 @@ def run(times, inputs):
             laws.append([n, a, b])
 
         # Critical descending pairs. Nonadjacent swaps change disjoint ideals.
-        def orient(order):
+        def orient(order, all_triples=False):
             rank = {v: i for i, v in enumerate(order)}
             holes = []
 
@@ -193,7 +195,9 @@ def run(times, inputs):
                         or len(live(s)) > 21
                     ):
                         continue
-                    for a, b, c in combinations(order, 3):
+                    for a, b, c in (
+                        all_triples(order, 3) if all_triples else combinations(order, 3)
+                    ):
                         if s & {a, b, c}:
                             continue
                         if not (
@@ -208,9 +212,11 @@ def run(times, inputs):
                             continue
                         if not (allowed(s, a) and allowed(s | {a}, b)):
                             holes.append([sub, a, b, c])
-            return count, len(holes), holes[:1]
+            return count, len(holes), holes if all_triples else holes[:1]
 
         audit = orient(path[:n])
+        if inspect:
+            inspect("priority", path, orient)
         alternatives = []
         if audit[:2] != (1, 0):
             from random import Random

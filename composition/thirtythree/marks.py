@@ -7,7 +7,7 @@ from tempfile import TemporaryDirectory
 from ..twentynine.signed import Counter, m
 
 
-def replay(game, depth, fee, seq, slots, rent=None, paid=False):
+def replay(game, depth, fee, seq, slots, rent=None, paid=False, resets=2):
     it = iter(seq)
     states, bit, _ = game[0]
 
@@ -57,12 +57,12 @@ def replay(game, depth, fee, seq, slots, rent=None, paid=False):
                 r - reset,
                 x if reset else x | used,
                 next_warm,
-                ((warm & ~cert if reset else cert) & next_warm) if paid == 2 else 0,
+                renew(cert, warm, next_warm, reset, paid),
             )
             for y in sorted(groups)
         )
 
-    cost = visit((1 << len(states)) - 1, 2, depth, 2, 0, 1)
+    cost = visit((1 << len(states)) - 1, 2, depth, resets, 0, 1)
     assert next(it, None) is None
     return cost if rent is None else (cost, prefetch)
 
@@ -140,3 +140,12 @@ def run(times, inputs, paid=False):
 
         with ThreadPoolExecutor(6 if paid == 2 else 2) as pool:
             return list(pool.map(solve, work))
+
+
+def renew(cert, warm, keep, reset, paid):
+    if paid == 3:
+        if not reset:
+            return cert & (keep | (keep << 2))
+        fresh = warm & ~cert & keep
+        return fresh | (fresh << 2) | ((cert >> 2) & keep)
+    return ((warm & ~cert if reset else cert) & keep) if paid == 2 else 0

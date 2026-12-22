@@ -9,7 +9,7 @@ from .common import prev
 
 
 @cache
-def initial(x, y, strict=False):
+def initial(x, y, strict=False, *, candidates=False):
     if not x:
         base, last = dispatch()
         cand = set()
@@ -56,6 +56,8 @@ def initial(x, y, strict=False):
     for t in sorted(cand, key=lambda g: (-len(g), g)):
         if not any(set(t) <= v for v in maximal):
             maximal.append(set(t))
+    if candidates:
+        return sorted(tuple(sorted(t)) for t in maximal)
     return cover(sorted(tuple(sorted(t)) for t in maximal))[0]
 
 

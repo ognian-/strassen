@@ -123,6 +123,9 @@ int main() {
           int worst = 0;
 #ifdef EXPECT
           int expected=0;
+#ifdef ENVELOPE
+          int clean=0;
+#endif
 #endif
           for (auto g : p[u]) {
             int z = price(g, cap, budget);
@@ -130,6 +133,9 @@ int main() {
               break;
             worst = max(worst, popcount(unsigned(z)));
 #ifdef EXPECT
+#ifdef ENVELOPE
+            for(int i=0;i<3;i++)clean+=popcount(g[i]&h[i])*max(1,popcount(unsigned(z)));
+#endif
 #ifdef MIXTURE
             for (int i = 0; i < 3; i++)
               expected += (popcount(g[i]) + popcount(g[i] & h[i])) *
@@ -148,6 +154,11 @@ int main() {
 #ifdef MIXTURE
           expected += bits * n;
 #endif
+#ifdef ENVELOPE
+          for(int i=0;i<3;i++)clean+=bits*popcount(h[i]);
+          cout<<cap<<" "<<clean<<" "<<expected-2*clean<<" "<<u<<" ";
+          for(int q:moves)cout<<q<<" ";
+#endif
           if (expected>=paid)continue;
           paid=expected;
 #else
@@ -158,7 +169,7 @@ int main() {
         }
         if (win < 0)
           break;
-#ifdef PARETO
+#if defined(PARETO) && !defined(ENVELOPE)
         {
           cout << cap << " " << paid << " " << win << " ";
           for(int q:temp)cout<<q<<" ";

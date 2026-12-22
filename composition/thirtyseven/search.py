@@ -1,0 +1,121 @@
+"""Capped clade reads with strict queue equivalence and double primary edits."""
+
+from ..thirtythree.search import earlier, p
+from ..thirtytwo.common import prev
+from ..twentyeight.probes import distances
+from .. import planar_pilot as trees
+from itertools import combinations
+from functools import cache
+from collections import Counter
+
+
+def placements(third=False):
+    req = earlier("probes")["joint"]["keyed"]["minimal"]
+    graph = [set() for _ in range(132)]
+    for edges in trees.edges(6).values():
+        for i, j in edges:
+            graph[i].add(j)
+            graph[j].add(i)
+    D = [distances(graph, i) for i in range(132)]
+    out = []
+    for tag, P, best, (depot, sites, _), _ in prev("travel"):
+        fees = [1] * 132 if tag == "unit" else p.get("probes", p.XXVI)["costs"]
+        spare = sorted(set(range(132)) - set(sites))
+        hist = Counter()
+
+        @cache
+        def quotes(m):
+            return tuple(
+                min(d[y] + fees[y] for y in range(132) if m >> y & 1) for d in D
+            )
+
+        def price(m):
+            all_ = (1 << 132) - 1
+            by = {1 << i: all_ for i in range(132) if m >> i & 1}
+            for t in req:
+                x = m & t
+                assert x
+                if x in by:
+                    by[x] &= t
+            cost = sum(fees[j] for j in range(132) if m >> j & 1)
+            key = tuple(sorted(Counter(by.values()).items()))
+            return cost, key
+
+        groups = {}
+        visits = 0
+
+        def expand(stay, exclude):
+            nonlocal visits
+            visits += 1
+            rest = []
+            for t in req:
+                if t & stay:
+                    continue
+                t &= ~exclude
+                if not t:
+                    return
+                if not t & (t - 1):
+                    stay |= t
+                else:
+                    rest.append(t)
+            if stay.bit_count() > 85:
+                return
+            rest = [t for t in rest if not t & stay]
+            used = 0
+            k = stay.bit_count()
+            for t in rest:
+                if not t & used:
+                    used |= t
+                    k += 1
+            if k > 85:
+                return
+            if not rest:
+                for extra in combinations(
+                    [i for i in range(132) if not (stay | exclude) >> i & 1],
+                    85 - stay.bit_count(),
+                ):
+                    yield stay | sum(1 << j for j in extra)
+                return
+            degree = Counter(i for t in rest for i in range(132) if t >> i & 1)
+            b = 1 << max(degree, key=degree.get)
+            yield from expand(stay | b, exclude)
+            yield from expand(stay, exclude | b)
+
+        banks = list(expand(0, 0))
+        assert len(set(banks)) == len(banks)
+        for X in banks:
+            assert X.bit_count() == 85 and all(X & t for t in req)
+            gone = tuple(i for i in sites if not X >> i & 1)
+            added = tuple(i for i in spare if X >> i & 1)
+            hist[len(gone)] += 1
+            groups.setdefault((len(gone), price(X)), (gone, added))
+        shared = []
+        for (size, (c, key)), edit in sorted(groups.items()):
+            q = [(quotes(m), mult) for m, mult in key]
+            if third:
+                # The original depot stays fixed. Enumerate the movable
+                # warehouse and force at least two distinct failures there.
+                for j in range(132):
+                    if j == depot:
+                        continue
+                    rows = [(u[depot], u[j]) for u, n in q for _ in range(n)]
+                    lim = max(
+                        max(min(a, b) for a, b in rows), sorted(b for a, b in rows)[1]
+                    )
+                    bill = sum(min(a, b) for a, b in rows)
+                    extra = sorted(b - min(a, b) for a, b in rows if b <= lim)
+                    shared.append([c + lim, bill + sum(extra[:2]), depot, j, edit])
+        out.append(
+            [
+                tag,
+                visits,
+                hist,
+                len(groups),
+                [min(r for r in shared if len(r[-1][0]) == k) for k in sorted(hist)],
+            ]
+        )
+    return out
+
+
+def run(times, inputs):
+    return placements(True)

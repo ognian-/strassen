@@ -6,7 +6,7 @@ from itertools import combinations, product
 from functools import cache
 
 
-def certify(job):
+def certify(job, mandatory=None):
     (x, y, _), arms, _ = job
     groups, go = arms[0]["proof"]
     assert len(groups) == 229 and groups[-1] == []
@@ -15,7 +15,7 @@ def certify(job):
             continue
         G, H = arm["proof"]
         replay(x, y, G, H)
-    g = groups[:-1]
+    g = groups[:-1] if mandatory is None else mandatory
 
     @cache
     def domain(p):

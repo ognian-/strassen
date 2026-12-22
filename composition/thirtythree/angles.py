@@ -10,7 +10,9 @@ from ..thirtytwo.angles import reroot
 from random import Random
 
 
-def measure(root, permute=False, stratify=False, reorder=False, shift=0, offset=0):
+def measure(
+    root, permute=False, stratify=False, reorder=False, shift=0, offset=0, observer=None
+):
     cases = Counter()
     exposures = Counter()
     examples = {}
@@ -77,6 +79,8 @@ def measure(root, permute=False, stratify=False, reorder=False, shift=0, offset=
                         key = pos, t, k, bill - x
                         cases[key] += 1
                         if t == 7:
+                            if observer is not None:
+                                observer(pos, i, tuple(graphs[0][:3]), p, q, k == 3)
                             size = same[0].bit_count()
                             if stratify:
                                 pair = tuple(

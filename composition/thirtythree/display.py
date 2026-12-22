@@ -91,7 +91,7 @@ def build(g, early=False):
         # pigeonhole reduction on at least one child before a prepass.
         gate_first = (
             early
-            and early != 3
+            and early not in (3, 4)
             and (early != 2 or any(len(states[x]) >= (1 << len(owners)) for x in parts))
         )
         selected += int(bool(gate_first))
@@ -143,7 +143,7 @@ def build(g, early=False):
                     yield col
 
             columns = stream()
-        elif early == 3:
+        elif early in (3, 4):
             # Backward suffix supports only, then emit one gate column.
             probes = [tests[m]]
             for x in reversed(parts[1:]):
@@ -184,7 +184,12 @@ def build(g, early=False):
                     {v & t for v in probes[-1] for t in col if not v.isdisjoint(t)}
                 )
         rows = [(frozenset(owners), None)]
-        for col, check in zip(columns, reversed(probes)):
+        suffix = (
+            (probes.pop() for _ in range(len(probes)))
+            if early == 4
+            else reversed(probes)
+        )
+        for col, check in zip(columns, suffix):
             block = {}
             for v, gate in rows:
                 for t, q in col.items():
@@ -245,8 +250,15 @@ def run(times, inputs, early=False):
             tracemalloc.stop()
             return values
 
-        actual, log = measure(build)
-        if early:
+        if early == 4:
+            order = [3, 0, 4, 4, 0, 3]
+            trials = [measure(lambda graph: build(graph, variant)) for variant in order]
+            actual, log = trials[1]
+            assert all(v == actual and stats == log for v, stats in trials)
+            log["order"] = order
+        else:
+            actual, log = measure(build)
+        if early and early != 4:
             fresh, stats0 = measure(lambda graph: build(graph, early))
             assert fresh == actual
             log["measured"] = stats0

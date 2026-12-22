@@ -8,7 +8,7 @@ from ..thirty import rdic as prior
 from ..twentynine.rdic import base, engine, reach
 
 
-def solve(keys, offers, opt, accept=None, optimize=None):
+def solve(keys, offers, opt, accept=None, optimize=None, boundary=None):
     @cache
     def menu(k, r):
         return tuple(x for x, c, u, v, ts in offers(k) if ts[r] == opt(k, r)[0])
@@ -35,16 +35,25 @@ def solve(keys, offers, opt, accept=None, optimize=None):
 
     splits = {}
     stats = Counter()
-    for addr, bits in keys.items():
+    reuse = bool(boundary)
+    if reuse:
+        splits = boundary["splits"]
+    for addr, bits in () if reuse else keys.items():
         stats["histories"] += sum(v.bit_count() for v in bits)
         stats["credits"] += sum(bool(v) for v in bits)
         bad = list(collisions(addr[0], bits))
         if bad:
             splits[addr] = bad
     incoming = {addr: set() for addr in splits}
+    if reuse:
+        incoming = {a: v.copy() for a, v in boundary["incoming"].items()}
+    elif boundary is not None:
+        boundary.update(splits=splits, incoming={a: set() for a in splits})
     results = []
     example = None
     for addr, bits in reversed(keys.items()):
+        if reuse and addr not in splits:
+            continue
         k, i = addr
         if addr in splits:
             bad = splits[addr]
@@ -115,7 +124,7 @@ def solve(keys, offers, opt, accept=None, optimize=None):
             if optimize is not None:
                 col = optimize(addr, groups, adj, col)
                 assert all(col[i] != col[j] for i in col for j in adj[i])
-            blocks = [(0,) * 4] * n
+            blocks = [(0,) * 4] * (1 + max(col.values()))
             for n, g in enumerate(groups):
                 blocks[col[n]] = union(blocks[col[n]], g)
             assert all(not collide(g) for g in blocks)
@@ -173,6 +182,8 @@ def solve(keys, offers, opt, accept=None, optimize=None):
                             g[z - d] = (block[z] & (-1 << ts[z])) >> c
                         assert any(g) and all(not q & ~h for q, h in zip(g, keys[y, i]))
                         incoming[y, i].add(tuple(g))
+                        if boundary is not None and addr not in splits:
+                            boundary["incoming"][y, i].add(tuple(g))
     assert not incoming
     return dict(
         observations=len(keys),
