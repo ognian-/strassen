@@ -25,8 +25,10 @@ def library(layers):
             for key, options, i in zip(menus, menus.values(), address):
                 k, v, hist, code = options[i]
                 support = seen = 0
-                for h, a, b in code:
+                for h, a, b, *extra in code:
                     support |= a | b
+                    for row in extra:
+                        support |= row
                     assert not seen & h
                     seen |= h
                 assert support.bit_count() == k

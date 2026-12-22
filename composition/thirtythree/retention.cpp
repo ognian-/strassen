@@ -64,6 +64,18 @@ struct Game {
       bool reset = used & mask;
       for (auto &piece : a.groups)
         if (Set u = s & piece; u) {
+#ifdef RESIDUAL_BOUND
+          // An unresolved successor needs an observation. Compulsory
+          // prefetch also requires at least one warm slot on that read.
+#ifdef REQUIRE_PREFETCH
+          constexpr int residual = 2;
+#else
+          constexpr int residual = 1;
+#endif
+          if (!trace && !p.done(u) && (stage != 2 || !g[3].done(u)) &&
+              (d == 1 || price + residual > min(cap, best.price - 1)))
+            return;
+#endif
           if (u == s)
             return;
           int v = play(u, stage, d - 1, reset ? mask : used | mask,
@@ -97,6 +109,12 @@ struct Game {
         break;
       if ((a.mask & ~live & ~(p.digit >> 1)) || (!resets && (a.mask & used)))
         continue;
+#ifdef REQUIRE_PREFETCH
+      if (!(a.mask & (p.digit >> 1)))
+        continue;
+      if (cap < a.n + 1)
+        continue;
+#endif
       for (int slot = 0; slot <= (rent < 0 ? 2 : 3); slot++)
         inspect(a.mask, slot, nullptr);
     }

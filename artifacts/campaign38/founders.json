@@ -1,0 +1,11 @@
+{
+  "folders": ["larch3-A18-B18.gDtsiCTc"],
+  "pins": {
+    "dictionary": "9286bc185a6298e1d8dcc6fdc05c72505be2a9f68310f6c23b1f8c2d5c15fcb9",
+    "training": "59abf2ae669355fe119e4ef31e2f3ae68dd36ad5e109ace47336f1bbecadd6f5",
+    "prices": "5c81807672e7d844ff34f3d3c658212a868add7215f064abd06ebbb10c94300e",
+    "events": "c7f92b05142a9ce0c14d170c68286a2388ddf687673ae0e3997c3828ab2d36af"
+  },
+  "fresh": 0,
+  "halves": [[3, 13, 6], [2, 10, 6]]
+}

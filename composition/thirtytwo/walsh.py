@@ -34,8 +34,14 @@ def solve(record, panel, joint, exe, audit=None):
         deps = tuple((1 << abs(x)) | (1 << abs(y)) for x, y, _ in head + key)
         if (fixed | union(deps)) != ((1 << (last + 1)) - 2):
             continue
-        groups.setdefault(deps, [key, 0])[1] += 1
-    assert sum(n for k, n in groups.values()) == panel["live"]
+        if getattr(audit, "signed", False):
+            groups.setdefault(deps, []).append(key)
+        else:
+            groups.setdefault(deps, [key, 0])[1] += 1
+    if getattr(audit, "signed", False):
+        assert sum(map(len, groups.values())) == panel["live"]
+    else:
+        assert sum(n for k, n in groups.values()) == panel["live"]
     if audit:
         return audit(record, panel, groups, early)
     prices = Counter()

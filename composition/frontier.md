@@ -37,6 +37,7 @@ I compared the plans, main reports, mathematical companions and executable panel
 | [XXXV](campaign35.md) → [XXXVI proposal](campaign36_plan.md) | [Proofs](campaign35_proofs.md) cover the fixed triangle, 705 orbit cover, 4+4 factor obstruction and conditional 59/151. [Protocol](thirtyfive/protocol.md) records 55 panels on the 52 continuing lines. |
 | [XXXVI](campaign36.md) → [XXXVII proposal](campaign37_plan.md) | [Proofs](campaign36_proofs.md) close both fixed 229 tables, exclude the twelve-slot wire embedding, settle two Pascal designs and certify conditional 163/417. The [protocol](thirtysix/protocol.md) covers 61 panels across 52 lines. |
 | [XXXVII](campaign37.md) → [XXXVIII proposal](campaign38_plan.md) | [Proofs](campaign37_proofs.md) extend 229 to both full partition families, price arbitrary chiral faults, exclude 29 physical lifts and certify conditional 251/642. The [protocol](thirtyseven/protocol.md) covers 58 panels on 52 lines. |
+| [XXXVIII](campaign38.md) → [XXXIX proposal](campaign39_plan.md) | [Proofs](campaign38_proofs.md) settle all fold partitions per orientation, 21 reader triples, two reloads at cap 15 and integer Pascal spacing. The [protocol](thirtyeight/protocol.md) covers 61 panels across 52 lines. |
 
 ## Decisions by question
 

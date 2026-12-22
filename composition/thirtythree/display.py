@@ -9,7 +9,7 @@ from pathlib import Path
 from ..thirtytwo.larch import P, load, read
 
 
-def build(g, early=False):
+def build(g, early=False, track=None):
     from b15_suffix import experiment
 
     circuit = experiment.Circuit()
@@ -91,7 +91,7 @@ def build(g, early=False):
         # pigeonhole reduction on at least one child before a prepass.
         gate_first = (
             early
-            and early not in (3, 4)
+            and early not in (3, 4, 5)
             and (early != 2 or any(len(states[x]) >= (1 << len(owners)) for x in parts))
         )
         selected += int(bool(gate_first))
@@ -143,7 +143,7 @@ def build(g, early=False):
                     yield col
 
             columns = stream()
-        elif early in (3, 4):
+        elif early in (3, 4, 5):
             # Backward suffix supports only, then emit one gate column.
             probes = [tests[m]]
             for x in reversed(parts[1:]):
@@ -184,10 +184,33 @@ def build(g, early=False):
                     {v & t for v in probes[-1] for t in col if not v.isdisjoint(t)}
                 )
         rows = [(frozenset(owners), None)]
+
+        def batched():
+            while probes:
+                # A pair of successive checks shares a batch.
+                batch = [probes.pop() for _ in range(min(2, len(probes)))]
+                yield from batch
+
+        if track is not None:
+            import sys
+
+            track.append(
+                [
+                    len(parts),
+                    len(probes),
+                    sum(map(len, probes)),
+                    sum(sys.getsizeof(g) + sum(map(sys.getsizeof, g)) for g in probes),
+                    0,
+                ]
+            )
         suffix = (
-            (probes.pop() for _ in range(len(probes)))
-            if early == 4
-            else reversed(probes)
+            batched()
+            if early == 5
+            else (
+                (probes.pop() for _ in range(len(probes)))
+                if early == 4
+                else reversed(probes)
+            )
         )
         for col, check in zip(columns, suffix):
             block = {}
@@ -197,6 +220,8 @@ def build(g, early=False):
                         combine(block, v & t, circuit.accumulate(gate, q, True), check)
             rows = block.values()
             width = max(width, len(block))
+            if track is not None:
+                track[-1][-1] = max(track[-1][-1], len(block))
         for v, gate in rows:
             combine(states[m], v, gate if parts else 0, tests[m])
     full = g.cover[g.root]
@@ -250,7 +275,16 @@ def run(times, inputs, early=False):
             tracemalloc.stop()
             return values
 
-        if early == 4:
+        if early == 5:
+            trace = []
+            actual, log = build(g, 4, trace)
+            order = [4, 5, 5, 4]
+            for v in order:
+                fresh, stats0 = measure(lambda graph: build(graph, v))
+                assert (fresh, stats0) == (actual, log)
+            log["order"] = order
+            log["layers"] = trace
+        elif early == 4:
             order = [3, 0, 4, 4, 0, 3]
             trials = [measure(lambda graph: build(graph, variant)) for variant in order]
             actual, log = trials[1]
@@ -258,7 +292,7 @@ def run(times, inputs, early=False):
             log["order"] = order
         else:
             actual, log = measure(build)
-        if early and early != 4:
+        if early and early not in (4, 5):
             fresh, stats0 = measure(lambda graph: build(graph, early))
             assert fresh == actual
             log["measured"] = stats0

@@ -92,6 +92,8 @@ def cut(problem):
                 row[-1] += v[upper].sum()
                 v[upper] *= -1
                 row[:-1] += v
+                if not row.any():
+                    continue
                 row //= np.gcd.reduce(row)
                 v = -row @ vals
                 if v > 1e-6 and np.max(np.abs(row)) <= 128:

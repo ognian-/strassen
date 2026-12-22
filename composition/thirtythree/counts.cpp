@@ -49,6 +49,11 @@ struct Costs {
     return key;
   }
 };
+#ifdef DISAGREE
+constexpr int slot=0;
+#else
+constexpr int slot=1;
+#endif
 int main() {
   int n, m, limit, queries;
   while (cin >> n >> m >> limit >> queries) {
@@ -83,6 +88,9 @@ int main() {
           return -1;
         if (costs.need(sure | costs.code(b)) <= cap)
           return 0;
+#ifdef DISAGREE
+        if (sure) return -1;
+#endif
         for (int z : order) {
           if (popcount(unsigned(z)) > budget)
             break;
@@ -134,12 +142,12 @@ int main() {
             worst = max(worst, popcount(unsigned(z)));
 #ifdef EXPECT
 #ifdef ENVELOPE
-            for(int i=0;i<3;i++)clean+=popcount(g[i]&h[i])*max(1,popcount(unsigned(z)));
+            for(int i=0;i<3;i++)clean+=popcount(g[i]&h[i])*max(slot,popcount(unsigned(z)));
 #endif
 #ifdef MIXTURE
             for (int i = 0; i < 3; i++)
               expected += (popcount(g[i]) + popcount(g[i] & h[i])) *
-                          max(1, popcount(unsigned(z)));
+                          max(slot, popcount(unsigned(z)));
 #else
             for (int i = 0; i < 3; i++)
               expected += popcount(g[i] & h[i]) * popcount(unsigned(z));
