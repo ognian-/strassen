@@ -7,7 +7,7 @@ from collections import Counter, deque
 from functools import cache
 
 
-def run(times, inputs):
+def run(times, inputs, observer=None):
     panel = get("links")
     bad = set(tuple(e) for c in panel["constraints"] for e in c)
 
@@ -85,6 +85,8 @@ def run(times, inputs):
             paths = []
             for paired in (False, True):
                 G = {v: set(neighbours(v, paired)) for v in V}
+                if observer:
+                    observer(orig, set(seed), G, paired)
                 trace = reach(G, seed)
                 candidates = set(trace) & (orig - seed.keys())
 
@@ -122,4 +124,6 @@ def run(times, inputs):
         results.append([out, rest])
 
     links.run(times, inputs, inspect)
+    if observer:
+        observer(None, None, None, sorted(common))
     return dict(graphs=results, common=len(common), example=min(common, default=None))

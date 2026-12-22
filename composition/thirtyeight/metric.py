@@ -3,7 +3,7 @@
 from functools import cache
 
 
-def run(times, inputs, perturb=True):
+def run(times, inputs, perturb=True, primitive=None, routes_input=None):
     from mpmath import iv as I
 
     I.dps = 26
@@ -22,19 +22,22 @@ def run(times, inputs, perturb=True):
         x = [sqrt(mass(v)) for v in m]
         h = sqrt(sum(mass(v) for j, v in enumerate(m) if j != i))
         a, b = x[i], sqrt(mass(m[i] + 2))
-        N = 512
-        d = (b - a) / N
-        theta = (
-            sum(
-                (1 if j in [0, N] else 2 + 2 * (j % 2))
-                * h
-                / (1 + sqrt(1 + h * h + (a + j * d) ** 2))
-                for j in range(N + 1)
+        if primitive:
+            theta = primitive(I, h, b) - primitive(I, h, a)
+        else:
+            N = 512
+            d = (b - a) / N
+            theta = (
+                sum(
+                    (1 if j in [0, N] else 2 + 2 * (j % 2))
+                    * h
+                    / (1 + sqrt(1 + h * h + (a + j * d) ** 2))
+                    for j in range(N + 1)
+                )
+                * d
+                / 3
             )
-            * d
-            / 3
-        )
-        theta += I.mpf([-1, 1]) * 1152 / (180 * N**4)
+            theta += I.mpf([-1, 1]) * 1152 / (180 * N**4)
         K = [
             [(x[r] * (s == i) - x[s] * (r == i)) / h for s in range(3)]
             for r in range(3)
@@ -122,7 +125,11 @@ def run(times, inputs, perturb=True):
     from .common import get
 
     trials = []
-    for _, _, _, routes, _ in get("links", inputs)["graphs"][0][0]:
+    for _, _, _, routes, _ in (
+        routes_input
+        if routes_input is not None
+        else get("links", inputs)["graphs"][0][0]
+    ):
         prior = None
         for size, path in routes:
             start = [1, 3, 5]

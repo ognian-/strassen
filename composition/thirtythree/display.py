@@ -91,7 +91,7 @@ def build(g, early=False, track=None):
         # pigeonhole reduction on at least one child before a prepass.
         gate_first = (
             early
-            and early not in (3, 4, 5)
+            and early not in (3, 4, 5, 6)
             and (early != 2 or any(len(states[x]) >= (1 << len(owners)) for x in parts))
         )
         selected += int(bool(gate_first))
@@ -143,7 +143,7 @@ def build(g, early=False, track=None):
                     yield col
 
             columns = stream()
-        elif early in (3, 4, 5):
+        elif early in (3, 4, 5, 6):
             # Backward suffix supports only, then emit one gate column.
             probes = [tests[m]]
             for x in reversed(parts[1:]):
@@ -205,10 +205,10 @@ def build(g, early=False, track=None):
             )
         suffix = (
             batched()
-            if early == 5
+            if early == 5 or early == 6 and len(probes) >= 32
             else (
                 (probes.pop() for _ in range(len(probes)))
-                if early == 4
+                if early in (4, 6)
                 else reversed(probes)
             )
         )
@@ -272,13 +272,18 @@ def run(times, inputs, early=False):
             times.setdefault(name, []).append(
                 [time.perf_counter() - start, tracemalloc.get_traced_memory()[1]]
             )
+            if early == 6:
+                blocks = sum(
+                    q.count for q in tracemalloc.take_snapshot().statistics("filename")
+                )
+                times[name][-1].extend([blocks, tracemalloc.get_traced_memory()[0]])
             tracemalloc.stop()
             return values
 
-        if early == 5:
+        if early in (5, 6):
             trace = []
             actual, log = build(g, 4, trace)
-            order = [4, 5, 5, 4]
+            order = [4, 5, 5, 4] if early == 5 else [6, 4, 4, 6]
             for v in order:
                 fresh, stats0 = measure(lambda graph: build(graph, v))
                 assert (fresh, stats0) == (actual, log)
@@ -292,7 +297,7 @@ def run(times, inputs, early=False):
             log["order"] = order
         else:
             actual, log = measure(build)
-        if early and early not in (4, 5):
+        if early and early not in (4, 5, 6):
             fresh, stats0 = measure(lambda graph: build(graph, early))
             assert fresh == actual
             log["measured"] = stats0
