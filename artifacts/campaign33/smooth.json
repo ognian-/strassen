@@ -1,0 +1,31 @@
+{
+  "two": {
+    "route_pairs": 234352,
+    "comparisons": 1182480,
+    "endpoint_evaluations": 412774,
+    "profiles_equal": 146366,
+    "profile_equal_raw_distinct": 127011,
+    "profile_distinct_equal_on_Z": 105,
+    "equal_on_Z": 146471,
+    "equal_low_only": 279,
+    "equal_high_only": 2213,
+    "same_spend_different_entry": 2754,
+    "holes": 160035
+  },
+  "three": {
+    "route_pairs": 1855866,
+    "comparisons": 3127767,
+    "endpoint_evaluations": 2181830,
+    "profiles_equal": 1367752,
+    "profile_equal_raw_distinct": 1217202,
+    "profile_distinct_equal_on_Z": 1742,
+    "equal_on_Z": 1369494,
+    "equal_low_only": 538,
+    "equal_high_only": 2391,
+    "same_spend_different_entry": 11350,
+    "different_availability": 53707,
+    "terminal": 1357221
+  },
+  "hole": [[58720256, 41943040, 16777216, 41943040], 1, 10, [5, 6, 10]],
+  "queries": 142225
+}

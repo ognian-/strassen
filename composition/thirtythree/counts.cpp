@@ -1,0 +1,141 @@
+// Each physical state has a set of acceptable terminal labels.
+// Equal sets may be collapsed only AFTER computing all three replies.
+#include <algorithm>
+#include <array>
+#include <bit>
+#include <cassert>
+#include <iostream>
+#include <map>
+#include <tuple>
+#include <vector>
+
+using namespace std;
+using Row = array<unsigned long long, 3>;
+struct Costs {
+  unsigned block[24][256]{};
+  vector<unsigned> hits;
+  vector<unsigned char> memo;
+  int chunks;
+  Costs(const vector<int> &labels, int m) : hits(m) {
+    map<int, int> ids;
+    assert(labels.size() <= 192);
+    chunks = (labels.size() + 7) / 8;
+    for (int j = 0; j < (int)labels.size(); j++) {
+      assert(labels[j]);
+      int k = ids.emplace(labels[j], ids.size()).first->second;
+      assert(k < 21);
+      for (int a = 0; a < 256; a++)
+        if (a >> (j % 8) & 1)
+          block[j / 8][a] |= 1u << k;
+      for (int h = 0; h < m; h++)
+        if (labels[j] >> h & 1)
+          hits[h] |= 1u << k;
+    }
+    memo.resize(1u << ids.size(), 255);
+    memo[0] = 0;
+  }
+  int need(unsigned s) {
+    auto &b = memo[s];
+    if (b == 255)
+      for (auto h : hits)
+        if ((s & -s) & h)
+          b = min<int>(b, 1 + need(s & ~h));
+    return b;
+  }
+  unsigned code(const Row &r) {
+    unsigned key = 0;
+    for (int i = 0; i < chunks; i++)
+      key |= block[i][(r[i / 8] >> (8 * (i % 8))) & 255];
+    return key;
+  }
+};
+int main() {
+  int n, m, limit, queries;
+  while (cin >> n >> m >> limit >> queries) {
+    vector<int> x(n), goals(n), order;
+    for (auto &v : x)
+      cin >> v;
+    for (auto &v : goals)
+      cin >> v;
+    Costs costs(goals, m);
+    vector<vector<Row>> p(limit);
+    for (int q = 1; q < limit; q++) {
+      order.push_back(q);
+      p[q].resize(1 + popcount(unsigned(q)));
+      for (int i = 0; i < n; i++)
+        p[q][popcount(unsigned(x[i] & q))][i / 64] |= 1ull << (i % 64);
+    }
+    stable_sort(order.begin(), order.end(), [](unsigned a, unsigned b) {
+      return popcount(a) < popcount(b);
+    });
+    while (queries--) {
+      int probe, reply, upper;
+      cin >> probe >> reply >> upper;
+      auto h = p[probe][reply];
+      auto price = [&](Row g, int cap, int budget) {
+        Row a, b;
+        for (int i = 0; i < 3; i++) {
+          a[i] = h[i] & g[i];
+          b[i] = h[i] ^ g[i];
+        }
+        unsigned sure = costs.code(a);
+        if (costs.need(sure) > cap)
+          return -1;
+        if (costs.need(sure | costs.code(b)) <= cap)
+          return 0;
+        for (int z : order) {
+          if (popcount(unsigned(z)) > budget)
+            break;
+          bool ok = true;
+          for (auto f : p[z]) {
+            for (int i = 0; i < 3; i++)
+              f[i] &= b[i];
+            if (costs.need(sure | costs.code(f)) > cap) {
+              ok = false;
+              break;
+            }
+          }
+          if (ok)
+            return z;
+        }
+        return -1;
+      };
+      int best = 100, second = -1, cap = upper;
+      vector<int> plan;
+      for (; cap > 0; cap--) {
+        int paid = 100, win = -1;
+        vector<int> temp;
+        for (int u : order) {
+          int bits = popcount(unsigned(u));
+          int budget = paid - bits - (u > win);
+          if (budget < 0)
+            continue;
+          vector<int> moves;
+          int worst = 0;
+          for (auto g : p[u]) {
+            int z = price(g, cap, budget);
+            if (z < 0)
+              break;
+            worst = max(worst, popcount(unsigned(z)));
+            moves.push_back(z);
+          }
+          if (moves.size() != p[u].size())
+            continue;
+          paid = bits + worst;
+          win = u;
+          temp = moves;
+        }
+        if (win < 0)
+          break;
+        best = paid;
+        second = win;
+        plan = temp;
+      }
+      assert(second > 0);
+      cout << cap + 1 << " " << best << " " << second;
+      for (auto z : plan)
+        cout << " " << z;
+      cout << endl;
+    }
+  }
+}

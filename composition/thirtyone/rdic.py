@@ -8,7 +8,7 @@ from ..thirty import rdic as prior
 from ..twentynine.rdic import base, engine, reach
 
 
-def solve(keys, offers, opt):
+def solve(keys, offers, opt, accept=None):
     @cache
     def menu(k, r):
         return tuple(x for x, c, u, v, ts in offers(k) if ts[r] == opt(k, r)[0])
@@ -88,7 +88,12 @@ def solve(keys, offers, opt):
 
             def color(n):
                 if len(col) == len(groups):
-                    return True
+                    if accept is None:
+                        return True
+                    blocks = [(0,) * 4] * n
+                    for j, v in enumerate(groups):
+                        blocks[col[j]] = union(blocks[col[j]], v)
+                    return accept(k, blocks)
 
                 def forbidden(j):
                     return {col[h] for h in adj[j] if h in col}

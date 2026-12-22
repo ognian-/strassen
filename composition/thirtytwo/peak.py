@@ -6,7 +6,7 @@ from ..thirtyone.schedules import alternatives, c, live, reverse, verify
 from .common import earlier, prev
 
 
-def minimum(plan, cut, deadlines=None):
+def minimum(plan, cut, deadlines=None, released=()):
     deps = [sum(1 << j for j in {abs(x), abs(y)}) for op, x, y in plan["ops"]]
     all_ops = sum(1 << i for i in range(19, len(deps) + 19))
     end = sum(1 << abs(x) for x in set(plan["outputs"]))
@@ -17,6 +17,7 @@ def minimum(plan, cut, deadlines=None):
     }
     start = sum(bool(users[i]) for i in range(1, 19))
     first = (1 << (cut + 1)) - 1
+    free = sum(1 << i for i in released)
     visits = []
     ancestors = {}
     for i, parents in enumerate(deps, 19):
@@ -41,7 +42,7 @@ def minimum(plan, cut, deadlines=None):
             active = [(k & left, t - pos) for k, t in due if k & left]
             if any(k.bit_count() > t for k, t in active):
                 return None
-            v = left & first or left
+            v = left & (first | free) if left & first else left
             for k, t in active:
                 if k.bit_count() == t:
                     v &= k

@@ -1,0 +1,121 @@
+// Delayed actions. Release is allowed before each read, and reacquisition
+// costs a fee if a cold count uses the live coefficient.
+#include "base_marks.hpp"
+struct Plan {
+  int price = 999, mask = -1;
+};
+struct Game {
+  Solver g[4];
+  unordered_map<Key, Plan, Hash> memo;
+  unordered_map<Key, int, Hash> fails;
+  int overlap = 0, charge, slots = 2, rent;
+  Plan play(Set s, int stage, int d, int used, int resets, int warm, int cap,
+            vector<int> *trace = nullptr) {
+    auto &p = g[stage];
+    if (stage == 2 && (g[3].done(s) || p.done(s))) {
+      if (trace)
+        trace->push_back(-2);
+      int a = play(s, 0, d, used, resets, warm, cap, trace).price;
+      int b = play(s, 1, d, used, resets, warm, cap, trace).price;
+      return {max(a, b), -2};
+    }
+    if (stage != 2 && p.done(s)) {
+      if (trace)
+        trace->push_back(0);
+      return {0, 0};
+    }
+    if (!d || cap <= 0)
+      return {};
+    int live = 0;
+    for (Set v = s; v; v.pop())
+      live |= p.obs[v.first()] ^ p.obs[s.first()];
+    if (resets >= d)
+      used = 0, resets = d - 1;
+    used &= live | (p.digit >> 1);
+    Key key{s, (stage << 22) | (int(warm) << 20) | (d << 15) | (resets << 12) |
+                   used};
+    auto q = memo.find(key);
+    if (!trace && q != memo.end())
+      return q->second;
+    if (!trace && fails.count(key) && fails[key] >= cap)
+      return {};
+    Plan best;
+    auto inspect = [&](int mask, int next, vector<int> *w) {
+      auto &a = p.queries[p.inv[mask]];
+      int need = (mask & p.digit ? 1 : 0) |
+                 (slots == 2 && (mask & (p.digit >> 1)) ? 2 : 0);
+      if (next & ~(need | warm))
+        return;
+      if (need && !next)
+        return; // slot billed during the current read
+      int price = a.n + (next != 0) + bool(need & ~warm) * charge +
+                  ((need & ~warm) == 3 ? overlap : 0) + (next == 3 ? rent : 0);
+      int cost = price;
+      if (w)
+        w->push_back(4 * mask + next);
+      if (cost >= best.price || cost > cap)
+        return;
+      bool reset = used & mask;
+      for (auto &piece : a.groups)
+        if (Set u = s & piece; u) {
+          if (u == s)
+            return;
+          int v =
+              play(u, stage, d - 1, reset ? mask : used | mask, resets - reset,
+                   next, min(cap, best.price - 1) - price, w)
+                  .price;
+          cost = max(cost, v + price);
+          if (cost >= best.price || cost > cap)
+            return;
+        }
+      best = {cost, 4 * mask + next};
+    };
+    if (trace) {
+      assert(q != memo.end());
+      int m = q->second.mask;
+      inspect(m / 4, m % 4, trace);
+      assert(best.price <= cap);
+      return best;
+    }
+    for (const auto &a : p.queries) {
+      if (a.n > cap || a.n >= best.price)
+        break;
+      if ((a.mask & ~live & ~(p.digit >> 1)) || (!resets && (a.mask & used)))
+        continue;
+      for (int slot = 0; slot <= (rent < 0 ? 2 : 3); slot++)
+        inspect(a.mask, slot, nullptr);
+    }
+    if (best.price <= cap)
+      memo.emplace(key, best);
+    else
+      fails[key] = cap;
+    return best;
+  }
+};
+int main() {
+  int n;
+  cin >> n;
+  for (int i = 0; i < n; ++i) {
+    Game t;
+    for (auto &p : t.g)
+      p.read();
+    int d;
+    int f, cap;
+    cin >> d >> f >> cap;
+    for (int rent : {-1, 0}) {
+      t.overlap = (f + 1) / 2;
+      t.memo.clear();
+      t.fails.clear();
+      t.charge = f;
+      t.rent = rent;
+      auto r = t.play(t.g[0].init, 2, d, 0, 2, true, cap + 2 * f);
+      assert(r.price <= cap + 2 * f);
+      vector<int> w;
+      t.play(t.g[0].init, 2, d, 0, 2, true, r.price, &w);
+      cout << r.price << " " << w.size();
+      for (auto m : w)
+        cout << " " << m;
+      cout << endl;
+    }
+  }
+}
