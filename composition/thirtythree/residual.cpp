@@ -50,7 +50,7 @@ int main() {
         if (q[side])
           labels.insert(q[side]);
 #ifdef ALL_SUPPLIERS
-      if(side==h)for(U x=1;x<512;x++)labels.insert(x);
+      if(side==h || ALL_SUPPLIERS+0==2)for(U x=1;x<512;x++)labels.insert(x);
 #endif
       for (auto b : labels) {
         int mask = 0;

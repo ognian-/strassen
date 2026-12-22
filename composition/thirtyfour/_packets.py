@@ -4,7 +4,7 @@ from .fold import initial, replay, ok, BITS
 from functools import cache
 
 
-def exact(x, y, spare, limit=25000, split=False, order=()):
+def exact(x, y, spare, limit=25000, split=False, order=(), learn=None, reverse=False):
     groups = initial(x, y) + [[] for _ in range(spare)]
     if split:
         assert spare
@@ -60,12 +60,36 @@ def exact(x, y, spare, limit=25000, split=False, order=()):
                 raise AssertionError((i, v, k))
         return result
 
+    from collections import defaultdict
+
+    index = defaultdict(list)
+
+    def remember(L):
+        for edge in L:
+            index[edge].append(L)
+
+    if learn is not None:
+        for L in learn:
+            remember(L)
+    count = [0, 0]
+
     def add(i, p, changes):
         if p <= states[i]:
             return True
         t = states[i] | p
         if not legal(t):
+            if learn is not None and len(learn) < 15000:
+                # The obstruction is monotone. Keep a deletion-minimal
+                # arrival set, then one physical derivation of each item.
+                for v in sorted(t):
+                    if not legal(t - {v}):
+                        t = t - {v}
             failure.update(causes(i, t))
+            if learn is not None and len(learn) < 15000:
+                L = tuple(sorted((k, edges[k]) for k in failure))
+                if L not in learn:
+                    learn[L] = [i, sorted(t)]
+                    remember(L)
             return False
         changes.append((i, states[i]))
         states[i] = t
@@ -120,12 +144,18 @@ def exact(x, y, spare, limit=25000, split=False, order=()):
         # Missing destinations are ruled out by the literal starts
         # and this source packet even if all later items are forgotten.
         reason = causes(i, {(v, t) for v, t in states[i] if e in letters[t]})
-        for target in targets:
+        for target in reversed(targets) if reverse else targets:
             incoming[target].add((i, e))
             failure.clear()
             changes = []
             edges[i, e] = target
-            if add(target, p, changes) and dfs(k, i, j + 1):
+            for L in index[(i, e), target]:
+                count[0] += 1
+                if all(edges.get(k) == v for k, v in L):
+                    count[1] += 1
+                    failure.update(k for k, v in L)
+                    break
+            if not failure and add(target, p, changes) and dfs(k, i, j + 1):
                 return True
             for pos, h in reversed(changes):
                 states[pos] = h
@@ -148,6 +178,7 @@ def exact(x, y, spare, limit=25000, split=False, order=()):
         go = [[edges.get((i, b), 0) for b in BITS] for i in range(len(groups))]
         assert replay(x, y, groups, go) == [sorted({v for v, t in s}) for s in states]
     return dict(
+        **(dict(cache=count, learned=len(learn)) if learn is not None else {}),
         jumps=jumps,
         visits=visits,
         stopped=visits >= limit,

@@ -29,9 +29,11 @@ struct Game {
     int live = 0;
     for (Set v = s; v; v.pop())
       live |= p.obs[v.first()] ^ p.obs[s.first()];
+#ifndef PAID_TAGS
     if (resets >= d)
       used = 0, resets = d - 1;
     used &= live | (p.digit >> 1);
+#endif
     Key key{s, (stage << 22) | (int(warm) << 20) | (d << 15) | (resets << 12) |
                    used};
     auto q = memo.find(key);
@@ -50,6 +52,9 @@ struct Game {
         return; // slot billed during the current read
       int price = a.n + (next != 0) + bool(need & ~warm) * charge +
                   ((need & ~warm) == 3 ? overlap : 0) + (next == 3 ? rent : 0);
+#ifdef PAID_TAGS
+      if(used & mask)price+=__builtin_popcount((need|next)&warm);
+#endif
       int cost = price;
       if (w)
         w->push_back(4 * mask + next);
@@ -102,6 +107,9 @@ int main() {
     int d;
     int f, cap;
     cin >> d >> f >> cap;
+#ifdef PAID_TAGS
+    cap+=4;
+#endif
     for (int rent : {-1, 0}) {
       t.overlap = (f + 1) / 2;
       t.memo.clear();

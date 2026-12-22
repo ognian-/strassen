@@ -34,6 +34,7 @@ I compared the plans, main reports, mathematical companions and executable panel
 | [XXIX](campaign29.md) → [XXX](campaign30.md) → [XXXI](campaign31.md) | Piecewise RDIC, homogeneous coordinates, Collatz attachment and persistent homology enter the frontier. Fox recovery moves from eight additional individual readings to four mixed readings. |
 | [XXXII](campaign32.md) → [XXXIII](campaign33.md) | Larch3 supplies named continuation problems and paid discovery controls. Hyperbolic transport and the rival-component experiment bring the register to 51 lines. |
 | [XXXIV](campaign34.md) → [XXXV proposal](campaign35_plan.md) | [Metasearch](campaign34_search.md) adds the 52nd line. Preserve the answer contract when comparing physical work. [Certificates](campaign34_proofs.md) include the 80-query lower bound, exact chiral 51 and conditional 7/18 delay. |
+| [XXXV](campaign35.md) → [XXXVI proposal](campaign36_plan.md) | [Proofs](campaign35_proofs.md) cover the fixed triangle, 705 orbit cover, 4+4 factor obstruction and conditional 59/151. [Protocol](thirtyfive/protocol.md) records 55 panels on the 52 continuing lines. |
 
 ## Decisions by question
 

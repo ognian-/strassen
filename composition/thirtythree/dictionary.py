@@ -6,7 +6,7 @@ from math import gcd, lcm
 from ..thirty.common import earlier, old
 
 
-def run(times, inputs, fresh=1):
+def run(times, inputs, fresh=1, prices=None):
     panel = earlier("paired")
     alphabet = panel["masks"]
     n = len(alphabet)
@@ -62,7 +62,7 @@ def run(times, inputs, fresh=1):
         return costs, installed
 
     out = []
-    for price in (1, 3) if fresh == 1 else (3,):
+    for price in prices or ((1, 3) if fresh == 1 else (3,)):
         for row in old("lifts")["results"][:15]:
             a, b = map(F, [row["x"], row["y"]])
             u = lcm(a.denominator, b.denominator)
@@ -79,6 +79,9 @@ def run(times, inputs, fresh=1):
                 for u in alphabet
             ]
             impossible = [j for j, t in enumerate(by_request) if not t]
+            if len(impossible) == n:
+                out.append([price, impossible, str(a), str(b), u])
+                continue
             fees = [
                 price if fresh == 1 else (1 if j % 2 == 0 else price) for j in range(n)
             ]

@@ -7,7 +7,7 @@ from ..thirtytwo.common import earlier
 from .common import get
 
 
-def run(times, inputs, wide=False):
+def run(times, inputs, wide=False, right=False):
     panel = earlier("supplier")
     old = {
         tuple([i, *s]): set((a, u, w) for a, u, w, *_ in q)
@@ -19,6 +19,12 @@ def run(times, inputs, wide=False):
         if wide:
             assert sum(a == s[1] for a, u, v in tags) == 511
         left, h, _, j, _ = s
+        if right:
+            from ..thirtyfour.common import get as control
+
+            base = next(q[-1] for q in control("residual") if q[1] == i and q[3] == s)
+            keep = {u for b, u, v in base if b == h}
+            tags = [q for q in tags if q[0] == j or q[1] in keep]
         choices = []
         for a in range(7):
             if a in [left, *t[:1]]:

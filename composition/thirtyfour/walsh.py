@@ -4,7 +4,7 @@ from ..thirtytwo import walsh
 from .common import get, past
 
 
-def run(times, inputs):
+def run(times, inputs, fourth=False):
     panel = iter(
         zip(
             get("links")["walsh"],
@@ -18,6 +18,10 @@ def run(times, inputs):
         old, ref, new = next(panel)
         assert len(groups) == ref["graphs"]
         free = old["free"] + [new["third"]]
+        if fourth:
+            extra_label = next(j for j, q in new["choices"] if q and j not in free)
+            free.append(extra_label)
+        radix = 9 + len(free)
         root, _, _, t, _, last = record["mixed"]
         assert (root, t, last) == (19, 22, 24)
         tail = record["ops"][8:]
@@ -42,11 +46,11 @@ def run(times, inputs):
         # distinct date is a single shift of the entire set of vectors.
         for deps, (key, n) in groups.items():
             items = [
-                (1 << i, x, 12 ** (i - t) if t <= i <= last else 0)
+                (1 << i, x, radix ** (i - t) if t <= i <= last else 0)
                 for i, x in [*enumerate(deps, 17), *extra]
             ]
             layer = {full: 1}
-            for position in range(1, 12):
+            for position in range(1, radix):
                 step = {}
                 sizes += len(layer)
                 for rem, dates in layer.items():
@@ -77,7 +81,9 @@ def run(times, inputs):
                     plans.append([key, z & ~found, bills])
                 found |= z
         stamps = [
-            [i % 12, i // 12 % 12, i // 144] for i in range(12**3) if found >> i & 1
+            [i % radix, i // radix % radix, i // radix**2]
+            for i in range(radix**3)
+            if found >> i & 1
         ]
         assert all(min(v) > 0 and len(set(v)) == 3 for v in stamps)
 
@@ -89,6 +95,7 @@ def run(times, inputs):
         lost = [v for v in olddates if not any(dominates(a, v) for a in stamps)]
         slack = min(max(x - y for x, y in zip(v, early)) for v in stamps)
         return dict(
+            **(dict(free=free) if fourth else {}),
             graphs=len(groups),
             states=sizes,
             dates=stamps,

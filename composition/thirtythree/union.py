@@ -248,6 +248,23 @@ def solve(t, states, rules, catalogue=False):
                     size = sum(len(groups[v]) for v in r) - 1
                     return scan(len(r) - 1, size, {}, skip)
 
+                if isinstance(catalogue, dict):
+                    entry = catalogue[orig][:]
+                    if entry[3]:
+                        todo = set(orig) | {h[-1] for h in restrictions if not h[1]}
+                        order = []
+                        while todo:
+                            v = next(
+                                v
+                                for v in sorted(todo)
+                                if not any(v in graph[w] for w in todo)
+                            )
+                            order.append(v)
+                            todo.remove(v)
+                        entry.append([order, trial(tuple(order), ())])
+                    answers.append(entry)
+                    allowed.cache_clear()
+                    continue
                 skip = ()
                 critical = []
                 assert not trial(orig, skip)
@@ -323,5 +340,12 @@ def run(times, inputs, catalogue=False):
             while next(data) != "-1":
                 pass
         t, _ = u.old.partition(roots[j])
-        output.append(solve(t, u.cover(t, rules), rules, catalogue))
+        output.append(
+            solve(
+                t,
+                u.cover(t, rules),
+                rules,
+                catalogue[len(output)] if isinstance(catalogue, list) else catalogue,
+            )
+        )
     return output

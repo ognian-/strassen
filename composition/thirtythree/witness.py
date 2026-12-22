@@ -37,6 +37,7 @@ def run(times, inputs, pareto=False):
                 "g++",
                 "-O3",
                 *(["-DPARETO"] if pareto else []),
+                *(["-DEXPECT"] if pareto == 2 else []),
                 "-std=c++20",
                 Path(__file__).with_name("counts.cpp"),
                 "-o",
@@ -64,7 +65,14 @@ def run(times, inputs, pareto=False):
                     t[:2] != q[:2] and t[0] <= q[0] and t[1] <= q[1] for t in front
                 )
             ]
-            out.append([p, s, front])
+            out.append(
+                [p, s, front]
+                + (
+                    [sum((x & p).bit_count() == s for x in states)]
+                    if pareto == 2
+                    else []
+                )
+            )
             continue
         cap, paid, u, *after = map(int, line.split())
         assert len(after) == u.bit_count() + 1 and cap <= ref[5][0]

@@ -63,6 +63,9 @@ def run(times, inputs, partial=False):
                             for t in range(start + 1, end + 1)
                         )
                     )
+                if callable(partial):
+                    rows.append([life, size, partial(g, data)])
+                    continue
                 if partial:
                     versions = [
                         z for _, _, _, z in g.events if all(v is not None for v in z)

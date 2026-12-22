@@ -206,9 +206,9 @@ def one(job):
                             q.append(part[m ^ 1 << i])
                 costs.append([len(seen), sum(workbyte(m) for m in seen)])
             assert weighted or costs[0] == counts[:2]
-            for m, (value, order, ties) in planner.memo.items():
+            for m, (memo_value, order, ties) in planner.memo.items():
                 assert (
-                    value.bit_length() <= 63
+                    memo_value.bit_length() <= 63
                     and ties.bit_length() <= 64
                     and len(order) <= 14
                 )
@@ -234,6 +234,20 @@ def one(job):
                     len(triples),
                     planner.memo[root][-1],
                     ties,
+                    *(
+                        [
+                            [
+                                [
+                                    [t, value(tuple(sorted(t)))]
+                                    for n0 in range(len(g) + 1)
+                                    for t in combinations(g, n0)
+                                ]
+                                for g in [ranked[:4], winner[1]]
+                            ]
+                        ]
+                        if options == [2]
+                        else []
+                    ),
                 ],
             ]
         before, costs, root = cache[key]

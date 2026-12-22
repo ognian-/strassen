@@ -10,7 +10,7 @@ from ..thirtytwo.angles import reroot
 from random import Random
 
 
-def measure(root, permute=False, stratify=False, reorder=False):
+def measure(root, permute=False, stratify=False, reorder=False, shift=0):
     cases = Counter()
     exposures = Counter()
     examples = {}
@@ -39,6 +39,14 @@ def measure(root, permute=False, stratify=False, reorder=False):
                     L = set(map(turn, L))
                     R = set(map(turn, R))
                     p, q = map(turn, (p, q))
+                if shift:
+                    ids = [
+                        1 << j
+                        for j in range(15)
+                        if bool((p ^ q) >> j & 1) == (shift < 0)
+                    ]
+                    p ^= ids[0] | ids[1]
+                    assert (p ^ q).bit_count() == 8 + shift
                 graphs = [sorted(L - R) + same, sorted(R - L) + same, same, same[1:]]
                 txt = "".join(
                     " ".join(map(str, [p, q, len(g), *g])) + "\n" for g in graphs
@@ -47,10 +55,11 @@ def measure(root, permute=False, stratify=False, reorder=False):
                     list(map(int, t.split()))
                     for t in check_output([exe], input=txt, text=True).splitlines()
                 ]
-                assert len(result) == 9800
+                w = len(result) // 4
+                assert w and (shift or w == 2450)
                 checked = set()
                 for rows in zip(
-                    *[result[j : j + 2450] for j in range(0, len(result), 2450)],
+                    *[result[j : j + w] for j in range(0, len(result), w)],
                     strict=True,
                 ):
                     (z, x, u), (_, y, v), *oracle = rows

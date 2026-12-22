@@ -7,7 +7,7 @@ from .. import metasearch_pilot as m
 from .common import get
 
 
-def try_bank(data, rule, retain, bill):
+def try_bank(data, rule, retain, bill, lazy=False):
     digits, start, states, ban, labels, n, idx = data
 
     def accept(x):
@@ -86,6 +86,8 @@ def try_bank(data, rule, retain, bill):
                 if u | j not in ban:
                     b = states[j][idx]
                     ok |= possible(left ^ (1 << i), (value & b) or (value | b))
+                    if lazy and ok:
+                        return True
         return ok
 
     def walk(left, u, x, path):

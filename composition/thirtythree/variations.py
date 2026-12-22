@@ -95,6 +95,17 @@ def count(pool, systems, depth=24):
                 res.extend([len(ok), cost2, i, j])
             else:
                 res.append(0)
+    if depth > 40:
+        for base, res in ans:
+            joint = base + res[-2:]
+            offers = [(price(joint), joint)]
+            for j in joint:
+                for k in ids:
+                    if k not in joint and cost[k] <= cost[j]:
+                        item = [t for t in joint if t != j] + [k]
+                        if two(item):
+                            offers.append((price(item), item))
+            res.append(sorted(offers))
     return dict(ext=ans, front=front, checks=checks, eleven=price(ids[:11]))
 
 

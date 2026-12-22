@@ -5,7 +5,7 @@ from itertools import product
 from .common import get
 
 
-def close(pattern, left, right):
+def close(pattern, left, right, complement=False):
     vec = [
         v
         for v, k in zip(list(product(range(2), repeat=3))[1:], pattern)
@@ -35,6 +35,24 @@ def close(pattern, left, right):
                         L[a] = max(L[a], L[t])
                         H[t] = min(H[t], H[a])
             for i in [0, 1]:
+                if complement:
+                    # Restrict ker(V_T) to S. The lost kernel has
+                    # dimension |T-S|-rank V_(T-S).
+                    s = t
+                    while s:
+                        u = t ^ s
+                        lower, h = lo[i], hi[1 - i]
+                        k = s.bit_count()
+                        hi[i][s] = min(hi[i][s], k + h[u] - lo[1 - i][t])
+                        h[t] = min(h[t], k + h[u] - lower[s])
+                        lo[1 - i][u] = max(lo[1 - i][u], lower[s] + lo[1 - i][t] - k)
+                        if (
+                            lower[s] > hi[i][s]
+                            or lo[1 - i][t] > h[t]
+                            or lo[1 - i][u] > h[u]
+                        ):
+                            return [turn, t, s, u, lower[s], lo[1 - i][t], h[u], k, i]
+                        s = (s - 1) & t
                 hi[i][t] = min(hi[i][t], t.bit_count() - lo[1 - i][t])
         for L, H in zip(lo, hi):
             for a, b, x, y in inequalities(n):

@@ -308,6 +308,8 @@ def run(times, inputs, order=4):
             item[-1](res["pair"])
             together[k, m, d, n].append((c, item))
     assert not list(index)
+    if callable(order):
+        return order(together)
     prior = {tuple(k): v for k, v in get("transport")["results"]}
     latest = {tuple(k): v for k, v in previous("transport")["results"]}
     from pathlib import Path

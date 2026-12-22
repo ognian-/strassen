@@ -18,6 +18,10 @@ def execution(times, extended=False):
         from ..thirtyfour.common import get as control
 
         train += control("policies")["execution"]["rows"]
+    if extended == 2:
+        from ..thirtyfive.common import get as latest
+
+        train += latest("policies")["execution"]["rows"]
     table = e.get("calibration", e.x.ARCHIVE)
     g, roots, _ = e.x.graph()
     seen = set()
@@ -26,7 +30,7 @@ def execution(times, extended=False):
         a, b, _ = r["groups"]
         fresh.append(
             e.stream(
-                (34000 if extended else 33000) + 3 * j,
+                (35000 if extended == 2 else 34000 if extended else 33000) + 3 * j,
                 a,
                 b,
                 r["width"],
@@ -110,8 +114,32 @@ def execution(times, extended=False):
             for q in menu + [None]:
                 costs = [trial(r, q, fee)[0] for r in train]
                 peak = max(t[-1] for t in costs)
-                if peak <= cap:
+                if extended == 2 or peak <= cap:
                     options.append((sum(map(sum, costs)), peak, q))
+            if extended == 2:
+                baseline = options[-1][0]
+                candidates = [v for v in options if v[0] < baseline]
+                least = min((v[1] for v in candidates), default=None)
+                for limit in sorted({cap, 81964, least or cap}):
+                    bill, worst, q = min(
+                        (v for v in options if v[1] <= limit),
+                        default=(None, None, None),
+                    )
+                    result.append(
+                        [
+                            fee,
+                            limit,
+                            least,
+                            bill,
+                            worst,
+                            q,
+                            totals(fresh, q),
+                            max(trial(r, q, fee)[0][-1] for r in fresh),
+                            baseline,
+                            totals(fresh, None),
+                        ]
+                    )
+                continue
             for family in [0, 1, 3, None]:
                 selected = [
                     v
@@ -188,6 +216,10 @@ def guarded(inputs, extended=False):
         from ..thirtyfour.common import get as control
 
         history += control("windows")
+    if extended == 2:
+        from ..thirtyfive.common import get as latest
+
+        history += latest("windows")
     with p.TemporaryDirectory() as d:
         exe = p.build(d, "primes", p.HERE)
         for deg in (4, 5):
@@ -200,6 +232,12 @@ def guarded(inputs, extended=False):
             assert len({r["start"] for r in train + fresh}) == len(train + fresh)
             first, check = train[::2], train[1::2]
             menu = fit(p.train(first, exe, 1))
+
+            if extended == 2:
+                menu = [
+                    ((x, y, (*q[:2], max(1, q[2] - 1), *q[3:])), w, n)
+                    for (x, y, q), w, n in menu
+                ]
 
             def pair(r, q, switch=False):
                 a = p.replay(r, q)

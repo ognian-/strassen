@@ -7,7 +7,7 @@ from tempfile import TemporaryDirectory
 from ..twentynine.signed import Counter, m
 
 
-def replay(game, depth, fee, seq, slots, rent=None):
+def replay(game, depth, fee, seq, slots, rent=None, paid=False):
     it = iter(seq)
     states, bit, _ = game[0]
 
@@ -35,6 +35,8 @@ def replay(game, depth, fee, seq, slots, rent=None):
             + (rent if next_warm == 3 else 0)
         )
         if rent is not None:
+            if paid and reset:
+                bill += ((need | next_warm) & warm).bit_count()
             bill += ((fee + 1) // 2) * ((need & ~warm) == 3)
             if (
                 x & (bit >> 1)
@@ -57,7 +59,7 @@ def replay(game, depth, fee, seq, slots, rent=None):
     return cost if rent is None else (cost, prefetch)
 
 
-def run(times, inputs):
+def run(times, inputs, paid=False):
     refs, games = m.prepare()
     from ..thirtytwo.common import prev
 
@@ -93,6 +95,7 @@ def run(times, inputs):
                 "-O3",
                 "-I",
                 d,
+                *(["-DPAID_TAGS"] if paid else []),
                 Path(__file__).with_name("retention.cpp"),
                 "-o",
                 exe,
@@ -108,7 +111,7 @@ def run(times, inputs):
                 check_output([exe], text=True, input="\n".join(txt)).splitlines(), -1
             ):
                 z, n, *words = map(int, line.split())
-                val, nc = replay(games[i], d, f, words, 2, rent)
+                val, nc = replay(games[i], d, f, words, 2, rent, paid)
                 assert val == z and len(words) == n
                 steps.append([val, nc, words])
             return [*task, steps]

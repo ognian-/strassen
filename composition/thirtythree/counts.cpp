@@ -109,25 +109,40 @@ int main() {
       cout << cap << " " << 0 << " " << 0 << " ";
 #endif
       for (; cap > 0; cap--) {
-        int paid = 100, win = -1;
+        int paid = 1000000, win = -1;
         vector<int> temp;
         for (int u : order) {
           int bits = popcount(unsigned(u));
           int budget = paid - bits - (u > win);
+#ifdef EXPECT
+          budget=1000;
+#endif
           if (budget < 0)
             continue;
           vector<int> moves;
           int worst = 0;
+#ifdef EXPECT
+          int expected=0;
+#endif
           for (auto g : p[u]) {
             int z = price(g, cap, budget);
             if (z < 0)
               break;
             worst = max(worst, popcount(unsigned(z)));
+#ifdef EXPECT
+            for(int i=0;i<3;i++)expected+=popcount(g[i]&h[i])*popcount(unsigned(z));
+#endif
             moves.push_back(z);
           }
           if (moves.size() != p[u].size())
             continue;
+#ifdef EXPECT
+          for(int i=0;i<3;i++)expected+=bits*popcount(h[i]);
+          if (expected>=paid)continue;
+          paid=expected;
+#else
           paid = bits + worst;
+#endif
           win = u;
           temp = moves;
         }

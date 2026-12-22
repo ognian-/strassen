@@ -14,8 +14,7 @@ from ..twentytwo.nine import ARCHIVE as XX
 from ..twentytwo.nine import compile_sources, survey, variants
 
 
-def extend(times, tail=None):
-    end = 1024
+def extend(times, tail=None, end=1024):
     old = json.loads((XX / "population.json").read_text())
     prior = json.loads((ARCHIVE / "nine.json").read_text())
     previous = json.loads((XXIII / "nine.json").read_text())
@@ -82,7 +81,15 @@ def extend(times, tail=None):
                 assert a[832:896] == [
                     r[0] for r in prior33("nine").get(k, []) if r[1] == tag
                 ]
-                for m in a[896:]:
+                start = 896
+                if end > 1024:
+                    from ..thirtyfive.common import get as control
+
+                    assert a[896:1024] == [
+                        r[0] for r in control("nine").get(k, []) if r[1] == tag
+                    ]
+                    start = 1024
+                for m in a[start:]:
                     assert m not in prev
                     tags[k][m] = tag
             assert seen == prev.keys()

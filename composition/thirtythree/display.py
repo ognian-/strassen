@@ -82,11 +82,18 @@ def build(g, early=False):
         rep, old = store.get(code, (accepted, None))
         store[code] = (rep, circuit.accumulate(old, gate))
 
+    selected = 0
     width = predicted = 0
     for m, parts in order:
         owners = parents[m, parts]
         shape = []
-        if early:
+        # At most 2^owners distinct masks. Require a strict
+        # pigeonhole reduction on at least one child before a prepass.
+        gate_first = early and (
+            early != 2 or any(len(states[x]) >= (1 << len(owners)) for x in parts)
+        )
+        selected += int(bool(gate_first))
+        if gate_first:
             # Compute only owner masks. Test the suffix basis before
             # allocating a child column or a product gate.
             saved = []
@@ -122,7 +129,7 @@ def build(g, early=False):
                             ] = z
                 predicted = max(predicted, len(reps))
                 viable = set(reps.values())
-        if early:
+        if gate_first:
             probes = checks
 
             def stream():
@@ -167,7 +174,7 @@ def build(g, early=False):
         for _, q in d.values()
     ]
     ((_, root),) = states[0].values()
-    if early:
+    if early == 1:
         assert predicted == width
     return circuit.evaluate(root), dict(
         raw=raw,
@@ -176,6 +183,7 @@ def build(g, early=False):
         states=sum(map(len, states.values())) - 1,
         gates=len(circuit.ops),
         width=width,
+        **(dict(selected=selected) if early == 2 else {}),
     )
 
 
@@ -211,7 +219,7 @@ def run(times, inputs, early=False):
 
         actual, log = measure(build)
         if early:
-            fresh, stats0 = measure(lambda graph: build(graph, True))
+            fresh, stats0 = measure(lambda graph: build(graph, early))
             assert fresh == actual
             log["measured"] = stats0
         ctrl, _ = measure(prior)
