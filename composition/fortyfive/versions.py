@@ -1,8 +1,8 @@
 from ..thirtythree.versions import old, one
 
 
-def one_case(job):
-    i, n, law, rows = one(job)
+def one_case(job, *, prepared=None):
+    i, n, law, rows = one(job) if prepared is None else prepared
     results = []
     from itertools import combinations
 

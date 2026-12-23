@@ -23,6 +23,7 @@ def run(
     edits=None,
     seal_all=False,
     seal_prefix=233,
+    skip_seals=(),
 ):
     panel = {v[1]: v for v in past(32, "fold")["literal"]}
     tags = past(38, "dispatch")["tags"]
@@ -84,6 +85,7 @@ def run(
                 if (
                     t == tag
                     and i < boundary
+                    and (t, i, j) not in skip_seals
                     and (deviation is None or i not in deviation)
                 ):
                     lit = var if [i, j] in redirects else -var

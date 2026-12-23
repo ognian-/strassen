@@ -4,7 +4,7 @@ from functools import cache
 from itertools import product
 
 
-def solve(orders=(1, 2), surcharge=4, delta=0, reply=None):
+def solve(orders=(1, 2), surcharge=4, delta=0, reply=None, *, inspect=None):
     # Leaves (base, paired, row, column). Positive nodes are maxima,
     # negative nodes minima. Child identifiers intern common subexpressions.
     pool = []
@@ -106,6 +106,8 @@ def solve(orders=(1, 2), surcharge=4, delta=0, reply=None):
         return [value(((e,) * n,) * n, f) for e, f in product(orders, range(3))]
 
     A, B = side(False), side(True)
+    if inspect:
+        return inspect(pool, A, B)
     rows = [[a, b, leq(a, b), leq(b, a)] for a, b in zip(A, B)]
     return {"rows": rows, "nodes": len(pool), "tests": leq.cache_info().currsize}
 

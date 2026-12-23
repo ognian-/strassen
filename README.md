@@ -6,6 +6,14 @@ that test and extend it.
 
 ## Read first
 
+- [Campaign L](composition/campaign50.md) proves a growing cost of simplifying
+  rectangular multiplication before both restrictions are known and an exact
+  scheduling rule for unit opening charges. It also narrows the
+  [rational wire problem](composition/campaign50_wires.md).
+  See the [proofs](composition/campaign50_proofs.md),
+  [55-panel replay](composition/fifty/protocol.md) and
+  [Campaign LI proposal](composition/campaign51_plan.md).
+
 - [Campaign XLIX](composition/campaign49.md) studies how rectangular multiplication
   schemes change when an index is added or removed. It constructs a case where
   both early merge orders lose, proves the compiler opening frontier and checks

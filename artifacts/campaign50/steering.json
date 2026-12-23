@@ -1,0 +1,5 @@
+[
+  [1, {"switch": 17424, "inspect": 88128, "direct": 836352, "refresh": 21600, "ancestors": 95040, "checks": 17424, "writes": 14688}],
+  [5, {"switch": 17424, "inspect": 261648, "direct": 836352, "refresh": 79272, "ancestors": 268560, "checks": 17424, "writes": 76248}],
+  [43, {"switch": 17424, "inspect": 69192, "direct": 836352, "refresh": 6912, "ancestors": 6912, "checks": 17424, "writes": 694296, "fallback": 829440}]
+]

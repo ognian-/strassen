@@ -2,6 +2,10 @@
 
 **17 December 2026** · [Research overview](../README.md) · [Code and reproduction](#7-reproduce-the-campaign)
 
+[Campaign L](campaign50.md) studies when local optima extend through a cut.
+See the [proofs](campaign50_proofs.md), [rational wire exclusions](campaign50_wires.md),
+[replay](fifty/protocol.md) and [LI plan](campaign51_plan.md).
+
 [Campaign XLIX](campaign49.md) studies rectangular restrictions and when
 a locally optimal action extends. See the [proofs](campaign49_proofs.md),
 [replay](fortynine/protocol.md) and [Campaign L plan](campaign50_plan.md).

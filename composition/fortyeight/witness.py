@@ -11,7 +11,7 @@ def domain(m):
     return sum(1 << j for j in range((m.bit_length() + 1) // 2) if m >> (2 * j) & 3)
 
 
-def run(times, inputs, inspect=None):
+def run(times, inputs, inspect=None, *, width=3):
     marked = {i for i, *_ in past(43, "witness")["edges"]}
     _, trials = m.prepare()
     rows = []
@@ -56,7 +56,7 @@ def run(times, inputs, inspect=None):
                                 winner = cand
                     rows.append([j, p, s, cap, need(q), len(good), winner])
                     if winner:
-                        cover.append((j, [t[1] for t in good if t[1].bit_count() <= 3]))
+                        cover.append((j, [t[1] for t in good if t[1].bit_count() <= width]))
                         break
     if inspect:
         return inspect(cover)

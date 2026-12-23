@@ -1,0 +1,5 @@
+[
+  {"weight": 44, "covered": {"target": 117, "empty": 268}, "hist": [[[3, "empty"], 268]], "left": 0, "first": []},
+  {"weight": 4, "covered": {"target": 1034775, "empty": 992250}, "hist": [[[3, "empty"], 384], [[4, "empty"], 5608], [[5, "empty"], 2702]], "left": 0, "first": []},
+  {"weight": 6, "covered": {"target": 828765, "empty": 1198260}, "hist": [[[3, "empty"], 1254], [[4, "empty"], 126]], "left": 0, "first": []}
+]

@@ -9,7 +9,7 @@ from pysat.solvers import Solver
 from ..fortyfive.displacement import b, get, inv, solve, wires
 
 
-def run(times, inputs, *, radius=4, zero=False):
+def run(times, inputs, *, radius=4, zero=False, audit=None):
     name, r, f, k, order, _n, returns, *_ = b.get("boxes")["rows"][41]
     raw = b.circuits()[name]
     base = b.schedule(raw, r, f, k)[0]
@@ -136,6 +136,8 @@ def run(times, inputs, *, radius=4, zero=False):
 
     # Minimize payments separately, then price the extra unit for
     # each nonretained read. Enumerate the nondominated pairs.
+    if audit:
+        return audit(clauses, expired, payments, extras, ids)
     rows = []
     with Solver(name="cadical195", bootstrap_with=clauses) as solver:
         from functools import cache
