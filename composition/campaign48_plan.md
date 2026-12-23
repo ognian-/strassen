@@ -2,6 +2,25 @@
 
 [Results](campaign47.md) · [Arguments](campaign47_proofs.md) · [Protocol](fortyseven/protocol.md) · [Standing scope](campaign22_plan.md) · [History](frontier.md)
 
+## R5 · Revised order after [Campaign R](campaignR.md)
+
+**Lead with the laws governing composition and the loss of witnesses.** Keep all 52 technical assignments below. Each now serves as an application, a control or an opportunity to refute a general statement. Use an approximate planning balance of 40% foundational theory, 25% cross-domain transfer, 20% experimental challenge and 15% directed optimization. This is a guide to attention rather than a timing claim.
+
+### First investigations
+
+1. **Coherence with a moving boundary.** Start from the [pentagon](retrospective/pentagon.md). On five inputs compare all paths across the associahedron using actual source tuples. Determine whether carrying relative signs only across zero partial sums suffices. Prove a criterion for the projected joins, or supply two incompatible lifts. Test a square and a pentagon before inferring the full polytope. Transfer the criterion to labelled compiler rewrites and test the converse on a false splice. Compare fixed, boundary-dependent and full witness marks, including the cost of the boundary itself.
+2. **Where should a tree be observed?** Separate the [binary collision](retrospective/dynamics.md) by reading a subtree at a cut. Then graft the pair into a larger tree and ask whether a bounded number of local marks continues to work. Include an adversarial relabelling and a clock histogram with the correct marginals but incorrect history. Transfer cuts to signed gadget presentations that have the same polynomial. Read both an output-level pairing and a specific gate occurrence. Keep length and legal sharing separate.
+3. **Transport an operation across all three representations.** Start from the [shape shift](retrospective/representation.md) and derive the legal substitution law for a kernel evaluated on another kernel. Identify the largest tractable family with an explicit inverse and a guard-preserving EML expression. Test it on a shared input, on a nonpositive real argument and on a pole pattern from the old Fox work that violates the finite representation. Compare parity channels with a smaller, predeclared family of signs. Treat character acquisition as work.
+4. **Give the real parameter a chain-level meaning or identify the obstruction.** Couple the [random cubes](retrospective/dimension.md) at two mesh sizes by a common marked Poisson process. Test whether product-compatible face maps commute with boundary and with an appropriate heat clock. Include the zero-mode plateau, the one-bit impossibility and the fraction-memory gap. A shared radius is the first adverse control. Compare actual transported areas with those predicted from an averaged trace.
+5. **Transport a metric through a cut.** For two coupled interior vertices test when the [log-radius Laplacian](retrospective/geometry.md) after Schur elimination is itself realized by a smaller tangent-circle mesh. Compare a fixed boundary response with derivatives after perturbation. Preserve the three exceptional Work2 edge marks while contracting the graph. Test both loop commutation and the Gram response. Extend to piecewise seams only where the scale and guard are specified.
+6. **Ask for one realizable optimal continuation.** The [compiler theorem](retrospective/cuts.md) excludes a merge of distinct viable ideals if all successful labelled words must be returned. For one witness, first derive when a class admits a common next move with compatible descendants. Compare that rule to an availability bit on case 1874 and the 26 fifth programs. Retain the earlier bounds including the separate physical opening costs.
+
+### Longer horizon
+
+The primary conjecture to challenge is that a small collection of typed operations, together with explicit changes of boundary, controls which equalities lift through a representation. Establish necessary and sufficient hypotheses in at least two domains before adopting a universal formulation. Keep constructive equivalences, shared obstructions and numerical analogies distinct. Preserve a disconfirming example whenever a common principle fails. Revisit the [original questions](campaignR_plan.md) at subsequent handoffs, including the lines whose measured target stayed unchanged.
+
+### Existing finite starting points
+
 Start with the eight remaining rational wire placements, the 26 fifth programs at joint cost 81, the six RDIC fields and the two permanent arrival witnesses. Keep the 52 recurring lines. Use the same price and input domain on both sides of each claim. Count data collection and failed fallback before claiming a practical saving.
 
 ## What are the new deep connections between the recurring lines that the past campaigns revealed?

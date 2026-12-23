@@ -1,0 +1,60 @@
+{
+  "beta_checks": 84,
+  "eml": {
+    "graphs": [
+      {
+        "arithmetic": {
+          "depth": 2,
+          "expanded": 2,
+          "loads": 3,
+          "ops": {
+            "*": 1,
+            "+": 1
+          },
+          "shared": 2
+        },
+        "eml": {
+          "depth": 37,
+          "expanded": 565,
+          "loads": 4,
+          "ops": {
+            "E": 91
+          },
+          "shared": 91
+        }
+      },
+      {
+        "arithmetic": {
+          "depth": 2,
+          "expanded": 3,
+          "loads": 3,
+          "ops": {
+            "*": 2,
+            "+": 1
+          },
+          "shared": 3
+        },
+        "eml": {
+          "depth": 42,
+          "expanded": 1461,
+          "loads": 4,
+          "ops": {
+            "E": 146
+          },
+          "shared": 146
+        }
+      }
+    ],
+    "grid": 9,
+    "guarded": true,
+    "rotation": [
+      2.7182818,
+      0.0
+    ]
+  },
+  "inversions": 14,
+  "product": [
+    "1/4",
+    "1/3"
+  ]
+}

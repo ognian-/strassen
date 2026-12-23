@@ -40,6 +40,11 @@ def check(directory=ROOT, draft=None):
         m = DOCUMENT.fullmatch(path.name)
         if m and int(m[1]) >= 22:
             documents[int(m[1]), m[2] is None] = path
+    # Campaign R is the retrospective between XLVII and XLVIII.
+    for report, suffix in ((False, "_plan"), (True, "")):
+        path = directory / f"campaignR{suffix}.md"
+        if path.is_file():
+            documents[47, True, report] = path
     if (22, False) not in documents:
         raise ValueError("Missing campaign22_plan.md")
     required = set(PANELS)

@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Which reassociations lift? · Campaign R</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#163534;background:#f8f6ef;font:16px/1.5 system-ui,sans-serif}
+main{max-width:1120px;padding:3vw;margin:auto}h1{font:500 clamp(31px,5vw,56px)/1.1 Georgia,serif;letter-spacing:-.03em;margin:12px 0}
+h2{font:500 24px Georgia,serif;margin:8px 0} header p{max-width:78ch}
+.kicker{letter-spacing:.13em;text-transform:uppercase;font-size:12px;font-weight:700;color:#795336}
+.controls{display:flex;flex-wrap:wrap;gap:14px 24px;padding:18px 0;border-block:1px solid #bdc9bf;align-items:center;margin:24px 0}
+select,button{font:inherit;color:inherit;padding:8px 12px;background:white;border:1px solid #c1c6b8;border-radius:6px;cursor:pointer}
+select{max-width:100%}button[aria-pressed=true]{background:#114f4b;color:white;border-color:#114f4b}
+label{display:grid;gap:4px;font-size:14px}#total{font-weight:600;align-self:end;margin:0 0 7px auto}
+.layout{display:grid;grid-template-columns:1.24fr 1fr;gap:28px;align-items:start}
+figure{margin:0}svg{width:100%;display:block}figcaption,small{font-size:14px;color:#425853}
+aside{background:white;border:1px solid #dddccf;border-radius:10px;padding:20px}
+#pairs{display:flex;gap:7px;flex-wrap:wrap;margin:15px 0}#pairs button{font:14px monospace}
+.bad{color:#a03920}.ok{color:#12635b}#detail p{margin:12px 0}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+td,th{text-align:left;padding:7px 2px;border-bottom:1px solid #e6e5d9}code{white-space:nowrap}footer{margin-top:24px;border-top:1px solid #bdc9bf;padding:12px 0}
+a{color:#00605c}@media(max-width:780px){.layout{grid-template-columns:1fr}#total{margin-left:0}main{padding:18px}}
+</style>
+<main>
+<header><div class="kicker">Campaign R · Composition</div><h1>Can one history explain every turn?</h1>
+<p>Add four residues modulo seven. Record each value only up to sign, so 6 reads as 1, 5 as 2 and 4 as 3. Each edge of the pentagon can have a witness even when no single quadruple explains the whole path.</p></header>
+<div class="controls">
+<label>Input orbits → total orbit<select id="boundary"></select></label>
+<label>Information kept at both middle steps<select id="mode">
+<option value="none">Only the two displayed sums</option>
+<option value="relative">One bit relative to the first two inputs</option>
+<option value="fixed">One fixed bit · first sum in {0, 1}</option>
+</select></label>
+<div id="total" aria-live="polite"></div></div>
+<div class="layout"><figure><svg id="figure" viewBox="0 0 560 418" role="img" aria-label="The long and short routes between two bracketings of four inputs"></svg>
+<figcaption>The upper route shows the inner sum and the three-input sum. The bottom box lists the possible left and right pairs. The short route goes through the two disjoint pairs. Its endpoint relation agrees with the full quadruple test.</figcaption></figure>
+<aside><h2>Choose an endpoint pair</h2><small>× marks an extra pair admitted by the long route.</small>
+<div id="pairs"></div><div id="detail" aria-live="polite"></div></aside></div>
+<footer><small>The table enumerates all 2,401 source quadruples locally. A mark keeps track of the first sum along the three-step path. For given first inputs it takes at most two values. <a href="pentagon.md">Read the proof</a>.</small></footer>
+</main>
+<script>
+"use strict";
+const q=t=>Math.min((t+28)%7,(-t+28)%7);
+const groups=new Map();
+for(let n=0;n<2401;n++){
+  const [a,b,c,d]=[343,49,7,1].map(k=>Math.floor(n/k)%7);
+  const boundary=[a,b,c,d,a+b+c+d].map(q).join("");
+  const [u,v,w,p,r]=[a+b,b+c,c+d,a+b+c,b+c+d].map(q);
+  if(!groups.has(boundary))groups.set(boundary,[]);
+  groups.get(boundary).push({sums:[[u,p],[v,p],[v,r],[w,r],[u,w]].map(t=>t.join(",")),
+                             u,values:[a,b,c,d].map(x=>x>3?x-7:x)});
+}
+function relations(rows,mode){
+  const key=(a,b)=>a+" → "+b;
+  const mark=x=>mode==="relative"?x.u:mode==="fixed"?Number(x.u<2):0;
+  const direct=new Map(),chains=new Map();
+  for(const x of rows)direct.set(key(x.sums[0],x.sums[3]),x);
+  for(const x of rows)for(const y of rows){
+    if(x.sums[1]!==y.sums[1]||mark(x)!==mark(y))continue;
+    for(const z of rows){
+      if(y.sums[2]!==z.sums[2]||mark(y)!==mark(z))continue;
+      chains.set(key(x.sums[0],z.sums[3]),[x,y,z]);
+    }
+  }
+  return {chains,direct};
+}
+const el=id=>document.getElementById(id);
+const keys=[...groups.keys()].sort();
+const initial=keys.filter(k=>{const r=relations(groups.get(k),"none");return r.chains.size!==r.direct.size});
+const positions=[[94,240],[137,76],[423,76],[466,240],[280,366]];
+const names=["((a+b)+c)+d","(a+(b+c))+d","a+((b+c)+d)","a+(b+(c+d))","(a+b)+(c+d)"];
+function draw(rows,chain,good){
+  const active=good?"#12635b":"#a03920";
+  let html="";
+  for(let i=0;i<5;i++){
+    const [x,y]=positions[i],[u,v]=positions[(i+1)%5];
+    html+='<line x1="'+x+'" y1="'+y+'" x2="'+u+'" y2="'+v+'" stroke="'+(i<3?active:"#728d9b")+'" stroke-width="3"/>';
+  }
+  positions.forEach(([x,y],i)=>{
+    const label=i===4?[...new Set(rows.map(a=>a.sums[i]))].sort().join("   ·   "):chain[Math.min(i,2)].sums[i];
+    html+='<g transform="translate('+x+' '+y+')" text-anchor="middle"><rect x="-89" y="-35" width="178" height="70" rx="8" fill="white" stroke="#b6c4bd"/><text y="-7" font-size="16">'+names[i]+'</text><text y="18" font-family="monospace" font-size="15" fill="'+(i<4?active:"#405f6d")+'">'+label+'</text></g>';
+  });
+  html+='<g text-anchor="middle" fill="'+active+'"><text x="280" y="188" font-size="20" font-weight="600">'+(good?"One common lift":"False join")+'</text><text x="280" y="213" font-size="15">Three-step route</text></g>';
+  el("figure").innerHTML=html;
+}
+function render(selected){
+  const mode=el("mode").value,rows=groups.get(el("boundary").value);
+  let count=0;
+  for(const data of groups.values()){
+    const r=relations(data,mode);
+    if(r.chains.size>r.direct.size)count++;
+  }
+  el("total").textContent=count+" of "+groups.size+" boundaries disagree";
+  const {chains,direct}=relations(rows,mode);
+  const options=[...chains.keys()].sort();
+  const choice=selected||options.find(k=>!direct.has(k))||options[0];
+  el("pairs").replaceChildren();
+  for(const k of options){
+    const button=document.createElement("button");
+    button.textContent=k+(direct.has(k)?"":" ×");
+    button.className=direct.has(k)?"ok":"bad";
+    button.setAttribute("aria-pressed",String(k===choice));
+    button.onclick=()=>render(k);
+    el("pairs").append(button);
+  }
+  const good=direct.has(choice);
+  const chain=good?Array(3).fill(direct.get(choice)):chains.get(choice);
+  draw(rows,chain,good);
+  el("detail").innerHTML='<p class="'+(good?"ok":"bad")+'"><strong>'+
+    (good?"A single quadruple works.":"No common lift exists for all three edges.")+
+    '</strong></p><table><tr><th>Step</th><th>Signed inputs</th><th>First sum</th></tr>'+
+    chain.map((x,i)=>'<tr><td>'+(i+1)+'</td><td><code>'+x.values.join(", ")+'</code></td><td>'+x.u+'</td></tr>').join("")+
+    '</table><p>'+(good?"The displayed inputs realize all four labels along the long route.":"The local witnesses agree where they meet. They change the first sum along the way. Try the bit relative to the inputs.")+'</p>';
+}
+for(const k of [...initial,...keys.filter(t=>!initial.includes(t))]){
+  el("boundary").add(new Option(k.slice(0,4).split("").join(", ")+" → "+k[4],k));
+}
+el("boundary").value="11110";
+el("boundary").onchange=el("mode").onchange=()=>render();
+render();
+</script>
+</html>

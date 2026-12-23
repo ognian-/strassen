@@ -2,6 +2,10 @@
 
 **17 December 2026** · [Research overview](../README.md) · [Code and reproduction](#7-reproduce-the-campaign)
 
+[Campaign R](campaignR.md) traces the original questions through XLVII.
+See the [mathematical companions](campaignR.md#six-investigations),
+[replay](retrospective/protocol.md) and [revised XLVIII plan](campaign48_plan.md).
+
 For later campaigns see the [scope history](frontier.md), [completed Campaign XXVIII](campaign28.md),
 [knot and search results](campaign28_recovery.md), [Jones order bounds](campaign28_prices.md),
 [matrix ledger](campaign28_matrix.md) and [XXIX register](campaign29_plan.md).

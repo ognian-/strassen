@@ -6,6 +6,13 @@ that test and extend it.
 
 ## Read first
 
+- [Campaign R](composition/campaignR.md) revisits all 52 recurring lines
+  between XLVII and XLVIII. It connects [associativity and retained witnesses](composition/retrospective/pentagon.md),
+  [polynomial measurements](composition/retrospective/composition.md),
+  [Walsh and real dimension](composition/retrospective/dimension.md) and
+  [directed trees](composition/retrospective/dynamics.md).
+  See the [replay instructions](composition/retrospective/protocol.md)
+  and [revised XLVIII scope](composition/campaign48_plan.md).
 - [Campaign XXX](composition/campaign30.md) closes two-error Fox recovery at
   **eight extra coordinate readings** for the fixed bank. The
   [proofs](composition/campaign30_proofs.md) also eliminate all thirteen
