@@ -133,6 +133,9 @@ int main() {
             mark += x;
         }
         mark %= RELEASE_SUM;
+#ifdef RELEASE_FLAG
+        mark += RELEASE_SUM * (word(m >> RELEASE_FLAG) & 1);
+#endif
 #endif
 #ifdef FLAGS
         if (flag <= 66)

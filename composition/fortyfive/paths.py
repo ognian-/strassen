@@ -76,6 +76,16 @@ def price(locked, offset="inherit"):
                                 ),
                                 default=p.INF,
                             )
+                        elif locked == "variable":
+                            # Short word for a specified horizon. If two winners
+                            # agree, a shorter list would be available.
+                            val = min(
+                                max(
+                                    min(t.values(), default=p.INF) + 2 - (j == h)
+                                    for j, t in enumerate(by)
+                                )
+                                for h in range(len(by))
+                            )
                         elif locked == 3:
                             assert len(by) == 3
                             val = max(min(t.values(), default=p.INF) for t in by) + 2

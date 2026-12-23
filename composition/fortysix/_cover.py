@@ -15,7 +15,7 @@ except ImportError:
     Z = int
 
 
-def certify(purchase, ratio, checked=None):
+def certify(purchase, ratio, checked=None, losses=2):
     # Share only fully verified bank/survivor pairs at the same price.
     if checked is None:
         checked = set()
@@ -81,7 +81,7 @@ def certify(purchase, ratio, checked=None):
         )
 
     for i, S in enumerate(banks):
-        for t in combinations(purchase, 4):
+        for t in combinations(purchase, len(purchase) - losses):
             if (i, t, ratio) in checked:
                 continue
             stats["banks"] += 1

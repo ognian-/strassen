@@ -6,7 +6,7 @@ from ..fortythree.search import placements
 from .common import get
 
 
-def hall(tag, groups, quotes, full=False):
+def hall(tag, groups, quotes, full=False, both=False):
 
     import numpy as np
 
@@ -48,6 +48,10 @@ def hall(tag, groups, quotes, full=False):
                 cost = np.where(data <= radius, data, 10**6)
                 if full and r:
                     cost[t, data[t] > radius - 1] = 10**6
+                    if both:
+                        for z in range(1, r):
+                            h = (t + z) % 3
+                            cost[h, data[h] > radius - 1] = 10**6
                 dp = np.full((a + 1, b + 1), 10**7, dtype=int)
                 dp[0, 0] = 0
                 path = []

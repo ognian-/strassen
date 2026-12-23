@@ -51,7 +51,7 @@ def one_case(job):
     return [i, n, law, results]
 
 
-def run(times, inputs, permutation=None):
+def run(times, inputs, permutation=None, guard=False):
     from .common import get
 
     records = []
@@ -97,6 +97,22 @@ def run(times, inputs, permutation=None):
 
             rows.append(
                 [
+                    *(
+                        [
+                            quote(
+                                r,
+                                pick(0)
+                                if any(
+                                    w <= cap and d == pick(0)
+                                    for w, bill, d, m in r[[0, 1, 16, 64].index(fee)]
+                                )
+                                else pick(1),
+                            )
+                            + len(script[1])
+                        ]
+                        if guard
+                        else []
+                    ),
                     quote(r, pick(2)) + len(script[2]),
                     *([quote(r, pick(1)) + len(script[1])] if permutation else []),
                     quote(r, pick(0)),

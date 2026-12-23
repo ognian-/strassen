@@ -6,7 +6,9 @@ from itertools import combinations_with_replacement
 from ..thirtythree.recovery import earlier, old, r
 
 
-def solve_all(bits, limit=4, clean=True, installed=None, cores=False, extra=()):
+def solve_all(
+    bits, limit=4, clean=True, installed=None, cores=False, extra=(), first=None
+):
     panel = earlier("recovery")
 
     @cache
@@ -136,7 +138,7 @@ def solve_all(bits, limit=4, clean=True, installed=None, cores=False, extra=()):
                 # one fault. Restrict each first reply independently.
                 depth = sim[0] + 1
                 losses = []
-                for a in r.BITS:
+                for a in first or r.BITS:
                     lost = [
                         x
                         for x in range(3)
@@ -157,7 +159,7 @@ def solve_all(bits, limit=4, clean=True, installed=None, cores=False, extra=()):
                 )
                 return [depth, losses, core]
             for depth in range(sim[0] + 2):
-                for a in r.BITS:
+                for a in first or r.BITS:
                     plans = []
                     for x in range(3):
                         v = next(

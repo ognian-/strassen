@@ -30,9 +30,9 @@ def incidence(inputs):
     return out
 
 
-def packing(admit=None):
+def packing(admit=None, split=1000):
     cases = [row for panel in past(41, "packing") for row in panel]
-    train = [q for q in cases if q[0] < 1000]
+    train = [q for q in cases if q[0] < split]
 
     def feature(t):
         return t[0].bit_count(), t[1].bit_length()
@@ -75,7 +75,7 @@ def packing(admit=None):
             (play(train, h)[0], h)
             for h in {0, *(pred(t) for *_, g, a, b, c, d, e in train for t in g)}
         )
-        test = [q for q in cases if q[0] >= 1000]
+        test = [q for q in cases if q[0] >= split]
         if admit:
             result.append(admit(train, test, play, cap, tick))
             continue

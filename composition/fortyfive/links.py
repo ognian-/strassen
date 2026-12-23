@@ -8,8 +8,8 @@ from ..fortythree.links import links, routes, word
 from .common import past
 
 
-def relax(G, perms, details=False):
-    start = next(v for v in G if word(v) == (26, 0, 19, 20, 24) and v[0] == 1)
+def relax(G, perms, details=False, startmark=24):
+    start = next(v for v in G if word(v) == (26, 0, 19, 20, startmark) and v[0] == 1)
     Q = [start]
     for v in Q:
         for w in sorted(G[v]):

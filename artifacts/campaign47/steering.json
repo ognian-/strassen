@@ -1,0 +1,5 @@
+[
+  [1, {"scans": 360, "operands": 34560, "checks": 17424, "stale": 12816, "wrong_value": 11952, "changed_action": 3744, "swaps": 14688, "cross": 216}],
+  [5, {"scans": 1800, "operands": 172800, "checks": 17424, "swaps": 76248, "stale": 7344, "wrong_value": 5544, "changed_action": 2016, "cross": 1656}],
+  [43, {"scans": 11808, "operands": 1133568, "checks": 17424, "swaps": 694296, "stale": 2808, "wrong_value": 1224, "changed_action": 540, "cross": 11664}]
+]

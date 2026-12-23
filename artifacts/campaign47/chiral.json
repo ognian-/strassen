@@ -1,0 +1,6 @@
+[
+  [0, {"rows": [[613, 613, true, true], [1254, 1254, true, true], [13125, 13125, true, true]], "nodes": 13304, "tests": 1671791}],
+  [3, {"rows": [[613, 613, true, true], [1254, 1254, true, true], [16163, 16163, true, true]], "nodes": 16360, "tests": 3729691}],
+  [5, {"rows": [[613, 613, true, true], [1254, 1254, true, true], [16235, 16235, true, true]], "nodes": 16432, "tests": 3705985}],
+  [17, {"rows": [[613, 613, true, true], [1254, 1254, true, true], [7054, 7054, true, true]], "nodes": 7227, "tests": 454500}]
+]

@@ -1,0 +1,16 @@
+{
+  "local": [
+    [[0, 0], [2, 0], [1, 2], [1, 2], [1, 2]],
+    [[0, 0], [2, 0], [1, 2], [1, 2], [1, 2]],
+    [[4, 26], [17, 25], [15, 26], [15, 33], [26, 44]],
+    [[4, 26], [17, 25], [15, 26], [15, 33], [26, 44]],
+    [[4, 26], [17, 25], [15, 26], [15, 33], [26, 44]],
+    [[0, 0], [2, 0], [1, 2], [1, 2], [1, 2]]
+  ],
+  "gates": [
+    [19, {"squares": 793, "coupled": 104, "mixed_sum": -104, "first": 18, "first_dead": 7, "few": 18, "few_dead": 9, "many": 22, "many_dead": 2, "load": 35, "load_dead": 3}],
+    [7, {"squares": 878, "coupled": 104, "mixed_sum": -104, "first": 19, "first_dead": 0, "few": 19, "few_dead": 6, "many": 19, "many_dead": 0, "load": 30, "load_dead": 0}],
+    [231, {"squares": 744, "coupled": 114, "mixed_sum": -114, "first": 19, "first_dead": 1, "few": 17, "few_dead": 6, "many": 19, "many_dead": 0, "load": 30, "load_dead": 0}],
+    [443, {"squares": 691, "coupled": 108, "mixed_sum": -108, "first": 12, "first_dead": 0, "few": 12, "few_dead": 6, "many": 12, "many_dead": 0, "load": 26, "load_dead": 0}]
+  ]
+}

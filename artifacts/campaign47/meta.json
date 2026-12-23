@@ -1,0 +1,690 @@
+{
+  "rows": [
+    [
+      "native",
+      "palette",
+      154,
+      770,
+      "40461/385",
+      [
+        [
+          9147,
+          false,
+          {
+            "chart_calls": 154,
+            "validation_unions": 9856,
+            "validation_coordinates": 9147,
+            "validation_tests": 3331,
+            "memo_probes": 3388,
+            "chart_states": 3506,
+            "chart_edges": 3503,
+            "checks": 2163,
+            "joins": 1941,
+            "prices": 507,
+            "price_coordinates": 432870,
+            "hits": 40,
+            "different_mode": 0
+          }
+        ],
+        [
+          10410,
+          false,
+          {
+            "chart_calls": 154,
+            "validation_unions": 9856,
+            "validation_coordinates": 3511,
+            "index_reads": 6899,
+            "validation_tests": 3331,
+            "memo_probes": 3388,
+            "chart_states": 3506,
+            "chart_edges": 3503,
+            "checks": 2163,
+            "joins": 1941,
+            "prices": 507,
+            "price_coordinates": 432870,
+            "hits": 40,
+            "different_mode": 0
+          }
+        ],
+        [
+          9149,
+          false,
+          {
+            "chart_calls": 154,
+            "validation_unions": 9856,
+            "validation_coordinates": 9147,
+            "validation_tests": 3331,
+            "memo_probes": 3388,
+            "chart_states": 3506,
+            "chart_edges": 3503,
+            "checks": 2163,
+            "joins": 1941,
+            "prices": 507,
+            "price_coordinates": 432870,
+            "decisions": 2,
+            "hits": 40,
+            "different_mode": 0
+          }
+        ]
+      ]
+    ],
+    [
+      "native",
+      "reroot",
+      154,
+      770,
+      "39763/385",
+      [
+        [
+          9087,
+          false,
+          {
+            "chart_calls": 154,
+            "validation_unions": 9856,
+            "validation_coordinates": 9087,
+            "validation_tests": 3326,
+            "memo_probes": 3359,
+            "chart_states": 3466,
+            "chart_edges": 3478,
+            "checks": 1957,
+            "joins": 1748,
+            "prices": 434,
+            "price_coordinates": 380465,
+            "hits": 51,
+            "different_mode": 0
+          }
+        ],
+        [
+          10323,
+          false,
+          {
+            "chart_calls": 154,
+            "validation_unions": 9856,
+            "validation_coordinates": 3482,
+            "index_reads": 6841,
+            "validation_tests": 3326,
+            "memo_probes": 3359,
+            "chart_states": 3466,
+            "chart_edges": 3478,
+            "checks": 1957,
+            "joins": 1748,
+            "prices": 434,
+            "price_coordinates": 380465,
+            "hits": 51,
+            "different_mode": 0
+          }
+        ],
+        [
+          9089,
+          false,
+          {
+            "chart_calls": 154,
+            "validation_unions": 9856,
+            "validation_coordinates": 9087,
+            "validation_tests": 3326,
+            "memo_probes": 3359,
+            "chart_states": 3466,
+            "chart_edges": 3478,
+            "checks": 1957,
+            "joins": 1748,
+            "prices": 434,
+            "price_coordinates": 380465,
+            "decisions": 2,
+            "hits": 51,
+            "different_mode": 0
+          }
+        ]
+      ]
+    ],
+    [
+      "shuffle",
+      "palette",
+      154,
+      770,
+      "40461/385",
+      [
+        [
+          29778,
+          false,
+          {
+            "chart_calls": 154,
+            "validation_unions": 9856,
+            "validation_coordinates": 29778,
+            "validation_tests": 5381,
+            "memo_probes": 10620,
+            "chart_states": 9386,
+            "chart_edges": 12774,
+            "checks": 120311,
+            "joins": 109884,
+            "prices": 38027,
+            "price_coordinates": 1921119,
+            "hits": 1410,
+            "different_mode": 0
+          }
+        ],
+        [
+          26032,
+          false,
+          {
+            "chart_calls": 154,
+            "validation_unions": 9856,
+            "validation_coordinates": 7706,
+            "index_reads": 18326,
+            "validation_tests": 5381,
+            "memo_probes": 10620,
+            "chart_states": 9386,
+            "chart_edges": 12774,
+            "checks": 120311,
+            "joins": 109884,
+            "prices": 38027,
+            "price_coordinates": 1921119,
+            "hits": 1410,
+            "different_mode": 0
+          }
+        ],
+        [
+          26061,
+          true,
+          {
+            "chart_calls": 154,
+            "validation_unions": 9856,
+            "validation_coordinates": 8032,
+            "validation_tests": 5381,
+            "memo_probes": 10620,
+            "chart_states": 9386,
+            "chart_edges": 12774,
+            "checks": 120311,
+            "joins": 109884,
+            "prices": 38027,
+            "price_coordinates": 1921119,
+            "hits": 1410,
+            "different_mode": 0,
+            "decisions": 1,
+            "index_reads": 18028
+          }
+        ]
+      ]
+    ],
+    [
+      "shuffle",
+      "reroot",
+      154,
+      770,
+      "39763/385",
+      [
+        [
+          29843,
+          false,
+          {
+            "chart_calls": 154,
+            "validation_unions": 9856,
+            "validation_coordinates": 29843,
+            "validation_tests": 5386,
+            "memo_probes": 10655,
+            "chart_states": 9397,
+            "chart_edges": 12843,
+            "checks": 119633,
+            "joins": 109226,
+            "prices": 37789,
+            "price_coordinates": 1911477,
+            "hits": 1434,
+            "different_mode": 0
+          }
+        ],
+        [
+          26077,
+          false,
+          {
+            "chart_calls": 154,
+            "validation_unions": 9856,
+            "validation_coordinates": 7711,
+            "index_reads": 18366,
+            "validation_tests": 5386,
+            "memo_probes": 10655,
+            "chart_states": 9397,
+            "chart_edges": 12843,
+            "checks": 119633,
+            "joins": 109226,
+            "prices": 37789,
+            "price_coordinates": 1911477,
+            "hits": 1434,
+            "different_mode": 0
+          }
+        ],
+        [
+          26106,
+          true,
+          {
+            "chart_calls": 154,
+            "validation_unions": 9856,
+            "validation_coordinates": 8037,
+            "validation_tests": 5386,
+            "memo_probes": 10655,
+            "chart_states": 9397,
+            "chart_edges": 12843,
+            "checks": 119633,
+            "joins": 109226,
+            "prices": 37789,
+            "price_coordinates": 1911477,
+            "hits": 1434,
+            "different_mode": 0,
+            "decisions": 1,
+            "index_reads": 18068
+          }
+        ]
+      ]
+    ],
+    [
+      "rarity",
+      "palette",
+      154,
+      770,
+      "40461/385",
+      [
+        [
+          15688,
+          false,
+          {
+            "chart_calls": 154,
+            "validation_unions": 9856,
+            "validation_coordinates": 15688,
+            "validation_tests": 9367,
+            "memo_probes": 5138,
+            "chart_states": 3433,
+            "chart_edges": 8777,
+            "hits": 1775,
+            "different_mode": 0,
+            "checks": 7527,
+            "joins": 5928,
+            "prices": 1857,
+            "price_coordinates": 73537
+          }
+        ],
+        [
+          15246,
+          false,
+          {
+            "chart_calls": 154,
+            "validation_unions": 9856,
+            "validation_coordinates": 5054,
+            "index_reads": 10192,
+            "validation_tests": 9367,
+            "memo_probes": 5138,
+            "chart_states": 3433,
+            "chart_edges": 8777,
+            "hits": 1775,
+            "different_mode": 0,
+            "checks": 7527,
+            "joins": 5928,
+            "prices": 1857,
+            "price_coordinates": 73537
+          }
+        ],
+        [
+          15296,
+          true,
+          {
+            "chart_calls": 154,
+            "validation_unions": 9856,
+            "validation_coordinates": 5623,
+            "validation_tests": 9367,
+            "memo_probes": 5138,
+            "chart_states": 3433,
+            "chart_edges": 8777,
+            "hits": 1775,
+            "different_mode": 0,
+            "decisions": 1,
+            "index_reads": 9672,
+            "checks": 7527,
+            "joins": 5928,
+            "prices": 1857,
+            "price_coordinates": 73537
+          }
+        ]
+      ]
+    ],
+    [
+      "rarity",
+      "reroot",
+      154,
+      770,
+      "39763/385",
+      [
+        [
+          17343,
+          false,
+          {
+            "chart_calls": 154,
+            "validation_unions": 9856,
+            "validation_coordinates": 17343,
+            "validation_tests": 9514,
+            "memo_probes": 5650,
+            "chart_states": 3594,
+            "chart_edges": 8570,
+            "hits": 2148,
+            "different_mode": 0,
+            "checks": 11641,
+            "joins": 8430,
+            "prices": 2570,
+            "price_coordinates": 101131
+          }
+        ],
+        [
+          16864,
+          false,
+          {
+            "chart_calls": 154,
+            "validation_unions": 9856,
+            "validation_coordinates": 5607,
+            "index_reads": 11257,
+            "validation_tests": 9514,
+            "memo_probes": 5650,
+            "chart_states": 3594,
+            "chart_edges": 8570,
+            "hits": 2148,
+            "different_mode": 0,
+            "checks": 11641,
+            "joins": 8430,
+            "prices": 2570,
+            "price_coordinates": 101131
+          }
+        ],
+        [
+          16914,
+          true,
+          {
+            "chart_calls": 154,
+            "validation_unions": 9856,
+            "validation_coordinates": 6176,
+            "validation_tests": 9514,
+            "memo_probes": 5650,
+            "chart_states": 3594,
+            "chart_edges": 8570,
+            "hits": 2148,
+            "different_mode": 0,
+            "decisions": 1,
+            "index_reads": 10737,
+            "checks": 11641,
+            "joins": 8430,
+            "prices": 2570,
+            "price_coordinates": 101131
+          }
+        ]
+      ]
+    ],
+    [
+      "carriers",
+      "palette",
+      154,
+      770,
+      "40461/385",
+      [
+        [
+          16606,
+          false,
+          {
+            "chart_calls": 154,
+            "validation_unions": 9856,
+            "validation_coordinates": 16606,
+            "validation_tests": 4518,
+            "memo_probes": 5694,
+            "chart_states": 5812,
+            "chart_edges": 5760,
+            "checks": 99770,
+            "joins": 93464,
+            "prices": 32630,
+            "price_coordinates": 1660831,
+            "hits": 40,
+            "different_mode": 0
+          }
+        ],
+        [
+          17236,
+          false,
+          {
+            "chart_calls": 154,
+            "validation_unions": 9856,
+            "validation_coordinates": 5771,
+            "index_reads": 11465,
+            "validation_tests": 4518,
+            "memo_probes": 5694,
+            "chart_states": 5812,
+            "chart_edges": 5760,
+            "checks": 99770,
+            "joins": 93464,
+            "prices": 32630,
+            "price_coordinates": 1660831,
+            "hits": 40,
+            "different_mode": 0
+          }
+        ],
+        [
+          16608,
+          false,
+          {
+            "chart_calls": 154,
+            "validation_unions": 9856,
+            "validation_coordinates": 16606,
+            "validation_tests": 4518,
+            "memo_probes": 5694,
+            "chart_states": 5812,
+            "chart_edges": 5760,
+            "checks": 99770,
+            "joins": 93464,
+            "prices": 32630,
+            "price_coordinates": 1660831,
+            "decisions": 2,
+            "hits": 40,
+            "different_mode": 0
+          }
+        ]
+      ]
+    ],
+    [
+      "carriers",
+      "reroot",
+      154,
+      770,
+      "39763/385",
+      [
+        [
+          16547,
+          false,
+          {
+            "chart_calls": 154,
+            "validation_unions": 9856,
+            "validation_coordinates": 16547,
+            "validation_tests": 4518,
+            "memo_probes": 5673,
+            "chart_states": 5779,
+            "chart_edges": 5739,
+            "checks": 99408,
+            "joins": 93182,
+            "prices": 32547,
+            "price_coordinates": 1657324,
+            "hits": 52,
+            "different_mode": 0
+          }
+        ],
+        [
+          17171,
+          false,
+          {
+            "chart_calls": 154,
+            "validation_unions": 9856,
+            "validation_coordinates": 5749,
+            "index_reads": 11422,
+            "validation_tests": 4518,
+            "memo_probes": 5673,
+            "chart_states": 5779,
+            "chart_edges": 5739,
+            "checks": 99408,
+            "joins": 93182,
+            "prices": 32547,
+            "price_coordinates": 1657324,
+            "hits": 52,
+            "different_mode": 0
+          }
+        ],
+        [
+          16549,
+          false,
+          {
+            "chart_calls": 154,
+            "validation_unions": 9856,
+            "validation_coordinates": 16547,
+            "validation_tests": 4518,
+            "memo_probes": 5673,
+            "chart_states": 5779,
+            "chart_edges": 5739,
+            "checks": 99408,
+            "joins": 93182,
+            "prices": 32547,
+            "price_coordinates": 1657324,
+            "decisions": 2,
+            "hits": 52,
+            "different_mode": 0
+          }
+        ]
+      ]
+    ],
+    [
+      "combined",
+      "palette",
+      154,
+      770,
+      "40461/385",
+      [
+        [
+          9506,
+          false,
+          {
+            "chart_calls": 154,
+            "validation_unions": 9856,
+            "validation_coordinates": 9506,
+            "validation_tests": 3544,
+            "memo_probes": 3538,
+            "chart_states": 3657,
+            "chart_edges": 3632,
+            "checks": 3032,
+            "joins": 2660,
+            "prices": 744,
+            "price_coordinates": 34085,
+            "hits": 39,
+            "different_mode": 0
+          }
+        ],
+        [
+          10860,
+          false,
+          {
+            "chart_calls": 154,
+            "validation_unions": 9856,
+            "validation_coordinates": 3661,
+            "index_reads": 7199,
+            "validation_tests": 3544,
+            "memo_probes": 3538,
+            "chart_states": 3657,
+            "chart_edges": 3632,
+            "checks": 3032,
+            "joins": 2660,
+            "prices": 744,
+            "price_coordinates": 34085,
+            "hits": 39,
+            "different_mode": 0
+          }
+        ],
+        [
+          9508,
+          false,
+          {
+            "chart_calls": 154,
+            "validation_unions": 9856,
+            "validation_coordinates": 9506,
+            "validation_tests": 3544,
+            "memo_probes": 3538,
+            "chart_states": 3657,
+            "chart_edges": 3632,
+            "checks": 3032,
+            "joins": 2660,
+            "prices": 744,
+            "price_coordinates": 34085,
+            "decisions": 2,
+            "hits": 39,
+            "different_mode": 0
+          }
+        ]
+      ]
+    ],
+    [
+      "combined",
+      "reroot",
+      154,
+      770,
+      "39763/385",
+      [
+        [
+          9491,
+          false,
+          {
+            "chart_calls": 154,
+            "validation_unions": 9856,
+            "validation_coordinates": 9491,
+            "validation_tests": 3512,
+            "memo_probes": 3527,
+            "chart_states": 3633,
+            "chart_edges": 3613,
+            "checks": 3072,
+            "joins": 2679,
+            "prices": 744,
+            "price_coordinates": 34003,
+            "hits": 51,
+            "different_mode": 0
+          }
+        ],
+        [
+          10827,
+          false,
+          {
+            "chart_calls": 154,
+            "validation_unions": 9856,
+            "validation_coordinates": 3650,
+            "index_reads": 7177,
+            "validation_tests": 3512,
+            "memo_probes": 3527,
+            "chart_states": 3633,
+            "chart_edges": 3613,
+            "checks": 3072,
+            "joins": 2679,
+            "prices": 744,
+            "price_coordinates": 34003,
+            "hits": 51,
+            "different_mode": 0
+          }
+        ],
+        [
+          9493,
+          false,
+          {
+            "chart_calls": 154,
+            "validation_unions": 9856,
+            "validation_coordinates": 9491,
+            "validation_tests": 3512,
+            "memo_probes": 3527,
+            "chart_states": 3633,
+            "chart_edges": 3613,
+            "checks": 3072,
+            "joins": 2679,
+            "prices": 744,
+            "price_coordinates": 34003,
+            "decisions": 2,
+            "hits": 51,
+            "different_mode": 0
+          }
+        ]
+      ]
+    ]
+  ],
+  "counts": {"space": 43745, "tests": 656175, "rejected": 43745},
+  "crossing": 17
+}

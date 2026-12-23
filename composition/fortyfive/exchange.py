@@ -7,7 +7,7 @@ from ..thirtysix.common import get
 from ..thirtythree.routes import e, earlier
 
 
-def run(times, inputs, margin=40, directory="fortyfour", tight=False):
+def run(times, inputs, margin=40, directory="fortyfour", tight=False, fifth=None):
     panel = earlier("exchange")["rows"]
     logs = []
     baseline = {tuple(row["case"]): row["base"] for row in panel}
@@ -45,6 +45,8 @@ def run(times, inputs, margin=40, directory="fortyfour", tight=False):
         for tag, k, b, z, short, opts, _, minimum in get("exchange"):
             if k == 1 and not tight or tag != "late1":
                 continue
+            if fifth is not None and k != 1:
+                continue
             if tight and k == 0:
                 continue
             last = (
@@ -69,6 +71,8 @@ def run(times, inputs, margin=40, directory="fortyfour", tight=False):
             options = opts
             stage = []
             length = 0
+            if fifth is not None:
+                target = 5
             while True:
                 requests = {}
                 for u, v in winning(options, b, length):
@@ -82,6 +86,22 @@ def run(times, inputs, margin=40, directory="fortyfour", tight=False):
                         for r in panel
                         if r["targets"][tag][k][0][0] - r["base"][k] <= b[0]
                     }
+                if fifth is not None:
+                    # Exhaust all nonbacktracking length-five prefixes directly.
+                    from collections import defaultdict
+
+                    length = 4
+                    for case in requests:
+                        succ = defaultdict(list)
+                        for i, j, _ in arcs(case):
+                            succ[i].append(j)
+                        for _ in range(length):
+                            requests[case] = {
+                                (*s, j)
+                                for s in requests[case]
+                                for j in succ[s[-1]]
+                                if len(s) < 2 or j != s[-2]
+                            }
                 if not requests:
                     break
                 if length * 2 == b[2]:
@@ -92,7 +112,16 @@ def run(times, inputs, margin=40, directory="fortyfour", tight=False):
                 for case, prefixes in sorted(requests.items()):
                     g = e.graph(case)
                     lines = []
+                    if fifth is not None:
+                        adj = defaultdict(list)
+                        for i, j, _ in arcs(case):
+                            adj[i].append(j)
                     for seq in sorted(prefixes):
+                        if fifth is not None:
+                            lines.extend(
+                                [*seq[1:], j] for j in adj[seq[-1]] if j != seq[-2]
+                            )
+                            continue
                         for i, j, _ in arcs(case):
                             if i == seq[-1] and (len(seq) < 2 or j != seq[-2]):
                                 lines.append([*seq[1:], j])
@@ -134,7 +163,10 @@ def run(times, inputs, margin=40, directory="fortyfour", tight=False):
                 for (case, base, paths), line in zip(
                     batch, raw.splitlines(), strict=True
                 ):
-                    it = iter(map(int, line.split()))
+                    parts = list(map(int, line.split()))
+                    it = iter(parts if fifth is None else parts[:-3])
+                    if fifth is not None:
+                        fifth.append([case, len(paths), *parts[-3:]])
                     for a in it:
                         n, price = next(it), next(it)
                         path = [

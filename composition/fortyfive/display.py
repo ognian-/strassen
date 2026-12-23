@@ -12,7 +12,7 @@ from time import perf_counter, process_time
 from ..thirtythree.display import Path, build, load, os
 
 
-def run(times, inputs, extra=True, schedule=None):
+def run(times, inputs, extra=True, schedule=None, process=None):
     load()
     from b15_suffix_context import panels
 
@@ -40,6 +40,8 @@ def run(times, inputs, extra=True, schedule=None):
             ]
         )
         times["compilation"] = perf_counter() - start
+        if process:
+            return process(target)
         stamp = perf_counter()
         spec = spec_from_file_location("compiled_build", target)
         compiled = module_from_spec(spec)

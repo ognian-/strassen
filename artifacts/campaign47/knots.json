@@ -1,0 +1,7 @@
+[
+  [[false, false, false, true, false, false], 633, [0, [0, 1, 2], 1]],
+  [[false, false, false, true, false, true], 3, [0, [0, 2, 1], 0]],
+  [[false, true, false, true, false, false], 3, [0, [0, 1, 2], 18]],
+  [[true, true, true, true, false, false], 4, [0, [0, 1, 2], 12]],
+  [[true, true, true, true, true, true], 5, [0, [0, 1, 2], 0]]
+]

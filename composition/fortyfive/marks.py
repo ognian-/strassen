@@ -15,7 +15,7 @@ def run(times, inputs, policy=None):
     assert [skip, delay, rent, bound, count, peak] == [3, 1, 0, 18, 6, 18]
     assert replay(game, 4, 1, seq, 2, 0, 2, 3)[0] == peak
 
-    def audit(place=None, mask=0):
+    def audit(place=None, mask=0, exchange=None):
         log = []
         nodes = {}
         it = iter(seq)
@@ -29,6 +29,9 @@ def run(times, inputs, policy=None):
             x, keep = divmod(a, 4)
             need = int(bool(x & bit)) + 2 * int(bool(x & (bit >> 1)))
             reset = bool(used & x)
+            if exchange and tuple(path) == exchange:
+                assert reset and keep in (1, 2)
+                keep = 3 - keep
             nodes[tuple(path)] = [warm, cert, x, need, keep, reset]
             extra = 0
             grant = (

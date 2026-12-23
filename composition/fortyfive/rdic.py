@@ -6,7 +6,7 @@ from ..thirtyfive.common import get
 from ..thirtyone.rdic import engine, reach, solve
 
 
-def run(times, inputs, split_source=11372, coupled=False):
+def run(times, inputs, split_source=11372, coupled=False, audit=None):
     rows, offers, opt = engine(3)
     keys = reach(rows, offers, credits=3)
     for addr, width, report, blocks in get("rdic")[-1:]:
@@ -169,6 +169,10 @@ def run(times, inputs, split_source=11372, coupled=False):
                             if (v, G) != base[k]
                         ],
                     ]
+                )
+            if audit:
+                return audit(
+                    evaluate, snapshot, trials, pairs, base, (boundary, cache, memo)
                 )
             return dict(width=width, bill=bill, tests=pairs)
         return dict(width=width, bill=bill, tests=trials)

@@ -84,7 +84,9 @@ def replay(times, inputs, cohort, bound=None):
                 lo = bound(t, a) if bound else 0
                 before = e.work["join"]
                 after = e.score(apply(e, t, a))
-                assert lo <= e.work["join"] - before
+                assert (max(lo) if isinstance(lo, list) else lo) <= e.work[
+                    "join"
+                ] - before
                 m, d, x = encode(a)
                 prices.append(
                     dict(

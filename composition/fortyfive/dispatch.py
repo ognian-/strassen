@@ -12,7 +12,16 @@ from ..fortyone.common import past
 from ..thirtyfour.fold import replay, triple
 
 
-def run(times, inputs, open_location=False, budget=1, deviation=None, diagnose=None):
+def run(
+    times,
+    inputs,
+    open_location=False,
+    budget=1,
+    deviation=None,
+    diagnose=None,
+    installs=None,
+    edits=None,
+):
     panel = {v[1]: v for v in past(32, "fold")["literal"]}
     tags = past(38, "dispatch")["tags"]
 
@@ -65,19 +74,25 @@ def run(times, inputs, open_location=False, budget=1, deviation=None, diagnose=N
         # On the observed arm the first split is installed and sealed.
         # The fourth may go to any other arm.
         # Keep the first installation. Freeze all input redirects before a row boundary.
-        clauses.append([selected[first, frozen]])
         seals = {}
-        for (t, i, j), var in inputs.items():
-            if (
-                t == first
-                and i < boundary
-                and (deviation is None or i not in deviation)
-            ):
-                lit = var if [i, j] in route else -var
-                if diagnose:
-                    seals[lit] = (i, j)
-                else:
-                    clauses.append([lit])
+        for tag, parts, redirects in installs or [(first, [frozen], route)]:
+            for part in parts:
+                clauses.append([selected[tag, part]])
+            for (t, i, j), var in inputs.items():
+                if (
+                    t == tag
+                    and i < boundary
+                    and (deviation is None or i not in deviation)
+                ):
+                    lit = var if [i, j] in redirects else -var
+                    if diagnose or edits is not None:
+                        seals[lit] = (t, i, j) if installs else (i, j)
+                    else:
+                        clauses.append([lit])
+        if edits is not None:
+            clauses.extend(
+                CardEnc.atmost([-x for x in seals], bound=edits, vpool=pool).clauses
+            )
         pairs = {}
         credit = []
         for nodes in outputs.values():

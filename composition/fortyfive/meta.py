@@ -8,7 +8,7 @@ from ..thirtyfive.common import get
 from ..thirtyfour.meta import m
 
 
-def run(times, inputs, threshold=None):
+def run(times, inputs, threshold=None, sequential=False):
     panel = get("metasearch_pilot")
     banks = defaultdict(list)
 
@@ -56,13 +56,15 @@ def run(times, inputs, threshold=None):
                 cut = max(1, len(g) // 4) if threshold is None else threshold
                 switch = False
                 for j, (mode, box, data, mask) in enumerate(g):
-                    if j == cut and policy == "adaptive":
+                    if (
+                        j == cut or j == 2 * cut and not switch and sequential
+                    ) and policy == "adaptive":
                         bill["decisions"] += 1
                         # compare remaining estimated validation against the frozen index rate
                         volume = len(g) - cut if threshold is None else cut
                         switch = (
                             volume * bill["validation_coordinates"]
-                            > cut * volume * rate + cut
+                            > j * volume * rate + j
                         )
                     rule = "prefix" if switch or policy == "prefix" else "shared"
                     i = try_bank(data, "chart", False, bill, True, negative, mode, rule)

@@ -4,7 +4,7 @@ from functools import cache
 from itertools import product
 
 
-def solve(orders=(1, 2)):
+def solve(orders=(1, 2), surcharge=4):
     # Leaves (base, paired, row, column). Positive nodes are maxima,
     # negative nodes minima. Child identifiers intern common subexpressions.
     pool = []
@@ -89,7 +89,7 @@ def solve(orders=(1, 2)):
                 else:
                     if f:
                         charge = (
-                            (4 if a == 0 else 0, 0, int(a == 9), int(a == 8))
+                            (surcharge if a == 0 else 0, 0, int(a == 9), int(a == 8))
                             if f == 2
                             else (0, 0, 0, 0)
                         )

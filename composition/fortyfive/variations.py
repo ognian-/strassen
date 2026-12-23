@@ -7,7 +7,7 @@ from math import gcd, lcm
 from ..thirtythree.variations import insert, old, reduce_row, systems_for_exchange
 
 
-def run(times, inputs, expand=True, level=1):
+def run(times, inputs, expand=True, level=1, audit=None):
     pool, systems, *_ = systems_for_exchange(times)
     data = old("variations")
     R = []
@@ -85,6 +85,9 @@ def run(times, inputs, expand=True, level=1):
             ),
             None,
         )
+
+    if audit:
+        return audit(ids, cuts, cost, valid, witness)
 
     from ..fortythree.common import get as control
 

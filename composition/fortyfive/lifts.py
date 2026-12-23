@@ -4,7 +4,7 @@ from ..thirtysix.common import get
 from ..thirtythree.dictionary import run as legacy
 
 
-def run(times, inputs, required=3, catalogue_only=False):
+def run(times, inputs, required=3, catalogue_only=False, stock=3):
     import numpy as np
 
     catalogue = {}
@@ -72,7 +72,7 @@ def run(times, inputs, required=3, catalogue_only=False):
                 base = mask(
                     (vals[k] <= limits[k])
                     & ((indices & required) == required)
-                    & (wt == 3)
+                    & (wt == stock)
                     & (((indices & 5) != 5) | catalogue_only)
                 )
                 extra = []
