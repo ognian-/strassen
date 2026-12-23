@@ -75,6 +75,8 @@ def run(times, inputs, policy=None):
     assert z == peak and sum(q.bit_count() for _, q in L) == count
 
     events = [p for p, v in N.items() if v[-1] and v[4] in (1, 2)]
+    if policy:
+        return policy(events, audit)
     from itertools import combinations
 
     out = []

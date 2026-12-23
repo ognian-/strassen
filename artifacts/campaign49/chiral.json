@@ -1,0 +1,10 @@
+[
+  [0, 1, {"rows": [[228, 228, true, true], [483, 483, true, true], [7952, 8052, false, true]], "nodes": 8053, "tests": 1133184}],
+  [0, 4, {"rows": [[228, 228, true, true], [483, 483, true, true], [8450, 8534, false, true]], "nodes": 8535, "tests": 1367302}],
+  [0, 9, {"rows": [[228, 228, true, true], [483, 483, true, true], [6712, 6794, false, true]], "nodes": 6795, "tests": 1238855}],
+  [0, 17, {"rows": [[228, 228, true, true], [483, 483, true, true], [6130, 6316, false, true]], "nodes": 6317, "tests": 667859}],
+  [1, 1, {"rows": [[228, 228, true, true], [483, 483, true, true], [7952, 8085, false, true]], "nodes": 8086, "tests": 1143926}],
+  [1, 4, {"rows": [[228, 228, true, true], [483, 483, true, true], [8450, 8634, false, true]], "nodes": 8635, "tests": 1317360}],
+  [1, 9, {"rows": [[228, 228, true, true], [483, 483, true, true], [6712, 6856, false, true]], "nodes": 6857, "tests": 1271110}],
+  [1, 17, {"rows": [[228, 228, true, true], [483, 483, true, true], [6130, 6690, false, true]], "nodes": 6691, "tests": 774206}]
+]

@@ -7,7 +7,7 @@ from ..fortytwo.links import links, word, suffix
 from .common import get
 
 
-def routes(orig, seed, G, extensions, banned=None):
+def routes(orig, seed, G, extensions, banned=None, first=None):
     if orig == seed:
         return []
     orders = {v[1] for v in orig}
@@ -48,6 +48,8 @@ def routes(orig, seed, G, extensions, banned=None):
             for y in sorted(G[x]):
                 R = bought
                 if y[1] not in orders and y[1] not in R:
+                    if first is not None and not R and y[1] != first:
+                        continue
                     if not R and y[1] == banned:
                         continue
                     if len(R) == limit:

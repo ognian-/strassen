@@ -6,7 +6,7 @@ from itertools import product
 from ..fortyseven.common import get, past
 
 
-def run(times, inputs):
+def run(times, inputs, inspect=None):
     target = get("boxes")
     good = set(past(45, "boxes4")["singletons"] + past(45, "boxes4")["corrections"])
     out = {}
@@ -123,6 +123,20 @@ def run(times, inputs):
                     boxes,
                     m,
                 ]
+                if inspect:
+                    corrections = [
+                        (
+                            i,
+                            1
+                            - sum(
+                                1 - 2 * ((u & m).bit_count() % 2)
+                                for u in cells.get(i, [])
+                            ),
+                        )
+                        for i in E
+                    ]
+                    inspect(key, singleton, boxes, cand, corrections)
+                    continue
                 for width in (1, 2, len(boxes)):
                     tag = key, singleton, width
                     peak, seq = stream(tuple(sorted(b[2] for b in boxes)), width)

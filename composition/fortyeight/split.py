@@ -12,7 +12,7 @@ def outer(y, z):
     return sum(z << (9 * j) for j in range(9) if y >> j & 1)
 
 
-def run(times, inputs):
+def run(times, inputs, extend=None):
     seeds = [
         freeze([(t & 511, t >> 9 & 511, t >> 18) for t in s])
         for s in past(45, "large")["short"]["19"]
@@ -126,6 +126,8 @@ def run(times, inputs):
                                     )
                                     assert tensor(flipped) == tensor(r)
                                     log["exchange" if targeted else "control"] += 1
+                                    if extend and targeted:
+                                        extend(flipped, log, escape, merge, repair)
                                     for t in merge(flipped):
                                         if not escape(t):
                                             continue

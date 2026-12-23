@@ -3,7 +3,7 @@
 from ..fortyfive.transport import run as rebuild
 
 
-def run(times, inputs):
+def run(times, inputs, labels=False):
     from itertools import product
 
     from ..geometry import basis
@@ -35,4 +35,6 @@ def run(times, inputs):
             Y[reduce(B[idx])].append(B[idx])
         pairs = [(x, y) for k in X for x, y in zip(X[k], Y[k])]
         log.append([len(c), len(d), len(pairs), pairs])
+        if labels:
+            log[-1].extend([[A[idx] for idx in c], [B[idx] for idx in d]])
     return {"bases": [H, K], "rows": log}

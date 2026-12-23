@@ -5,10 +5,11 @@ from ..fortyfive.fold import run as replay
 from .common import past
 
 
-def hit(H, starts_by_order, bad):
+def hit(H, starts_by_order, bad, cells=None):
     # Every repair must break a concrete bad pair of outputs. Compute
     # a path to each, then try changing each arc on the two paths.
-    cells = past(24, "dispatch")["cells"]
+    if cells is None:
+        cells = past(24, "dispatch")["cells"]
     from itertools import combinations
 
     bad_id, V = bad[0]

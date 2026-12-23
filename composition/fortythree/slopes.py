@@ -3,7 +3,7 @@ from ..fortyone.common import get
 from collections import Counter
 
 
-def run(times, inputs, streaming=False):
+def run(times, inputs, streaming=False, pack=None):
     out = []
     for n in (29, 41, 53, 65):
         old = {h: r for k, h, b, r in get("spacing") if k == n}
@@ -65,6 +65,8 @@ def run(times, inputs, streaming=False):
                             counts["reads"] += 1
                         low = hull([(t - 1, -u) for u, t in steps])
                         high = hull([(-t, u) for u, t in steps])
+                        if pack:
+                            pack(n, mode, low, high, r, h)
                         counts["calls"] += 1
                         counts["lines"] += 2 * len(steps)
                         counts["retained"] += len(low) + len(high)

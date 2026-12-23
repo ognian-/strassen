@@ -9,7 +9,7 @@ from pysat.solvers import Solver
 from ..fortyfive.displacement import b, get, inv, solve, wires
 
 
-def run(times, inputs):
+def run(times, inputs, *, radius=4, zero=False):
     name, r, f, k, order, _n, returns, *_ = b.get("boxes")["rows"][41]
     raw = b.circuits()[name]
     base = b.schedule(raw, r, f, k)[0]
@@ -44,7 +44,7 @@ def run(times, inputs):
         return -disj([-x, -y])
 
     def window(i):
-        return range(max(43, i - 4), min(i + 5, 74))
+        return range(max(43, i - radius), min(i + radius + 1, 74))
 
     def place(i, j):
         return lit(("p", i, j))
@@ -150,7 +150,7 @@ def run(times, inputs):
             return h
 
         ceiling = len(inversions)
-        for m in range(10):
+        for m in range(1 if zero else 10):
             for h in range(m + 1):
                 if ceiling < 0:
                     break

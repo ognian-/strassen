@@ -22,6 +22,7 @@ def run(
     installs=None,
     edits=None,
     seal_all=False,
+    seal_prefix=233,
 ):
     panel = {v[1]: v for v in past(32, "fold")["literal"]}
     tags = past(38, "dispatch")["tags"]
@@ -188,7 +189,7 @@ def run(
     first = 4
     _, [frozen], route = next(r for r in controls[1][-1][-2][1][1] if r[0] == first)
     if deviation is not None:
-        boundary = max(t[2] for t in panel.values()) if seal_all else 233
+        boundary = max(t[2] for t in panel.values()) if seal_all else seal_prefix
         return solve({4: 2, 16: 1, 64: 1}, first)[-1][0][1]
     lo, hi = 0, panel[first][2] + 1
     tests = []

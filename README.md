@@ -6,6 +6,13 @@ that test and extend it.
 
 ## Read first
 
+- [Campaign XLIX](composition/campaign49.md) studies how rectangular multiplication
+  schemes change when an index is added or removed. It constructs a case where
+  both early merge orders lose, proves the compiler opening frontier and checks
+  the [mathematical arguments](composition/campaign49_proofs.md) against
+  [59 executable panels](composition/fortynine/protocol.md).
+  See the [Campaign L plan](composition/campaign50_plan.md).
+
 - [Campaign XLVIII](composition/campaign48.md) gives a sharp relative-sign
   rule for reassociation, separates a legal continuation from its price,
   and connects metric contraction to observation of trees and circuits.

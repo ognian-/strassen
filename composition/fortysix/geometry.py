@@ -7,13 +7,13 @@ from ..fortyfive.pilots.verify import boundary, box, chord, cross, inside, scree
 S = 10**10
 
 
-def exclude(poly, limit=1 << 15, end=None):
+def exclude(poly, limit=1 << 15, end=None, corners=()):
     # For each boundary bin and each next bin use the most generous
     # chord. Nested boundary arcs cut off nested caps of the convex body.
     T = [
         tuple(int(s * S) + i for row in box(p) for i, s in enumerate(row)) for p in poly
     ]
-    if end is not None:
+    for end in ([end] if end is not None else []) + list(corners):
         U = [
             tuple(int(s * S) + i for row in box(p) for i, s in enumerate(row))
             for p in end

@@ -11,7 +11,7 @@ def domain(m):
     return sum(1 << j for j in range((m.bit_length() + 1) // 2) if m >> (2 * j) & 3)
 
 
-def run(times, inputs):
+def run(times, inputs, inspect=None):
     marked = {i for i, *_ in past(43, "witness")["edges"]}
     _, trials = m.prepare()
     rows = []
@@ -58,6 +58,8 @@ def run(times, inputs):
                     if winner:
                         cover.append((j, [t[1] for t in good if t[1].bit_count() <= 3]))
                         break
+    if inspect:
+        return inspect(cover)
     sols = []
     for mask in sorted(range(1 << 10), key=int.bit_count):
         cases = []

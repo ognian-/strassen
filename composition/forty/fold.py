@@ -4,8 +4,9 @@ from ..shared_fold import BITS, image, intersections, ORDERS
 from .common import get, past
 
 
-def simulate(H, initial, depth):
-    cells = past(24, "dispatch")["cells"]
+def simulate(H, initial, depth, cells=None):
+    if cells is None:
+        cells = past(24, "dispatch")["cells"]
     G = [set() for _ in H]
     for order, init in zip(ORDERS, initial):
         cur = set(zip(init, range(512)))

@@ -1,0 +1,114 @@
+[
+  [[2, 2, 2], {"products": 7, "visits": [[1, 7], [3, 1]]}],
+  [[2, 2, 3], {"products": 11, "visits": [[1, 12]]}],
+  [[2, 2, 4], {"products": 14, "visits": [[1, 13], [3, 3]]}],
+  [[2, 2, 5], {"products": 18, "visits": [[1, 18], [3, 2]]}],
+  [[2, 3, 3], {"products": 15, "visits": [[1, 18]]}],
+  [
+    [2, 3, 4],
+    {
+      "products": 20,
+      "visits": [[1, 23], [3, 1]],
+      "inner": {"count": 28, "fewest_survivors": 15, "fewest_after_merging": 15},
+      "column": {"count": 120, "fewest_survivors": 16, "fewest_after_merging": 15},
+      "target": [2, 2, 3],
+      "statistics": {
+        "cases": 3360,
+        "different_lengths": 21,
+        "different_sets": 88,
+        "equal_lengths_different_sets": 67,
+        "disjoint_sets": 21,
+        "different_lengths_coordinate_only": 0,
+        "column_first_misses_11": 7,
+        "late_beats_both": 0,
+        "coordinate_pairs": 12
+      },
+      "examples": [
+        {"inner": [1, 3], "column": [7, 9], "raw": 17, "late": 15, "inner_first": [17, 16, 16], "column_first": [20, 20, 15]},
+        {"inner": [1, 3], "column": [15, 4], "raw": 13, "late": 11, "inner_first": [17, 16, 11], "column_first": [16, 15, 12]},
+        {"inner": [1, 5], "column": [7, 9], "raw": 19, "late": 17, "inner_first": [19, 18, 18], "column_first": [20, 20, 17]},
+        {"inner": [1, 5], "column": [11, 6], "raw": 19, "late": 14, "inner_first": [19, 18, 15], "column_first": [20, 20, 14]},
+        {"inner": [1, 7], "column": [7, 9], "raw": 17, "late": 14, "inner_first": [17, 16, 16], "column_first": [20, 20, 14]},
+        {"inner": [1, 7], "column": [11, 6], "raw": 17, "late": 12, "inner_first": [17, 16, 13], "column_first": [20, 20, 12]},
+        {"inner": [1, 7], "column": [15, 2], "raw": 13, "late": 11, "inner_first": [17, 16, 11], "column_first": [17, 15, 12]},
+        {"inner": [3, 2], "column": [15, 1], "raw": 13, "late": 11, "inner_first": [16, 16, 11], "column_first": [17, 15, 12]},
+        {"inner": [3, 6], "column": [15, 8], "raw": 13, "late": 11, "inner_first": [16, 16, 11], "column_first": [16, 15, 12]},
+        {"inner": [4, 7], "column": [15, 2], "raw": 13, "late": 11, "inner_first": [16, 16, 11], "column_first": [17, 15, 12]},
+        {"inner": [5, 3], "column": [10, 3], "raw": 17, "late": 15, "inner_first": [18, 18, 15], "column_first": [19, 18, 16]},
+        {"inner": [5, 3], "column": [10, 6], "raw": 17, "late": 13, "inner_first": [18, 18, 13], "column_first": [19, 18, 14]},
+        {"inner": [5, 3], "column": [15, 4], "raw": 15, "late": 13, "inner_first": [18, 18, 13], "column_first": [16, 15, 14]},
+        {"inner": [5, 4], "column": [1, 1], "raw": 14, "late": 11, "inner_first": [16, 16, 11], "column_first": [17, 16, 12]},
+        {"inner": [5, 6], "column": [1, 1], "raw": 15, "late": 13, "inner_first": [18, 18, 13], "column_first": [17, 16, 14]},
+        {"inner": [5, 6], "column": [15, 8], "raw": 15, "late": 13, "inner_first": [18, 18, 13], "column_first": [16, 15, 14]},
+        {"inner": [6, 2], "column": [15, 1], "raw": 13, "late": 11, "inner_first": [16, 16, 11], "column_first": [17, 15, 12]},
+        {"inner": [6, 3], "column": [10, 3], "raw": 15, "late": 12, "inner_first": [16, 16, 12], "column_first": [19, 18, 13]},
+        {"inner": [6, 3], "column": [10, 6], "raw": 15, "late": 12, "inner_first": [16, 16, 12], "column_first": [19, 18, 13]},
+        {"inner": [7, 2], "column": [15, 1], "raw": 16, "late": 12, "inner_first": [18, 18, 12], "column_first": [17, 15, 14]},
+        {"inner": [7, 7], "column": [15, 2], "raw": 16, "late": 12, "inner_first": [18, 18, 12], "column_first": [17, 15, 14]}
+      ]
+    }
+  ],
+  [[2, 3, 5], {"products": 25, "visits": [[1, 28], [3, 2]]}],
+  [[2, 4, 4], {"products": 26, "visits": [[1, 32]]}],
+  [[2, 4, 5], {"products": 33, "visits": [[1, 38], [3, 2]]}],
+  [[2, 5, 5], {"products": 40, "visits": [[1, 50]]}],
+  [
+    [3, 3, 3],
+    {
+      "products": 23,
+      "visits": [[1, 25], [3, 2]],
+      "inner": {"count": 28, "fewest_survivors": 17, "fewest_after_merging": 16},
+      "column": {"count": 28, "fewest_survivors": 16, "fewest_after_merging": 16},
+      "target": [3, 2, 2],
+      "statistics": {
+        "cases": 784,
+        "different_lengths": 6,
+        "different_sets": 28,
+        "equal_lengths_different_sets": 22,
+        "disjoint_sets": 6,
+        "different_lengths_coordinate_only": 1,
+        "column_first_misses_11": 0,
+        "late_beats_both": 0,
+        "coordinate_pairs": 9
+      },
+      "examples": [
+        {"inner": [2, 2], "column": [1, 1], "raw": 14, "late": 12, "inner_first": [17, 16, 13], "column_first": [18, 18, 12]},
+        {"inner": [2, 2], "column": [1, 3], "raw": 15, "late": 13, "inner_first": [17, 16, 14], "column_first": [19, 19, 13]},
+        {"inner": [2, 7], "column": [1, 7], "raw": 17, "late": 14, "inner_first": [19, 19, 14], "column_first": [19, 17, 15]},
+        {"inner": [6, 2], "column": [1, 1], "raw": 15, "late": 13, "inner_first": [20, 18, 14], "column_first": [18, 18, 13]},
+        {"inner": [6, 2], "column": [1, 3], "raw": 16, "late": 14, "inner_first": [20, 18, 15], "column_first": [19, 19, 14]},
+        {"inner": [6, 4], "column": [1, 7], "raw": 17, "late": 13, "inner_first": [21, 20, 13], "column_first": [19, 17, 14]}
+      ]
+    }
+  ],
+  [
+    [3, 3, 4],
+    {
+      "products": 29,
+      "visits": [[1, 36]],
+      "inner": {"count": 28, "fewest_survivors": 21, "fewest_after_merging": 21},
+      "column": {"count": 120, "fewest_survivors": 24, "fewest_after_merging": 24},
+      "target": [3, 2, 3],
+      "statistics": {
+        "cases": 3360,
+        "different_lengths": 1,
+        "different_sets": 31,
+        "equal_lengths_different_sets": 30,
+        "disjoint_sets": 1,
+        "different_lengths_coordinate_only": 0,
+        "column_first_misses_11": 0,
+        "late_beats_both": 0,
+        "coordinate_pairs": 12
+      },
+      "examples": [{"inner": [6, 3], "column": [1, 11], "raw": 25, "late": 22, "inner_first": [27, 27, 22], "column_first": [27, 26, 23]}]
+    }
+  ],
+  [[3, 3, 5], {"products": 36, "visits": [[1, 41], [3, 4]]}],
+  [[3, 4, 4], {"products": 38, "visits": [[1, 41], [3, 7]]}],
+  [[3, 4, 5], {"products": 47, "visits": [[1, 60]]}],
+  [[3, 5, 5], {"products": 58, "visits": [[1, 73], [3, 2]]}],
+  [[4, 4, 4], {"products": 47, "visits": [[1, 52], [3, 12]]}],
+  [[4, 4, 5], {"products": 63, "visits": [[1, 68], [3, 12]]}],
+  [[4, 5, 5], {"products": 76, "visits": [[1, 99], [3, 1]]}],
+  [[5, 5, 5], {"products": 96, "visits": [[1, 111], [3, 14]]}]
+]

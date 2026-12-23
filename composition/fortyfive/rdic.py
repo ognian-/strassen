@@ -75,7 +75,7 @@ def run(
 
         from ..fortyfive.common import get as control
 
-        ref = control("rdic")[0][1][-1]
+        ref = next(r[-1] for source, r in control("rdic") if source == split_source)
         targets = {tuple(z[0]) for z in ref[-1] if z[3] > z[4]}
         boundary = {}
         cache = {}

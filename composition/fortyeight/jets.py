@@ -7,7 +7,7 @@ from functools import cache, reduce
 from .common import old, past
 
 
-def run(times, inputs):
+def run(times, inputs, inspect=None):
     data = past(45, "jets")
     w = Counter(reduce(operator.iadd, past(34, "optics")["jets"], []))
     b, c = data["added"]
@@ -50,6 +50,8 @@ def run(times, inputs):
 
     tie = paths[0][0][2]
     choices = tags(tie)
+    if inspect:
+        return inspect(tie, tags, paths)
 
     def cost(path, t):
         layers = [tags(ids) for x, y, ids, j in path[1:-1]]

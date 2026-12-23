@@ -8,7 +8,7 @@ from ..fortythree.links import links, routes, word
 from .common import past
 
 
-def relax(G, perms, flip=False, startmark=24):
+def relax(G, perms, flip=False, startmark=24, *, physical=False):
     start = next(v for v in G if word(v) == (26, 0, 19, 20, startmark) and v[0] == 1)
     Q = [start]
     for v in Q:
@@ -18,8 +18,8 @@ def relax(G, perms, flip=False, startmark=24):
     assert len(Q) == 40
     base = [sum(1 << j for j, u in enumerate(Q) if u in G[v]) for v in Q]
     orders = sorted({tuple(x for x in p if x in word(start)) for p in perms})
-    if flip:
-        k, i = flip
+    for edit in flip if isinstance(flip, list) else ([flip] if flip else []):
+        k, i = edit
         row = list(orders[k])
         row[i], row[i + 1] = row[i + 1], row[i]
         orders[k] = tuple(row)
@@ -66,7 +66,7 @@ def relax(G, perms, flip=False, startmark=24):
         if not (H[a] & ~base[a]) >> b & 1:
             continue
         u, v = word(Q[a]), word(Q[b])
-        extra.append((u, v))
+        extra.append((Q[a], Q[b]) if physical else (u, v))
         ids = [j for j in range(5) if u[j] != v[j]]
         if len(ids) != 2:
             continue

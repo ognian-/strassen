@@ -7,7 +7,16 @@ from math import gcd, lcm
 from ..thirtythree.variations import insert, old, reduce_row, systems_for_exchange
 
 
-def run(times, inputs, expand=True, level=1, audit=None):
+def run(
+    times,
+    inputs,
+    expand=True,
+    level=1,
+    audit=None,
+    *,
+    first_rows=None,
+    systems_audit=None,
+):
     pool, systems, *_ = systems_for_exchange(times)
     data = old("variations")
     R = []
@@ -40,6 +49,10 @@ def run(times, inputs, expand=True, level=1, audit=None):
         (i for i in cost if cost[i] + sum(sorted(cost.values())[:9]) <= ceiling),
         key=lambda i: (cost[i], i),
     )
+    if systems_audit:
+        return systems_audit(ids, cost, R)
+    if first_rows is not None:
+        ids = ids[:first_rows]
     assert len(ids) <= 64
 
     def support(T, a, b, z, w):

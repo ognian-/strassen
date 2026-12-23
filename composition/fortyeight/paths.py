@@ -3,7 +3,7 @@ from functools import cache
 from ..thirtyfour.routes import earlier, p
 
 
-def price(allowed, offset="inherit"):
+def price(allowed, offset="inherit", *, prices=None):
     out = []
     for side in [0, 1]:
         frames = p.old.catalog()[side, 2]
@@ -39,7 +39,7 @@ def price(allowed, offset="inherit"):
             }
 
             def service(n, y, j):
-                return n * catalog[n][j]["rule"][y]
+                return (n if prices is None else prices[n]) * catalog[n][j]["rule"][y]
 
             for n in p.HORIZONS:
                 options = []

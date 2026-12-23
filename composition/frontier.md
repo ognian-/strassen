@@ -48,6 +48,7 @@ I compared the plans, main reports, mathematical companions and executable panel
 | [XLVI](campaign46.md) → [XLVII proposal](campaign47_plan.md) | [Exact Fox purchases, translated squares and scheduling](campaign46_proofs.md) with a [replay protocol](fortysix/protocol.md) for all 50 panels. |
 | [XLVII](campaign47.md) → [XLVIII proposal](campaign48_plan.md) | [Labelled RDIC, interval geometry and simultaneous compressions](campaign47_proofs.md) with a [replay protocol](fortyseven/protocol.md) for all 53 panels. |
 | [XLVIII](campaign48.md) → [XLIX proposal](campaign49_plan.md) | [Moving signs, guarded substitution, heat on chains and simultaneous wire obstructions](campaign48_proofs.md) with a [replay protocol](fortyeight/protocol.md) for all 52 panels. |
+| [XLIX](campaign49.md) → [L proposal](campaign50_plan.md) | [Paired cuts, delay, compiler rises and metric realization](campaign49_proofs.md) with a [replay protocol](fortynine/protocol.md) for all 59 panels. |
 
 ## Decisions by question
 

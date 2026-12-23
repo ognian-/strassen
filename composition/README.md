@@ -2,6 +2,10 @@
 
 **17 December 2026** · [Research overview](../README.md) · [Code and reproduction](#7-reproduce-the-campaign)
 
+[Campaign XLIX](campaign49.md) studies rectangular restrictions and when
+a locally optimal action extends. See the [proofs](campaign49_proofs.md),
+[replay](fortynine/protocol.md) and [Campaign L plan](campaign50_plan.md).
+
 [Campaign XLVIII](campaign48.md) asks how much of a continuation must be
 marked. See the [arguments](campaign48_proofs.md), [replay](fortyeight/protocol.md)
 and [XLIX plan](campaign49_plan.md).

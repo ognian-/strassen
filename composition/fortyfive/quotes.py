@@ -5,9 +5,11 @@ from functools import cache
 from ..fortyone.common import past
 
 
-def run(times, inputs, grouped=False, perturb=True, offset=0):
+def run(times, inputs, grouped=False, perturb=True, offset=0, *, only=None):
     result = []
     for i, A0, B0, rate, *rest in past(35, "quotes")[offset :: 8 if perturb else 1]:
+        if only is not None and i != only:
+            continue
         first = [x + (k % 2) for k, x in enumerate(A0)]
         second = [x + int(k % 3 == 0) for k, x in enumerate(B0)]
         if not perturb:
