@@ -1,0 +1,14 @@
+[
+  [29, 0, 1350, {"calls": 1521, "lines": 19660, "retained": 8253, "raw": 18953, "tested": 7591}],
+  [29, 1, 1430, {"calls": 1627, "lines": 21112, "retained": 8889, "raw": 20220, "tested": 8076}],
+  [29, 2, 1430, {"calls": 1623, "lines": 22680, "retained": 8872, "raw": 21714, "tested": 8066}],
+  [41, 0, 2850, {"calls": 3292, "lines": 62352, "retained": 20154, "raw": 59349, "tested": 18173}],
+  [41, 1, 2747, {"calls": 3264, "lines": 61942, "retained": 19983, "raw": 58424, "tested": 17528}],
+  [41, 2, 2848, {"calls": 3366, "lines": 67206, "retained": 21034, "raw": 63735, "tested": 18566}],
+  [53, 0, 4708, {"calls": 5391, "lines": 134550, "retained": 35443, "raw": 128905, "tested": 32080}],
+  [53, 1, 4960, {"calls": 5649, "lines": 141050, "retained": 37511, "raw": 134488, "tested": 34170}],
+  [53, 2, 4950, {"calls": 5490, "lines": 142518, "retained": 36451, "raw": 138028, "tested": 33869}],
+  [65, 0, 6613, {"calls": 7695, "lines": 238084, "retained": 53993, "raw": 225996, "tested": 48335}],
+  [65, 1, 6840, {"calls": 7800, "lines": 241100, "retained": 53995, "raw": 230332, "tested": 49047}],
+  [65, 2, 7395, {"calls": 8382, "lines": 267244, "retained": 58775, "raw": 254883, "tested": 53733}]
+]

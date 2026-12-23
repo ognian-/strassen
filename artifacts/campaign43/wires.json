@@ -1,0 +1,31 @@
+[
+  {
+    "weight": 3,
+    "covered": {"kernel": 311, "empty": 68, "target": 6},
+    "hist": [[[2, "kernel"], 214], [[3, "empty"], 52], [[3, "kernel"], 84], [[3, "target"], 6], [[4, "empty"], 16], [[4, "kernel"], 5]],
+    "left": []
+  },
+  {
+    "weight": 4,
+    "covered": {"kernel": 251, "target": 67, "empty": 67},
+    "hist": [[[2, "kernel"], 195], [[3, "empty"], 65], [[3, "kernel"], 46], [[3, "target"], 64], [[4, "empty"], 2], [[4, "target"], 3]],
+    "left": []
+  },
+  {
+    "weight": 0,
+    "covered": {"kernel": 1699650, "empty": 116190, "target": 211185},
+    "hist": [
+      [[2, "kernel"], 87],
+      [[2, "target"], 1],
+      [[3, "kernel"], 821],
+      [[3, "target"], 206],
+      [[4, "empty"], 1088],
+      [[4, "kernel"], 184],
+      [[4, "target"], 58],
+      [[5, "empty"], 130],
+      [[5, "kernel"], 8],
+      [[5, "target"], 2]
+    ],
+    "left": []
+  }
+]
