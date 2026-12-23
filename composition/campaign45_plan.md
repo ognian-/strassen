@@ -2,6 +2,8 @@
 
 [Results](campaign44.md) · [Proofs](campaign44_proofs.md) · [Geometry](campaign44_geometry.md) · [Protocol](fortyfour/protocol.md) · [Standing scope](campaign22_plan.md) · [History](frontier.md)
 
+The [extended scope](fortyfive/pilots/assessment.md) adds the two manuscript transfers, the full third-edit family, shared tensor tests and translated separation. See the [completed register](campaign45.md) and [proofs](campaign45_proofs.md).
+
 Begin with the three rank-one lifts of the exchange-only quotient, the unique priority deletion mask and the common 62–63 edit. These have concrete witnesses, exact controls and a way to refute a proposed extension. Preserve the negative controls on physical drift, late observations and the separate first-hit clock.
 
 ## What are the new deep connections between the recurring lines that the past campaigns revealed?

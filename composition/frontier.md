@@ -44,6 +44,7 @@ I compared the plans, main reports, mathematical companions and executable panel
 | [XLII](campaign42.md) → [XLIII proposal](campaign43_plan.md) | The [proofs](campaign42_proofs.md) exclude the unobserved paired centre and give the exact deletion count for all 16,318,464 winners. [Geometry](campaign42_geometry.md) connects residual transports to storage, signed corrections to placement and marked phases to based words. The [protocol](fortytwo/protocol.md) covers 68 panels across 52 lines. |
 | [XLIII](campaign43.md) → [XLIV proposal](campaign44_plan.md) | The [proofs](campaign43_proofs.md) rule out eleven slots in four dimensions and partition all winners into 116 Boolean intervals. [Geometry](campaign43_geometry.md) completes the single-edit storage search and certifies finite unequal-cell prices. The [protocol](fortythree/protocol.md) covers 62 panels across 52 lines. |
 | [XLIV](campaign44.md) → [XLV proposal](campaign45_plan.md) | The [proofs](campaign44_proofs.md) isolate a unique seven-priority relaxation and the two-edit absence minima. [Geometry](campaign44_geometry.md) adds sixteen conditional prices, exact signed corrections and a valuation family. The [protocol](fortyfour/protocol.md) covers 46 panels across 52 lines. |
+| [XLV](campaign45.md) → [XLVI proposal](campaign46_plan.md) | [Shared tests, marked incidence and clocks](campaign45_proofs.md) accompany the [origin classification](fortyfive/pilots/geometry.md) and [two-paper comparison](fortyfive/pilots/assessment.md). |
 
 ## Decisions by question
 
