@@ -6,7 +6,16 @@ from ..thirtyfive.common import get
 from ..thirtyone.rdic import engine, reach, solve
 
 
-def run(times, inputs, split_source=11372, coupled=False, audit=None):
+def run(
+    times,
+    inputs,
+    split_source=11372,
+    coupled=False,
+    audit=None,
+    *,
+    trial_limit=None,
+    audit_singles=None,
+):
     rows, offers, opt = engine(3)
     keys = reach(rows, offers, credits=3)
     for addr, width, report, blocks in get("rdic")[-1:]:
@@ -126,7 +135,10 @@ def run(times, inputs, split_source=11372, coupled=False, audit=None):
             )
             if not dest:
                 continue
-            if coupled and not set(dest) & targets and len(trials) > 40:
+            if trial_limit is not None:
+                if len(trials) > trial_limit:
+                    continue
+            elif coupled and not set(dest) & targets and len(trials) > 40:
                 continue
             changesets = set()
             for l, h in combinations(range(1 + max(c.values())), 2):
@@ -147,6 +159,10 @@ def run(times, inputs, split_source=11372, coupled=False, audit=None):
                     if (r, G) != base[a]
                 ]
                 trials.append([addr, patch, dest, w, b, changes])
+        if audit_singles:
+            return audit_singles(
+                evaluate, snapshot, trials, base, (boundary, cache, memo)
+            )
         if coupled:
             pairs = []
             for (x, a, d, *_), (y, b, e, *_) in combinations(trials, 2):

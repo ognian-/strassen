@@ -6,6 +6,12 @@ that test and extend it.
 
 ## Read first
 
+- [Campaign XLVIII](composition/campaign48.md) gives a sharp relative-sign
+  rule for reassociation, separates a legal continuation from its price,
+  and connects metric contraction to observation of trees and circuits.
+  See the [arguments](composition/campaign48_proofs.md),
+  [replay](composition/fortyeight/protocol.md) and
+  [XLIX plan](composition/campaign49_plan.md).
 - [Campaign R](composition/campaignR.md) revisits all 52 recurring lines
   between XLVII and XLVIII. It connects [associativity and retained witnesses](composition/retrospective/pentagon.md),
   [polynomial measurements](composition/retrospective/composition.md),

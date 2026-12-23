@@ -1,0 +1,5 @@
+[
+  [1, {"direct": 836352, "refresh": 21600, "ancestors": 95040, "checks": 17424, "writes": 14688}],
+  [5, {"direct": 836352, "refresh": 79272, "ancestors": 268560, "checks": 17424, "writes": 76248}],
+  [43, {"direct": 836352, "refresh": 421416, "ancestors": 669888, "checks": 17424, "writes": 694296}]
+]

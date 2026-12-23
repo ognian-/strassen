@@ -47,6 +47,7 @@ I compared the plans, main reports, mathematical companions and executable panel
 | [XLV](campaign45.md) → [XLVI proposal](campaign46_plan.md) | [Shared tests, marked incidence and clocks](campaign45_proofs.md) accompany the [origin classification](fortyfive/pilots/geometry.md) and [two-paper comparison](fortyfive/pilots/assessment.md). |
 | [XLVI](campaign46.md) → [XLVII proposal](campaign47_plan.md) | [Exact Fox purchases, translated squares and scheduling](campaign46_proofs.md) with a [replay protocol](fortysix/protocol.md) for all 50 panels. |
 | [XLVII](campaign47.md) → [XLVIII proposal](campaign48_plan.md) | [Labelled RDIC, interval geometry and simultaneous compressions](campaign47_proofs.md) with a [replay protocol](fortyseven/protocol.md) for all 53 panels. |
+| [XLVIII](campaign48.md) → [XLIX proposal](campaign49_plan.md) | [Moving signs, guarded substitution, heat on chains and simultaneous wire obstructions](campaign48_proofs.md) with a [replay protocol](fortyeight/protocol.md) for all 52 panels. |
 
 ## Decisions by question
 

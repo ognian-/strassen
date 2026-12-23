@@ -2,6 +2,10 @@
 
 **17 December 2026** · [Research overview](../README.md) · [Code and reproduction](#7-reproduce-the-campaign)
 
+[Campaign XLVIII](campaign48.md) asks how much of a continuation must be
+marked. See the [arguments](campaign48_proofs.md), [replay](fortyeight/protocol.md)
+and [XLIX plan](campaign49_plan.md).
+
 [Campaign R](campaignR.md) traces the original questions through XLVII.
 See the [mathematical companions](campaignR.md#six-investigations),
 [replay](retrospective/protocol.md) and [revised XLVIII plan](campaign48_plan.md).

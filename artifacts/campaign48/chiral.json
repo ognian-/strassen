@@ -1,0 +1,8 @@
+[
+  [-8, {"rows": [[337, 337, true, true], [589, 589, true, true], [4256, 4256, true, true]], "nodes": 4266, "tests": 252052}],
+  [-4, {"rows": [[274, 274, true, true], [538, 538, true, true], [4397, 4397, true, true]], "nodes": 4407, "tests": 263806}],
+  [0, {"rows": [[228, 228, true, true], [483, 483, true, true], [4426, 4426, true, true]], "nodes": 4436, "tests": 356906}],
+  [1, {"rows": [[226, 226, true, true], [475, 475, true, true], [4232, 4232, true, true]], "nodes": 4242, "tests": 364771}],
+  [7, {"rows": [[224, 224, true, true], [413, 413, true, true], [3176, 3176, true, true]], "nodes": 3185, "tests": 233214}],
+  [18, {"rows": [[337, 337, true, true], [594, 594, true, true], [4319, 4319, true, true]], "nodes": 4329, "tests": 405679}]
+]

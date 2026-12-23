@@ -23,7 +23,7 @@ def exclude(poly, limit=1 << 15, end=None):
             for a, b in zip(T, U)
         ]
     hist = []
-    for n in (16, 64, 256, 1024, 4096, 16384, 65536):
+    for n in (16, 64, 256, 1024, 4096, 16384, 65536, 262144):
         if n > limit:
             break
         N = 2 * n

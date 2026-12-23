@@ -7,7 +7,19 @@ from ..thirtysix.common import get
 from ..thirtythree.routes import e, earlier
 
 
-def run(times, inputs, margin=40, directory="fortyfour", tight=False, fifth=None):
+def run(
+    times,
+    inputs,
+    margin=40,
+    directory="fortyfour",
+    tight=False,
+    fifth=None,
+    *,
+    depth=5,
+    counters=3,
+    prefix_limit=500000,
+):
+    """The optional prefix log uses the trailing counters of the selected C++ reader."""
     panel = earlier("exchange")["rows"]
     logs = []
     baseline = {tuple(row["case"]): row["base"] for row in panel}
@@ -72,7 +84,7 @@ def run(times, inputs, margin=40, directory="fortyfour", tight=False, fifth=None
             stage = []
             length = 0
             if fifth is not None:
-                target = 5
+                target = depth
             while True:
                 requests = {}
                 for u, v in winning(options, b, length):
@@ -87,10 +99,10 @@ def run(times, inputs, margin=40, directory="fortyfour", tight=False, fifth=None
                         if r["targets"][tag][k][0][0] - r["base"][k] <= b[0]
                     }
                 if fifth is not None:
-                    # Exhaust all nonbacktracking length-five prefixes directly.
+                    # Exhaust all nonbacktracking prefixes directly.
                     from collections import defaultdict
 
-                    length = 4
+                    length = depth - 1
                     for case in requests:
                         succ = defaultdict(list)
                         for i, j, _ in arcs(case):
@@ -151,7 +163,7 @@ def run(times, inputs, margin=40, directory="fortyfour", tight=False, fifth=None
                     )
                     tasks.extend([[len(lines)], *lines])
                     batch.append((case, pre, lines))
-                if count > 500000:
+                if prefix_limit is not None and count > prefix_limit:
                     stage.append([length + 1, count, "prefix limit"])
                     break
                 raw = check_output(
@@ -164,9 +176,9 @@ def run(times, inputs, margin=40, directory="fortyfour", tight=False, fifth=None
                     batch, raw.splitlines(), strict=True
                 ):
                     parts = list(map(int, line.split()))
-                    it = iter(parts if fifth is None else parts[:-3])
+                    it = iter(parts if fifth is None else parts[:-counters])
                     if fifth is not None:
-                        fifth.append([case, len(paths), *parts[-3:]])
+                        fifth.append([case, len(paths), *parts[-counters:]])
                     for a in it:
                         n, price = next(it), next(it)
                         path = [
