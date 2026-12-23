@@ -5,11 +5,13 @@ from functools import cache
 from ..fortyone.common import past
 
 
-def run(times, inputs):
+def run(times, inputs, grouped=False, perturb=True):
     result = []
-    for i, A0, B0, rate, *rest in past(35, "quotes")[::8]:
+    for i, A0, B0, rate, *rest in past(35, "quotes")[:: 8 if perturb else 1]:
         first = [x + (k % 2) for k, x in enumerate(A0)]
         second = [x + int(k % 3 == 0) for k, x in enumerate(B0)]
+        if not perturb:
+            first, second = A0, B0
         controls = []
         for A, B in [(first, second), (second, first)]:
             ordinary = min(max(a + b for a, b in zip(A, B)), max(A) + rate)
@@ -85,5 +87,9 @@ def run(times, inputs):
                     for other in range(16)
                     if (k ^ other).bit_count() <= 1
                 )
-                result.append([i, fee, r, joint[0], old, min(joint[1:]), exception])
+                result.append(
+                    [i, fee, r, old, exception[0], a, b]
+                    if grouped
+                    else [i, fee, r, joint[0], old, min(joint[1:]), exception]
+                )
     return result

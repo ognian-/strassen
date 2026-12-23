@@ -7,7 +7,7 @@ from math import gcd, lcm
 from ..thirtythree.variations import insert, old, reduce_row, systems_for_exchange
 
 
-def run(times, inputs, expand=True):
+def run(times, inputs, expand=True, level=1):
     pool, systems, *_ = systems_for_exchange(times)
     data = old("variations")
     R = []
@@ -33,7 +33,7 @@ def run(times, inputs, expand=True):
                 for v in cost.values()
                 if v + sum(sorted(cost.values())[:9]) > 33783
             )
-        )[1]
+        )[level]
     else:
         ceiling = 33783
     ids = sorted(
@@ -129,7 +129,8 @@ def run(times, inputs, expand=True):
                 "-O3",
                 "-std=c++20",
                 "-march=native",
-                Path(__file__).parents[1] / "fortytwo/price.cpp",
+                Path(__file__).parents[1]
+                / ("fortysix/price.cpp" if level > 1 else "fortytwo/price.cpp"),
                 "-o",
                 exe,
             ]

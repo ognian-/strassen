@@ -77,7 +77,7 @@ def solve(sets, tags, parents, rent=0, prices=(1, 1, 1, 1)):
     return [len(starts), [[i, r[0]] for i, r in sorted(wins.items())], k, wins[k]]
 
 
-def run(times, inputs, tariffs=None):
+def run(times, inputs, tariffs=None, solver=solve):
     from ..fortyone.common import get
 
     result = []
@@ -94,6 +94,6 @@ def run(times, inputs, tariffs=None):
                 g, h = zip(*(r.keys(paths[i]) for i in list(ids) + list(second)))
                 for prices in ((1, 4, 1, 4, 4, 1, 4, 1), (4, 1, 1, 1, 1, 4, 4, 4)):
                     for rent in (0, 1, 2):
-                        v = solve(g, h, set.union(*map(set, g)), rent, prices)
+                        v = solver(g, h, set.union(*map(set, g)), rent, prices)
                         result.append([j, ids, second, rent, prices, *v[:3]])
     return result

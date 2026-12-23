@@ -7,7 +7,7 @@ from ..fortytwo.links import links, word, suffix
 from .common import get
 
 
-def routes(orig, seed, G, extensions):
+def routes(orig, seed, G, extensions, banned=None):
     if orig == seed:
         return []
     orders = {v[1] for v in orig}
@@ -48,6 +48,8 @@ def routes(orig, seed, G, extensions):
             for y in sorted(G[x]):
                 R = bought
                 if y[1] not in orders and y[1] not in R:
+                    if not R and y[1] == banned:
+                        continue
                     if len(R) == limit:
                         continue
                     R = (*R, y[1])
@@ -81,8 +83,20 @@ def routes(orig, seed, G, extensions):
                     for x, y, _ in points
                 )
             ]
-            bills.append([price, frontier, min([x + y, i] for x, y, i in points)])
-        out.append([limit, sum(map(len, seen.values())), rows, bills])
+            bills.append(
+                [price, frontier, min(([x + y, i] for x, y, i in points), default=None)]
+            )
+        out.append(
+            [limit, sum(map(len, seen.values())), rows, bills]
+            if banned is None
+            else [
+                limit,
+                [
+                    [v, price, rows[price[1]] if price else None]
+                    for v, _, price in bills
+                ],
+            ]
+        )
     return out
 
 

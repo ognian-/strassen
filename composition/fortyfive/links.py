@@ -8,7 +8,7 @@ from ..fortythree.links import links, routes, word
 from .common import past
 
 
-def relax(G, perms):
+def relax(G, perms, details=False):
     start = next(v for v in G if word(v) == (26, 0, 19, 20, 24) and v[0] == 1)
     Q = [start]
     for v in Q:
@@ -53,6 +53,7 @@ def relax(G, perms):
     from collections import Counter
 
     stock = Counter()
+    extra = []
     for a, b in combinations(range(40), 2):
         for j in range(40):
             if (H[a] & H[b]) >> j & 1 and masks[a][j] & masks[b][j] & ~removed:
@@ -60,10 +61,13 @@ def relax(G, perms):
         if not (H[a] & ~base[a]) >> b & 1:
             continue
         u, v = word(Q[a]), word(Q[b])
+        extra.append((u, v))
         ids = [j for j in range(5) if u[j] != v[j]]
         assert len(ids) == 2
         stock[tuple(ids + sorted(u[j] for j in ids))] += 1
     assert sum(stock.values()) == 181
+    if details:
+        return extra
     # Free inverse and unrestricted signed intermediate matrices.
     from sympy import Matrix
 

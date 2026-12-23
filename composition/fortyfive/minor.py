@@ -5,7 +5,7 @@ from subprocess import check_output
 from tempfile import TemporaryDirectory
 
 
-def run(times, inputs):
+def run(times, inputs, limit=126432):
     S = 10**15
 
     def coeff(r):
@@ -45,7 +45,7 @@ def run(times, inputs):
             ]
         )
         results = []
-        for rate in range(best["rate"], 126432):
+        for rate in range(best["rate"], limit):
             k, *w = map(
                 int,
                 check_output(

@@ -4,7 +4,7 @@ from ..thirtysix.common import get
 from ..thirtythree.dictionary import run as legacy
 
 
-def run(times, inputs, required=3):
+def run(times, inputs, required=3, catalogue_only=False):
     import numpy as np
 
     catalogue = {}
@@ -73,7 +73,7 @@ def run(times, inputs, required=3):
                     (vals[k] <= limits[k])
                     & ((indices & required) == required)
                     & (wt == 3)
-                    & ((indices & 5) != 5)
+                    & (((indices & 5) != 5) | catalogue_only)
                 )
                 extra = []
                 for j, m, v in add[k]:
@@ -133,6 +133,8 @@ def run(times, inputs, required=3):
     from collections import Counter, defaultdict
     from itertools import combinations
 
+    if catalogue_only:
+        return catalogue, patterns
     by = defaultdict(list)
     masks = list(catalogue)
     for (p, a, b, d), entries in patterns:

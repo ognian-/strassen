@@ -6,7 +6,7 @@ from ..thirtyfive.common import get
 from ..thirtyone.rdic import engine, reach, solve
 
 
-def run(times, inputs, split_source=11372):
+def run(times, inputs, split_source=11372, coupled=False):
     rows, offers, opt = engine(3)
     keys = reach(rows, offers, credits=3)
     for addr, width, report, blocks in get("rdic")[-1:]:
@@ -82,8 +82,8 @@ def run(times, inputs, split_source=11372):
                 if key not in memo:
                     memo[key] = colors(g, adj, col)[0][1]
                 c = memo[key].copy()
-                if edit and addr == edit[0]:
-                    c.update(edit[1])
+                if edit and addr in edit:
+                    c.update(edit[addr])
                     assert all(c[j] != c[i] for i in c for j in adj[i])
                 packed = [[0] * 4 for _ in range(1 + max(c.values()))]
                 for i, j in c.items():
@@ -121,10 +121,12 @@ def run(times, inputs, split_source=11372):
                     y
                     for x, fee, u, v, t in offers(addr[0])
                     for y in (u, v)
-                    if y in targets
+                    if y in targets or coupled and any(k[0] == y for k in snapshot)
                 }
             )
             if not dest:
+                continue
+            if coupled and not set(dest) & targets and len(trials) > 40:
                 continue
             changesets = set()
             for l, h in combinations(range(1 + max(c.values())), 2):
@@ -138,11 +140,35 @@ def run(times, inputs, split_source=11372):
                         continue
                     changesets.add(tuple(sorted((i, h + l - c[i]) for i in comp)))
             for patch in sorted(changesets, key=lambda z: (len(z), z)):
-                w, b, q = evaluate((addr, patch))
+                w, b, q = evaluate({addr: patch})
                 changes = [
                     [a, base[a][0], r, len(G)]
                     for a, (r, G) in q.items()
                     if (r, G) != base[a]
                 ]
                 trials.append([addr, patch, dest, w, b, changes])
+        if coupled:
+            pairs = []
+            for (x, a, d, *_), (y, b, e, *_) in combinations(trials, 2):
+                if x == y or d == e or not (set(d) | set(e)) & targets:
+                    continue
+                if len(pairs) >= 128:
+                    break
+                w, r, q = evaluate({x: a, y: b})
+                pairs.append(
+                    [
+                        x,
+                        a,
+                        y,
+                        b,
+                        w,
+                        r,
+                        [
+                            [k, base[k][0], v, len(G)]
+                            for k, (v, G) in q.items()
+                            if (v, G) != base[k]
+                        ],
+                    ]
+                )
+            return dict(width=width, bill=bill, tests=pairs)
         return dict(width=width, bill=bill, tests=trials)

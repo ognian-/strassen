@@ -141,7 +141,7 @@ def solve_all(bits, limit=4, clean=True, installed=None, cores=False, extra=()):
                         x
                         for x in range(3)
                         if not any(
-                            branch(a, x, b, d, width=bits + int(x in extra))
+                            branch(a, x, b, d, width=bits + extra.count(x))
                             for b in combinations_with_replacement(r.BITS, depth)
                         )
                     ]
@@ -165,9 +165,7 @@ def solve_all(bits, limit=4, clean=True, installed=None, cores=False, extra=()):
                                 p
                                 for b in combinations_with_replacement(r.BITS, depth)
                                 if (
-                                    p := branch(
-                                        a, x, b, d, width=bits + int(x in extra)
-                                    )
+                                    p := branch(a, x, b, d, width=bits + extra.count(x))
                                 )
                             ),
                             None,

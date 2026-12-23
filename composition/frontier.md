@@ -45,6 +45,7 @@ I compared the plans, main reports, mathematical companions and executable panel
 | [XLIII](campaign43.md) → [XLIV proposal](campaign44_plan.md) | The [proofs](campaign43_proofs.md) rule out eleven slots in four dimensions and partition all winners into 116 Boolean intervals. [Geometry](campaign43_geometry.md) completes the single-edit storage search and certifies finite unequal-cell prices. The [protocol](fortythree/protocol.md) covers 62 panels across 52 lines. |
 | [XLIV](campaign44.md) → [XLV proposal](campaign45_plan.md) | The [proofs](campaign44_proofs.md) isolate a unique seven-priority relaxation and the two-edit absence minima. [Geometry](campaign44_geometry.md) adds sixteen conditional prices, exact signed corrections and a valuation family. The [protocol](fortyfour/protocol.md) covers 46 panels across 52 lines. |
 | [XLV](campaign45.md) → [XLVI proposal](campaign46_plan.md) | [Shared tests, marked incidence and clocks](campaign45_proofs.md) accompany the [origin classification](fortyfive/pilots/geometry.md) and [two-paper comparison](fortyfive/pilots/assessment.md). |
+| [XLVI](campaign46.md) → [XLVII proposal](campaign47_plan.md) | [Exact Fox purchases, translated squares and scheduling](campaign46_proofs.md) with a [replay protocol](fortysix/protocol.md) for all 50 panels. |
 
 ## Decisions by question
 

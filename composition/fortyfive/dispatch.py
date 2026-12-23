@@ -12,7 +12,7 @@ from ..fortyone.common import past
 from ..thirtyfour.fold import replay, triple
 
 
-def run(times, inputs, open_location=False, budget=1):
+def run(times, inputs, open_location=False, budget=1, deviation=None, diagnose=None):
     panel = {v[1]: v for v in past(32, "fold")["literal"]}
     tags = past(38, "dispatch")["tags"]
 
@@ -66,9 +66,18 @@ def run(times, inputs, open_location=False, budget=1):
         # The fourth may go to any other arm.
         # Keep the first installation. Freeze all input redirects before a row boundary.
         clauses.append([selected[first, frozen]])
+        seals = {}
         for (t, i, j), var in inputs.items():
-            if t == first and i < boundary:
-                clauses.append([var if [i, j] in route else -var])
+            if (
+                t == first
+                and i < boundary
+                and (deviation is None or i not in deviation)
+            ):
+                lit = var if [i, j] in route else -var
+                if diagnose:
+                    seals[lit] = (i, j)
+                else:
+                    clauses.append([lit])
         pairs = {}
         credit = []
         for nodes in outputs.values():
@@ -105,6 +114,9 @@ def run(times, inputs, open_location=False, budget=1):
             with Solver(
                 name="cadical195", bootstrap_with=clauses + extra.clauses
             ) as solver:
+                if diagnose:
+                    diagnose(solver, seals)
+                    return
                 if not solver.solve():
                     return
                 model = set(solver.get_model())
@@ -159,6 +171,9 @@ def run(times, inputs, open_location=False, budget=1):
     controls = get("dispatch")
     first = 4
     _, [frozen], route = next(r for r in controls[1][-1][-2][1][1] if r[0] == first)
+    if deviation is not None:
+        boundary = 233
+        return solve({4: 2, 16: 1, 64: 1}, first)[-1][0][1]
     lo, hi = 0, panel[first][2] + 1
     tests = []
     for boundary in (0, hi - 1):

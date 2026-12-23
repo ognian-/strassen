@@ -37,7 +37,7 @@ def fold():
     return trials
 
 
-def union(times, inputs):
+def union(times, inputs, price=None):
     from functools import partial
 
     from ..thirtythree import union as u
@@ -56,6 +56,9 @@ def union(times, inputs):
                         decoded = tuple((m, (packet >> index[m]) & 4095) for m in masks)
                         # Canonical presentation uses offsets relative to the vertex.
                         jobs.append((v, tuple(sorted((m ^ v, w) for m, w in decoded))))
+                if price:
+                    out.append(price(j, split, jobs, core, domain))
+                    continue
                 stock = []
                 for key in sorted({k for _, k in jobs}):
                     need = [v for v, k in jobs if k == key]

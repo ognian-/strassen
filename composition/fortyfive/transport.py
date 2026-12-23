@@ -34,7 +34,7 @@ def plane(checks):
     return len(pairs), z
 
 
-def run(times, inputs):
+def run(times, inputs, minimize=None):
     def audit(groups):
         menus, _ = systems(groups)
         keys = [key for key, front in get("transport")["menus"] if key[1] == 170892]
@@ -117,6 +117,9 @@ def run(times, inputs):
 
             G = sorted(req)
             assert not possible(G)
+            if minimize:
+                failed.append([ids, minimize(G, possible)])
+                continue
             for x in G[:]:
                 if not possible(set(G) - {x}):
                     G.remove(x)

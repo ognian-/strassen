@@ -7,7 +7,7 @@ from ..thirtyeight.founders import R, panel, read
 from .common import get
 
 
-def replay(times, inputs, cohort):
+def replay(times, inputs, cohort, bound=None):
     A = R / "larch3-A18-B18.gDtsiCTc/founder"
     B = cohort
     pins = {}
@@ -62,6 +62,9 @@ def replay(times, inputs, cohort):
     known.update(
         t["key"] for t in table(R / "larch3-A25-B25.utnRMJaI/temporal", "lineages")
     )
+    if bound:
+        for folder in sorted((R / "larch3-A26-B26.aSa3Lwr5/temporal").glob("prefix-*")):
+            known.update(t["key"] for t in table(folder, "native"))
     for t in [
         t for folder in sorted(B.glob("prefix-*")) for t in table(folder, "native")
     ]:
@@ -78,8 +81,10 @@ def replay(times, inputs, cohort):
         _, orders = bank.priorities(shape, seq[0]["key"])
         for tag in ["history", "rewire"]:
             for a in orders[tag]:
+                lo = bound(t, a) if bound else 0
                 before = e.work["join"]
                 after = e.score(apply(e, t, a))
+                assert lo <= e.work["join"] - before
                 m, d, x = encode(a)
                 prices.append(
                     dict(
@@ -90,6 +95,7 @@ def replay(times, inputs, cohort):
                         x=x,
                         origin=source,
                         price=after,
+                        lower=lo,
                         joins=e.work["join"] - before,
                     )
                 )
@@ -160,6 +166,11 @@ def replay(times, inputs, cohort):
                         [ids[x] for x in chosen],
                         quotes,
                         [gain(x) for x in chosen],
+                        *(
+                            [g[ranking[0] if strict else suffix[0]]["lower"]]
+                            if bound
+                            else []
+                        ),
                     ]
                 )
             rows.append(

@@ -17,7 +17,7 @@ from ..twentynine.jones import (
 )
 
 
-def kernel(d, branch=False):
+def kernel(d, branch=False, exact=False):
     code = source()
     fragment = (Path(__file__).parents[1] / "fortythree/merge.inc").read_text()
     fragment = (
@@ -33,6 +33,8 @@ def kernel(d, branch=False):
     }
     """
     )
+    if exact:
+        fragment = fragment.replace("cd,rules]: relaxed", "cd,rules]: translated")
     for a, b in [
         ("int weights[10],", "thread_local int weights[10]; int "),
         ("Z opt[1024]", "thread_local Z opt[1024]"),
@@ -62,7 +64,7 @@ def kernel(d, branch=False):
     return exe
 
 
-def search(times, budget, cap, edits, branch=False):
+def search(times, budget, cap, edits, branch=False, signed=None):
     letters, info, laws = tables()
     v = old("representations")
     b = old("boundary")
@@ -70,7 +72,7 @@ def search(times, budget, cap, edits, branch=False):
     with TemporaryDirectory() as d:
         blind = compiled(d, blind_source(budget + 1), "blind")
         odd = compiled(d, prefix(False, budget + 1), "odd")
-        exe = kernel(d, branch)
+        exe = kernel(d, branch, signed is not None)
 
         def one(i):
             pre = scan(blind, i, laws[0], True)
@@ -95,6 +97,8 @@ def search(times, budget, cap, edits, branch=False):
             return entries
 
         sets = [one(i) for i in edits]
+        if signed:
+            return signed(sets)
         from itertools import combinations
 
         return dict(

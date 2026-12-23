@@ -63,7 +63,23 @@ def price(locked, offset="inherit"):
                                     for z in goals[h]
                                 }
                             )
-                        if locked:
+                        if locked == 2:
+                            from itertools import combinations_with_replacement
+
+                            val = min(
+                                (
+                                    max(min(t.get(z, p.INF) for z in pair) for t in by)
+                                    + 1
+                                    for pair in combinations_with_replacement(
+                                        sorted(set.union(*map(set, by))), 2
+                                    )
+                                ),
+                                default=p.INF,
+                            )
+                        elif locked == 3:
+                            assert len(by) == 3
+                            val = max(min(t.values(), default=p.INF) for t in by) + 2
+                        elif locked:
                             val = min(
                                 (
                                     max(t[z] for t in by)

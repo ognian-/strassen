@@ -4,9 +4,9 @@ from ..thirtythree.delay import cohorts, held
 from .common import get, past
 
 
-def run(times, inputs):
-    earlier = cohorts(8, 12, budget=4)
-    bank = cohorts(9, 12, budget=4)
+def run(times, inputs, depth=9):
+    earlier = cohorts(depth - 1, 12, budget=4)
+    bank = cohorts(depth, 12, budget=4)
     out = []
     seen = set().union(*earlier.values())
     for (d, n, _, _, V), (i, j, _, L, (_, _, base), *_) in zip(

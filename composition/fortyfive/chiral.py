@@ -4,7 +4,7 @@ from functools import cache
 from itertools import product
 
 
-def solve():
+def solve(orders=(1, 2)):
     # Leaves (base, paired, row, column). Positive nodes are maxima,
     # negative nodes minima. Child identifiers intern common subexpressions.
     pool = []
@@ -98,7 +98,7 @@ def solve():
             return join(-1, offers)
 
         n = 1 if anonymous else 2
-        return [value(((e,) * n,) * n, f) for e, f in product((1, 2), range(3))]
+        return [value(((e,) * n,) * n, f) for e, f in product(orders, range(3))]
 
     A, B = side(False), side(True)
     rows = [[a, b, leq(a, b), leq(b, a)] for a, b in zip(A, B)]

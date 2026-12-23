@@ -30,7 +30,7 @@ def incidence(inputs):
     return out
 
 
-def packing():
+def packing(admit=None):
     cases = [row for panel in past(41, "packing") for row in panel]
     train = [q for q in cases if q[0] < 1000]
 
@@ -76,6 +76,9 @@ def packing():
             for h in {0, *(pred(t) for *_, g, a, b, c, d, e in train for t in g)}
         )
         test = [q for q in cases if q[0] >= 1000]
+        if admit:
+            result.append(admit(train, test, play, cap, tick))
+            continue
         result.append(
             [tick, str(cap), play(train, cap), play(test, cap), play(test, 10**9)]
         )

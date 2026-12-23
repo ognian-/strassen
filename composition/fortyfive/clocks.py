@@ -5,7 +5,7 @@ from fractions import Fraction as F
 from ..forty.clocks import instances
 
 
-def run(times, inputs, reciprocal=False):
+def run(times, inputs, reciprocal=False, majority=False):
     out = instances()
     from pathlib import Path
     from subprocess import check_output
@@ -20,11 +20,13 @@ def run(times, inputs, reciprocal=False):
         trials = []
         if T:
             # Standardize cost by rescaling the nonpreferred coordinate.
-            for k0 in [16, 64, 256, 1]:
+            for k0 in [1] if majority else [16, 64, 256, 1]:
                 den = 1
 
                 def scale(t):
                     a, b, c = t
+                    if majority and k0 == 1:
+                        return [a, c, b]
                     return [
                         a * (den),
                         b * (k0 if F(y) else den),
@@ -38,7 +40,7 @@ def run(times, inputs, reciprocal=False):
                             len(forms),
                             len(lines),
                             *(x for row in forms + lines for x in scale(row)),
-                            int(bool(F(y))),
+                            int(majority or bool(F(y))),
                             T.numerator,
                             T.denominator,
                         ],
@@ -100,7 +102,8 @@ def run(times, inputs, reciprocal=False):
                 [
                     (q, r)
                     for q, r in zip(out, controls, strict=True)
-                    if bool(F(r[-1][0][1])) == minority and sum(map(F, r[-1][0][:2]))
+                    if bool(F(r[-1][0][1])) == (minority ^ majority)
+                    and sum(map(F, r[-1][0][:2]))
                 ],
             )
         )

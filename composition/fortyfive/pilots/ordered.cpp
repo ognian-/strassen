@@ -125,6 +125,15 @@ int main() {
         // A capped word has at most 34 bits. The largest extra
         // reading has 18 bits and therefore remains injectively packed.
         word mark = word(m >> 51) & 65535;
+#ifdef RELEASE_SUM
+        mark = 0;
+        for (mask v = s.live; v; v &= v - 1) {
+          int x = low(v);
+          if (pop(use[x] & m) == 1)
+            mark += x;
+        }
+        mark %= RELEASE_SUM;
+#endif
 #ifdef FLAGS
         if (flag <= 66)
           mark = word(m >> flag) & 1;

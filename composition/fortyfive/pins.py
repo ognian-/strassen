@@ -6,7 +6,7 @@ from ..thirtyseven.readers import packs
 from .common import get, past
 
 
-def cover(groups):
+def cover(groups, need=2):
     import highspy as hi
 
     pairs = [s ^ t for g in groups for s, t in combinations(g, 2)]
@@ -17,13 +17,13 @@ def cover(groups):
     h.setOptionValue("mip_rel_gap", 0.0)
     V = {x: h.addBinary() for x in keys}
     for t in pairs:
-        h.addConstr(sum(V[x] for x in t) >= 2)
+        h.addConstr(sum(V[x] for x in t) >= need)
     h.minimize(sum(V.values()))
     assert h.getModelStatus() == hi.HighsModelStatus.kOptimal
     take = sorted(x for x in keys if h.val(V[x]) > 0.5)
     assert round(h.getInfo().mip_dual_bound) == len(take)
     for x in take:
-        assert all(len((set(take) - {x}) & q) >= 1 for q in pairs)
+        assert all(len((set(take) - {x}) & q) >= need - 1 for q in pairs)
     return [len(keys), min(map(len, pairs)), take]
 
 

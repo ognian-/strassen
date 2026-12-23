@@ -12,7 +12,7 @@ from time import perf_counter, process_time
 from ..thirtythree.display import Path, build, load, os
 
 
-def run(times, inputs, extra=True):
+def run(times, inputs, extra=True, schedule=None):
     load()
     from b15_suffix_context import panels
 
@@ -54,6 +54,8 @@ def run(times, inputs, extra=True):
 
         times["startup"] = perf_counter() - start
         cases = [(str(n), b14.prefix(n, True)) for n in (10, 11)]
+    if schedule:
+        return schedule(times, cases, build, compiled.build)
     for name, g in cases:
         order = [(k, t) for k in range(2) for t in (0, 12)]
         rng.shuffle(order)

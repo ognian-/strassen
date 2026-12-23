@@ -53,15 +53,17 @@ def run(times, inputs, threshold=None):
                 bill = Counter()
                 negative = {}
                 answers = []
-                cut = max(1, len(g) // 4)
+                cut = max(1, len(g) // 4) if threshold is None else threshold
                 switch = False
                 for j, (mode, box, data, mask) in enumerate(g):
                     if j == cut and policy == "adaptive":
                         bill["decisions"] += 1
                         # compare remaining estimated validation against the frozen index rate
-                        switch = (len(g) - cut) * bill[
-                            "validation_coordinates"
-                        ] > cut * (len(g) - cut) * rate + cut
+                        volume = len(g) - cut if threshold is None else cut
+                        switch = (
+                            volume * bill["validation_coordinates"]
+                            > cut * volume * rate + cut
+                        )
                     rule = "prefix" if switch or policy == "prefix" else "shared"
                     i = try_bank(data, "chart", False, bill, True, negative, mode, rule)
                     assert bool(mask) == bool(i) and (not i or m.win(mask, i))

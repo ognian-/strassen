@@ -3,10 +3,10 @@ from ..thirtythree import windows
 from .common import get
 
 
-def reverse(a, q, fee=1):
+def reverse(a, q, fee=1, rotate=0):
     b = p.sweep(a)
     i, j, k = q[:3]
-    seq = [row[::-1] for row in p.menu(a)]
+    seq = [row[rotate:] + row[:rotate] if rotate else row[::-1] for row in p.menu(a)]
     heads = seq[i][:k]
     used = set(heads)
     tail = [x for x in seq[j] if x not in used]

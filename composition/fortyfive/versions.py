@@ -51,14 +51,14 @@ def one_case(job):
     return [i, n, law, results]
 
 
-def run(times, inputs):
+def run(times, inputs, permutation=None):
     from .common import get
 
     records = []
     for i, q in enumerate(old("comparisons")["runs"]):
         # Reverse the two independent closed excursions. Each returns to the initial 48-vector.
         script = q["script"]
-        indexes = [0, 5, 6, 1, 2, 3, 4, 7]
+        indexes = permutation or [0, 5, 6, 1, 2, 3, 4, 7]
         changes = [script[k] for k in indexes]
         active = list(range(48))
         for t in changes:
@@ -98,6 +98,7 @@ def run(times, inputs):
             rows.append(
                 [
                     quote(r, pick(2)) + len(script[2]),
+                    *([quote(r, pick(1)) + len(script[1])] if permutation else []),
                     quote(r, pick(0)),
                     quote(r, opening[3][0][1]),
                     min(quote(r, j) for j in range(1, 9)),

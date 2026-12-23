@@ -7,7 +7,7 @@ from ..forty.fold import BITS, ORDERS, intersections, simulate
 from .common import get, past
 
 
-def run(times, inputs):
+def run(times, inputs, repair=None):
     z = past(41, "fold")
     H = z["table"]
     L, R = z["initial"]
@@ -39,6 +39,8 @@ def run(times, inputs):
             assert initial[0] == initial[1]
             bad, _ = simulate(tables, initial, None)
             counts[str(len(bad))] += 1
+            if repair and len(bad) == 2:
+                feasible.append(repair(a, b, choice, tables, initial, bad))
             if not bad:
                 feasible.append([a, b, choice, len(tables)])
     return dict(counts=dict(counts), feasible=feasible)

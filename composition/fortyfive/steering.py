@@ -5,11 +5,13 @@ from collections import Counter, defaultdict
 from ..thirtyfour.steering import Random, live, past, replay, schedules, spill
 
 
-def generate(seed, moves):
+def generate(seed, moves, monitor=None):
     logs = []
     budget = 0
     for (tag, cut, plan), base in zip(schedules(), past(32, "peak"), strict=True):
         h = base[-1][:]
+        if monitor:
+            monitor.start(plan, h)
         rng = Random(seed)
         groups = defaultdict(list)
         for j in range(121):
@@ -21,6 +23,8 @@ def generate(seed, moves):
                         abs, plan["ops"][b - 19][1:]
                     ):
                         h[i : i + 2] = [b, a]
+                        if monitor:
+                            monitor.swap(i, a)
             obj, _ = replay(plan, h)
             cost, (a, b, _, _) = spill(obj, 17)
             last = {}
@@ -41,6 +45,8 @@ def generate(seed, moves):
                 pending.update({abs(x), abs(y)})
                 profile[gate] = (len(pending), len(set(pending.values())))
             first = max(sorted(profile), key=lambda j: profile[j][0])
+            if monitor:
+                monitor.check(list(profile.values())[::-1])
             groups[live(obj), len(h)].append(
                 [
                     cost,

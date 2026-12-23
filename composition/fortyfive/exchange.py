@@ -7,7 +7,7 @@ from ..thirtysix.common import get
 from ..thirtythree.routes import e, earlier
 
 
-def run(times, inputs, margin=40, directory="fortyfour"):
+def run(times, inputs, margin=40, directory="fortyfour", tight=False):
     panel = earlier("exchange")["rows"]
     logs = []
     baseline = {tuple(row["case"]): row["base"] for row in panel}
@@ -43,10 +43,16 @@ def run(times, inputs, margin=40, directory="fortyfour"):
     with TemporaryDirectory() as d:
         exe = e.build(d, "extend", Path(__file__).parents[1] / directory)
         for tag, k, b, z, short, opts, _, minimum in get("exchange"):
-            if k == 1 or tag != "late1":
+            if k == 1 and not tight or tag != "late1":
                 continue
-            last = next(
-                g[-1] for a, i, _, g in control("exchange") if a == tag and i == k
+            if tight and k == 0:
+                continue
+            last = (
+                []
+                if tight
+                else next(
+                    g[-1] for a, i, _, g in control("exchange") if a == tag and i == k
+                )
             )
             target = 18 if k == 0 else 22
             b = [
@@ -56,6 +62,9 @@ def run(times, inputs, margin=40, directory="fortyfour"):
             ]
             if k == 2:
                 b = [296, 592, 10000000]
+            if tight:
+                b = [292, 584, 10000000] if k == 2 else [b[0], 2 * b[0], 10000000]
+                target = 22 if k == 2 else 4
             table = e.blocks(tag)[0]
             options = opts
             stage = []
@@ -156,7 +165,7 @@ def run(times, inputs, margin=40, directory="fortyfour"):
                 options = list(temp.values())
                 win = min(map(bill, winning(options, b, length)), default=None)
                 values = {}
-                if length >= (9 if margin > 8 else last[0]):
+                if length >= (1 if tight else 9 if margin > 8 else last[0]):
                     for pair in winning(records, b, length):
                         z = bill(pair)
                         if z[1] not in values or z[2] < values[z[1]][2]:

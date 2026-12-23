@@ -6,7 +6,7 @@ from ..fortythree.search import placements
 from .common import get
 
 
-def hall(tag, groups, quotes):
+def hall(tag, groups, quotes, full=False):
 
     import numpy as np
 
@@ -18,6 +18,8 @@ def hall(tag, groups, quotes):
     for k, e in groups.items():
         if not any(e):
             reps[k[0]] = k, e
+    if full:
+        reps = {k: (k, e) for k, e in groups.items() if k[0] in sorted(reps)[1:3]}
     for (n, (c, key)), edit in reps.values():
         rows = list(zip(*(quotes(m) for m, w in key for _ in range(w))))
         masks = [sum(1 << j for j, x in enumerate(r) if x <= radius) for r in rows]
@@ -38,10 +40,14 @@ def hall(tag, groups, quotes):
                 ):
                     continue
                 counts[t] += 1
+                if full and r and min(data[t]) > radius - 1:
+                    continue
                 if winners[t] and data.min(axis=0).sum() >= winners[t][0]:
                     continue
                 a, b, _ = Q
                 cost = np.where(data <= radius, data, 10**6)
+                if full and r:
+                    cost[t, data[t] > radius - 1] = 10**6
                 dp = np.full((a + 1, b + 1), 10**7, dtype=int)
                 dp[0, 0] = 0
                 path = []
@@ -52,6 +58,8 @@ def hall(tag, groups, quotes):
                     T[0, 0, :] = T[1, :, 0] = 10**7
                     path.append(T.argmin(axis=0))
                     dp = T.min(axis=0)
+                if dp[a, b] >= 10**6:
+                    continue
                 assignment = []
                 for u in reversed(path):
                     i = int(u[a, b])

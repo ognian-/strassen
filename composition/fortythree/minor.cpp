@@ -78,6 +78,10 @@ int main() {
         break;
     }
     cout << iteration << " ";
+#ifdef ACTIVE
+    for (auto x : apply(w))
+      cout << x << " ";
+#endif
     for (auto x : w)
       cout << x << " ";
     cout << endl;

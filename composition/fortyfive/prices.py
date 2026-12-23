@@ -7,7 +7,7 @@ from itertools import combinations_with_replacement, permutations, product
 from ..fortytwo.crossing import measure, sites
 
 
-def run(times, inputs):
+def run(times, inputs, compare=None):
     S = range(4)
     h = tuple((-1) ** ((i & j).bit_count()) for i, j in product(S, repeat=2))
     terms = defaultdict(list)
@@ -62,6 +62,8 @@ def run(times, inputs):
                     )
                 )
     assert len(pairs) == 32
+    if compare:
+        return compare(pairs, sorted(triples), factors)
     hist = Counter()
     examples = {}
     for p, q in product(permutations(S), repeat=2):

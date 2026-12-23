@@ -7,7 +7,7 @@ from ..thirtythree.marks import m, renew, replay
 from .common import get
 
 
-def run(times, inputs):
+def run(times, inputs, policy=None):
     _, games = m.prepare()
     game = games[14]
     states, bit, _ = game[0]
@@ -31,10 +31,15 @@ def run(times, inputs):
             reset = bool(used & x)
             nodes[tuple(path)] = [warm, cert, x, need, keep, reset]
             extra = 0
-            if path == place:
-                assert not mask & ~(warm & ~cert)
-                cert |= mask
-                extra = mask.bit_count()
+            grant = (
+                place.get(tuple(path), 0)
+                if isinstance(place, dict)
+                else (mask if path == place else 0)
+            )
+            if grant:
+                assert not grant & ~(warm & ~cert)
+                cert |= grant
+                extra = grant.bit_count()
             q = (need | keep) & warm & ~cert if reset else 0
             if q:
                 log.append([path, q])
@@ -66,6 +71,8 @@ def run(times, inputs):
 
     z, L, N = audit()
     assert z == peak and sum(q.bit_count() for _, q in L) == count
+    if policy:
+        return policy(audit, L, N)
     out = []
     for h in (2,):
         paths = [p for p, q in L if h & q]
