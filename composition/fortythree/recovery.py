@@ -5,7 +5,7 @@ from itertools import combinations_with_replacement
 from functools import cache
 
 
-def solve_all(bits, limit=4, clean=True, installed=None):
+def solve_all(bits, limit=4, clean=True, installed=None, cores=False):
     panel = earlier("recovery")
 
     @cache
@@ -55,13 +55,21 @@ def solve_all(bits, limit=4, clean=True, installed=None):
                     if replacement:
                         break
                 if replacement is None and clean:
-                    replacement = branch(a, x, batch, d, True, False, 1)
+                    replacement = branch(
+                        a,
+                        x,
+                        batch,
+                        d,
+                        True,
+                        False,
+                        2 if isinstance(installed, tuple) else 1,
+                    )
                 if replacement is None:
                     return
             for asks in combinations_with_replacement(
                 [0]
                 if shorten
-                else [installed]
+                else (list(installed) if isinstance(installed, tuple) else [installed])
                 if flagged and installed is not None
                 else r.BITS,
                 width if flagged else 1 << width,
@@ -120,6 +128,33 @@ def solve_all(bits, limit=4, clean=True, installed=None):
                         ]
 
         def solve(d):
+            if cores:
+                from itertools import combinations
+
+                # A longer batch can ignore extra coordinates even with
+                # one fault. Restrict each first reply independently.
+                depth = sim[0] + 1
+                losses = []
+                for a in r.BITS:
+                    lost = [
+                        x
+                        for x in range(3)
+                        if not any(
+                            branch(a, x, b, d)
+                            for b in combinations_with_replacement(r.BITS, depth)
+                        )
+                    ]
+                    losses.append([a, lost])
+                core = next(
+                    (
+                        xs
+                        for n in range(1, 4)
+                        for xs in combinations(range(3), n)
+                        if all(set(xs) & set(lost) for _, lost in losses)
+                    ),
+                    None,
+                )
+                return [depth, losses, core]
             for depth in range(sim[0] + 2):
                 for a in r.BITS:
                     plans = []

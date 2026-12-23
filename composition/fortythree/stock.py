@@ -4,7 +4,7 @@ from ..thirtythree.stock import s, earlier
 from collections import Counter
 
 
-def run(times, inputs):
+def run(times, inputs, duplicate=None):
     from plan29_input import hydrate_bridge_node
 
     p = s.prior
@@ -38,6 +38,8 @@ def run(times, inputs):
     def visit(seq, depth, history):
         status, k, need = check(seq)
         counts[depth, status] += 1
+        if status == "duplicate" and duplicate is not None:
+            duplicate([ops[i] for i in seq], k, bank, near)
         if status == "sealed":
             return [history, k, need]
         if depth == limit or status != "missing":

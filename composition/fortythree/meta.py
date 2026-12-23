@@ -8,7 +8,7 @@ from collections import defaultdict, Counter
 from time import perf_counter
 
 
-def run(times, inputs):
+def run(times, inputs, threshold=None):
     panel = get("metasearch_pilot")
     banks = defaultdict(list)
 
@@ -49,8 +49,12 @@ def run(times, inputs):
     skipped = []
     from random import Random
 
+    if threshold is not None:
+        from .common import past
+
+        used.update(tuple(sorted(r[3])) for r in past(43, "meta")["samples"])
     for mode, box, kids, V, ban, labels, n in samples:
-        rng = Random(43000 + box)
+        rng = Random((43000 if threshold is None else 44000) + box)
         for t in range(512):
             order = sorted(kids)
             rng.shuffle(order)
@@ -88,7 +92,9 @@ def run(times, inputs):
                     train = bill.copy()
                     selected = (
                         "prefix"
-                        if 2 * bill["validation_coordinates"] >= 7 * bill["memo_probes"]
+                        if bill["validation_coordinates"]
+                        >= (3.5 if threshold is None else threshold)
+                        * bill["memo_probes"]
                         and bill["memo_probes"]
                         else "shared"
                     )

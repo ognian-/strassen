@@ -4,6 +4,8 @@ from functools import cache
 
 
 def observe(t, d, cut):
+    if t[0] >= 3:
+        t = tuple(v - 3 for v in t)
     if cut < 0:
         direction = t[d] > t[d - 1]
         return bool((-cut) >> (t[d] + 3 * direction) & 1)
@@ -14,10 +16,13 @@ def observe(t, d, cut):
     return t[d] >= cut
 
 
-def forget(loss, b, c, known, cuts, fee, unit):
+def forget(loss, b, c, known, cuts, fee, unit, crossed=False):
     T = [
         t for t in product(range(3), repeat=4) if all(i != j for i, j in zip(t, t[1:]))
     ]
+
+    if crossed:
+        T += [tuple(v + 3 for v in t) for t in T]
 
     def queries(U, d):
         yield (None, [U])

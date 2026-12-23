@@ -19,7 +19,7 @@ from tempfile import TemporaryDirectory
 import os
 
 
-def kernel(d):
+def kernel(d, branch=False):
     code = source()
     for a, b in [
         ("int weights[10],", "thread_local int weights[10]; int "),
@@ -33,6 +33,8 @@ def kernel(d):
     ]:
         assert a in code
         code = code.replace(a, b)
+    if branch:
+        code = code.replace("if (b.hi[i] - b.lo[i] > w)", "if (k<0 && b.hi[i]>b.lo[i])")
     lo = code.index("            work[5] = 0;")
     hi = code.index("all.pop_back();", code.index("nodes += work[5];", lo))
     code = code[:lo] + "retain(z, all); " + code[hi:]
@@ -48,7 +50,7 @@ def kernel(d):
     return exe
 
 
-def search(times, budget, cap, edits):
+def search(times, budget, cap, edits, branch=False):
     letters, info, laws = tables()
     v = old("representations")
     b = old("boundary")
@@ -56,7 +58,7 @@ def search(times, budget, cap, edits):
     with TemporaryDirectory() as d:
         blind = compiled(d, blind_source(budget + 1), "blind")
         odd = compiled(d, prefix(False, budget + 1), "odd")
-        exe = kernel(d)
+        exe = kernel(d, branch)
 
         def one(i):
             pre = scan(blind, i, laws[0], True)

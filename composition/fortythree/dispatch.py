@@ -10,7 +10,7 @@ from pysat.card import CardEnc, EncType
 from pysat.solvers import Solver
 
 
-def run(times, inputs):
+def run(times, inputs, open_location=False, budget=1):
     panel = {v[1]: v for v in past(32, "fold")["literal"]}
     tags = past(38, "dispatch")["tags"]
 
@@ -63,14 +63,16 @@ def run(times, inputs):
         # On the observed arm the first split is installed and sealed.
         # The fourth may go to any other arm.
         for (t, i), var in selected.items():
-            if t == first:
+            if t == first and not open_location:
                 clauses.append([var if i == frozen else -var])
         editable = []
         for (t, i, j), var in inputs.items():
             if t == first:
                 editable.append(-var if [i, j] in route else var)
         clauses.extend(
-            CardEnc.atmost(editable, 1, vpool=pool, encoding=EncType.seqcounter).clauses
+            CardEnc.atmost(
+                editable, budget, vpool=pool, encoding=EncType.seqcounter
+            ).clauses
         )
         pairs = {}
         credit = []

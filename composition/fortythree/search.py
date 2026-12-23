@@ -8,7 +8,7 @@ from functools import cache
 from collections import Counter
 
 
-def placements():
+def placements(hall=None):
     req = earlier("probes")["joint"]["keyed"]["minimal"]
     graph = [set() for _ in range(132)]
     for edges in trees.edges(6).values():
@@ -104,6 +104,9 @@ def placements():
             added = tuple(i for i in spare if X >> i & 1)
             hist[X.bit_count()] += 1
             groups.setdefault((X.bit_count(), price(X)), (gone, added))
+        if hall:
+            out.append(hall(tag, groups, quotes))
+            continue
         shared = {}
         for (size, (c, key)), edit in sorted(groups.items()):
             q = [(quotes(m), mult) for m, mult in key]

@@ -31,7 +31,7 @@ def alternatives(plan):
                 yield [i, j, abs(u)], t
 
 
-def audit(plan, exe):
+def audit(plan, exe, probe=None):
     raw = [len(plan["ops"]), len(plan["outputs"])]
     for _, x, y in plan["ops"]:
         raw.extend((abs(x), abs(y)))
@@ -56,6 +56,8 @@ def audit(plan, exe):
                 witness = [mask, start, steps]
             return [n, ban, floor, states, seen, witness]
 
+        if probe is not None:
+            return probe(trial)
         out = []
         for cap in (14, 15):
             log = []

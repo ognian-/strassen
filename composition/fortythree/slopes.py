@@ -3,7 +3,7 @@ from ..fortyone.common import get
 from collections import Counter
 
 
-def run(times, inputs):
+def run(times, inputs, streaming=False):
     out = []
     for n in (29, 41, 53, 65):
         old = {h: r for k, h, b, r in get("spacing") if k == n}
@@ -18,12 +18,16 @@ def run(times, inputs):
             def hull(lines):
                 # Upper envelope in increasing slope order.
                 pool = {}
+                if streaming:
+                    counts["updates"] += len(lines)
                 for a, b in lines:
                     pool[a] = max(pool.get(a, b), b)
                 stack = []
                 for a, b in sorted(pool.items()):
                     while len(stack) > 1:
                         x, y = stack[-2]
+                        if streaming:
+                            counts["turns"] += 1
                         u, v = stack[-1]
                         if (y - v) * (a - u) < (v - b) * (u - x):
                             break
@@ -57,6 +61,8 @@ def run(times, inputs):
                         # optimal for the current ratio and spacing.
                         steps, extra = cached[key]
                         raw = [((t - 1) * r - u < h <= t * r - u) for u, t in steps]
+                        if streaming:
+                            counts["reads"] += 1
                         low = hull([(t - 1, -u) for u, t in steps])
                         high = hull([(-t, u) for u, t in steps])
                         counts["calls"] += 1

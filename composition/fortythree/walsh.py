@@ -5,7 +5,7 @@ from ..thirtyfour.common import past
 from ..thirtynine.common import get
 
 
-def run(times, inputs):
+def run(times, inputs, step=1):
     result = []
     samples = [x for i, x in enumerate(w.examples()) if i in (1, 3)]
     for j, (record, ref, data) in enumerate(
@@ -89,13 +89,13 @@ def run(times, inputs):
             for o in orders:
                 for i, j in [
                     (a, b)
-                    for a in range(len(o) - 1)
-                    for b in range(len(o) - 1)
-                    if abs(a - b) == 1
+                    for a in range(len(o) - step)
+                    for b in range(len(o) - step)
+                    if abs(a - b) == step
                 ]:
                     q = list(o)
-                    q[i], q[i + 1] = q[i + 1], q[i]
-                    q[j], q[j + 1] = q[j + 1], q[j]
+                    q[i], q[i + step] = q[i + step], q[i]
+                    q[j], q[j + step] = q[j + step], q[j]
                     if q in orders:
                         continue
                     target = sum(

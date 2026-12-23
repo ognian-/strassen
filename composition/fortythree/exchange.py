@@ -6,7 +6,7 @@ from ..thirtysix.common import get
 from ..fortytwo.common import get as control
 
 
-def run(times, inputs, margin=8):
+def run(times, inputs, margin=8, directory="thirtysix"):
     panel = earlier("exchange")["rows"]
     logs = []
     baseline = {tuple(row["case"]): row["base"] for row in panel}
@@ -40,7 +40,7 @@ def run(times, inputs, margin=8):
                         yield [u, v]
 
     with TemporaryDirectory() as d:
-        exe = e.build(d, "extend", Path(__file__).parents[1] / "thirtysix")
+        exe = e.build(d, "extend", Path(__file__).parents[1] / directory)
         for tag, k, b, z, short, opts, _, minimum in get("exchange"):
             if k == 1 or tag != "late1":
                 continue

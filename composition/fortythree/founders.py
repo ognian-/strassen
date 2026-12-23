@@ -5,9 +5,9 @@ from collections import Counter, defaultdict
 from hashlib import sha256
 
 
-def run(times, inputs):
+def run(times, inputs, cohort=None):
     A = R / "larch3-A18-B18.gDtsiCTc/founder"
-    B = R / "larch3-A24-B24.zSsgzIxi/temporal"
+    B = cohort or R / "larch3-A24-B24.zSsgzIxi/temporal"
     pins = {}
 
     def table(folder, name):
@@ -50,6 +50,10 @@ def run(times, inputs):
     known.update(
         t["key"] for t in table(R / "larch3-A23-B23.7YViPMG3/temporal", "lineages")
     )
+    if cohort:
+        known.update(
+            t["key"] for t in table(R / "larch3-A24-B24.zSsgzIxi/temporal", "lineages")
+        )
     data = defaultdict(list)
     for t in table(B, "lineages"):
         data[t["seed"] + "-de-novo"].append(t)

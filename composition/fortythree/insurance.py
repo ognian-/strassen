@@ -30,12 +30,12 @@ def direction(X, Y):
     return out
 
 
-def run(times, inputs):
+def run(times, inputs, panel=None):
     from .common import get
     from math import gcd
     from collections import Counter
 
-    panel = get("fox", inputs)
+    panel = panel or get("fox", inputs)
     H, cuts, banks = covers()
     ratio = F(panel["price"])
     p, q = ratio.numerator, ratio.denominator

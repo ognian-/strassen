@@ -5,7 +5,7 @@ from itertools import combinations
 from ..thirtyfive.common import get
 
 
-def run(times, inputs):
+def run(times, inputs, split_source=None, capture=False):
     rows, offers, opt = engine(3)
     keys = reach(rows, offers, credits=3)
     out = []
@@ -20,7 +20,7 @@ def run(times, inputs):
         for (k, i), b in keys.items():
             if addr >= 0 and i != addr:
                 continue
-            u = grouped.setdefault((k, addr), [0] * 4)
+            u = grouped.setdefault((k, addr if i != split_source else i), [0] * 4)
             for t, v in enumerate(b):
                 u[t] |= v
 
@@ -173,6 +173,14 @@ def run(times, inputs):
                 evidence.append(
                     [address[0], len(groups), len(packed), actual, lower, prices]
                 )
+                if capture and optimize and actual > lower:
+                    evidence[-1].append(
+                        [
+                            groups,
+                            [sorted(row) for row in adj],
+                            [col[i] for i in range(len(groups))],
+                        ]
+                    )
             return col
 
         boundary = {}

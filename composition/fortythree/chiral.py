@@ -26,7 +26,7 @@ def envelope(pieces, op):
     return tuple(result)
 
 
-def solve(anonymous, fee):
+def solve(anonymous, fee, row=0, column=0, order=4):
     @cache
     def value(B, f):
         R, C = len(B), len(B[0])
@@ -63,7 +63,16 @@ def solve(anonymous, fee):
                 if f:
                     replies.append(
                         tuple(
-                            (p, u + (fee if f == 2 and a == 0 else 0), v)
+                            (
+                                p,
+                                u
+                                + (
+                                    (fee if a == 0 else row if a == 9 else column)
+                                    if f == 2
+                                    else 0
+                                ),
+                                v,
+                            )
                             for p, u, v in value(B, f - 1)
                         )
                     )
@@ -72,7 +81,7 @@ def solve(anonymous, fee):
         return envelope(offers, min)
 
     rows = []
-    for e, f in product(range(1, 5), range(3)):
+    for e, f in product(range(1, order + 1), range(3)):
         N = 1 if anonymous else 2
         curve = value(((e,) * N,) * N, f)
         rows.append([e, f, [[str(p), a, b] for p, a, b in curve]])

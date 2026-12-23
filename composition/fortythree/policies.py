@@ -10,7 +10,7 @@ from ..thirtythree.common import get
 from ..thirtyseven.common import get as prior36
 
 
-def execution(times):
+def execution(times, seed=43000):
     table = e.get("calibration", e.x.ARCHIVE)
     g, roots, _ = e.x.graph()
     seen = set()
@@ -19,7 +19,7 @@ def execution(times):
         a, b, _ = r["groups"]
         fresh.append(
             e.stream(
-                43000 + 3 * j,
+                seed + 3 * j,
                 a,
                 b,
                 r["width"],

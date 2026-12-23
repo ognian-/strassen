@@ -3,7 +3,7 @@
 from ..thirtyeight.rotations import r
 
 
-def solve(sets, tags, parents):
+def solve(sets, tags, parents, rent=0, prices=(1, 1, 1, 1)):
     # States store the optional twelfth value and the surviving tag
     # if it has one. The eleven required tags are determined by phase.
     def step(j, state, spare):
@@ -44,7 +44,10 @@ def solve(sets, tags, parents):
                 for u, (cost, path) in dp.items():
                     for x in sorted((parents - sets[(j + 1) % 4]) | {0}):
                         v, d, z = step(j, u, x)
-                        plan = cost + d + len(z), path + [[x, d, z]]
+                        plan = (
+                            cost + d * prices[j] + len(z) + rent * bool(x),
+                            path + [[x, d, z]],
+                        )
                         if v not in nxt or plan < nxt[v]:
                             nxt[v] = plan
                 dp = nxt
@@ -74,7 +77,7 @@ def solve(sets, tags, parents):
     return [len(starts), [[i, r[0]] for i, r in sorted(wins.items())], k, wins[k]]
 
 
-def run(times, inputs):
+def run(times, inputs, tariffs=None):
     from ..fortyone.common import get
 
     result = []
@@ -88,6 +91,22 @@ def run(times, inputs):
             sets, tags = zip(*(r.keys(paths[i]) for i in ids))
             assert all(len(q) == 11 for q in sets)
             parents = {h[1] for t in tags for h in t} - {0}
+            if tariffs:
+                result.append(
+                    [
+                        j,
+                        ids,
+                        [
+                            [
+                                r,
+                                p,
+                                solve(sets, tags, set.union(*map(set, sets)), r, p)[:3],
+                            ]
+                            for r, p in tariffs
+                        ],
+                    ]
+                )
+                continue
             result.append(
                 [
                     j,

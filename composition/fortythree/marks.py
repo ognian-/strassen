@@ -11,7 +11,7 @@ from ..fortyone.common import get as control
 from concurrent.futures import ThreadPoolExecutor
 
 
-def solve(job):
+def solve(job, extra=1):
     skip, lifetime, games, known, *timing = job
     h, r = 4, 3
     rows = []
@@ -117,8 +117,8 @@ def solve(job):
                 f"{r} {h} {f} {v} {bounds[0]} {bounds[1]}",
             ]
             # Allow one more unit on the path and compare renewals.
-            text[-1] = f"{r} {h} {f} {v} {bounds[0] + 1} {bounds[1] + 1}"
-            bounds = [x + 1 for x in bounds]
+            text[-1] = f"{r} {h} {f} {v} {bounds[0] + extra} {bounds[1] + extra}"
+            bounds = [x + extra for x in bounds]
             for rent, line in enumerate(
                 check_output([exe], text=True, input="\n".join(text)).splitlines(),
                 -1,

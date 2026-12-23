@@ -4,7 +4,7 @@ from ..thirtythree.dictionary import run as legacy
 from ..thirtysix.common import get
 
 
-def run(times, inputs):
+def run(times, inputs, required=3):
     import numpy as np
 
     catalogue = {}
@@ -69,7 +69,7 @@ def run(times, inputs):
             limits = [int(ref[5 + k][0]) + x * wt for k in range(3)]
             tables = []
             for k in range(3):
-                base = mask((vals[k] <= limits[k]) & ((indices & 3) == 3))
+                base = mask((vals[k] <= limits[k]) & ((indices & required) == required))
                 extra = []
                 for j, m, v in add[k]:
                     h = rescue_fee(j, m)[0] + int(k == 1 and j % 2 == 0) + int(k == 2)

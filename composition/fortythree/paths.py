@@ -2,11 +2,23 @@ from ..thirtyfour.routes import p, earlier
 from functools import cache
 
 
-def run(times, inputs):
+def run(times, inputs, offset=False):
     out = []
     for side in [0, 1]:
         frames = p.old.catalog()[side, 2]
         root = frames[0]["root"]
+
+        @cache
+        def second(y, z):
+            if offset == "inherit":
+                return tuple(p.old.pareto(y)[z])
+            return tuple(
+                {
+                    p.old.plus(a, b)
+                    for a in p.old.pareto(y)[root]
+                    for b in p.old.pareto(root)[z]
+                }
+            )
 
         @cache
         def finish(g, v, cost):
@@ -19,6 +31,30 @@ def run(times, inputs):
                 frames = p.old.catalog()[side, n]
                 active = [j for j in range(6) if g >> j & 1]
                 common = set.intersection(*(set(frames[j]["goals"]) for j in active))
+                if offset:
+                    best = min(
+                        (
+                            (
+                                max(
+                                    cost[j]
+                                    + a[j]
+                                    + n * frames[j]["rule"][y]
+                                    + b[j]
+                                    + n * frames[j]["rule"][z]
+                                    for j in active
+                                ),
+                                y,
+                                z,
+                            )
+                            for y in sorted(common)
+                            for a in p.old.pareto(v)[y]
+                            for z in sorted(common)
+                            for b in second(y, z)
+                        ),
+                        default=(p.INF,),
+                    )
+                    rows.append(best)
+                    continue
                 best = min(
                     (
                         (

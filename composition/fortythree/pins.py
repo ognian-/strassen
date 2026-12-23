@@ -5,7 +5,7 @@ from ..thirtythree.stems import A, read, regions, named
 from functools import cache
 
 
-def reconstruct(mode):
+def reconstruct(mode, alternate=False):
     panel = past(39, "sites")[mode]
     schedule = past(41, "readers")["plan"]
     rows = get("sites")[mode]
@@ -44,7 +44,10 @@ def reconstruct(mode):
         def merge(A, B, mask, store):
             for x, X in A.items():
                 for y, Y in B.items():
-                    store.setdefault(join(x, y), X | Y | {mask})
+                    if alternate:
+                        store[join(x, y)] = X | Y | {mask}
+                    else:
+                        store.setdefault(join(x, y), X | Y | {mask})
 
         compressed = {}
 

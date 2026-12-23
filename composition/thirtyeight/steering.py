@@ -3,7 +3,7 @@ from collections import defaultdict
 from itertools import product
 
 
-def generate(seed, moves):
+def generate(seed, moves, degree=False):
     logs = []
     budget = 0
     for (tag, cut, plan), base in zip(schedules(), past(32, "peak"), strict=True):
@@ -31,6 +31,16 @@ def generate(seed, moves):
             budget += len(life)
             groups[live(obj), len(h)].append(
                 [cost, sum(life), sum(q * q for q in life), max(life)]
+                + (
+                    [
+                        sum(
+                            int(abs(x) > 18) + int(abs(y) > 18) == 2
+                            for _, x, y in obj["ops"]
+                        )
+                    ]
+                    if degree
+                    else []
+                )
             )
         for k, g in groups.items():
             rng.shuffle(g)

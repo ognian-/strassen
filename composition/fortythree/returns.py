@@ -5,7 +5,7 @@ from ..twentyseven.boxes import wires
 from ..fortytwo.common import get
 
 
-def run(times, inputs):
+def run(times, inputs, moves=None):
     name, r, f, k, order, n, returns, *_ = b.get("boxes")["rows"][41]
     raw = b.circuits()[name]
     base = b.schedule(raw, r, f, k)[0]
@@ -19,8 +19,8 @@ def run(times, inputs):
         for j in range(i + 1, min(len(order), i + 4))
     ]
     seen = set()
-    for (i, j), (a1, b1) in permutations(swaps, 2):
-        if max(i, a1) > min(j, b1):
+    for (i, j), (a1, b1) in moves(order) if moves else permutations(swaps, 2):
+        if moves is None and max(i, a1) > min(j, b1):
             continue
         h = order[:]
         h[i], h[j] = h[j], h[i]

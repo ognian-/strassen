@@ -6,7 +6,7 @@ from functools import cache
 from math import lcm, gcd
 
 
-def run(times, inputs):
+def run(times, inputs, expand=False):
     pool, systems, *_ = systems_for_exchange(times)
     data = old("variations")
     R = []
@@ -25,8 +25,16 @@ def run(times, inputs):
 
         R.append({i: row(v) for i, v in A.items()})
     cost = {i: sum(max(1, x.bit_length()) for x in pool[i][1]) for i in R[0]}
+    if expand:
+        ceiling = min(
+            v + sum(sorted(cost.values())[:9])
+            for v in cost.values()
+            if v + sum(sorted(cost.values())[:9]) > 33783
+        )
+    else:
+        ceiling = 33783
     ids = sorted(
-        (i for i in cost if cost[i] + sum(sorted(cost.values())[:9]) <= 33783),
+        (i for i in cost if cost[i] + sum(sorted(cost.values())[:9]) <= ceiling),
         key=lambda i: (cost[i], i),
     )
     assert len(ids) <= 64
@@ -78,7 +86,7 @@ def run(times, inputs):
     from .common import get as control
 
     prior = control("variations")
-    assert ids == prior["ids"]
+    assert ids[: len(prior["ids"])] == prior["ids"]
     banned = [sorted(set(prior["chosen"]) - set(prior["failed"]))]
     assert not valid(tuple(banned[0]))
     banned = list(map(list, prior["banned"]))
@@ -88,6 +96,11 @@ def run(times, inputs):
             if not any(set(q) <= set(g) for q in circuits) and not valid(g):
                 circuits.append(g)
     initial = len(circuits)
+    if expand:
+        from .common import get as previous
+
+        banned = previous("variations")["banned"]
+        circuits = []
 
     def shrink(g):
         g = list(g)

@@ -11,10 +11,11 @@ import inspect
 import sysconfig
 
 
-def run(times, inputs):
+def run(times, inputs, extra=False):
     load()
     from b15_suffix_context import panels
 
+    start = perf_counter()
     with TemporaryDirectory() as d:
         from Cython.Compiler.Main import compile as cython_compile
 
@@ -43,7 +44,13 @@ def run(times, inputs):
     data = Path(os.environ.get("LARCH_DATA", Path.home() / "matsen/larch/data"))
     out = []
     rng = Random(4306)
-    for name, g in panels(data):
+    cases = panels(data)
+    if extra:
+        from b15_suffix_context import b14
+
+        times["startup"] = perf_counter() - start
+        cases = [(str(n), b14.prefix(n, True)) for n in (10, 11)]
+    for name, g in cases:
         order = [(k, t) for k in range(2) for t in (0, 12)]
         rng.shuffle(order)
         ref = None

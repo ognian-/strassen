@@ -4,7 +4,7 @@ from ..forty.clocks import instances
 from fractions import Fraction as F
 
 
-def run(times, inputs):
+def run(times, inputs, reciprocal=False):
     out = instances()
     from tempfile import TemporaryDirectory
     from subprocess import check_output
@@ -19,14 +19,15 @@ def run(times, inputs):
         trials = []
         if T:
             # Standardize cost by rescaling the nonpreferred coordinate.
-            for k0 in [2, 8, 64, 1024, 65536]:
+            for k0 in [3, 4, 8] if reciprocal else [2, 8, 64, 1024, 65536]:
+                den = 1 if reciprocal else k0 - 1
 
                 def scale(t):
                     a, b, c = t
                     return [
-                        a * (k0 - 1),
-                        b * (k0 if F(y) else k0 - 1),
-                        c * (k0 - 1 if F(y) else k0),
+                        a * (den),
+                        b * (k0 if F(y) else den),
+                        c * (den if F(y) else k0),
                     ]
 
                 raw = " ".join(
@@ -46,7 +47,7 @@ def run(times, inputs):
                     map(int, check_output([exe], input=raw, text=True).split())
                 )
                 trials.append([k0, *counts])
-                if not counts[-1]:
+                if not reciprocal and not counts[-1]:
                     break
         return [i, j, k, str(T), int(bool(F(y))), trials]
 
