@@ -1,0 +1,5 @@
+[
+  [1, {"switch": 17424, "inspect": 17424, "direct": 836352, "refresh": 21600, "ancestors": 95040, "checks": 17424, "writes": 14688, "admission": 14688, "book": 88128}],
+  [5, {"switch": 17424, "inspect": 17424, "direct": 836352, "refresh": 79272, "ancestors": 268560, "checks": 17424, "writes": 76248, "admission": 76248, "book": 320616}],
+  [43, {"switch": 17424, "inspect": 17424, "direct": 836352, "refresh": 6912, "ancestors": 6912, "checks": 17424, "writes": 694296, "admission": 694296, "book": 701064, "fallback": 829440}]
+]

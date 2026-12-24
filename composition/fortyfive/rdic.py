@@ -15,6 +15,7 @@ def run(
     *,
     trial_limit=None,
     audit_singles=None,
+    reference=None,
 ):
     rows, offers, opt = engine(3)
     keys = reach(rows, offers, credits=3)
@@ -75,7 +76,11 @@ def run(
 
         from ..fortyfive.common import get as control
 
-        ref = next(r[-1] for source, r in control("rdic") if source == split_source)
+        ref = (
+            reference
+            if reference is not None
+            else next(r[-1] for source, r in control("rdic") if source == split_source)
+        )
         targets = {tuple(z[0]) for z in ref[-1] if z[3] > z[4]}
         boundary = {}
         cache = {}

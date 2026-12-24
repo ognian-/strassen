@@ -2,6 +2,11 @@
 
 **17 December 2026** · [Research overview](../README.md) · [Code and reproduction](#7-reproduce-the-campaign)
 
+[Campaign LI](campaign51.md) follows the simplification gap through every
+connected restriction. See the [proofs](campaign51_proofs.md), [rational
+wires](campaign51_wires.md), [braids and trajectories](campaign51_readings.md),
+[replay](fiftyone/protocol.md) and [LII plan](campaign52_plan.md).
+
 [Campaign L](campaign50.md) studies when local optima extend through a cut.
 See the [proofs](campaign50_proofs.md), [rational wire exclusions](campaign50_wires.md),
 [replay](fifty/protocol.md) and [LI plan](campaign51_plan.md).

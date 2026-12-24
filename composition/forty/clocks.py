@@ -30,7 +30,7 @@ def square(A, B, C):
     return forms, sorted(lines)
 
 
-def instances():
+def instances(*, arrange=square):
     seeds = past(32, "net")["supports"]
     ws = [witness(), split(0, 1), split(1, 3)]
 
@@ -64,7 +64,7 @@ def instances():
                 h = ws[k][2]
                 D = read(h, z)
                 C = [sum(v) * (sum(h) * a * x - sum(w) * b * y) for x, y in zip(L, D)]
-                row = square([t * sum(h) for t in A], [t * sum(h) for t in B], C)
+                row = arrange([t * sum(h) for t in A], [t * sum(h) for t in B], C)
                 out.append([i, j, k, row])
     return out
 

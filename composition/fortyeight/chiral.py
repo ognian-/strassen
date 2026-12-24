@@ -4,7 +4,9 @@ from functools import cache
 from itertools import product
 
 
-def solve(orders=(1, 2), surcharge=4, delta=0, reply=None, *, inspect=None):
+def solve(
+    orders=(1, 2), surcharge=4, delta=0, reply=None, *, inspect=None, unbounded=False
+):
     # Leaves (base, paired, row, column). Positive nodes are maxima,
     # negative nodes minima. Child identifiers intern common subexpressions.
     pool = []
@@ -28,6 +30,8 @@ def solve(orders=(1, 2), surcharge=4, delta=0, reply=None, *, inspect=None):
             return (a == -1 and any(leq(x, j) for x in A)) or (
                 b == 1 and any(leq(i, x) for x in B)
             )
+        if unbounded:
+            return all(x <= y for x, y in zip(A, B))
         return (
             A[1] <= B[1]
             and A[0] + 17 * sum(max(0, x - y) for x, y in zip(A[2:], B[2:])) <= B[0]

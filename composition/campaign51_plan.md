@@ -2,6 +2,8 @@
 
 [Campaign L](campaign50.md) · [Proofs](campaign50_proofs.md) · [Rational wire argument](campaign50_wires.md) · [Replay](fifty/protocol.md) · [Discovery strategy](campaignR.md) · [Standing scope](campaign22_plan.md) · [History](frontier.md)
 
+The extended scope includes [four additional tests](campaign51_connections.md#what-to-add-to-li) on braid representations, cyclic readings, Collatz clocks and simultaneous allocation. The register below records the original 52 assignments. See the [completed report](campaign51.md), [source deductions](campaign51_readings.md) and [next scope](campaign52_plan.md).
+
 ## Lead question
 
 Which part of a global compatibility obstruction remains visible after a cut, an erasure, a change of dimension or a change of legal moves? Seek a law that predicts when a certificate transports with the object. Require an explicit success and a smallest justified failure within a declared class. The strongest immediate target is **a growing deferral gap with coupling still present after either first cut**.

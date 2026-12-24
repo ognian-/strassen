@@ -6,6 +6,14 @@ that test and extend it.
 
 ## Read first
 
+- [Campaign LI](composition/campaign51.md) proves a growing deferral gap
+  on connected rectangles with bounded live storage. It also measures
+  [braid actions and trajectory histories](composition/campaign51_readings.md)
+  and gives [a rational conic test](composition/campaign51_wires.md).
+  See the [proofs](composition/campaign51_proofs.md),
+  [replay](composition/fiftyone/protocol.md) and
+  [Campaign LII plan](composition/campaign52_plan.md).
+
 - [Campaign L](composition/campaign50.md) proves a growing cost of simplifying
   rectangular multiplication before both restrictions are known and an exact
   scheduling rule for unit opening charges. It also narrows the

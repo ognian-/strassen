@@ -10,13 +10,15 @@ from ..thirtytwo.angles import reroot
 from random import Random
 
 
-def measure(root, shift, offset):
+def measure(root, shift, offset, *, generator=None):
     counts = Counter()
     with TemporaryDirectory() as d:
         exe = a.build(d, "angles", Path(__file__).parents[1] / "thirtyeight")
-        for pos in range(3):
+        for pos in range(3) if generator is None else [3]:
             for i, p, q, L, R in (
-                reroot(pos) if root else fresh(pos, 14, 28, regraft=True)
+                generator(pos)
+                if generator is not None
+                else (reroot(pos) if root else fresh(pos, 14, 28, regraft=True))
             ):
                 same = sorted(L & R)
                 Random(33000 + i + pos * 100).shuffle(same)

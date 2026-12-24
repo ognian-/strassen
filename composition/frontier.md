@@ -50,6 +50,7 @@ I compared the plans, main reports, mathematical companions and executable panel
 | [XLVIII](campaign48.md) → [XLIX proposal](campaign49_plan.md) | [Moving signs, guarded substitution, heat on chains and simultaneous wire obstructions](campaign48_proofs.md) with a [replay protocol](fortyeight/protocol.md) for all 52 panels. |
 | [XLIX](campaign49.md) → [L proposal](campaign50_plan.md) | [Paired cuts, delay, compiler rises and metric realization](campaign49_proofs.md) with a [replay protocol](fortynine/protocol.md) for all 59 panels. |
 | [L](campaign50.md) → [LI proposal](campaign51_plan.md) | [Connected rectangles, optimal expiry choices, guarded charts and joint motion](campaign50_proofs.md), [six-slot exclusions](campaign50_wires.md) and a [replay protocol](fifty/protocol.md) for 55 panels across all 52 lines. |
+| [LI](campaign51.md) → [LII proposal](campaign52_plan.md) | [Persistent coupling and exact price tests](campaign51_proofs.md), [rational conic restrictions](campaign51_wires.md), [marked braid actions and incoming paths](campaign51_readings.md). [49 panels and one pilot](fiftyone/protocol.md) across all 52 identifiers. |
 
 ## Decisions by question
 
