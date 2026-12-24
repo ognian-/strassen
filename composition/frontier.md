@@ -51,6 +51,7 @@ I compared the plans, main reports, mathematical companions and executable panel
 | [XLIX](campaign49.md) → [L proposal](campaign50_plan.md) | [Paired cuts, delay, compiler rises and metric realization](campaign49_proofs.md) with a [replay protocol](fortynine/protocol.md) for all 59 panels. |
 | [L](campaign50.md) → [LI proposal](campaign51_plan.md) | [Connected rectangles, optimal expiry choices, guarded charts and joint motion](campaign50_proofs.md), [six-slot exclusions](campaign50_wires.md) and a [replay protocol](fifty/protocol.md) for 55 panels across all 52 lines. |
 | [LI](campaign51.md) → [LII proposal](campaign52_plan.md) | [Persistent coupling and exact price tests](campaign51_proofs.md), [rational conic restrictions](campaign51_wires.md), [marked braid actions and incoming paths](campaign51_readings.md). [49 panels and one pilot](fiftyone/protocol.md) across all 52 identifiers. |
+| [LII](campaign52.md) → [LIII proposal](campaign53_plan.md) | [Compulsory interaction and graph width](campaign52_proofs.md), [rational 1+5 exclusion](campaign52_wires.md), [marked returns, sharp lag guard and simultaneous deadlines](campaign52_readings.md). [Corrections to the stock results](campaign52_interactions.md#correcting-the-signs-in-the-stock-search). [52 panels](fiftytwo/protocol.md) across all 52 identifiers. The [permanent closing disclosure](AGENTS.md#permanent-end-of-campaign-disclosure) begins here. |
 
 ## Decisions by question
 

@@ -5,7 +5,7 @@ from itertools import combinations
 from ..fortyeight import split as src
 
 
-def run(times, inputs):
+def run(times, inputs, observe=None):
     observed = set()
     seen = set()
     wins = []
@@ -61,6 +61,8 @@ def run(times, inputs):
                                 log["possible"] += 1
 
     result = src.run(times, inputs, extend)
+    if observe is not None:
+        observe(sorted(seen), v, goal, T)
     frontier = set()
     from collections import Counter
 

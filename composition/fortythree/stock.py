@@ -1,10 +1,11 @@
 """Repair four-event permutations with a shared external conversion."""
 
-from ..thirtythree.stock import s, earlier
 from collections import Counter
 
+from ..thirtythree.stock import earlier, s
 
-def run(times, inputs, duplicate=None):
+
+def run(times, inputs, duplicate=None, *, normalize=False, audit=None):
     from plan29_input import hydrate_bridge_node
 
     p = s.prior
@@ -62,6 +63,10 @@ def run(times, inputs, duplicate=None):
                 E = p.old.replace(D, q, p.old.sub(D[q], B[q]))
                 if E[q] not in near.get(D[q], ()):
                     continue
+                if normalize:
+                    # The split normalizes this complement. LII also gives
+                    # the restore and its inventory test the same coordinates.
+                    E = p.signed(E)
                 for restore in sorted(
                     set(s.joins(B, E))
                     | {
@@ -110,7 +115,7 @@ def run(times, inputs, duplicate=None):
 
     from ..fortytwo.common import get
 
-    start, order, inv, n, _ = next(
+    start, order, _inv, _n, _ = next(
         row for row in get("stock")["repairs"] if not row[-1]
     )
     seq = list(range(len(ops)))
@@ -129,4 +134,8 @@ def run(times, inputs, duplicate=None):
         counts.clear()
         sol = visit(seq, 0, [])
         out.append([limit, sorted(counts.items()), sol])
-    return dict(order=seq, trace=trace, results=out, alternatives=sorted(extra))
+    if audit is not None:
+        audit(
+            bank, near, lambda word: p.old.prior.selector(binding, interfaces, t, word)
+        )
+    return {"order": seq, "trace": trace, "results": out, "alternatives": sorted(extra)}

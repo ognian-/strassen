@@ -4,7 +4,25 @@ This repository develops the theory of gadget decompositions for matrix
 multiplication and other finite operations, with executable experiments
 that test and extend it.
 
+## Research scope
+
+We study how arithmetic and geometry constrain decompositions, how discrete
+models relate to smooth ones, and how topology interacts with metric structure.
+Cryptography and cryptanalysis are outside the scope of this project.
+Every campaign report from LII onward ends with a
+[research omissions and constraints summary](composition/AGENTS.md#permanent-end-of-campaign-disclosure).
+
 ## Read first
+
+- [Campaign LII](composition/campaign52.md) proves that optimal reduction
+  can require a merge across every edge, with identical product counts
+  admitting [bounded or linear live storage](composition/campaign52_proofs.md).
+  It [excludes the rational 1+5 case under projection](composition/campaign52_wires.md)
+  and tests [marked histories](composition/campaign52_readings.md).
+  The [signed stock correction](composition/campaign52_interactions.md#correcting-the-signs-in-the-stock-search)
+  revises earlier findings on which orders can be repaired.
+  See the [replay](composition/fiftytwo/protocol.md), [omissions](composition/campaign52.md#research-omissions-and-constraints)
+  and [Campaign LIII plan](composition/campaign53_plan.md).
 
 - [Campaign LI](composition/campaign51.md) proves a growing deferral gap
   on connected rectangles with bounded live storage. It also measures

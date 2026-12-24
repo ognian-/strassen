@@ -1,0 +1,10 @@
+[
+  [1, {"inspect": 17424, "direct": 836352, "refresh": 21600, "ancestors": 95040, "checks": 17424, "writes": 14688}],
+  [5, {"inspect": 17424, "direct": 836352, "refresh": 79272, "ancestors": 268560, "checks": 17424, "writes": 76248}],
+  [43, {"inspect": 17424, "direct": 836352, "refresh": 6912, "ancestors": 6912, "checks": 17424, "writes": 694296, "book": 6984, "enter": 144, "fallback": 829440, "skipped": 689400}],
+  [12, {"inspect": 17424, "direct": 836352, "refresh": 166104, "ancestors": 430272, "checks": 17424, "writes": 187632, "book": 560232}],
+  [
+    "alternating",
+    {"inspect": 17424, "direct": 836352, "refresh": 35712, "ancestors": 76032, "checks": 17424, "writes": 350568, "book": 18864, "enter": 432, "fallback": 414720, "skipped": 325728, "reentry": 432}
+  ]
+]
