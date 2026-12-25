@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What one swap reveals · Campaign LIV</title>
+<style>
+:root{
+ color-scheme:light dark;
+ --paper:light-dark(#faf9f4,#121d21);
+ --ink:light-dark(#18343a,#e1efef);
+ --dim:light-dark(#496267,#b0c1c4);
+ --rule:light-dark(#cbd4ce,#3a5055);
+ --sea:light-dark(#006c6e,#69d4cd);
+ --rust:light-dark(#a3401c,#ffab7c);
+ --blue:light-dark(#454991,#b8b7ff);
+ --mist:color-mix(in srgb,var(--sea) 10%,var(--paper));
+ color:var(--ink);background:var(--paper);font:16px/1.49 system-ui,sans-serif;
+ font-variant-numeric:tabular-nums
+}
+*{box-sizing:border-box}
+body,h1,h2,p,figure{margin:0}
+main{width:min(100%,1080px);margin:auto;padding:clamp(16px,3vw,36px) clamp(12px,4vw,36px)}
+header,footer,.presets,.field{display:flex;align-items:center;justify-content:space-between;gap:8px 14px;flex-wrap:wrap}
+.cap,.kicker{font:650 12px/1.5 system-ui;text-transform:uppercase;letter-spacing:.11em;color:var(--dim)}
+.kicker{color:var(--rust)}
+a,output{color:var(--sea);text-underline-offset:.2em}
+h1,h2,.num{font-family:Georgia,serif;letter-spacing:-.02em;font-weight:normal;line-height:1.13;text-wrap:balance}
+h1{font-size:clamp(32px,4.6vw,50px);margin:6px 0 10px}
+h2{font-size:clamp(23px,3vw,30px);margin:4px 0 10px}
+p{max-width:81ch}
+header,footer,figcaption,.note,details{font-size:14px;color:var(--dim)}
+main>p{margin:0 0 20px}
+.experiment{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);
+ gap:clamp(20px,4.5vw,56px);border-top:1px solid var(--rule);padding:19px 0}
+.presets{gap:4px;justify-content:flex-start}
+button,input,summary{font:inherit;cursor:pointer}
+button{color:var(--ink);background:none;border:1px solid var(--rule);font-size:14px;
+ font-weight:550;min-height:38px;border-radius:6px;padding:4px 10px}
+button:hover{background:var(--mist)}
+button[aria-pressed=true]{color:var(--paper);background:var(--sea);border-color:var(--sea)}
+svg{display:block;width:100%;height:123px;overflow:visible}
+#arrows{display:grid;grid-template-columns:repeat(5,1fr);margin:0 calc(100% / 12)}
+#arrows button{padding:0;font:24px/1 system-ui;min-width:40px;justify-self:center}
+figcaption{margin:8px 0 9px}
+table{width:100%;border-spacing:0;font-size:15px}
+th,td{text-align:right;font-weight:normal;padding:7px 3px;border-bottom:1px solid var(--rule)}
+th:first-child{text-align:left;padding-left:0}
+thead th{color:var(--dim);font-size:14px}
+#roots{table-layout:fixed;margin:8px 0}
+#roots td,#roots th:not(:first-child){text-align:center;padding:2px 0}
+#roots th:first-child{width:29%;padding:2px 1px}
+#roots button{width:100%;border:0;font-size:15px;min-height:33px;padding:2px;white-space:nowrap}
+#roots th:first-child button{font-family:ui-monospace,monospace}
+#roots td[data-on]{background:var(--mist)}
+#roots td[data-active]{font-weight:770;box-shadow:inset 0 0 0 2px var(--sea);border-radius:4px}
+#roots td[data-sign="1"]{color:var(--blue)}
+#roots td[data-sign="-1"]{color:var(--rust)}
+.status{font-weight:600;min-height:3em}
+.field{margin-top:14px;gap:4px}
+input{width:100%;margin:0;accent-color:var(--sea);min-height:28px}
+output{font-weight:600}
+.num{font-size:clamp(34px,4vw,47px);color:var(--sea)}
+section p+p,details p{margin-top:9px}
+#decision{margin-top:12px}
+#decision b{display:block;margin-bottom:4px}
+#costs{margin:0 0 10px}
+#costs tr:first-child td{font-weight:670}
+details{margin-top:13px}
+footer{padding-top:12px;border-top:1px solid var(--rule)}
+code{color:var(--ink);font:14px/1.5 ui-monospace,monospace}
+@media(max-width:820px){.experiment{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:455px){
+ #roots th:first-child{width:30%}
+ #roots button,#roots td{font-size:13px}
+ .presets button{padding:4px 8px;font-size:13px}
+}
+@media(pointer:coarse){button,#arrows button,#roots button,input,summary{min-height:44px}}
+</style>
+<main>
+<header><span class="kicker">Campaign LIV · A common experiment</span>
+<a href="campaign54_bridge.md">Mathematical notes</a></header>
+<h1>What one swap reveals</h1>
+<p>Two populations of six-bit messages agree on every pair of bits. They can still need different codes.
+Try <b>One swap</b> to see a change that all six original readings miss.</p>
+<noscript>Enable JavaScript for the experiment or use the mathematical notes for the exact values.</noscript>
+<div class="experiment">
+<section>
+<h2>Which reading sees the change?</h2>
+<div class="presets" id="presets">
+<button>Original order</button><button>One swap</button><button>Two swaps</button>
+</div>
+<figure>
+<svg id="arcs" role="img"></svg>
+<div id="arrows"></div>
+<figcaption>Swap adjacent labels with the arrows. Start at the marked position and wrap around.
+The three filled labels form the second half of the reading.</figcaption>
+</figure>
+<table id="roots" aria-label="Signed sums of offsets by matching and starting position">
+<thead><tr><th scope="col">Pairs / start</th></tr></thead><tbody></tbody></table>
+<p class="note">Choose the three pairs and the starting position. Each entry sums the Collatz offsets with signs from the chosen pairs. One order reveals three independent directions out of five.</p>
+</section>
+<section>
+<h2>What does the distinction buy?</h2>
+<div role="status">
+<p class="cap">Mean offset gap &nbsp; P+ − P−</p>
+<p class="num" id="gap"></p>
+<p class="status" id="seen"></p>
+</div>
+<div class="field">
+<label for="magnitude">Prior strength <i>t</i></label>
+<output for="magnitude" id="strength"></output>
+<input id="magnitude" type="range" min="0" max="19" value="15" step="1">
+</div>
+<table id="costs" aria-label="Minimum mean protected supplement in bits">
+<thead><tr><th scope="col">Sender sees</th><th scope="col">P+ known</th><th scope="col">P− known</th></tr></thead>
+<tbody></tbody></table>
+<p class="note">Mean extra bits on schedule <code>01122303324</code> after choosing a code for each population. Both deletions affect the eleven original bits. The prefix word is protected.</p>
+<p id="decision" aria-live="polite"></p>
+<details><summary>Inspect the two one-bit classes</summary>
+<p id="short"></p>
+<p>The other messages split into two classes costing two bits each. Changing the reading order changes what we can learn about the prior. It leaves the transmission schedule fixed.</p>
+</details>
+<details><summary>How the experiment works</summary>
+<p>Of the twenty weight-three masks, eight select one label in every displayed pair.
+Give each such mask a sign <i>z</i> by multiplying +1 for each smaller member and −1 for each larger member.
+Use zero elsewhere. The two probabilities are (1 ± <i>t z</i>)/20.</p>
+<p id="signs"></p>
+<p>In reading order, each 1 marks an odd accelerated step and each 0 an even step.
+Starting at zero, update the offset at a 1 in position <i>i</i> to three times its value plus 2<sup><i>i</i></sup>.
+The signed sum is 16 times the sign of the second half.</p>
+<p>For each sender observation, join messages sharing a damaged receipt and group equal observations.
+Enumerate independent one-bit classes and check that two more colours cover the remainder. The largest class mass attains the prefix bound throughout these controls.</p>
+</details>
+</section>
+</div>
+<footer><span>Exact population means. Estimation and installation have separate costs.</span>
+<a href="campaign54_digits.md">Digit prices</a><a href="campaign54_plan.md">Proposed scope</a></footer>
+</main>
+<script>
+"use strict";
+const by = id => document.getElementById(id);
+const range = n => Array.from({length:n}, (_,i) => i);
+const expect = (ok,why) => {if (!ok) throw Error(why)};
+const six = range(6);
+const masks = range(64).filter(m => six.reduce((w,i) => w + (m>>i & 1),0) === 3);
+const pairs = ["012345","012534","031245","051234","051423"].map(s =>
+    [0,2,4].map(i => [+s[i],+s[i+1]]));
+const directions = pairs.map(row => masks.map(u =>
+    row.reduce((z,[a,b]) => z * ((u>>a & 1) - (u>>b & 1)),1)));
+const sum = a => a.reduce((s,x) => s+x,0);
+const format = x => String(x).replace("-","−");
+const signed = x => (x>0 ? "+" : "") + format(x);
+function measure(order) {
+  return six.map(start => {
+    const read = order.slice(start).concat(order.slice(0,start));
+    const offsets = masks.map(m => read.reduce((b,j,i) => m>>j & 1 ? 3*b + 2**i : b,0));
+    const address = masks.indexOf(sum(read.slice(3).map(i => 1<<i)));
+    return directions.map(z => {
+      const value = sum(offsets.map((b,i) => b*z[i]));
+      expect(value === 16*z[address], "Wrong half in the offset identity");
+      return value;
+    });
+  });
+}
+
+// Independent sets in the quotient by the sender's observation. Each vertex
+// stores its original physical messages. Candidate weights are in 1/400 units.
+const words = masks.map(m => [..."01122303324"].map(i => m>>i & 1).join(""));
+const receipts = new Map(), edges = new Set();
+words.forEach((s,i) => {
+  for (let a=0;a<11;a++) for (let b=a+1;b<11;b++) {
+    const r = s.slice(0,a) + s.slice(a+1,b) + s.slice(b+1);
+    if (!receipts.has(r)) receipts.set(r,new Set());
+    for (const j of receipts.get(r)) if (j!==i) edges.add(20*j+i);
+    receipts.get(r).add(i);
+  }
+});
+expect(edges.size===24 && receipts.size===218, "Unexpected channel");
+function classes(mod) {
+  const values = words.map((w,i) => mod ? parseInt(w,2)%mod : i);
+  const names = [...new Set(values)];
+  const group = values.map(x => names.indexOf(x));
+  const graph = names.map(() => 0);
+  for (const e of edges) {
+    const a=group[Math.floor(e/20)], b=group[e%20];
+    expect(a!==b,"Ambiguous residue");
+    graph[a] |= 1<<b;
+    graph[b] |= 1<<a;
+  }
+  const all = (1<<graph.length)-1;
+  const bit = v => 31-Math.clz32(v & -v);
+  function bipartite(remaining) {
+    const color = names.map(() => -1);
+    while (remaining) {
+      const i=bit(remaining), stack=[i];
+      color[i]=0;
+      while (stack.length) {
+        const a=stack.pop();
+        remaining &= ~(1<<a);
+        for (let rest=graph[a] & remaining;rest;rest &= rest-1) {
+          const b=bit(rest);
+          if (color[b]===color[a]) return false;
+          if (color[b]===-1) {color[b]=1-color[a];stack.push(b)}
+        }
+      }
+    }
+    return true;
+  }
+  const found=[];
+  function visit(chosen,available) {
+    const ids = range(20).filter(i => chosen>>group[i] & 1);
+    found.push({ids,valid:bipartite(all^chosen),delta:directions.map(z => sum(ids.map(i=>z[i])))});
+    while (available) {
+      const i=bit(available);
+      available &= available-1;
+      visit(chosen | (1<<i), available & ~graph[i]);
+    }
+  }
+  visit(0,all);
+  return found;
+}
+const tables = [0,9,15].map(classes);
+expect(String(tables.map(t => t.length))==="9604,74,210", "Independent sets");
+function best(table,d,k) {
+  let bound=0, score=-1, ids=[];
+  for (const row of table) {
+    const w=20*row.ids.length+k*row.delta[d];
+    bound=Math.max(bound,w);
+    if (row.valid && w>score) {score=w; ids=row.ids}
+  }
+  expect(bound===score,"The one-bit bound was inconclusive");
+  return {bill:800-score,short:ids.map(i=>masks[i])};
+}
+
+const buttons = (container,n,action) => range(n).map(i => {
+  const b=document.createElement("button");
+  b.onclick=()=>action(i);
+  container.append(b);
+  return b;
+});
+const presets=["012345","012435","014235"];
+let order=six.slice(), d=0, start=1;
+function choose(b,on) {b.setAttribute("aria-pressed",on)}
+const presetButtons = [...by("presets").querySelectorAll("button")];
+presetButtons.forEach((b,j) => b.onclick=()=>{
+  order=[...presets[j]].map(Number);
+  start=1;
+  draw();
+});
+const swaps=buttons(by("arrows"),5,i=>{
+  [order[i],order[i+1]]=[order[i+1],order[i]];
+  draw();
+});
+function head(row) {
+  const cell=document.createElement("th");
+  row.append(cell);
+  return cell;
+}
+const rootTable=by("roots");
+const roots=six.map(i=>{
+  const col=head(rootTable.tHead.rows[0]);
+  col.scope="col";
+  const [b]=buttons(col,1,()=>{start=i;draw()});
+  b.textContent=i;
+  b.setAttribute("aria-label","Start at position "+i);
+  return b;
+});
+const labels = pairs.map((p,j)=>{
+  const row = rootTable.tBodies[0].insertRow();
+  const cell=head(row);
+  cell.scope="row";
+  const [b]=buttons(cell,1,()=>{d=j;draw()});
+  b.textContent=p.map(pair=>pair.join("")).join(" ");
+  b.setAttribute("aria-label","Pairs "+p.map(x=>x.join(" and ")).join(", "));
+  six.forEach(()=>row.insertCell());
+  return b;
+});
+const prices = ["Full message","Word mod 9","Word mod 15"].map(name=>{
+  const row=by("costs").tBodies[0].insertRow();
+  const h=head(row);
+  h.scope="row";
+  h.textContent=name;
+  return [row.insertCell(),row.insertCell()];
+});
+function diagram() {
+  const svg=by("arcs"), w=svg.getBoundingClientRect().width;
+  const x=i=>(i+.5)*w/6;
+  const last = order.map((u,i)=>(6+i-start)%6>=3);
+  const r=Math.min(w/15,19);
+  svg.replaceChildren();
+  svg.setAttribute("aria-label","Order "+order.join(", ")+". Starting position "+start+
+    ". Second half contains "+order.filter((_,i)=>last[i]).join(", ")+".");
+  function add(tag,attrs,content="") {
+    const el=document.createElementNS("http://www.w3.org/2000/svg",tag);
+    for(const [k,v] of Object.entries(attrs)) el.setAttribute(k,v);
+    el.textContent=content;
+    svg.append(el);
+  }
+  pairs[d].forEach(([a,b],j)=>{
+    const u=order.indexOf(a),v=order.indexOf(b);
+    const y=43-9*Math.abs(u-v);
+    add("path",{d:"M "+x(u)+" 82 C "+x(u)+" "+y+" "+x(v)+" "+y+" "+x(v)+" 82",
+       fill:"none",stroke:["var(--rust)","var(--blue)","var(--sea)"][j],"stroke-width":2.4});
+  });
+  order.forEach((label,i)=>{
+    const cx=x(i), fill=last[i]?"var(--sea)":"var(--paper)";
+    add("circle",{cx,cy:81,r,fill,stroke:"var(--sea)","stroke-width":1.5});
+    add("text",{x:cx,y:87,fill:last[i]?"var(--paper)":"var(--ink)",
+       "text-anchor":"middle","font-size":18,"font-weight":600},label);
+  });
+  add("text",{x:x(start),y:117,"text-anchor":"middle",fill:"var(--rust)",
+    "font-size":13,"font-weight":650},"start");
+}
+function draw() {
+  const k=Number(by("magnitude").value);
+  const mat=measure(order), v=mat[start][d];
+  by("strength").textContent=(k/20).toFixed(2);
+  by("magnitude").setAttribute("aria-valuetext",String(k/20));
+  presetButtons.forEach((b,j)=>choose(b,order.join("")===presets[j]));
+  swaps.forEach((b,i)=>{
+    b.textContent="↔";
+    b.setAttribute("aria-label","Swap "+order[i]+" with "+order[i+1]);
+  });
+  roots.forEach((b,j)=>choose(b,j===start));
+  labels.forEach((b,j)=>{
+    choose(b,j===d);
+    six.forEach(i=>{
+      const c=rootTable.tBodies[0].rows[j].cells[i+1];
+      c.textContent=signed(mat[i][j]);
+      c.dataset.sign=Math.sign(mat[i][j]);
+      c.toggleAttribute("data-on",i===start || j===d);
+      c.toggleAttribute("data-active",i===start && j===d);
+    });
+  });
+  diagram();
+  const visible=six.filter(i=>mat[i][d]!==0);
+  by("gap").textContent=signed(v*k/200);
+  by("seen").textContent=!k?"The two populations are identical."
+    :!visible.length?"Every starting position misses this change."
+    :v?"This reading distinguishes the two populations."
+    :"This reading misses the change. Try position "+visible[0]+".";
+  const costs=tables.map(t=>[best(t,d,k),best(t,d,-k)]);
+  costs.forEach((row,j)=>row.forEach((a,i)=>prices[j][i].textContent=format(a.bill/400)));
+  const [plus,minus]=costs[0];
+  const diff=600-Math.max(plus.bill,minus.bill);
+  const description=document.createElement("b");
+  description.textContent="The best common code costs 1.5 extra bits.";
+  by("decision").replaceChildren(description,diff>0
+     ?"Knowing which population is present saves "+format(diff/400)+" bits per message."
+     :"The same code is optimal for both populations.");
+  const list=a=>a.join(", ");
+  by("short").textContent="For P+ use masks "+list(plus.short)+". For P− use "+list(minus.short)+".";
+  const at=s=>list(masks.filter((u,i)=>directions[d][i]===s));
+  by("signs").textContent="Positive masks are "+at(1)+". Negative masks are "+at(-1)+".";
+}
+by("magnitude").oninput=draw;
+window.addEventListener("resize",diagram);
+draw();
+</script>
+</html>

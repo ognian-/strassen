@@ -24,6 +24,10 @@ Every campaign report from LII onward ends with a
   including a [sharp guard of 70 for the minimum](composition/campaign53_guard.md).
   See the [replay](composition/fiftythree/protocol.md), [omissions and corrections](composition/campaign53.md#research-omissions-and-constraints)
   and [Campaign LIV plan](composition/campaign54_plan.md).
+  The [proposed extensions](composition/campaign54_plan.md#proposed-additions-after-liii)
+  connect counted histories, protected digits and Hodge classes in
+  [one example](composition/campaign54_bridge.md) with an
+  [interactive six-label comparison](composition/campaign54_bridge.html).
 
 - [Campaign LII](composition/campaign52.md) proves that optimal reduction
   can require a merge across every edge, with identical product counts

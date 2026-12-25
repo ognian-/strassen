@@ -1,0 +1,577 @@
+{
+  "events": [
+    [
+      19,
+      2
+    ],
+    [
+      69,
+      3
+    ],
+    [
+      281,
+      5
+    ],
+    [
+      710,
+      7
+    ],
+    [
+      2375,
+      11
+    ],
+    [
+      3893,
+      13
+    ]
+  ],
+  "first": [
+    2,
+    15,
+    825,
+    725,
+    1925,
+    2275,
+    425
+  ],
+  "fixed_starts": 3969,
+  "last_tie": [
+    2283,
+    3789
+  ],
+  "peak_bits": 73,
+  "priority_tests": 19976,
+  "steps": 4096,
+  "triple": {
+    "deletion_counts": [
+      12,
+      11,
+      454
+    ],
+    "indices": [
+      1,
+      1,
+      12
+    ],
+    "minimum_excess": 1,
+    "offsets": [
+      0,
+      2,
+      4
+    ],
+    "starts": 3969,
+    "ties": 477,
+    "witnesses": [
+      15,
+      67,
+      27
+    ]
+  },
+  "unique_rules": 92,
+  "windows": [
+    {
+      "caps": {
+        "events": 1,
+        "exponents": 12,
+        "joint": 1,
+        "rules": 1
+      },
+      "classes": {
+        "cap": 250,
+        "enabled": 35,
+        "events": 2,
+        "exponents": 7,
+        "joint": 15,
+        "live": 68,
+        "raw": 4096,
+        "rules": 14
+      },
+      "collisions": {
+        "cap": {
+          "events": null,
+          "exponents": [
+            18,
+            68,
+            1
+          ],
+          "rules": null
+        },
+        "enabled": {
+          "events": null,
+          "exponents": [
+            18,
+            68,
+            1
+          ],
+          "rules": null
+        },
+        "live": {
+          "events": null,
+          "exponents": [
+            18,
+            68,
+            1
+          ],
+          "rules": null
+        }
+      },
+      "fixed_cap": 1,
+      "fixed_joint": 15,
+      "h": 1,
+      "windows": 4096
+    },
+    {
+      "caps": {
+        "events": 2,
+        "exponents": 12,
+        "joint": 2,
+        "rules": 2
+      },
+      "classes": {
+        "cap": 625,
+        "enabled": 35,
+        "events": 3,
+        "exponents": 13,
+        "joint": 25,
+        "live": 68,
+        "raw": 4095,
+        "rules": 23
+      },
+      "collisions": {
+        "cap": {
+          "events": null,
+          "exponents": [
+            67,
+            279,
+            2
+          ],
+          "rules": null
+        },
+        "enabled": {
+          "events": [
+            11,
+            17,
+            2
+          ],
+          "exponents": [
+            11,
+            17,
+            2
+          ],
+          "rules": [
+            11,
+            17,
+            2
+          ]
+        },
+        "live": {
+          "events": [
+            17,
+            128,
+            2
+          ],
+          "exponents": [
+            17,
+            67,
+            2
+          ],
+          "rules": [
+            0,
+            19,
+            2
+          ]
+        }
+      },
+      "fixed_cap": 2,
+      "fixed_joint": 25,
+      "h": 2,
+      "windows": 4095
+    },
+    {
+      "caps": {
+        "events": 2,
+        "exponents": 12,
+        "joint": 4,
+        "rules": 4
+      },
+      "classes": {
+        "cap": 1860,
+        "enabled": 35,
+        "events": 5,
+        "exponents": 25,
+        "joint": 53,
+        "live": 68,
+        "raw": 4093,
+        "rules": 49
+      },
+      "collisions": {
+        "cap": {
+          "events": null,
+          "exponents": [
+            277,
+            706,
+            4
+          ],
+          "rules": null
+        },
+        "enabled": {
+          "events": [
+            9,
+            15,
+            4
+          ],
+          "exponents": [
+            9,
+            15,
+            4
+          ],
+          "rules": [
+            9,
+            15,
+            4
+          ]
+        },
+        "live": {
+          "events": [
+            16,
+            127,
+            3
+          ],
+          "exponents": [
+            15,
+            65,
+            4
+          ],
+          "rules": [
+            0,
+            19,
+            2
+          ]
+        }
+      },
+      "fixed_cap": 4,
+      "fixed_joint": 53,
+      "h": 4,
+      "windows": 4093
+    },
+    {
+      "caps": {
+        "events": 2,
+        "exponents": 12,
+        "joint": 8,
+        "rules": 8
+      },
+      "classes": {
+        "cap": 3592,
+        "enabled": 35,
+        "events": 9,
+        "exponents": 49,
+        "joint": 156,
+        "live": 68,
+        "raw": 4089,
+        "rules": 151
+      },
+      "collisions": {
+        "cap": {
+          "events": null,
+          "exponents": [
+            2367,
+            3885,
+            8
+          ],
+          "rules": null
+        },
+        "enabled": {
+          "events": [
+            7,
+            13,
+            6
+          ],
+          "exponents": [
+            7,
+            13,
+            6
+          ],
+          "rules": [
+            7,
+            13,
+            6
+          ]
+        },
+        "live": {
+          "events": [
+            11,
+            37,
+            8
+          ],
+          "exponents": [
+            11,
+            37,
+            8
+          ],
+          "rules": [
+            0,
+            19,
+            2
+          ]
+        }
+      },
+      "fixed_cap": 8,
+      "fixed_joint": 156,
+      "h": 8,
+      "windows": 4089
+    },
+    {
+      "caps": {
+        "events": 3,
+        "exponents": 12,
+        "joint": 12,
+        "rules": 12
+      },
+      "classes": {
+        "cap": 4081,
+        "enabled": 35,
+        "events": 17,
+        "exponents": 97,
+        "joint": 567,
+        "live": 68,
+        "raw": 4081,
+        "rules": 565
+      },
+      "collisions": {
+        "cap": {
+          "events": null,
+          "exponents": null,
+          "rules": null
+        },
+        "enabled": {
+          "events": [
+            7,
+            13,
+            6
+          ],
+          "exponents": [
+            7,
+            13,
+            6
+          ],
+          "rules": [
+            7,
+            13,
+            6
+          ]
+        },
+        "live": {
+          "events": [
+            4,
+            26,
+            15
+          ],
+          "exponents": [
+            4,
+            26,
+            15
+          ],
+          "rules": [
+            0,
+            19,
+            2
+          ]
+        }
+      },
+      "fixed_cap": 12,
+      "fixed_joint": 567,
+      "h": 16,
+      "windows": 4081
+    },
+    {
+      "caps": {
+        "events": 6,
+        "exponents": 12,
+        "joint": 13,
+        "rules": 13
+      },
+      "classes": {
+        "cap": 4065,
+        "enabled": 35,
+        "events": 33,
+        "exponents": 180,
+        "joint": 2316,
+        "live": 68,
+        "raw": 4065,
+        "rules": 2316
+      },
+      "collisions": {
+        "cap": {
+          "events": null,
+          "exponents": null,
+          "rules": null
+        },
+        "enabled": {
+          "events": [
+            7,
+            13,
+            6
+          ],
+          "exponents": [
+            7,
+            13,
+            6
+          ],
+          "rules": [
+            7,
+            13,
+            6
+          ]
+        },
+        "live": {
+          "events": [
+            0,
+            19,
+            19
+          ],
+          "exponents": [
+            0,
+            19,
+            19
+          ],
+          "rules": [
+            0,
+            19,
+            2
+          ]
+        }
+      },
+      "fixed_cap": 13,
+      "fixed_joint": 2296,
+      "h": 32,
+      "windows": 4065
+    },
+    {
+      "caps": {
+        "events": 11,
+        "exponents": 12,
+        "joint": 14,
+        "rules": 14
+      },
+      "classes": {
+        "cap": 4033,
+        "enabled": 35,
+        "events": 79,
+        "exponents": 326,
+        "joint": 3964,
+        "live": 68,
+        "raw": 4033,
+        "rules": 3964
+      },
+      "collisions": {
+        "cap": {
+          "events": null,
+          "exponents": null,
+          "rules": null
+        },
+        "enabled": {
+          "events": [
+            7,
+            13,
+            6
+          ],
+          "exponents": [
+            7,
+            13,
+            6
+          ],
+          "rules": [
+            7,
+            13,
+            6
+          ]
+        },
+        "live": {
+          "events": [
+            0,
+            19,
+            19
+          ],
+          "exponents": [
+            0,
+            19,
+            19
+          ],
+          "rules": [
+            0,
+            19,
+            2
+          ]
+        }
+      },
+      "fixed_cap": 13,
+      "fixed_joint": 3900,
+      "h": 64,
+      "windows": 4033
+    },
+    {
+      "caps": {
+        "events": 12,
+        "exponents": 12,
+        "joint": 13,
+        "rules": 13
+      },
+      "classes": {
+        "cap": 3969,
+        "enabled": 35,
+        "events": 148,
+        "exponents": 582,
+        "joint": 3969,
+        "live": 68,
+        "raw": 3969,
+        "rules": 3969
+      },
+      "collisions": {
+        "cap": {
+          "events": null,
+          "exponents": null,
+          "rules": null
+        },
+        "enabled": {
+          "events": [
+            7,
+            13,
+            6
+          ],
+          "exponents": [
+            7,
+            13,
+            6
+          ],
+          "rules": [
+            7,
+            13,
+            6
+          ]
+        },
+        "live": {
+          "events": [
+            0,
+            19,
+            19
+          ],
+          "exponents": [
+            0,
+            19,
+            19
+          ],
+          "rules": [
+            0,
+            19,
+            2
+          ]
+        }
+      },
+      "fixed_cap": 13,
+      "fixed_joint": 3969,
+      "h": 128,
+      "windows": 3969
+    }
+  ]
+}

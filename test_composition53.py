@@ -66,7 +66,8 @@ class Campaign53(unittest.TestCase):
         before = identifiers(ROOT / "campaign53_plan.md")
         self.assertEqual(len(before), 52)
         for doc in (report, ROOT / "campaign54_plan.md"):
-            self.assertEqual(before, identifiers(doc))
+            additions = set() if doc == report else {"hodge", "primegame"}
+            self.assertEqual(before | additions, identifiers(doc))
             seen = set()
             linked = set()
             for line in doc.read_text().splitlines():
