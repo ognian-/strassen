@@ -36,6 +36,8 @@ REQUIRES = {
     "latepilot": ("strides",),
     "datefront": ("dateadvice",),
     "partial": ("steertapes",),
+    "installs": ("direct", "arrivals", "obligations"),
+    "lifetimes": ("restarts",),
     "obligations": ("silence",),
     "lastletter": ("lookahead",),
     "lookahead": ("obligations", "silence", "separations"),
