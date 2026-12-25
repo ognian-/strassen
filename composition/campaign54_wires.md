@@ -199,4 +199,3 @@ Thus the set would have to be an affine basis. A nonzero combination of its char
 With exactly ten marks the remaining six slots are three pairs. No pair can be balanced by the zero complementary pairing. Its complementary difference would vanish on every isolated group and also on every unused position, impossible for two distinct characters. The three dominant characters have two independent differences. Their sign patterns force the four row groups into the four cosets of the common two-space. Every position is used because an unbalanced complementary difference never vanishes. Each group's weights are proportional there to a combination of two characters. Thus its Walsh support has size at most eight. This also fails.
 
 Together with [LIII](campaign53_wires.md) the rational four-copy interval is therefore **44–50**. The next open product here is $5\cdot10$. The exclusions concern exact restrictions, with no auxiliary wire and no limit of maps.
-
