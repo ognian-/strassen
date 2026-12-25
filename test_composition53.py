@@ -239,6 +239,166 @@ class Campaign53(unittest.TestCase):
             )
         self.assertEqual(len(saved("degree")["obstructions"][0]["allowed"]), 6)
 
+    def test_jones_slices(self):
+        import sympy as sp
+
+        from composition import jones_degree as jd
+        from composition.fiftythree.atlas import cubic, quadratic, quartic
+
+        d = saved("degree")
+        a, u, y = jd.a, jd.u, jd.y
+        t = 4 * jd.d * (u + jd.d)
+        tail = sp.sympify(d["overlap"]["tail"])
+        for h in (2, 3, 4):
+            w = u**4 * t
+            if h == 2:
+                got = w * w - t * t + 1
+            elif h == 3:
+                got = (w + t) * (w + t - 2 * t) + 1
+            else:
+                got = (u**8 - 1) * t**2 + 1
+            self.assertEqual(sp.expand(tail - got), 0)
+        self.assertEqual(
+            sp.expand(
+                jd.ORIGINAL[10].subs({u: 0, jd.d: 0, jd.x: 0})
+                - ((a * a - 1) * jd.n**2 + 1)
+            ),
+            0,
+        )
+        for f, g, L in d["overlap"]["cubic"]:
+            self.assertEqual(
+                set(map(tuple, L)),
+                {
+                    (i, j, m, i * g + j * f + m)
+                    for i, j, m in product(range(4), repeat=3)
+                    if i + j + m <= 3 and i * g + j * f + m >= 12
+                },
+            )
+        for cert in d["core"]:
+            D = cert["degree"]
+            m = len(cert["letters"])
+            self.assertEqual(sum(f[1] for f in cert["cones"]), Q(cert["volume"]) * D**m)
+            if D == 2:
+                self.assertEqual(
+                    (cert["checked"], cert["allowed"]), (comb(73, 10) - 1, [])
+                )
+            else:
+                self.assertEqual(max(map(len, cert["allowed"])), 3)
+                self.assertEqual(cert["checked"], comb(15, 6) - 7)
+            for I, w, t in cert["cones"]:
+                V = sp.Matrix(cert["points"])
+                self.assertEqual(abs(V[I, :].det()), w)
+                self.assertTrue(all(v <= w for v in V * sp.Matrix(t)))
+        for result, constructor in zip(
+            d["overlap"]["ranks"], (quadratic, cubic, quartic), strict=True
+        ):
+            F, _ = constructor()
+            shots = []
+            for keep, override in [("du", {y: u + jd.d}), ("abelnprsty", {})]:
+                # Project a fully expanded coordinate onto monomials of degree
+                # at least two by removing its value and differential at zero.
+                z = {s: 0 for s in jd.INPUTS if str(s) not in keep}
+                z.update(override)
+                R = {}
+                for x, b in F.items():
+                    R[x] = b.xreplace(R)
+                ex = [sp.expand(v.xreplace(z)) for v in R.values()]
+                zero = {s: 0 for s in jd.INPUTS}
+                ex = [
+                    v
+                    - v.xreplace(zero)
+                    - sum(s * sp.diff(v, s).xreplace(zero) for s in jd.INPUTS)
+                    for v in ex
+                ]
+                # Independent rational probes certify the lower ranks. The
+                # generated intersection rows must be in both sampled spans.
+                rows = []
+                from random import Random
+
+                rng = Random(353 + len(keep))
+                for _ in range(20):
+                    z = {s: rng.randrange(1, 20) for s in jd.INPUTS}
+                    rows.append([w.xreplace(z) for w in ex])
+                shots.append(sp.Matrix(rows))
+            A, B = shots
+            self.assertEqual(
+                [A.rank(), B.rank(), A.col_join(B).rank()], result["ranks"]
+            )
+            C = sp.Matrix(result["common"])
+            self.assertEqual(C.rows, A.rank() + B.rank() - A.col_join(B).rank())
+            if C.rows:
+                self.assertEqual(C.rank(), C.rows)
+                for Y in shots:
+                    self.assertEqual(Y.col_join(C).rank(), Y.rank())
+
+    def test_jones_sign(self):
+        from math import isqrt
+
+        import sympy as sp
+
+        from composition import jones_degree as jd
+        from composition.fiftythree.atlas import quadratic
+        from composition.fiftythree.degree import shift_price
+
+        d = saved("degree")["sign_cost"]
+        fixed = [s for s in quadratic()[0] if str(s) in d["fixed"]]
+        self.assertEqual(len(fixed), 12)
+        # Reconstruct the changed terms with independent symbols for the two shifts.
+        p, q = sp.symbols("alpha beta")
+        g, readings = quadratic()
+        _, _, U, T, _, _, _, _, _, V, W, H, _, _, _ = g
+        self.assertEqual(set(g) - set(fixed), {V, W, H})
+        env = {str(s): s for s in g} | {"alpha": p, "mu": q}
+
+        def unpack(f):
+            return sp.sympify(f.replace("lambda", "alpha"), locals=env)
+
+        inst = {}
+        for v in fixed:
+            inst[v] = g[v].xreplace(inst)
+        inst[V] = unpack(d["new"][0]).xreplace(inst)
+        inst[W] = unpack(d["new"][1]).xreplace(inst)
+        self.assertEqual(
+            sp.expand(unpack(d["readout"]).xreplace(inst) - jd.ORIGINAL[10]), 0
+        )
+        self.assertEqual(
+            sp.expand(inst[W] - (g[W] - g[H] + p * T + q * V).xreplace(inst)), 0
+        )
+        self.assertEqual(inst[V], inst[U] * inst[T])
+        self.assertFalse(
+            any(f.has(H, V, W) for i, f in enumerate(readings, 1) if i != 11)
+        )
+        for B, exact, real, exact0, real0 in d["grid"]:
+            self.assertEqual(exact, shift_price(B))
+            self.assertEqual(real, shift_price(B, real=True))
+            self.assertEqual(exact0, shift_price(B, constant=True))
+            self.assertEqual(real0, shift_price(B, constant=True, real=True))
+            # The continuous inequality is checked at the vertex of t^2+(q-B)t+B+p.
+            for c, has_v in [(real, True), (real0, False)]:
+
+                def ok(h, b=B, v=has_v):
+                    return max(b - h * v, 0) ** 2 <= 4 * (b + h)
+
+                self.assertTrue(ok(c))
+                if c:
+                    self.assertFalse(ok(c - 1))
+        for B in [*range(500), 1000, 10**6]:
+            numerators = [(B * (u * u - 1) - u**4, u * u) for u in range(isqrt(B) + 2)]
+            for constant in [True, False]:
+                cost = max(
+                    [0]
+                    + [
+                        (n + (0 if constant else z)) // (1 if constant else 1 + z)
+                        for n, z in numerators
+                    ]
+                )
+                self.assertEqual(shift_price(B, constant=constant), cost)
+        self.assertEqual([shift_price(5, real=h) for h in (False, True)], [0, 1])
+        self.assertEqual(shift_price(1000), 912)
+        self.assertEqual(shift_price(1000, constant=True), 248744)
+        with self.assertRaises(ValueError):
+            shift_price(-1)
+
     def test_projection_degree_five(self):
         import sympy as sp
 

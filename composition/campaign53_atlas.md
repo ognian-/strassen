@@ -124,6 +124,129 @@ At $D=3$ retain just the first five leading monomials on their seven letters. Vo
 
 An additional exponent $v$ at price one sees, for each such facet, a pyramid of normalized volume $\max(0,Dv t-w)/D^n$. Visible pyramids outside the old hull have disjoint interiors, since rays from the added point enter the hull first on a unique facet away from ties. Within a tied facet the bases have disjoint interiors by the perturbation check. Thus summing $\max(w,Dv t)/D^n$ gives a certified lower bound, sufficient even without a completeness assumption on the facet list. To prune a prefix of a sorted monomial, give every remaining letter the smallest coefficient still possible in each individual normal. This only lowers the sum. The [records](../artifacts/campaign53/degree.json) cover 2,704,143 exponents with 114 simplices and 11,432 with 19 simplices, respectively.
 
+### How much sharing is necessary across input slices?
+
+[Coefficients and degree certificates](../artifacts/campaign53/degree.json) · [Exact calculation](fiftythree/degree.py)
+
+An auxiliary can serve several readings, and changing its name or adding an affine expression can obscure this. Here is a measure invariant under invertible affine changes of the installed coordinates. On a given input slice, substitute every definition. For each nonlinear monomial record its row of coefficients across the $h$ coordinates. Let $V$ be the row span over the rationals. A linear combination of coordinates is affine on this slice exactly when its coefficient vector annihilates $V$.
+
+The minimum possible $\dim V$ on a slice is at least the minimum number of auxiliaries needed there with signed rational polynomials. Indeed remove any coordinate dependent modulo affine expressions on its predecessors, in installation order, by substituting the affine expression in all later equations. Readout degrees do not increase and exactly $\dim V$ coordinates remain. For two slices $A,B$ the **intersection dimension** satisfies
+$$
+     \dim(V_A\cap V_B)=\dim V_A+\dim V_B-\dim(V_A+V_B)
+                      \ \ge\ \dim V_A+\dim V_B-h .
+$$
+All fixed inputs below, including $k$, are zero. The two slices meet only at the origin.
+
+* On $A$ keep $u,d$ free and set $y=u+d$.
+* On $B$ keep $a,b,e,\ell,n,p,r,s,t,y$ free.
+
+| Cap | Minimum on $A$ | Lower bound on $B$ | Minimum size if the row spaces are disjoint, lower bound | Current construction, dimensions on $A$, $B$, intersection |
+|---:|---:|---:|---:|---|
+| 2 | 4 | 7 | 11 | 5, 10, 2 |
+| 3 | 3 | 3 | 6 | 3, 4, 1 |
+| 4 | 2 | 2 | 4 | 2, 2, 0 |
+
+In particular a quartic improvement to three, or a cubic improvement to five, must have a common nonlinear coefficient direction on these two slices. At nine quadratics at least two such directions are necessary. The current quartic attains the disjoint lower bound. On the cubic program the common direction is the coordinate $W$. On the quadratic program the two are $Y=y^2$ and $W=aT+UV$. On $A$ the latter carries the high part of 11. On $B$ it supplies $an$. These claims concern intersections of coefficient spaces. Individual shared gate counts depend on the chosen basis.
+
+**Slice $A$.** Only 11 has degree above two. Its value is
+$$
+       1+16d^2(u+d)^2(u^8-1).
+$$
+Write $T=4d(u+d)$. At cap two store $U=u^2,T,V=UT,W=UV$ and use $W^2-T^2+1$. At cap three store $U,V,W=UV+T$, with $T$ inlined, and use $W(W-2T)+1$. At four store $u^4,T$. Each construction has nonnegative values.
+
+For the converse the degree-twelve top term has multiplicities $8,2,2$ on the three distinct linear forms $u,d,u+d$. At cap four, a single installed polynomial has degree at most four. If its degree is three, only a fourth power can supply degree twelve. If four, eliminate the fourth power and the cubic times a linear form in descending degree. Only a cube remains at degree twelve. Both are impossible.
+
+At cap three, take two coordinates $F,G$ with respective substituted degrees $f,g$. Ignore affine gates. We need $g\ge4$ and $f=2$ or 3. Check terms $G^iF^j$ times an input form of degree $l$ with $i+j+l\le3$. At any possible degree above twelve there is at most one triple, so the coefficient must vanish, successively from the top. The following table gives all possibilities for degree twelve after imposing the definition of $G$. Subscripts on polynomials denote top homogeneous parts.
+
+| $f$ | $g$ | Possible leading term up to scale |
+|---|---|---|
+| 2 or 3 | 4 | $G_4^3$ |
+| 2 | 5 | $F_2^5 L^2$ for a linear form $L$, since $G_5=F_2^2 L$ |
+| 2 | 6 | $F_2^6$ |
+| 3 | 5 or 7 | none |
+| 3 | 6 or 9 | $F_3^4$ |
+
+For $f=3$ a gate of degree eight cannot occur, since the only term above seven is $F^3$. The [triple list](../artifacts/campaign53/degree.json) includes all higher degrees. The multiplicities exclude every displayed power. For $F_2^5 L^2$, even the required fifth power of a quadratic is impossible since only $u$ has multiplicity at least five, and its multiplicity is less than ten.
+
+At cap two with three coordinates the first has degree two. A second of degree at most two gives final readout degree at most eight. If the second has degree three the third must have degree six with top part the square of the second's top part. This gives a fourth power. If the second has degree four it starts with the square of the first top part. The third must have degree six or eight. Its top term is then proportional to the third or fourth power of the first top part. In either case the only way to reach twelve gives the sixth power of that quadratic. These possibilities also fail.
+
+**Slice $B$.** Reading 11 now gives $(a^2-1)n^2+1$. At four the two coordinates $e^2(a+1)$ and $ry^2$ suffice. A single gate would have degree $f=2,3,4$. For degree two the eighth-degree part of 7 would be a fourth power, impossible. For degree three, 7 requires its cubic top part squared times a quadratic. For degree four, 7 requires the square of its top part. In both cases the sixth-degree part of 5 must also be divisible by the gate's top part, by eliminating higher powers from the readout in descending degree. The common monomial divisor of $a^2e^4$ and $a^2r^2y^4$ has degree at most two.
+
+At three, $a^2,e^2,ry^2$ suffice. To exclude two gates, apply the preceding volume argument to 5, 6, 7, 9 and 11. On the smaller slice keeping only $a,e,\ell,n,r,y$ the normalized volume is $1526/243$. The [ten simplices](../artifacts/campaign53/degree.json) exclude all price-one leading exponents of degrees four through nine under the two-gate budget. Thus every substituted coordinate on this smaller slice has degree at most three. If both top forms have degree three and are independent, their four cubic products are independent as well. A relation would give a constant-coefficient polynomial equation for their nonconstant ratio. No degree-eight term can follow cancellation of degree nine, since all other terms have degree at most seven. If the leading forms are proportional, subtract one multiple, preserving readout degrees.
+
+This leaves degrees three and two. Denote the two top forms by $G_3,F_2$. Reading 7 forces $G_3^2F_2$ proportional to $a^2r^2y^4$. Thus $G_3$ is proportional to $ary$, $ay^2$ or $ry^2$, and $F_2$ to the square of the remaining letter with its required multiplicity. For 5, degrees nine and eight first force the cubic of the higher coordinate and its square times the lower to disappear. At seven the only terms are $G_3^2 L$ and a multiple of $G_3 F_2^2$. They cannot cancel since $G_3$ does not divide $F_2^2$. At six only $G_3^2,F_2^3,G_3F_2L$ remain. None has the required fourth power of $e$.
+
+At two, suppose six coordinates suffice. Use the same volume argument in **pure lexicographic order** starting $p,n,t$, after subtracting freely available input terms of degree at most two from each readout. The proof of the volume inequality only uses multiplicativity of leading terms. The eight exponents are as in the full quadratic test with $a^2n^2$ replacing $d^2u^8y^2$. The 54 simplices give $231/4$. The price-one test rules out every nonlinear leading monomial containing $p$ through degree $2^6=64$, the absolute limit from triangularity. The prefix check accounts for $\binom{73}{10}-1=621{,}324{,}937{,}375$ possibilities by fixing one $p$ and testing the remaining one to 63 letters. Subtract the affine part of each coordinate. Any remaining dependence on $p$ would make its leading term contain $p$. Consequently all stored coordinates can be made independent of $p$ by affine shifts. No quadratic readout could then contain $sp^2$ in 13. This proves the claimed lower bound of seven.
+
+The argument applies to the full polynomial observer because the original identities restrict to both slices. It does not impose disjointness. A candidate can be tested for the necessary intersection by a rank computation before experimenting with prices or derivative reconstruction.
+
+### When a nonnegative coordinate costs one more equation
+
+[Symbolic check](fiftythree/degree.py) · [Coefficients and prices](../artifacts/campaign53/degree.json)
+
+Keep twelve coordinates of the fifteen-coordinate quadratic graph. In order they are
+$$
+ A=a^2,\quad E=e^2,\quad U=u^2,\quad T=n+4dy,\quad B=E(E+2e),\quad
+ Y=y^2,\quad R=rY,\quad S=R^2,\quad L=a\ell,\quad J=cu,\quad N=bn,\quad P=(a-p)^2 .
+$$
+Readings other than 11 already fit. Write $D=a+u^4-au^2$ in this section. Reading 11 is $(D^2-1)T^2+1-(x+J)^2$. Minimize **additional** coordinates under the quadratic cap with these twelve fixed. All definitions and readouts are integer polynomials. The following numbers are exact.
+
+| Required domain for nonnegative auxiliary values | Further coordinates | Total inputs plus coordinates | Total equations |
+| --- | ---: | ---: | ---: |
+| Signed values allowed | 2 | 39 | 28 |
+| All nonnegative integer inputs | 3 | 40 | 29 |
+| All nonnegative real inputs | 3 | 40 | 29 |
+| Either domain with a fixed upper bound on $a$ | 2 | 39 | 28 |
+
+With signed values use $V=UT$ and $Z=aT+(U-a)V=DT$. With three nonnegative coordinates use $V=UT,W=aT+UV,H=aV$ and substitute $W-H$ for $Z$. The bounded construction is below. This comparison permits all possible choices of the last two coordinates in the lower bound. It leaves open a redesign of the twelve.
+
+**Why the sign cannot be avoided.** Set all inputs except $a,u,n$ to zero. The available linear space is
+$$
+        \mathcal E=\langle 1,a,u,n,a^2,u^2\rangle .
+$$
+Write $\mathcal E^2$ for the span of pairwise products. The desired polynomial $1+(D^2-1)n^2$ has degree ten with leading form $u^8n^2$. A single added coordinate gives degree at most eight, even at $a=0$. Suppose two suffice. Write $F,G$ for their substituted values in installation order, and $\mathcal K=\mathcal E+\langle F\rangle$. Necessarily $F\in\mathcal E^2$, $G\in\mathcal K^2$, and the reading is
+$$
+                       cG^2+K G+M,\qquad K\in\mathcal K,\quad M\in\mathcal K^2 .
+$$
+Only $\deg F=3,4$ need consideration, as otherwise $G$ has degree at most four.
+
+* If $c=0$ and $\deg F=3$, the maximum degree is nine. If $\deg F=4$, its leading form is independent of $n$. Then $G$ has degree eight or at most six, according as $F^2$ occurs or not. To reach ten in $KG$, the degrees of $(K,G)$ must be $(2,8)$ or $(4,6)$, since $M$ has degree at most eight. In both cases both leading forms are independent of $n$, which is impossible.
+* Therefore $c\ne0$, $\deg G=5$ and the leading equation forces $c=1$ and $G_5=\pm u^4n$ by integrality. Put $Z=G+K/2$ and choose $\sigma\in\{1,-1\}$ with $Z_5=\sigma u^4n$. Then $(Z-\sigma Dn)(Z+\sigma Dn)\in\mathcal K^2$. The second factor has degree five. If $\deg F=4$, the only possible degree-eight term of the product is a multiple of $F_4^2$, independent of $n$. But a term of degree eight would have to be divisible by $n$ from the second factor. Hence $F^2$ drops out and the product has degree at most six. For $\deg F=3$ this bound is automatic. Thus $Z-\sigma Dn$ is affine or zero, giving
+$$
+                         G=\sigma Dn+\alpha F+E_0,\qquad E_0\in\mathcal E.
+$$
+
+In particular $Dn=FL+N_0$ with $L\in\mathcal E$, $N_0\in\mathcal E^2$, since $F^2$ exceeds degree five. Write $F=b_0+b_1n+b_2n^2$ and $L=l_0+l_1n$, with $b_2,l_1$ constant. If $b_2\ne0$, comparing the cubic then quadratic coefficients in $n$ forces $l_1=0$ and $l_0$ constant. The right side would have degree at most four. Thus $F$ is affine in $n$. If $b_1$ is nonconstant then $l_1=0$ from the quadratic coefficient. Hence $D=b_1l_0+[n]N_0$, where the last term has degree at most two. The degree-four term $u^4$ forces the quadratic parts of both $b_1,l_0$ to be multiples of $u^2$.
+
+In all cases $G$ is affine in $n$ with slope
+$$
+                    \sigma D+c_1u^2+c_2a+c_3u+c_4 .
+$$
+For $\sigma=1$ take $a=2u^2$, and for $\sigma=-1$ take $a=0$. Either way the slope starts with $-u^4$. Choose a large integer $u$ and then a large integer $n$. This contradicts nonnegativity. The obstruction uses just the restricted space $\mathcal E$ of available values and the specified reading.
+
+**The exact cost of a bounded shift.** Bound $0\le a\le b$ for an integer $b\ge0$. Continue to require every readout identity as a polynomial, with the bound imposed only for nonnegativity. Keep $V=UT$ fixed as the thirteenth coordinate. A fourteenth can be
+$$
+ Z=aT+(U-a)V+\lambda T+\mu V,\qquad
+ Q_{11}=(Z-\lambda T-\mu V)^2-T^2+1-(x+J)^2 .
+$$
+Measure the height $\max(|\lambda|,|\mu|)$ of the correction in the slope on the above slice. Even with an arbitrary choice of the last coordinate, the proof gives that same slope $D+\lambda+\mu u^2$. The negative sign is excluded at $a=0$ and large $u$, and comparison of coefficients makes $\lambda,\mu$ integers. The height is a cost for the two correction parameters. It does not count the expanded coefficients of the readout or the working storage.
+
+At height $h$, setting both parameters to $h$ gives the largest possible slope at every $u$, and the displayed construction achieves nonnegativity on the entire bounded domain if the slope is nonnegative. For $u^2\le1$ there is no deficit. Otherwise the worst $a$ is $b$. Thus the minimum height for integer inputs is
+$$
+   \max\left(0,\left\lceil\max_{u\in\mathbb Z_{\ge0}}
+                 \frac{b(u^2-1)-u^4}{1+u^2}\right\rceil\right).
+$$
+Writing $t=u^2$, the fraction is $b+1-t-(2b+1)/(1+t)$, increasing and then decreasing about $t=\sqrt{2b+1}-1$. It suffices to test the two consecutive squares bracketing that point. Over real inputs the answer is $\max(0,\lceil b+2-2\sqrt{2b+1}\rceil)$. With $\mu=0$ use denominator one and bracket $b/2$ instead.
+
+| $b$ | Both shifts, integer | Both shifts, real | Only $\lambda$, integer | Only $\lambda$, real |
+|---:|---:|---:|---:|---:|
+| 5 | 0 | 1 | 0 | 2 |
+| 6 | 1 | 1 | 2 | 3 |
+| 100 | 74 | 74 | 2,399 | 2,400 |
+| 1,000 | 912 | 913 | 248,744 | 249,000 |
+
+At $b=5$ the unshifted value can already be negative between integer inputs. Allowing both coefficients lowers the growth of the required height from quadratic to linear. No fixed finite shift extends this compression to the full orthant.
+
 ### When every stored coordinate must be a monomial
 
 [Exact search](fiftythree/monomials.py) · [Selections and definitions](../artifacts/campaign53/monomials.json). Each monomial in the collected readouts must be a product of at most $D$ available monomials or original letters. Distinct monomials are independent, so cancellation cannot bypass this requirement. In an optimal list every added coordinate divides some required monomial, by tracing actual use and removing unused terms. A scaled monomial can be replaced by its unscaled version for this integer-coefficient problem. Constants and duplicate coordinates are unnecessary.
