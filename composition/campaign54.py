@@ -25,6 +25,7 @@ REQUIRES = {
     "wordjets": ("sourcebits",),
     "outage": ("siteprices",),
     "readerfront": ("readers",),
+    "redirect": ("fibrecost",),
     "compatible": ("centroid",),
     "filtering": ("centroid",),
     "refunds": ("centroid",),
