@@ -22,6 +22,9 @@ PANELS = tuple(
 # specifically to the LIV --inputs directory for a fresh run.
 REQUIRES = {
     "poolorders": ("packing",),
+    "countpeak": ("countsets",),
+    "sixbits": ("countpeak",),
+    "latecounts": ("countsets",),
     "markcells": ("markcones",),
     "survivor": ("offers", "resale"),
     "freepairs": ("offers", "resale"),
