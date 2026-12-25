@@ -95,3 +95,44 @@ The physical cost in this experiment is the worst **single proper region's** bou
 Through two edits both quadratic programs have joint (mask bits, physical bits) optima $(6,60),(9,59)$ with 90 and 105 attaining trees. On the shared graph one can reach $(6,58)$ together. Requiring signed answers on that graph gives $(7,61),(8,58)$. The archive lists the corresponding steps and named trees for all twenty programs.
 
 **Can the stored values themselves supply the service?** Require every region in the tree to retain a sufficient profile for signed replies through two edits. On the shared graph 2,790 trees pass with ordinary crossing values and 3,765 with their $u$ partials as well. The minimum passing physical payloads are 58 and 80 bits respectively. On the $\rho=1$ graph retaining the named auxiliary admits 9,450 trees. One residual obstruction is the region missing only $x$ with setting indices 9 and 63 and edit $d-1$. With the new $Z$ retained **all 10,395 trees pass**, at an optimum of 94 bits. Both separately named auxiliaries also pass on every tree, at 86. This explains why a six-bit sufficient statistic, a breadth limit on a decomposition and a real installation decision have different optima.
+
+## Several different inputs at once
+
+Return the named Hall test to the **32 initial histories**. In each round move up to $k$ distinct inputs other than the fixed parameter, by one unit in either direction. A fixed sequence of capacities is public. Read every mask or every sign vector, and stop on an illegal batch. The horizon measures the length at which the joint response to **all possible continuations** distinguishes all histories. A pair may have its own separating continuation. This is the memory required for future responses. One trajectory need not visit all the witnesses.
+
+The old pair $j=1,2$ agrees after all fifty isolated edits. Exactly two two-input instructions separate their masks. They are $c-,u+$ giving 16 and 1040, and $u+,x-$ giving 4144 and 5168. This exhausts the 1,200 unordered instructions with two distinct labels. At arbitrary width one round has only four classes for either masks or signs. Indeed the only reading depending on $j$ is row 11. Without a positive $u$ it is constant in $j$, and at $u=1$ it is $1-(x+c)^2$ regardless of the other changes. Even $x=0,c=j-1$ reaches a zero only as far as $j=2$. Higher labels agree on legality and on the sign. Decrementing $c$, the instruction above, and $x-,c-,u+$ suffice to reach four.
+
+| Maximum simultaneous inputs | Mask rounds | Sign rounds | Address bits per round | Mask address bill | Sign address bill |
+| ---: | ---: | ---: | ---: | ---: | ---: |
+| 1 | 9 | 7 | 6 | 54 | 42 |
+| 2 | 5 | 4 | 11 | 55 | 44 |
+| 3 | 4 | 3 | 15 | 60 | 45 |
+| 4 | 4 | 2 | 18 | 72 | 36 |
+| 5 | 3 | 2 | 21 | 63 | 42 |
+| 6 | 3 | 2 | 24 | 72 | 48 |
+| 7 | 3 | 2 | 27 | 81 | 54 |
+
+[All capacities to 25](../artifacts/campaign54/concurrent.json) · [Actual signed words](fiftyfour/concurrent.py). To charge an instruction use a fixed index among $1+\sum_{j=1}^k 2^j\binom{25}j$ possibilities including idle. The bit counts also suffice without idle. This tariff buys an arbitrary full horizon on the specified alphabet, even if a particular client would stop early. A fixed agreed instruction is free. Sender memory, instructions and replies have separate bills.
+
+**Endpoint proof.** Project to $a,d,n,u,x,y,c$, the inputs to row 11. Other inputs have identical replies and legal domains on a fixed continuation when comparing origins, except for any earlier difference in legality. If two traces differ, take the first different round. A different domain already follows from successively decreasing $c$. On a common legal prefix, discard cancelling pairs of unit moves on each axis. A monotone realization of the resulting displacement stays nonnegative and may separate earlier. At any positive final $u$ the reading is $V-(x+cu)^2$ with $V$ independent of $j$. For masks this adds at most one isolated label among still legal inputs, given by a nonnegative integral root. For signs it cuts the ordered interval at one or two consecutive gaps. Record every such gap, taking exact integer square roots and testing both inequalities including equality. After $h$ rounds the first $h$ labels are separately visible by legality. Thus the mask class count is one plus the union of available singleton labels capped at 32. For signs it is one plus the number of available gaps.
+
+A vector of absolute displacements $d$ needs exactly
+$\max(\max_i d_i,\lceil\sum_i d_i/k\rceil)$ rounds. Write each coordinate's moves consecutively around a circle of this many dates, continuing where the previous one ended. This respects both bounds. Six rounds already supply witnesses for all labels and gaps at width two, so the 290,304 projected endpoints before the $c$ shift suffice from there on. The serial column uses the [longer serial check](../artifacts/campaign54_pilot/edits.json).
+
+### Unequal capacities can pay for themselves
+
+| Response | Rounds | Minimum address bill on the frontier | All optimal capacity multisets |
+| --- | ---: | ---: | --- |
+| Mask | 3 | 57 | 4,4,5 |
+| Mask | 4 | **46** | 1,2,2,4 |
+| Sign | 2 | 36 | 3,5 or 4,4 |
+| Sign | 3 | **33** | 1,1,5 |
+
+For widths $v_t$, an absolute displacement vector fits exactly when for each $s=1,\ldots,7$,
+$$
+\sum_{i=1}^s d_{(i)}\le \sum_t\min(v_t,s),
+$$
+with largest coordinates first. The left side counts required moves, and each date allows at most one of each kind. For sufficiency assign the first axis to the dates with most residual space, then continue. In any feasible schedule one can exchange a chosen date for an unchosen date of greater or equal capacity. If full, that date has some other axis absent on the displaced date, so swap these moves. Induction gives the construction.
+
+For an exact frontier, the uniform plans already bound the prices and durations. Truncate capacities at seven by the projection. Enumerate 285 sorted schedules of up to nine rounds costing at most 63 bits. Their total capacity is at most 15. Across 1,960,200 projected endpoints, discard repeated displacements within a task and keep the minimal cumulative vectors for each root or gap, leaving 76 vectors. [Reconstruct the witnesses](fiftyfour/permits.py) and [compare all 32 transcripts](../test_composition54_concurrent.py). The [price archive](../artifacts/campaign54/permits.json) includes the smaller horizons. These comparisons assume the schedule is agreed before choosing which response is needed. A private choice of the schedule would itself need a code.
+
