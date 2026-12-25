@@ -97,3 +97,81 @@ class ProgramTests(TestCase):
             [sum(a["visits"] for a in b["bills"]) for b in data["policies"]],
             [27986, 27962],
         )
+
+    def test_cells(self):
+        from composition.fiftyfour._boxes import AXES, arrays, physical, single
+        from composition.fiftyfour._chart import nodes, optimum
+        from composition.fiftyfour.chartprices import trees
+
+        env = arrays()
+        ts = past(54, "exteriors")
+        for S, n, vetoes in ts["profiles"]:
+            self.assertGreater(n, 0)
+            for service, lost in zip(ts["observers"], vetoes, strict=True):
+                if lost is None:
+                    continue
+                q, i, j, word = lost
+                g = single(env, i)
+                h = single(env, j)
+                self.assertEqual(len(word), q)
+                self.assertTrue(
+                    all(g[s] == h[s] for k, s in enumerate(AXES) if not S >> k & 1)
+                )
+                self.assertNotEqual(
+                    physical(g, word, service), physical(h, word, service)
+                )
+        for seed in range(5):
+            w = {i: ((i * (i + seed)) % 11) for i in range(1, 32)}
+            scores = [max(w[p] for p in nodes(t)[:-1]) for t in trees(31)]
+            self.assertEqual(
+                optimum(31, w)[:2], (min(scores), scores.count(min(scores)))
+            )
+        self.assertEqual(len(trees(127)), 10395)
+
+    def test_lift(self):
+        from composition.fiftyfour.ordinal import cubic_gate
+        from composition.fiftythree.atlas import program
+        from composition.liv_pilot.edits import base, read
+
+        g, r, a = program(*cubic_gate())
+        for u in range(6):
+            for d in (0, 1, 7):
+                x = base(26) | {"u": u, "d": d, "a": 9}
+                v = g.run(x)
+                self.assertEqual(tuple(v[j] for j in r), read(x))
+                self.assertEqual(v[a[0]], u * (u - 1) ** 2 + 52 + d)
+        pts = past(54, "ordinal")
+        self.assertEqual(pts["probes"]["adaptive"], 12096)
+        self.assertEqual(pts["rolling"][2], [2, 133, 8, 133, 8, 32])
+
+    def test_update(self):
+        from composition.fiftyfour._boxes import physical
+        from composition.fiftyfour.refresh import classes
+        from composition.liv_pilot.edits import base
+
+        for key, R in past(54, "refresh")["all"].items():
+            for row in R:
+                h = row["h"]
+                self.assertEqual(row["pre"], row["post"])
+                self.assertEqual(classes(key, "u+", h), classes(key, None, h + 1))
+                for op, i, j, w in row["failures"]:
+                    self.assertEqual(w[0], op)
+                    self.assertEqual(len(w), h + 1)
+                    self.assertNotEqual(
+                        physical(base(i), w, key), physical(base(j), w, key)
+                    )
+
+    def test_exterior(self):
+        from composition.fiftyfour._boxes import NAMES, arrays, physical, single
+        from composition.fiftyfour._chart import parts
+
+        S = past(54, "chartprices")
+        self.assertEqual(len(S["charts"]), 20)
+        R = next(q for q in S["charts"] if q[0] == "joint")
+        self.assertEqual(R[2][-1][0], 10395)
+        self.assertEqual(len(parts(127)), 63)
+        env = arrays()
+        for i in (0, 9, 63, 3348, 10367):
+            for a in NAMES:
+                x = physical(single(env, i), [a], "signed")
+                self.assertIn(len(x), (2, 14))

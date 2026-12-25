@@ -21,6 +21,7 @@ PANELS = tuple(
 # Earlier campaign archives remain read-only. These dependencies refer
 # specifically to the LIV --inputs directory for a fresh run.
 REQUIRES = {
+    "chartprices": ("exteriors",),
     "compatible": ("centroid",),
     "filtering": ("centroid",),
     "refunds": ("centroid",),
