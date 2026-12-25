@@ -1,0 +1,38 @@
+{
+  "ranks": [
+    [3, 3, 30, 30, 14580, null, null],
+    [4, 3, 84, 59, 129024, 112705, 83712],
+    [5, 3, 180, 94, 675000, 612626, 498750],
+    [6, 3, 330, 137, 2566080, 2379673, 2033424],
+    [7, 3, 546, 188, 7865676, 7395424, 6511512],
+    [8, 3, 840, 247, 20643840, 19595777, 17608704],
+    [9, 3, 1224, 314, 48183984, 46058950, 42003522]
+  ],
+  "pair": [855865, 2871097, 3280697],
+  "projection": {
+    "504": {"roots": 122, "components": 24, "states": 49166, "arcs": 125960, "used": []},
+    "505": {"roots": 154, "components": 26, "states": 49405, "arcs": 126438, "used": []},
+    "506": {"inconclusive": [52, 0]},
+    "507": {"roots": 158, "components": 26, "states": 49375, "arcs": 126378, "used": []},
+    "508": {"roots": 134, "components": 26, "states": 49375, "arcs": 126378, "used": []},
+    "509": {"roots": 166, "components": 26, "states": 49375, "arcs": 126378, "used": []},
+    "522": {"roots": 142, "components": 23, "states": 49020, "arcs": 125670, "used": []},
+    "523": {"roots": 134, "components": 30, "states": 142426, "arcs": 365982, "used": []},
+    "524": {"roots": 166, "components": 27, "states": 49288, "arcs": 126202, "used": []},
+    "525": {"roots": 154, "components": 27, "states": 49288, "arcs": 126202, "used": []},
+    "526": {"roots": 186, "components": 27, "states": 49288, "arcs": 126202, "used": []},
+    "538": {"roots": 94, "components": 23, "states": 102904, "arcs": 265358, "used": [[39, 0, 12584, 34694, 4, -1, 0]]},
+    "539": {"inconclusive": [59, 0]},
+    "540": {"inconclusive": [40, 0]},
+    "541": {"inconclusive": [40, 0]},
+    "552": {"roots": 146, "components": 23, "states": 49020, "arcs": 125670, "used": []},
+    "553": {"roots": 158, "components": 27, "states": 49288, "arcs": 126202, "used": []},
+    "554": {"roots": 186, "components": 27, "states": 49288, "arcs": 126202, "used": []},
+    "564": {"roots": 122, "components": 24, "states": 49019, "arcs": 125666, "used": []},
+    "565": {"roots": 154, "components": 26, "states": 49258, "arcs": 126144, "used": []},
+    "574": {"roots": 150, "components": 24, "states": 49048, "arcs": 125724, "used": []}
+  },
+  "word539": {"midpoint": 1179961, "closure": {"roots": 190, "components": 36, "states": 103258, "arcs": 266168, "used": [[1, 0, 8483, 22634, 26, -1, 0], [9, 1, 676, 1684, 26, -1, 0]]}},
+  "excluded": 18,
+  "operand506": {"operand": 775993, "transfers": [[39, 2869817, 2874425, 24], [1, 2874425, 778297, 8], [1, 778297, 2955065, 16]], "remaining": 58}
+}
