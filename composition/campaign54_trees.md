@@ -184,3 +184,21 @@ python -B -m unittest -q test_composition54_trees
 
 Next compare one projected group against a literal cache on the same filtered survivors with paid catalogues, expiry, setup and first-hit fees. Use a different labelled draw before changing thresholds. For tree probes, test two independent edits, with a collision of the physical target trees distinguished from a failure of the panel. For temporal actions, test a fixed multi-reward partition chosen before the next native data arrive and charge a storage bit. Keep full and reserve outcomes separate.
 
+
+## T38 transfer and the price of retaining a third class
+
+A further sibling pack became available during LIV. [The additional comparison](fiftyfour/prospective.md#a-further-native-replay) was specified after launching a replay of the native tables and before reading its T38 output. The sibling's [T38 review](../../ogi-phylo/publication/T38.md) was staged locally when checked. Treat this as a separate transfer with a pinned pack receipt. The [T38 program](fiftyfour/native38.py) reads only the named tables, verifies disjointness over 1,320 keys and 440 seeds, rebuilds every paid child and checks its name, price and topology. It reproduces 33 native first trees among 40. T32 remains outside the native control. Use CPython 3.14 with Zstandard, `OGI_PHYLO="$PHYLO_SRC"`, the earlier `founders` archive and panel `native38`. The [archive](../artifacts/campaign54/native38.json) includes the four signed returns in every row.
+
+At rewards 6, 9, 10 and 12 the zero-read net is $(0,0,107,267)$. One read earns $(-40,8,76,227)$ and the second check reduces this to $(-40,-26,42,187)$. At nine the first read wins against frozen abstention, loses to the better constant 27, and earns 9 versus 20 on the first 32 and $-1$ versus 7 on the last eight. This agrees with the sibling's own full-cohort comparison.
+
+Keep one fixed price $c$ over the four rewards. Two points of gain give values $12-c,18-c,20-c,24-c$. In the four cohorts all prices lie between 12 and 24. Across that whole interval abstention and acceptance suffice at the extremes. In the middle, accepting at most 17 at reward nine and at most 20 at ten is pointwise optimal including ties. On T38 prices 17, 19, 21 require three different strict answers. Those three states are necessary. Their counts in the three prescribed bands are $31,3,6$. Retaining one bit with cutoff 17 instead buys at both middle rewards only on the lower side. This particular one-bit instruction was fixed for transfer and is distinct from the sibling's split at 18.
+
+| Four rewards on T38 | Gross | Reads | Retained bits | First profitable repetition count |
+|---|---:|---:|---:|---:|
+| Better constant per reward | 401 | 0 | 0 | — |
+| One threshold at 17 | 431 | 40 | 40 | 3 |
+| Three bands at fixed width | 434 | 40 | 80 | 4 |
+| Ask the second threshold only after a high answer | 434 | 49 | 49 | 3 |
+| Read numeric price once and store a prefix code | 434 | 40 | 49 | 3 |
+
+Charge one per inspection and per installed bit, once only. Each repetition is a full four-reward use of these very same offers. For sequential access encode the low class by 0 and the other classes by 10 and 11. The two shorter bills assume a known stream order without free random access. There is no charge here for later unpacking. At one use the earliest 32 start panel exactly covers its 32 numeric reads before storage. The last eight add only one unit of gross value. They require 18 repetitions even with the numeric read and prefix code. Moving the first threshold to 18 on the full cohort removes one more second inquiry by resolving an indifference. The exhaustive lossless two-threshold scan gives eight as the minimum number of extra inquiries in that family. The frozen two cuts remain exact throughout.

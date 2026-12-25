@@ -38,6 +38,7 @@ REQUIRES = {
     "partial": ("steertapes",),
     "baskets": ("pricebook",),
     "firstcap": ("pricebook",),
+    "native38": ("founders",),
     "repurchases": ("baskets", "pricebook"),
     "margin": ("pricebook",),
     "retrofit": ("pricebook",),
