@@ -169,7 +169,9 @@ def run(
                 ]
                 trials.append([addr, patch, dest, w, b, changes])
         if plan_singles is not None:
-            return plan_singles(evaluate, snapshot, trials, base, (boundary, cache, memo))
+            return plan_singles(
+                evaluate, snapshot, trials, base, (boundary, cache, memo)
+            )
         if audit_singles:
             return audit_singles(
                 evaluate, snapshot, trials, base, (boundary, cache, memo)

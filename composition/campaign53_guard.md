@@ -1,6 +1,6 @@
 # Campaign LIII · 70 is sharp for the actual minimum
 
-25 December 2026 · [Three tasks](campaign53_collatz.md) · [Pair theorem](campaign52_readings.md#the-sharp-guard-is-70) · [Existence theorem](campaign53_decision.md) · [Construction](fiftythree/spaced.py) · [All base words and examples](../artifacts/campaign53/spaced.json) · [Independent replay](../test_composition53.py)
+25 December 2026 · [Three tasks](campaign53_collatz.md) · [Compare the levels](campaign53_figures.html#collatz) · [Pair theorem](campaign52_readings.md#the-sharp-guard-is-70) · [Existence theorem](campaign53_decision.md) · [Construction](fiftythree/spaced.py) · [All base words and examples](../artifacts/campaign53/spaced.json) · [Independent replay](../test_composition53.py)
 
 ## The result
 

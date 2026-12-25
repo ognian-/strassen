@@ -299,12 +299,19 @@ def signed():
 
 
 def run(times, inputs):
+    from . import _pairing
+
     tests = maps()
+    observations = measurements(tests)
+    integral = signed()
     return {
         "weights": WEIGHTS,
         "second": SECOND,
         "local": reductions(),
-        "observations": measurements(tests),
+        "observations": observations,
         "cycles": cycles(tests),
-        "integral": signed(),
+        "integral": integral,
+        "pairing": _pairing.run(
+            observations["raw"], [g for _, g in orientations()], integral["six"]
+        ),
     }

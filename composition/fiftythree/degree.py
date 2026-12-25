@@ -215,6 +215,62 @@ def finite_projection():
     }
 
 
+def elimination():
+    """Enumerate possible dominant monomials for the two-scale projection."""
+    # theta is the excess exponent in reading 11. For j>=1 we have
+    # theta=1-j*(1-nu) and sigma=-2/k+theta/2. Test ties exactly.
+    data = []
+    for k in (1, 2):
+        N = 11 - 4 // k
+        M = 6 - k
+        assert M - 6 + k == 0
+        assert N - 1 == 10 - 4 // k
+        for j in (1, 2, 3):
+            lower = 1 - Q(1, j)
+            upper = Q(3, 4)
+            assert lower < upper
+            tilts = {}
+            for q in range(6):
+                for i in range(6 - q):
+                    for s in range(6 - i - q):
+                        a = Q(q) + s * (Q(1 - j, 2) - Q(2, k))
+                        b = Q(i) + s * Q(j, 2)
+                        tilts[q, i, s] = a, b
+            links, ties = [], []
+            for (q, i, s), (a, b) in tilts.items():
+                assert (a, b) != (2, 4)
+                if b != 4:
+                    nu = (a - 2) / (4 - b)
+                    if lower < nu <= upper:
+                        assert (4 - i) > j * (1 + s)
+                        price = q - (4 - i) * (1 + Q(10 - N, j))
+                        assert price < 0
+                        links.append([[q, i, s], str(nu), str(price)])
+                for other, (c, d) in tilts.items():
+                    if other <= (q, i, s):
+                        continue
+                    if d == b:
+                        if a == c:
+                            assert max(a - 2 + (b - 4) * v for v in [lower, upper]) <= 0
+                        continue
+                    t = (a - c) / (d - b)
+                    if lower < t <= upper:
+                        assert a + b * t <= 2 + 4 * t
+                        if a + b * t == 2 + 4 * t:
+                            ties.append([[q, i, s], list(other), str(t)])
+            data.append(
+                {
+                    "degrees": [5, M, N],
+                    "k": k,
+                    "j": j,
+                    "terms": len(tilts),
+                    "balances": links,
+                    "ties": ties,
+                }
+            )
+    return data
+
+
 def overlap():
     """Nonlinear coefficient rows on two transverse Jones slices."""
     from itertools import product
@@ -383,6 +439,7 @@ def run(times, inputs):
         "pilot": pilot,
         "projection": finite_projection(),
         "overlap": overlap(),
+        "elimination": elimination(),
         "sign_cost": sign_cost(),
         "core": [obstruction(2, 6), obstruction(3, 2)],
         "obstructions": [obstruction(2, 8, 6), obstruction(3, 3, 3)],

@@ -399,6 +399,49 @@ class Campaign53(unittest.TestCase):
         with self.assertRaises(ValueError):
             shift_price(-1)
 
+    def test_jones_elimination(self):
+        rows = saved("degree")["elimination"]
+        self.assertEqual(
+            {(r["k"], r["j"]) for r in rows}, set(product([1, 2], [1, 2, 3]))
+        )
+        # Sample the full arrangement of rational powers, including isolated ties.
+        for r in rows:
+            k, j = r["k"], r["j"]
+            N = 11 - 4 // k
+            self.assertEqual(r["degrees"], [5, 6 - k, N])
+
+            def order(term, v, k=k, j=j):
+                q, i, s = term
+                return q + i * v + s * (Q(-2, k) + (1 - j * (1 - v)) / 2)
+
+            terms = [t for t in product(range(6), repeat=3) if sum(t) <= 5]
+            self.assertEqual(len(terms), r["terms"])
+            # Root denominators are bounded by twice the largest slope difference.
+            a, b = 1 - Q(1, j), Q(3, 4)
+            points = {a, b}
+            slopes = [2 * i + j * s for _, i, s in terms] + [8]
+            for den in range(1, max(slopes) - min(slopes) + 1):
+                points.update(x for n in range(den + 1) if a < (x := Q(n, den)) <= b)
+            grid = (points - {a}) | {(u + v) / 2 for u, v in pairwise(sorted(points))}
+            balances, ties = set(), set()
+            for v in grid:
+                target = 2 + 4 * v
+                high = [order(t, v) for t in terms if order(t, v) > target]
+                self.assertEqual(len(high), len(set(high)))
+                eq = [t for t in terms if order(t, v) == target]
+                for q, i, s in eq:
+                    exponent = q - (4 - i) * (1 + Q(10 - N, j))
+                    self.assertLess(exponent, 0)
+                    self.assertGreater(4 - i, j * (s + 1))
+                    balances.add(((q, i, s), v, exponent))
+                ties.update((x, y, v) for x, y in combinations(eq, 2))
+            self.assertEqual(
+                balances, {(tuple(t), Q(v), Q(e)) for t, v, e in r["balances"]}
+            )
+            self.assertEqual(
+                ties, {(tuple(f), tuple(g), Q(v)) for f, g, v in r["ties"]}
+            )
+
     def test_projection_degree_five(self):
         import sympy as sp
 
@@ -3600,6 +3643,209 @@ class Campaign53(unittest.TestCase):
         self.assertEqual(
             w["through"], [*range(1, 14), 15, 16, 18, 19, 21, 22, 24, 27, 30, 33]
         )
+
+    def test_interactive_data(self):
+        import re
+        from pathlib import Path
+
+        figures = Path(__file__).parent / "composition" / "campaign53_figures.html"
+        html = figures.read_text()
+        tag = '<script type="application/json" id="evidence">'
+        d = json.loads(html.split(tag)[1].split("</script>")[0])
+        self.assertEqual(d["six"], saved("tradeoff")["integral"]["six"])
+        self.assertEqual(
+            d["tails"],
+            [
+                {k: r[k] for k in ["k", "levels", "W"]}
+                for r in saved("spaced")["examples"]
+            ],
+        )
+        ids = re.findall(r' id="([^"]+)"', html)
+        self.assertEqual(len(ids), len(set(ids)))
+        for href in re.findall(r'href="([^"]+)"', html):
+            if href.startswith("#"):
+                self.assertIn(href[1:], ids)
+            else:
+                self.assertTrue((figures.parent / href.split("#")[0]).is_file())
+
+    def test_pairing_labels_and_terms(self):
+        import numpy as np
+        import sympy as sp
+
+        from composition.fiftythree._pairing import recover
+
+        T = saved("tradeoff")
+        D = T["pairing"]
+        sig = D["signatures"]
+        self.assertEqual(len(sig), 15)
+        self.assertTrue(all(len(a) == 32 for a in sig))
+        for i, j in combinations(range(1, 16), 2):
+            self.assertEqual(sig[i - 1] == sig[j - 1], {i, j} <= {6, 9, 15})
+        for row in D["labels"]:
+            sides = [s for s in row if s.bit_count() == 2]
+            self.assertEqual(len(sides), 2)
+            self.assertTrue(all(s in (3, 5, 10, 12) for s in sides))
+        for v, w in product(range(4), repeat=2):
+            self.assertEqual(
+                len(set(D["labels"][v]) & set(D["labels"][w])),
+                [6, 2, 3][(v ^ w).bit_count()],
+            )
+
+        # Verify the full array over Z and the invariant graph with uncompressed vectors.
+        short, inputs, outputs = map(
+            np.array, zip(*D["connected"]["terms"], strict=True)
+        )
+        words = list(zip(short, inputs, outputs, strict=True))
+        value = np.einsum("ni,nj,nk->ijk", short, inputs, outputs)
+        true = np.zeros((4, 8, 8), dtype=int)
+        for i, j, b in product(range(2), range(2), range(4)):
+            if (i, j) != (0, 1) or b in (2, 3):
+                true[2 * i + j, 4 * j + b, 4 * i + b] = 1
+        self.assertTrue(np.array_equal(value, true))
+        edges = []
+        for j, i in combinations(range(12), 2):
+            a = inputs[i].reshape(2, 4) @ outputs[j].reshape(2, 4).T
+            b = inputs[j].reshape(2, 4) @ outputs[i].reshape(2, 4).T
+            if (a % 2).any() or (b % 2).any():
+                edges.append((i, j))
+        self.assertEqual(sorted(edges), sorted(map(tuple, D["connected"]["edges"])))
+        I = sp.eye(12)
+        self.assertEqual(
+            sp.Matrix.vstack(*(I[i, :] - I[j, :] for i, j in edges)).rank(), 11
+        )
+        X, Y = recover([1, 1], words)
+        self.assertTrue(np.array_equal(X, np.eye(2)))
+        self.assertTrue(np.array_equal(X, Y))
+        # A basis change on the intact blocks and inverse change on the dual.
+        outputs[:, 2] ^= outputs[:, 3]
+        outputs[:, 6] ^= outputs[:, 7]
+        inputs[:, 3] ^= inputs[:, 2]
+        inputs[:, 7] ^= inputs[:, 6]
+        X, Y = recover([1, 1], words)
+        self.assertEqual(X.tolist(), [[1, 1], [0, 1]])
+        self.assertEqual(Y.tolist(), X.tolist())
+        with self.assertRaises(ValueError):
+            recover([0, 1], words)
+        for v in range(4):
+            i, c = divmod(v, 2)
+            for s in range(1, 16):
+                for left, right in product(range(2), repeat=2):
+                    if left and s != 1 << (v ^ 2):
+                        continue
+                    if right and s != 1 << (v ^ 1):
+                        continue
+                    # At a missing entry at least two of the three factors are even.
+                    self.assertLessEqual(left + right + ((s >> (2 * i + c)) & 1), 1)
+        self.assertEqual(
+            [row[:2] for row in D["inverse"]], [[h, 4**h] for h in range(1, 5)]
+        )
+        self.assertEqual(
+            D["small"],
+            [
+                [[0, 0], 729, 3, 726],
+                [[0, 1], 9, 1, 8],
+                [[0, 2], 9, 1, 8],
+                [[0, 3], 27, 1, 26],
+            ],
+        )
+
+    def test_equal_cost_integer_lifts(self):
+        import numpy as np
+        import sympy as sp
+
+        from composition.fiftythree._pairing import integral_basis, lift
+
+        D = saved("tradeoff")
+        for h, n, classes, heights in D["pairing"]["inverse"]:
+            self.assertEqual(sum(f for _, f in heights), n)
+            self.assertEqual(sum(f for _, f in classes), n)
+            self.assertLessEqual(max(v for v, _ in heights), (h * 2**h) ** 2)
+        for n in range(1, 4):
+            good = 0
+            for z in product(range(2), repeat=n * n):
+                a = np.array(z).reshape(n, n)
+                try:
+                    X, Y = integral_basis(a)
+                except ValueError:
+                    self.assertFalse(int(sp.Matrix(a).det()) % 2)
+                else:
+                    good += 1
+                    self.assertEqual(abs(int(sp.Matrix(X).det())), 1)
+                    self.assertTrue(np.array_equal(X @ Y, np.eye(n)))
+                    self.assertTrue(np.array_equal(X % 2, a))
+            self.assertEqual(good, (1, 6, 168)[n - 1])
+        # Mix equal short factors across all four corners, then change the intact basis.
+        F = [[], [], []]
+        signed = D["integral"]["six"]
+        for v in range(4):
+            for s, b, w in signed:
+                F[0].append([s[j ^ v ^ 1] for j in range(4)])
+                for vec, shift, store in ((b, (v ^ 1) % 2, F[1]), (w, v // 2, F[2])):
+                    a = np.zeros(16, dtype=int)
+                    for j, k in product(range(2), repeat=2):
+                        a[8 * (j ^ shift) + v + 4 * k] = vec[2 * j + k]
+                    store.append(a)
+        S, B, W = map(np.asarray, F)
+        expected = np.einsum("ni,nj,nk->ijk", S, B, W)
+        for j, k in combinations(range(24), 2):
+            if np.array_equal(S[j] % 2, S[k] % 2):
+                W[j] ^= W[k]
+                B[k] ^= B[j]
+        for j, k in [(0, 1), (3, 0), (2, 0), (1, 3)]:
+            W[:, [4 + j, 12 + j]] ^= W[:, [4 + k, 12 + k]]
+            B[:, [4 + k, 12 + k]] ^= B[:, [4 + j, 12 + j]]
+        given = list(zip(S % 2, B % 2, W % 2, strict=True))[::-1]
+        answer = lift(list(range(4)), given, signed)
+        self.assertEqual(len(answer), 24)
+        got = np.zeros_like(expected, dtype=object)
+        for t, src in zip(answer, given, strict=True):
+            for v, w in zip(t, src, strict=True):
+                self.assertTrue(np.array_equal(v % 2, w))
+            for i, a in enumerate(t[0]):
+                got[i] += a * np.outer(t[1], t[2])
+        self.assertTrue(np.array_equal(got, expected))
+
+    def test_pairing_logarithm(self):
+        from math import factorial
+        from math import prod as multiply
+
+        D = saved("tradeoff")["pairing"]
+        g = [1]
+        for n in range(1, 9):
+            g.append(g[-1] * (1 << (n - 1)) * ((1 << n) - 1))
+        x = {}
+        connected = {}
+        for d, groups, allterms, paired, grouporder, one in D["counts"]:
+            self.assertEqual(groups, g[sum(d)])
+            self.assertEqual(grouporder, multiply(g[i] for i in d))
+            self.assertEqual(grouporder, paired * multiply(factorial(i) for i in d))
+            nums = [
+                sum(d[j] for j in range(4) if s in D["labels"][j]) for s in range(1, 16)
+            ]
+            self.assertEqual(allterms, multiply(g[i] // factorial(i) for i in nums))
+            for z, m in product(range(2), range(4)):
+                w = tuple(d[(((i & 1) * 2 + i // 2) if z else i) ^ m] for i in range(4))
+                if w in connected:
+                    self.assertEqual(connected[w], Q(one, grouporder))
+                if w in x:
+                    self.assertEqual(x[w], Q(allterms, grouporder))
+                x[w] = Q(allterms, grouporder)
+                connected[w] = Q(one, grouporder)
+        self.assertEqual(len(x), comb(12, 4) - 1)
+        # Direct truncated log(1+x) checks the recurrence using no Euler weights.
+        L = Counter()
+        power = {(0, 0, 0, 0): Q(1)}
+        sizes = [[k for k in x if sum(k) <= n] for n in range(9)]
+        for j in range(1, 9):
+            nxt = Counter()
+            for a, q in power.items():
+                for b in sizes[8 - sum(a)]:
+                    k = tuple(v + w for v, w in zip(a, b, strict=True))
+                    nxt[k] += q * x[b]
+            for k, v in nxt.items():
+                L[k] += v * Q((-1) ** (j + 1), j)
+            power = nxt
+        self.assertEqual(dict(L), connected)
 
     def test_edit_rank_curve(self):
         import numpy as np

@@ -1,0 +1,445 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Three experiments in exact recovery · Campaign LIII</title>
+<style>
+:root{
+ color-scheme:light dark;
+ --paper:light-dark(#faf9f4,#121d21);
+ --ink:light-dark(#18343a,#e1efef);
+ --dim:light-dark(#496267,#b0c1c4);
+ --rule:light-dark(#cbd4ce,#3a5055);
+ --sea:light-dark(#006c6e,#69d4cd);
+ --rust:light-dark(#a3401c,#ffab7c);
+ --blue:light-dark(#454991,#b8b7ff);
+ color:var(--ink);background:var(--paper);
+ font:16px/1.53 system-ui,sans-serif;
+ font-variant-numeric:tabular-nums;
+}
+*{box-sizing:border-box}
+body,h1,h2,p,figure,fieldset{margin:0}
+main{width:min(100%,1080px);margin:auto;padding:clamp(16px,4vw,46px) clamp(14px,4vw,36px)}
+header,footer,.presets,.field,.key,nav{display:flex;align-items:center;gap:8px 18px;flex-wrap:wrap}
+header,footer{justify-content:space-between}
+.kicker,.cap{font:650 12px/1.5 system-ui;text-transform:uppercase;letter-spacing:.11em;color:var(--dim)}
+.kicker{color:var(--rust)}
+nav{gap:0 24px;border-bottom:1px solid var(--rule);margin:18px 0 24px}
+a{color:var(--sea);text-underline-offset:.2em}
+nav a{text-decoration:none;min-height:44px;display:grid;align-items:center;font-weight:600;color:var(--dim);border-bottom:3px solid transparent}
+nav a[aria-current]{color:var(--ink);border-color:var(--sea)}
+h1,h2,.num{font-family:Georgia,serif;letter-spacing:-.02em;font-weight:normal;line-height:1.13;text-wrap:balance}
+h1{font-size:clamp(32px,4.6vw,50px);margin:6px 0 10px}
+h2{font-size:clamp(22px,3vw,30px);margin:4px 0 8px}
+p{max-width:79ch}
+.lede{margin:0 0 20px}
+.experiment{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(252px,1fr);align-items:start;gap:clamp(22px,4vw,46px);margin:24px 0}
+figcaption,.note,footer{font-size:14px;color:var(--dim)}
+figcaption{margin-top:7px}
+svg{display:block;width:100%;overflow:visible;font-size:13px;font-variant-numeric:tabular-nums}
+svg text{fill:var(--ink)}
+.key{margin:8px 0;gap:5px 18px;font-size:14px}
+.key span{white-space:nowrap}
+.key b{margin-right:5px}
+.sea{color:var(--sea)}.rust{color:var(--rust)}.blue{color:var(--blue)}
+.status{font-size:17px;font-weight:620;margin:8px 0}
+.results{border-top:1px solid var(--rule);padding:15px 0 0;margin-top:12px}
+.field{justify-content:space-between}
+.presets{gap:8px}
+button,input,select{font:inherit;color:var(--ink);background:var(--paper);border:1px solid var(--rule);border-radius:5px;padding:6px 10px;min-height:40px;max-width:100%;accent-color:var(--sea)}
+button:hover{background:color-mix(in srgb,var(--sea) 9%,var(--paper))}
+button{font-size:14px;font-weight:560}
+input[type=range]{width:100%;display:block;padding:0;border:none}
+select{padding:5px 7px}
+#basis{margin-top:14px;font-size:15px;display:grid;gap:7px}
+#basis label{display:flex;align-items:center;justify-content:space-between;gap:8px}
+#basis span{min-width:40px}
+#basis select{width:63%;max-width:180px}
+#assignment{margin-top:18px}
+#levelControls{margin-top:16px}
+#price{margin:12px 0}
+.num{font-size:clamp(32px,5vw,47px)}
+.metrics{display:flex;flex-wrap:wrap;gap:14px 28px;border-top:1px solid var(--rule);padding-top:12px;margin:16px 0}
+.metrics div{display:grid;gap:3px}
+#crange,#brange{font-size:14px;color:var(--dim)}
+fieldset{padding:0;border:none}
+form{margin:0}
+.details{font-size:15px;line-height:1.6;border-left:3px solid var(--rule);padding-left:14px;color:var(--dim)}
+details{font-size:14px;margin:12px 0 0;overflow-wrap:anywhere}
+summary{font-weight:600;color:var(--sea)}
+#difference,#fraction{display:block;overflow-wrap:anywhere;margin:8px 0;font:14px/1.55 ui-monospace,monospace}
+footer{padding-top:16px;border-top:1px solid var(--rule);margin-top:28px}
+[hidden]{display:none!important}
+@media(max-width:775px){
+ .experiment{grid-template-columns:minmax(0,1fr)}
+ nav{gap:0 14px}nav a{font-size:14px}
+ .experiment{gap:18px;margin:18px 0}
+ #basis{grid-template-columns:repeat(auto-fit,minmax(204px,1fr));gap:10px 24px}
+ #basis select{width:64%} #basis label{font-size:14px}
+}
+@media(pointer:coarse){button,select,input{min-height:44px}}
+</style>
+<main>
+<header><span class="kicker">Campaign LIII · Working figures</span><a href="campaign53.md">Full report</a></header>
+<nav aria-label="Experiments">
+ <a href="#products" aria-current="page">Product pairs</a>
+ <a href="#jones">Jones shifts</a>
+ <a href="#collatz">Collatz guards</a>
+</nav>
+<noscript>These figures need JavaScript. The linked report includes the data, proofs and exact formulas.</noscript>
+<section id="products">
+<h1>Can the twelve products be separated?</h1>
+<p class="lede">A two-by-two matrix multiplies four columns. Delete one true entry in each of two columns. Two groups of six products suffice. Mix factors with the same short label and see which links a common change of column basis must preserve.</p>
+<div class="experiment">
+ <figure>
+  <div class="cap">Nonzero pairings modulo two</div>
+  <svg id="net" role="img"></svg>
+  <div class="key"><span class="sea"><b>━</b> Within A or B</span><span class="rust"><b>┅</b> Across A and B</span></div>
+  <figcaption>Each node is one product. An edge means that at least one of the block vectors on one input pairs nontrivially with an output vector of the other product. Both directions count. Orange nodes mark the changed factors.</figcaption>
+  <div class="results" aria-live="polite">
+   <h2 id="component"></h2>
+   <div id="netcost" class="note"></div>
+  </div>
+ </figure>
+ <div>
+  <div class="cap">Change the long factors</div>
+  <h2>Six shared labels</h2>
+  <div class="presets"><button id="original" type="button">Paired</button><button id="first" type="button">Mix first</button><button id="all" type="button">Mix all</button></div>
+  <fieldset id="basis" aria-label="Basis at each short label"></fieldset>
+  <p class="note" id="assignment">Adding B to input A also subtracts output A from output B. The two changes cancel in the signed tensor. Reversing A and B gives the third choice.</p>
+ </div>
+</div>
+<p class="details">These six choices of basis are independent. Of the 729 unordered binary lists in this grouping, 726 are connected. The grouped matrices stay fixed throughout. <a href="campaign53_pairing.md">Pairing proof</a> · <a href="../artifacts/campaign53/tradeoff.json">Product archive</a></p>
+</section>
+<section id="jones" hidden>
+<h1>When do integers save a shift?</h1>
+<p class="lede">Fix thirteen quadratic coordinates and bound the Jones input a by b. The fourteenth coordinate must stay nonnegative. The curve gives the smallest shift needed at each u. The dots are the cases available on the integer grid.</p>
+<div class="experiment">
+ <figure>
+  <div class="cap">Required shift before rounding up</div>
+  <svg id="slope" role="img"></svg>
+  <div class="key"><span class="sea"><b>━━</b> Real inputs</span><span class="rust"><b>●</b> Integer inputs</span><span class="blue"><b>┅</b> Integer-grid price</span></div>
+  <figcaption>The price is the least integer at least as large as every required shift on the chosen domain. At b = 5, look between u = 1 and u = 2.</figcaption>
+ </figure>
+ <div>
+  <div class="field"><label class="cap" for="bound">Upper bound b</label><output class="status" id="currentB" for="bound"></output></div>
+  <input type="range" min="0" max="1000" value="5" id="bound">
+  <div id="brange" class="field"><span>0</span><span>1,000</span></div>
+  <div class="presets" id="price"><button data-b="5">5</button><button data-b="6">6</button><button data-b="100">100</button><button data-b="1000">1,000</button></div>
+  <label for="method" class="cap">Allowed adjustment</label>
+  <div><select id="method"><option value="both">Reuse T and u²T</option><option value="one">Use only T</option></select></div>
+  <div class="metrics" aria-live="polite">
+   <div><span class="cap">Integer inputs</span><output class="num rust" id="intPrice"></output></div>
+   <div><span class="cap">Real inputs</span><output class="num sea" id="realPrice"></output></div>
+  </div>
+  <p id="shiftBody" class="note"></p>
+ </div>
+</div>
+<p class="details">Here T = n + 4dy. We shift (a + u⁴ − au²)T by hT or by h(T + u²T). Both give exact quadratic readouts after undoing the shift. The price counts the largest shift coefficient. <a href="campaign53_atlas.md#when-a-nonnegative-coordinate-costs-one-more-equation">Derivation</a> · <a href="../artifacts/campaign53/degree.json">Degree archive</a></p>
+</section>
+<section id="collatz" hidden>
+<h1>Which start is actually smallest?</h1>
+<p class="lede">Require equal final states and equal numbers of odd departures by a fixed deadline. The smallest synchronized start can require a lag of three with a guard arbitrarily close above 70. Each dot uses the least accepted level of one saved tail.</p>
+<div class="experiment">
+ <figure>
+  <div class="cap">Gap above 70 · logarithmic scale</div>
+  <svg id="gap" role="img"></svg>
+  <div class="key"><span class="sea"><b>●</b> Least accepted level</span><span class="rust"><b>◆</b> Selected reference</span></div>
+  <figcaption>The horizontal position counts shortcut steps to the deadline. Lower points have smaller gaps. Changing the level on the same tail changes the reference and the deadline.</figcaption>
+  <div class="results" aria-live="polite">
+   <h2 id="margin"></h2><p id="verdict"></p>
+   <details><summary>Exact difference and guard gap</summary>
+   <span class="cap">Reference minus minimum</span><span id="difference"></span>
+   <span class="cap">Guard minus 70 · exact ratio</span><span id="fraction"></span></details>
+  </div>
+ </figure>
+ <div>
+  <label class="cap" for="tail">Construction parameter K</label>
+  <div><select id="tail"></select></div>
+  <div id="levelControls">
+   <div class="field"><label class="cap" for="level">Accepted level</label><output id="currentLevel" class="status" for="level"></output></div>
+   <input type="range" id="level" min="0" max="1" value="0">
+   <div class="field" id="crange"><span id="least"></span><span id="largest"></span></div>
+   <div class="presets" style="margin:12px 0"><button id="early">Least</button><button id="late">Largest</button></div>
+  </div>
+  <div class="metrics">
+   <div><span class="cap">Tail steps</span><output id="tailLength" class="num"></output></div>
+   <div><span class="cap">Deadline</span><output id="deadline" class="num"></output></div>
+  </div>
+  <p class="note" id="levelCount"></p>
+ </div>
+</div>
+<p class="details">The guard is the largest backward height along the reference word. Choosing the least level makes the designated start the true minimum. These finite synchronized histories give no convergence or density estimate. <a href="campaign53_guard.md">Proof and conventions</a> · <a href="../artifacts/campaign53/spaced.json">Tail archive</a></p>
+</section>
+<footer><span>Geometric and arithmetic comparisons · LIII</span><div class="presets"><a href="campaign53_atlas.html">Jones atlas</a><a href="campaign53_fractal.html">Collatz geometries</a></div></footer>
+</main>
+<script type="application/json" id="evidence">{"six":[[[1,0,-1,1],[-1,1,0,1],[0,1,1,1]],[[0,0,-1,1],[1,-1,0,0],[0,1,0,1]],[[1,0,0,0],[1,0,0,0],[1,1,1,1]],[[0,0,0,1],[-1,1,-1,1],[0,0,-1,0]],[[-1,1,1,-1],[0,0,0,1],[0,1,0,0]],[[-1,0,1,0],[0,1,0,1],[0,0,1,1]]],"tails":[{"k":7,"levels":[6,7],"W":"010110111101111011"},{"k":8,"levels":[8],"W":"0110111011010101111"},{"k":11,"levels":[8,9,10,11],"W":"0111010101111011101111"},{"k":13,"levels":[10,11,12,13],"W":"01101011111110101110110101010111"},{"k":18,"levels":[14,15,18],"W":"011101101011011111011101110101010111"},{"k":42,"levels":[24,25,42],"W":"01110101110101111111010101110111110110101011011110111101101110111110101111101011011110101101111"},{"k":59,"levels":[32,33,34,35,38,39,46,47,56,57,58,59],"W":"011101110101011011110111111010111101011101101110111101011011111011101111101111011101110111011010111101011111011101110110111110111"},{"k":94,"levels":[60,61,64,65,66,67,86,87,88,89,94],"W":"011101010111110111011111110110101101011110111111011011110111101110111101110111111011011011101111010101101111110101101110111010111101111011010101111110101110111101101011110101111011101011101011011"},{"k":128,"levels":[80,81,82,83,84,85,88,89,90,91,92,93,94,95,96,97,98,99,102,103,104,105,114,115,116,117,126,127,128],"W":"0110111010111101101101111011111110111011010110110101111101110111110111011011011110111110111110111101101011101111111010111111011101101101011101011110111011011101111101011110110101011111101101011101010111111101011101110111101101101101011011110111010111101110101101011111"},{"k":202,"levels":[110,111,118,119,120,121,122,123,124,125,126,127,132,133,152,153,154,155,182,183,184,185,186,187,188,189,202],"W":"01110101111011011101101101101101110101110110110111101010111011011111111010101111101101011110111011101101101110111011011011011111110101101110101101110111111010101111011101011111110101111011010111101011101101011101111010111101011011011111011011110101111011010111011101011110110110110101011111011110110110110101011111101111011010111110110110101110101111011101010110111111011011011110111101101111101010111101110111110110101011101111011101101111101101101010111111010101011111"},{"k":256,"levels":[166,167,230,231,232,233,256],"W":"0110111011101011011101110111011111110110110110101110101111101011011111011011010101111111011101101110101101110111101101101010111101110111101111011101111110111011101011011110111111011011111111011010110110111111010111010101110111111110101101110111010111111101101101010111111101010111110101111101011111101010111110101011101111101111101011111111011010110111110110110110110110110111011011101011101011111101010111101110101111011011101101101101011101011101101110111111011110101110111111011101110101111101111101110101101111011010111111011101011110110111110101011101110111101101101011011011"},{"k":512,"levels":[318,319,320,321,322,323,324,325,326,327,328,329,330,331,332,333,334,335,336,337,338,339,340,341,352,353,354,355,356,357,360,361,392,393,394,395,396,397,398,399,400,401,406,407,408,409,410,411,412,413,414,415,420,421,424,425,426,427,428,429,430,431,436,437,438,439,440,441,448,449,454,455,480,481,482,483,512],"W":"011011101101101111101011011101101101111101101101010111011110111011011111101111101011101101101101111011011101111111011011010101111011011111101010111011110111101110111111010111101111110111011101101110111101111011101101101111011111101011111010111101101101011110110101110111011011101101101101101011101101101110101111101111011111010111111011101111101101011101011101011110110101111101111011111011110111101111101111011010111101101110111101101101010111110101111010110110111111110101011101110111111011010111101111010101110111101111111011110110110101111010101101111110111101011110111011110110101101111110101101011110111101110111101111101111010111101101110101110110101101111010111111101110101101011111110101111011011110110111101011111101110110111111011011011011011101101101101010111101101111111011010111101110111111010110111110111101111111011010101111011011111011010101110111011011111011101111011101011011101111011111011111101011011111011101111110101111011011111110101110111101111011011111101011111101111011011101110110111010111011111101110101110111110110110101111011011011011101011011101101110101111011111011101111110110110110110111101011010111011111101011011101"},{"k":1024,"levels":[554,555,556,557,558,559,560,561,562,563,582,583,584,585,586,587,588,589,590,591,592,593,598,599,602,603,604,605,606,607,608,609,610,611,612,613,614,615,616,617,618,619,620,621,622,623,806,807,808,809,810,811,812,813,814,815,940,941,1006,1007,1008,1009,1014,1015,1022,1023,1024],"W":"011011101101011110111011111011110111011101101101101101011101011111101101011011101011101111010110111101011110111111010110110111011101111101111101101110111101111101101111110111110101101101111101111110101111010110111110110110110101110111101011101011011011101110111111011011110110101111011101101111101111010110110111110111010101111111011011101010110111111101101010111111101101110110101011111111011010101101111110111011011011101111110101011110111101101111101010111111011011111011101111010110101111101111101111010110110111101111011101111101110111101010111011110111111101101011101010111111011011110111101011101010111111011110110111010111101010111110101111101101101011110110101101110101111111010111010111110110111010110110111011101111101111101101011101110110111011011101101010111101011111110110110101110101111110111010111110111011101111110111011011110101111101101101010111101111010101111110111011011110111110101101111101101101101101011101011111101010111110111101011101111011111010101110111111011011110111111011101011101111110111011011110110110110111010101101111111010101101111110111010111010111111011010110111101011101011111101011010111011111110110110101101011111101111101011011101011110111101101101111101011011101101111011111011110110101111011111011011010110111101011011111010110111101101010111101110110111101101010111111101101111011010101111110110101110111010111111101111011011010110111101011110101101011110110111101111011101111110111011110101101110110111111010111011011110111111010111011110101111101011111101011101111010111101111101011101111110111010111010111111010111011110111011010111011111110110110101110101101111011111110111010110111011111011101111111010111011101101101101101101011011011110111111101011101011110110110101011110111111101011101101111110110101111101101111110101101111110101101111011101011011111010111011110111110111110111101011111010110111110101011110111011111011011011111011111010111101011101111101111111010101111111010111110111011010101111010111111101110110101011101110101111011111111011011101010111011011101111101110110101101110111111011011111101010110111111011011110111110111111101010111110101101111011011010101101111101101111101110111011101011011111111010111011101010111011101111111011011011101110101101111101101111111010110111011110110111011111101101"}]}</script>
+<script>
+"use strict";
+const by = id => document.getElementById(id);
+const show = (id,text) => { by(id).textContent=text; };
+const evidence = JSON.parse(by("evidence").textContent);
+const count = n => n.toLocaleString("en-US");
+const sea="var(--sea)",rust="var(--rust)",blue="var(--blue)",rule="var(--rule)";
+function drawing(id,h,summary){
+  const host=by(id);
+  const w=Math.round(host.clientWidth);
+  host.replaceChildren();
+  host.setAttribute("viewBox","0 0 "+w+" "+h);
+  host.setAttribute("height",h);
+  host.setAttribute("aria-label",summary);
+  function put(tag,props,text){
+    const t=document.createElementNS("http://www.w3.org/2000/svg",tag);
+    for(const [k,v] of Object.entries(props)) t.setAttribute(k,v);
+    if(text!==undefined)t.textContent=text;
+    host.append(t);
+    return t;
+  }
+  const line=(x1,y1,x2,y2,stroke,width=1,dash="")=>put("line",{x1,y1,x2,y2,stroke,"stroke-width":width,"stroke-dasharray":dash});
+  const label=(x,y,t,align="middle",props={})=>put("text",{x,y,"text-anchor":align,...props},t);
+  const dot=(cx,cy,r,fill)=>put("circle",{cx,cy,r,fill});
+  return {w,h,put,line,label,dot};
+}
+
+const choices=evidence.six.map((item,i)=>{
+  const mask=item[0].reduce((z,v,j)=>z+Math.abs(v)*2**j,0);
+  const row=by("basis").appendChild(document.createElement("label"));
+  const span=row.appendChild(document.createElement("span"));
+  span.textContent="A"+(i+1)+" · B"+(i+1);
+  const sel=row.appendChild(document.createElement("select"));
+  sel.setAttribute("aria-label",span.textContent+" at mask "+mask);
+  for(const name of ["Unchanged","Add B to A","Add A to B"])sel.add(new Option(name));
+  sel.onchange=products;
+  return sel;
+});
+function setAll(which){
+  choices.forEach((s,i)=>s.selectedIndex=which(i));
+  products();
+}
+by("first").onclick=()=>setAll(i=>i===0?1:0);
+by("all").onclick=()=>setAll(()=>1);
+by("original").onclick=()=>setAll(()=>0);
+choices[0].selectedIndex=1;
+
+function products(){
+  const nodes=Array.from({length:12},(_,i)=>{
+    const [s,b,w]=evidence.six[i%6];
+    const pad=v=>v.flatMap((x,k)=>k%2?[]:(i<6?[v[k],0,v[k+1],0]:[0,v[k],0,v[k+1]]));
+    return {s,b:pad(b),w:pad(w)};
+  });
+  choices.forEach((select,j)=>{
+    if(!select.selectedIndex)return;
+    const [a,b]=select.selectedIndex===1?[nodes[j],nodes[j+6]]:[nodes[j+6],nodes[j]];
+    a.b=a.b.map((x,k)=>x+b.b[k]);
+    b.w=b.w.map((x,k)=>x-a.w[k]);
+  });
+  let ok=0;
+  for(let t=0;t<4;t++)for(let i=0;i<8;i++)for(let j=0;j<8;j++){
+    const v=nodes.reduce((z,a)=>z+a.s[t]*a.b[i]*a.w[j],0);
+    const target=Number((i%4===j%4)&&(t===2*Math.floor(j/4)+Math.floor(i/4))&&!(t===1&&i%4<2));
+    ok+=Number(v===target);
+  }
+  function meet(u,v){
+    for(let i=0;i<8;i+=4)for(let j=0;j<8;j+=4){
+      let z=0;
+      for(let a=0;a<4;a++)z+=u.b[i+a]*v.w[j+a];
+      if(z%2)return true;
+    }
+    return false;
+  }
+  const edges=[],seen=new Set([0]);
+  for(let i=0;i<12;i++)for(let j=0;j<i;j++){
+    if(meet(nodes[i],nodes[j])||meet(nodes[j],nodes[i]))edges.push([i,j]);
+  }
+  for(let k=0;k<12;k++)for(const [i,j] of edges){
+    if(seen.has(i)||seen.has(j)){seen.add(i);seen.add(j);}
+  }
+  const crossed=edges.filter(([i,j])=>i>=6&&j<6).length;
+  const connected=seen.size===12;
+  const desc=connected?"One connected group":"Two separate groups";
+  const W=by("net").clientWidth;
+  const R=Math.max(42,Math.min(116,(W-86)/4.3));
+  const H=Math.round(2*R+90);
+  const g=drawing("net",H,desc+", "+crossed+" links between A and B.");
+  const pos=nodes.map((_,i)=>{
+    const angle=(i%6)*Math.PI/3;
+    return [W*(i<6 ? .24 : .76)+(i<6 ? 1 : -1)*R*Math.cos(angle),H/2+R*Math.sin(angle)];
+  });
+  for(const [i,j] of edges){
+    const cross=i>=6&&j<6;
+    if(!cross){
+      g.line(...pos[i],...pos[j],sea,1.55).setAttribute("opacity",.54);
+      continue;
+    }
+    const [a,b]=pos[j],[c,d]=pos[i];
+    // Choose the shortest arc that clears the intervening product labels.
+    let curve,score=-Infinity;
+    for(const offset of [0,-.27,.27,-.55,.55,-.84,.84,-1.2,1.2,-1.6,1.6]){
+      const mid=(b+d)/2+R*offset;
+      let gap=R<64?17:23;
+      for(let t=.04;t<1;t+=.04){
+        const x=a*(1-t)+c*t,y=b*(1-t)**2+2*t*(1-t)*mid+d*t**2;
+        gap=Math.min(gap,y,H-y);
+        for(let k=0;k<12;k++)if(k!==i&&k!==j)gap=Math.min(gap,Math.hypot(pos[k][0]-x,pos[k][1]-y));
+      }
+      if(gap>score){
+        score=gap;
+        curve="M"+a+" "+b+"Q"+((a+c)/2)+" "+mid+" "+c+" "+d;
+      }
+    }
+    g.put("path",{d:curve,stroke:rust,"stroke-width":2,"stroke-dasharray":"5 4",fill:"none",opacity:.9});
+  }
+  pos.forEach(([x,y],i)=>{
+    const r=R<64?13:17;
+    g.dot(x,y,r+2,"var(--paper)");
+    g.dot(x,y,r,choices[i%6].selectedIndex?rust:sea);
+    g.label(x,y+4,(i<6?"A":"B")+(i%6+1),"middle",
+      {style:"font-weight:620;font-size:"+(r<16?11:13)+"px;fill:var(--paper)"});
+  });
+  show("component",desc);
+  show("netcost",edges.length+" edges · "+crossed+" across groups · "+ok+" of 256 signed entries verified");
+  if(ok!==256)throw Error("Changed tensor in product example");
+  return {connected,crossed,ok};
+}
+
+function chart(g,x0,x1,y0,y1,xticks,yticks,axis,left){
+  const right=g.w-20,bottom=g.h-48,top=20;
+  const x=t=>left+(t-x0)*(right-left)/(x1-x0);
+  const y=t=>bottom+(t-y0)*(top-bottom)/(y1-y0);
+  yticks.forEach(([v,name])=>{
+    g.line(left,y(v),right,y(v),rule);
+    g.label(left-10,y(v)+4,name,"end");
+  });
+  g.line(left,top,left,bottom,rule);
+  xticks.forEach(v=>{
+    g.line(x(v),bottom,x(v),bottom+5,rule);
+    g.label(x(v),bottom+20,count(v));
+  });
+  g.label((right+left)/2,bottom+43,axis);
+  return {x,y};
+}
+
+function prices(b,both){
+  const deficit=u=>Math.max(0,(b*(u*u-1)-u**4)/(both?1+u*u:1));
+  const best=Math.sqrt(both?Math.sqrt(2*b+1)-1:b/2);
+  const real=Math.max(0,both?b+2-Math.floor(Math.sqrt(8*b+4)):Math.ceil(b*b/4)-b);
+  const last=Math.ceil(Math.sqrt(b))+1;
+  const pts=Array.from({length:last+1},(_,u)=>[u,deficit(u)]);
+  const exact=Math.ceil(Math.max(...pts.map(p=>p[1])));
+  return {deficit,best,real,last,pts,exact};
+}
+function jones(){
+  const b=+by("bound").value,both=by("method").value==="both";
+  const {deficit,best,real,last,pts,exact}=prices(b,both);
+  show("currentB",count(b));show("intPrice",count(exact));show("realPrice",count(real));
+  const maxU=pts.reduce((a,t)=>a[1]>=t[1]?a:t)[0];
+  const info=(exact===0?"All integer inputs work without a shift.":"The largest shift on the grid occurs at u = "+maxU+".")+
+    (real===0?" The real bound is zero too.":" The real maximum is at u ≈ "+best.toFixed(3)+".");
+  show("shiftBody",info);
+  const g=drawing("slope",282,"Required shifts at b = "+b+". Integer price "+exact+", real price "+real+". "+info);
+  const upper=Math.max(1,real);
+  const step=Math.max(1,Math.ceil(last/(g.w<420?4:8)));
+  const ticks=Array.from({length:Math.floor(last/step)+1},(_,i)=>i*step);
+  const yt=[0,.25,.5,.75,1].map(a=>[upper*a,count(Math.round(100*a*upper)/100)]);
+  const {x,y}=chart(g,0,last,0,upper,ticks,yt,"Input u",upper>10000?84:upper>100?66:46);
+  const X=[...Array.from({length:601},(_,i)=>i*last/600),best].sort((a,b)=>a-b);
+  const path=X.map((t,i)=>(i?"L":"M")+x(t)+" "+y(deficit(t))).join(" ");
+  g.put("path",{d:path+"L"+x(last)+" "+y(0)+"Z",fill:sea,opacity:.08});
+  g.put("path",{d:path,stroke:sea,"stroke-width":2.5,fill:"none"});
+  g.line(x(0),y(exact),x(last),y(exact),blue,2,"6 4");
+  if(real>0)g.dot(x(best),y(deficit(best)),4.5,sea);
+  for(const [u,v] of pts)g.dot(x(u),y(v),last>20?2.8:4.5,rust);
+}
+by("bound").oninput=jones;
+by("method").onchange=jones;
+document.querySelectorAll("[data-b]").forEach(b=>b.onclick=()=>{by("bound").value=b.dataset.b;jones();});
+
+function height(word){
+  let p=1n,q=1n;
+  for(let i=word.length-1;i>=0;i--){
+    p*=2n;
+    if(word[i]==="1"){p+=q;q*=3n;}
+  }
+  return [p-5n*q,q];
+}
+function scale(v){
+  const s=v.toString();
+  const leading=s.slice(0,15);
+  return Math.log10(Number(leading))+s.length-leading.length;
+}
+function gapAt(row,k){
+  const j=row.levels[0],N=11+3*k+row.W.length;
+  const p=1024n*8n**BigInt(k)*row.excess[0];
+  const q=81n*9n**BigInt(k)*row.excess[1];
+  const gap=scale(p)-scale(q);
+  const delta=17n+64n*(2n**BigInt(k-j)-1n);
+  return {N,p,q,gap,delta};
+}
+const rows=evidence.tails;
+for(const t of rows){
+  t.excess=height(t.W);
+  t.least=gapAt(t,t.levels[0]);
+  by("tail").add(new Option("K = "+count(t.k),String(t.k)));
+}
+by("tail").value="512";
+function changeTail(){
+  const t=rows[by("tail").selectedIndex];
+  const hi=t.levels.length-1;
+  by("level").max=hi||1;by("level").value=0;
+  for(const id of ["early","late","level"])by(id).disabled=!hi;
+  show("tailLength",count(t.W.length));
+  show("least","Least "+t.levels[0]);show("largest","Largest "+t.levels[hi]);
+  show("levelCount",t.levels.length+(hi?" accepted levels":" accepted level")+" through K. The exact minimum rule uses the least one on the same tail.");
+  if(!by("collatz").hidden)collatz();
+}
+function collatz(){
+  const row=rows[by("tail").selectedIndex],k=row.levels[+by("level").value];
+  const {N,p,q,gap,delta}=gapAt(row,k);
+  show("currentLevel",k);show("deadline",count(N));
+  const exponent=Math.floor(gap);
+  const mantissa=(10**(gap-exponent)).toFixed(5);
+  show("margin","Gap ≈ "+mantissa);
+  if(exponent){
+    by("margin").append(" × 10");
+    const sup=document.createElement("sup");
+    sup.textContent=String(exponent).replace("-","−");
+    by("margin").append(sup);
+  }
+  const msg=delta===17n?"The reference minus 17 is the true minimum. Its last negative difference occurs at step six with lag three.":
+     "The reference minus 17 still synchronizes. The minimum is lower by "+(delta<1000000000n?count(delta-17n):"64 × (2^"+(k-row.levels[0])+" − 1)")+".";
+  show("verdict",msg);show("difference",String(delta));show("fraction",p+" / "+q);
+  const g=drawing("gap",280,"Guard gap versus deadline. "+N+" steps. "+by("margin").textContent+". "+msg);
+  const ticks=g.w<420?[0,2500,5000]:[0,1000,2000,3000,4000,5000];
+  const yt=[[0,"1"],[-40,"10⁻⁴⁰"],[-80,"10⁻⁸⁰"],[-120,"10⁻¹²⁰"],[-160,"10⁻¹⁶⁰"]];
+  const {x,y}=chart(g,0,5500,-178,6,ticks,yt,"Deadline in shortcut steps",64);
+  for(const t of rows){
+    g.dot(x(t.least.N),y(t.least.gap),4,sea);
+  }
+  const here=x(N),alt=y(gap);
+  if(delta!==17n){
+    g.line(x(row.least.N),y(row.least.gap),here,alt,rust,2,"4 4");
+  }
+  g.put("path",{d:"M"+here+" "+(alt-8)+"l8 8 -8 8 -8 -8Z",fill:"none",stroke:rust,"stroke-width":2.5});
+}
+by("level").oninput=collatz;
+by("tail").onchange=changeTail;
+by("early").onclick=()=>{by("level").value=0;collatz();};
+by("late").onclick=()=>{by("level").value=by("level").max;collatz();};
+changeTail();
+
+function render(){
+  const panels={products,jones,collatz};
+  const hash=location.hash.slice(1);
+  const current=Object.hasOwn(panels,hash)?hash:"products";
+  for(const id of Object.keys(panels))by(id).hidden=id!==current;
+  for(const a of document.querySelectorAll("nav a")){
+    if(a.hash==="#"+current)a.setAttribute("aria-current","page");
+    else a.removeAttribute("aria-current");
+  }
+  panels[current]();
+}
+window.addEventListener("hashchange",()=>{render();window.scrollTo(0,0);});
+window.addEventListener("resize",render);
+render();
+</script>
+</html>

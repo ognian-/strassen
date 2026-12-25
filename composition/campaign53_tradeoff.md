@@ -11,7 +11,7 @@ $$
 $$
 This holds over the binary field and for integral products with integral corrections. In particular **$2m$ products require exactly $\lceil5m/3\rceil$ edits**. At eleven blocks the minimum is 19. At fourteen it is 24. If full dimension on both long axes is also required, the [paired-swap argument](campaign53_boxes.md#the-paired-swaps) gives $2m$ edits for $2m$ products.
 
-There is a rigidity statement at equality **before rounding**. If $7R+6k=24m$ is attained, the edits erase some complete blocks. Of the rest, exactly half are untouched and exactly half lose one true entry each. Every pattern of this kind works. For instance at $m=3a,\ R=6a,\ k=5a$ the three kinds occur $a$ times each. This classifies edit supports. It leaves open whether every optimal product presentation can itself be divided into pairs.
+There is a rigidity statement at equality **before rounding**. If $7R+6k=24m$ is attained, the edits erase some complete blocks. Of the rest, exactly half are untouched and exactly half lose one true entry each. Every pattern of this kind works. For instance at $m=3a,\ R=6a,\ k=5a$ the three kinds occur $a$ times each. The [classification of products](campaign53_pairing.md) proves the stated replacement values also over the integers. Over the binary field, pairing is forced after grouping identical short labels. Individual products can remain connected under every common change of block basis. At this equality every binary presentation also [lifts term by term](campaign53_pairing.md#5-every-binary-list-at-equality-lifts-to-the-integers) to an integral one.
 
 These are mathematical deductions from this campaign. No claim of literature priority is intended. We use the dimension argument of [Shitov](https://www.researchgate.net/publication/413758894_Determining_the_tensor_rank_of_2_2_m_matrix_multiplication_with_GPT-56_Sol) as presented in [Yang, §2](https://arxiv.org/pdf/2609.14393#page=2). We include the argument below to locate the extra constraints on specified corrections. All finite tables in the proof use ordinary elimination over $\mathbb F_2$. The numerical search that suggested the maps is unnecessary for verification.
 
@@ -28,7 +28,7 @@ On two blocks there are seven signed products for the exact array. There are six
 * For $2k\le m$, take $k$ pairs with a deletion, then ordinary seven-product pairs and four products for a possible last block.
 * Otherwise let $s=\max(0,4m-k)=7a+b$ with $0\le b<7$. Use $a$ pairs with a deletion. Leave $b$ further ones on unused blocks and deliver them separately. Since $s\le7m/2$, there is room. The cost $6a+b$ equals $\lceil6s/7\rceil$.
 
-The lower proof takes place in the binary field. Reduce integral products and corrections modulo two to transfer both inequalities. The number of surviving products and changed positions can only fall. If equality holds in the second inequality over the integers, the reduction preserves both counts and every changed position. We prove
+The lower proof takes place in the binary field. Reduce integral products and corrections modulo two to transfer both inequalities. The number of surviving products and changed positions can only fall. If equality holds in the second inequality over the integers, the reduction preserves both counts and every changed position. The [argument with the two leaf coordinates](campaign53_pairing.md#2-why-doubling-a-one-is-impossible-over-the-integers) will also force every replacement value to vanish in the integers at equality. We prove
 $$
                   2(R+k)\ge7m,\qquad 7R+6k\ge24m .
 $$

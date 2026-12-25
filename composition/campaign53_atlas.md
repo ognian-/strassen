@@ -91,6 +91,67 @@ tends to zero in **every** extension. In the first case its magnitude is $O(t^{5
 
 The [degree panel](../artifacts/campaign53/degree.json) checks the slice, leading powers and both growth inequalities. The field argument makes the conclusion independent of sharing, cancellation or common leading terms in $F,G$. The bound requires the prescribed polynomial observations on every input.
 
+### Testing whether one of three quartic coordinates can be removed
+
+On the same six-input slice, even two arbitrary signed polynomials $F,G$ cannot give readouts $(Q_5,Q_7,Q_{11})$ within either of the following **componentwise** degree budgets
+$$
+                              (5,4,9),\qquad (5,5,7).
+$$
+The extra degree in reading 11 compared with the elementary growth bound below requires a second argument. These tests are valid in any affine basis of the inputs and coordinates.
+
+For example, consider three coordinates with the third defined quartically and used only in reading 11. Eliminate it by substituting its definition. A cube or fourth power of the third coordinate, or its square multiplied by a quadratic, must occur in every such quartic readout. Otherwise 11 has degree at most nine after substitution. In particular one cannot reserve the last quartic coordinate for $(a+u^4-au^2)T$ even if a signed value is permitted. The test also applies to removing a coordinate used by several readings. If its definition has degree at most two in the others, each readout term of original degree $d$ using it $i$ times costs at most $d+i$ after substitution. The second triple rules out using it at most once in 5 and 7 and at most three times in 11. These are restrictions on any three-coordinate solution. They do not prove four necessary.
+
+**First scale.** Use the [finite projection](#why-degree-five-needs-exactly-three-extra-coordinates) above, again over the rationals. The argument still applies since the budgets for 5 and 11 are below six and twelve. In this proof $k'=1,2$ indexes the two cases, with
+$$
+ m=6-k',\qquad N=11-4/k',\qquad
+ \deg Q_7\le m,\quad \deg Q_{11}\le N.
+$$
+Write the six base values as $t\mathbf b=t(\alpha,r_0,\gamma,\eta,f,g)$ in the order $e-a,r,d-y,u-y,F,G$, with entries of $\mathbf b$ algebraically independent. In particular $d=y+t\gamma$ and $u=y+t\eta$.
+
+Consider $P=y^{k'}(a^2-1)$. For $|y|\ge\epsilon t$ the bound on 7 gives $P=O(1)$. In the complementary case the bound on 11 gives $y=O(t^{-2/k'+1/2})$. Lowering $N$ by one would already give $P=O(1)$ in every branch, impossible since the coefficients of its monic minimal polynomial would then be constant.
+
+We spell out the stronger conclusion for the stated $N$. The coefficients $c_i$ at index $i$ below the leading term of the monic minimal polynomial of $P$ are polynomials in the six base quantities. Some are nonconstant, since $P$ is a nonconstant polynomial in the original inputs. Let $\delta=\max_i\deg(c_i)/i>0$ over nonzero coefficients. Divide the roots by $t^\delta$ and take $t$ to infinity. The resulting monic polynomial has convergent coefficients with at least one nonzero limiting coefficient below the leading term. Thus along a subsequence some roots converge after rescaling to $p\ne0$, integral over $\mathbb Q[\mathbf b]$. Indeed the rescaled roots stay bounded by the monic root bound, and if all tended to zero every lower coefficient would vanish. Extend the chosen roots to input values as in the preceding proof.
+
+These roots are in the small-$y$ case. They require $a/t\to-\alpha$. Otherwise along a subsequence $|e|$ is of order $t$ and 5 gives $a+1=O(t^{1/2})$. With the small-$y$ bound this would give $P=O(1)$. Hence $e=o(t)$ and in fact $e=O(t^{3/4})$ by 5. We have $0<\delta\le k'/2$. After another subsequence,
+$$
+ \theta=2\delta/k'\in(0,1],\qquad
+ \sigma=-2/k'+\theta/2<0,\qquad
+ t^{-\sigma}y\longrightarrow Y,\qquad \alpha^2Y^{k'}=p.
+$$
+Reading 11 divided by $t^{N-1+\theta}$ tends to $16\gamma^2\eta^8Y^2$. Express its proposed readout in the six base variables, $e$ and $y$ by linear substitutions. Only terms of degree $N$ without $y$ can contribute. Among those let $j$ be the smallest exponent of $e$ with a nonzero coefficient $R(\mathbf b)$, homogeneous of degree $N-j$. There must be such a term. Since $e/t\to0$, this first term dominates the others at that degree. If $j=0$ we have $\theta=1$. If $j>0$, pass to a subsequence to get $t^{-\nu}e\to E\ne0$ with
+$$
+             \theta=1-j(1-\nu),\qquad 1-1/j<\nu\le3/4.
+$$
+In particular $j\le3$. In both cases
+$$
+                 16\gamma^2\eta^8Y^2=R(\mathbf b) E^j,
+$$
+where $E^0=1$.
+
+**Possible cancellations in 5.** Suppose $j>0$. Group terms of its proposed readout as $L_{qis}(\mathbf b)t^q e^i y^s$ with $q+i+s\le5$ and $L_{qis}$ homogeneous of degree $q$. The actual leading order is $2+4\nu$, with coefficient $\alpha^2E^4$. At any larger order $q+i\nu+s\sigma$ there is at most one triple. Indeed $q\ge3$ is necessary. For $s=0$ the candidate orders are $3,3+\nu,3+2\nu,4,4+\nu,5$. The only tie is at $\nu=1/2$ and has the required order itself. For $s>0$ only $4+\sigma$ can exceed the required order, since $\theta\le\nu$. In that event $k'=2$ and it lies strictly between $3$ and $3+\nu$. Thus every term of higher order vanishes and
+$$
+             \alpha^2E^4=\sum_{q+i\nu+s\sigma=2+4\nu}
+                            L_{qis}(\mathbf b)E^iY^s .
+$$
+For each summand the degree budget implies
+$$
+              (4-i)(1-\nu)\ge1+s(1-\sigma),\qquad 4-i>j(1+s).
+$$
+The [exact enumeration](../artifacts/campaign53/degree.json) also tests all 56 triples for each of the six choices of $k',j$.
+
+**Second scale.** Now vary only $\gamma,\eta$ in the leading identities, replacing them by $z\gamma,z\eta$ for positive integers $z\to\infty$. This still embeds the base field because $\mathbf b$ is algebraically independent. There is a choice of conjugate of $p$ bounded away from zero at each large $z$. Its monic minimal polynomial over $\mathbb Q(\mathbf b)$ has polynomial coefficients by integrality and a nonzero constant term. The latter is a nonzero polynomial in $z$ and equals up to sign the product of those conjugates. Extend each such embedding to $Y$ and, for $j>0$, $E$, which are algebraic by the displayed identities. Thus $|Y|$ stays bounded below by a positive constant.
+
+If $j=0$, the left side in 11 grows at least as $z^{10}$ and the right side is $O(z^N)$, impossible. Otherwise put $b=1+(10-N)/j$. From 11,
+$$
+          |Y|\le C z^{-jb/2}|E|^{j/2},\qquad |E|\ge c z^b.
+$$
+Divide the identity for 5 by $E^4$. Each term on the right is bounded by
+$$
+ C z^{q-sjb/2}|E|^{i+sj/2-4}
+ \ \le\ C' z^{q-(4-i)b}.
+$$
+The exponent is negative since $q\le5-i-s$, $10-N\ge1$ and $4-i>j(1+s)$. This contradicts the nonzero constant $\alpha^2$ on the left. The two budgets are therefore impossible, independently of the degrees of the stored polynomials.
+
 ### Why eight quadratics do not suffice
 
 Here is a general obstruction. Use rational coefficients for the lower bound. Let $H_j(r)$ be the dimension over $\mathbb Q$ of the span of polynomials of total degree at most $r$ in $n$ inputs and the first $j$ coordinates, after substitution. Each coordinate obeys a monic triangular equation of degree at most $D$. With a new *independent* variable, the span has dimension $\sum_{i=0}^r H_{j-1}(i)$ by grouping its powers. The relation times the whole such span at $r-D$ lies in the kernel of substitution. Multiplication by the relation is injective before substitution, since the ring is a polynomial ring over a subring of the input polynomial ring. Hence
@@ -182,7 +243,7 @@ The argument applies to the full polynomial observer because the original identi
 
 ### When a nonnegative coordinate costs one more equation
 
-[Symbolic check](fiftythree/degree.py) · [Coefficients and prices](../artifacts/campaign53/degree.json)
+[Vary the input bound](campaign53_figures.html#jones) · [Symbolic check](fiftythree/degree.py) · [Coefficients and prices](../artifacts/campaign53/degree.json)
 
 Keep twelve coordinates of the fifteen-coordinate quadratic graph. In order they are
 $$
