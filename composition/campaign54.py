@@ -23,6 +23,7 @@ PANELS = tuple(
 REQUIRES = {
     "chartprices": ("exteriors",),
     "wordjets": ("sourcebits",),
+    "outage": ("siteprices",),
     "compatible": ("centroid",),
     "filtering": ("centroid",),
     "refunds": ("centroid",),
