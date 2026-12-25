@@ -21,6 +21,10 @@ PANELS = tuple(
 # Earlier campaign archives remain read-only. These dependencies refer
 # specifically to the LIV --inputs directory for a fresh run.
 REQUIRES = {
+    "survivor": ("offers", "resale"),
+    "freepairs": ("offers", "resale"),
+    "branchsales": ("offers", "resale"),
+    "resale": ("offers",),
     "lanefees": ("laneprices",),
     "repairs": ("laneprices",),
     "shortlist": ("sourcegroups", "pairpatch", "pairfloor"),
