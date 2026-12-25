@@ -28,6 +28,7 @@ REQUIRES = {
     "axes": ("stock",),
     "interchange": ("stock",),
     "restore": ("spares",),
+    "feedback": ("public", "rereads", "sourcebits", "circuits"),
 }
 ORDER = tuple(
     TopologicalSorter({k: REQUIRES.get(k, ()) for k in PANELS}).static_order()
