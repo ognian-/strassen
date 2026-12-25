@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What do fourteen readings miss? · Jones atlas</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#faf9f4;color:#132f37;font:16px/1.5 system-ui,sans-serif}
+main{max-width:1076px;padding:32px 28px;margin:auto}
+h1,h2{font:normal 44px/1.1 Georgia,serif;letter-spacing:-.025em;margin:10px 0}
+h2{font-size:26px;margin-top:0}
+header p{max-width:75ch;margin:12px 0 22px}
+header small{font-weight:700;letter-spacing:.13em;color:#95602c}
+.controls{display:flex;align-items:center;gap:12px 32px;flex-wrap:wrap;padding:16px 0;
+border-block:1px solid #c9d4ce}
+label{display:flex;align-items:center;gap:9px;font-weight:600}
+input,select,button{accent-color:#08665f;cursor:pointer;font:inherit;color:inherit}
+input{max-width:120px}select,button{background:white;border:1px solid #b1c2bf;border-radius:6px;padding:7px 10px}
+button[aria-pressed=true]{color:white;background:#09635e;border-color:#09635e}
+output{font-variant-numeric:tabular-nums;min-width:2ch}
+.layout{display:grid;grid-template-columns:1.04fr 1fr;gap:32px;margin:26px 0}
+figure{margin:0}svg{display:block;width:100%;height:auto;margin:8px 0}
+figcaption,footer,aside p{font-size:14px;color:#425b60}
+aside{background:white;border:1px solid #dfe4dd;border-radius:10px;padding:22px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+td,th{font-size:15px;text-align:right;padding:7px 3px;border-block-end:1px solid #e1e6e2}
+th:first-child{text-align:left}
+th{font-weight:600}tbody th{font-weight:500}
+aside p:last-child{margin-bottom:0}
+.detail{display:grid;grid-template-columns:1.04fr 1fr;gap:32px;border-top:1px solid #c9d4ce;padding:22px 0}
+.detail p{font-size:15px;margin:0 0 8px}
+footer{padding:10px 0;border-top:1px solid #c9d4ce}
+svg text{font-family:system-ui,sans-serif;font-size:17px;fill:#12353d}
+svg .key{font-size:15px;fill:#55696e}
+svg rect{fill:#fff;stroke:#9cb7b6;stroke-width:1.5}
+svg .focus rect{fill:#dbf0eb;stroke:#11685e;stroke-width:2.5}
+svg #future.focus rect:last-of-type{fill:#fbe4cd;stroke:#ab5224}
+@media(max-width:850px){.layout,.detail{grid-template-columns:1fr;gap:20px}main{max-width:620px;padding:18px}h1{font-size:36px}aside{padding:14px}td,th{font-size:clamp(11px,3vw,15px)}label{flex-wrap:wrap}}
+</style>
+<main>
+<header>
+<small>JONES ATLAS &nbsp; / &nbsp; LIII &nbsp; / &nbsp; N&nbsp;=&nbsp;2</small>
+<h1>What do fourteen readings miss?</h1>
+<p>Compare <i>c</i> = 0 with a positive setting. At <i>u</i> = 0 every equation gives the same signed reading on both. Take one step to <i>u</i> = 1 to see which equation reveals the difference.</p>
+</header>
+<div class="controls">
+<label>Compare 0 with <input type="range" min="1" max="31" value="1" id="amount" aria-label="Second value of c"><output for="amount" id="num">1</output></label>
+<label>Input <i>o</i><select id="branch">
+<option value="root">√4,456,449 · real</option>
+<option>2111</option><option>2112</option><option value="0">0 · original fixture</option>
+</select></label>
+<div role="group" aria-label="Inspect one row">
+<button id="before" aria-pressed="true">u = 0</button>
+<button id="after" aria-pressed="false">u = 1</button>
+</div>
+</div>
+<div class="layout">
+<figure>
+<h2>Which equations fail?</h2>
+<svg viewBox="0 0 480 242" role="img" aria-labelledby="picture">
+<title id="picture">The four corners show sets of failed equation numbers for two values of c, before and after the unit increase of u.</title>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#6a8484"/></marker></defs>
+<g text-anchor="middle">
+<text x="144" y="24">c = 0</text><text x="385" y="24" id="col"></text>
+<text x="31" y="75">u = 1</text><text x="31" y="209">u = 0</text>
+<g stroke="#6a8484" stroke-width="2" marker-end="url(#arrow)">
+<path d="M144 172V103"/><path d="M385 172V103"/>
+<g id="across"><path d="M224 70H305"/><path d="M224 204H305"/></g>
+</g>
+<text x="264" y="143" class="key">+1 in u</text>
+<g id="future">
+<rect x="68" y="43" width="152" height="54" rx="8"/><rect x="309" y="43" width="152" height="54" rx="8"/>
+<text x="144" y="76" id="left1"></text><text x="385" y="76" id="right1"></text>
+</g>
+<g id="present">
+<rect x="68" y="177" width="152" height="54" rx="8"/><rect x="309" y="177" width="152" height="54" rx="8"/>
+<text x="144" y="210" id="left0"></text><text x="385" y="210" id="right0"></text>
+</g></g>
+</svg>
+<figcaption id="motion"></figcaption>
+</figure>
+<aside aria-live="polite">
+<h2 id="heading"></h2>
+<table>
+<thead><tr><th>Reading</th><th>c = 0</th><th id="other"></th></tr></thead>
+<tbody id="results"></tbody>
+</table>
+<p id="conclusion"></p>
+</aside>
+</div>
+<div class="detail">
+<figure>
+<h2>The real zero between integers</h2>
+<svg viewBox="0 0 480 114" role="img" aria-label="Number line in input units from 2111 to 2112, with a zero at about 2111.030317">
+<path d="M34 59H446M34 51V67M446 51V67" stroke="#607579" fill="none" stroke-width="2"/>
+<path d="M46.49 59V25H82" fill="none" stroke="#08665f" stroke-width="2"/>
+<circle cx="46.49" cy="59" r="5" fill="#08665f"/>
+<circle id="locator" cy="59" r="9" stroke="#b86022" stroke-width="2.5" fill="none"/>
+<text x="90" y="30">√4,456,449 ≈ 2111.030317</text>
+<g text-anchor="middle"><text x="34" y="92">2111</text><text x="446" y="92">2112</text>
+<text class="key" x="240" y="92">o · input units</text></g>
+</svg>
+<figcaption id="line"></figcaption>
+</figure>
+<div>
+<h2>What has to be retained?</h2>
+<p>At <i>u</i> = 0, the product <i>cu</i> is zero. Its slope in <i>u</i> is <i>c</i>. The equivalent expression <i>c</i>(<i>u</i> + 1) − <i>c</i> exposes that same value at its multiplication gate.</p>
+<p>For all 32 starts, predicting the next failure set takes one bit. Predicting the signed readings takes five bits. Both prices assume a fixed-width record with no reread of the inputs.</p>
+</div>
+</div>
+<footer>All other inputs come from <code>almost(True)</code> in <code>composition/residuals.py</code>. The root is evaluated by its defining identity. Only its position on the number line is rounded. Energy is the sum of all fourteen squared readings.</footer>
+</main>
+<script>
+const el = id => document.getElementById(id)
+const show = (id, value) => { el(id).textContent = value }
+let u = 0
+function draw() {
+  const c = +el('amount').value, base = el('branch').value
+  const q = base === 'root' ? 0 : 4456449 - Number(base)**2
+  const mask = (x, y) => {
+    const labels = [q && 5, !y && 7, y && x && 11].filter(Boolean)
+    return labels.length ? '{' + labels.join(', ') + '}' : '∅'
+  }
+  show('num', c)
+  for (const id of ['col', 'other']) show(id, 'c = ' + c)
+  for (const y of [0,1]) {
+    show('left'+y, mask(0,y))
+    show('right'+y, mask(c,y))
+    el(y?'after':'before').setAttribute('aria-pressed',String(u===y))
+    el(y?'future':'present').classList.toggle('focus',u===y)
+  }
+  el('across').setAttribute('stroke-dasharray', c===1 ? 'none' : '5 4')
+  show('motion', 'Vertical arrows change u by one unit. Each horizontal arrow covers ' +
+       (c===1?'one unit edit':c+' unit edits') + ' in c. Arrow lengths are schematic. ∅ means all equations hold.')
+  show('heading', u ? 'After the edit' : 'Before the edit')
+  const rows = x => {
+    const r = u && x ? -x*(x+2) : 0
+    return [q,1-u,r,q*q + 1-u + r*r,x*(u+1)]
+  }
+  const left=rows(0), right=rows(c)
+  el('results').replaceChildren()
+  for (const [j,key] of ['Q₅','Q₇','Q₁₁','Energy','c(u + 1)'].entries()) {
+    const tr = el('results').insertRow()
+    const title = document.createElement('th')
+    title.scope='row'
+    title.textContent=key
+    tr.append(title)
+    for (const n of [left[j],right[j]]) tr.insertCell().textContent=n.toLocaleString('en-US')
+  }
+  show('conclusion', (u ? 'Q₁₁ now reads −c(c + 2). ' : 'All fourteen readings agree. ') +
+       'The eleven unlisted equations read zero. The last row is a rewritten gate, outside the energy sum.')
+  el('locator').style.display = base==='0' ? 'none' : ''
+  el('locator').setAttribute('cx', base==='root' ? 46.49 : base==='2111' ? 34 : 446)
+  show('line', 'Q₅ = 4,456,449 − o². The endpoints give 128 and −4,095. ' +
+       (base==='0' ? 'The selected input 0 lies outside this interval.' : 'The ring marks the selected input.'))
+}
+for (const id of ['branch','amount']) el(id).addEventListener('input',draw)
+el('before').onclick = () => { u=0; draw() }
+el('after').onclick = () => { u=1; draw() }
+draw()
+</script>
+</html>

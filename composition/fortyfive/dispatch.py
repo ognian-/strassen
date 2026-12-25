@@ -24,6 +24,8 @@ def run(
     seal_all=False,
     seal_prefix=233,
     skip_seals=(),
+    inspect_solutions=None,
+    state_limit=1010,
 ):
     panel = {v[1]: v for v in past(32, "fold")["literal"]}
     tags = past(38, "dispatch")["tags"]
@@ -133,6 +135,9 @@ def run(
             with Solver(
                 name="cadical195", bootstrap_with=clauses + extra.clauses
             ) as solver:
+                if inspect_solutions is not None:
+                    inspect_solutions(solver, selected, inputs, pairs)
+                    return
                 if diagnose:
                     diagnose(solver, seals)
                     return
@@ -166,14 +171,15 @@ def run(
                 assert price <= b
                 return [price, logs]
 
-        bound = 1010
+        bound = state_limit
         tried = []
         while True:
             result = trial(bound)
             tried.append([bound, result])
             if not result:
                 break
-            assert result[0] == 1010
+            if state_limit == 1010:
+                assert result[0] == 1010
             break
         return [
             arms,

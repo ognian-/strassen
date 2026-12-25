@@ -132,9 +132,9 @@ At a collision the first temporary join must use an offending column, leave the 
 
 Only the 90 words colliding at five admit a repair with up to three joins in this policy. Already one exact return at the first missing read suffices. For each delay $2\le d\le10$ there are $2(d-1)$ successes. Seventy-two peak at 31 live terms, eighteen at 32. The [archive](../artifacts/campaign52/stock.json) contains the actual 90 orders in compressed coordinates. Each went through the original witness, guard, selector and inventory checks.
 
-Now let the return occur at **any** permitted intervening date as in XLV. For a delay $d$ the return has $d-1$ possible dates. This gives
+Now let the return occur at **any** permitted intervening date as in XLV. For a delay $d$ there are two words with each number $m=1,\ldots,d-1$ of possible dates. This corrects the former square sum using the [LIII interval replay](campaign53_stock.md). The archived total stands. This gives
 \[
-2\sum_{d=2}^{10}(d-1)^2=330
+2\sum_{d=2}^{10}\sum_{m=1}^{d-1}m=330
 \]
 orders with a join. [Replaying XLIV through LI](fiftytwo/stock_history.py) gives a precise correspondence. For each of these 330 choices of original word and opening and closing dates, replace the join by splitting the offending term and then restoring it. The same **41** splits work for every choice before the storage ceiling, and no other split schedule passes the value and column conditions. These two equalities of sets are checked directly. The resulting 13,530 schedules differ in their use of space.
 

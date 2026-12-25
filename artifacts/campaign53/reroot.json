@@ -1,0 +1,21 @@
+{
+  "records": [
+    [1, {"bare": 2, "first": 2, "back": 2, "extra": 2}, {}],
+    [2, {"bare": 4, "first": 4, "back": 4, "extra": 4}, {}],
+    [3, {"bare": 7, "first": 8, "back": 8, "extra": 8}, {"bare": 1}],
+    [4, {"bare": 12, "first": 15, "back": 14, "extra": 15}, {"back": 1, "bare": 2}],
+    [5, {"bare": 21, "first": 28, "back": 24, "extra": 28}, {"back": 4, "bare": 6}],
+    [6, {"bare": 38, "first": 53, "back": 42, "extra": 53}, {"back": 9, "bare": 13}],
+    [7, {"bare": 69, "first": 101, "back": 76, "extra": 101}, {"bare": 30, "back": 18}],
+    [8, {"bare": 127, "first": 190, "back": 138, "extra": 190}, {"bare": 59, "back": 35}],
+    [9, {"bare": 235, "first": 356, "back": 254, "extra": 356}, {"bare": 117, "back": 66}],
+    [10, {"bare": 438, "first": 667, "back": 470, "extra": 667}, {"back": 124, "bare": 223}],
+    [11, {"bare": 819, "first": 1251, "back": 876, "extra": 1251}, {"bare": 426, "back": 233}],
+    [12, {"bare": 1535, "first": 2348, "back": 1638, "extra": 2348}, {"bare": 805, "back": 439}],
+    [13, {"bare": 2883, "first": 4412, "back": 3070, "extra": 4412}, {"bare": 1521, "back": 828}],
+    [14, {"bare": 5425, "first": 8302, "back": 5766, "extra": 8302}, {"bare": 2867, "back": 1565}],
+    [15, {"bare": 10218, "first": 15637, "back": 10850, "extra": 15637}, {"bare": 5409, "back": 2956}],
+    [16, {"bare": 19275, "first": 29487, "back": 20436, "extra": 29487}, {"bare": 10200, "back": 5591}]
+  ],
+  "first": {"bare": [3, [1, 1], [[0, 0, 1], 2], [[1, 0, 0], 1]], "back": [4, [2, 2, 1], [[1, 0, 0, 1], 2], [[1, 1, 0, 0], 5]]}
+}

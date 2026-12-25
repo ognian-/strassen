@@ -8,7 +8,7 @@ from ..fortyeight.matrix import run as census
 from ..fortyeight.walsh import census as walsh
 
 
-def run(times, inputs):
+def run(times, inputs, inspect_prices=None):
     live = {}
     heights = {}
     hubs = list(combinations_with_replacement(range(4), 2))
@@ -47,6 +47,7 @@ def run(times, inputs):
         from itertools import permutations, product
 
         vectors = Counter()
+        indexed = {}
         decisions = Counter()
         loss = Counter()
 
@@ -75,8 +76,13 @@ def run(times, inputs):
             z = min(a[h] + b[h] for h in hubs)
             loss[z - min(a.values()) - min(b.values())] += 1
             vectors[tuple(a[h] + b[h] - z for h in hubs)] += 1
+            if inspect_prices is not None:
+                indexed[p, q] = tuple(a[h] + b[h] - z for h in hubs)
             decisions[tuple(h for h in hubs if a[h] + b[h] == z)] += 1
         from .common import cover
+
+        if inspect_prices is not None:
+            return inspect_prices(hubs, indexed, heights)
 
         union = Counter(
             tuple(h for h in hubs if z[h] == min(z.values())) for z in heights.values()

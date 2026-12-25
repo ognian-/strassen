@@ -16,6 +16,7 @@ def run(
     trial_limit=None,
     audit_singles=None,
     reference=None,
+    plan_singles=None,
 ):
     rows, offers, opt = engine(3)
     keys = reach(rows, offers, credits=3)
@@ -157,6 +158,9 @@ def run(
                         continue
                     changesets.add(tuple(sorted((i, h + l - c[i]) for i in comp)))
             for patch in sorted(changesets, key=lambda z: (len(z), z)):
+                if plan_singles is not None:
+                    trials.append([addr, patch, dest])
+                    continue
                 w, b, q = evaluate({addr: patch})
                 changes = [
                     [a, base[a][0], r, len(G)]
@@ -164,6 +168,8 @@ def run(
                     if (r, G) != base[a]
                 ]
                 trials.append([addr, patch, dest, w, b, changes])
+        if plan_singles is not None:
+            return plan_singles(evaluate, snapshot, trials, base, (boundary, cache, memo))
         if audit_singles:
             return audit_singles(
                 evaluate, snapshot, trials, base, (boundary, cache, memo)

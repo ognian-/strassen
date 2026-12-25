@@ -4,9 +4,9 @@ from ..fortyfive.policies import execution, p, windows
 from .common import old
 
 
-def candidates(times, inputs):
+def candidates(times, inputs, starts=range(3952, 4592, 32)):
     ledger = []
-    for a in windows.run(times, inputs, range(3952, 4592, 32)):
+    for a in windows.run(times, inputs, starts):
         d, k = a["degree"], a["start"]
         menus = p.menu(a)
         prices = {x: (c, h) for x, c, h in a["prices"]}

@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One Collatz word, three geometries</title>
+<style>
+*{box-sizing:border-box}
+:root{color:#162e36;background:#f8f7f2;font:16px/1.48 system-ui,sans-serif}
+main{max-width:1120px;padding:32px clamp(15px,3vw,40px);margin:auto}
+header small,.key{font-size:12px;letter-spacing:.11em;font-weight:700;color:#89532d;text-transform:uppercase}
+h1,h2,h3{font:normal clamp(31px,4vw,47px)/1.08 Georgia,serif;letter-spacing:-.02em;margin:9px 0}
+h2{font-size:30px}h3{font-size:23px}
+p{margin:8px 0 16px;max-width:82ch}
+.flex{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.controls{padding:14px 0;border-block:1px solid #bec9c6;margin:18px 0}
+input,select,button{accent-color:#08655c;cursor:pointer;background:white;font:inherit;color:inherit;padding:5px 9px;border:1px solid #b2c5bd;border-radius:6px;max-width:100%}
+button:hover{border-color:#076358}button[aria-pressed=true]{color:white;background:#09625b;border-color:#09625b}
+input[type=number]{width:104px;cursor:text}input[type=range]{width:106px;vertical-align:middle}
+output{min-width:2ch;display:inline-block;font-variant-numeric:tabular-nums}
+#bits{display:flex;gap:4px;flex-wrap:wrap;padding:6px 0}#bits button{font:17px monospace;padding:6px 10px;color:white;background:#09625b}#bits .one{background:#9e5126}
+#metrics,#orbit{font-variant-numeric:tabular-nums;font-size:15px;overflow-wrap:anywhere}
+#orbit{margin-bottom:0}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin:18px 0}
+figure{margin:0;min-width:0;background:#fff;border:1px solid #dfe3dd;padding:17px 19px;border-radius:9px}
+figcaption,footer,.muted{color:#425b60;font-size:14px}
+svg{display:block;width:100%;margin:12px 0}
+svg text{font:14px system-ui;fill:#375259}
+summary{cursor:pointer;color:#08655c;font-weight:600}
+.panel{padding-top:18px;border-top:1px solid #bdcbc6;margin-top:22px}
+.legend{gap:7px 16px;font-size:14px;margin-bottom:12px}
+.legend i{display:inline-block;width:14px;height:12px;border-radius:2px;margin-right:5px;vertical-align:middle}
+canvas{display:block;width:100%;image-rendering:pixelated;cursor:crosshair;margin:10px 0}
+#portraits{gap:16px}
+#portraits figcaption{font-size:13px;font-variant-numeric:tabular-nums}
+#point{border-left:3px solid #ab6432;background:#efece3;padding:10px 14px;font-size:14px}
+footer{padding-top:14px;border-top:1px solid #bdcbc6;margin-top:25px}
+@media(max-width:780px){main{max-width:610px;padding-top:21px}.grid{grid-template-columns:1fr;gap:14px}.controls{gap:10px 14px}figure{padding:12px}h3{font-size:22px}.controls button{font-size:14px}#bits button{padding:6px 7px}}
+</style>
+<main>
+<header>
+<small>Collatz · LIII assessment</small>
+<h1>One word, three geometries</h1>
+<p>Divide by two at every step. On an odd input, multiply by three and add one first. The resulting even and odd labels can describe an integer orbit, a nested real interval or the slopes of a complex map.</p>
+</header>
+<div class="flex controls">
+<label>Start <input id="start" type="number" value="17" min="0" max="9999999" step="1"></label>
+<label>Steps <input id="steps" type="range" min="1" max="16" value="4"><output id="depth" for="steps"></output></label>
+<button id="pair">Compare with 6</button>
+<button id="guard">Nine-step example</button>
+<button id="middle">Between 70 and 94</button>
+</div>
+<div class="key">Chronological word · select a bit to change it</div>
+<div id="bits"></div>
+<div id="orbit"></div><div id="metrics"></div><div id="guardStatus" class="muted"></div>
+<p id="meeting" aria-live="polite"></p>
+<div class="flex">
+<label>Guard for infinite words <select id="bound"><option value="94">94 · any smaller start</option><option value="70">70 · a given pair</option></select></label>
+</div>
+<div class="grid">
+<figure>
+<h3>01 &nbsp; Parity on the 2-adics</h3>
+<svg id="dyadic" viewBox="0 0 460 154" role="img" aria-label="Prefix cylinders, drawn in parity order with equal widths"></svg>
+<figcaption id="binaryLabel"></figcaption>
+<p class="muted">Within the selected guard at all depths<br>Hausdorff dimension <b id="dyadicDimension"></b></p>
+</figure>
+<figure>
+<h3>02 &nbsp; Real interval from 4 to 6</h3>
+<svg id="linear" viewBox="0 0 460 154" role="img" aria-label="Inverse branches of the piecewise linear interpolation"></svg>
+<figcaption id="realLabel"></figcaption>
+<p class="muted">The same infinite words in real input units<br>Hausdorff dimension <b id="realDimension"></b></p>
+</figure>
+</div>
+<details><summary>How to read the two diagrams</summary>
+<p>Each row takes another inverse step. Color marks your prefix, shown through five levels. The left tree uses equal widths for binary words. The right uses actual input lengths. Here 0 selects the increasing branch in [4,5] and 1 selects the decreasing branch in [5,6]. They shrink lengths by 1/6 and 1/5. No integer stays inside [4,6] forever. The shared object is the word.</p>
+<p>The slope is also the complex derivative of the unperturbed iterate at the integer start. The offset B gives the endpoint (3<sup>s</sup> n + B)/2<sup>k</sup> after k steps with s odd starts. The reversed offset is available from a second derivative comparison. Changing a bit picks the least positive representative of its new residue. Zero is a separate boundary control.</p>
+<p>The guard runs the word backwards from q = 1. Update q to 2q on an even step or (2q + 1)/3 on an odd one. Keep the highest value. The dimension intervals apply to all infinite words whose every finite prefix stays within the threshold. Passing a finite test leaves the infinite history undecided.</p>
+<p>Two starts synchronize when their values and counts of odd steps agree at the same date. For a smaller start y and reference x, compare y divided by 3 to the power of its odd count with x divided by 3 to the power of its own count. The lag is the reference count minus the other count at the last date when the first ratio is smaller. A guard up to 70 guarantees lag one or two for each synchronized pair. Up to 94, whenever any smaller start works, at least one works with lag one or two. The count shown above comes from enumerating all valid positive predecessors.</p>
+</details>
+<section class="panel">
+<h2>03 &nbsp; Four maps of the complex plane</h2>
+<p>All four maps give identical integer orbits. The first pair changes the stability of 1 ↔ 2. The last pair preserves every integer slope and changes the stability of ½. Use the same window and time for each comparison.</p>
+<div class="flex controls">
+<label>Window <select id="window"><option value="cycle">Around 1 and 2</option><option value="half">Around ½</option></select></label>
+<label>Steps <select id="limit"><option>12</option><option selected>48</option></select></label>
+<label>Samples <select id="width"><option value="120">121 × 61</option><option value="240" selected>241 × 121</option></select></label>
+</div>
+<div class="flex legend">
+<span><i style="background:#20b69f"></i>Near 1 ↔ 2</span><span><i style="background:#ffbb56"></i>Near ½</span><span><i style="background:#668ae0"></i>Near 0</span>
+<span><i style="background:linear-gradient(90deg,#0f2239,#765586)"></i>Cutoff exit</span>
+<span><i style="background:#e5e2ce"></i>Unresolved</span><span><i style="background:#d32f65"></i>Overflow</span>
+</div>
+<div class="muted" id="axes"></div>
+<div class="grid" id="portraits"></div>
+<p id="point" aria-live="polite">Select a sample to compare the same point in all four maps.</p>
+<details><summary>Finite-time observations and analytic controls</summary>
+<p>Colors show the last three positions within 1/64 of the indicated itinerary. Stop when |z| exceeds 16. Lighter purple means a later exit. An exit has no implication of escape to infinity. These are point samples in floating-point arithmetic, so a pixel gives no certificate about a whole neighborhood.</p>
+<p>F(z) = z + ¼ − (z/2 + ¼) cos(πz). The second map adds 2 sin(πz)/π. The last two add sin²(πz) [−¼ + b(z − ½)] to F, with b = −1 − π/2 and b = 1 − π/2.</p>
+<p>Separately, analytic estimates give trapping disks of radii 1/4000 at 1 and 1/2500 at 2 for F and both G maps. The G map with slope zero at ½ also traps its disk of radius 1/1000.</p>
+</details>
+</section>
+<footer>Integer steps use the positive shortcut convention. Neither the sampled portraits nor the distribution of infinite 2-adic histories decides the behavior of all positive starts.</footer>
+</main>
+<script>
+const el = id => document.getElementById(id)
+const show = (id,val) => {el(id).textContent=val}
+const next = x => x%2 ? (3*x+1)/2 : x/2
+const offset = w => w.reduce((s,b,i)=>b?3*s+2**i:s,0)
+const word = (x,k) => {
+  const values=[x], bits=[]
+  for(let i=0;i<k;i++){bits.push(x%2);x=next(x);values.push(x)}
+  return {values,bits}
+}
+function inverse(bits){
+  let a=4,b=6,d=1
+  for (const t of [...bits].reverse()) {
+    if(t){a=33*d-a;b=33*d-b;d*=5}
+    else {a=22*d+a;b=22*d+b;d*=6}
+  }
+  return [Math.min(a,b),Math.max(a,b),d]
+}
+function tree(bits,linear) {
+  const id=linear?'linear':'dyadic'
+  let out='', k=Math.min(bits.length,5)
+  for(let j=0;j<=k;j++){
+    const select=bits.slice(0,j).join('')
+    out+='<text x="0" y="'+(15+j*22)+'">'+j+'</text>'
+    for(let i=0;i<2**j;i++){
+      const label=j?i.toString(2).padStart(j,'0'):''
+      let s=i/2**j, len=1/2**j
+      if(linear){
+        const [l,h,d]=inverse([...label].map(Number))
+        s=(l/d-4)/2;len=(h-l)/(2*d)
+      }
+      const color=label===select?(label.endsWith('1')?'#a95326':'#09675f'):'#c8d6d3'
+      const x=22+430*s
+      out+='<rect y="'+(3+j*22)+'" x="'+x+'" height="15" width="'+Math.max(1.2,len*430-0.8)+'" fill="'+color+'"></rect>'
+      if(label===select&&len<.01) out+='<circle cx="'+x+'" cy="'+(10+j*22)+'" fill="'+color+'" r="3.6"></circle>'
+    }
+  }
+  out+='<text x="22" y="150">'+(linear?'4':'0…')+'</text><text x="231" text-anchor="middle" y="150">'+(linear?'Real input x':'Prefix order')+'</text><text x="452" text-anchor="end" y="150">'+(linear?'6':'1…')+'</text>'
+  el(id).innerHTML=out
+}
+function describeMeeting(n,k,values,count) {
+  if(!n) return 'Zero is the boundary control. The meeting question uses positive starts.'
+  const found=[]
+  function visit(y,t,s){
+    if(s<0||s>t)return
+    if(!t){
+      if(y>=n)return
+      let a=0,b=0,lag=0
+      const start=y
+      for(let j=0;j<k;j++){
+        if(y*3**Math.max(0,a-b)<values[j]*3**Math.max(0,b-a))lag=a-b
+        a+=values[j]%2;b+=y%2;y=next(y)
+      }
+      found.push([start,lag])
+      return
+    }
+    if(t>s)visit(2*y,t-1,s)
+    if(s&&y%3===2)visit((2*y-1)/3,t-1,s-1)
+  }
+  visit(values[k],k,count)
+  found.sort((a,b)=>a[0]-b[0])
+  if(!found.length)return 'No smaller positive start synchronizes by this date.'
+  const first=found.slice(0,5).map(([v,l])=>v+' (lag '+l+')').join(', ')
+  return found.length+' smaller synchronized '+(found.length===1?'start':'starts')+' · '+first+(found.length>5?' …':'')
+}
+function setBound(){
+  const fixed=el('bound').value==='70'
+  show('dyadicDimension',fixed?'0.86628451 to 0.86629893':'0.87517685 to 0.87518931')
+  show('realDimension',fixed?'0.36013298 to 0.36013883':'0.36361276 to 0.36361781')
+}
+el('bound').onchange=setBound
+setBound()
+function drawWord(){
+  const n=Math.max(0,Math.min(9999999,Math.floor(+el('start').value||0)))
+  const k=+el('steps').value
+  show('depth',k)
+  const {bits,values}=word(n,k)
+  el('bits').replaceChildren()
+  bits.forEach((v,i)=>{
+    const b=document.createElement('button')
+    b.textContent=v;b.className=v?'one':''
+    b.setAttribute('aria-label','Step '+(i+1)+(v?' odd':' even')+', toggle')
+    b.onclick=()=>{
+      const newWord=bits.slice();newWord[i]^=1
+      let x=0
+      for(let j=0;j<k;j++){
+        if(word(x,j+1).bits[j]!==newWord[j])x+=2**j
+      }
+      el('start').value=x||2**k
+      drawWord()
+    }
+    el('bits').append(b)
+  })
+  const count=bits.reduce((a,b)=>a+b,0), C=offset(bits),D=offset([...bits].reverse())
+  show('pair',n===17?'Compare with 6':'Compare with 17')
+  show('orbit',values.join(' → '))
+  show('metrics','Odd steps '+count+'   ·   Slope '+3**count+'/'+2**k+'   ·   B = '+C+'   ·   Reversed B = '+D+'   ·   Ordinary steps '+(k+count))
+  let top=1,den=1,num=1,power=1
+  for(const bit of [...bits].reverse()){
+    num=2*num+bit*power
+    power*=bit?3:1
+    if(num*den>top*power){top=num;den=power}
+  }
+  const region=top<=70*den?'Within both guards':top<=94*den?'Above 70 and within 94':'Above both guards'
+  show('guardStatus','Backwards peak '+top+'/'+den+'   ·   '+region+' at this depth   ·   Complex derivative after the sine perturbation '+((-1)**count*5**(k-count))+'/'+2**k)
+  show('meeting',describeMeeting(n,k,values,count))
+  tree(bits,false);tree(bits,true)
+  const [a,b,d]=inverse(bits)
+  show('binaryLabel','Every start congruent to '+n%2**k+' modulo '+2**k+' has this word. Its cylinder has diameter 1/'+2**k+'.')
+  show('realLabel','The full word selects ['+a+'/'+d+', '+b+'/'+d+'] on the real axis. Its length is 2/'+d+'.')
+}
+el('start').oninput=el('steps').oninput=drawWord
+el('start').onchange=()=>{el('start').value=Math.max(0,Math.min(9999999,Math.floor(+el('start').value||0)));drawWord()}
+el('pair').onclick=()=>{el('start').value=+el('start').value===17?6:17;el('steps').value=4;drawWord()}
+el('guard').onclick=()=>{el('start').value=465;el('steps').value=9;drawWord()}
+el('middle').onclick=()=>{el('start').value=1313;el('steps').value=12;drawWord()}
+drawWord()
+
+const names=['F','F + 2 sin(πz)/π','G with slope 0 at ½','G with slope 2 at ½']
+const controls=['Cycle multiplier 3/4','Cycle multiplier −5/4','Attracting fixed point at ½','Repelling fixed point at ½']
+const codes=['exit','unresolved','cycle','half','zero','overflow']
+const colors=[[15,34,57],[229,226,206],[32,182,159],[255,187,86],[102,138,224],[211,47,101]]
+function probe(x,y,map,t){
+  const pi=Math.PI
+  let a=x,b=y,a0=x,b0=y
+  for(let i=1;i<=t;i++){
+    const c=Math.cos(pi*x),s=Math.sin(pi*x),h=Math.cosh(pi*y),g=Math.sinh(pi*y)
+    const sr=s*h,si=c*g, cr=c*h,ci=-s*g
+    let r=x+.25-((x/2+.25)*cr-y/2*ci),im=y-((x/2+.25)*ci+y/2*cr)
+    if(map===1){r+=2*sr/pi; im+=2*si/pi}
+    if(map>1){
+      const bz=(map===2?-1:1)-pi/2
+      const rr=sr*sr-si*si,ii=2*sr*si,br=-.25+bz*(x-.5),bi=bz*y
+      r+=rr*br-ii*bi;im+=rr*bi+ii*br
+    }
+    a0=a;b0=b;a=x;b=y;x=r;y=im
+    if(!Number.isFinite(x)||!Number.isFinite(y))return [5,i]
+    if(x*x+y*y>256)return [0,i]
+  }
+  const near=(v,w)=>(a0-v)**2+b0*b0<1/4096&&(a-w)**2+b*b<1/4096&&(x-v)**2+y*y<1/4096
+  return [near(1,2)||near(2,1)?2:near(.5,.5)?3:near(0,0)?4:1,t]
+}
+function portraits(){
+  const m=+el('width').value, h=m/2, L=+el('limit').value
+  const p=el('window').value==='half'?.5:1.5, r=p/2
+  const point=(i,j)=>[p+r*(2*i-m)/m,r*(h-2*j)/m]
+  show('axes','Horizontal Re z from '+(p-r)+' to '+(p+r)+'   ·   Vertical Im z from −'+(r/2)+' to '+(r/2)+'   ·   Units in the complex plane')
+  show('point','Select a sample to compare the same point in all four maps.')
+  el('portraits').replaceChildren()
+  names.forEach((name,mode)=>{
+    const fig=document.createElement('figure'),title=document.createElement('h3'),desc=document.createElement('span')
+    title.textContent=name;desc.className='muted';desc.textContent=controls[mode]
+    const canvas=document.createElement('canvas'), ctx=canvas.getContext('2d')
+    canvas.width=m+1;canvas.height=h+1;canvas.setAttribute('aria-label',name+' finite positions in the complex plane')
+    const data=ctx.createImageData(m+1,h+1), n=[0,0,0,0,0,0]
+    let k=0
+    for(let j=0;j<=h;j++)for(let i=0;i<=m;i++){
+      const [x,y]=point(i,j),[code,steps]=probe(x,y,mode,L)
+      n[code]++
+      const shade=Math.min(1,Math.log(steps)/Math.log(L))
+      const [a,b,c]=colors[code]
+      data.data[k++]=code?a:a+shade*103
+      data.data[k++]=code?b:b+shade*51
+      data.data[k++]=code?c:c+shade*77
+      data.data[k++]=255
+    }
+    ctx.putImageData(data,0,0)
+    canvas.onclick=e=>{
+      const rect=canvas.getBoundingClientRect()
+      const i=Math.min(m,Math.floor((e.clientX-rect.left)/rect.width*(m+1)))
+      const j=Math.min(h,Math.floor((e.clientY-rect.top)/rect.height*(h+1)))
+      const [x,y]=point(i,j)
+      show('point','z ≈ '+x.toFixed(5)+(y<0?' − ':' + ')+Math.abs(y).toFixed(5)+'i   ·   '+names.map((q,id)=>{
+        const [c,s]=probe(x,y,id,L)
+        return q+'   '+codes[c]+(c===0?' at '+s:'')
+      }).join('   ·   '))
+    }
+    const cap=document.createElement('figcaption')
+    cap.textContent='Cycle '+n[2]+'   ·   Half '+n[3]+'   ·   Zero '+n[4]+'   ·   Exit '+n[0]+'   ·   Unresolved '+n[1]+(n[5]?'   ·   Overflow '+n[5]:'')
+    fig.append(title,desc,canvas,cap)
+    el('portraits').append(fig)
+  })
+}
+for(const id of ['width','limit','window']) el(id).onchange=portraits
+portraits()
+</script>
+</html>

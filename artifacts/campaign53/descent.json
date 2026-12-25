@@ -1,0 +1,9 @@
+{
+  "preceding": true,
+  "anonymous": [1, 0],
+  "binary": [0, 2],
+  "skeletons": 5,
+  "inequalities": ["d > 1/2", "d < 1", "p > 16", "p < 17"],
+  "envelope": ["d-1/2", "1-d", "cap-16"],
+  "prices": ["87+2q", "87+3q"]
+}

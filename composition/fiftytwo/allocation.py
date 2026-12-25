@@ -67,7 +67,7 @@ def local(levels, depth):
     return out
 
 
-def allocate(levels, depth, targets):
+def allocate(levels, depth, targets, reconstruct=None):
     import numpy as np
     from scipy.optimize import Bounds, LinearConstraint, milp
     from scipy.sparse import coo_matrix
@@ -127,7 +127,7 @@ def allocate(levels, depth, targets):
     T = np.rint(s.x).astype(int)
     assert (T >= 0).all() and (C @ T >= lo).all() and (C @ T <= hi).all()
     plan = [(*z, int(c)) for z, c in zip(arcs, T) if c]
-    return [margin, plan, physical(levels, depth, targets[1:], plan, ages)]
+    return [margin, plan, (reconstruct or physical)(levels, depth, targets[1:], plan, ages)]
 
 
 def physical(levels, depth, targets, plan, ages=None):

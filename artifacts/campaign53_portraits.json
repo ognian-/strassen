@@ -1,0 +1,324 @@
+{
+  "iterations": [
+    12,
+    48
+  ],
+  "cutoff": 16,
+  "radius": "1/64",
+  "rows": [
+    {
+      "map": "F",
+      "window": "cycle",
+      "grid": [
+        241,
+        121
+      ],
+      "matched_coarse": 7381,
+      "counts": [
+        {
+          "exit": 23308,
+          "zero": 1132,
+          "unresolved": 3394,
+          "cycle": 1327
+        },
+        {
+          "exit": 23948,
+          "zero": 1324,
+          "unresolved": 2076,
+          "cycle": 1813
+        }
+      ],
+      "coarse_counts": [
+        {
+          "exit": 5892,
+          "zero": 296,
+          "unresolved": 864,
+          "cycle": 329
+        },
+        {
+          "exit": 6066,
+          "zero": 338,
+          "unresolved": 522,
+          "cycle": 455
+        }
+      ],
+      "rechecked": 37,
+      "mismatch": []
+    },
+    {
+      "map": "Fc",
+      "window": "cycle",
+      "grid": [
+        241,
+        121
+      ],
+      "matched_coarse": 7381,
+      "counts": [
+        {
+          "exit": 24244,
+          "unresolved": 4832,
+          "cycle": 85
+        },
+        {
+          "exit": 26074,
+          "unresolved": 3081,
+          "cycle": 6
+        }
+      ],
+      "coarse_counts": [
+        {
+          "exit": 6140,
+          "unresolved": 1215,
+          "cycle": 26
+        },
+        {
+          "exit": 6594,
+          "unresolved": 781,
+          "cycle": 6
+        }
+      ],
+      "rechecked": 37,
+      "mismatch": []
+    },
+    {
+      "map": "G0",
+      "window": "cycle",
+      "grid": [
+        241,
+        121
+      ],
+      "matched_coarse": 7381,
+      "counts": [
+        {
+          "exit": 28644,
+          "zero": 32,
+          "half": 285,
+          "cycle": 108,
+          "unresolved": 92
+        },
+        {
+          "exit": 28660,
+          "zero": 44,
+          "half": 342,
+          "cycle": 104,
+          "unresolved": 11
+        }
+      ],
+      "coarse_counts": [
+        {
+          "exit": 7206,
+          "half": 96,
+          "cycle": 31,
+          "unresolved": 42,
+          "zero": 6
+        },
+        {
+          "exit": 7208,
+          "half": 127,
+          "cycle": 29,
+          "zero": 10,
+          "unresolved": 7
+        }
+      ],
+      "rechecked": 36,
+      "mismatch": []
+    },
+    {
+      "map": "G2",
+      "window": "cycle",
+      "grid": [
+        241,
+        121
+      ],
+      "matched_coarse": 7381,
+      "counts": [
+        {
+          "exit": 23232,
+          "cycle": 3320,
+          "zero": 1616,
+          "unresolved": 993
+        },
+        {
+          "exit": 23332,
+          "cycle": 3780,
+          "zero": 2020,
+          "unresolved": 29
+        }
+      ],
+      "coarse_counts": [
+        {
+          "exit": 5876,
+          "cycle": 829,
+          "zero": 398,
+          "unresolved": 278
+        },
+        {
+          "exit": 5912,
+          "cycle": 952,
+          "zero": 508,
+          "unresolved": 9
+        }
+      ],
+      "rechecked": 37,
+      "mismatch": []
+    },
+    {
+      "map": "F",
+      "window": "half",
+      "grid": [
+        241,
+        121
+      ],
+      "matched_coarse": 7381,
+      "counts": [
+        {
+          "zero": 3893,
+          "unresolved": 3193,
+          "exit": 21440,
+          "cycle": 635
+        },
+        {
+          "zero": 4316,
+          "exit": 22004,
+          "cycle": 1086,
+          "unresolved": 1755
+        }
+      ],
+      "coarse_counts": [
+        {
+          "zero": 1004,
+          "unresolved": 809,
+          "exit": 5416,
+          "cycle": 152
+        },
+        {
+          "zero": 1105,
+          "exit": 5556,
+          "unresolved": 449,
+          "cycle": 271
+        }
+      ],
+      "rechecked": 37,
+      "mismatch": []
+    },
+    {
+      "map": "Fc",
+      "window": "half",
+      "grid": [
+        241,
+        121
+      ],
+      "matched_coarse": 7381,
+      "counts": [
+        {
+          "exit": 21286,
+          "unresolved": 7732,
+          "cycle": 143
+        },
+        {
+          "exit": 24540,
+          "unresolved": 4617,
+          "cycle": 4
+        }
+      ],
+      "coarse_counts": [
+        {
+          "exit": 5394,
+          "unresolved": 1940,
+          "cycle": 47
+        },
+        {
+          "exit": 6184,
+          "unresolved": 1195,
+          "cycle": 2
+        }
+      ],
+      "rechecked": 37,
+      "mismatch": []
+    },
+    {
+      "map": "G0",
+      "window": "half",
+      "grid": [
+        241,
+        121
+      ],
+      "matched_coarse": 7381,
+      "counts": [
+        {
+          "exit": 6438,
+          "half": 22635,
+          "zero": 37,
+          "unresolved": 40,
+          "cycle": 11
+        },
+        {
+          "exit": 6444,
+          "half": 22662,
+          "zero": 43,
+          "cycle": 11,
+          "unresolved": 1
+        }
+      ],
+      "coarse_counts": [
+        {
+          "exit": 1632,
+          "half": 5716,
+          "zero": 13,
+          "unresolved": 17,
+          "cycle": 3
+        },
+        {
+          "exit": 1634,
+          "half": 5728,
+          "zero": 14,
+          "cycle": 5
+        }
+      ],
+      "rechecked": 37,
+      "mismatch": []
+    },
+    {
+      "map": "G2",
+      "window": "half",
+      "grid": [
+        241,
+        121
+      ],
+      "matched_coarse": 7381,
+      "counts": [
+        {
+          "zero": 15229,
+          "unresolved": 1123,
+          "exit": 11874,
+          "cycle": 934,
+          "half": 1
+        },
+        {
+          "zero": 16082,
+          "exit": 11912,
+          "cycle": 1160,
+          "unresolved": 6,
+          "half": 1
+        }
+      ],
+      "coarse_counts": [
+        {
+          "zero": 3861,
+          "unresolved": 288,
+          "exit": 2988,
+          "cycle": 243,
+          "half": 1
+        },
+        {
+          "zero": 4070,
+          "exit": 2998,
+          "cycle": 312,
+          "half": 1
+        }
+      ],
+      "rechecked": 37,
+      "mismatch": []
+    }
+  ]
+}

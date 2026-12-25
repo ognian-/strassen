@@ -1,0 +1,241 @@
+{
+  "controls": {
+    "fixtures": [
+      [
+        5
+      ],
+      [
+        11
+      ]
+    ],
+    "B": 4456449,
+    "floor": 2111,
+    "adjacent_residuals": [
+      128,
+      -4095
+    ],
+    "formal_edits": {
+      "unit_edits": {
+        "w": 9,
+        "g": 14,
+        "f": -35,
+        "o": "-(2 o0 + 1)"
+      },
+      "private_inputs": {
+        "1": "w",
+        "2": "g",
+        "3": "f",
+        "5": "o",
+        "7": "r",
+        "8": "v",
+        "10": "i",
+        "11": "c",
+        "12": "b",
+        "13": "s",
+        "14": "t"
+      },
+      "corners_checked_without_r": 1024,
+      "r_increment_by_identity": "16 (2r+1) y^4 (a^2-1) > 0"
+    },
+    "small_chart": {
+      "columns": "aefhjlmnopquvx",
+      "active": "bcdgirst",
+      "free": "wyz",
+      "reduced_minor": 2400,
+      "minor": "163200 o"
+    },
+    "small_edits": {
+      "singletons": {
+        "12": [
+          [
+            "b",
+            1
+          ]
+        ],
+        "11": [
+          [
+            "c",
+            1
+          ]
+        ],
+        "3": [
+          [
+            "f",
+            -1
+          ],
+          [
+            "f",
+            1
+          ]
+        ],
+        "2": [
+          [
+            "g",
+            1
+          ]
+        ],
+        "5": [
+          [
+            "o",
+            -1
+          ],
+          [
+            "o",
+            1
+          ]
+        ],
+        "13": [
+          [
+            "s",
+            1
+          ]
+        ],
+        "14": [
+          [
+            "t",
+            1
+          ]
+        ],
+        "7": [
+          [
+            "u",
+            -1
+          ]
+        ],
+        "8": [
+          [
+            "v",
+            -1
+          ],
+          [
+            "v",
+            1
+          ]
+        ],
+        "1": [
+          [
+            "w",
+            -1
+          ],
+          [
+            "w",
+            1
+          ]
+        ]
+      },
+      "maximal_cubes_by_omitted_label": {
+        "7": 16,
+        "11": 16
+      },
+      "corners_checked": 16384
+    },
+    "residuals": {
+      "arithmetic": {
+        "shared": 120,
+        "loads": 30,
+        "ops": {
+          "*": 54,
+          "+": 36,
+          "-": 30
+        },
+        "expanded": 150,
+        "depth": 9
+      },
+      "eml": {
+        "shared": 4434,
+        "loads": 30,
+        "ops": {
+          "E": 4434
+        },
+        "expanded": 9170997928,
+        "depth": 188
+      }
+    },
+    "polynomial": {
+      "arithmetic": {
+        "shared": 149,
+        "loads": 30,
+        "ops": {
+          "*": 69,
+          "+": 49,
+          "-": 31
+        },
+        "expanded": 330,
+        "depth": 23
+      },
+      "eml": {
+        "shared": 5639,
+        "loads": 30,
+        "ops": {
+          "E": 5639
+        },
+        "expanded": 2142785904936649447,
+        "depth": 383
+      }
+    }
+  },
+  "retention": {
+    "shared_gates": [
+      120,
+      122
+    ],
+    "old_gate_vectors": 1,
+    "new_intermediate_values": 32,
+    "future_masks": 2,
+    "future_signed": 32,
+    "records": [
+      {
+        "c": 0,
+        "before": [
+          5,
+          7
+        ],
+        "after": [
+          5
+        ],
+        "slope": 0,
+        "Q11": 0
+      },
+      {
+        "c": 1,
+        "before": [
+          5,
+          7
+        ],
+        "after": [
+          5,
+          11
+        ],
+        "slope": -2,
+        "Q11": -3
+      },
+      {
+        "c": 2,
+        "before": [
+          5,
+          7
+        ],
+        "after": [
+          5,
+          11
+        ],
+        "slope": -4,
+        "Q11": -8
+      },
+      {
+        "c": 31,
+        "before": [
+          5,
+          7
+        ],
+        "after": [
+          5,
+          11
+        ],
+        "slope": -62,
+        "Q11": -1023
+      }
+    ],
+    "eml_exp_c_node": 3202
+  }
+}

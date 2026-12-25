@@ -2,6 +2,15 @@
 
 **17 December 2026** · [Research overview](../README.md) · [Code and reproduction](#7-reproduce-the-campaign)
 
+[Campaign LIII](campaign53.md) traces [one compulsory product](campaign53_proofs.md)
+through both outputs and studies [which inventory returns preserve the pairs](campaign53_stock.md).
+It includes [the exact product count at every edit budget](campaign53_tradeoff.md),
+[Jones charts and degree bounds](campaign53_atlas.md),
+[Collatz decisions and dimensions](campaign53_collatz.md), the [sharp minimum guard](campaign53_guard.md),
+[rational wires](campaign53_wires.md) and [all reassociations of the five output trees](campaign53_forests.md).
+See the [replay](fiftythree/protocol.md), [disclosure](campaign53.md#research-omissions-and-constraints)
+and [LIV plan](campaign54_plan.md).
+
 [Campaign LII](campaign52.md) connects [compulsory merges and memory](campaign52_proofs.md)
 to [rational wires](campaign52_wires.md), [marked histories](campaign52_readings.md),
 [boundary proofs](campaign52_boundaries.md), [shared constraints](campaign52_interactions.md)

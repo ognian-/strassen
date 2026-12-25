@@ -14,6 +14,17 @@ Every campaign report from LII onward ends with a
 
 ## Read first
 
+- [Campaign LIII](composition/campaign53.md) forces one merge to carry
+  [live output at both endpoints](composition/campaign53_proofs.md).
+  It gives [the exact product count at every edit budget](composition/campaign53_tradeoff.md)
+  for binary and integral $2\times2$ by $2\times m$ multiplication,
+  sharpens the [rational four-copy interval](composition/campaign53_wires.md)
+  to 44–54, studies [Jones coordinates, degrees and legal edits](composition/campaign53_atlas.md)
+  and distinguishes [three finite Collatz decisions](composition/campaign53_collatz.md),
+  including a [sharp guard of 70 for the minimum](composition/campaign53_guard.md).
+  See the [replay](composition/fiftythree/protocol.md), [omissions and corrections](composition/campaign53.md#research-omissions-and-constraints)
+  and [Campaign LIV plan](composition/campaign54_plan.md).
+
 - [Campaign LII](composition/campaign52.md) proves that optimal reduction
   can require a merge across every edge, with identical product counts
   admitting [bounded or linear live storage](composition/campaign52_proofs.md).

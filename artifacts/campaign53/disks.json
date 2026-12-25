@@ -1,0 +1,1604 @@
+{
+  "width": 240,
+  "deadline": 160,
+  "dyadicBits": 152,
+  "records": [
+    [
+      "cycle",
+      "F",
+      2114,
+      [[184, 0, "exit", "zero"], [32, 42, "exit", "cycle"], [144, 54, "exit", "unresolved"], [140, 66, "exit", "zero"], [205, 78, "exit", "zero"], [217, 120, "zero", "exit"]],
+      [
+        {"cutoff": 2, "unresolved": 13, "cycle": 2},
+        {"cutoff": 8, "unresolved": 52, "cycle": 8},
+        {"cutoff": 32, "unresolved": 204, "cycle": 33, "zero": 3},
+        {"cutoff": 128, "unresolved": 758, "cycle": 158, "zero": 44}
+      ],
+      [
+        [
+          0,
+          0,
+          ["exit", "exit"],
+          [
+            [{"cutoff": 1}, {"cutoff": 2}, "X"],
+            [{"cutoff": 4}, {"cutoff": 2}, "XXXX"],
+            [{"cutoff": 16}, {"cutoff": 2}, "XXXXXXXXXXXXXXXX"],
+            [{"cutoff": 64}, {"cutoff": 2}, "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"]
+          ],
+          [["cutoff", 2], ["cutoff", 2]]
+        ],
+        [
+          32,
+          42,
+          ["exit", "exit"],
+          [
+            [{"unresolved": 1}, {"unresolved": 6}, "u"],
+            [{"unresolved": 4}, {"unresolved": 7}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 9}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 12}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["cutoff", 10], ["cutoff", 10]]
+        ],
+        [
+          33,
+          42,
+          ["cycle", "cycle"],
+          [
+            [{"unresolved": 1}, {"unresolved": 7}, "u"],
+            [{"unresolved": 4}, {"unresolved": 8}, "uuuu"],
+            [{"unresolved": 15, "cycle": 1}, {"unresolved": 23, "cycle": 55}, "uuuuuuuuucuuuuuu"],
+            [{"unresolved": 34, "cycle": 30}, {"unresolved": 35, "cycle": 61}, "uuuuuuuuccccuuuucccccuuucccccuuucccccuuuucccccuuuccccuuuuuccuuuu"]
+          ],
+          [["cycle", 27], ["cycle", 27]]
+        ],
+        [
+          40,
+          60,
+          ["cycle", "cycle"],
+          [
+            [{"cycle": 1}, {"cycle": 26}, "c"],
+            [{"cycle": 4}, {"cycle": 23}, "cccc"],
+            [{"cycle": 16}, {"cycle": 22}, "cccccccccccccccc"],
+            [{"cycle": 64}, {"cycle": 22}, "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"]
+          ],
+          [["cycle", 0], ["cycle", 0]]
+        ],
+        [
+          120,
+          60,
+          ["unresolved", "unresolved"],
+          [
+            [{"unresolved": 1}, {"unresolved": 160}, "u"],
+            [{"unresolved": 4}, {"unresolved": 160}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 160}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 160}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["unresolved", 160], ["unresolved", 160]]
+        ],
+        [
+          140,
+          66,
+          ["exit", "exit"],
+          [
+            [{"unresolved": 1}, {"unresolved": 6}, "u"],
+            [{"unresolved": 4}, {"unresolved": 6}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 7}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 7}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["cutoff", 7], ["cutoff", 7]]
+        ],
+        [
+          141,
+          66,
+          ["unresolved", "zero"],
+          [
+            [{"unresolved": 1}, {"unresolved": 6}, "u"],
+            [{"unresolved": 4}, {"unresolved": 6}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 7}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 63, "zero": 1}, {"unresolved": 13, "zero": 19}, "uuuuuuuuuuuuuuuuuuuuuuuzuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["zero", 16], ["zero", 16]]
+        ],
+        [
+          144,
+          54,
+          ["exit", "exit"],
+          [
+            [{"unresolved": 1}, {"unresolved": 7}, "u"],
+            [{"unresolved": 4}, {"unresolved": 8}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 10}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 16}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["cutoff", 12], ["cutoff", 12]]
+        ],
+        [
+          145,
+          54,
+          ["unresolved", "unresolved"],
+          [
+            [{"unresolved": 1}, {"unresolved": 7}, "u"],
+            [{"unresolved": 4}, {"unresolved": 9}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 160}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 160}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["unresolved", 160], ["unresolved", 160]]
+        ],
+        [
+          184,
+          0,
+          ["exit", "exit"],
+          [
+            [{"unresolved": 1}, {"unresolved": 4}, "u"],
+            [{"unresolved": 4}, {"unresolved": 5}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 6}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 9}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["cutoff", 8], ["cutoff", 8]]
+        ],
+        [
+          185,
+          0,
+          ["zero", "zero"],
+          [
+            [{"unresolved": 1}, {"unresolved": 5}, "u"],
+            [{"unresolved": 4}, {"unresolved": 6}, "uuuu"],
+            [{"unresolved": 13, "zero": 3}, {"unresolved": 13, "zero": 14}, "uuuuuuuuuuuzuuzz"],
+            [{"unresolved": 21, "zero": 43}, {"unresolved": 12, "zero": 18}, "uuuuuuuzuuuuuuzzuuuuzzzzuuuzzzzzuzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz"]
+          ],
+          [["zero", 11], ["zero", 11]]
+        ],
+        [
+          200,
+          60,
+          ["cycle", "cycle"],
+          [
+            [{"cycle": 1}, {"cycle": 19}, "c"],
+            [{"cycle": 4}, {"cycle": 19}, "cccc"],
+            [{"cycle": 16}, {"cycle": 18}, "cccccccccccccccc"],
+            [{"cycle": 64}, {"cycle": 18}, "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"]
+          ],
+          [["cycle", 0], ["cycle", 0]]
+        ],
+        [
+          205,
+          78,
+          ["exit", "exit"],
+          [
+            [{"unresolved": 1}, {"unresolved": 6}, "u"],
+            [{"unresolved": 4}, {"unresolved": 7}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 7}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 7}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["cutoff", 7], ["cutoff", 7]]
+        ],
+        [
+          206,
+          78,
+          ["unresolved", "zero"],
+          [
+            [{"unresolved": 1}, {"unresolved": 6}, "u"],
+            [{"unresolved": 4}, {"unresolved": 7}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 8}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 9}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["zero", 16], ["zero", 16]]
+        ],
+        [
+          217,
+          120,
+          ["zero", "zero"],
+          [
+            [{"unresolved": 1}, {"unresolved": 4}, "u"],
+            [{"unresolved": 4}, {"unresolved": 4}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 5}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 7}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["zero", 13], ["zero", 13]]
+        ],
+        [
+          218,
+          120,
+          ["exit", "exit"],
+          [
+            [{"unresolved": 1}, {"unresolved": 3}, "u"],
+            [{"unresolved": 4}, {"unresolved": 4}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 5}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 5}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["cutoff", 4], ["cutoff", 4]]
+        ],
+        [
+          240,
+          120,
+          ["exit", "exit"],
+          [
+            [{"cutoff": 1}, {"cutoff": 2}, "X"],
+            [{"cutoff": 4}, {"cutoff": 2}, "XXXX"],
+            [{"cutoff": 16}, {"cutoff": 2}, "XXXXXXXXXXXXXXXX"],
+            [{"cutoff": 64}, {"cutoff": 2}, "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"]
+          ],
+          [["cutoff", 2], ["cutoff", 2]]
+        ]
+      ],
+      [{"cutoff": 8, "cycle": 3, "unresolved": 2, "zero": 4}, {"cutoff": 8, "cycle": 3, "unresolved": 2, "zero": 4}]
+    ],
+    [
+      "cycle",
+      "Fc",
+      2024,
+      [[165, 0, "exit", "unresolved"], [30, 44, "unresolved", "exit"], [37, 56, "unresolved", "exit"], [212, 64, "unresolved", "exit"], [169, 76, "unresolved", "exit"], [178, 120, "unresolved", "exit"]],
+      [{"unresolved": 16, "cutoff": 1}, {"cutoff": 8, "unresolved": 60}, {"cutoff": 32, "unresolved": 240}, {"cutoff": 128, "unresolved": 960}],
+      [
+        [
+          0,
+          0,
+          ["exit", "exit"],
+          [
+            [{"unresolved": 1}, {"unresolved": 3}, "u"],
+            [{"cutoff": 4}, {"cutoff": 3}, "XXXX"],
+            [{"cutoff": 16}, {"cutoff": 3}, "XXXXXXXXXXXXXXXX"],
+            [{"cutoff": 64}, {"cutoff": 3}, "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"]
+          ],
+          [["cutoff", 3], ["cutoff", 3]]
+        ],
+        [
+          30,
+          44,
+          ["unresolved", "unresolved"],
+          [
+            [{"unresolved": 1}, {"unresolved": 13}, "u"],
+            [{"unresolved": 4}, {"unresolved": 22}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 160}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 160}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["unresolved", 160], ["unresolved", 160]]
+        ],
+        [
+          31,
+          44,
+          ["unresolved", "exit"],
+          [
+            [{"unresolved": 1}, {"unresolved": 11}, "u"],
+            [{"unresolved": 4}, {"unresolved": 14}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 18}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 22}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["cutoff", 20], ["cutoff", 20]]
+        ],
+        [
+          37,
+          56,
+          ["unresolved", "unresolved"],
+          [
+            [{"unresolved": 1}, {"unresolved": 16}, "u"],
+            [{"unresolved": 4}, {"unresolved": 28}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 160}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 160}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["unresolved", 160], ["unresolved", 160]]
+        ],
+        [
+          38,
+          56,
+          ["unresolved", "exit"],
+          [
+            [{"unresolved": 1}, {"unresolved": 14}, "u"],
+            [{"unresolved": 4}, {"unresolved": 18}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 24}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 160}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["cutoff", 27], ["cutoff", 27]]
+        ],
+        [
+          40,
+          60,
+          ["cycle", "cycle"],
+          [
+            [{"unresolved": 1}, {"unresolved": 17}, "u"],
+            [{"unresolved": 4}, {"unresolved": 23}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 30}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 160}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["unresolved", 115], ["unresolved", 160]]
+        ],
+        [
+          120,
+          60,
+          ["unresolved", "unresolved"],
+          [
+            [{"unresolved": 1}, {"unresolved": 12}, "u"],
+            [{"unresolved": 4}, {"unresolved": 160}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 160}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 160}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["unresolved", 160], ["unresolved", 160]]
+        ],
+        [
+          165,
+          0,
+          ["exit", "exit"],
+          [
+            [{"unresolved": 1}, {"unresolved": 4}, "u"],
+            [{"unresolved": 4}, {"unresolved": 5}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 6}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 6}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["cutoff", 6], ["cutoff", 6]]
+        ],
+        [
+          166,
+          0,
+          ["unresolved", "unresolved"],
+          [
+            [{"unresolved": 1}, {"unresolved": 5}, "u"],
+            [{"unresolved": 4}, {"unresolved": 5}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 6}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 8}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["unresolved", 160], ["unresolved", 160]]
+        ],
+        [
+          169,
+          76,
+          ["unresolved", "unresolved"],
+          [
+            [{"unresolved": 1}, {"unresolved": 20}, "u"],
+            [{"unresolved": 4}, {"unresolved": 29}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 160}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 160}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["unresolved", 160], ["unresolved", 160]]
+        ],
+        [
+          170,
+          76,
+          ["unresolved", "exit"],
+          [
+            [{"unresolved": 1}, {"unresolved": 17}, "u"],
+            [{"unresolved": 4}, {"unresolved": 23}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 28}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 40}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["cutoff", 31], ["cutoff", 31]]
+        ],
+        [
+          178,
+          120,
+          ["unresolved", "unresolved"],
+          [
+            [{"unresolved": 1}, {"unresolved": 5}, "u"],
+            [{"unresolved": 4}, {"unresolved": 6}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 7}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 10}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["unresolved", 160], ["unresolved", 160]]
+        ],
+        [
+          179,
+          120,
+          ["exit", "exit"],
+          [
+            [{"unresolved": 1}, {"unresolved": 5}, "u"],
+            [{"unresolved": 4}, {"unresolved": 5}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 6}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 7}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["cutoff", 6], ["cutoff", 6]]
+        ],
+        [
+          200,
+          60,
+          ["cycle", "cycle"],
+          [
+            [{"unresolved": 1}, {"unresolved": 12}, "u"],
+            [{"unresolved": 4}, {"unresolved": 17}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 23}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 160}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["unresolved", 108], ["unresolved", 160]]
+        ],
+        [
+          212,
+          64,
+          ["unresolved", "unresolved"],
+          [
+            [{"unresolved": 1}, {"unresolved": 6}, "u"],
+            [{"unresolved": 4}, {"unresolved": 7}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 9}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 11}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["unresolved", 160], ["unresolved", 160]]
+        ],
+        [
+          213,
+          64,
+          ["exit", "exit"],
+          [
+            [{"unresolved": 1}, {"unresolved": 6}, "u"],
+            [{"unresolved": 4}, {"unresolved": 7}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 8}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 9}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["cutoff", 9], ["cutoff", 9]]
+        ],
+        [
+          240,
+          120,
+          ["exit", "exit"],
+          [
+            [{"cutoff": 1}, {"cutoff": 2}, "X"],
+            [{"cutoff": 4}, {"cutoff": 2}, "XXXX"],
+            [{"cutoff": 16}, {"cutoff": 2}, "XXXXXXXXXXXXXXXX"],
+            [{"cutoff": 64}, {"cutoff": 2}, "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"]
+          ],
+          [["cutoff", 2], ["cutoff", 2]]
+        ]
+      ],
+      [{"cutoff": 8, "unresolved": 9}, {"cutoff": 8, "unresolved": 9}]
+    ],
+    [
+      "cycle",
+      "G0",
+      256,
+      [[132, 34, "exit", "zero"], [174, 58, "exit", "half"], [39, 60, "half", "cycle"], [153, 60, "zero", "half"], [93, 62, "half", "exit"], [133, 86, "zero", "exit"]],
+      [{"unresolved": 16}, {"cutoff": 4, "unresolved": 60}, {"cutoff": 16, "unresolved": 220, "cycle": 20}, {"cutoff": 128, "unresolved": 786, "cycle": 110}],
+      [
+        [
+          0,
+          0,
+          ["exit", "exit"],
+          [
+            [{"unresolved": 1}, {"unresolved": 2}, "u"],
+            [{"cutoff": 4}, {"cutoff": 2}, "XXXX"],
+            [{"cutoff": 16}, {"cutoff": 2}, "XXXXXXXXXXXXXXXX"],
+            [{"cutoff": 64}, {"cutoff": 2}, "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"]
+          ],
+          [["cutoff", 2], ["cutoff", 2]]
+        ],
+        [
+          39,
+          60,
+          ["unresolved", "half"],
+          [
+            [{"unresolved": 1}, {"unresolved": 5}, "u"],
+            [{"unresolved": 4}, {"unresolved": 7}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 9}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 13}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["half", 12], ["half", 12]]
+        ],
+        [
+          40,
+          60,
+          ["cycle", "cycle"],
+          [
+            [{"unresolved": 1}, {"unresolved": 6}, "u"],
+            [{"unresolved": 4}, {"unresolved": 11}, "uuuu"],
+            [{"unresolved": 8, "cycle": 8}, {"unresolved": 15, "cycle": 29}, "uuuuuuuucccccccc"],
+            [{"unresolved": 16, "cycle": 48}, {"unresolved": 35, "cycle": 41}, "uuuuuuuucuuuuuuccccuuccccccccccccccccccccccccccccccccccccccccccc"]
+          ],
+          [["cycle", 0], ["cycle", 0]]
+        ],
+        [
+          93,
+          62,
+          ["half", "half"],
+          [
+            [{"unresolved": 1}, {"unresolved": 3}, "u"],
+            [{"unresolved": 4}, {"unresolved": 4}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 5}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 7}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["half", 5], ["half", 5]]
+        ],
+        [
+          94,
+          62,
+          ["exit", "exit"],
+          [
+            [{"unresolved": 1}, {"unresolved": 3}, "u"],
+            [{"unresolved": 4}, {"unresolved": 4}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 4}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 5}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["cutoff", 5], ["cutoff", 5]]
+        ],
+        [
+          120,
+          60,
+          ["half", "half"],
+          [
+            [{"unresolved": 1}, {"unresolved": 4}, "u"],
+            [{"unresolved": 4}, {"unresolved": 4}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 5}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 5}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["half", 9], ["half", 9]]
+        ],
+        [
+          132,
+          34,
+          ["exit", "exit"],
+          [
+            [{"unresolved": 1}, {"unresolved": 3}, "u"],
+            [{"unresolved": 4}, {"unresolved": 3}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 3}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 3}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["cutoff", 3], ["cutoff", 3]]
+        ],
+        [
+          133,
+          34,
+          ["zero", "zero"],
+          [
+            [{"unresolved": 1}, {"unresolved": 3}, "u"],
+            [{"unresolved": 4}, {"unresolved": 3}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 4}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 4}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["zero", 7], ["zero", 7]]
+        ],
+        [
+          133,
+          86,
+          ["zero", "zero"],
+          [
+            [{"unresolved": 1}, {"unresolved": 3}, "u"],
+            [{"unresolved": 4}, {"unresolved": 3}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 4}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 4}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["zero", 7], ["zero", 7]]
+        ],
+        [
+          134,
+          86,
+          ["exit", "exit"],
+          [
+            [{"unresolved": 1}, {"unresolved": 3}, "u"],
+            [{"unresolved": 4}, {"unresolved": 3}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 3}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 3}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["cutoff", 3], ["cutoff", 3]]
+        ],
+        [
+          153,
+          60,
+          ["zero", "zero"],
+          [
+            [{"unresolved": 1}, {"unresolved": 3}, "u"],
+            [{"unresolved": 4}, {"unresolved": 4}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 4}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 5}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["zero", 5], ["zero", 5]]
+        ],
+        [
+          154,
+          60,
+          ["half", "half"],
+          [
+            [{"unresolved": 1}, {"unresolved": 3}, "u"],
+            [{"unresolved": 4}, {"unresolved": 4}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 4}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 5}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["half", 5], ["half", 5]]
+        ],
+        [
+          174,
+          58,
+          ["exit", "exit"],
+          [
+            [{"unresolved": 1}, {"unresolved": 3}, "u"],
+            [{"unresolved": 4}, {"unresolved": 4}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 5}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 5}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["cutoff", 5], ["cutoff", 5]]
+        ],
+        [
+          175,
+          58,
+          ["half", "half"],
+          [
+            [{"unresolved": 1}, {"unresolved": 3}, "u"],
+            [{"unresolved": 4}, {"unresolved": 4}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 5}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 8}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["half", 7], ["half", 7]]
+        ],
+        [
+          200,
+          60,
+          ["cycle", "cycle"],
+          [
+            [{"unresolved": 1}, {"unresolved": 7}, "u"],
+            [{"unresolved": 4}, {"unresolved": 20}, "uuuu"],
+            [{"unresolved": 4, "cycle": 12}, {"unresolved": 18, "cycle": 33}, "uuuucccccccccccc"],
+            [{"cycle": 62, "unresolved": 2}, {"cycle": 44, "unresolved": 34}, "cccuuccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"]
+          ],
+          [["cycle", 0], ["cycle", 0]]
+        ],
+        [
+          240,
+          120,
+          ["exit", "exit"],
+          [
+            [{"unresolved": 1}, {"unresolved": 2}, "u"],
+            [{"unresolved": 4}, {"unresolved": 2}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 2}, "uuuuuuuuuuuuuuuu"],
+            [{"cutoff": 64}, {"cutoff": 2}, "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"]
+          ],
+          [["cutoff", 2], ["cutoff", 2]]
+        ]
+      ],
+      [{"cutoff": 6, "half": 5, "cycle": 2, "zero": 3}, {"cutoff": 6, "half": 5, "cycle": 2, "zero": 3}]
+    ],
+    [
+      "cycle",
+      "G2",
+      1626,
+      [[52, 0, "exit", "cycle"], [218, 36, "zero", "exit"], [139, 54, "exit", "cycle"], [123, 66, "exit", "zero"], [49, 84, "exit", "cycle"], [143, 120, "zero", "exit"]],
+      [{"unresolved": 17}, {"cutoff": 7, "unresolved": 61}, {"cutoff": 32, "unresolved": 224, "cycle": 16}, {"cutoff": 128, "cycle": 128, "unresolved": 832}],
+      [
+        [
+          0,
+          0,
+          ["exit", "exit"],
+          [
+            [{"unresolved": 1}, {"unresolved": 2}, "u"],
+            [{"cutoff": 4}, {"cutoff": 2}, "XXXX"],
+            [{"cutoff": 16}, {"cutoff": 2}, "XXXXXXXXXXXXXXXX"],
+            [{"cutoff": 64}, {"cutoff": 2}, "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"]
+          ],
+          [["cutoff", 2], ["cutoff", 2]]
+        ],
+        [
+          40,
+          60,
+          ["cycle", "cycle"],
+          [
+            [{"unresolved": 1}, {"unresolved": 6}, "u"],
+            [{"unresolved": 4}, {"unresolved": 10}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 31}, "uuuuuuuuuuuuuuuu"],
+            [{"cycle": 64}, {"cycle": 26}, "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"]
+          ],
+          [["cycle", 0], ["cycle", 0]]
+        ],
+        [
+          49,
+          84,
+          ["exit", "exit"],
+          [
+            [{"unresolved": 1}, {"unresolved": 4}, "u"],
+            [{"unresolved": 4}, {"unresolved": 5}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 6}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 7}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["cutoff", 11], ["cutoff", 11]]
+        ],
+        [
+          50,
+          84,
+          ["cycle", "cycle"],
+          [
+            [{"unresolved": 1}, {"unresolved": 4}, "u"],
+            [{"unresolved": 4}, {"unresolved": 5}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 6}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 8}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["cycle", 29], ["cycle", 29]]
+        ],
+        [
+          52,
+          0,
+          ["exit", "exit"],
+          [
+            [{"unresolved": 1}, {"unresolved": 3}, "u"],
+            [{"unresolved": 4}, {"unresolved": 3}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 4}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 4}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["cutoff", 6], ["cutoff", 6]]
+        ],
+        [
+          53,
+          0,
+          ["cycle", "cycle"],
+          [
+            [{"unresolved": 1}, {"unresolved": 3}, "u"],
+            [{"unresolved": 4}, {"unresolved": 3}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 4}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 5}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["cycle", 30], ["cycle", 30]]
+        ],
+        [
+          120,
+          60,
+          ["unresolved", "cycle"],
+          [
+            [{"unresolved": 1}, {"unresolved": 4}, "u"],
+            [{"unresolved": 4}, {"unresolved": 5}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 6}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 7}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["cycle", 39], ["cycle", 39]]
+        ],
+        [
+          123,
+          66,
+          ["exit", "exit"],
+          [
+            [{"unresolved": 1}, {"unresolved": 4}, "u"],
+            [{"unresolved": 4}, {"unresolved": 4}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 4}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 5}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["cutoff", 5], ["cutoff", 5]]
+        ],
+        [
+          124,
+          66,
+          ["zero", "zero"],
+          [
+            [{"unresolved": 1}, {"unresolved": 4}, "u"],
+            [{"unresolved": 4}, {"unresolved": 4}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 5}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 6}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["zero", 12], ["zero", 12]]
+        ],
+        [
+          139,
+          54,
+          ["exit", "exit"],
+          [
+            [{"unresolved": 1}, {"unresolved": 4}, "u"],
+            [{"unresolved": 4}, {"unresolved": 5}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 6}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 8}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["cutoff", 9], ["cutoff", 9]]
+        ],
+        [
+          140,
+          54,
+          ["unresolved", "cycle"],
+          [
+            [{"unresolved": 1}, {"unresolved": 5}, "u"],
+            [{"unresolved": 4}, {"unresolved": 5}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 7}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 8}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["cycle", 34], ["cycle", 34]]
+        ],
+        [
+          143,
+          120,
+          ["zero", "zero"],
+          [
+            [{"unresolved": 1}, {"unresolved": 3}, "u"],
+            [{"unresolved": 4}, {"unresolved": 3}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 4}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 4}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["zero", 13], ["zero", 13]]
+        ],
+        [
+          144,
+          120,
+          ["exit", "exit"],
+          [
+            [{"unresolved": 1}, {"unresolved": 3}, "u"],
+            [{"unresolved": 4}, {"unresolved": 3}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 3}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 4}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["cutoff", 4], ["cutoff", 4]]
+        ],
+        [
+          200,
+          60,
+          ["cycle", "cycle"],
+          [
+            [{"unresolved": 1}, {"unresolved": 7}, "u"],
+            [{"unresolved": 4}, {"unresolved": 14}, "uuuu"],
+            [{"cycle": 16}, {"cycle": 25}, "cccccccccccccccc"],
+            [{"cycle": 64}, {"cycle": 19}, "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"]
+          ],
+          [["cycle", 0], ["cycle", 0]]
+        ],
+        [
+          218,
+          36,
+          ["unresolved", "zero"],
+          [
+            [{"unresolved": 1}, {"unresolved": 4}, "u"],
+            [{"unresolved": 4}, {"unresolved": 5}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 7}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 8}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["zero", 17], ["zero", 17]]
+        ],
+        [
+          219,
+          36,
+          ["unresolved", "exit"],
+          [
+            [{"unresolved": 1}, {"unresolved": 4}, "u"],
+            [{"unresolved": 4}, {"unresolved": 5}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 7}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 8}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["cutoff", 13], ["cutoff", 13]]
+        ],
+        [
+          240,
+          120,
+          ["exit", "exit"],
+          [
+            [{"unresolved": 1}, {"unresolved": 2}, "u"],
+            [{"cutoff": 3, "unresolved": 1}, {"cutoff": 2, "unresolved": 2}, "XXuX"],
+            [{"cutoff": 16}, {"cutoff": 2}, "XXXXXXXXXXXXXXXX"],
+            [{"cutoff": 64}, {"cutoff": 2}, "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"]
+          ],
+          [["cutoff", 2], ["cutoff", 2]]
+        ]
+      ],
+      [{"cutoff": 8, "cycle": 6, "zero": 3}, {"cutoff": 8, "cycle": 6, "zero": 3}]
+    ],
+    [
+      "half",
+      "F",
+      1711,
+      [[36, 0, "zero", "exit"], [179, 42, "exit", "cycle"], [169, 55, "cycle", "unresolved"], [86, 65, "exit", "unresolved"], [177, 78, "exit", "zero"], [36, 120, "zero", "exit"]],
+      [{"zero": 1, "unresolved": 14}, {"zero": 4, "unresolved": 56}, {"zero": 22, "unresolved": 210, "cycle": 8}, {"zero": 132, "unresolved": 705, "cycle": 59, "cutoff": 64}],
+      [
+        [
+          0,
+          0,
+          ["zero", "zero"],
+          [
+            [{"zero": 1}, {"zero": 10}, "z"],
+            [{"zero": 4}, {"zero": 10}, "zzzz"],
+            [{"zero": 16}, {"zero": 10}, "zzzzzzzzzzzzzzzz"],
+            [{"zero": 64}, {"zero": 10}, "zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz"]
+          ],
+          [["zero", 10], ["zero", 10]]
+        ],
+        [
+          36,
+          0,
+          ["unresolved", "zero"],
+          [
+            [{"unresolved": 1}, {"unresolved": 8}, "u"],
+            [{"unresolved": 4}, {"unresolved": 9}, "uuuu"],
+            [{"unresolved": 13, "zero": 3}, {"unresolved": 13, "zero": 26}, "uuzzuuuzuuuuuuuu"],
+            [{"zero": 34, "unresolved": 30}, {"zero": 23, "unresolved": 15}, "zzzzzzzzuzzzzzzzuuzzzzzzuuuzzzzzuuuuzzzzuuuuuzzzuuuuuuuzuuuuuuuu"]
+          ],
+          [["zero", 16], ["zero", 16]]
+        ],
+        [
+          36,
+          120,
+          ["unresolved", "zero"],
+          [
+            [{"unresolved": 1}, {"unresolved": 8}, "u"],
+            [{"unresolved": 4}, {"unresolved": 9}, "uuuu"],
+            [{"zero": 3, "unresolved": 13}, {"zero": 26, "unresolved": 13}, "zzuuzuuuuuuuuuuu"],
+            [{"zero": 34, "unresolved": 30}, {"zero": 23, "unresolved": 15}, "zzzzzzzzzzzzzzzuzzzzzzuuzzzzzuuuzzzzuuuuzzzuuuuuzuuuuuuuuuuuuuuu"]
+          ],
+          [["zero", 16], ["zero", 16]]
+        ],
+        [
+          37,
+          0,
+          ["exit", "exit"],
+          [
+            [{"unresolved": 1}, {"unresolved": 7}, "u"],
+            [{"unresolved": 4}, {"unresolved": 8}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 9}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 10}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["cutoff", 9], ["cutoff", 9]]
+        ],
+        [
+          37,
+          120,
+          ["exit", "exit"],
+          [
+            [{"unresolved": 1}, {"unresolved": 7}, "u"],
+            [{"unresolved": 4}, {"unresolved": 8}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 9}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 10}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["cutoff", 9], ["cutoff", 9]]
+        ],
+        [
+          86,
+          65,
+          ["exit", "exit"],
+          [
+            [{"unresolved": 1}, {"unresolved": 8}, "u"],
+            [{"unresolved": 4}, {"unresolved": 10}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 12}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 14}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["cutoff", 12], ["cutoff", 12]]
+        ],
+        [
+          87,
+          65,
+          ["unresolved", "unresolved"],
+          [
+            [{"unresolved": 1}, {"unresolved": 9}, "u"],
+            [{"unresolved": 4}, {"unresolved": 11}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 16}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 160}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["unresolved", 160], ["unresolved", 160]]
+        ],
+        [
+          120,
+          60,
+          ["unresolved", "unresolved"],
+          [
+            [{"unresolved": 1}, {"unresolved": 11}, "u"],
+            [{"unresolved": 4}, {"unresolved": 14}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 20}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 160}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["unresolved", 160], ["unresolved", 160]]
+        ],
+        [
+          169,
+          55,
+          ["unresolved", "cycle"],
+          [
+            [{"unresolved": 1}, {"unresolved": 12}, "u"],
+            [{"unresolved": 4}, {"unresolved": 22}, "uuuu"],
+            [{"cycle": 8, "unresolved": 8}, {"cycle": 47, "unresolved": 32}, "cccccccucuuuuuuu"],
+            [{"cycle": 48, "unresolved": 16}, {"cycle": 53, "unresolved": 53}, "cccccccccccccccccccccccccccccccccccccccucccccuuuccccuuuuuuuuuuuu"]
+          ],
+          [["cycle", 37], ["cycle", 37]]
+        ],
+        [
+          170,
+          55,
+          ["unresolved", "unresolved"],
+          [
+            [{"unresolved": 1}, {"unresolved": 11}, "u"],
+            [{"unresolved": 4}, {"unresolved": 13}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 16}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 19}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["unresolved", 160], ["unresolved", 160]]
+        ],
+        [
+          177,
+          78,
+          ["exit", "exit"],
+          [
+            [{"unresolved": 1}, {"unresolved": 7}, "u"],
+            [{"unresolved": 4}, {"unresolved": 7}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 7}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 8}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["cutoff", 7], ["cutoff", 7]]
+        ],
+        [
+          178,
+          78,
+          ["unresolved", "zero"],
+          [
+            [{"unresolved": 1}, {"unresolved": 7}, "u"],
+            [{"unresolved": 4}, {"unresolved": 7}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 8}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 10}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["zero", 17], ["zero", 17]]
+        ],
+        [
+          179,
+          42,
+          ["exit", "exit"],
+          [
+            [{"unresolved": 1}, {"unresolved": 7}, "u"],
+            [{"unresolved": 4}, {"unresolved": 8}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 9}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 10}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["cutoff", 10], ["cutoff", 10]]
+        ],
+        [
+          180,
+          42,
+          ["unresolved", "cycle"],
+          [
+            [{"unresolved": 1}, {"unresolved": 7}, "u"],
+            [{"unresolved": 4}, {"unresolved": 9}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 23}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 53, "cycle": 11}, {"unresolved": 26, "cycle": 58}, "uuuuuuuuuuuuuuuuuuuuuucuuuuuucccuuuuucccuuuuuuccuuuuuuccuuuuuuuu"]
+          ],
+          [["cycle", 36], ["cycle", 36]]
+        ],
+        [
+          240,
+          120,
+          ["exit", "exit"],
+          [
+            [{"unresolved": 1}, {"unresolved": 4}, "u"],
+            [{"unresolved": 4}, {"unresolved": 4}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 4}, "uuuuuuuuuuuuuuuu"],
+            [{"cutoff": 64}, {"cutoff": 4}, "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"]
+          ],
+          [["cutoff", 4], ["cutoff", 4]]
+        ]
+      ],
+      [{"zero": 4, "cutoff": 6, "unresolved": 3, "cycle": 2}, {"zero": 4, "cutoff": 6, "unresolved": 3, "cycle": 2}]
+    ],
+    [
+      "half",
+      "Fc",
+      2572,
+      [[197, 0, "exit", "unresolved"], [80, 40, "exit", "unresolved"], [105, 54, "unresolved", "exit"], [138, 66, "unresolved", "exit"], [157, 80, "unresolved", "exit"], [232, 120, "unresolved", "exit"]],
+      [{"unresolved": 15}, {"unresolved": 60}, {"cutoff": 32, "unresolved": 208}, {"cutoff": 128, "unresolved": 832}],
+      [
+        [
+          0,
+          0,
+          ["exit", "exit"],
+          [
+            [{"unresolved": 1}, {"unresolved": 4}, "u"],
+            [{"unresolved": 4}, {"unresolved": 4}, "uuuu"],
+            [{"cutoff": 16}, {"cutoff": 4}, "XXXXXXXXXXXXXXXX"],
+            [{"cutoff": 64}, {"cutoff": 4}, "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"]
+          ],
+          [["cutoff", 4], ["cutoff", 4]]
+        ],
+        [
+          80,
+          40,
+          ["exit", "exit"],
+          [
+            [{"unresolved": 1}, {"unresolved": 6}, "u"],
+            [{"unresolved": 4}, {"unresolved": 7}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 7}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 7}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["cutoff", 7], ["cutoff", 7]]
+        ],
+        [
+          81,
+          40,
+          ["unresolved", "unresolved"],
+          [
+            [{"unresolved": 1}, {"unresolved": 6}, "u"],
+            [{"unresolved": 4}, {"unresolved": 7}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 7}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 8}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["unresolved", 160], ["unresolved", 160]]
+        ],
+        [
+          105,
+          54,
+          ["unresolved", "unresolved"],
+          [
+            [{"unresolved": 1}, {"unresolved": 7}, "u"],
+            [{"unresolved": 4}, {"unresolved": 8}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 9}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 10}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["unresolved", 160], ["unresolved", 160]]
+        ],
+        [
+          106,
+          54,
+          ["exit", "exit"],
+          [
+            [{"unresolved": 1}, {"unresolved": 7}, "u"],
+            [{"unresolved": 4}, {"unresolved": 8}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 8}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 8}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["cutoff", 8], ["cutoff", 8]]
+        ],
+        [
+          120,
+          60,
+          ["unresolved", "unresolved"],
+          [
+            [{"unresolved": 1}, {"unresolved": 8}, "u"],
+            [{"unresolved": 4}, {"unresolved": 9}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 11}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 19}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["unresolved", 160], ["unresolved", 160]]
+        ],
+        [
+          138,
+          66,
+          ["unresolved", "unresolved"],
+          [
+            [{"unresolved": 1}, {"unresolved": 9}, "u"],
+            [{"unresolved": 4}, {"unresolved": 12}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 16}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 22}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["unresolved", 160], ["unresolved", 160]]
+        ],
+        [
+          139,
+          66,
+          ["unresolved", "exit"],
+          [
+            [{"unresolved": 1}, {"unresolved": 9}, "u"],
+            [{"unresolved": 4}, {"unresolved": 10}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 11}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 13}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["cutoff", 16], ["cutoff", 16]]
+        ],
+        [
+          157,
+          80,
+          ["unresolved", "unresolved"],
+          [
+            [{"unresolved": 1}, {"unresolved": 8}, "u"],
+            [{"unresolved": 4}, {"unresolved": 10}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 13}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 19}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["unresolved", 160], ["unresolved", 160]]
+        ],
+        [
+          158,
+          80,
+          ["exit", "exit"],
+          [
+            [{"unresolved": 1}, {"unresolved": 8}, "u"],
+            [{"unresolved": 4}, {"unresolved": 8}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 10}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 11}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["cutoff", 10], ["cutoff", 10]]
+        ],
+        [
+          197,
+          0,
+          ["exit", "exit"],
+          [
+            [{"unresolved": 1}, {"unresolved": 7}, "u"],
+            [{"unresolved": 4}, {"unresolved": 8}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 9}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 11}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["cutoff", 10], ["cutoff", 10]]
+        ],
+        [
+          198,
+          0,
+          ["unresolved", "unresolved"],
+          [
+            [{"unresolved": 1}, {"unresolved": 8}, "u"],
+            [{"unresolved": 4}, {"unresolved": 10}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 13}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 20}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["unresolved", 160], ["unresolved", 160]]
+        ],
+        [
+          232,
+          120,
+          ["unresolved", "unresolved"],
+          [
+            [{"unresolved": 1}, {"unresolved": 6}, "u"],
+            [{"unresolved": 4}, {"unresolved": 7}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 8}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 160}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["unresolved", 160], ["unresolved", 160]]
+        ],
+        [
+          233,
+          120,
+          ["exit", "exit"],
+          [
+            [{"unresolved": 1}, {"unresolved": 6}, "u"],
+            [{"unresolved": 4}, {"unresolved": 6}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 7}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 7}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["cutoff", 7], ["cutoff", 7]]
+        ],
+        [
+          240,
+          120,
+          ["exit", "exit"],
+          [
+            [{"unresolved": 1}, {"unresolved": 5}, "u"],
+            [{"unresolved": 4}, {"unresolved": 5}, "uuuu"],
+            [{"cutoff": 16}, {"cutoff": 5}, "XXXXXXXXXXXXXXXX"],
+            [{"cutoff": 64}, {"cutoff": 5}, "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"]
+          ],
+          [["cutoff", 5], ["cutoff", 5]]
+        ]
+      ],
+      [{"cutoff": 8, "unresolved": 7}, {"cutoff": 8, "unresolved": 7}]
+    ],
+    [
+      "half",
+      "G0",
+      208,
+      [[0, 0, "exit", "half"], [189, 22, "half", "exit"], [190, 57, "half", "exit"], [210, 63, "half", "exit"], [189, 97, "half", "exit"], [170, 120, "half", "exit"]],
+      [{"unresolved": 12, "half": 1, "cutoff": 1}, {"unresolved": 48, "half": 4, "cutoff": 4}, {"unresolved": 192, "half": 16, "cutoff": 16}, {"unresolved": 716, "half": 116, "cutoff": 64}],
+      [
+        [
+          0,
+          0,
+          ["exit", "exit"],
+          [
+            [{"unresolved": 1}, {"unresolved": 5}, "u"],
+            [{"unresolved": 4}, {"unresolved": 6}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 7}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 8}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["cutoff", 8], ["cutoff", 8]]
+        ],
+        [
+          1,
+          0,
+          ["half", "half"],
+          [
+            [{"unresolved": 1}, {"unresolved": 5}, "u"],
+            [{"unresolved": 4}, {"unresolved": 6}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 8}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 39, "half": 25}, {"unresolved": 14, "half": 13}, "uuuuuuuuuuuuuuuuuuuuuuuuhuuuuuuuhhhuuuuuhhhhhuuuhhhhhhhhhhhhhhhh"]
+          ],
+          [["half", 7], ["half", 7]]
+        ],
+        [
+          120,
+          60,
+          ["half", "half"],
+          [
+            [{"half": 1}, {"half": 1}, "h"],
+            [{"half": 4}, {"half": 1}, "hhhh"],
+            [{"half": 16}, {"half": 1}, "hhhhhhhhhhhhhhhh"],
+            [{"half": 64}, {"half": 1}, "hhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh"]
+          ],
+          [["half", 0], ["half", 0]]
+        ],
+        [
+          170,
+          120,
+          ["half", "half"],
+          [
+            [{"unresolved": 1}, {"unresolved": 5}, "u"],
+            [{"unresolved": 4}, {"unresolved": 6}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 8}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 56, "half": 8}, {"unresolved": 16, "half": 12}, "uuuuhhhhuuuuuhhhuuuuuuuhuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["half", 8], ["half", 8]]
+        ],
+        [
+          171,
+          120,
+          ["exit", "exit"],
+          [
+            [{"unresolved": 1}, {"unresolved": 5}, "u"],
+            [{"unresolved": 4}, {"unresolved": 6}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 7}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 8}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["cutoff", 8], ["cutoff", 8]]
+        ],
+        [
+          189,
+          22,
+          ["half", "half"],
+          [
+            [{"unresolved": 1}, {"unresolved": 5}, "u"],
+            [{"unresolved": 4}, {"unresolved": 6}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 8}, "uuuuuuuuuuuuuuuu"],
+            [{"half": 16, "unresolved": 48}, {"half": 12, "unresolved": 17}, "hhhhhhhhuuhhhhhhuuuuuuhhuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["half", 7], ["half", 7]]
+        ],
+        [
+          189,
+          97,
+          ["half", "half"],
+          [
+            [{"unresolved": 1}, {"unresolved": 5}, "u"],
+            [{"unresolved": 4}, {"unresolved": 6}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 7}, "uuuuuuuuuuuuuuuu"],
+            [{"half": 3, "unresolved": 61}, {"half": 11, "unresolved": 13}, "hhhuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["half", 8], ["half", 8]]
+        ],
+        [
+          190,
+          22,
+          ["exit", "exit"],
+          [
+            [{"unresolved": 1}, {"unresolved": 5}, "u"],
+            [{"unresolved": 4}, {"unresolved": 5}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 6}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 7}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["cutoff", 7], ["cutoff", 7]]
+        ],
+        [
+          190,
+          57,
+          ["half", "half"],
+          [
+            [{"unresolved": 1}, {"unresolved": 6}, "u"],
+            [{"unresolved": 4}, {"unresolved": 6}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 8}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 13}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["half", 7], ["half", 7]]
+        ],
+        [
+          190,
+          97,
+          ["exit", "exit"],
+          [
+            [{"unresolved": 1}, {"unresolved": 5}, "u"],
+            [{"unresolved": 4}, {"unresolved": 5}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 6}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 7}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["cutoff", 7], ["cutoff", 7]]
+        ],
+        [
+          191,
+          57,
+          ["exit", "exit"],
+          [
+            [{"unresolved": 1}, {"unresolved": 5}, "u"],
+            [{"unresolved": 4}, {"unresolved": 6}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 7}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 7}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["cutoff", 8], ["cutoff", 8]]
+        ],
+        [
+          210,
+          63,
+          ["half", "half"],
+          [
+            [{"unresolved": 1}, {"unresolved": 5}, "u"],
+            [{"unresolved": 4}, {"unresolved": 5}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 5}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 6}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["half", 8], ["half", 8]]
+        ],
+        [
+          211,
+          63,
+          ["exit", "exit"],
+          [
+            [{"unresolved": 1}, {"unresolved": 4}, "u"],
+            [{"unresolved": 4}, {"unresolved": 5}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 5}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 5}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["cutoff", 5], ["cutoff", 5]]
+        ],
+        [
+          240,
+          120,
+          ["exit", "exit"],
+          [
+            [{"cutoff": 1}, {"cutoff": 2}, "X"],
+            [{"cutoff": 4}, {"cutoff": 2}, "XXXX"],
+            [{"cutoff": 16}, {"cutoff": 2}, "XXXXXXXXXXXXXXXX"],
+            [{"cutoff": 64}, {"cutoff": 2}, "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"]
+          ],
+          [["cutoff", 2], ["cutoff", 2]]
+        ]
+      ],
+      [{"cutoff": 7, "half": 7}, {"cutoff": 7, "half": 7}]
+    ],
+    [
+      "half",
+      "G2",
+      715,
+      [[129, 0, "zero", "exit"], [203, 42, "zero", "exit"], [201, 56, "exit", "zero"], [148, 64, "exit", "zero"], [202, 78, "exit", "zero"], [129, 120, "zero", "exit"]],
+      [{"zero": 1, "unresolved": 14}, {"zero": 4, "unresolved": 56}, {"zero": 16, "unresolved": 224}, {"zero": 64, "unresolved": 832, "cutoff": 64}],
+      [
+        [
+          0,
+          0,
+          ["zero", "zero"],
+          [
+            [{"zero": 1}, {"zero": 11}, "z"],
+            [{"zero": 4}, {"zero": 11}, "zzzz"],
+            [{"zero": 16}, {"zero": 11}, "zzzzzzzzzzzzzzzz"],
+            [{"zero": 64}, {"zero": 11}, "zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz"]
+          ],
+          [["zero", 11], ["zero", 11]]
+        ],
+        [
+          120,
+          60,
+          ["half", "half"],
+          [
+            [{"unresolved": 1}, {"unresolved": 7}, "u"],
+            [{"unresolved": 4}, {"unresolved": 8}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 9}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 10}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["unresolved", 23], ["unresolved", 39]]
+        ],
+        [
+          129,
+          0,
+          ["unresolved", "zero"],
+          [
+            [{"unresolved": 1}, {"unresolved": 4}, "u"],
+            [{"unresolved": 4}, {"unresolved": 5}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 6}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 7}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["zero", 16], ["zero", 16]]
+        ],
+        [
+          129,
+          120,
+          ["unresolved", "zero"],
+          [
+            [{"unresolved": 1}, {"unresolved": 4}, "u"],
+            [{"unresolved": 4}, {"unresolved": 5}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 6}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 7}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["zero", 16], ["zero", 16]]
+        ],
+        [
+          130,
+          0,
+          ["exit", "exit"],
+          [
+            [{"unresolved": 1}, {"unresolved": 4}, "u"],
+            [{"unresolved": 4}, {"unresolved": 5}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 6}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 6}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["cutoff", 7], ["cutoff", 7]]
+        ],
+        [
+          130,
+          120,
+          ["exit", "exit"],
+          [
+            [{"unresolved": 1}, {"unresolved": 4}, "u"],
+            [{"unresolved": 4}, {"unresolved": 5}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 6}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 6}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["cutoff", 7], ["cutoff", 7]]
+        ],
+        [
+          148,
+          64,
+          ["exit", "exit"],
+          [
+            [{"unresolved": 1}, {"unresolved": 5}, "u"],
+            [{"unresolved": 4}, {"unresolved": 5}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 6}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 6}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["cutoff", 7], ["cutoff", 7]]
+        ],
+        [
+          149,
+          64,
+          ["unresolved", "zero"],
+          [
+            [{"unresolved": 1}, {"unresolved": 5}, "u"],
+            [{"unresolved": 4}, {"unresolved": 5}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 6}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 7}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["zero", 14], ["zero", 14]]
+        ],
+        [
+          201,
+          56,
+          ["exit", "exit"],
+          [
+            [{"unresolved": 1}, {"unresolved": 5}, "u"],
+            [{"unresolved": 4}, {"unresolved": 6}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 7}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 7}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["cutoff", 8], ["cutoff", 8]]
+        ],
+        [
+          202,
+          56,
+          ["unresolved", "zero"],
+          [
+            [{"unresolved": 1}, {"unresolved": 5}, "u"],
+            [{"unresolved": 4}, {"unresolved": 6}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 7}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 9}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["zero", 22], ["zero", 22]]
+        ],
+        [
+          202,
+          78,
+          ["exit", "exit"],
+          [
+            [{"unresolved": 1}, {"unresolved": 4}, "u"],
+            [{"unresolved": 4}, {"unresolved": 5}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 5}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 6}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["cutoff", 7], ["cutoff", 7]]
+        ],
+        [
+          203,
+          42,
+          ["zero", "zero"],
+          [
+            [{"unresolved": 1}, {"unresolved": 4}, "u"],
+            [{"unresolved": 4}, {"unresolved": 5}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 5}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 6}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["zero", 14], ["zero", 14]]
+        ],
+        [
+          203,
+          78,
+          ["zero", "zero"],
+          [
+            [{"unresolved": 1}, {"unresolved": 4}, "u"],
+            [{"unresolved": 4}, {"unresolved": 5}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 5}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 6}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["zero", 14], ["zero", 14]]
+        ],
+        [
+          204,
+          42,
+          ["exit", "exit"],
+          [
+            [{"unresolved": 1}, {"unresolved": 4}, "u"],
+            [{"unresolved": 4}, {"unresolved": 5}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 5}, "uuuuuuuuuuuuuuuu"],
+            [{"unresolved": 64}, {"unresolved": 5}, "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"]
+          ],
+          [["cutoff", 5], ["cutoff", 5]]
+        ],
+        [
+          240,
+          120,
+          ["exit", "exit"],
+          [
+            [{"unresolved": 1}, {"unresolved": 3}, "u"],
+            [{"unresolved": 4}, {"unresolved": 3}, "uuuu"],
+            [{"unresolved": 16}, {"unresolved": 3}, "uuuuuuuuuuuuuuuu"],
+            [{"cutoff": 64}, {"cutoff": 3}, "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"]
+          ],
+          [["cutoff", 3], ["cutoff", 3]]
+        ]
+      ],
+      [{"zero": 7, "unresolved": 1, "cutoff": 7}, {"zero": 7, "unresolved": 1, "cutoff": 7}]
+    ]
+  ]
+}
