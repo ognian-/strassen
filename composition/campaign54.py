@@ -20,7 +20,14 @@ PANELS = tuple(
 
 # Earlier campaign archives remain read-only. These dependencies refer
 # specifically to the LIV --inputs directory for a fresh run.
-REQUIRES = {"axes": ("stock",), "interchange": ("stock",), "restore": ("spares",)}
+REQUIRES = {
+    "compatible": ("centroid",),
+    "filtering": ("centroid",),
+    "refunds": ("centroid",),
+    "axes": ("stock",),
+    "interchange": ("stock",),
+    "restore": ("spares",),
+}
 ORDER = tuple(
     TopologicalSorter({k: REQUIRES.get(k, ()) for k in PANELS}).static_order()
 )

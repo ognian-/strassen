@@ -40,6 +40,7 @@ struct Cell {
 struct Score {
   P x;
   int cost;
+  P hits = 0;
 };
 struct Candidate {
   int m;
@@ -52,6 +53,11 @@ struct Rights {
   map<string, P> normalized;
   unordered_map<P, int> use;
   int last;
+  map<pair<int, Tot>, pair<P, vector<int>>> cheapest;
+};
+struct Entry {
+  Answer a;
+  vector<int> support;
 };
 struct Chart {
   int n, w, whole, ua;
@@ -61,12 +67,11 @@ struct Chart {
   vector<vector<Score>> raw;
   vector<int> scratch;
   vector<array<int, 3>> winners;
-  vector<array<int, 3>> cheapest;
   vector<array<int, 3>> blocks;
   map<string, Tot> stat;
   Answer best, control;
-  vector<int> worst, cut;
-  Tot peak = 0, quotepeak = 0;
+  vector<int> worst, cut, alias;
+  Tot quotepeak = 0;
   P flip(P x) const { return ((x & low) << w) | (x >> w); }
   P enc(const string &b) const {
     P x = 0;
@@ -84,7 +89,7 @@ struct Chart {
   Score old(P x, P y) const {
     P same = x & y;
     P gap = low & ~(same | (same >> w));
-    return {same | ((gap | (gap << w)) & (x | y)), popcount(gap)};
+    return {same | ((gap | (gap << w)) & (x | y)), popcount(gap), gap};
   }
   Chart(int leaves, int width)
       : n(leaves), w(width), whole((1 << n) - 1), ua(1 << (n - 1)),
@@ -113,7 +118,12 @@ struct Chart {
         for (auto x : raw[a])
           for (auto y : raw[b]) {
             auto u = old(x.x, y.x);
-            raw[s].push_back({u.x, x.cost + y.cost + u.cost});
+            raw[s].push_back({u.x, x.cost + y.cost + u.cost,
+                              x.hits | y.hits | u.hits |
+                                  (((x.hits & y.hits) | (x.hits & u.hits) |
+                                    (u.hits & y.hits)) &
+                                   low)
+                                      << w});
           }
         stat["inside"] += index[a].size() * index[b].size();
         for (auto i : index[a])
@@ -168,16 +178,26 @@ struct Chart {
     });
   }
   void literal() {
+    vector<Tot> masks(1 << w);
+    auto mark = [this](P x, P y, P hit) {
+      return x | y | hit | ((((x & y) | ((x | y) & hit)) & low) << w);
+    };
     for (auto [a, b, c] : blocks) {
       stat["volume"] += raw[a].size() * raw[b].size() * raw[c].size();
       for (auto x : raw[a])
         for (auto y : raw[b]) {
           auto u = old(x.x, y.x);
-          for (auto z : raw[c])
-            control.add(x.cost + y.cost + z.cost + u.cost + old(u.x, z.x).cost,
-                        1);
+          P f = mark(x.hits, y.hits, u.hits);
+          for (auto z : raw[c]) {
+            auto v = old(u.x, z.x);
+            ++masks[mark(f, z.hits, v.hits) >> w];
+            control.add(x.cost + y.cost + z.cost + u.cost + v.cost, 1);
+          }
         }
     }
+    for (int i = 0; i < 1 << w; i++)
+      if (masks[i])
+        cout << "floor " << i << " " << masks[i] << "\n";
   }
   Rights rights(int c) {
     P I = universe, U = 0;
@@ -188,7 +208,7 @@ struct Chart {
     }
     stat["last_tables"]++;
     stat["setup"] += index[c].size();
-    return {I, I ^ U, {}, {}, {}, {}, c};
+    return {I, I ^ U, {}, {}, {}, {}, c, {}};
   }
   void close(const Rights &r) {
     auto n = index[r.last].size();
@@ -206,6 +226,7 @@ struct Chart {
     stat["peak_project"] = max<Tot>(stat["peak_project"], r.project.size());
     stat["peak_quote_support"] =
         max<Tot>(stat["peak_quote_support"], quotepeak);
+    stat["tie_writes"] += quotepeak;
     quotepeak = 0;
   }
   Candidate trial(int a, int b, int c, Rights *r) {
@@ -294,6 +315,25 @@ struct Chart {
       auto [t, insert] = r->normalized.emplace(sig, u.x);
       if (!insert && cut.empty() && (t->second & r->V) != s)
         cut = {a, b, c, int(t->second), int(u.x), int(r->I), int(r->V)};
+      auto [f, ins] =
+          r->cheapest.try_emplace(pair{quote.cost, quote.ties}, u.x, support);
+      if (!ins && f->second.second != support) {
+        stat["support_changes"]++;
+        if (alias.empty()) {
+          int witness = -1;
+          for (int k : support)
+            if (find(f->second.second.begin(), f->second.second.end(), k) ==
+                f->second.second.end())
+              witness = k;
+          assert(witness >= 0);
+          const auto &v = pool[witness];
+          auto prev = f->second.first;
+          int altered = v.a.cost + popcount(prev & flip(v.x));
+          assert(altered > quote.cost);
+          alias = {c,        int(prev),  int(u.x),        int(v.x),
+                   v.a.cost, quote.cost, int(quote.ties), altered};
+        }
+      }
     }
     if (r) {
       stat["local_quote"] += local.size() * Z.size();
@@ -353,6 +393,87 @@ struct Chart {
     stat["price"] = best.cost;
     stat["names"] = best.ties;
   }
+  // Timed cold solves with the same branch chart. Keep tied right ids
+  // with each answer. No literal, audit or signature work here.
+  void timed(int mode) {
+    int last = 0;
+    P I = 0, V = 0;
+    unordered_map<P, Entry> cache;
+    vector<array<int, 3>> choices;
+    Answer optimum;
+    Tot misses = 0, edges = 0, charged = 0;
+    clock_t start = clock();
+    for (auto [a, b, c] : blocks) {
+      if (last != c) {
+        cache.clear();
+        if (mode == 2) {
+          I = universe;
+          V = 0;
+          for (int k : index[c]) {
+            P op = flip(pool[k].x);
+            I &= op;
+            V |= op;
+          }
+          V ^= I;
+        } else
+          V = universe;
+        last = c;
+      }
+      vector<Cell> front;
+      for (auto i : index[a])
+        for (auto j : index[b]) {
+          auto v = join(pool[i].x, pool[j].x);
+          auto &k = scratch[v.x];
+          if (k == -1) {
+            k = front.size();
+            front.push_back({a | b, v.x, {}, {}});
+          }
+          attach(front[k], i, j, v.cost, true);
+        }
+      for (auto &u : front) {
+        scratch[u.x] = -1;
+        auto s = u.x & V;
+        Entry tmp;
+        auto [e, fresh] = mode ? cache.try_emplace(s) : pair{cache.end(), true};
+        auto &q = mode ? e->second : tmp;
+        if (fresh) {
+          ++misses;
+          for (auto k : index[c]) {
+            auto &v = pool[k];
+            int cost = v.a.cost + popcount(s & flip(v.x));
+            ++charged;
+            if (cost < q.a.cost)
+              q.support.clear();
+            if (cost <= q.a.cost)
+              q.support.push_back(k);
+            q.a.add(cost, v.a.ties);
+          }
+          edges += q.support.size();
+        }
+        int cost = u.a.cost + q.a.cost + popcount(u.x & I);
+        if (cost < optimum.cost)
+          choices.clear();
+        if (cost <= optimum.cost)
+          for (auto [i, j] : u.ways)
+            for (int k : q.support)
+              choices.push_back({i, j, k});
+        optimum.add(cost, u.a.ties * q.a.ties);
+      }
+    }
+    auto stop = clock();
+    assert(choices == winners && optimum == best);
+    assert(charged == stat[mode == 2   ? "response_quote"
+                           : mode == 1 ? "cache_quote"
+                                       : "last"]);
+    assert(misses == stat[mode == 2   ? "response_misses"
+                          : mode == 1 ? "cache_misses"
+                                      : "visits"]);
+    if (mode == 2)
+      assert(edges == stat["tie_writes"]);
+    if (mode == 1)
+      stat["literal_writes"] = edges;
+    cerr << double(stop - start) / CLOCKS_PER_SEC << " ";
+  }
   vector<List> expand(int i) const {
     const auto &u = pool[i];
     if (u.ways.empty())
@@ -379,6 +500,10 @@ struct Chart {
     cout << "\n";
     cout << "normalized";
     for (auto h : cut)
+      cout << " " << h;
+    cout << "\n";
+    cout << "alias";
+    for (auto h : alias)
       cout << " " << h;
     cout << "\n";
     set<List> S;
@@ -414,6 +539,10 @@ int main() {
   auto b = clock();
   X.orders();
   auto c = clock();
+  for (int j = 0; j < 3; j++)
+    for (int k = 0; k < 3; k++)
+      X.timed((j + k) % 3);
+  auto emit = clock();
   X.output();
   auto d = clock();
   rusage usage{};
@@ -421,5 +550,5 @@ int main() {
   cerr << double(a - start) / CLOCKS_PER_SEC << " "
        << double(b - a) / CLOCKS_PER_SEC << " "
        << double(c - b) / CLOCKS_PER_SEC << " "
-       << double(d - c) / CLOCKS_PER_SEC << " " << usage.ru_maxrss << "\n";
+       << double(d - emit) / CLOCKS_PER_SEC << " " << usage.ru_maxrss << "\n";
 }
