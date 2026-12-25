@@ -22,6 +22,7 @@ PANELS = tuple(
 # specifically to the LIV --inputs directory for a fresh run.
 REQUIRES = {
     "chartprices": ("exteriors",),
+    "wordjets": ("sourcebits",),
     "compatible": ("centroid",),
     "filtering": ("centroid",),
     "refunds": ("centroid",),
