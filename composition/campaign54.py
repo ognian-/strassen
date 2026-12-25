@@ -34,6 +34,7 @@ REQUIRES = {
     "otherchart": ("sectors",),
     "signbills": ("sectors",),
     "latepilot": ("strides",),
+    "datefront": ("dateadvice",),
     "anglebound": ("unsigned",),
     "markcells": ("markcones",),
     "survivor": ("offers", "resale"),
