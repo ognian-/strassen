@@ -1,0 +1,8 @@
+{
+  "old": {"columns": "AEUTBYRSLJNPHFG", "samples": 128, "groups": [[0, "one", 5, 10, 1], [0, "other", 5, 10, 1], [0, "zero", 5, 10, 2], [1, "one", 6, 10, 2], [1, "other", 6, 10, 2], [1, "zero", 6, 10, 3]]},
+  "aa": {"columns": "AEUTBYRSLJNPHFG", "samples": 128, "groups": [[0, "one", 5, 11, 2], [0, "other", 5, 11, 2], [0, "zero", 5, 11, 2], [1, "one", 6, 11, 3], [1, "other", 6, 11, 3], [1, "zero", 6, 11, 3]]},
+  "tt": {"columns": "AEUTBYRSLJNPHFG", "samples": 128, "groups": [[0, "one", 6, 11, 3], [0, "other", 6, 12, 4], [0, "zero", 6, 12, 4], [1, "one", 7, 11, 4], [1, "other", 7, 12, 5], [1, "zero", 7, 12, 5]]},
+  "uu": {"columns": "AEUTBYRSLJNPHFG", "samples": 128, "groups": [[0, "one", 6, 10, 2], [0, "other", 6, 11, 3], [0, "zero", 6, 11, 3], [1, "one", 7, 10, 3], [1, "other", 7, 11, 4], [1, "zero", 7, 11, 4]]},
+  "cubic": {"columns": "AEURVW", "samples": 128, "groups": [[0, "one", 3, 4, 1], [0, "other", 3, 4, 1], [0, "zero", 3, 4, 1], [1, "one", 4, 4, 2], [1, "other", 4, 4, 2], [1, "zero", 4, 4, 2]]},
+  "quartic": {"columns": "ERTH", "samples": 128, "groups": [[0, "one", 2, 2, 0], [0, "other", 2, 2, 0], [0, "zero", 2, 2, 0], [1, "one", 3, 2, 1], [1, "other", 3, 2, 1], [1, "zero", 3, 2, 1]]}
+}

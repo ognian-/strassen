@@ -175,3 +175,108 @@ class ProgramTests(TestCase):
             for a in NAMES:
                 x = physical(single(env, i), [a], "signed")
                 self.assertIn(len(x), (2, 14))
+
+
+class DegreeTests(TestCase):
+    def test_orders(self):
+        from composition.fiftyfour.pivots import Filtration
+
+        core = list("abdelnprstuy")
+        c = Filtration("u")
+        pool = [*core, "ae", "ay", "aee", "aey"]
+        # The leading tie aee * ay == aey * ae can never pay for duuy.
+        self.assertGreater(c.supply(pool)[2], c.order("duuy"))
+        self.assertFalse(c.support(pool, ["duuy"]))
+        self.assertTrue(c.support([*pool, "du", "uy"], ["duuy"]))
+        for key in ["u", "y", "pst"]:
+            order = Filtration(key)
+            order.verify()
+            for a, b in permutations(["aa", "l", "du", "pp", "u", "uy", "t", "s"], 2):
+                self.assertEqual(order.order(a) + order.order(b), order.order(a + b))
+        record = past(54, "pivots")
+        self.assertEqual((record["pairs"], record["compatible"]), (2854855, 86936))
+        self.assertEqual(len(record["quadratic_failures"]), 729)
+        self.assertEqual(
+            len(record["flag_tests"]["u"]["dduuuuuuuy"]["filters_allow"]), 10
+        )
+        self.assertFalse(
+            any(r["filters_allow"] for r in record["flag_tests"]["pst"].values())
+        )
+
+    def test_substitution(self):
+        import sympy as sp
+
+        from composition import jones_degree as jd
+        from composition.fiftyfour import mutations as mu
+
+        names, b, identities, forms, _ = mu.relations("old")
+        _, _, vals = mu.expand("old")
+        vals = [x for x in jd.INPUTS if x != jd.k] + vals
+
+        def value(poly):
+            return sp.expand(
+                sum(c * sp.prod(vals[i] for i in w) for w, c in poly.items())
+            )
+
+        self.assertTrue(all(value(z) == 0 for z in identities))
+        for j, q in forms.items():
+            self.assertEqual(sp.expand(value(q) - jd.ORIGINAL[j - 1].subs(jd.k, 0)), 0)
+        self.assertEqual(len(names) + b, len(vals))
+        # Independent symbolic rank of the cubic substitution on seven axes.
+        _, _, g = mu.expand("cubic")
+        inp = [x for x in jd.INPUTS if str(x) in "aernduy"]
+        from itertools import combinations_with_replacement
+
+        polys = [
+            sp.Poly(sp.prod(ws), *inp).as_dict()
+            for ws in combinations_with_replacement([1, *inp, *g], 3)
+        ]
+        terms = sorted({w for q in polys for w in q})
+        pos = {w: i for i, w in enumerate(terms)}
+        C = sp.MutableSparseMatrix(
+            len(terms),
+            len(polys),
+            {(pos[w], j): c for j, poly in enumerate(polys) for w, c in poly.items()},
+        )
+        self.assertEqual(
+            C.cols - len(C.rref()[1]), past(54, "mutations")["cubic"]["relations"]
+        )
+        self.assertTrue(
+            all(
+                not v["trace"][-1][1]
+                for n, v in past(54, "mutations").items()
+                if n != "old"
+            )
+        )
+
+    def test_shears(self):
+        from itertools import product
+
+        from composition.fiftyfour.shears import best, charge
+
+        for b in range(12):
+            i, l, m = best(b, False)
+            pool = []
+            for a, u in product(range(b + 1), repeat=2):
+                v = u * u + i * a
+                z = a + u**4 - a * u * u + l + m * v
+                self.assertGreaterEqual(z, 0)
+                pool.append((v, z))
+            widths = [
+                (max(row) * (b + 4 * b * b)).bit_length()
+                for row in zip(*pool, strict=True)
+            ]
+            self.assertEqual(charge(b, False, "shear")["bits"], widths)
+        self.assertEqual(
+            [charge(25, t, "shear")["height"] for t in (False, True)], [6, 9]
+        )
+        self.assertEqual(
+            [charge(1000, True, k)["height"] for k in ("equal", "fixed", "shear")],
+            [1667138, 853776, 272],
+        )
+
+    def test_transverse(self):
+        t = past(54, "transverse")
+        self.assertEqual(sum(v["samples"] for v in t.values()), 768)
+        self.assertEqual([v[-1] for v in t["quartic"]["groups"]], [0, 0, 0, 1, 1, 1])
+        self.assertEqual([v[-1] for v in t["old"]["groups"]], [1, 1, 2, 2, 2, 3])

@@ -1,0 +1,25 @@
+{
+  "old": {
+    "columns": 861,
+    "relations": 21,
+    "zero_linear": 6,
+    "axes": 25,
+    "names": "AEUTBYRSLJNPHFG",
+    "readings": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14],
+    "trace": [[12, [{"U": "1"}, {"T": "1"}, {"B": "1"}, {"S": "1"}, {"H": "1"}, {"F": "1"}]], [8, [{"B": "1"}, {"S": "1"}, {"H": "1"}, {"F": "1"}]], [5, [{"B": "1"}, {"S": "1"}, {"H": "1"}, {"F": "1"}]]]
+  },
+  "aa": {
+    "columns": 861,
+    "relations": 20,
+    "zero_linear": 5,
+    "axes": 25,
+    "names": "AEUTBYRSLJNPHFG",
+    "readings": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14],
+    "trace": [[9, [{"B": "1"}, {"S": "1"}, {"F": "1"}]], [0, []]]
+  },
+  "tt": {"columns": 861, "relations": 18, "zero_linear": 3, "axes": 25, "names": "AEUTBYRSLJNPHFG", "readings": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14], "trace": [[6, []]]},
+  "uu": {"columns": 861, "relations": 20, "zero_linear": 5, "axes": 25, "names": "AEUTBYRSLJNPHFG", "readings": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14], "trace": [[9, [{"F": "1"}]], [0, []]]},
+  "cubic": {"columns": 560, "relations": 47, "zero_linear": 41, "axes": 7, "names": "AEURVW", "readings": [5, 7, 11], "trace": [[21, [{"W": "1"}]], [5, []]]},
+  "quartic": {"columns": 1365, "relations": 123, "zero_linear": 119, "axes": 7, "names": "ERTH", "readings": [5, 7, 11], "trace": [[119, [{"E": "1", "H": "1"}]], [26, []]]},
+  "quintic": {"columns": 3003, "relations": 572, "zero_linear": 569, "axes": 7, "names": "AYH", "readings": [5, 7, 11], "trace": [[395, []]]}
+}
