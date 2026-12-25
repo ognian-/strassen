@@ -35,6 +35,7 @@ REQUIRES = {
     "signbills": ("sectors",),
     "latepilot": ("strides",),
     "datefront": ("dateadvice",),
+    "partial": ("steertapes",),
     "anglebound": ("unsigned",),
     "markcells": ("markcones",),
     "survivor": ("offers", "resale"),
