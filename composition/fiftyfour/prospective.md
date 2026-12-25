@@ -37,3 +37,15 @@ Keep U35's unique six-tip barrier and first random ten-tip historical starts. Gi
 The census of rates above different prefix caps is an exact retrospective enumeration. For the next transfer use all fifteen matchings on the 111 nonpilot schedules of the two-origin family. Keep their first-occurrence labels, no optimization by a further permutation in this test. For each matching use both signs of the primitive change at amplitude $1/2$. Predict the first nonzero Hasse order by the sum of the three prime powers for 2, 3 and 5, with a matching of equal weights invisible. Test that order by literal binomial coefficients. A stronger forecast, to try to break, is that seeing the change at the first possible order modulo three suffices to realize the unrestricted rate using that one per-message reading. Conversely predict sensitivity to recoding on every schedule that sees both signs using the first visible order. Keep the modulo-nine winner of the first pilot separate.
 
 For a concrete tariff take one setup bit at face value, $1/32$ bit per access to a raw digit and $1/32$ per charged nonlinear product. Price a table entry access as one such access, and separate affine work and diagnosis. Keep reply length, stop, feedback and erased-bit handling explicit. Price the already common signal and its separate transmission. The paid comparison uses a single sensor that both parties can see. Keep its one erroneous read distinct from a persistently wrong position. Include the old 512-bit menu, compressed tables and the unrestricted prefix control. Enumerate breakpoints in lifetime, with alternate operation prices for the conclusions sensitive to this conversion.
+
+## Packing · specify the two permutations before computing pair costs
+
+Retain every held record, including the wrap multiplicity, at each old size and inspection price. Use every unordered pair of unavailable second choices once per pool. Interpret separation both linearly and on the cycle. Test identity and reversal as two fixed service orders, the old one-loss common order and the newly fitted common and separation policies. Charge the receiver's row-length reads one unit each in the main comparison.
+
+Use both reserved seeds, 54108 and 54109, with a fresh Python `Random(seed)` for each of the following controls at each size.
+
+* Permute whole pools without changing the order inside. Every sum must agree.
+* Draw one permutation of the columns and apply it to every pool. A disclosed set transported with the names must keep its optimum. Recompute the numerical gap after relabelling as a different experiment. Predict that identity and reversal switch preference in at least one regime over these controls.
+* Shuffle positions independently in each successive pool without changing membership. Keep the learned policies fixed, then report a separate refit. Expect some old policies to lose against a common order after full payment. A changed alignment need not preserve the old optima.
+
+These are reorders of measured candidate records. They give no evidence on independent new inputs.
