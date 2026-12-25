@@ -24,6 +24,7 @@ REQUIRES = {
     "chartprices": ("exteriors",),
     "wordjets": ("sourcebits",),
     "outage": ("siteprices",),
+    "readerfront": ("readers",),
     "compatible": ("centroid",),
     "filtering": ("centroid",),
     "refunds": ("centroid",),
