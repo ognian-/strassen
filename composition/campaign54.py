@@ -21,6 +21,8 @@ PANELS = tuple(
 # Earlier campaign archives remain read-only. These dependencies refer
 # specifically to the LIV --inputs directory for a fresh run.
 REQUIRES = {
+    "eighthreturns": ("basingmoves",),
+    "basingaudit": ("basingmoves",),
     "essentialslots": ("priorityclauses", "withdrawals"),
     "binaryswap": ("priorityclauses", "pairaccess"),
     "pairaccess": ("priorityclauses",),
