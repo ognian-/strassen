@@ -88,3 +88,27 @@ For the [seeded lists](campaign53_pairing.md#5-every-binary-list-at-equality-lif
 On the 317, recover $X$ and each $T_s$. The [search](fiftyfour/_heightpaths.py) decreases the sum of absolute entries of these matrices and their inverses, taking any best legal unit addition that keeps physical coefficients within one. It reaches signed permutations throughout. On the other 23, a signed intact frame followed by signed adjacent group additions gives the matching upper bound two. A restricted trial using that latter order, no new nonzeros in $X$, and the displayed adjacent group word missed 20 attainable ternary cases. This trial does not prove a general ordering penalty at four pairs. The exact penalty above comes from the three-pair count.
 
 The [independent replay](fiftyfour/heightaudit.py) checks all 5,112 [updates](../artifacts/campaign54/heightpaths.json), including every off-target zero, and the final signed permutation of pairs. For the packed lists, subtract two from each digit to recover the short, input and output vectors of lengths $4,4h,4h$. A move $(0,i,j,z)$ adds $z$ times intact coordinate $j$ to $i$ on outputs and subtracts $z$ times input $i$ from $j$. For type 1 use product positions instead of intact coordinates. Paths run from a lift to canonical pairs up to signed relabeling. The [costs](../artifacts/campaign54/heightaudit.json) count common moves, local moves and the two corresponding numbers of scalar writes. These paths certify a minimum peak. Write optimality is a separate question.
+
+## Unequal corners and the exact boundary through three pairs
+
+Retain the order on the edited blocks and forget intact order as above. The entries in the first two numeric columns have height one. The second requires interleaving, and the third has height two, also attainable in the ordered model.
+
+| Missing corners | Ordered at one | Interleaving needed at one | Two needed |
+| --- | ---: | ---: | ---: |
+| 0 | 1 | 0 | 0 |
+| 00 | 2,187 | 0 | 0 |
+| 01 or 02, each | 27 | 0 | 0 |
+| 03 | 81 | 0 | 0 |
+| 001 or 002, each | 1,684,395 | 1,584 | 92,133 |
+| 003 | 16,012,416 | 9,216 | 574,080 |
+| 012 | 63,504 | 0 | 0 |
+
+Together with the equal triple above this covers all types up to permutations of the edited blocks and symmetries of the square. A bit permutation or transposition relabels the example, interchanging the long legs and taking inverse transpose where necessary. A row addition still acts as a row addition on the dual basis with exchanged indices and opposite sign.
+
+Here is an independent way to analyze the missing entries. Collect the four triple-group bases into a single type-preserving basis $Z$. Their central edited coordinates expose $Z,Z^{-1}$ and the corresponding intact coordinates expose $XZ,(XZ)^{-1}$. These are the same ternary tests as for one homogeneous triple, with the binary columns of $Z$ now restricted to single types. For one or two pairs add dummy coordinate axes to the small matrix enumeration. All four matrices are block diagonal with respect to the dummy extension, since a ternary entry over a binary zero must be zero.
+
+For every allowed frame $X$ recompute the actual canonical long factors $W,B$ of each label, after the common change. Choose any odd square minor on the output columns. The values of one column of $WT_s$ on those rows determine the entire basis column over the rationals, and independently modulo four. Try every ternary vector up to sign on those rows. In the exact calculation require divisibility of the adjugate products by the signed determinant. In both calculations check the remaining rows. Enumerate independent tuples of surviving columns, require a unimodular basis in the integer calculation or an odd determinant in the congruence calculation, and check $T_s^{-1}B$ entry by entry on the input side. This allows hidden coefficients beyond one in $T_s$ or its inverse.
+
+The [enumeration](fiftyfour/mixedbases.py) checks that the graph of exact choices at each label and frame is connected under unit additions up to column signs and order. The common choice $Z$ restricted to the label is always legal, since the four matrices exposed by the triples are ternary. Thus one can first align all labels with $Z$, then reduce $XZ$ by common row operations, exactly as above. The frame after this reduction is among the cases checked, up to coordinate signs and intact permutation. For height two the calculation independently checks connected choices projecting onto every requested label basis using a ternary common phase. This supplies paths in both columns requiring ordered solutions.
+
+The [counts](../artifacts/campaign54/mixedheight.json) again use both intersections of admissible frames and inclusion–exclusion. Every modular box is covered by one exact box. Thus for **every** binary list with at most three pairs the linear parity equations decide height one, and two is always sufficient even with the common phase first. Two adjacent-type calculations illustrate the need to keep the same frame throughout. In each of 001 and 002, two of the 76 normalized frames admit extra local choices modulo four. The complete choice sets stay covered by exact frames.
