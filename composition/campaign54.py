@@ -21,6 +21,12 @@ PANELS = tuple(
 # Earlier campaign archives remain read-only. These dependencies refer
 # specifically to the LIV --inputs directory for a fresh run.
 REQUIRES = {
+    "endprice": ("paidends",),
+    "paidends": ("portcuts", "serialcuts"),
+    "signedcuts": ("portcuts", "serialcuts", "paidcuts"),
+    "portcuts": ("serialcuts",),
+    "cutmasks": ("paidcuts",),
+    "paidcuts": ("serialcuts",),
     "armcontrol": ("armchoices",),
     "heatcheck": ("changes", "partitions", "feeplanes"),
     "feeproof": ("changes", "partitions", "feeplanes"),
