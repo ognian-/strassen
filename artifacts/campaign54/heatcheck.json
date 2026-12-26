@@ -1,0 +1,6 @@
+[
+  ["fixed", [["tight", 56], ["vertices", 56]]],
+  ["drop", [["strict", 56], ["tight", 224], ["vertices", 224]]],
+  ["groups", [["strict", 46], ["tight", 570], ["vertices", 698]]],
+  ["full", [["strict", 12], ["tight", 2591], ["vertices", 3937]]]
+]

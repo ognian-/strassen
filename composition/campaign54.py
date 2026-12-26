@@ -22,6 +22,10 @@ PANELS = tuple(
 # specifically to the LIV --inputs directory for a fresh run.
 REQUIRES = {
     "armcontrol": ("armchoices",),
+    "heatcheck": ("changes", "partitions", "feeplanes"),
+    "feeproof": ("changes", "partitions", "feeplanes"),
+    "editmonitor": ("changes",),
+    "feeplanes": ("changes", "partitions"),
     "armfaults": ("armchoices",),
     "armquotes": ("armchoices",),
     "armcheck": ("armchoices",),
