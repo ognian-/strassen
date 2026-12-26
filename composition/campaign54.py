@@ -21,6 +21,10 @@ PANELS = tuple(
 # Earlier campaign archives remain read-only. These dependencies refer
 # specifically to the LIV --inputs directory for a fresh run.
 REQUIRES = {
+    "rulerharmonics": ("rulers",),
+    "rulers": ("rootprices",),
+    "cutsaudit": ("incomingcuts", "rootprices"),
+    "twopositions": ("incomingcuts", "rootprices"),
     "eighthreturns": ("basingmoves",),
     "basingaudit": ("basingmoves",),
     "essentialslots": ("priorityclauses", "withdrawals"),
