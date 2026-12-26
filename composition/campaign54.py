@@ -21,6 +21,8 @@ PANELS = tuple(
 # Earlier campaign archives remain read-only. These dependencies refer
 # specifically to the LIV --inputs directory for a fresh run.
 REQUIRES = {
+    "gainchoice": ("gainbanks",),
+    "gainbanks": ("takeover",),
     "namepolicies": ("allnames",),
     "renamed": ("smoothcuts", "later"),
     "pivotpaths": ("fivepairs",),
