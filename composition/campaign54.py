@@ -21,6 +21,10 @@ PANELS = tuple(
 # Earlier campaign archives remain read-only. These dependencies refer
 # specifically to the LIV --inputs directory for a fresh run.
 REQUIRES = {
+    "signgap": ("foursquare", "fourbases"),
+    "doubleheight": ("fourbases",),
+    "foursquare": ("fourbases", "fourcolumns"),
+    "fourcolumns": ("fourbases",),
     "mixedheight": ("ternary", "mixedbases"),
     "mixedbases": ("ternary",),
     "cuberoutes": ("ternary", "framegraphs", "heights"),
