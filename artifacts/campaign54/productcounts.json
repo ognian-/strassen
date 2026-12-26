@@ -1,0 +1,9 @@
+{
+  "one_pair": 512,
+  "two": [
+    {"corners": [0, 0], "lattice_splittings": 148, "matrices": 640, "paper_lists": 729, "distinct_full": 768, "counts": [[4, 64, 1073741824, 594], [8, 128, 1140850688, 108], [16, 256, 1224736768, 27]]},
+    {"corners": [0, 1], "lattice_splittings": 16, "matrices": 256, "paper_lists": 9, "distinct_full": 240, "counts": [[4, 64, 4194304, 6], [8, 128, 5242880, 2], [16, 256, 5767168, 1]]},
+    {"corners": [0, 2], "lattice_splittings": 16, "matrices": 256, "paper_lists": 9, "distinct_full": 240, "counts": [[4, 64, 4194304, 6], [8, 128, 5242880, 2], [16, 256, 5767168, 1]]},
+    {"corners": [0, 3], "lattice_splittings": 16, "matrices": 256, "paper_lists": 27, "distinct_full": 240, "counts": [[4, 64, 16777216, 18], [16, 256, 29360128, 9]]}
+  ]
+}

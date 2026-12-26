@@ -1,0 +1,196 @@
+{
+  "blocks": [
+    {
+      "corners": [0, 0],
+      "shared": [2, 4, 10, 12, 14, 15],
+      "ranks": [57, 41, 15],
+      "minor": ["0xfffefffdffefebf6", "0x1777bd3db777ffffff"],
+      "fixed": ["0xfffeffc8fecc2092", "0x3db777ffffff"],
+      "generators": [
+        "0x820aaaa2a08a",
+        "0x2000000000400",
+        "0x2000f00000000",
+        "0x4000000000f000",
+        "0x40004000000000",
+        "0xa00000000a00000",
+        "0xa00c00000000000",
+        "0xc0000000000000c0",
+        "0xc0000000a0000000",
+        "0xe000000000000000e",
+        "0xe000000000e000000",
+        "0xf00000000000020000",
+        "0xf00000020000000000",
+        "0xccc840c04c8c000000",
+        "0xaa8a0200000080c4cc"
+      ]
+    },
+    {
+      "corners": [0, 1],
+      "shared": [12, 15],
+      "ranks": [51, 45, 5],
+      "minor": ["0xfffefff8faeebbb3", "0x777dff7fffffff"],
+      "fixed": ["0xfffeffc8f8eeb913", "0x7dff7fffffff"],
+      "generators": ["0x820aaaa2a08a", "0xc000000000030", "0xc0000a0000000", "0xf0000000080000", "0xf0020000000000"]
+    },
+    {
+      "corners": [0, 2],
+      "shared": [10, 15],
+      "ranks": [51, 45, 5],
+      "minor": ["0xfffeffe0feeef8fb", "0x775dffffffffff"],
+      "fixed": ["0xfffeffc0feccb89b", "0x5dffffffffff"],
+      "generators": ["0x280aaaa2a08a", "0xa000000a00000", "0xac00000000000", "0xf0000000020000", "0xf0020000000000"]
+    },
+    {
+      "corners": [0, 3],
+      "shared": [2, 4, 15],
+      "ranks": [53, 44, 7],
+      "minor": ["0xfffcfff9ffeff9b2", "0x7bddd7bffffffff"],
+      "fixed": ["0xfff8ff99feeeb812", "0xdd7bffffffff"],
+      "generators": ["0x280aaaa2a08a", "0x2000000000f00", "0x200f000000000", "0x40000000001000", "0x40000400000000", "0xf00000000080000", "0xf00020000000000"]
+    },
+    {
+      "corners": [1, 0],
+      "shared": [12, 15],
+      "ranks": [51, 45, 5],
+      "minor": ["0xfffefff8eeecfabb", "0x777dff7fffffff"],
+      "fixed": ["0xfffeffc8eeccf09b", "0x7dff7fffffff"],
+      "generators": ["0x820aaaa8a02a", "0xc0000000000c0", "0xc0000a0000000", "0xf0000000020000", "0xf0020000000000"]
+    },
+    {
+      "corners": [1, 1],
+      "shared": [1, 5, 8, 12, 13, 15],
+      "ranks": [57, 41, 15],
+      "minor": ["0xfffffff9bef9ffbf", "0x1777be3db777ffffff"],
+      "fixed": ["0xfffeffc888e8f913", "0x3db777ffffff"],
+      "generators": [
+        "0x820aaaa8a02a",
+        "0x1000000000100",
+        "0x1000f00000000",
+        "0x50000000a00000",
+        "0x50c00000000000",
+        "0x80000000000f000",
+        "0x800004000000000",
+        "0xc000000000000030",
+        "0xc0000000a0000000",
+        "0xd000000000000000b",
+        "0xd000000000e000000",
+        "0xf00000000000080000",
+        "0xf00000020000000000",
+        "0xccc840c04c8c000000",
+        "0xa8880000000088c008"
+      ]
+    },
+    {
+      "corners": [1, 2],
+      "shared": [1, 8, 15],
+      "ranks": [53, 44, 7],
+      "minor": ["0xfffffff0feecfdbe", "0x77edd7bffffffff"],
+      "fixed": ["0xfffeffc0eeccf89a", "0xdd7bffffffff"],
+      "generators": ["0x280aaaa8a02a", "0x1000000000f00", "0x100f000000000", "0x80000000004000", "0x80000400000000", "0xf00000000020000", "0xf00020000000000"]
+    },
+    {
+      "corners": [1, 3],
+      "shared": [5, 15],
+      "ranks": [51, 45, 5],
+      "minor": ["0xfff8ffb9fefef8bb", "0x7b5dffffffffff"],
+      "fixed": ["0xfff8ff99eeeef813", "0x5dffffffffff"],
+      "generators": ["0x280aaaa8a02a", "0x5000000a00000", "0x5c00000000000", "0xf0000000080000", "0xf0020000000000"]
+    },
+    {
+      "corners": [2, 0],
+      "shared": [10, 15],
+      "ranks": [51, 45, 5],
+      "minor": ["0xfffefbf8feeee0ff", "0x7757ffffffffff"],
+      "fixed": ["0xfffefbb8feccc09f", "0x57ffffffffff"],
+      "generators": ["0x820aaaa2a08a", "0xa000000a00000", "0xa300000000000", "0xf0000000020000", "0xf0080000000000"]
+    },
+    {
+      "corners": [2, 1],
+      "shared": [1, 8, 15],
+      "ranks": [53, 44, 7],
+      "minor": ["0xffffffb9fcedf1bf", "0x77e777effffffff"],
+      "fixed": ["0xfffefbb8f8ec911f", "0x777effffffff"],
+      "generators": ["0x820aaaa2a08a", "0x1000000001000", "0x1000100000000", "0x80000000000f00", "0x8000f000000000", "0xf00000000080000", "0xf00080000000000"]
+    },
+    {
+      "corners": [2, 2],
+      "shared": [1, 3, 8, 10, 11, 15],
+      "ranks": [57, 41, 15],
+      "minor": ["0xfffff6ebfeeffdff", "0x1777dec7e777ffffff"],
+      "fixed": ["0xfffef220feccc89f", "0xc7e777ffffff"],
+      "generators": [
+        "0x280aaaa2a08a",
+        "0x100000000f000",
+        "0x1001000000000",
+        "0x300000000000c0",
+        "0x300000a0000000",
+        "0x800000000000400",
+        "0x800000f00000000",
+        "0xa000000000a00000",
+        "0xa000300000000000",
+        "0xb000000000000000e",
+        "0xb000000000b000000",
+        "0xf00000000000020000",
+        "0xf00000080000000000",
+        "0xc88800080c88000000",
+        "0xaaa82000000080c4cc"
+      ]
+    },
+    {
+      "corners": [2, 3],
+      "shared": [3, 15],
+      "ranks": [51, 45, 5],
+      "minor": ["0xfffafbbbfeeef0bf", "0x7dd7ff7fffffff"],
+      "fixed": ["0xfff8fbb9feeec01f", "0xd7ff7fffffff"],
+      "generators": ["0x280aaaa2a08a", "0x3000000000030", "0x30000a0000000", "0xf0000000080000", "0xf0080000000000"]
+    },
+    {
+      "corners": [3, 0],
+      "shared": [2, 4, 15],
+      "ranks": [53, 44, 7],
+      "minor": ["0xffeefffdfeeff0be", "0x7bd777effffffff"],
+      "fixed": ["0xfeeefff8fccfc09a", "0x777effffffff"],
+      "generators": ["0x820aaaa8a02a", "0x2000000004000", "0x2000100000000", "0x40000000000f00", "0x4000f000000000", "0xf00000000020000", "0xf00080000000000"]
+    },
+    {
+      "corners": [3, 1],
+      "shared": [5, 15],
+      "ranks": [51, 45, 5],
+      "minor": ["0xfefefff8f8ffb9bb", "0x7b57ffffffffff"],
+      "fixed": ["0xfeeefff8f8ef9913", "0x57ffffffffff"],
+      "generators": ["0x820aaaa8a02a", "0x5000000a00000", "0x5300000000000", "0xf0000000080000", "0xf0080000000000"]
+    },
+    {
+      "corners": [3, 2],
+      "shared": [3, 15],
+      "ranks": [51, 45, 5],
+      "minor": ["0xfeeefffafceff8bb", "0x7dd7ff7fffffff"],
+      "fixed": ["0xfeeefff0fccfc89b", "0xd7ff7fffffff"],
+      "generators": ["0x280aaaa8a02a", "0x30000000000c0", "0x30000a0000000", "0xf0000000020000", "0xf0080000000000"]
+    },
+    {
+      "corners": [3, 3],
+      "shared": [2, 3, 4, 5, 7, 15],
+      "ranks": [57, 41, 15],
+      "minor": ["0xf9befffffffff9bf", "0x1bbbddc7e777ffffff"],
+      "fixed": ["0xf888fff9feefc813", "0xc7e777ffffff"],
+      "generators": [
+        "0x280aaaa8a02a",
+        "0x200000000f000",
+        "0x2001000000000",
+        "0x30000000000030",
+        "0x300000a0000000",
+        "0x400000000000100",
+        "0x400000f00000000",
+        "0x5000000000a00000",
+        "0x5000300000000000",
+        "0x7000000000000000b",
+        "0x7000000000b000000",
+        "0xf00000000000080000",
+        "0xf00000080000000000",
+        "0xc44400080c88000000",
+        "0xa2002200000088c008"
+      ]
+    }
+  ]
+}
