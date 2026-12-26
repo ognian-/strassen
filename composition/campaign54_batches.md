@@ -57,3 +57,39 @@ The [price audit](fiftyfour/batchprices.py) tests each still disputed exact coun
 ## Real schedules
 
 The [fourteen new permutations](fiftyfour/_copy_orders.json) and prior width-one and width-two orders are all expanded back to input forms and outputs. At seven, keep the four colour-zero products joint and split the other eight. One purchase on edge 0 and two on edges 2 and 8 provide the tight improvements at higher capacities in the cases recorded. A useful search decomposes each vertex into bits 3276 and 819 as in LIII. Place the high group either before or after its only mixed interface. Between two prescribed introduced sets on the low bits, try actual local orders at the current batch phase and charge the other vertices throughout. Limiting these intervals to 22 products missed all eight tight improvements. A bounded depth-first search allowing a 28-product interval found all eight. These searches only discover witnesses. The published permutations, tensor expansion and independent cut counts suffice to verify them.
+
+## Keep the value instead of repeating the evaluation
+
+Now return to width one and the original cube. A delayed edge performs **one evaluation**, writes one side at once and retains the value in one register until the remote write. At each cut put $s=$ number of open edges. Compare a reserved arithmetic slot ($h+s+1$) with a slot charged only before a new evaluation ($h+s+[\text{fresh}]$). In either case the value register is live before its delivery and free after it. Newly required arithmetic storage is charged before the write, consistently with the original definition.
+
+The exact minima are as follows. The allowance counts edges that can wait, independent of how long they wait. The base product counts remain unchanged.
+
+| Allowance | 0 | 1 | 2 | 3 | 4 | 5 | 6 through 12 |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Reserved slot, all policies | 15 | 14 | 13 | 12 | 11 | 11 | 10 |
+| Reusable slot, either eager order | 15 | 14 | 13 | 12 | 11 | 11 | 10 |
+| Reusable slot, deferred | 15 | 14 | 13 | 12 | 11 | **10** | 10 |
+
+Thus even one delay helps. At peak 10 with deferral, five delayed edges buy the same capacity as three actual reevaluations with the original width-one convention. In the [five-edge witness](fiftyfour/_hold_orders.json) four partial values are outstanding at the first full delivery and three at the next. The cuts carry $(h,s)=(6,4),(7,3)$ at zero-based positions 131 and 154. The [verifier](fiftyfour/heldwrites.py) identifies every waiting product by the exact input pair taken from the joint term, accounts for its two complementary nonzero masks and rejects a mismatched delivery. In particular a local call with the same mask cannot stand in for the pending remote value.
+
+### A lower proof in two directions
+
+Use the [continuation search](fiftyfour/_held.py). The three flags at each vertex determine $s$ exactly by counting edges whose two incidence flags differ. A step is a joint write, the opening of a split, or its closing. It changes $s$ by $d=0,1,-1$ respectively. Only the opening consumes allowance. The minimum loads at the idle vertices must fit both the before and after cuts.
+
+In forward order, with the charge for old registers already deducted, the two checks for the reusable slot are
+$$
+ h_{\rm pre}+[d\ge0],\qquad h_{\rm post}+d+[s+d=0].
+$$
+The last indicator is necessary because with no held product the next operation must be fresh, unless work has ended and the charge trivially fits. The reserved convention sets both indicators to one. In reverse order the same split still consumes one allowance but the closing and opening are interchanged. The necessary checks for reuse become
+$$
+ h_{\rm pre},\qquad h_{\rm post}+d+[d\le0].
+$$
+The extra charge on a local operation likewise moves to its exit. This is a second projection of the same physical constraints, without any requirement that reverse execution be legal as a forward program.
+
+Each vertex stores candidate pairs of introduced mask and mandatory pending union. The latter starts as the union of all local terms. In either direction take local closure separately at each vertex using the current lower bounds elsewhere. Start with $f$, replace each bound by the minimum over its entire local closure and repeat from the same incoming sets until unchanged. Each bound applies at every intermediate local prefix. For the induction, all other vertices of a physical prefix respect the preceding bounds, so every step at this vertex was included. At a mark test both endpoint domains together for affordable pre/post pairs. Project back to the possible results at each endpoint and filter each idle domain using the least compatible endpoint price, exactly as with the batch proof. Memoize failures, including the remaining allowance by dominance.
+
+There is one subtlety. In forward order if another slot is available, all contained pending locals could be drained with no further introductions. If all slots are full, they might still be mandatory. Keep their union through the next delivery until a slot is available. When a real local issue introduces a bit remove just that occurrence from the previously uncontained multiset before testing its exit. In reverse order it is safe for the **bound** to forget all contained locals free between calls. A real issue introducing a bit must still pay at its exit. These operations only relax a physical schedule. Acceptance supplies no construction.
+
+The [complete tests](../artifacts/campaign54/heldwrites.json) exclude the lower prices at allowances one through four and twelve by reversal. At one edge and capacity 13 the forward test alone admits spurious words under every policy. For five at 10 the reverse test admits inner-first and the forward test rejects it. Both reject column-first. Both admit deferral and its independent physical witness succeeds. The reserved-slot test excludes all three at five. The allowance-zero proof is LIII's. The unchanged entries between tested allowances follow by monotonicity.
+
+This is also an example for the general search question. The two projections are incomparable even on one graph with fixed masks. An obstruction in either is decisive. Agreement on existence alone still leaves the need to exhibit a common ordered schedule.
