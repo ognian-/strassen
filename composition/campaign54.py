@@ -21,6 +21,10 @@ PANELS = tuple(
 # Earlier campaign archives remain read-only. These dependencies refer
 # specifically to the LIV --inputs directory for a fresh run.
 REQUIRES = {
+    "nestcost": ("returnflats", "returnadvice"),
+    "returnadvice": ("returnflats",),
+    "returnmenus": ("returnflats",),
+    "returnflats": ("returnbanks",),
     "phaseinputs": ("phaseflags", "phasepairs"),
     "phaseflags": ("phasesets",),
     "phaseschedule": ("phasesets",),
