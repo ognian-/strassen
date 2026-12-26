@@ -21,6 +21,15 @@ PANELS = tuple(
 # Earlier campaign archives remain read-only. These dependencies refer
 # specifically to the LIV --inputs directory for a fresh run.
 REQUIRES = {
+    "chartbillcheck": ("chartlearn", "screenstacks", "chartstream", "chartalternating"),
+    "chartlimits": ("screenstacks",),
+    "charttariff": ("screenstacks",),
+    "screenstacks": ("chartlearn",),
+    "chartstream": ("chartlearn",),
+    "chartalternating": ("chartlearn",),
+    "orderflips": ("chartlearn",),
+    "chartfresh": ("chartlearn",),
+    "chartlearn": ("chartmasks",),
     "rulerharmonics": ("rulers",),
     "rulers": ("rootprices",),
     "cutsaudit": ("incomingcuts", "rootprices"),
