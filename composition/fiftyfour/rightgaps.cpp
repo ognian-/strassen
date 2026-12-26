@@ -8,7 +8,7 @@
 
 using Mask = std::uint64_t;
 struct Action { int index; Mask after; int score; };
-std::array<Mask,81> support;
+std::vector<Mask> support(81);
 std::array<Mask,3> mark;
 std::array<int,4096> digit;
 std::vector<bool> reached(244140625); // 5^12
@@ -30,9 +30,9 @@ bool search(Mask used) {
     reached[id]=true;
     ++visited;
     Mask one=future, two=0;
-    std::array<Action,81> choices;
+    std::array<Action,84> choices;
     int n=0;
-    for(int i=0;i<81;i++)if(support[i]&~used) {
+    for(int i=0;i<int(support.size());i++)if(support[i]&~used) {
         Mask t=support[i];
         two|=t&one;
         one|=t;
@@ -60,10 +60,12 @@ bool search(Mask used) {
     return false;
 }
 
-int main() {
+int main(int argc, char**) {
     for(auto& a:support) std::cin>>a;
     for(auto& a:mark) std::cin>>a;
     assert(std::cin);
+    bool whole=argc>1;
+    if(whole)support.insert(support.end(),mark.begin(),mark.end());
     auto valid=[](Mask x) {
         assert(!(x>>36));
         assert(!(((x>>12)|(x>>24)) & ~x & 4095));
@@ -75,10 +77,10 @@ int main() {
         for(int j=0;j<4;j++)x=5*x+((i>>j)&1)+((i>>(j+4))&1)+2*((i>>(j+8))&1);
         digit[i]=x;
     }
-    for(int p=0;p<3;p++)for(int h=15+p;h<=16+p;h++) {
+    for(int p=0;p<(whole?1:3);p++)for(int h=15+p;h<=16+p;h++) {
         Mask old=0;
         future=0;
-        for(int i=0;i<3;i++)((p>>i)&1?old:future)|=mark[i];
+        if(!whole)for(int i=0;i<3;i++)((p>>i)&1?old:future)|=mark[i];
         height=h;
         visited=0;
         order.clear();

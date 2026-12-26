@@ -22,6 +22,9 @@ PANELS = tuple(
 # specifically to the LIV --inputs directory for a fresh run.
 REQUIRES = {
     "signedorder": ("stock",),
+    "oneport": ("cubics", "rightgaps"),
+    "portmoves": ("gapprices", "rightgaps"),
+    "gapprices": ("cubics", "rightgaps"),
     "cubics": ("vertexwidth", "rightgaps"),
     "blockorder": ("vertexwidth",),
     "endprice": ("paidends",),
