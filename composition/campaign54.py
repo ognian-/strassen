@@ -21,6 +21,10 @@ PANELS = tuple(
 # Earlier campaign archives remain read-only. These dependencies refer
 # specifically to the LIV --inputs directory for a fresh run.
 REQUIRES = {
+    "clocklow": ("clockcaps",),
+    "clockprivate": ("clockcaps",),
+    "clockflags": ("clockcaps",),
+    "clockcaps": ("independent",),
     "widthguards": ("trianglepath",),
     "widthproof": ("widthguards",),
     "slackpaths": ("trianglepath", "widthguards", "takeover"),
