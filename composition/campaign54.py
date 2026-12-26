@@ -21,6 +21,9 @@ PANELS = tuple(
 # Earlier campaign archives remain read-only. These dependencies refer
 # specifically to the LIV --inputs directory for a fresh run.
 REQUIRES = {
+    "phaseinputs": ("phaseflags", "phasepairs"),
+    "phaseflags": ("phasesets",),
+    "phaseschedule": ("phasesets",),
     "clocklow": ("clockcaps",),
     "clockprivate": ("clockcaps",),
     "clockflags": ("clockcaps",),
