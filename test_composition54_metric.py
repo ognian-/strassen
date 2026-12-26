@@ -179,3 +179,34 @@ class WheelSupport(TestCase):
                         ),
                         Real("1e-43"),
                     )
+
+
+class ContactChanges(TestCase):
+    def test_slack(self):
+        p = past(54, "slackpaths")
+        self.assertEqual(len(p["old"]), 6)
+        for i, k, w in p["old"]:
+            self.assertEqual(len(k), 3)
+            self.assertTrue(min(w) > 0 and 0 <= 10**20 - sum(w) < 3)
+        E = past(54, "takeover")["P"]["rows"]
+        self.assertEqual(sum(map(len, p["edges"])), 119)
+        z = Counter()
+        for row, parts in zip(E, p["edges"], strict=True):
+            for i, (v, names, coeff, events) in enumerate(parts):
+                self.assertEqual(v, row["events"][i][0])
+                self.assertGreater(min(coeff), 0)
+                for side, (a, b) in enumerate(events):
+                    j = i + side
+                    seg = bool(0 < j < len(parts) and row["events"][j][4][0][0])
+                    self.assertEqual([q for q, w in enumerate(b) if not w], a)
+                    self.assertEqual(len(a), int(seg))
+                    z.update(str(names[q]) for q in a)
+        self.assertEqual(z, {"-8": 13, "-18": 16, "x1": 16, "y0": 13})
+        for row in p["moving"] + [q for u, v, h in p["crossings"] for q in (u, v)]:
+            self.assertGreater(min(a for a, b in row["release"]), 0)
+            self.assertLessEqual(sum(a for a, b in row["balance"]), 10**24)
+            self.assertGreaterEqual(sum(b for a, b in row["balance"]), 10**24)
+        self.assertEqual(
+            Counter((a["kind"], b["kind"]) for a, b, j in p["crossings"]),
+            {("I", "E"): 3, ("E", "J"): 1, ("E", "H"): 2, ("J", "H"): 1},
+        )

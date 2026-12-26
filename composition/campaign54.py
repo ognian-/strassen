@@ -23,6 +23,7 @@ PANELS = tuple(
 REQUIRES = {
     "widthguards": ("trianglepath",),
     "widthproof": ("widthguards",),
+    "slackpaths": ("trianglepath", "widthguards", "takeover"),
     "gainchoice": ("gainbanks",),
     "gainbanks": ("takeover",),
     "namepolicies": ("allnames",),

@@ -205,3 +205,32 @@ Replace the first coordinate of B by $\tau$ just below one. The nine equations w
 The derivatives of the masses sum to zero and the remaining derivatives vanish by stationarity. Hence five **finite** wheels suffice on a left neighborhood of the limit. Four cannot suffice arbitrarily near it. Otherwise compactness of the closed single-wheel response set and of the weight simplex would give a boundary representation by at most four vectors.
 
 Finally zero and each half-coordinate vector are limits of ordinary wheels. Send all radii to infinity for zero, or keep just the chosen adjacent pair equal and tending to zero with the others tending to infinity. In the latter limit all spokes vanish, with only the chosen rim surviving. Any positive vector of sum below $1/2$ lies strictly inside the simplex on these seven points. Small approximations of its vertices by finite wheels keep its barycentric weights positive. This covers the small end of the ray, and convexity fills the remaining interval.
+
+## What a lost contact predicts in the two problems
+
+[Joint test](../artifacts/campaign54/slackpaths.json) · [Triangle derivatives](fiftyfour/slackpaths.py) · [Tied readings](fiftyfour/_contact.py) · [Purchased rows](campaign54_fox.md)
+
+A common local calculation distinguishes two isolated optima from a segment of optima. At a candidate use $d+1$ tight inequalities in $d$ free variables. For their row gradients $g_i$ take the alternating maximal minors and normalize to sum one. The resulting weights $\mu_i$ balance $\sum_i\mu_i g_i=0$. If all are positive, no nonzero direction can respect every weak sign. Deleting any one allows a direction strictly improving every remaining sign by solving the square nonsingular system. This argument concerns the displayed active system. It does not authorize an extra physical erasure.
+
+**Triangle.** Use positive feasible slacks $-F_P(x,c), F_R(x,t), F_S(t,c)$ and either $-F_Z(x,c)$ or $F_L(x,t)$. In I the dependence of $v_*$ contributes zero at contact by stationarity. On each branch let $b=-\sum\mu_i\partial_w G_i$ for these slacks $G_i$. The derivative for the active system with slack allowances $\eta_i$ satisfies
+\[
+ dw=\sum_i\frac{\mu_i}{b}\,(\partial_nG_i\,dn+d\eta_i).
+\]
+The check finds $\mu_i>0$ and $b>0$ on all 54 samples and both formulas at all seven transitions. The predicted slope agrees with separate implicit differentiation. At the $m=16$ two-triangle event, for example, the last allowances have coefficients about .064605 for Z and .101542 for J. Neither disappears. The two isolated branches exchange optimality with an **upward** jump of slope. At the later J to H transition the common triangle has five tight constraints. Each four-row subsystem still balances. Removing just one of J and H leaves the other obstruction. Their simultaneous requirement produces a **downward** jump. The tangent change keeps all four weights and the same slope.
+
+**Fox-H.** For the six old minima use gradients of the logarithms of the three active ratios. This gives the following normalized weights in the listed order.
+
+| Level | Ties | Weights |
+|---:|:---|:---|
+|90|−7,4,31|.020012, .105283, .874705|
+|91|−7,12,35|.002901, .211418, .785681|
+|92|−7,4,35|.000681, .153194, .846125|
+|98|−7,18,23|.006087, .103125, .890789|
+|99|−7,12,23|.008700, .070729, .920571|
+|100|−7,4,23|.008135, .048754, .943111|
+
+Each strictly positive weight is the first-order change of the optimal log value under unit additive change in that log reading in the local three-row minimax problem. The linearized maximum is at least its weighted average. Equalizing the three shifted forms solves a nonsingular system and attains that bound. The exact deletion directions recover all 18 [LIII loss signs](campaign53_metric.md#returning-the-contact-test-to-fox-h).
+
+At a new worst point in the fourth-order calculation there are three mandatory readings strictly above the fourth. Use the logarithmic gradients of the ties divided by the upgraded reading and append outward normals for fixed square boundaries. This again gives three rows. At the winning vertices $x\ne y$ and the ordinary reading is nonzero. As the derivative price varies, all ratio gradients subtract the same logarithmic derivative, a vector of affine fractions with a common positive denominator. In a two-row determinant the term quadratic in that vector vanishes. Endpoint signs and a strict interior sign therefore cover each of the **119** open winning intervals, including the final unbounded ones.
+
+All weights are positive inside these intervals. At the **54 isolated exchanges** both triples still have three positive weights. At each end of the **29 flat exchanges** exactly one weight vanishes. The other two normals oppose each other. A direction perpendicular to them strictly relaxes the third row. The underlying signed comparisons are affine at fixed price, so this gives actual local equality along a ray. Conversely any equality segment forces a missing weight. The separate full-chord test in the purchase calculation agrees in all 83 cases. Among the 58 zero weights, 16 are reading −18, 13 are reading −8, 16 are the $x=1$ boundary and 13 are the $y=0$ boundary. Counting just the readings misses half of these changes. Only the upgrades from the forced pair have the additional purchase optimality interpretation.
