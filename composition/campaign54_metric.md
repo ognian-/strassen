@@ -117,3 +117,91 @@ For these 54 integer rectangles, a rational-root argument combined with certifie
 4. The [final verifier](fiftyfour/widthproof.py) decodes four big-endian integers from base64 for each width. It checks $a/b<c/d$ strictly inside the earlier bracket, $bc-ad=1$, positive denominators and $b+d>2^h$. [Integer interval arithmetic](fiftyfour/_dyadic.py) at binary scale $2^{2h+256}$ certifies opposite strict signs at the two fractions. Any reduced fraction between them has denominator at least $b+d$, a contradiction. Floating point and continued fractions only propose the endpoints.
 
 No optimal triangle in this integer panel has all vertices rational. In I the tangent equation would make $Q$ rational. In the other stages the two rational upper chords through $R,S$ would each meet $X^2+v_0Y^2=1$ with $v_0=1+1/(n+1/2)$. The ordinate determines $Q=(n+1/2)/Y^2-2-n-j$ with $j=n$ at $R$ and $j=0$ at $S$. Thus the irrational $Q$ would be quadratic. On a chord $dX+eY=L$ the other ordinate is $2Le/(d^2 v_0+e^2)-Y$. Evaluating $Q$ there must give the same conjugate in both cases. The verified values are above 4800 and below 40 respectively. This proof makes no irrationality claim for arbitrary real origins.
+
+## How much of the two-interior response can wheels realize?
+
+[Global and local certificates](../artifacts/campaign54/wheelhull.json) · [Support equations](fiftyfour/_support.py) · [Global verifier](fiftyfour/wheelhull.cpp) · [Checks and controls](fiftyfour/wheelhull.py)
+
+Use the [LIII wheel model](campaign53_metric.md#three-sharp-inequalities-for-the-tangent-wheel) with positive rim radii, unit hub, arbitrary order and no angle-sum constraint. Let $T(z)$ be the labelled two-interior template at $z=r_4\in[0.5095,0.5105]$. All six conductances must be multiplied by the **same** positive number $\lambda$. The largest scale in the closed convex hull decreases strictly across this interval.
+
+| $z$ | Largest scale | Support value |
+|---:|---:|---:|
+| .5095 | .8986561222391770 | 2.076075168936390 |
+| .5100 | .8985087491429378 | 2.076022723797557 |
+| .5105 | .8983616113886585 | 2.075970326448608 |
+
+The equality representation uses **five distinct conductance vectors**, uniquely weighted. One is an ordinary wheel and four require a diverging radius. No probability mixture of finite wheels can realize equality. Every smaller positive scale can be realized by a finite mixture, with exactly five wheels necessary and sufficient immediately below the threshold.
+
+### The separating measurement
+
+Call $0,2$ low and $1,3$ high. Define $C$ as the sum of the four low to high conductances, $H=c_{13}$ and $L=c_{02}$. Use
+\[
+ F=C+jH+kL,\qquad
+ j\simeq2.398104279411,\qquad k\simeq-1.028761418571
+\]
+at $z=.51$. The coefficients depend on $z$ and the equations below specify their exact values. Every wheel in every order satisfies $F\le h$, where $h$ is the support value in the table for the chosen template. The central inequality alone separates the **whole interval**. Even $0.92 T(z)$ has $F>2.12$ and passes all four previous degree bounds and all previous order-free adjacent bounds. This includes the order that defeated the original fixed-opposition test.
+
+The normal is independent of the span of all degree normals. Any sum of vertex prices has equal totals on complementary pairs of edges, whereas $j+k<2$. Conversely a star with its three arms at .37 and all other entries .02 passes all six label choices of the new test while its center degree 1.11 fails the old one. This last vector is a test of the inequalities in the positive orthant.
+
+### Recovering all six labels
+
+In the coordinates $u_i=r_i/(1+r_i)$ there are two shapes.
+The order for **A** is low, high, low, high, with $(u_i)=(a,b,a,b)$. The order for **B** is low, low, high, high, with $(u_i)=(1,c,d,e)$. Read the value at one by continuity. The first low terminal then has all conductances zero. Write $M(V)=(C,H,L)$ for a response vector $V$.
+
+The nine unknowns $a,b,c,d,e,j,k,\rho,\sigma$ solve
+\[
+ \nabla_{a,b} F(A)=0,\quad \nabla_{c,d,e} F(B)=0,\quad
+ F(A)=F(B)=h,\qquad M(T)=\rho M(A)+\sigma M(B).
+\]
+Here $h$ is just the common value. Then $\lambda=1/(\rho+\sigma)$ is the upper bound by linearity. At the central point the five free radii in transformed coordinates are approximately
+$(.24886360,.22262739,.37519221,.30185242,.31630904)$.
+
+To reach the bound give A mass $\lambda\rho$. Subtract $\rho A$ from $T$. For each low terminal take its two remaining cross entries $w_1,w_3$. The second low terminal in B has entries $m>n>0$ to its two high neighbors in the given labelling of the coordinates. Use the two permutations placing this active low terminal at the selected label and giving its two high entries in the two possible orders. Solve
+\[
+ \begin{pmatrix}m&n\\n&m\end{pmatrix}
+ \binom{\beta_+}{\beta_-}=\binom{w_1}{w_3}.
+\]
+Multiply the answers by $\lambda$ for the masses. Summing the cross equations proves that all four $\beta$ sum to $\sigma$. Thus the internal entries agree by the last two moment equations. All masses are positive. At the center they are approximately $.637397,.049095,.087491,.091674,.134345$. Uniqueness follows first from $L(A)>0=L(B)$, then from $m^2>n^2$. The support proof below excludes every other maximizing vector.
+
+### Certifying the moving solution
+
+For each of eight equal closed subintervals the [calculation](fiftyfour/_support.py) proves a zero of the nine equations for **every** $z$. With residual $G$, rational center $p$, component radii $b_i$, approximate inverse $U$ and enclosing Jacobian $D_xG$, bound the row sums
+\[
+ \frac{|(UG(p,z_0))_i|+\delta\sup|(U\partial_z G)_i|
+ +\sum_l\sup|(I-U D_xG)_{il}|\,b_l}{b_i}<1.
+\]
+Here $\delta$ is the half-width around $z_0$. Precondition the derivative before expanding the displacement in $z$. These bounds prove that $x\mapsto x-UG(x,z)$ is a contraction taking the box into itself, and that both square matrices $U,D_xG$ are invertible. The maximum row bound is below .747. Separate small boxes certify the three table values to $10^{-46}$. The archive gives the unknowns, positive masses, value and derivative at $10^{-14}$ on tubes and $10^{-46}$ at points. Each reported contraction number is rounded down in units $10^{-12}$, so zero means below one such unit.
+
+The resulting scale and representation are intrinsic by the matching bounds. The stationarity equations give
+\[
+ \lambda'=-\lambda\,F(T')/F(T)<0
+\]
+by differentiation, evaluating the functional with its current coefficients held fixed. The terms from varying coefficients cancel by the matching moment equations. The derivative is between $-.296$ and $-.293$ throughout the tubes. The local solutions extend across interval ends by invertibility. At a common endpoint the same bounds and positivity apply on a neighborhood, so the resulting scale agrees on that neighborhood.
+
+### Global support proof
+
+Use $w=\sqrt{uv/(1-uv)}$ and $J=u(1-v)+v(1-u)$ at neighboring transformed radii. The two spoke contributions are $w(1-u)$ and $w(1-v)$. The rim is $w(1-u)(1-v)/J$. Summing incident contributions gives the spokes $X,Y$ at low and $A',B'$ at high terminals. After eliminating the hub, the star contribution to $F$ is
+\[
+ \frac{(X+Y)(A'+B')+kXY+jA'B'}{X+Y+A'+B'}.
+\]
+Its high partial derivatives are nonnegative. For example the numerator of the $A'$ derivative after squaring the denominator is $(X+Y)^2-kXY+j B'(X+Y+B')$. Each low variable separately gives a fractional linear expression. Use the upper high endpoints and the four low corners for an upper bound, including zero as a limit when necessary. Use the **lower** rim bound for the edge of weight $k$. The remaining bounds and coordinate derivative tests follow [LIII](campaign53_metric.md#a-global-localization-followed-by-a-local-derivative-proof). The new low derivative numerator in $X$ is $(A'-B')^2+(4-j)A'B'+kY(Y+A'+B')$.
+
+There is one joint test near zero. In the adjacent case if all four transformed radii are below or equal to $1/1024$, every spoke contribution is below .001. The star term is below .008 by $\sum_{i<j}s_i s_j\le3(\sum_i s_i)^2/8$ and $j<2.4$. The rim from physical radii $x,y$ is
+\[
+ \frac{\sqrt{x/y}}{1+x/y}\frac1{\sqrt{1+x+y}} .
+\]
+If a cross rim is at most .36 or the high rim at most .44 the whole score is below 2.068 by the individual rim bound $1/2$. Otherwise the two cross ratios and their reciprocals are below 6, the high one below 3. Multiplication around the cycle bounds the low ratio in either direction by 108. Its rim exceeds .09 since $x,y\le1/1023$. If any positive-weight rim is at most .45 this gives $F<2.2-.05-.09+.008=2.068$, using $k<-1$. If all exceed .45 the ratio bound improves to 27 and the low rim exceeds .18. Separate edge bounds alone did not settle this corner.
+
+The two subdivisions have 136,882 and 313,383 leaves. In the histogram codes 0 and 6 mean value exclusion, 1 means a retained box, and 2 through 5 mean a strict improving direction in one coordinate. The proof uses the [LIII integer interval primitives](fiftythree/wheel.cpp) at scale $2^{36}$ and the new two-order tests, with $2.39796\le j\le2.39825$ and $-1.0294\le k\le-1.0281$ intersected with the archived binary bounds. Every certified solution lies in the intersection. The cut is the lower binary rounding of 2.07590, below all contact values. At singularities the value bounds hold along sequences from the open cube. A sequence tending to the supremum has a convergent subsequence in one leaf. A strict improving derivative on a continuous coordinate slice there would contradict maximality. This leaves only the boxes around A, B and the reflection of B.
+
+On the retained A box the negative Hessian is positive definite in **four** coordinates by interval elimination on $3^4$ subboxes. Symmetry upgrades the two stationary equations to all four. On B the first derivative toward increasing $u_0$ exceeds .65, and the negative Hessian on the other three coordinates is positive definite on the entire box. Thus the two candidates and the indicated permutations are all the limiting maximizers. Only A is finite. Integrating a strict deficit away from A shows that even an arbitrary probability mixture over finite wheels cannot realize the boundary vector.
+
+### Exact synthesis below the limit
+
+Replace the first coordinate of B by $\tau$ just below one. The nine equations with this substitution have a smooth continuation by the invertible Jacobian. The four labelled cross equations remain invertible and the masses stay positive by continuity. The two internal entries still match because every permuted B has the same internal pair. Differentiating the six-coordinate synthesis at $\tau=1$ against the fixed optimal functional gives
+\[
+ \frac{d\lambda}{d\tau}\, F(T)=\lambda\sigma\,\partial_\tau F(B)>0.
+\]
+The derivatives of the masses sum to zero and the remaining derivatives vanish by stationarity. Hence five **finite** wheels suffice on a left neighborhood of the limit. Four cannot suffice arbitrarily near it. Otherwise compactness of the closed single-wheel response set and of the weight simplex would give a boundary representation by at most four vectors.
+
+Finally zero and each half-coordinate vector are limits of ordinary wheels. Send all radii to infinity for zero, or keep just the chosen adjacent pair equal and tending to zero with the others tending to infinity. In the latter limit all spokes vanish, with only the chosen rim surviving. Any positive vector of sum below $1/2$ lies strictly inside the simplex on these seven points. Small approximations of its vertices by finite wheels keep its barycentric weights positive. This covers the small end of the ray, and convexity fills the remaining interval.

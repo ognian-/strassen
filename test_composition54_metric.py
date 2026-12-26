@@ -1,8 +1,10 @@
 """Independent corner and cover checks, plus rational exclusion replay."""
 
 from collections import Counter
+from decimal import Decimal as Real
+from decimal import localcontext
 from fractions import Fraction as Q
-from itertools import product
+from itertools import combinations, product
 from unittest import TestCase
 
 from composition.fiftyfour.common import old, past
@@ -83,3 +85,97 @@ class MovingMetric(TestCase):
             self.assertEqual(validate(row, h, bounds), sep)
             if k != "I":
                 self.assertTrue(mates[0][0] > 4800 * 10**24 > 40 * 10**24 > mates[1][1])
+
+
+class WheelSupport(TestCase):
+    def test_domain_and_scale(self):
+        results = past(54, "wheelhull")
+        for h, n in zip(results["global"], (136882, 313383), strict=True):
+            self.assertEqual(sum(Q(z, 1 << d) for d, k, z in h["hist"]), 1)
+            self.assertEqual(sum(z for d, k, z in h["hist"]), n)
+            self.assertTrue(min(h["pivots"]) > 0)
+            self.assertLess(h["peak"], h["request"][5])
+        u = Q("0.5095")
+        for h in results["tubes"]:
+            self.assertEqual(Q(h["address"][0]), u)
+            u = Q(h["address"][1])
+            self.assertLess(h["contraction"], 10**12)
+            self.assertLess(h["derivative"][1], 0)
+            self.assertTrue(all(a > 0 for a, b in h["weights"]))
+        self.assertEqual(u, Q("0.5105"))
+        a, b, c = results["exact"]
+        self.assertTrue(c["scale"][1] < b["scale"][0] < a["scale"][0])
+        self.assertGreater(results["controls"]["scaled_support"][0], 212 * 10**22)
+
+    def test_original_radii(self):
+        # Independent check using physical, untransformed radii. Eliminate
+        # both interior nodes in one 2 by 2 Schur complement.
+        pairs = list(combinations(range(4), 2))
+
+        def template(z):
+            v = list(map(Real, ["1", "1.4", ".8", "1.3", z, ".73"]))
+            C = [[Real(0)] * 6 for a in range(6)]
+            for f in [(0, 1, 4), (1, 5, 4), (1, 2, 5), (2, 3, 5), (3, 4, 5), (3, 0, 4)]:
+                x, y, t = [v[i] for i in f]
+                r = (x * y * t / (x + y + t)).sqrt()
+                for i, j in combinations(f, 2):
+                    C[i][j] += r / (v[i] + v[j])
+                    C[j][i] = C[i][j]
+            a, b, c = sum(C[4]), C[4][5], sum(C[5])
+            return [
+                C[i][j]
+                + (
+                    C[i][4] * (c * C[j][4] + b * C[j][5])
+                    + C[i][5] * (b * C[j][4] + a * C[j][5])
+                )
+                / (a * c - b * b)
+                for i, j in pairs
+            ]
+
+        def wheel(values, p):
+            s = [Real(0)] * 4
+            rim = [[Real(0)] * 4 for _ in s]
+            r = [None if x == 1 else x / (1 - x) for x in values]
+            for i in range(4):
+                x, y = r[i - 1], r[i]
+                a, b = p[i - 1], p[i]
+                if x is None:
+                    s[b] += y.sqrt() / (1 + y)
+                elif y is None:
+                    s[a] += x.sqrt() / (1 + x)
+                else:
+                    rho = (x * y / (1 + x + y)).sqrt()
+                    s[a] += rho / (1 + x)
+                    s[b] += rho / (1 + y)
+                    rim[a][b] = rim[b][a] = rho / (x + y)
+            return [rim[i][j] + s[i] * s[j] / sum(s) for i, j in pairs]
+
+        def val(row):
+            a, b = row
+            return Real(a + b) / (2 * 10**46)
+
+        with localcontext() as ctx:
+            ctx.prec = 70
+            for z, h in zip(
+                ("0.5095", "0.51", "0.5105"),
+                past(54, "wheelhull")["exact"],
+                strict=True,
+            ):
+                a, b, c, d, e, j, k, _r, _s = map(val, h["unknowns"])
+                weights = list(map(val, h["weights"]))
+                shapes = [wheel((a, b, a, b), (0, 1, 2, 3))]
+                for l, q in product((0, 2), (1, 3)):
+                    shapes.append(wheel((1, c, d, e), (2 - l, l, q, 4 - q)))
+                for t in shapes:
+                    F = sum(t) + (k - 1) * t[1] + (j - 1) * t[4]
+                    self.assertLess(abs(F - val(h["support"])), Real("1e-43"))
+                for target, values in zip(
+                    template(z), zip(*shapes, strict=True), strict=True
+                ):
+                    self.assertLess(
+                        abs(
+                            sum(x * y for x, y in zip(values, weights, strict=True))
+                            - val(h["scale"]) * target
+                        ),
+                        Real("1e-43"),
+                    )
