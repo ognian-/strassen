@@ -7,6 +7,8 @@ struct Shift {
   Program &g;
   Schedule plan;
   int start, reach, work = 0, probes = 0, traversed = 0;
+  bool stop_at_floor = false;
+  int budget = 1000000000;
   K before[49] = {};
   Mark state;
   Price prefix{};
@@ -29,7 +31,14 @@ struct Shift {
       return pos->second.value;
     int a = max(start, j - reach), b = min(48, j + reach + 1);
     K legal = g.record(x).arcs;
+    if (work + popcount(legal) > budget) {
+      work = budget;
+      throw Stop{};
+    }
     work += popcount(legal);
+    // Each gate creates a live result and consumes at most two values.
+    int bound = max(0, x.h - 14);
+    bound *= bound;
     // If the earliest deadline is here, the next gate is forced.
     if (j - reach >= start && (x.m & bit(plan[a])))
       b = a + 1;
@@ -47,6 +56,8 @@ struct Shift {
       if (cost < minimum) {
         minimum = cost;
         winner = gate;
+        if (stop_at_floor && minimum[0] == bound)
+          break;
       }
     }
     nodes.emplace(x.m, Entry{minimum, winner});
