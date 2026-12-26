@@ -21,6 +21,11 @@ PANELS = tuple(
 # Earlier campaign archives remain read-only. These dependencies refer
 # specifically to the LIV --inputs directory for a fresh run.
 REQUIRES = {
+    "writeroutes": ("writecensus", "writeplans", "onerow"),
+    "writecensus": ("writeplans", "projectbills"),
+    "wordclosure": ("writeplans",),
+    "splitmultiples": ("splitduals", "splitratio"),
+    "splitduals": ("splitratio",),
     "signgap": ("foursquare", "fourbases"),
     "doubleheight": ("fourbases",),
     "foursquare": ("fourbases", "fourcolumns"),
