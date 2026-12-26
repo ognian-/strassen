@@ -21,6 +21,11 @@ PANELS = tuple(
 # Earlier campaign archives remain read-only. These dependencies refer
 # specifically to the LIV --inputs directory for a fresh run.
 REQUIRES = {
+    "slotcounts": ("twoblocks",),
+    "countpanels": ("twoblocks",),
+    "twoblocks": ("rangebook", "rangevalid", "overlap"),
+    "rangevalid": ("rangebook",),
+    "overlap": ("rangebook", "rangevalid"),
     "fivecuts": ("hubreads",),
     "silentor": ("hubreads",),
     "dirtyor": ("hubreads",),
