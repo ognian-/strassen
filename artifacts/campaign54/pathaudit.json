@@ -1,0 +1,7 @@
+{
+  "none": {"sweeps": 4869, "edgeChecks": 31722624, "stability": 37422, "fixed": 4208},
+  "seed": {"sweeps": 6936, "edgeChecks": 44766720, "stability": 105732, "fixed": 9508},
+  "mid": {"sweeps": 139954, "edgeChecks": 863804736, "stability": 18912204, "fixed": 470829},
+  "recent": {"sweeps": 185533, "edgeChecks": 1148034816, "stability": 49945248, "fixed": 972346},
+  "first": {"sweeps": 198331, "edgeChecks": 1208238336, "stability": 52694064, "fixed": 1018016}
+}
