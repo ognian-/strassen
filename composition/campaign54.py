@@ -21,6 +21,10 @@ PANELS = tuple(
 # Earlier campaign archives remain read-only. These dependencies refer
 # specifically to the LIV --inputs directory for a fresh run.
 REQUIRES = {
+    "armcontrol": ("armchoices",),
+    "armfaults": ("armchoices",),
+    "armquotes": ("armchoices",),
+    "armcheck": ("armchoices",),
     "slotcounts": ("twoblocks",),
     "countpanels": ("twoblocks",),
     "twoblocks": ("rangebook", "rangevalid", "overlap"),
