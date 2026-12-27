@@ -1,0 +1,7 @@
+# LV scope assessment · Periodic moving centres and a branched limit
+
+## Question and test fixed before the schedule search
+
+Use the [four-step switches](campaign54_flows.md#exactly-how-many-centre-choices-survive) on the square spiral. The public periodic list consists of the supplied ring indices $r=2,3,4$. At each date take either possible elevated vertex as the next centre, always comparing these vertices relative to their block origins. Require successive centres to be within one in the maximum norm, including at the seam. Use a quarter turn and ratio $2/3$ about each centre. These are stipulated dynamics for a geometric test. All labels and the periodic list are inputs.
+
+Compare the cycle with every choice fixed to the support of all admissible histories. Look for an order effect preserving the directed ring pair counts. A stronger test holds fixed the cyclic power of the ring list too. Search closed nearest-neighbour lists with steps $+1,-1$ in increasing lengths through 24 on those three rings. Require primitive periods and identify rotations. Compare the number of admitted periodic words, the planar dimension and the dimension in the [guarded address metric](campaign54_dimension.md) when each choice becomes a block $011$ or $0111$. I expect at least a pair-count collision with different dimensions. Keep prescribed periodic choices, independent choices without the distance test and linear placements as controls.
