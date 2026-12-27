@@ -1,0 +1,7 @@
+{
+  "vertices": 1921,
+  "edges": 88,
+  "writes": {"2": 129, "4": 1792},
+  "radius12": {"lists": 621, "supports": 563, "requested": 7728, "lost_cases": 255024, "read17": 123648, "read16": 131376},
+  "unbounded": {"lists": 2930, "supports": 2930, "requested": 50538, "lost_cases": 1667754, "read17": 808608, "read16": 859146}
+}
