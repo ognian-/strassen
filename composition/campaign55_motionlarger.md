@@ -22,7 +22,7 @@ The [triangle argument](campaign55_motionsummary.md#why-one-bit-cannot-suffice) 
 
 Suppose three menus solve this relaxed problem, and delete occurrences until the total number is minimal. Call $v$ private to menu $i$ if present only there. Then $D_v$ is contained in menu $i$. Conversely if $D_v$ is contained there, $v$ must be private. Otherwise drop it everywhere else. Every class forcing it can now be sent to menu $i$ in the relaxed problem.
 
-For each menu enumerate the union $A_i$ of all $D_v$ of its private sites. Start with zero, successively adjoining each neighborhood or skipping it, and reject unions above the cap. The private set $P_i$ is exactly $\{v:D_v\subseteq A_i\}$. This reduces each menu to 2,267 candidates. The largest private set has eleven sites. There must be at least 27 private cells in total because three budgets give only 81 appearances on 54 compulsory sites. Hence all three private sets are nonempty and the candidates must be distinct.
+For each menu enumerate the union $A_i$ of all $D_v$ of its private sites. Start with zero, successively adjoining each neighborhood or skipping it, and reject unions above the cap. The private set $P_i$ is exactly $\{v:D_v\subseteq A_i\}$. This gives 2,267 candidates per menu, including the empty private set, and 2,266 with a nonempty private set. The largest private set has eleven sites. There must be at least 27 private cells in total because three budgets give only 81 appearances on 54 compulsory sites. Hence all three private sets are nonempty and the candidates must be distinct.
 
 Order by decreasing private size and break ties deterministically. Require $A_i\cap P_j=\varnothing$ for $i\ne j$ and
 $$

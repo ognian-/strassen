@@ -7,7 +7,15 @@ from time import perf_counter
 from ..fiftyfour._walkmenus import cover, mask, minimal, pack
 from ..liv_pilot.punctures import cells, ray_reader, spatial
 from ._motionbill import tariff
-from ._motionmenus import compare, demands, swaps
+from ._motionmenus import compare as sat_prices
+from ._motionmenus import demands, swaps
+from ._motionprivate import lower
+
+
+def compare(C, I, cap=12, save=False):
+    p = sat_prices(C, I, cap)
+    p["private"] = lower([q for *_, q, h in C], cap, p["messages"], save)
+    return p
 
 
 def merge(C):
@@ -73,7 +81,7 @@ def run(times, inputs):
         name = ("first_" if public else "") + ("free" if free else "based")
         stamp = perf_counter()
         C = demands(R, W, public, free)
-        base = compare(C, I)
+        base = compare(C, I, save=not public)
         base["classes"] = len(C)
         base["fully_disclosed"] = sorted(
             Counter(len(cover(q)) for *_, q, h in C).items()

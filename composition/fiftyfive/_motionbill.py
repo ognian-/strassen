@@ -86,22 +86,24 @@ def order(rows, U, outcomes, free, R):
             charges[ends, j] += cost[ends]
             maxes[ends, j] = np.maximum(maxes[ends, j], peak[ends])
 
-    def optimize(peak):
-        best = [(0, 0, ())]
+    def optimize():
+        # A later high bill can hide a former peak advantage. Keep every
+        # nondominated pair until the common bank threshold is known.
+        best = [[(0, 0, ())]]
         for s in range(1, total):
             choices = []
             for b in ids(s):
                 j = b - 1
-                a, f, h = best[s ^ (1 << j)]
                 C = int(charges[s, j])
                 D = int(maxes[s, j])
-                choices.append(
-                    (max(a, D), f + C, h + (j,))
-                    if peak
-                    else (a + C, max(f, D), h + (j,))
-                )
-            best.append(min(choices))
-        return list(best[-1][2])
+                for a, f, h in best[s ^ (1 << j)]:
+                    choices.append((max(a, D), f + C, h + (j,)))
+            keep = []
+            for choice in sorted(choices):
+                if not keep or choice[1] < keep[-1][1]:
+                    keep.append(choice)
+            best.append(keep)
+        return best[-1]
 
     def check(s, entries):
         seen = {}
@@ -149,37 +151,49 @@ def order(rows, U, outcomes, free, R):
             result.extend(charges_for(s))
         return result
 
-    output = {}
-    orders = {}
-    for title, seq in [
-        ("free_subset", None),
-        ("sorted", list(range(m))),
-        ("sum", optimize(False)),
-        ("peak", optimize(True)),
-    ]:
-        output[title] = bill(seq)
-        if seq is not None:
-            orders[title] = [U[j] for j in seq]
-    return output, orders
+    front = {}
+    for bound, _, seq in optimize():
+        data = bill(seq)
+        assert max(r[4] for r in data) == max(bound, sides)
+        front[bound] = ([U[j] for j in seq], data)
+    return front, bill(None), bill(list(range(m)))
 
 
 def tariff(C, menus, W, free, R):
     groups = choose(C, menus)
     bills = defaultdict(list)
     setup = []
+    fronts = []
     for j, U in enumerate(menus):
-        D, H = order(groups[j], U, W, free, R)
+        front, any_subset, sorted_order = order(groups[j], U, W, free, R)
+        fronts.append(front)
+        bills["free_subset"] += any_subset
+        bills["sorted"] += sorted_order
         setup.append(
             [
                 len(groups[j]),
                 sum(len(L) for L, _ in groups[j]),
                 bits(perm(54, len(U))),
-                H,
+                {"sorted": U},
             ]
         )
-        for k, r in D.items():
-            bills[k] += r
-    out = {"setup": setup}
+    envelope = []
+    points = {}
+    for cap in sorted(set().union(*fronts)):
+        if any(min(F) > cap for F in fronts):
+            continue
+        active = [F[max(q for q in F if q <= cap)] for F in fronts]
+        total = sum(r[4] for seq, rows in active for r in rows)
+        if envelope:
+            assert total < envelope[-1][1]
+        assert max(r[4] for seq, rows in active for r in rows) == cap
+        envelope.append([cap, total, [seq for seq, rows in active]])
+        points[cap] = active
+    for name, cap in (("peak", min(points)), ("sum", max(points))):
+        for i, (seq, rows) in enumerate(points[cap]):
+            setup[i][-1][name] = seq
+            bills[name] += rows
+    out = {"setup": setup, "peak_total_orders": envelope}
     for k, r in bills.items():
         assert len(r) == len(R)
         cols = list(zip(*r, strict=True))
