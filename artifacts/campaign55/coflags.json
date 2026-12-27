@@ -1,0 +1,96 @@
+{
+  "quadratic": {
+    "aaarryyyy": {
+      "seeds": [
+        [["ay", "ary", "aryy", "aaryy", "aaarryyyy", "duuuuy", "al", "aee", "aaeryy"], null, ["aaaerryyyy", "aaaarryyyy", "aaaaeerryyyy"]],
+        [["ay", "ary", "ae", "aee", "aaryy", "aaeryy", "duuuuy", "aryy", "aaarryyyy"], null, ["aaaaerryyyy", "aaaaeerryyyy", "aaaarryyyy", "aaaerryyyy"]],
+        [["ae", "aee", "ary", "aryy", "aaryy", "aaeryy", "duuuuy", "al", "aaarryyyy"], null, ["aaaaerryyyy", "aaaaeerryyyy", "aaaerryyyy", "aaaarryyyy"]],
+        [["ay", "ary", "aryy", "aaryy", "aaarryyyy", "duuuuy", "al", "ae", "aaeryy"], null, ["aaaerryyyy", "aaaarryyyy", "aaaaerryyyy"]],
+        [["ay", "ary", "aryy", "aaryy", "aaarryyyy", "duuuuy", "al", "aee", "ae"], null, ["aaaarryyyy"]]
+      ],
+      "neighbors": ["duuuuy", "aaeryy", "aaryy", "aryy", "ary", "aee", "ay", "al", "ae"],
+      "filtered": {"nodes": 33, "leaves": 6, "orders_tested": 5},
+      "transitions": {"leading": 14}
+    },
+    "aauuuuyyy": {
+      "seeds": [
+        [["ae", "aee", "auy", "aeuy", "auuyy", "duuuuy", "auuy", "aryy", "aauuuuyyy"], false, ["aauuuuyyyy"]],
+        [["ay", "auy", "auuy", "auuyy", "aauuuuyyy", "duuuuy", "aryy", "aeuy", "ae"], false, ["aauuuuyyyy"]],
+        [["ay", "auy", "auuy", "auuyy", "aeuy", "aee", "duuuuy", "al", "aauuuuyyy"], false, ["aauuuuyyyy"]],
+        [["ay", "auy", "auuy", "auuyy", "aeuy", "aee", "duuuuy", "ae", "aauuuuyyy"], false, ["aauuuuyyyy"]],
+        [["ae", "aee", "auy", "aeuy", "auuyy", "duuuuy", "auuy", "al", "aauuuuyyy"], false, ["aauuuuyyyy"]],
+        [["ay", "auy", "auuy", "auuyy", "aauuuuyyy", "duuuuy", "al", "aeuy", "ae"], false, ["aauuuuyyyy"]]
+      ],
+      "neighbors": ["duuuuy", "auuyy", "auuy", "aryy", "aeuy", "auy", "aee", "uy", "ay", "al", "ae"],
+      "filtered": {"nodes": 81, "leaves": 20, "orders_tested": 6},
+      "transitions": {"leading": 19}
+    },
+    "dduuuuuuu": {
+      "seeds": [
+        [["du", "duu", "duuu", "duuuuy", "duuuu", "dduuuuuuu", "ay", "aryy", "aee"], false, ["dduuuuuuuy", "dduuuuuuuu"]],
+        [["du", "duu", "duuu", "duuuuy", "duuuu", "dduuuuuuu", "aryy", "al", "aee"], false, ["dduuuuuuuy", "dduuuuuuuu"]],
+        [["du", "duu", "duuu", "duuuuy", "duuuu", "dduuuuuuu", "aryy", "aee", "ae"], false, ["dduuuuuuuy", "dduuuuuuuu"]],
+        [["du", "duu", "duuu", "duuuuy", "duuuu", "dduuuuuuu", "ay", "aryy", "al"], false, ["dduuuuuuuy", "dduuuuuuuu"]],
+        [["du", "duu", "duuu", "duuuuy", "duuuu", "dduuuuuuu", "ay", "aryy", "ae"], false, ["dduuuuuuuy", "dduuuuuuuu"]],
+        [["du", "duu", "duuu", "duuuuy", "duuuu", "dduuuuuuu", "aryy", "al", "ae"], false, ["dduuuuuuuy", "dduuuuuuuu"]],
+        [["du", "duu", "duuu", "duuuuy", "duuuu", "dduuuuuuu", "ay", "al", "aee"], false, ["dduuuuuuuy", "dduuuuuuuu"]],
+        [["du", "duu", "duuu", "duuuuy", "duuuu", "dduuuuuuu", "ay", "aee", "ae"], false, ["dduuuuuuuy", "dduuuuuuuu"]],
+        [["du", "duu", "duuu", "duuuuy", "duuuu", "dduuuuuuu", "al", "aee", "ae"], false, ["dduuuuuuuy", "dduuuuuuuu"]],
+        [["du", "duu", "duuu", "duuuuy", "duuuu", "dduuuuuuu", "ay", "al", "ae"], false, ["dduuuuuuuy", "dduuuuuuuu"]]
+      ],
+      "neighbors": ["duuuuy", "duuuu", "duuu", "aryy", "duu", "aee", "du", "ay", "al", "ae"],
+      "filtered": {"nodes": 65, "leaves": 15, "orders_tested": 10},
+      "transitions": {"leading": 21}
+    }
+  },
+  "cubic": {
+    "by_degree": [[2, 28], [3, 84], [4, 210], [5, 454], [6, 818], [7, 1235], [8, 1538], [9, 1594], [10, 1399], [11, 1054], [12, 644], [13, 329], [14, 139], [15, 45], [16, 4]],
+    "flags": [[16, 0, 0, 0, 0, 0, 0, 0, 0, 0, null], [15, 9, 50, 303, 157, 61, 66, 64, 61, 61, [["eu", "uuy", "uuuuy", "uuuuuuuuuuuuyyy"], ["eu", "uuy", "uuuuy", "uuuuuuuuuuuuyyy"]]]],
+    "degree15": [
+      [["uuy", "auuuy", "auuuuuuyy", "auuuuuuuuuuuyyy"], ["uuy", "auuuy", "auuuuuuyy", "auuuuuuuuuuuyyy"]],
+      [["uuy", "uuuuuyy", "uuuuuuuuuuuyyyy", "uuuuuuuuyyy"], ["uuy", "uuuuuyy", "uuuuuuuuuuuyyyy", "uuuuuuuuyyy"]],
+      [["uuy", "uuuuuyy", "uuuuuuuuuuuyyyy", "uuuuuuyy"], ["uuy", "uuuuuyy", "uuuuuuuuuuuyyyy", "uuuuuuyy"]],
+      [["uuy", "uuuuuyy", "uuuuuuuuuuuyyyy", "uuuuyy"], ["uuy", "uuuuuyy", "uuuuuuuuuuuyyyy", "uuuuyy"]],
+      [["uuy", "uuuuuyy", "uuuuuuuuuuuyyyy", "uuuy"], ["uuy", "uuuuuyy", "uuuuuuuuuuuyyyy", "uuuy"]],
+      [["uuy", "uuuuuyy", "uuuuuuuuuuuyyyy", "uy"], ["uuy", "uuuuuyy", "uuuuuuuuuuuyyyy", "uy"]],
+      [["uuy", "uuuuuyy", "uuuuuuuuyyy", "uuuuuuuuuuuyyyy"], ["uuy", "uuuuuyy", "uuuuuuuuyyy", "uuuuuuuuuuuyyyy"]],
+      [["uuy", "uuuuuyy", "uuuuuuuyy", "uuuuuuuuuuuuyyy"], ["uuy", "uuuuuyy", "uuuuuuuyy", "uuuuuuuuuuuuyyy"]],
+      [["uuy", "uuuuuyy", "uuuuuuyy", "uuuuuuuuuuuuyyy"], ["uuy", "uuuuuyy", "uuuuuuyy", "uuuuuuuuuuuuyyy"]],
+      [["uuy", "uuuuuyy", "uuuuuuyy", "uuuuuuuuuuuuyyy"], ["uuy", "uuuuuyy", "uuuuuuyy", "uuuuuuuuuuuyyyy"]],
+      [["uuy", "uuuuuyy", "uuuuuuyy", "uuuuuuuuuuuyyyy"], ["uuy", "uuuuuyy", "uuuuuuyy", "uuuuuuuuuuuyyyy"]],
+      [["uuy", "uuuuuyy", "uuuuy", "uuuuuuuuuuuuyyy"], ["uuy", "uuuuuyy", "uuuuy", "uuuuuuuuuuuuyyy"]],
+      [["uuy", "uuuuuyy", "uuuuyy", "uuuuuuuuuuuyyyy"], ["uuy", "uuuuuyy", "uuuuyy", "uuuuuuuuuuuyyyy"]],
+      [["uuy", "uuuuuyy", "uuuy", "uuuuuuuuuuuyyyy"], ["uuy", "uuuuuyy", "uuuy", "uuuuuuuuuuuyyyy"]],
+      [["uuy", "uuuuuyy", "uy", "uuuuuuuuuuuyyyy"], ["uuy", "uuuuuyy", "uy", "uuuuuuuuuuuyyyy"]],
+      [["uuy", "uuuuy", "auuuuuuuyy", "auuuuuuuuuuuyyy"], ["uuy", "uuuuy", "auuuuuuuyy", "auuuuuuuuuuuyyy"]],
+      [["uuy", "uuuuy", "uuuuuuuuuuuuyyy", "uuuuuuuuyy"], ["uuy", "uuuuy", "uuuuuuuuuuuuyyy", "uuuuuuuuyy"]],
+      [["uuy", "uuuuy", "uuuuuuuuuuuuyyy", "uuuuuuuyy"], ["uuy", "uuuuy", "uuuuuuuuuuuuyyy", "uuuuuuuyy"]],
+      [["uuy", "uuuuy", "uuuuuuuuuuuuyyy", "uuuuuuyy"], ["uuy", "uuuuy", "uuuuuuuuuuuuyyy", "uuuuuuyy"]],
+      [["uuy", "uuuuy", "uuuuuuuuuuuuyyy", "uuuuuy"], ["uuy", "uuuuy", "uuuuuuuuuuuuyyy", "uuuuuy"]],
+      [["uuy", "uuuuy", "uuuuuuuuuuuuyyy", "uuuuuyy"], ["uuy", "uuuuy", "uuuuuuuuuuuuyyy", "uuuuuyy"]],
+      [["uuy", "uuuuy", "uuuuuuuuyy", "uuuuuuuuuuuuyyy"], ["uuy", "uuuuy", "uuuuuuuuyy", "uuuuuuuuuuuuyyy"]],
+      [["uuy", "uuuuy", "uuuuuuuyy", "uuuuuuuuuuuuyyy"], ["uuy", "uuuuy", "uuuuuuuyy", "uuuuuuuuuuuuyyy"]],
+      [["uuy", "uuuuy", "uuuuuuyy", "uuuuuuuuuuuuyyy"], ["uuy", "uuuuy", "uuuuuuyy", "uuuuuuuuuuuuyyy"]],
+      [["uuy", "uuuuy", "uuuuuy", "uuuuuuuuuuuuyyy"], ["uuy", "uuuuy", "uuuuuy", "uuuuuuuuuuuuyyy"]],
+      [["uuy", "uuuuy", "uuuuuyy", "uuuuuuuuuuuuyyy"], ["uuy", "uuuuy", "uuuuuyy", "uuuuuuuuuuuuyyy"]],
+      [["uuy", "uuuuyy", "uuuuuuuuyyy", "uuuuuuuuuuuyyyy"], ["uuy", "uuuuyy", "uuuuuuuuyyy", "uuuuuuuuuuuyyyy"]],
+      [["uuy", "uuuuyy", "uuuuuuyy", "uuuuuuuuuuuyyyy"], ["uuy", "uuuuyy", "uuuuuuyy", "uuuuuuuuuuuyyyy"]],
+      [["uuy", "uuuuyy", "uuuuuyy", "uuuuuuuuuuuyyyy"], ["uuy", "uuuuyy", "uuuuuyy", "uuuuuuuuuuuyyyy"]],
+      [["uuy", "uuuy", "auuuuuyy", "auuuuuuuuuuyyyy"], ["uuy", "uuuy", "auuuuuyy", "auuuuuuuuuuyyyy"]],
+      [["uuy", "uuuy", "uuuuuuuuyyy", "uuuuuuuuuuuyyyy"], ["uuy", "uuuy", "uuuuuuuuyyy", "uuuuuuuuuuuyyyy"]],
+      [["uuy", "uuuy", "uuuuuuyy", "uuuuuuuuuuuuyyy"], ["uuy", "uuuy", "uuuuuuyy", "uuuuuuuuuuuuyyy"]],
+      [["uuy", "uuuy", "uuuuuuyy", "uuuuuuuuuuuuyyy"], ["uuy", "uuuy", "uuuuuuyy", "uuuuuuuuuuuyyyy"]],
+      [["uuy", "uuuy", "uuuuuuyy", "uuuuuuuuuuuyyyy"], ["uuy", "uuuy", "uuuuuuyy", "uuuuuuuuuuuyyyy"]],
+      [["uuy", "uuuy", "uuuuuy", "uuuuuuuuuuuuyyy"], ["uuy", "uuuy", "uuuuuy", "uuuuuuuuuuuuyyy"]],
+      [["uuy", "uuuy", "uuuuuyy", "uuuuuuuuuuuyyyy"], ["uuy", "uuuy", "uuuuuyy", "uuuuuuuuuuuyyyy"]],
+      [["uuy", "uy", "uuuuuy", "uuuuuuuuuuuuyyy"], ["uuy", "uy", "uuuuuy", "uuuuuuuuuuuuyyy"]],
+      [["uuy", "uy", "uuuuuyy", "uuuuuuuuuuuyyyy"], ["uuy", "uy", "uuuuuyy", "uuuuuuuuuuuyyyy"]],
+      [["uy", "uuuy", "uuuuuuyy", "uuuuuuuuuuuuyyy"], ["uy", "uuuy", "uuuuuuyy", "uuuuuuuuuuuuyyy"]],
+      [["uy", "uuuy", "uuuuuuyy", "uuuuuuuuuuuuyyy"], ["uy", "uuuy", "uuuuuuyy", "uuuuuuuuuuuyyyy"]],
+      [["uy", "uuuy", "uuuuuuyy", "uuuuuuuuuuuyyyy"], ["uy", "uuuy", "uuuuuuyy", "uuuuuuuuuuuyyyy"]],
+      [["uy", "uuuy", "uuuuuyy", "uuuuuuuuuuuyyyy"], ["uy", "uuuy", "uuuuuyy", "uuuuuuuuuuuyyyy"]],
+      [["uy", "uuy", "uuuuuy", "uuuuuuuuuuuuyyy"], ["uy", "uuy", "uuuuuy", "uuuuuuuuuuuuyyy"]],
+      [["uy", "uuy", "uuuuuyy", "uuuuuuuuuuuyyyy"], ["uy", "uuy", "uuuuuyy", "uuuuuuuuuuuyyyy"]]
+    ]
+  }
+}
