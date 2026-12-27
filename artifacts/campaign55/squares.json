@@ -1,0 +1,252 @@
+{
+  "two_chain": [
+    {"shape": [2, 2], "nonempty": 39, "all_edge_sets": 4096, "components": [[1, 20], [2, 17], [3, 2]], "max_swaps": 4},
+    {"shape": [3, 2], "nonempty": 207, "all_edge_sets": 131072, "components": [[1, 50], [2, 108], [3, 46], [4, 3]], "max_swaps": 6}
+  ],
+  "smaller_vertex_shapes": [
+    {"shape": [1, 1, 1], "all": 64, "accepting_components": [[1, 43], [2, 3]]},
+    {"shape": [2, 1, 1], "all": 1024, "accepting_components": [[1, 536], [2, 57], [3, 2]]},
+    {"shape": [2, 2, 1], "all": 65536, "accepting_components": [[1, 28744], [2, 5500], [3, 464], [4, 20]]},
+    {"shape": [3, 1, 1], "all": 16384, "accepting_components": [[1, 6300], [2, 719], [3, 42], [4, 2]]}
+  ],
+  "three_site": {
+    "single_holes": 25,
+    "joint_component_sizes": [6, 36],
+    "reversible_pairs": ["X0Y0", "X0Y1", "X0Z0", "X0Z1", "X1Y0", "X1Y1", "X1Z0", "X1Z1", "Y0Z0", "Y0Z1", "Y1Z0", "Y1Z1"],
+    "classes_by_arc": [2, 2, []]
+  },
+  "double_arc_census": [
+    {"shape": [4, 1, 1], "all": 630, "live": [[["100Y", "310Z"], "210", [1, 22], [2, 1, []]], [["100Z", "301Y"], "201", [1, 22], [2, 1, []]]]},
+    {"shape": [3, 2, 1], "all": 1035, "live": [[["010X", "220Z"], "120", [1, 43], [2, 1, []]], [["100Z", "211X"], "201", [1, 43], [2, 1, []]]]},
+    {
+      "shape": [2, 2, 2],
+      "all": 1431,
+      "live": [
+        [["001X", "112X"], "102", [1, 67], [2, 1, []]],
+        [["001Y", "112Y"], "012", [1, 67], [2, 1, []]],
+        [["010X", "121X"], "120", [1, 67], [2, 1, []]],
+        [["010Z", "121Z"], "021", [1, 67], [2, 1, []]],
+        [["100Y", "211Y"], "210", [1, 67], [2, 1, []]],
+        [["100Z", "211Z"], "201", [1, 67], [2, 1, []]]
+      ]
+    }
+  ],
+  "minimal": {
+    "shape": [2, 2, 2],
+    "forbid": ["100Y", "211Y"],
+    "words": ["XXYYZZ", "XXYZZY"],
+    "classes": [
+      ["XXYYZZ"],
+      [
+        "XXYZZY",
+        "XXZYZY",
+        "XXZZYY",
+        "XZXYZY",
+        "XZXZYY",
+        "XZYXZY",
+        "XZYYXZ",
+        "XZYYZX",
+        "XZYZXY",
+        "XZYZYX",
+        "XZZXYY",
+        "XZZYXY",
+        "XZZYYX",
+        "YXXYZZ",
+        "YXXZZY",
+        "YXYXZZ",
+        "YXYZXZ",
+        "YXYZZX",
+        "YXZXZY",
+        "YXZYXZ",
+        "YXZYZX",
+        "YXZZXY",
+        "YXZZYX",
+        "YYXXZZ",
+        "YYXZXZ",
+        "YYXZZX",
+        "YYZXXZ",
+        "YYZXZX",
+        "YYZZXX",
+        "YZXXZY",
+        "YZXYXZ",
+        "YZXYZX",
+        "YZXZXY",
+        "YZXZYX",
+        "YZYXXZ",
+        "YZYXZX",
+        "YZYZXX",
+        "YZZXXY",
+        "YZZXYX",
+        "YZZYXX",
+        "ZXXYZY",
+        "ZXXZYY",
+        "ZXYXZY",
+        "ZXYYXZ",
+        "ZXYYZX",
+        "ZXYZXY",
+        "ZXYZYX",
+        "ZXZXYY",
+        "ZXZYXY",
+        "ZXZYYX",
+        "ZYXXZY",
+        "ZYXYXZ",
+        "ZYXYZX",
+        "ZYXZXY",
+        "ZYXZYX",
+        "ZYYXXZ",
+        "ZYYXZX",
+        "ZYYZXX",
+        "ZYZXXY",
+        "ZYZXYX",
+        "ZYZYXX",
+        "ZZXXYY",
+        "ZZXYXY",
+        "ZZXYYX",
+        "ZZYXXY",
+        "ZZYXYX",
+        "ZZYYXX"
+      ]
+    ],
+    "class_count_additive_count_torsion": [2, 1, []],
+    "integer_filling": {"110XY": 1, "110XZ": -1, "110YZ": 1, "111XZ": -1, "111YZ": 1, "112XY": -1, "120XZ": 1, "121XZ": 1},
+    "cancellation_route": ["YXXYZZ", "YXYXZZ", "YXYZXZ", "YXZYXZ", "YXZYZX", "YXZZYX", "YXZZXY", "YXZXZY", "YXXZZY"],
+    "relaxations": [
+      {"allowed": [], "component_sizes": [1, 67], "route": []},
+      {"allowed": ["100Y"], "component_sizes": [78], "route": ["XXYYZZ", "XYXYZZ", "XYYXZZ", "XYYZXZ", "XYZYXZ", "XYZYZX", "XYZZYX", "XYZZXY", "XYZXZY", "XYXZZY", "XXYZZY"]},
+      {"allowed": ["211Y"], "component_sizes": [78], "route": ["XXYYZZ", "XXYZYZ", "XXYZZY"]},
+      {"allowed": ["100Y", "211Y"], "component_sizes": [90], "route": ["XXYYZZ", "XXYZYZ", "XXYZZY"]}
+    ]
+  },
+  "central_four_arc_census": {"all": 316251, "necessary_cuts_per_half": [24, 24], "tested": [[3, 2, [], 78], [3, 3, [], 48], [4, 2, [], 12], [4, 3, [], 6], [4, 4, [], 309], [5, 4, [], 114], [6, 4, [], 9]]},
+  "arc": {
+    "shape": [2, 2, 2],
+    "forbid": ["000X", "010Z", "221Z", "111Z"],
+    "words": ["YXZXZY", "YXZYZX"],
+    "classes": [
+      ["YXXZZY", "YXZXZY"],
+      ["YXYZZX", "YXZYZX", "YYXZZX", "YYZXZX", "YYZZXX"],
+      ["ZXXYZY", "ZXXZYY", "ZXYXZY", "ZXYYZX", "ZXZXYY", "ZXZYXY", "ZXZYYX", "ZYXXZY", "ZYXYZX", "ZYYXZX", "ZYYZXX", "ZYZXXY", "ZYZXYX", "ZYZYXX", "ZZXXYY", "ZZXYXY", "ZZXYYX", "ZZYXXY", "ZZYXYX", "ZZYYXX"]
+    ],
+    "class_count_additive_count_torsion": [3, 2, []],
+    "integer_filling": {"001XY": -1, "001XZ": 1, "001YZ": -1, "002XY": 1, "011XY": -1, "011YZ": -1, "012XY": 1, "021XZ": -1, "101XY": -1, "101XZ": 1, "102XY": 1, "112XY": 1, "201YZ": 1},
+    "cancellation_route": ["ZXYXZY", "ZXXYZY", "ZXXZYY", "ZXZXYY", "ZZXXYY", "ZZXYXY", "ZZYXXY", "ZYZXXY", "ZYZXYX", "ZYZYXX", "ZYYZXX", "ZYYXZX", "ZYXYZX", "ZXYYZX"],
+    "relaxations": [
+      {"allowed": [], "component_sizes": [2, 5, 20], "route": []},
+      {
+        "allowed": ["000X"],
+        "component_sizes": [41],
+        "route": ["YXZXZY", "XYZXZY", "XZYXZY", "ZXYXZY", "ZXXYZY", "ZXXZYY", "ZXZXYY", "ZZXXYY", "ZZXYXY", "ZZYXXY", "ZYZXXY", "ZYZXYX", "ZYZYXX", "ZYYZXX", "ZYYXZX", "ZYXYZX", "ZXYYZX", "XZYYZX", "XYZYZX", "YXZYZX"]
+      },
+      {
+        "allowed": ["010Z"],
+        "component_sizes": [34],
+        "route": ["YXZXZY", "YZXXZY", "ZYXXZY", "ZXYXZY", "ZXXYZY", "ZXXZYY", "ZXZXYY", "ZZXXYY", "ZZXYXY", "ZZYXXY", "ZYZXXY", "YZZXXY", "YZZXYX", "YZZYXX", "YZYZXX", "YZYXZX", "YZXYZX", "YXZYZX"]
+      },
+      {"allowed": ["221Z"], "component_sizes": [16, 26], "route": ["YXZXZY", "YXZXYZ", "YXZYXZ", "YXZYZX"]},
+      {"allowed": ["111Z"], "component_sizes": [9, 24], "route": ["YXZXZY", "YXZZXY", "YXZZYX", "YXZYZX"]},
+      {
+        "allowed": ["000X", "010Z"],
+        "component_sizes": [48],
+        "route": ["YXZXZY", "XYZXZY", "XZYXZY", "ZXYXZY", "ZXXYZY", "ZXXZYY", "ZXZXYY", "ZZXXYY", "ZZXYXY", "ZZYXXY", "ZYZXXY", "YZZXXY", "YZZXYX", "YZZYXX", "YZYZXX", "YZYXZX", "YZXYZX", "YXZYZX"]
+      },
+      {"allowed": ["000X", "221Z"], "component_sizes": [68], "route": ["YXZXZY", "YXZXYZ", "YXZYXZ", "YXZYZX"]},
+      {"allowed": ["000X", "111Z"], "component_sizes": [51], "route": ["YXZXZY", "YXZZXY", "YXZZYX", "YXZYZX"]},
+      {"allowed": ["010Z", "221Z"], "component_sizes": [52], "route": ["YXZXZY", "YXZXYZ", "YXZYXZ", "YXZYZX"]},
+      {"allowed": ["010Z", "111Z"], "component_sizes": [42], "route": ["YXZXZY", "YXZZXY", "YXZZYX", "YXZYZX"]},
+      {"allowed": ["221Z", "111Z"], "component_sizes": [18, 30], "route": ["YXZXZY", "YXZZXY", "YXZZYX", "YXZYZX"]},
+      {"allowed": ["000X", "010Z", "221Z"], "component_sizes": [78], "route": ["YXZXZY", "YXZXYZ", "YXZYXZ", "YXZYZX"]},
+      {"allowed": ["000X", "010Z", "111Z"], "component_sizes": [60], "route": ["YXZXZY", "YXZZXY", "YXZZYX", "YXZYZX"]},
+      {"allowed": ["000X", "221Z", "111Z"], "component_sizes": [78], "route": ["YXZXZY", "YXZZXY", "YXZZYX", "YXZYZX"]},
+      {"allowed": ["010Z", "221Z", "111Z"], "component_sizes": [60], "route": ["YXZXZY", "YXZZXY", "YXZZYX", "YXZYZX"]},
+      {"allowed": ["000X", "010Z", "221Z", "111Z"], "component_sizes": [90], "route": ["YXZXZY", "YXZZXY", "YXZZYX", "YXZYZX"]}
+    ]
+  },
+  "capacity": {
+    "shape": [3, 3, 1],
+    "forbid": ["100", "011", "221"],
+    "words": ["ZXYXXYY", "ZXYYYXX"],
+    "classes": [
+      [
+        "YXXXYYZ",
+        "YXXXYZY",
+        "YXXXZYY",
+        "YXXYXYZ",
+        "YXXYXZY",
+        "YXXYYXZ",
+        "YXXYYZX",
+        "YXXZXYY",
+        "YXYXXYZ",
+        "YXYXXZY",
+        "YXYXYXZ",
+        "YXYXYZX",
+        "YXYYXXZ",
+        "YXYYXZX",
+        "YXYYZXX",
+        "YXYZYXX",
+        "YXZXXYY",
+        "YXZYYXX",
+        "YYXXXYZ",
+        "YYXXXZY",
+        "YYXXYXZ",
+        "YYXXYZX",
+        "YYXYXXZ",
+        "YYXYXZX",
+        "YYXYZXX",
+        "YYXZYXX",
+        "YYYXXXZ",
+        "YYYXXZX",
+        "YYYXZXX",
+        "YYYZXXX",
+        "YYZXYXX",
+        "YYZYXXX"
+      ],
+      ["ZXXXYYY", "ZXXYXYY", "ZXYXXYY"],
+      ["ZXYYYXX"]
+    ],
+    "class_count_additive_count_torsion": [3, 2, []],
+    "integer_filling": {"110XY": 1, "110XZ": -1, "110YZ": 1, "120XY": 1, "120YZ": 1, "130XZ": 1, "210XY": 1, "210XZ": -1, "220XY": 1, "230XZ": 1, "310YZ": -1, "320YZ": -1},
+    "cancellation_route": ["YXZXXYY", "YXXZXYY", "YXXXZYY", "YXXXYZY", "YXXYXZY", "YXYXXZY", "YXYXXYZ", "YXYXYXZ", "YXYYXXZ", "YXYYXZX", "YXYYZXX", "YXYZYXX", "YXZYYXX"],
+    "relaxations": [
+      {"allowed": [], "component_sizes": [1, 3, 32], "route": []},
+      {
+        "allowed": ["100"],
+        "component_sizes": [72],
+        "route": ["ZXYXXYY", "XZYXXYY", "XYZXXYY", "XYXZXYY", "XYXXZYY", "XYXXYZY", "XYXYXZY", "XYYXXZY", "XYYXXYZ", "XYYXYXZ", "XYYYXXZ", "XYYYXZX", "XYYYZXX", "XYYZYXX", "XYZYYXX", "XZYYYXX", "ZXYYYXX"]
+      },
+      {
+        "allowed": ["011"],
+        "component_sizes": [44],
+        "route": [
+          "ZXYXXYY",
+          "ZYXXXYY",
+          "YZXXXYY",
+          "YXZXXYY",
+          "YXXZXYY",
+          "YXXXZYY",
+          "YXXXYZY",
+          "YXXYXZY",
+          "YXYXXZY",
+          "YXYXXYZ",
+          "YXYXYXZ",
+          "YXYYXXZ",
+          "YXYYXZX",
+          "YXYYZXX",
+          "YXYZYXX",
+          "YXZYYXX",
+          "YZXYYXX",
+          "ZYXYYXX",
+          "ZXYYYXX"
+        ]
+      },
+      {"allowed": ["221"], "component_sizes": [10, 50], "route": ["ZXYXXYY", "ZXYXYXY", "ZXYYXXY", "ZXYYXYX", "ZXYYYXX"]},
+      {
+        "allowed": ["100", "011"],
+        "component_sizes": [80],
+        "route": ["ZXYXXYY", "XZYXXYY", "XYZXXYY", "XYXZXYY", "XYXXZYY", "XYXXYZY", "XYXYXZY", "XYYXXZY", "XYYXXYZ", "XYYXYXZ", "XYYYXXZ", "XYYYXZX", "XYYYZXX", "XYYZYXX", "XYZYYXX", "XZYYYXX", "ZXYYYXX"]
+      },
+      {"allowed": ["100", "221"], "component_sizes": [120], "route": ["ZXYXXYY", "ZXYXYXY", "ZXYYXXY", "ZXYYXYX", "ZXYYYXX"]},
+      {"allowed": ["011", "221"], "component_sizes": [80], "route": ["ZXYXXYY", "ZXYXYXY", "ZXYYXXY", "ZXYYXYX", "ZXYYYXX"]},
+      {"allowed": ["100", "011", "221"], "component_sizes": [140], "route": ["ZXYXXYY", "ZXYXYXY", "ZXYYXXY", "ZXYYXYX", "ZXYYYXX"]}
+    ]
+  }
+}

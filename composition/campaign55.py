@@ -1,6 +1,7 @@
 """Reproduce one Campaign LV panel, keeping measurements separate."""
 
 import argparse
+import ast
 from graphlib import TopologicalSorter
 from importlib import import_module
 from pathlib import Path
@@ -18,9 +19,24 @@ PANELS = tuple(
     )
 )
 
+
 # Earlier campaign archives remain read-only. These dependencies refer
 # specifically to the LV --inputs directory for a fresh run.
-REQUIRES = {}
+def prerequisites(name):
+    """Read literal panel edges without importing numerical or native modules."""
+    path = Path(__file__).with_name("fiftyfive") / f"{name}.py"
+    source = path.read_text()
+    if "REQUIRES" not in source:
+        return ()
+    for node in ast.parse(source).body:
+        if isinstance(node, ast.Assign) and any(
+            isinstance(v, ast.Name) and v.id == "REQUIRES" for v in node.targets
+        ):
+            return tuple(ast.literal_eval(node.value))
+    raise ValueError(f"{name} must declare prerequisites as a literal tuple")
+
+
+REQUIRES = {name: deps for name in PANELS if (deps := prerequisites(name))}
 ORDER = tuple(
     TopologicalSorter({k: REQUIRES.get(k, ()) for k in PANELS}).static_order()
 )
