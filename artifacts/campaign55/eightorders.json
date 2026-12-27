@@ -1,0 +1,26 @@
+{
+  "open": {
+    "checkpoints": 179,
+    "after_compulsory": 180,
+    "addresses": 1430,
+    "band_counts": [1, 26, 233, 683, 487],
+    "physical_rotations": 2896,
+    "final_move": "1",
+    "new_mask": 16862,
+    "replaced_mask": 510,
+    "minors": {"det_abs": 448362278918969613208456666361113426466508635245908247912584523934661017, "added": 0, "replaced": 0, "other_abs": 1817797396412977218879445693614562303198589178679504797457938272482169474},
+    "one_exchange_candidates": []
+  },
+  "frozen": {
+    "checkpoints": 327,
+    "after_compulsory": 328,
+    "addresses": 1430,
+    "band_counts": [1, 49, 400, 654, 326],
+    "physical_rotations": 5264,
+    "final_move": "b",
+    "new_mask": 61665,
+    "replaced_mask": 510,
+    "minors": {"det_abs": 2960507193466598075585604073553477218161038463928056566005, "added": 0, "replaced": 0, "other_abs": 40916416719355684464943100370387278651007970134210217112764},
+    "one_exchange_candidates": []
+  }
+}
