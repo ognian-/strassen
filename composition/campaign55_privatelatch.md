@@ -1,0 +1,36 @@
+# LV · A private centre change costs more than a bit change
+
+[Prediction](fiftyfive/instruments.md) · [LIV exact books](campaign54_centerprice.md) · [Experiment](fiftyfive/privatelatch.py) · [Bills and orders](../artifacts/campaign55/privatelatch.json) · [Independent checks](../test_composition55_privatelatch.py)
+
+The public run boundary was doing real work. With private changes on the centre-major sweep, the best reliable paid-hint bill moves from 16,745 to **17,775** in the measured menu, dropping the latch. A different channel that makes silence observable at a paid clock slot can still exploit the 23 hint changes. It takes 992 sensor acquisitions in either private experiment.
+
+## Two different predicates
+
+Keep the original 32 spiral sites, ordered calls $(x,y)$ with $x\ne y$, their public radii, and the five simultaneous exact alphabets. The sensor knows the radius and reads digits of the present centre $x$. The forward sender knows the radius and destination $y$. The decoder has reliable $x$. The shared latch, when used, holds exactly one previous sensor output after successful initialization. Except in the scheduled control, the protocol must work for arbitrary call sequences. A sweep measures use of an installed protocol. It gives the device neither an order index nor a public inventory of past requests.
+
+* Is the centre the same? Exact discovery from the current input and retained state needs at least **32** states. Every centre has a legal radius-one call. Given two different previous centres, a common next call from the first centre distinguishes them. This is also attainable as a state count by keeping five digits, outside the budget. The lower bound even survives testing arbitrary permutations of the multiset. Use a second distinct radius-one call from that centre as the common next input.
+* Is the hint the same? Given the old hint this is just the current Boolean rule or its complement. At the raw port either old value permits every new centre. Consequently the minimum reserved decision depth for that named rule is unchanged. For example the LIV shallow tree still needs three reliable reads or seven against a transient wrong response. Equality of centre is stronger than needed for a correct book lookup.
+
+### When could silence be a prefix message?
+
+At each radius connect two possible centres if some destination could occur with either. A message is a finite binary word from the sensor to the forward sender. For every fixed destination require that the distinct possible words form a prefix code and determine the exact hint. The sensor does not know the destination. Fix the old latch value. If one centre uses the empty message, every neighbour must use it too, since an empty codeword prefixes every other word. It follows that a whole component must be monochromatic. Conversely empty messages on monochromatic components and one-bit messages elsewhere work, because every destination sees centres in just one component. This is an exact characterization, including the receiver's side information. It assumes zero-delay one-way prefix transmission, no feedback or externally observed end of slot.
+
+The five radius graphs each have **one** component on the centres with legal calls. Their edge incidences with destinations count 190, 266, 260, 194 and 82 calls. Across all 20,356 normalized valid hints no such component is monochromatic. Thus the prefix charge is exactly one bit on **every** private call, including unchanged outputs. If the sensor were told the destination too, unanimous destination fibres would permit silence. A unique normalized mask 10,542,442 would save 123 calls, while 7,451 masks save none. This reverse test separates sender information from receiver information. A locally unambiguous answer need not license a shorter code at the actual sender.
+
+## Three orders, one latch
+
+The [replay](fiftyfive/privatelatch.py) uses the LIV padded books and five sensor implementations. Count a unit per static or transmitted bit, $1/32$ per reserved raw read, product, table access, latch read, equality comparison or write. There are 12,736 transport bits and 2,624 initial row writes, plus sensor installation and an optional latch. Every successful lookup uses the actual forward entry and checks unique inversion. The 992 forward codes use 3,778 bits and 1,984 table accesses. The raw five-bit control still beats all cold installations at 4,960 bits. The following comparisons are among hinted services.
+
+| Order | Centre runs | Reliable tree hint changes | Public paid latch | Private prefix latch | Private event latch at $1/32$ per poll |
+|---|---:|---:|---:|---:|---:|
+|Centre first|32|23|16,745|285419/16|540853/32|
+|Destination first|992|725|17,776|142885/8|564019/32|
+|Permutation 55701|967|495|568007/32|285655/16|556429/32|
+
+Each price column minimizes over the five reliable devices keeping the named latch. Centre-major public scheduling chooses one product, the other entries choose the shallow tree. Public scheduling supplies both validity and the next reuse decision. In private operation initialize the shared bit on the first successful call. Acquire a fresh hint thereafter, read and compare the old bit and overwrite it only on a change. Every call can see the shared latch inside the same operation. The decoder uses its known centre. No further centre history is read. In the prefix column send one binary response per acquisition. Dropping the latch gives the best prefix price 17,775 in all orders. With one transient wrong read allowed on each acquisition, the four-digit table wins without the latch at $35963/2$.
+
+In the event column the channel reserves a poll for every comparison, at a separate fee $c$. Silence at that poll means reuse. Send one bit on initialization and each change. With $J$ changes the reliable tree reserves 2,976 raw reads, 991 latch reads, 991 comparisons and $1+J$ writes. The event cost adds $1+J+991c$ to the otherwise shared-bit bill. Against the 17,775 baseline the exact equalities occur respectively at $14469/15856$, $1443/7928$ and $6681/15856$. The event service wins below each crossing. This presumes one shared latch and a channel able to distinguish silence. Separate replicas, clock errors and inter-call coding would need other charges.
+
+The raw erasure trial retries one diagnosed missing digit on the first call with one extra read. The separate hint-loss trial erases the **first completed hint** with public notification. Charge acquisition and attempted delivery, skip both book accesses, send the raw five-bit destination, and initialize on the next call. On the centre-major private tree this gives 25 event attempts, 990 comparisons, 24 writes and 3,780 forward bits. All original scheduled and no-latch price rows were checked again, including losses.
+
+This test transfers the [history distinction](campaign55_otherorigins.md) to a geometric sensor. The reverse lesson concerns union and code design. A private endpoint must close even a zero-length decision under every overlapping context before it can exploit apparently unanimous fibres. Testing a second private observation, a corrupt clock or a different sensor menu would change the experiment.
