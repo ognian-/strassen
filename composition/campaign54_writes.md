@@ -1,6 +1,6 @@
 # Campaign LIV · Which common basis is worth moving?
 
-[Campaign](campaign54.md) · [Binary pairs](campaign53_pairing.md) · [Height](campaign54_height.md) · [Write counts](../artifacts/campaign54/writecensus.json) · [Move lists](../artifacts/campaign54/writeroutes.json) · [Prices and multiplicities](campaign54_discounts.md)
+[LIV scope](campaign54_plan.md) · [Binary pairs](campaign53_pairing.md) · [Height](campaign54_height.md) · [Write counts](../artifacts/campaign54/writecensus.json) · [Move lists](../artifacts/campaign54/writeroutes.json) · [Prices and multiplicities](campaign54_discounts.md)
 
 **Six scalar writes** suffice and are necessary to separate the [connected twelve products](campaign53_pairing.md#4-counting-and-detecting-inseparable-product-lists). **Four pairs** are the first size at which moving the whole intact basis can reduce the cheapest write bill for a free split. Restricting a move to selected groups changes the boundary to **three pairs**, with exactly 24 exceptional classes among 13,492,928,512 for three equal corners. Requiring products to return to the supplied block coordinates is a different task. In that case the order of common and local moves can change the price by as many as 58 writes on three pairs.
 

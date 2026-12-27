@@ -1,6 +1,6 @@
 # Campaign LIV · Four copies and the common column weights
 
-[Register](campaign54.md) · [LIII](campaign53_wires.md) · [Component bound](campaign28_extraction.md) · [Controls](../artifacts/campaign54/marksix.json)
+[LIV scope](campaign54_plan.md) · [LIII](campaign53_wires.md) · [Component bound](campaign28_extraction.md) · [Controls](../artifacts/campaign54/marksix.json)
 
 **Result.** Both $X_{6,9}$ and $X_{4,13}$ are impossible over the rationals. This narrows the four-copy interval to **44–50**. The first exclusion uses finite computations and merits independent review.
 

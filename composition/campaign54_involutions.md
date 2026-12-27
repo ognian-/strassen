@@ -1,6 +1,6 @@
 # Campaign LIV · When do two pairs stay coupled?
 
-[Campaign](campaign54.md) · [Parameterization](campaign54_veronese.md) · [Field counts](campaign54_fieldcounts.md) · [Integer family](campaign54_integerfour.md) · [Frozen four-point prediction](fiftyfour/prospective.md#removing-a-unit-product-and-changing-the-field) · [Evidence](../artifacts/campaign54/involutions.json)
+[LIV scope](campaign54_plan.md) · [Parameterization](campaign54_veronese.md) · [Field counts](campaign54_fieldcounts.md) · [Integer family](campaign54_integerfour.md) · [Frozen four-point prediction](fiftyfour/prospective.md#removing-a-unit-product-and-changing-the-field) · [Evidence](../artifacts/campaign54/involutions.json)
 
 Consider an optimal fourteen-product list on four blocks over a field. Group equal projective short labels. A split means two independent seven-product calculations in some common block basis. **Equal invertible labels always give a split. With different invertible labels there are four kinds of coupled solutions.** In one of them the allowed nonzero entries of a four-by-four array must lie on a projective involution. Its equation gives both a construction and an obstruction.
 

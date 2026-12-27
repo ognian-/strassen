@@ -26,7 +26,7 @@ Thus $z$ counts ordered $BA$ subsequences. The discrepancy in left minus right r
 
 $$
 D_1=-[f=x=y=0][z\ne0],\qquad
-D_2=D_3=D_4=[f\equiv0\bmod3]([u=0]-[v=0]).
+D_2=D_3=D_4=[f\equiv0\bmod3]\big([u=0]-[v=0]\big).
 $$
 
 **Verification.** Appending $A$ increments $f,x$, adds $y$ to $z$ and multiplies $u,v$ by 2,4. Appending $B$ adds 3 to $f$ and 1 to $y,u,v$. [shearphase](fiftyfour/shearphase.py) starts at both original zero blocks and follows every edge of the reachable product of the [old tables](twentyeight/exchange.py). Each block of the first table gets exactly one distinct $(f,x,y,z)$, each of the others exactly one $(f\bmod3,u,v)$. It compares the outputs at every block. The [coordinate lists](../artifacts/campaign54/shearphase.json) in block order certify the isomorphism by induction on words. These finite checks are part of the proof identifying the actual placements.

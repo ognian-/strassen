@@ -1,6 +1,6 @@
 # Campaign LIV · What the intact blocks remember
 
-[Campaign](campaign54.md) · [Slack and supports](campaign54_slack.md) · [Equality coordinates](campaign54_veronese.md) · [LIII matching](campaign53_pairing.md) · [Counts](campaign54_starcounts.md) · [Integer lifts](campaign54_starlifts.md) · [Height and move order](campaign54_exposure.md)
+[LIV scope](campaign54_plan.md) · [Slack and supports](campaign54_slack.md) · [Equality coordinates](campaign54_veronese.md) · [LIII matching](campaign53_pairing.md) · [Counts](campaign54_starcounts.md) · [Integer lifts](campaign54_starlifts.md) · [Height and move order](campaign54_exposure.md)
 
 Work over $\mathbb F_2$. Keep the short and long bits fixed. A block change acts on the two long sides inversely and dually. A group is the sum of the matrices $w n^\top$ of products having the same short reading $S$. We retain the label on each group. Here $w,n$ are the flattened $2\times m$ matrices $W,N$ in [the coefficient equation](campaign54_pencil.md#operators-and-two-counts).
 

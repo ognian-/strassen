@@ -1,6 +1,6 @@
 # Campaign LIV · An infinite integral family with fourteen different labels
 
-[Campaign](campaign54.md) · [Inverse construction](campaign54_veronese.md) · [Four-point theorem](campaign54_involutions.md) · [Checker](fiftyfour/latticefour.py) · [Integers and products](../artifacts/campaign54/latticefour.json)
+[LIV scope](campaign54_plan.md) · [Inverse construction](campaign54_veronese.md) · [Four-point theorem](campaign54_involutions.md) · [Checker](fiftyfour/latticefour.py) · [Integers and products](../artifacts/campaign54/latticefour.json)
 
 For every $n\ge3$ with
 $$

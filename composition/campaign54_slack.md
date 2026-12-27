@@ -1,6 +1,6 @@
 # Campaign LIV · Which zeros are safe just above the sharp price?
 
-[Campaign](campaign54.md) · [LIII product price and observations](campaign53_tradeoff.md) · [Exact schemes](campaign54_pencil.md) · [Graphs and controls](../artifacts/campaign54/unitcurve.json) · [Two weightings](../artifacts/campaign54/opposite.json) · [Uniform bound](../artifacts/campaign54/editbound.json)
+[LIV scope](campaign54_plan.md) · [LIII product price and observations](campaign53_tradeoff.md) · [Exact schemes](campaign54_pencil.md) · [Graphs and controls](../artifacts/campaign54/unitcurve.json) · [Two weightings](../artifacts/campaign54/opposite.json) · [Uniform bound](../artifacts/campaign54/editbound.json)
 
 Use the original coordinates of $2\times2$ by $2\times m$ multiplication. The short coordinates, in row order, are the four entries of the left matrix. A block means one of the $m$ columns. A product costs one and has the form $s\otimes b\otimes w$ with an arbitrary short reading, input reading and output. Let $R$ be the product count, $k$ the number of cells differing from the multiplication tensor and $z$ the number of these that were originally zero. Count actual changes, including in cross blocks. Set
 $$

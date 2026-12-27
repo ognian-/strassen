@@ -1,6 +1,6 @@
 # Campaign LIV · When a weighted comparison is a physical price
 
-[Campaign](campaign54.md) · [Products and permitted writes](campaign54_writes.md) · [Two weights](../artifacts/campaign54/splitmixtures.json) · [Single-list prices](../artifacts/campaign54/splitratio.json) · [Primal and dual witnesses](../artifacts/campaign54/splitduals.json) · [Necessary multiplicities](../artifacts/campaign54/splitmultiples.json)
+[LIV scope](campaign54_plan.md) · [Products and permitted writes](campaign54_writes.md) · [Two weights](../artifacts/campaign54/splitmixtures.json) · [Single-list prices](../artifacts/campaign54/splitratio.json) · [Primal and dual witnesses](../artifacts/campaign54/splitduals.json) · [Necessary multiplicities](../artifacts/campaign54/splitmultiples.json)
 
 **Averaging over alternative final splits gives the exact threshold for batches of lists that must all use the same split.** The optimum at three equal corners needs 51,768 lists. A single list has a strictly lower threshold. The distinction comes from the order of the common decision and aggregation of costs. All operations here are ordinary local additions and whole common additions as in the [write experiment](campaign54_writes.md). Batches contain independently specified lists and are allowed different local paths. They share the starting intact frame, common word and final edited split. Neither tensor powers nor a new conversion law are assumed.
 

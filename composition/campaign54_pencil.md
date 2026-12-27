@@ -1,6 +1,6 @@
 # Campaign LIV · Equality in the dimension bound
 
-[Campaign](campaign54.md) · [LIII dimension argument](campaign53_tradeoff.md#the-dimension-count) · [Edit slack](campaign54_slack.md) · [Coordinates for all optimal lists](campaign54_veronese.md) · [Binary projection](campaign54_projection.md) · [Determinants](../artifacts/campaign54/pencil.json)
+[LIV scope](campaign54_plan.md) · [LIII dimension argument](campaign53_tradeoff.md#the-dimension-count) · [Edit slack](campaign54_slack.md) · [Coordinates for all optimal lists](campaign54_veronese.md) · [Binary projection](campaign54_projection.md) · [Determinants](../artifacts/campaign54/pencil.json)
 
 **In every exact $7a$-product scheme for $2\times2$ by $2\times(2a)$ multiplication, exactly $a$ of the short readings have matrix rank two.** These terms alone determine dual bases of the block space in pairs. Each of the other $6a$ short readings has rank one. The result holds over **every field**.
 

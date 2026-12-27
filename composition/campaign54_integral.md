@@ -1,6 +1,6 @@
 # Campaign LIV · Integral classification at the sharp edit price
 
-[Campaign](campaign54.md) · [Binary classification](campaign53_pairing.md) · [Parameter check](../artifacts/campaign54/tangent.json) · [Matrix counts](../artifacts/campaign54/splittings.json) · [Product counts](../artifacts/campaign54/palettes.json) · [Height and paths](campaign54_height.md)
+[LIV scope](campaign54_plan.md) · [Binary classification](campaign53_pairing.md) · [Parameter check](../artifacts/campaign54/tangent.json) · [Matrix counts](../artifacts/campaign54/splittings.json) · [Product counts](../artifacts/campaign54/palettes.json) · [Height and paths](campaign54_height.md)
 
 The [unrounded equality](campaign53_tradeoff.md) $7R+6k=24m$ for multiplication of size $2\times2$ by $2\times m$ has only genuine deletions over the integers. Discard its zero blocks. There are $h$ edited blocks $E$ with one missing corner $v$ each, $h$ intact blocks $K$ and $6h$ products. Use the same order for edited pairs and their reference copies in $K$. Write $d_v$ for the number of occurrences of corner $v$. The case $h=0$ has the empty list.
 

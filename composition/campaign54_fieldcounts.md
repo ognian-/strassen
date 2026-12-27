@@ -74,7 +74,7 @@ In characteristic two $L=1$. The $s/2$ pairs with $ab=r$ make (2) the identity. 
 
 A fixed first-side point must also occur on the second side, since otherwise the entire row ratio would be constant and the two second-side slopes equal. The converse holds too. For exactly one such point there are $Ls(s-2)$ choices. The remaining nonfixed points must avoid equality and exchange. The three prescribed slope products then fix the normalized assignment and force distinct slopes. If there are two fixed points on each side, only the two off-diagonal products are prescribed. This requires odd characteristic. Two values of the free nonzero ratio give coinciding first or second slopes, leaving $q-3$. Therefore the total per exchanged $F$ is
 $$
-                 B=B_0+Ls(s-2)+[L=2](q-3).
+                 B=B_0+Ls(s-2)+[L=2]\,(q-3).
 $$
 
 ### Four-point involutions

@@ -1,6 +1,6 @@
 # Campaign LIV · A fourth pair defeats the sign parity test
 
-[Campaign](campaign54.md) · [Integral classification](campaign54_integral.md) · [Height through three pairs](campaign54_height.md) · [Forecast](fiftyfour/prospective.md#the-first-square-using-all-four-corner-types) · [Eight-case certificate](../artifacts/campaign54/signgap.json)
+[LIV scope](campaign54_plan.md) · [Integral classification](campaign54_integral.md) · [Height through three pairs](campaign54_height.md) · [Forecast](fiftyfour/prospective.md#the-first-square-using-all-four-corner-types) · [Eight-case certificate](../artifacts/campaign54/signgap.json)
 
 Consider four pairs with corner types $0,1,2,3$ in order. Fix every binary product. The ternary sign equations modulo four are linear. Through three pairs, consistency always guarantees some integral solution of height one. **Here the linear test has 332,424 false positives. Checking modulo eight suffices, even for the specific signed candidate.** Every class can still be lifted and reached at height two. The common basis can always be installed first at the minimum height in this four-type family.
 
