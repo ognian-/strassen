@@ -22,14 +22,20 @@ class Scope(unittest.TestCase):
         plan = frontier.ROOT / "campaign54_plan.md"
         self.assertEqual(
             frontier.identifiers(plan),
-            before | {"primegame", "hodge", "singular-descent"},
+            before
+            | {"primegame", "hodge", "singular-descent", "geometric-compression"},
         )
         self.assertEqual(len(before), 52)
-        self.assertIn(("campaign54_plan.md", 52, 3), frontier.check())
+        self.assertIn(("campaign54_plan.md", 52, 4), frontier.check())
         self.assertIn("21 nominal returns", plan.read_text())
         for line in plan.read_text().splitlines():
             row = frontier.ROW.fullmatch(line)
-            if row and row[1] in {"hodge", "primegame", "singular-descent"}:
+            if row and row[1] in {
+                "hodge",
+                "primegame",
+                "singular-descent",
+                "geometric-compression",
+            }:
                 self.assertIn("campaign54_pilot/", row[3])
         for doc in (
             *frontier.ROOT.glob("campaign54_*.md"),

@@ -2,9 +2,9 @@
 
 27 December 2026 · [Current scope](campaign54_plan.md) · [Interactive comparison](campaign54_compression.html) · [Dictionary](campaign54_bytebook.md) · [Angular recovery](campaign54_shells.md) · [Moving frames](campaign54_frames.md) · [Replay](liv_pilot/README.md)
 
-**Include as a recurring line, proposed identifier `geometric-compression`.** Keep all 55 existing assignments. The proposal would make this the 56th. The most productive question is when a change of coordinates reduces the cost of a **complete, executable description** once we pay for deciding, retaining and communicating the frame. The first three pilots distinguish these costs. The [moving-centre follow-up](campaign54_flows.md) asks which choices can be read from winding, temporal spectra and ordered crossings.
+**Include as a recurring line, proposed identifier `geometric-compression`.** Keep all 55 existing assignments. LIV adopted the proposal as the [56th assignment](campaign54_plan.md#geometric-compression). The most productive question is when a change of coordinates reduces the cost of a **complete, executable description** once we pay for deciding, retaining and communicating the frame. The first three pilots distinguish these costs. The [moving-centre follow-up](campaign54_flows.md) asks which choices can be read from winding, temporal spectra and ordered crossings.
 
-This is an assessment of Ognian Milanov's 27 December handoff `/tmp/geometric_compression.md`, made during a pause in LIV. The prime-index idea, the suggested comparisons and the one-ring example come from that handoff. The deductions, calibration models and checks below were developed for this assessment. They carry no priority claim. No new line has been entered in the register yet. No fresh source was opened for a compression benchmark.
+This is an assessment of Ognian Milanov's 27 December handoff `/tmp/geometric_compression.md`, made during a pause in LIV. The prime-index idea, the suggested comparisons and the one-ring example come from that handoff. The deductions, calibration models and checks below were developed for this assessment. They carry no priority claim. The scope decision followed this assessment. No fresh source was opened for a compression benchmark during the assessment.
 
 ## Findings that change the starting point
 
@@ -22,7 +22,7 @@ Keep the index list $(1,2,14,28,29)$ fixed. Changing the centre for 14 preserves
 
 Even the entire winding field can miss the order around a loop. On a family of 1,680 walks, ordered crossings on two points suffice per comparison for different histories with equal winding, and three are needed for the ones still different after forgetting the start. The minimum installed set has 48 locations. [Puncture theorem and degree limits](campaign54_punctures.md) · [Change the installed set](campaign54_flows.html#menus)
 
-These follow-up controls keep the campaign paused. For the proposed moving-frame comparison, charge the centre choice, measurement and recovery separately. A deterministic shared schedule can be replayed. A selected schedule needs to be communicated only to the extent required by future decoding.
+These follow-up controls were completed before the campaign resumed. For the moving-frame comparison, charge the centre choice, measurement and recovery separately. A deterministic shared schedule can be replayed. A selected schedule needs to be communicated only to the extent required by future decoding.
 
 ### Three distinctions to keep throughout
 

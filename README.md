@@ -30,6 +30,9 @@ Every campaign report from LII onward ends with a
   [interactive six-label comparison](composition/campaign54_bridge.html).
   The [singular descent study](composition/campaign54_cohomology.md) adds
   a 55th recurring question, with an [interactive branch test](composition/campaign54_descent.html).
+  The 56th studies [geometric compression](composition/campaign54_compression.md),
+  including [moving spiral centres](composition/campaign54_flows.html) and
+  the [cost of telling the decoder which frame to use](composition/campaign54_compression.html).
 
 - [Campaign LII](composition/campaign52.md) proves that optimal reduction
   can require a merge across every edge, with identical product counts

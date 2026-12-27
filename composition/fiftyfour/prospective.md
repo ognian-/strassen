@@ -173,3 +173,7 @@ On the Abel family all two-slot projections can miss a five-way condition. The f
 * When pair additivity fails, test the full third alternating difference anyway. Predict that a charge computed only from single and double changes fails on some admissible triple.
 
 Keep multiplicities, simultaneous width, named interventions and the same contact and input-list conventions. Replay a surviving example on the full graph. An empty obstruction class is a result only after covering all candidate cones.
+
+### Geometric compression on resumption
+
+Adopt [the 56th assignment](../campaign54_plan.md#geometric-compression) with the [predeclared splits, instruments and forecasts](compression_plan.md). No held file has been scored for this study. Keep the five pilot checks as calibration. In particular a smaller sum of address lengths does not establish a smaller file.
