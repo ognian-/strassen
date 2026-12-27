@@ -65,3 +65,5 @@ To replay from the repository root run `python -B -m composition.campaign55 last
 ### Prospective test on the four archived supports
 
 Freeze the incidence test before using any scalar equations. On each of the four terminal seven-sets, take every prefix consisting of two disjoint edges from a surviving perfect matching. Two such prefixes with the same four vertices have the same residual unweighted graph. Predict that at least one such pair has different sets of accepted complete suffixes. The prediction fails if the accepted suffix set is determined by the four vertices alone on all four supports. As a positive control for a valid merge, retain the intersection of point and line requirements and the union of forbidden endpoints along with the vertices. Require exact agreement of suffix sets inside each refined class. This tests future acceptance in the incidence relaxation. Actual tensor feasibility is separately settled above.
+
+[Results and the exact incidence refinement](campaign55_incidencecost.md) include all seven cuts on each support.
