@@ -14,6 +14,17 @@ Every campaign report from LII onward ends with a
 
 ## Read first
 
+- [Campaign LIV](composition/campaign54.md) settles the [signed repayment question](composition/campaign54_stock.md)
+  for all 594 words and isolates [the choices that obstruct reordering](composition/campaign54_signedorder.md).
+  It narrows [four-copy extraction](composition/campaign54_wires.md) to 44–50,
+  proves a [sharp face bound for moving-centre walks](composition/campaign54_walkfaces.md),
+  illustrates [what happens when one marker is lost](composition/campaign54_walkfaces.html),
+  and separates [installed sensors from the bits needed to restore order](composition/campaign54_walkbits.md).
+  The [whole-file trials](composition/campaign54_files.md) compare exact retrieval and paid restarts.
+  See [all 56 results](composition/campaign54.md#recurring-results),
+  [reproduction](composition/fiftyfour/protocol.md),
+  [omissions](composition/campaign54.md#research-omissions-and-constraints)
+  and the [Campaign LV plan](composition/campaign55_plan.md).
 - [Campaign LIII](composition/campaign53.md) forces one merge to carry
   [live output at both endpoints](composition/campaign53_proofs.md).
   It gives [the exact product count at every edit budget](composition/campaign53_tradeoff.md)
