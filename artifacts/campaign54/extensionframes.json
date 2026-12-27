@@ -1,0 +1,133 @@
+[
+  {
+    "base": 2,
+    "polynomial": [1, 1],
+    "totals": {"field": 4, "minus_one": 0, "split": 6810, "coupled": 1080, "types": {"axis2": 1080, "axis1": 0, "mixed2": 0, "mixed1": 0}},
+    "field": 4,
+    "left_representatives": 1070,
+    "pair_representatives": 792,
+    "classes": [
+      {"relative": [1, 0, 0, 1], "conjugates": 1, "cycles": [1, 1, 1, 1, 1], "histogram": {"basis": 810, "coordinate": 100}, "total": 910, "examples": []},
+      {"relative": [2, 0, 0, 1], "conjugates": 20, "cycles": [1, 1, 3], "histogram": {"axis2": 18, "coordinate": 100}, "total": 118, "examples": ["50615 56345", "51065 54635"]},
+      {"relative": [1, 1, 0, 1], "conjugates": 15, "cycles": [1, 2, 2], "histogram": {"axis2": 48, "coordinate": 100}, "total": 148, "examples": ["06551 61554", "16550 46551"]},
+      {"relative": [0, 1, 1, 2], "conjugates": 12, "cycles": [5], "histogram": {"coordinate": 100}, "total": 100, "examples": []},
+      {"relative": [0, 1, 1, 3], "conjugates": 12, "cycles": [5], "histogram": {"coordinate": 100}, "total": 100, "examples": []}
+    ],
+    "all_relative": 7890,
+    "coupled": 1080
+  },
+  {
+    "base": 2,
+    "polynomial": [1, 1, 0],
+    "totals": {"field": 8, "minus_one": 0, "split": 3800244, "coupled": 557424, "types": {"axis2": 232848, "axis1": 211680, "mixed2": 84672, "mixed1": 28224}},
+    "field": 8,
+    "left_representatives": 6117132,
+    "pair_representatives": 99532,
+    "classes": [
+      {"relative": [1, 0, 0, 1], "conjugates": 1, "cycles": [1, 1, 1, 1, 1, 1, 1, 1, 1], "histogram": {"basis": 244020, "coordinate": 7056}, "total": 251076, "examples": []},
+      {
+        "relative": [2, 0, 0, 1],
+        "conjugates": 72,
+        "cycles": [1, 1, 7],
+        "histogram": {"axis1": 784, "axis2": 490, "coordinate": 7056, "mixed1": 98, "mixed2": 196},
+        "total": 8624,
+        "examples": ["9001A3AAA 9A4838AAA", "900AAA14A 9A6A4A88A"]
+      },
+      {
+        "relative": [3, 0, 0, 1],
+        "conjugates": 72,
+        "cycles": [1, 1, 7],
+        "histogram": {"axis1": 784, "axis2": 490, "coordinate": 7056, "mixed1": 98, "mixed2": 196},
+        "total": 8624,
+        "examples": ["900AA1A6A 9AA2A878A", "9010AAA5A 9A85A7A8A"]
+      },
+      {
+        "relative": [4, 0, 0, 1],
+        "conjugates": 72,
+        "cycles": [1, 1, 7],
+        "histogram": {"axis1": 784, "axis2": 490, "coordinate": 7056, "mixed1": 98, "mixed2": 196},
+        "total": 8624,
+        "examples": ["900AA14AA 9AA3688AA", "9010AA7AA 9A8A2A83A"]
+      },
+      {
+        "relative": [1, 1, 0, 1],
+        "conjugates": 63,
+        "cycles": [1, 2, 2, 2, 2],
+        "histogram": {"axis1": 672, "axis2": 2016, "coordinate": 7056, "mixed1": 112, "mixed2": 672},
+        "total": 10528,
+        "examples": ["0A0A1AA79 A3A58AA89", "0A0AA14A9 A6A2A88A9"]
+      },
+      {"relative": [0, 1, 1, 1], "conjugates": 56, "cycles": [3, 3, 3], "histogram": {"coordinate": 7056}, "total": 7056, "examples": []},
+      {"relative": [0, 1, 1, 2], "conjugates": 56, "cycles": [9], "histogram": {"coordinate": 7056}, "total": 7056, "examples": []},
+      {"relative": [0, 1, 1, 4], "conjugates": 56, "cycles": [9], "histogram": {"coordinate": 7056}, "total": 7056, "examples": []},
+      {"relative": [0, 1, 1, 6], "conjugates": 56, "cycles": [9], "histogram": {"coordinate": 7056}, "total": 7056, "examples": []}
+    ],
+    "all_relative": 4357668,
+    "coupled": 557424
+  },
+  {
+    "base": 3,
+    "polynomial": [1, 0],
+    "totals": {"field": 9, "minus_one": 1, "split": 10996320, "coupled": 1513440, "types": {"axis2": 524160, "axis1": 604800, "mixed2": 257760, "mixed1": 126720}},
+    "field": 9,
+    "left_representatives": 24776340,
+    "pair_representatives": 239971,
+    "classes": [
+      {"relative": [1, 0, 0, 1], "conjugates": 1, "cycles": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1], "histogram": {"basis": 628320, "coordinate": 14400}, "total": 642720, "examples": []},
+      {
+        "relative": [2, 0, 0, 1],
+        "conjugates": 45,
+        "cycles": [1, 1, 2, 2, 2, 2],
+        "histogram": {"axis1": 1664, "axis2": 3968, "coordinate": 14400, "mixed1": 384, "mixed2": 2336},
+        "total": 22752,
+        "examples": ["01BABBABBB 19BABBABBB", "01BBABBBAB 19BBABBBAB"]
+      },
+      {
+        "relative": [3, 0, 0, 1],
+        "conjugates": 90,
+        "cycles": [1, 1, 4, 4],
+        "histogram": {"axis1": 1664, "axis2": 768, "coordinate": 14400, "mixed1": 384, "mixed2": 416},
+        "total": 17632,
+        "examples": ["A00BB1B2BB ABB5B979BB", "A01B0BB3BB AB98B7B9BB"]
+      },
+      {
+        "relative": [4, 0, 0, 1],
+        "conjugates": 90,
+        "cycles": [1, 1, 8],
+        "histogram": {"axis1": 1536, "axis2": 768, "coordinate": 14400, "mixed1": 256, "mixed2": 384},
+        "total": 17344,
+        "examples": ["A001B3BBBB ABB919BB7B", "A00BBB13BB ABBB7B991B"]
+      },
+      {
+        "relative": [7, 0, 0, 1],
+        "conjugates": 90,
+        "cycles": [1, 1, 8],
+        "histogram": {"axis1": 1536, "axis2": 768, "coordinate": 14400, "mixed1": 256, "mixed2": 384},
+        "total": 17344,
+        "examples": ["A0016BBBBB ABB991B4BB", "A00BBB1B6B ABBBB4919B"]
+      },
+      {
+        "relative": [1, 1, 0, 1],
+        "conjugates": 80,
+        "cycles": [1, 3, 3, 3],
+        "histogram": {"axis1": 1296, "coordinate": 14400, "mixed1": 360},
+        "total": 16056,
+        "examples": ["00B1BBBB7A B769BBBB9A", "00BB1BB3BA B57B9BB9BA"]
+      },
+      {"relative": [0, 1, 1, 4], "conjugates": 72, "cycles": [5, 5], "histogram": {"coordinate": 14400}, "total": 14400, "examples": []},
+      {"relative": [0, 1, 1, 5], "conjugates": 72, "cycles": [5, 5], "histogram": {"coordinate": 14400}, "total": 14400, "examples": []},
+      {
+        "relative": [0, 1, 4, 0],
+        "conjugates": 36,
+        "cycles": [2, 2, 2, 2, 2],
+        "histogram": {"axis2": 3840, "coordinate": 14400, "mixed2": 1280},
+        "total": 19520,
+        "examples": ["01ABBBBABB B9ABBBBAB8", "01BAABBBBB B9BAABBBB8"]
+      },
+      {"relative": [0, 1, 4, 1], "conjugates": 72, "cycles": [10], "histogram": {"coordinate": 14400}, "total": 14400, "examples": []},
+      {"relative": [0, 1, 4, 5], "conjugates": 72, "cycles": [10], "histogram": {"coordinate": 14400}, "total": 14400, "examples": []}
+    ],
+    "all_relative": 12509760,
+    "coupled": 1513440
+  }
+]

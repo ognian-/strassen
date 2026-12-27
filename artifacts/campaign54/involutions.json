@@ -1,0 +1,342 @@
+[
+  {
+    "field": 3,
+    "minus_one": -1,
+    "split": 444,
+    "coupled": 48,
+    "types": {"axis2": 48, "axis1": 0, "mixed2": 0, "mixed1": 0},
+    "by_class": [
+      {"relative": [1, 0, 0, 1], "conjugates": 1, "histogram": {"coordinate": 16, "basis": 60}},
+      {"relative": [2, 0, 0, 1], "conjugates": 6, "histogram": {"coordinate": 16, "axis2": 8}, "symmetric_difference": 0, "normalized": 4},
+      {"relative": [1, 1, 0, 1], "conjugates": 8, "histogram": {"coordinate": 16}, "symmetric_difference": 0, "normalized": 0},
+      {"relative": [0, 1, 1, 1], "conjugates": 6, "histogram": {"coordinate": 16}, "symmetric_difference": 0, "normalized": 0},
+      {"relative": [0, 1, 2, 0], "conjugates": 3, "histogram": {"coordinate": 16}, "symmetric_difference": 0, "normalized": 0}
+    ]
+  },
+  {
+    "field": 5,
+    "minus_one": 1,
+    "split": 53320,
+    "coupled": 9000,
+    "types": {"axis2": 7200, "axis1": 1440, "mixed2": 360, "mixed1": 0},
+    "by_class": [
+      {"relative": [1, 0, 0, 1], "conjugates": 1, "histogram": {"coordinate": 400, "basis": 5320}},
+      {"relative": [2, 0, 0, 1], "conjugates": 30, "histogram": {"coordinate": 400, "axis2": 64}, "symmetric_difference": 0, "normalized": 16},
+      {"relative": [4, 0, 0, 1], "conjugates": 15, "histogram": {"coordinate": 400, "axis2": 224, "mixed2": 24, "axis1": 32}, "symmetric_difference": 0, "normalized": 70},
+      {"relative": [1, 1, 0, 1], "conjugates": 24, "histogram": {"coordinate": 400, "axis1": 40}, "symmetric_difference": 0, "normalized": 10},
+      {"relative": [0, 1, 1, 2], "conjugates": 20, "histogram": {"coordinate": 400}, "symmetric_difference": 0, "normalized": 0},
+      {"relative": [0, 1, 2, 0], "conjugates": 10, "histogram": {"coordinate": 400, "axis2": 192}, "symmetric_difference": 0, "normalized": 48},
+      {"relative": [0, 1, 2, 2], "conjugates": 20, "histogram": {"coordinate": 400}, "symmetric_difference": 0, "normalized": 0}
+    ]
+  },
+  {
+    "field": 7,
+    "minus_one": -1,
+    "split": 1136856,
+    "coupled": 179424,
+    "types": {"axis2": 90720, "axis1": 60480, "mixed2": 24192, "mixed1": 4032},
+    "by_class": [
+      {"relative": [1, 0, 0, 1], "conjugates": 1, "histogram": {"coordinate": 3136, "basis": 83160}},
+      {
+        "relative": [2, 0, 0, 1],
+        "conjugates": 56,
+        "histogram": {"coordinate": 3136, "axis2": 288, "mixed2": 90, "axis1": 360, "mixed1": 36},
+        "symmetric_difference": 0,
+        "normalized": 129,
+        "four_points": [[0], 4, [[1, 2], [3, 3], [4, 4], [6, 5]]]
+      },
+      {"relative": [3, 0, 0, 1], "conjugates": 56, "histogram": {"coordinate": 3136, "axis2": 288, "mixed2": 72, "axis1": 288}, "symmetric_difference": 0, "normalized": 108},
+      {"relative": [6, 0, 0, 1], "conjugates": 28, "histogram": {"coordinate": 3136, "axis2": 1224, "mixed2": 432, "axis1": 288}, "symmetric_difference": 0, "normalized": 324},
+      {
+        "relative": [1, 1, 0, 1],
+        "conjugates": 48,
+        "histogram": {"coordinate": 3136, "axis1": 336, "mixed1": 42},
+        "symmetric_difference": 0,
+        "normalized": 63,
+        "four_points": [[7], 0, [[0, 0], [1, 6], [2, 5], [3, 4]]]
+      },
+      {"relative": [0, 1, 1, 1], "conjugates": 42, "histogram": {"coordinate": 3136}, "symmetric_difference": 0, "normalized": 0},
+      {"relative": [0, 1, 1, 3], "conjugates": 42, "histogram": {"coordinate": 3136}, "symmetric_difference": 0, "normalized": 0},
+      {"relative": [0, 1, 3, 0], "conjugates": 21, "histogram": {"coordinate": 3136, "axis2": 1152, "mixed2": 144}, "symmetric_difference": 0, "normalized": 216},
+      {"relative": [0, 1, 3, 1], "conjugates": 42, "histogram": {"coordinate": 3136}, "symmetric_difference": 0, "normalized": 0}
+    ]
+  },
+  {
+    "field": 11,
+    "minus_one": -1,
+    "split": 67019700,
+    "coupled": 8038800,
+    "types": {"axis2": 2019600, "axis1": 3326400, "mixed2": 1478400, "mixed1": 1214400},
+    "by_class": [
+      {"relative": [1, 0, 0, 1], "conjugates": 1, "histogram": {"coordinate": 48400, "basis": 3131700}},
+      {
+        "relative": [2, 0, 0, 1],
+        "conjugates": 132,
+        "histogram": {"coordinate": 48400, "axis2": 1600, "mixed2": 1200, "axis1": 4800, "mixed1": 1600},
+        "normalized": 920,
+        "four_points": [[0], 10, [[1, 10], [3, 7], [4, 8], [6, 9]]]
+      },
+      {
+        "relative": [3, 0, 0, 1],
+        "conjugates": 132,
+        "histogram": {"coordinate": 48400, "axis2": 1600, "mixed2": 1250, "axis1": 5000, "mixed1": 1900},
+        "normalized": 975,
+        "four_points": [[0], 10, [[1, 10], [2, 5], [4, 8], [6, 9]]]
+      },
+      {
+        "relative": [5, 0, 0, 1],
+        "conjugates": 132,
+        "histogram": {"coordinate": 48400, "axis2": 1600, "mixed2": 1250, "axis1": 5000, "mixed1": 1900},
+        "normalized": 975,
+        "four_points": [[0], 4, [[1, 3], [2, 7], [4, 9], [6, 6]]]
+      },
+      {
+        "relative": [7, 0, 0, 1],
+        "conjugates": 132,
+        "histogram": {"coordinate": 48400, "axis2": 1600, "mixed2": 1200, "axis1": 4800, "mixed1": 1600},
+        "normalized": 920,
+        "four_points": [[0], 7, [[1, 8], [3, 10], [4, 2], [6, 5]]]
+      },
+      {
+        "relative": [10, 0, 0, 1],
+        "conjugates": 66,
+        "histogram": {"coordinate": 48400, "axis2": 9800, "mixed2": 8000, "axis1": 4800, "mixed1": 1600},
+        "normalized": 2420,
+        "four_points": [[0], 1, [[1, 1], [4, 3], [5, 9], [6, 2]]]
+      },
+      {"relative": [1, 1, 0, 1], "conjugates": 120, "histogram": {"coordinate": 48400, "axis1": 3520, "mixed1": 1540}, "normalized": 506, "four_points": [[11], 9, [[0, 9], [1, 8], [2, 7], [3, 6]]]},
+      {"relative": [0, 1, 1, 2], "conjugates": 110, "histogram": {"coordinate": 48400}, "normalized": 0},
+      {"relative": [0, 1, 1, 3], "conjugates": 110, "histogram": {"coordinate": 48400}, "normalized": 0},
+      {"relative": [0, 1, 1, 5], "conjugates": 110, "histogram": {"coordinate": 48400}, "normalized": 0},
+      {"relative": [0, 1, 2, 0], "conjugates": 55, "histogram": {"coordinate": 48400, "axis2": 9600, "mixed2": 5520}, "normalized": 1512},
+      {"relative": [0, 1, 2, 3], "conjugates": 110, "histogram": {"coordinate": 48400}, "normalized": 0},
+      {"relative": [0, 1, 2, 4], "conjugates": 110, "histogram": {"coordinate": 48400}, "normalized": 0}
+    ]
+  },
+  {
+    "field": 13,
+    "minus_one": 1,
+    "split": 301263144,
+    "coupled": 31731336,
+    "types": {"axis2": 6054048, "axis1": 12972960, "mixed2": 5890248, "mixed1": 6814080},
+    "by_class": [
+      {"relative": [1, 0, 0, 1], "conjugates": 1, "histogram": {"coordinate": 132496, "basis": 11891880}},
+      {
+        "relative": [2, 0, 0, 1],
+        "conjugates": 182,
+        "histogram": {"coordinate": 132496, "axis2": 2880, "mixed2": 2880, "axis1": 11520, "mixed1": 5760},
+        "normalized": 1920,
+        "four_points": [[0], 5, [[1, 8], [7, 3], [9, 11], [10, 6]]]
+      },
+      {
+        "relative": [3, 0, 0, 1],
+        "conjugates": 182,
+        "histogram": {"coordinate": 132496, "axis2": 2880, "mixed2": 2952, "axis1": 11808, "mixed1": 6336},
+        "normalized": 1998,
+        "four_points": [[0], 7, [[1, 2], [7, 4], [8, 10], [9, 6]]]
+      },
+      {
+        "relative": [4, 0, 0, 1],
+        "conjugates": 182,
+        "histogram": {"coordinate": 132496, "axis2": 2880, "mixed2": 2952, "axis1": 11808, "mixed1": 6336},
+        "normalized": 1998,
+        "four_points": [[0], 1, [[1, 1], [7, 2], [8, 5], [9, 3]]]
+      },
+      {
+        "relative": [5, 0, 0, 1],
+        "conjugates": 182,
+        "histogram": {"coordinate": 132496, "axis2": 2880, "mixed2": 2880, "axis1": 11520, "mixed1": 5760},
+        "normalized": 1920,
+        "four_points": [[0], 7, [[1, 2], [7, 4], [9, 6], [10, 8]]]
+      },
+      {
+        "relative": [6, 0, 0, 1],
+        "conjugates": 182,
+        "histogram": {"coordinate": 132496, "axis2": 2880, "mixed2": 2880, "axis1": 11520, "mixed1": 5760},
+        "normalized": 1920,
+        "four_points": [[0], 11, [[1, 6], [7, 12], [9, 5], [10, 11]]]
+      },
+      {
+        "relative": [12, 0, 0, 1],
+        "conjugates": 91,
+        "histogram": {"coordinate": 132496, "axis2": 20448, "mixed2": 21816, "axis1": 11808, "mixed1": 6336},
+        "normalized": 5034,
+        "four_points": [[0], 4, [[1, 10], [7, 7], [9, 4], [11, 8]]]
+      },
+      {"relative": [1, 1, 0, 1], "conjugates": 168, "histogram": {"coordinate": 132496, "axis1": 7800, "mixed1": 4680}, "normalized": 1040, "four_points": [[13], 10, [[0, 10], [1, 9], [2, 8], [3, 7]]]},
+      {"relative": [0, 1, 1, 1], "conjugates": 156, "histogram": {"coordinate": 132496}, "normalized": 0},
+      {"relative": [0, 1, 1, 2], "conjugates": 156, "histogram": {"coordinate": 132496}, "normalized": 0},
+      {"relative": [0, 1, 1, 4], "conjugates": 156, "histogram": {"coordinate": 132496}, "normalized": 0},
+      {"relative": [0, 1, 2, 0], "conjugates": 78, "histogram": {"coordinate": 132496, "axis2": 20160, "mixed2": 16128}, "normalized": 3024},
+      {"relative": [0, 1, 2, 4], "conjugates": 156, "histogram": {"coordinate": 132496}, "normalized": 0},
+      {"relative": [0, 1, 2, 5], "conjugates": 156, "histogram": {"coordinate": 132496}, "normalized": 0},
+      {"relative": [0, 1, 2, 6], "conjugates": 156, "histogram": {"coordinate": 132496}, "normalized": 0}
+    ]
+  },
+  {
+    "field": 17,
+    "minus_one": 1,
+    "split": 3361117056,
+    "coupled": 281911680,
+    "types": {"axis2": 34076160, "axis1": 106928640, "mixed2": 49880448, "mixed1": 91026432},
+    "by_class": [
+      {"relative": [1, 0, 0, 1], "conjugates": 1, "histogram": {"coordinate": 665856, "basis": 101086080}},
+      {
+        "relative": [2, 0, 0, 1],
+        "conjugates": 306,
+        "histogram": {"coordinate": 665856, "axis2": 7168, "mixed2": 10880, "axis1": 43520, "mixed1": 37376},
+        "normalized": 6184,
+        "four_points": [[0], 7, [[1, 5], [6, 15], [7, 8], [9, 10]]]
+      },
+      {
+        "relative": [3, 0, 0, 1],
+        "conjugates": 306,
+        "histogram": {"coordinate": 665856, "axis2": 7168, "mixed2": 10752, "axis1": 43008, "mixed1": 35840},
+        "normalized": 6048,
+        "four_points": [[0], 5, [[1, 7], [6, 4], [9, 14], [13, 11]]]
+      },
+      {
+        "relative": [4, 0, 0, 1],
+        "conjugates": 306,
+        "histogram": {"coordinate": 665856, "axis2": 7168, "mixed2": 10880, "axis1": 43520, "mixed1": 37376},
+        "normalized": 6184,
+        "four_points": [[0], 4, [[1, 13], [6, 5], [7, 14], [9, 9]]]
+      },
+      {
+        "relative": [5, 0, 0, 1],
+        "conjugates": 306,
+        "histogram": {"coordinate": 665856, "axis2": 7168, "mixed2": 10752, "axis1": 43008, "mixed1": 35840},
+        "normalized": 6048,
+        "four_points": [[0], 7, [[1, 5], [6, 15], [9, 10], [13, 3]]]
+      },
+      {
+        "relative": [8, 0, 0, 1],
+        "conjugates": 306,
+        "histogram": {"coordinate": 665856, "axis2": 7168, "mixed2": 10880, "axis1": 43520, "mixed1": 37376},
+        "normalized": 6184,
+        "four_points": [[0], 12, [[1, 10], [6, 13], [7, 16], [9, 3]]]
+      },
+      {
+        "relative": [10, 0, 0, 1],
+        "conjugates": 306,
+        "histogram": {"coordinate": 665856, "axis2": 7168, "mixed2": 10752, "axis1": 43008, "mixed1": 35840},
+        "normalized": 6048,
+        "four_points": [[0], 13, [[1, 4], [6, 12], [9, 8], [13, 16]]]
+      },
+      {
+        "relative": [11, 0, 0, 1],
+        "conjugates": 306,
+        "histogram": {"coordinate": 665856, "axis2": 7168, "mixed2": 10752, "axis1": 43008, "mixed1": 35840},
+        "normalized": 6048,
+        "four_points": [[0], 9, [[1, 2], [6, 6], [9, 4], [13, 8]]]
+      },
+      {
+        "relative": [16, 0, 0, 1],
+        "conjugates": 153,
+        "histogram": {"coordinate": 665856, "axis2": 65024, "mixed2": 100992, "axis1": 43520, "mixed1": 37376},
+        "normalized": 15432,
+        "four_points": [[0], 7, [[1, 5], [3, 13], [6, 15], [9, 10]]]
+      },
+      {"relative": [1, 1, 0, 1], "conjugates": 288, "histogram": {"coordinate": 665856, "axis1": 26656, "mixed1": 24752}, "normalized": 3213, "four_points": [[17], 12, [[0, 12], [1, 11], [2, 10], [3, 9]]]},
+      {"relative": [0, 1, 1, 1], "conjugates": 272, "histogram": {"coordinate": 665856}, "normalized": 0},
+      {"relative": [0, 1, 1, 4], "conjugates": 272, "histogram": {"coordinate": 665856}, "normalized": 0},
+      {"relative": [0, 1, 1, 5], "conjugates": 272, "histogram": {"coordinate": 665856}, "normalized": 0},
+      {"relative": [0, 1, 1, 6], "conjugates": 272, "histogram": {"coordinate": 665856}, "normalized": 0},
+      {"relative": [0, 1, 3, 0], "conjugates": 136, "histogram": {"coordinate": 665856, "axis2": 64512, "mixed2": 82944}, "normalized": 9216},
+      {"relative": [0, 1, 3, 4], "conjugates": 272, "histogram": {"coordinate": 665856}, "normalized": 0},
+      {"relative": [0, 1, 3, 5], "conjugates": 272, "histogram": {"coordinate": 665856}, "normalized": 0},
+      {"relative": [0, 1, 3, 6], "conjugates": 272, "histogram": {"coordinate": 665856}, "normalized": 0},
+      {"relative": [0, 1, 3, 7], "conjugates": 272, "histogram": {"coordinate": 665856}, "normalized": 0}
+    ]
+  },
+  {
+    "field": 19,
+    "minus_one": -1,
+    "split": 9134672940,
+    "coupled": 693534960,
+    "types": {"axis2": 69070320, "axis1": 251164800, "mixed2": 118195200, "mixed1": 255104640},
+    "by_class": [
+      {"relative": [1, 0, 0, 1], "conjugates": 1, "histogram": {"coordinate": 1299600, "basis": 245408940}},
+      {
+        "relative": [2, 0, 0, 1],
+        "conjugates": 380,
+        "histogram": {"coordinate": 1299600, "axis2": 10368, "mixed2": 18144, "axis1": 72576, "mixed1": 72576},
+        "normalized": 9648,
+        "four_points": [[0], 9, [[1, 17], [10, 15], [12, 3], [13, 13]]]
+      },
+      {
+        "relative": [3, 0, 0, 1],
+        "conjugates": 380,
+        "histogram": {"coordinate": 1299600, "axis2": 10368, "mixed2": 18144, "axis1": 72576, "mixed1": 72576},
+        "normalized": 9648,
+        "four_points": [[0], 4, [[1, 5], [10, 10], [12, 2], [13, 15]]]
+      },
+      {
+        "relative": [4, 0, 0, 1],
+        "conjugates": 380,
+        "histogram": {"coordinate": 1299600, "axis2": 10368, "mixed2": 18306, "axis1": 73224, "mixed1": 74844},
+        "normalized": 9819,
+        "four_points": [[0], 5, [[1, 4], [5, 16], [10, 8], [13, 12]]]
+      },
+      {
+        "relative": [6, 0, 0, 1],
+        "conjugates": 380,
+        "histogram": {"coordinate": 1299600, "axis2": 10368, "mixed2": 18306, "axis1": 73224, "mixed1": 74844},
+        "normalized": 9819,
+        "four_points": [[0], 17, [[1, 9], [5, 17], [10, 18], [13, 8]]]
+      },
+      {
+        "relative": [7, 0, 0, 1],
+        "conjugates": 380,
+        "histogram": {"coordinate": 1299600, "axis2": 10368, "mixed2": 18306, "axis1": 73224, "mixed1": 74844},
+        "normalized": 9819,
+        "four_points": [[0], 13, [[1, 3], [5, 12], [10, 6], [13, 9]]]
+      },
+      {
+        "relative": [8, 0, 0, 1],
+        "conjugates": 380,
+        "histogram": {"coordinate": 1299600, "axis2": 10368, "mixed2": 18144, "axis1": 72576, "mixed1": 72576},
+        "normalized": 9648,
+        "four_points": [[0], 14, [[1, 15], [10, 11], [12, 6], [13, 7]]]
+      },
+      {
+        "relative": [9, 0, 0, 1],
+        "conjugates": 380,
+        "histogram": {"coordinate": 1299600, "axis2": 10368, "mixed2": 18306, "axis1": 73224, "mixed1": 74844},
+        "normalized": 9819,
+        "four_points": [[0], 16, [[1, 6], [5, 5], [10, 12], [13, 18]]]
+      },
+      {
+        "relative": [14, 0, 0, 1],
+        "conjugates": 380,
+        "histogram": {"coordinate": 1299600, "axis2": 10368, "mixed2": 18144, "axis1": 72576, "mixed1": 72576},
+        "normalized": 9648,
+        "four_points": [[0], 13, [[1, 3], [10, 6], [12, 5], [13, 9]]]
+      },
+      {
+        "relative": [18, 0, 0, 1],
+        "conjugates": 190,
+        "histogram": {"coordinate": 1299600, "axis2": 104328, "mixed2": 186624, "axis1": 72576, "mixed1": 72576},
+        "normalized": 24228,
+        "four_points": [[0], 4, [[1, 5], [2, 12], [10, 10], [13, 15]]]
+      },
+      {
+        "relative": [1, 1, 0, 1],
+        "conjugates": 360,
+        "histogram": {"coordinate": 1299600, "axis1": 43776, "mixed1": 47880},
+        "normalized": 5092,
+        "four_points": [[19], 13, [[0, 13], [1, 12], [2, 11], [3, 10]]]
+      },
+      {"relative": [0, 1, 1, 2], "conjugates": 342, "histogram": {"coordinate": 1299600}, "normalized": 0},
+      {"relative": [0, 1, 1, 3], "conjugates": 342, "histogram": {"coordinate": 1299600}, "normalized": 0},
+      {"relative": [0, 1, 1, 5], "conjugates": 342, "histogram": {"coordinate": 1299600}, "normalized": 0},
+      {"relative": [0, 1, 1, 6], "conjugates": 342, "histogram": {"coordinate": 1299600}, "normalized": 0},
+      {"relative": [0, 1, 1, 7], "conjugates": 342, "histogram": {"coordinate": 1299600}, "normalized": 0},
+      {"relative": [0, 1, 2, 0], "conjugates": 171, "histogram": {"coordinate": 1299600, "axis2": 103680, "mixed2": 159840}, "normalized": 14640},
+      {"relative": [0, 1, 2, 2], "conjugates": 342, "histogram": {"coordinate": 1299600}, "normalized": 0},
+      {"relative": [0, 1, 2, 5], "conjugates": 342, "histogram": {"coordinate": 1299600}, "normalized": 0},
+      {"relative": [0, 1, 2, 8], "conjugates": 342, "histogram": {"coordinate": 1299600}, "normalized": 0},
+      {"relative": [0, 1, 2, 9], "conjugates": 342, "histogram": {"coordinate": 1299600}, "normalized": 0}
+    ]
+  }
+]
