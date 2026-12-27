@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Six places on the Ulam spiral · LV</title>
+<style>
+:root{
+ --paper:#f6f5ee;--ink:#193337;--muted:#50686a;--panel:#fffffb;--teal:#00665b;--green:#dceee5;
+ --clay:#ab4322;--peach:#fce8d7;--line:#c9d4cd;--fog:#eaf0ec;
+ font:16px/1.45 system-ui,sans-serif;font-variant-numeric:tabular-nums;color:var(--ink);background:var(--paper)
+}
+*{box-sizing:border-box}
+body{max-width:1160px;margin:auto;padding:clamp(14px,3vw,34px)}
+h1,h2,p{margin:0}
+h1,h2,.big{font-family:Georgia,"Times New Roman",serif;font-weight:450;line-height:1.12;letter-spacing:-.03em}
+h1{font-size:clamp(2rem,4vw,3rem);margin:.3rem 0}
+h2{font-size:1.5rem}
+p{color:var(--muted)}
+small,.hint{color:var(--muted);font-size:.875rem}
+.kicker{font-size:.73rem;font-weight:750;color:var(--teal);letter-spacing:.11em;text-transform:uppercase}
+header,.row,.keys,.steps,.legend,.pair,.summary{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+header,.row,.summary{justify-content:space-between}
+header{margin-bottom:20px;align-items:end}
+button,select{cursor:pointer;color:var(--ink);font:inherit;font-weight:600;background:var(--panel);
+ border:1px solid var(--line);border-radius:8px;min-height:38px;padding:5px 12px}
+button:hover,select:hover{border-color:var(--teal);color:var(--teal)}
+button[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:white}
+:focus-visible{outline:3px solid #345fbe;outline-offset:3px}
+button:disabled{opacity:.42;cursor:default}
+.keys,.steps{gap:5px}
+.examples{display:grid;gap:5px}
+.controls{display:grid;grid-template-columns:auto 1fr 1fr auto;align-items:end;gap:clamp(15px,3vw,36px);
+ padding:12px 0 16px;border:solid var(--line);border-width:1px 0;margin-bottom:16px}
+.controls label,.controls .row,.controls .label{font-size:.9rem;font-weight:650}
+.controls label[for=mark],.controls .label{display:block;margin-bottom:4px}
+select{max-width:100%}
+output{color:var(--teal);font-weight:750}
+.steps{flex-wrap:nowrap}
+.steps button{width:37px;padding:3px;font-size:1.14rem}
+input[type=range]{accent-color:var(--teal);cursor:pointer;min-width:30px;width:100%;margin:0}
+main{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+figure,.card{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:13px;
+ min-width:0;padding:clamp(12px,1.8vw,20px)}
+figure{display:flex;flex-direction:column;justify-content:space-between}
+svg{display:block;width:100%;margin:auto;max-width:500px;touch-action:manipulation}
+svg text{font:600 16px system-ui;text-anchor:middle;dominant-baseline:central;fill:var(--ink)}
+svg .point{cursor:pointer}
+svg .point:hover circle{stroke:#875800;stroke-width:3}
+svg .mark{fill:var(--teal);font-weight:760}
+svg .slot{font-size:17px;font-weight:780}
+svg .on{fill:white}
+svg .pale{fill:#637574;font-weight:500}
+svg .tiny{font-size:14px}
+.legend{gap:8px 18px;font-size:.83rem;color:var(--muted);margin:7px 0}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.dot{width:12px;height:12px;border:2px solid var(--teal);border-radius:50%}
+.dot.filled{background:var(--teal)}
+.dash{width:20px;border-top:2px dashed var(--clay)}
+#same:disabled{opacity:1;color:var(--muted);background:var(--fog)}
+#same{margin-top:11px;font-size:.88rem;color:var(--teal);background:var(--green);border-color:transparent}
+.meter{display:grid;grid-template-columns:repeat(3,1fr);border-radius:9px;background:var(--green);padding:11px 0}
+.meter div{text-align:center;border-right:1px solid #abc8bd}
+.meter div:last-child{border:0}
+.big{display:block;color:var(--teal);font-size:1.8rem}
+
+table{width:100%;margin:12px 0;border-spacing:0;border-collapse:collapse;font-size:.94rem}
+th,td{text-align:center;padding:6px 1px;border-bottom:1px solid var(--fog)}
+th{font-size:.83rem;color:var(--muted);font-weight:620}
+th:first-child{text-align:left;padding-left:6px;min-width:100px}
+tr.active{background:var(--green)}
+td.zero{color:var(--clay);font-weight:730;background:var(--peach)}
+td b{display:inline-block;border-radius:6px;color:white;background:var(--teal);width:23px}
+td.number{font-weight:700}
+.card h2{margin-bottom:12px}
+.pairs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0}
+.pair{justify-content:center;gap:8px;background:var(--fog);border-radius:8px;padding:9px 3px}
+.pair.blocked{background:var(--peach)}
+.pair.full{background:var(--green)}
+.pair span{border:2px solid var(--teal);border-radius:50%;background:white;color:var(--teal);width:26px;
+ height:26px;display:grid;place-items:center;font-size:.85rem;font-weight:700}
+.pair .hit{background:var(--teal);color:white}
+.pair strong{font-size:.85rem}
+.note{display:grid;gap:7px;font-size:.93rem}
+.note b{color:var(--ink)}
+#mod{padding:10px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+#sign{min-height:2.9em}
+details{margin-top:16px;border-top:1px solid var(--line);padding:14px 0 0}
+summary{cursor:pointer;font-weight:650;color:var(--teal)}
+details p{max-width:90ch;margin:9px 0}
+@media(max-width:900px){
+ main{grid-template-columns:1fr}figure,.card{width:100%;max-width:620px;margin:auto}
+ .controls{grid-template-columns:1fr 1fr;gap:12px 22px}
+ .controls>div:last-child{grid-row:1;grid-column:2}
+ header{align-items:center}
+ .examples{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+}
+@media(max-width:500px){
+ .controls{gap:10px;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+ .steps button{min-height:34px;width:32px}
+ .steps{gap:2px}
+ .controls .row,.controls label,select{font-size:.82rem}
+ .controls .row{gap:2px}
+ select{padding:3px}
+ th:first-child{min-width:76px;padding-left:2px}
+ th,td{font-size:.75rem}
+ td b{width:18px}
+ .pair{gap:4px}
+ .pair strong{width:100%;text-align:center}
+ .big{font-size:1.55rem}
+ h2{font-size:1.32rem}
+ .meter small{font-size:.76rem}
+}
+</style>
+</head>
+<body>
+<header>
+ <div>
+  <div class="kicker">Campaign LV · Square spiral</div>
+  <h1>Six places on the Ulam spiral</h1>
+  <p>Move six equally spaced sites around a ring. Which opposite pairs light up?</p>
+ </div>
+ <div class="examples">
+  <small>Next three-prime example</small>
+  <div class="keys" role="group" aria-label="Next prime example by signed diameter">
+   <button data-z="-1">Z = −1</button><button data-z="0">Z = 0</button><button data-z="1">Z = +1</button>
+  </div>
+ </div>
+</header>
+<section class="controls" aria-label="Spiral controls">
+ <div>
+  <span class="label">Centre c</span>
+  <div class="keys" role="group" aria-label="Central integer">
+   <button data-c="1" aria-pressed="true">1</button><button data-c="2" aria-pressed="false">2</button>
+  </div>
+ </div>
+ <div>
+  <div class="row"><label for="radius">Radius r</label><output id="rVal" for="radius">3</output></div>
+  <div class="steps"><button data-step="radius" value="-1" aria-label="Smaller radius">−</button>
+   <input type="range" min="3" max="24" step="3" value="3" id="radius">
+   <button data-step="radius" value="1" aria-label="Larger radius">+</button></div>
+ </div>
+ <div>
+  <div class="row"><label for="offset">Start j</label><output id="jVal" for="offset">2 / 4</output></div>
+  <div class="steps"><button data-step="offset" value="-1" aria-label="Previous start">−</button>
+   <input type="range" min="1" max="4" value="2" id="offset">
+   <button data-step="offset" value="1" aria-label="Next start">+</button></div>
+ </div>
+ <div>
+  <label for="mark">Mark sites by</label>
+  <select id="mark">
+   <option value="prime">Prime</option><option value="bit">Third binary digit</option>
+   <option value="parity">Third parity</option><option value="split">First split parity</option>
+  </select>
+ </div>
+</section>
+<noscript>Enable JavaScript to move the six sites and compare marks.</noscript>
+<main>
+ <figure>
+  <div class="row"><h2 id="boardTitle">Ring 3</h2><small id="range"></small></div>
+  <svg id="board" viewBox="0 0 510 510" role="img" aria-labelledby="boardTitle" aria-describedby="caption"></svg>
+  <figcaption id="caption">
+   <div class="legend">
+    <span><i class="dot filled"></i>Marked</span>
+    <span><i class="dot"></i>Unmarked</span>
+    <span id="blocked"><i class="dash"></i>Multiple-of-3 pair</span>
+   </div>
+   <p class="hint">Choose a perimeter site to move the group. Circles show slot numbers 0–5. Outer labels show the integers.</p>
+   <button id="same">Keep labels at the other centre</button>
+  </figcaption>
+ </figure>
+ <section class="card" aria-labelledby="readings">
+  <h2 id="readings">Six readings in ring order</h2>
+  <div class="meter" aria-live="polite" aria-atomic="true">
+   <div><small>Step h</small><span class="big" id="step"></span></div>
+   <div><small>Weight</small><span class="big" id="weight"></span></div>
+   <div><small>Diameter Z</small><span class="big" id="z"></span></div>
+  </div>
+  <table id="readout" aria-label="Marks on each of the six addresses"></table>
+  <div class="pairs" id="pairs"></div>
+  <div class="note" aria-live="polite">
+   <p id="sign"></p>
+   <p id="mod"></p>
+   <p id="bits"></p>
+  </div>
+ </section>
+</main>
+<details>
+ <summary>How are the addresses, marks and signs calculated?</summary>
+ <p><b>Addresses.</b> Put c at the centre, then move east, north, west and south in an expanding spiral. On ring r = 3k the first site lies just above the southeast corner. Number the perimeter from 1 to 8r. With h = 4k, slot i is at position j + ih, so its label is (2r − 1)² + c − 1 + j + ih. The h choices of j partition the ring. Equal spacing refers to steps along the perimeter.</p>
+ <p><b>Two centre changes.</b> Use the centre buttons to keep the six positions fixed and change their labels. To keep the labels instead, change c from 1 to 2 and decrease j by one. This moves every site one step back around the ring. At c = 1 only even starts j can contain primes, so all such groups survive. The departing group at j = 1 and the incoming group at j = h are both entirely even.</p>
+ <p><b>Marks.</b> Read each integer n independently. The third binary digit d₂ is the coefficient of 4. For parity use T(n) = n/2 on even n and (3n + 1)/2 on odd n. Parity pₜ is T applied t times, read modulo 2. Thus p₀ is the starting parity and p₂ the third parity.</p>
+ <p><b>First split.</b> Write h = 2<sup>q</sup> times an odd number. The six integers share q low binary digits and q initial parities. Each common shortcut step divides their differences by two, multiplying by three first on odd steps. After q steps the successive differences are odd, so p<sub>q</sub> alternates. Digit q alternates as well. The two alternating sequences may start differently.</p>
+ <p><b>Signed diameter.</b> Each opposite pair Dₐ contains slots a and a + 3. At weight three, Z = 0 if all pairs have one mark. Otherwise let a be the full pair and b the one-mark pair. Read 0 → 1 → 2 → 0 cyclically. If a follows b then Z = +1. If a precedes b then Z = −1.</p>
+</details>
+<script>
+"use strict";
+const byId=id=>document.getElementById(id);
+const radius=byId("radius"), offset=byId("offset"), mark=byId("mark");
+const teal="#00665b", rust="#ab4322";
+let centre=1;
+const prime = new Uint8Array((2*Number(radius.max)+1)**2+2).fill(1,2);
+for(let p=2;p*p<prime.length;p++){
+ if(prime[p]) for(let m=p*p;m<prime.length;m+=p) prime[m]=0;
+}
+function parity(n,q){
+ for(let t=0;t<q;t++) n=n%2?(3*n+1)/2:n/2;
+ return n%2;
+}
+function reading(c,r,j,mode){
+ const k=r/3,h=4*k,q=Math.log2(h&-h),first=(2*r-1)**2+c;
+ const sites=Array.from({length:6},(_,i)=>{
+  const n=first+j-1+i*h;
+  return {i,n,prime:prime[n],residue:n%3,bit:(n>>2)&1,parity:parity(n,2),split:parity(n,q)};
+ });
+ const flags=sites.map(site=>site[mode]);
+ const weight=flags.reduce((s,x)=>s+x,0);
+ const pairs=flags.slice(0,3).map((u,i)=>u+flags[i+3]);
+ const a=pairs.indexOf(2), b=pairs.indexOf(1);
+ const z=weight!==3?null:a<0?0:(a-b+3)%3===1?1:-1;
+ return {c,r,k,h,q,j,mode,first,sites,flags,weight,pairs,a,b,z};
+}
+
+// Generate every lattice point by walking the spiral, independently of the address formula.
+function walk(r){
+ const points=[[0,0]], dirs=[[1,0],[0,1],[-1,0],[0,-1]];
+ let x=0,y=0;
+ for(let side=0;points.length<(2*r+1)**2;side++){
+  const [dx,dy]=dirs[side%4];
+  for(let n=0;n<1+Math.floor(side/2)&&points.length<(2*r+1)**2;n++){
+   x+=dx; y+=dy; points.push([x,y]);
+  }
+ }
+ return points;
+}
+const circle=(x,y,r,fill,edge="none",width=1)=>
+ '<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+fill+'" stroke="'+edge+'" stroke-width="'+width+'"/>';
+const textAt=(x,y,s,cls="")=>'<text x="'+x+'" y="'+y+'" class="'+cls+'">'+s+'</text>';
+function draw(data){
+ const {r,c,h,first,mode,sites,pairs,flags}=data;
+ const origin=255,d=191/r;
+ const points=walk(r).map(([x,y])=>[origin+d*x,origin-d*y]);
+ const xy=n=>points[n-c];
+ const selected=sites.map(site=>xy(site.n));
+ const layer=[];
+ layer.push('<path d="M'+points.map(p=>p.join(",")).join("L")+'" stroke="#d7e2db" stroke-width="'+(r<9?2:1)+'" fill="none"/>');
+ layer.push('<rect x="64" y="64" width="382" height="382" fill="none" stroke="#70928c" stroke-width="2.5"/>');
+ for(let i=0;i<3;i++){
+  const cut=mode==="prime"&&sites[i].residue===0;
+  const full=pairs[i]===2;
+  const [x,y]=selected[i],[X,Y]=selected[i+3];
+  layer.push('<line x1="'+x+'" y1="'+y+'" x2="'+X+'" y2="'+Y+'" stroke="'+
+   (cut?rust:full?teal:"#94ada7")+'" stroke-width="'+(full||cut?3:2)+'"'+(cut?' stroke-dasharray="7 5"':'')+'/>');
+ }
+ const labels=new Map(sites.map(site=>[site.n,site.i]));
+ for(let i=points.length-1;i>=0;i--){
+  const n=c+i,[x,y]=points[i],ring=n>=first;
+  const slot=labels.get(n);
+  const title='<title>Integer '+n+(ring?' · ring position '+(n-first+1):'')+'</title>';
+  if(slot!==undefined) continue;
+  let on=mode==="prime"?prime[n]:mode==="bit"?(n>>2)&1:parity(n,mode==="parity"?2:data.q);
+  if(ring)layer.push('<g class="point" data-j="'+((n-first)%h+1)+'">'+title);
+  if(i===0||r<=6){
+   const pointSize=r<=3?16:13;
+   layer.push(circle(x,y,i?pointSize:16,i?(on?"#dceee5":"#fffffb"):"#fff4cc",i?"none":"#bea44a"));
+   layer.push(textAt(x,y,n,(r>3?"tiny ":"")+(on?"mark":"pale")));
+  }else{
+   layer.push(circle(x,y,(on ? .32 : .18)*Math.min(d,17),on?teal:"#bccbc4"));
+  }
+  if(ring)layer.push("</g>");
+ }
+ for(let i=0;i<6;i++){
+  const [x,y]=selected[i],k=1+37/191;
+  const X=origin+(x-origin)*k,Y=origin+(y-origin)*k;
+  const on=flags[i];
+  layer.push('<g class="point" data-j="'+data.j+'"><title>Slot '+i+' · integer '+sites[i].n+'</title>');
+  layer.push(circle(x,y,16,on?teal:"#fff",teal,2.7),textAt(x,y,i,"slot "+(on?"on":"mark")));
+  layer.push(textAt(X,Y,sites[i].n,on?"mark":""),"</g>");
+ }
+ byId("board").innerHTML=layer.join("");
+}
+
+const sub=i=>"₀₁₂₃₄₅"[i];
+const signed=z=>z===null?"—":z===0?"0":z>0?"+1":"−1";
+function update(){
+ const r=Number(radius.value);
+ offset.max=4*r/3;
+ const j=Number(offset.value),mode=mark.value;
+ const data=reading(centre,r,j,mode);
+ const {c,k,h,q,first,sites,flags,weight,pairs,a,b,z}=data;
+ byId("rVal").textContent=r;
+ byId("jVal").textContent=j+" / "+h;
+ for(const el of document.querySelectorAll("[data-c]"))el.setAttribute("aria-pressed",Number(el.dataset.c)===c);
+ for(const el of document.querySelectorAll("[data-step]")){
+  const control=byId(el.dataset.step);
+  el.disabled=control.value===(el.value==="1"?control.max:control.min);
+ }
+ const same=byId("same"),otherJ=j+2*c-3;
+ same.disabled=otherJ<1||otherJ>h;
+ same.textContent=same.disabled?"Same labels would cross this ring’s boundary":"Keep labels at c = "+(3-c)+", j = "+otherJ;
+ byId("boardTitle").textContent="Ring "+r+" · k = "+k;
+ byId("range").textContent="Integers "+first+"–"+(first+8*r-1);
+ byId("step").textContent=h;
+ byId("weight").textContent=weight+" / 6";
+ byId("z").textContent=signed(z);
+ byId("blocked").style.display=mode==="prime"&&sites.some(s=>!s.residue)?"inline-flex":"none";
+ const tableRows=[
+  ["n","Integer"],["residue","n mod 3"],["prime","Prime"],["bit","Digit d₂"],
+  ["parity","Parity p₂"],["split","Split p"+sub(q)]
+ ];
+ byId("readout").innerHTML="<thead><tr><th>Slot i</th>"+sites.map(s=>'<th scope="col">'+s.i+'</th>').join("")+"</tr></thead><tbody>"+
+  tableRows.map(([key,title])=>'<tr class="'+(key===mode?"active":"")+'"><th scope="row">'+title+'</th>'+
+   sites.map(s=>{
+    if(key==="n")return '<td class="number">'+s.n+'</td>';
+    if(key==="residue")return '<td class="'+(s.residue?"":"zero")+'">'+s.residue+'</td>';
+    return "<td>"+(key===mode&&s[key]?"<b>1</b>":s[key])+"</td>";
+   }).join("")+"</tr>").join("")+"</tbody>";
+ byId("pairs").innerHTML=pairs.map((count,i)=>{
+  const cls=mode==="prime"&&!sites[i].residue?"blocked":count===2?"full":"";
+  return '<div class="pair '+cls+'"><strong>D'+sub(i)+'</strong>'+
+   [i,i+3].map(p=>'<span class="'+(flags[p]?"hit":"")+'">'+p+'</span>').join("")+'</div>';
+ }).join("");
+ byId("sign").innerHTML=z===null?"<b>Z needs exactly three marks.</b> Here the pairs hold "+pairs.join(", ")+" marks.":
+  z===0?"<b>Z = 0.</b> Each opposite pair has one mark. No diameter has two.":
+  "<b>Z = "+signed(z)+".</b> Full pair D"+sub(a)+(z>0?" follows ":" precedes ")+"one-mark pair D"+sub(b)+" in the cycle D₀ → D₁ → D₂ → D₀.";
+ const bad=sites.findIndex(s=>!s.residue);
+ byId("mod").innerHTML="<b>Prime restriction.</b> "+(k%3?
+  "Step "+h+" cycles through all three residues. Both sites of D"+sub(bad)+" are multiples of 3."+(sites[0].n%2?" A prime triple must fill one of the other pairs.":""):
+  "Step "+h+" is divisible by 3. "+(bad<0?"All six labels have residue "+sites[0].residue+". No pair is excluded by this test.":"All six labels are multiples of 3."))+
+  (sites[0].n%2?"":" All six are even, so none can be prime.");
+ const prefix=Array.from({length:q},(_,t)=>parity(first+j-1,t)).join("");
+ byId("bits").innerHTML="<b>First split at index "+q+".</b> All six parity histories start with "+prefix+". Then p"+sub(q)+" alternates. "+
+  (q===2?"This is the third parity.":"The third parity is still shared.")+" Indices start at 0.";
+ draw(data);
+}
+
+for(const e of [radius,offset,mark]) e.addEventListener("input",update);
+for(const button of document.querySelectorAll("[data-step]")){
+ button.addEventListener("click",()=>{
+  byId(button.dataset.step).stepUp(Number(button.value));
+  update();
+ });
+}
+for(const button of document.querySelectorAll("[data-c]")){
+ button.addEventListener("click",()=>{centre=Number(button.dataset.c);update()});
+}
+for(const button of document.querySelectorAll("[data-z]")){
+ button.addEventListener("click",()=>{
+  const choices=[];
+  for(let r=3;r<=Number(radius.max);r+=3){
+   for(let j=1;j<=4*r/3;j++){
+    if(reading(centre,r,j,"prime").z===Number(button.dataset.z))choices.push([r,j]);
+   }
+  }
+  const [r,j]=choices.find(([R,J])=>R>Number(radius.value)||(R===Number(radius.value)&&J>Number(offset.value)))||choices[0];
+  radius.value=r;
+  offset.max=4*r/3;
+  offset.value=j;
+  mark.value="prime";
+  update();
+ });
+}
+byId("same").addEventListener("click",()=>{
+ offset.value=Number(offset.value)+2*centre-3;
+ centre=3-centre;
+ update();
+});
+byId("board").addEventListener("click",event=>{
+ const selected=event.target.closest("[data-j]");
+ if(selected){offset.value=selected.dataset.j;update()}
+});
+update();
+</script>
+</body>
+</html>
