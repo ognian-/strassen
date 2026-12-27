@@ -1,0 +1,87 @@
+{
+  "lists": [
+    {"tested": 729, "accepted": [[0, 44], [1, 168], [2, 234], [3, 160], [4, 60], [5, 12], [6, 1]], "costly_pairs": [[[0, 0], [1, 0], 3, 22, 41], [[0, 1], [1, 1], 3, 13, 50], [[0, 2], [1, 2], 3, 11, 52]]},
+    {"tested": 19683, "accepted": [[0, 144], [1, 1044], [2, 2988], [3, 4476], [4, 3834], [5, 1998], [6, 672], [7, 144], [8, 18], [9, 1]]},
+    {"tested": 6561, "accepted": [[0, 58], [1, 464], [2, 1256], [3, 1584], [4, 1096], [5, 448], [6, 112], [7, 16], [8, 1]]}
+  ],
+  "profiles": [
+    {
+      "blocks": [[2, 3]],
+      "labels": 2,
+      "deficits": [6, 2, 0],
+      "loads": [4, 2],
+      "last": [2, 2, 2, 2, 2, 2],
+      "caps": 49,
+      "feasible_caps": 22,
+      "possible_entries": 264,
+      "tests": 588,
+      "colourings": 44,
+      "optimal": 12
+    },
+    {
+      "blocks": [[3, 3]],
+      "labels": 2,
+      "deficits": [9, 4, 0],
+      "loads": [5, 4],
+      "last": [2, 2, 2, 2, 2, 2, 2, 2, 2],
+      "caps": 100,
+      "feasible_caps": 35,
+      "possible_entries": 630,
+      "tests": 1800,
+      "colourings": 144,
+      "optimal": 72
+    },
+    {
+      "blocks": [[2, 2, 2]],
+      "labels": 2,
+      "deficits": [8, 4, 0],
+      "loads": [4, 4],
+      "last": [2, 2, 2, 2, 2, 2, 2, 2],
+      "caps": 81,
+      "feasible_caps": 25,
+      "possible_entries": 400,
+      "tests": 1296,
+      "colourings": 58,
+      "optimal": 58
+    },
+    {
+      "blocks": [[2, 3]],
+      "labels": 3,
+      "deficits": [6, 2, 0, 0],
+      "loads": [4, 2, 0],
+      "last": [2, 2, 2, 2, 2, 2],
+      "caps": 343,
+      "feasible_caps": 272,
+      "possible_entries": 4500,
+      "tests": 6174,
+      "colourings": 654,
+      "optimal": 12
+    },
+    {
+      "blocks": [[2, 2, 3]],
+      "labels": 3,
+      "deficits": [12, 7, 2, 0],
+      "loads": [5, 5, 2],
+      "last": [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3],
+      "caps": 2197,
+      "feasible_caps": 1161,
+      "possible_entries": 41796,
+      "tests": 79092,
+      "colourings": 150036,
+      "optimal": 7320
+    },
+    {
+      "blocks": [[2, 2, 3], [2, 2, 1], [1, 1, 1]],
+      "labels": 3,
+      "deficits": [17, 8, 2, 0],
+      "loads": [9, 6, 2],
+      "last": [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 2, 2, 2, 2, 1],
+      "caps": 5832,
+      "feasible_caps": 3600,
+      "possible_entries": 181314,
+      "tests": 297432,
+      "colourings": 35108424,
+      "optimal": 29280
+    }
+  ]
+}
