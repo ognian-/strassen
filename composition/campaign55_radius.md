@@ -133,3 +133,30 @@ For this two-even task one more **initial** radial bit is necessary and sufficie
 * **Next tests in both directions.** Use the guard to predict the trace on new complete rings, with clipped arcs as a control. Return the spiral gaps to the [continuation test](campaign54_maskreplay.md) by finding the minimum history for a specified future list of radial residues on each clock. Compare the number of compatible gaps with the cost of retaining one consistent assignment. Keep the unbounded-horizon question separate. The number and size of the allowed integer gaps here depend on $L$.
 
 Run `python -B -m composition.lv_pilot.radius` and `python -B -m unittest test_lv_radius`. The tests recover heights from endpoints, compare the charts with the original spiral, recompute the finite coverage using a table of odd squares and check the incompatible joins. These are finite checks of the arguments above.
+
+## A weighted ring trace for the derivative-preserving examples
+
+The ordinary fraction of passing sites sees the binary metric. There is also a direct way to obtain the **real** dimension on the same rings once the two inverse branches are supplied. Work with the separated branches $L_0,L_1$ of [LIV](campaign54_dimension.md), and put $U_w=\sup_I|L_w'|$ for their composition. Write $w_k(n)$ for the first $k$ shortcut bits at site $n$. On any ring with $2^k\mid8r$ the following weighted diagonal trace is exact for every $s\ge0$.
+\[
+ Z_k(s)=\frac{2^k}{8r}\sum_{n\ {\rm on\ ring}}
+ 1_{\{w_k(n)\ {\rm passes}\}}U_{w_k(n)}^s
+ =\sum_{w\in {\rm Pref}_k(K_C)}U_w^s .
+\]
+The right equality uses only the residue count. One can also implement each weight as the length of an auxiliary interval, as in the [RDIC projection model](campaign11_rdic_fox.md#3-rdic-gives-the-local-mass-a-real-dimension). At $s=0$ this is the unweighted count. Using $2^{-k}$ in place of each $U_w$ recovers the binary formula.
+
+**Claim.** $P(s)=\lim_k k^{-1}\log Z_k(s)$ exists and has unique nonnegative zero $D_C$ for the supplied real metric.
+
+The chain rule and shift invariance give $Z_{k+l}\le Z_k Z_l$. If $0<\lambda\le|L_i'|\le\theta<1$, the change in pressure per unit increase of $s$ lies between $\log\lambda$ and $\log\theta$. Thus the limit exists, is continuous, starts nonnegative and eventually becomes negative. Negative pressure implies a vanishing Hausdorff sum by covering with all length-$k$ cylinders.
+
+Conversely, suppose $s>\dim_H K_C$ in the real metric. By [bounded distortion and separation](campaign54_dimension.md#why-there-must-be-a-strict-gap), a set of positive diameter meeting at least two coded points fits, after restriction to the coded set, inside their longest common prefix cylinder with $U_w$ at most a fixed multiple of its diameter. Indeed take the longest prefix shared by the entire intersection. Two members then separate across the gap of the child strips. Singletons admit arbitrarily deep cylinders. Compactness gives a finite prefix cover of nonempty words with $q=\sum U_w^s<1$. Let $m$ be its maximum length. Parse each infinite address successively by cover words up to the first length at least $k$. Each stopped string has length less than $k+m$. For its length-$k$ prefix $u$, bounded distortion with constant $H$ gives $U_u\le H\lambda^{-m}\prod U_w$ along the parsing. Each stopped string has just one such prefix. Summing over the strings, including extra formal concatenations for an upper bound, gives
+\[
+ Z_k(s)\le (H\lambda^{-m})^s\sum_{j\ge\lceil k/m\rceil}q^j .
+\]
+Thus $P(s)<0$, proving the claim. The zero tests the choice of real interpolation. No unweighted finite ring observation or finite collection of integer derivatives can determine it across the LIV family. In particular at every finite $L\ge3$ the attainable mixed dimensions for 70 and 94 are exactly **all** $4<d_{70}<d_{94}<5$.
+
+There is a useful independent check on the meaning of addition. For the [R3 random-cube law](retrospective/dimension.md) $H_{d,h}(t)=(1+(1-e^{-ht})/h)^{-d/2}$, put $\mathcal D=-e^{ht}\partial_t$. At a positive fitted dimension $d=D_C$ the four-unit increment obeys
+\[
+ H_{d+4,h}=H_{d,h}H_{4,h}
+ =\frac{\mathcal D^2 H_{d,h}}{(d/2)(d/2+1)}.
+\]
+The first equality uses independence in that law. The second follows by two differentiations, each retaining the clock factor. For the actual radius system the four comes from the proved product projection and finite gaps. Identifying its heat operator with the R3 model would require an additional construction. Preserving integer derivatives of the Collatz interpolation, weighting by derivatives of its real inverse branches and differentiating a heat trace in time are three different operations.

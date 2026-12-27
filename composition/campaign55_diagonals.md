@@ -2,7 +2,7 @@
 
 [Earlier six-label experiment](campaign54_bridge.md) · [Primitive lattice](campaign54_hodge.md#correcting-the-primitive-identification) · [Checker](lv_pilot/diagonals.py) · [Evidence](../artifacts/campaign55_pilot/diagonals.json) · [Tests](../test_lv_diagonals.py)
 
-**On the specified square spiral, the $X+Y$ diagonal counts recovers the entire primitive population through five pairs. Both families together do so through seven. These two cutoffs are sharp.** Each positive result gives an integral linear inverse. Beyond each cutoff there is a rational kernel. At three pairs, just the mass strictly north of the horizontal axis already reveals a code choice that all cyclic offset averages in the given order miss.
+**On the specified square spiral, the $X+Y$ diagonal counts recover the entire primitive population through five pairs. Both families together do so through seven. These two cutoffs are sharp.** Each positive result gives an integral linear inverse. Beyond each cutoff there is a rational kernel. At three pairs, just the mass strictly north of the horizontal axis already reveals a code choice that all cyclic offset averages in the given order miss.
 
 ## The common experiment
 
