@@ -1,6 +1,6 @@
 {
-  "panels": 430,
-  "bytewise": 423,
+  "panels": 450,
+  "bytewise": 443,
   "measured": [
     "arrivals",
     "chartalternating",
@@ -10,7 +10,7 @@
     "lifetimes",
     "restarts"
   ],
-  "archive": "20a89a25e562b6cbb290b628f8eb5a0e09df6724505e4575fd1a868a17450697",
+  "archive": "901633188163fb4571a15dc37db29966d61d9fc3ef4759bc2620fb1dc2cef6ad",
   "repeat_archive": "50f628a428b276b687dadc814bd87a2b3fa53df8e7b8698a55e00cb427cf2451",
   "first": {
     "early_wins": {
@@ -100,9 +100,9 @@
   },
   "runs": [
     {
-      "payloads": "b770bc21f21f8b73760e2fafc8e9aa03ac8a6ef1c5b069dfee20d5bf66254db0",
-      "seconds": "386f0c9f8413df6e9a0e98fa4a92cb60a35cdd0b7eaae23cfeabe9ba161b215f",
-      "sum_panel_seconds": 28543.172,
+      "payloads": "05c6730ea199ca6e77755668fdccfc851c157325196c1e05a08250b21be72852",
+      "seconds": "d99dee55de06d346698596097157fc9a2d9522bc1e50a896330ceb74da511503",
+      "sum_panel_seconds": 29074.155,
       "metrics": {
         "early_wins": {
           "sorted": [
@@ -148,9 +148,9 @@
       }
     },
     {
-      "payloads": "0f1db60fd71e6e73b88b48ca19bcf1d88cc49c316322db9f0dfa6c1dba0f4af5",
-      "seconds": "6fabb10e1de92bab212901744b0f4c755053e5511637f497e5e6549158b71111",
-      "sum_panel_seconds": 28750.704,
+      "payloads": "9eacb3ebe3a29c00e1e66d025b38b07c3ee3eb28a186fa519fde5b18f7d4c547",
+      "seconds": "931329b44d62e48d3e4b3fe9227a08ac4fec9981d6980cd34ae225464f070a47",
+      "sum_panel_seconds": 29288.162,
       "metrics": {
         "early_wins": {
           "sorted": [

@@ -21,6 +21,9 @@ PANELS = tuple(
 # Earlier campaign archives remain read-only. These dependencies refer
 # specifically to the LIV --inputs directory for a fresh run.
 REQUIRES = {
+    "pascalstates": ("twosizes", "pascaldata", "passages"),
+    "walkorders": ("walkfaces",),
+    "filereport": ("bookfiles", "filetrial", "motionfiles"),
     "fieldprice": ("tuplepolicy",),
     "patchglobal": ("patchclosure",),
     "patchclosure": ("thirdpatch",),
