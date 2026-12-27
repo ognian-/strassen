@@ -67,3 +67,66 @@ class TestSavedBit(unittest.TestCase):
         self.assertEqual(pool["after"][2][0], 6)
         self.assertEqual(pool["after"][0][0], 6)
         self.assertEqual(pool["cross"], [3, 2, 3])
+
+    def test_move_path_union(self):
+        from composition.fiftyfive.addresscost import depths
+
+        # The complete depth-five tree has a unique path to each node.
+        path = {}
+
+        def build(mask, parents):
+            path[mask] = parents
+            if mask.bit_count() > 1:
+                b = mask
+                for _ in range(mask.bit_count() // 2):
+                    b &= b - 1
+                build(b, parents + (mask,))
+                build(mask ^ b, parents + (mask,))
+
+        root = (1 << 32) - 1
+        build(root, ())
+        clades = {x for x in path if x != root and x.bit_count() > 1}
+        for m, c in path.items():
+            for d, g in path.items():
+                if m & d or m | d in path:
+                    continue
+                u, v, h = depths(clades, m, d)
+                self.assertEqual((u, v), (len(c), len(g)))
+                billed = (set(c) | set(g) | {d}) - {c[-1]}
+                self.assertEqual(u + v - h, 1 + len(billed))
+
+    def test_native_move_guards(self):
+        from collections import Counter
+
+        result = past(55, "addresscost")
+        quoted, _ = archive()
+        costs = Counter(x[-1][0][3] + 1 for group in quoted for x in group)
+        projected = Counter()
+        self.assertEqual(len(result["steps"]), 3)
+        for t, rows in enumerate(result["steps"]):
+            observed = Counter()
+            hits = 0
+            for (kind, u, v, h, c, g, m), n in rows:
+                observed[kind] += n
+                hits += n * m
+                if kind == "valid":
+                    self.assertLess(h, min(u, v))
+                    self.assertEqual(c, u + v - h)
+                if not t:
+                    projected[c] += n
+                    self.assertEqual(("valid", 2, 0, 2), (kind, u, h, g))
+            counts = Counter()
+            for word, n in result["timeline"]:
+                counts[word[t]] += n
+            self.assertEqual(observed, counts)
+            if t < 2:
+                # A graft above the destination makes both nodes siblings.
+                self.assertLessEqual(
+                    hits,
+                    sum(
+                        n
+                        for w, n in result["timeline"]
+                        if w[t] == "valid" and w[t + 1] == "sibling"
+                    ),
+                )
+        self.assertEqual(costs, projected)
