@@ -12,8 +12,8 @@ from composition.fiftythree.barriers import loads
 class TestPairWindow(unittest.TestCase):
     def test_overlap(self):
         for P, x, y, F in product(range(8), repeat=4):
-            u, v, w, _ = loads([P, x, y, F])
-            _, z, _, _ = loads([P, y, x, F])
+            _, u, v, w, _ = loads([P, x, y, F])
+            _, _, z, _, _ = loads([P, y, x, F])
             shared = (x & y).bit_count() + (x & y & ~(P | F)).bit_count()
             self.assertLessEqual(v + z - u - w, shared)
 
@@ -23,7 +23,7 @@ class TestPairWindow(unittest.TestCase):
         for row in s["policies"]:
             self.assertEqual(row["overlap"], [4, 6])
             w = row["witness"]["window"]
-            self.assertEqual(len(set(tuple(t[0]) for t in w)), 24)
+            self.assertEqual(len({tuple(t[0]) for t in w}), 24)
             best = min(x[2] for x in w)
             grouped = []
             for order, profile, bill, _ in w:
