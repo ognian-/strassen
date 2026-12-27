@@ -1,0 +1,1048 @@
+{
+  "groups": [
+    {
+      "group": [508],
+      "counts": [["additive_pairs", 3600], ["common", 3600], ["compressed", 14], ["distinct", 3600], ["pairwise", 3600]],
+      "spectrum": [[0, 3600]],
+      "widths": [[0, 3600]],
+      "examples": {},
+      "settings": [
+        [[], [["additive_pairs", 1800], ["common", 1800], ["compressed", 7], ["distinct", 1800], ["pairwise", 1800]], [[0, 1800]], [[0, 1800]]],
+        [[508], [["additive_pairs", 1800], ["common", 1800], ["compressed", 7], ["distinct", 1800], ["pairwise", 1800]], [[0, 1800]], [[0, 1800]]]
+      ]
+    },
+    {
+      "group": [510, 541, 571, 4212, 4243, 4273, 7289, 7319],
+      "counts": [["additive_pairs", 22717148], ["common", 28611036], ["compressed", 1085136], ["distinct", 4313524212], ["pairs_refused", 5782272], ["pairwise", 22828764], ["third", 512]],
+      "spectrum": [[0, 22828252], [1, 512]],
+      "widths": [[0, 22828764]],
+      "examples": {
+        "positive": {
+          "mask": [],
+          "baseline": [91, 4],
+          "ids": [17, 47, 56],
+          "names": [[[[196863, 65706, 131327, 65706], -1], [[29, 1]]], [[[200207, 69130, 131087, 69130], -1], [[15, 1]]], [[[196847, 65706, 131311, 65706], -1], [[22, 1]]]],
+          "table": [[[], [0, 0]], [[17], [0, 3]], [[47], [0, 3]], [[56], [0, 3]], [[17, 47], [0, 5]], [[17, 56], [0, 5]], [[47, 56], [0, 5]], [[17, 47, 56], [0, 7]]]
+        }
+      },
+      "settings": [
+        [[], [["additive_pairs", 198212], ["common", 238356], ["compressed", 10948], ["distinct", 7202416], ["pairs_refused", 38832], ["pairwise", 199524], ["third", 8]], [[0, 199516], [1, 8]], [[0, 199524]]],
+        [
+          [510],
+          [["additive_pairs", 198652], ["common", 238796], ["compressed", 11076], ["distinct", 9602844], ["pairs_refused", 38832], ["pairwise", 199964], ["third", 8]],
+          [[0, 199956], [1, 8]],
+          [[0, 199964]]
+        ],
+        [
+          [541],
+          [["additive_pairs", 198260], ["common", 238404], ["compressed", 10948], ["distinct", 9380061], ["pairs_refused", 38832], ["pairwise", 199572], ["third", 8]],
+          [[0, 199564], [1, 8]],
+          [[0, 199572]]
+        ],
+        [
+          [571],
+          [["additive_pairs", 197005], ["common", 237149], ["compressed", 10879], ["distinct", 10071470], ["pairs_refused", 38832], ["pairwise", 198317], ["third", 8]],
+          [[0, 198309], [1, 8]],
+          [[0, 198317]]
+        ],
+        [
+          [4212],
+          [["additive_pairs", 167467], ["common", 206363], ["compressed", 8857], ["distinct", 9529847], ["pairs_refused", 37584], ["pairwise", 168779], ["third", 8]],
+          [[0, 168771], [1, 8]],
+          [[0, 168779]]
+        ],
+        [[4243], [["additive_pairs", 68930], ["common", 86486], ["compressed", 2962], ["distinct", 10513296], ["pairs_refused", 17412], ["pairwise", 69074]], [[0, 69074]], [[0, 69074]]],
+        [
+          [4273],
+          [["additive_pairs", 182000], ["common", 221904], ["compressed", 9836], ["distinct", 9608924], ["pairs_refused", 38592], ["pairwise", 183312], ["third", 8]],
+          [[0, 183304], [1, 8]],
+          [[0, 183312]]
+        ],
+        [[7289], [["additive_pairs", 92418], ["common", 110982], ["compressed", 4957], ["distinct", 8221776], ["pairs_refused", 18420], ["pairwise", 92562]], [[0, 92562]], [[0, 92562]]],
+        [
+          [7319],
+          [["additive_pairs", 196277], ["common", 236421], ["compressed", 10860], ["distinct", 8512553], ["pairs_refused", 38832], ["pairwise", 197589], ["third", 8]],
+          [[0, 197581], [1, 8]],
+          [[0, 197589]]
+        ],
+        [
+          [510, 541],
+          [["additive_pairs", 196700], ["common", 236844], ["compressed", 11076], ["distinct", 11791786], ["pairs_refused", 38832], ["pairwise", 198012], ["third", 8]],
+          [[0, 198004], [1, 8]],
+          [[0, 198012]]
+        ],
+        [
+          [510, 571],
+          [["additive_pairs", 197445], ["common", 237589], ["compressed", 11007], ["distinct", 13035930], ["pairs_refused", 38832], ["pairwise", 198757], ["third", 8]],
+          [[0, 198749], [1, 8]],
+          [[0, 198757]]
+        ],
+        [
+          [510, 4212],
+          [["additive_pairs", 162978], ["common", 201874], ["compressed", 8254], ["distinct", 11863092], ["pairs_refused", 37584], ["pairwise", 164290], ["third", 8]],
+          [[0, 164282], [1, 8]],
+          [[0, 164290]]
+        ],
+        [[510, 4243], [["additive_pairs", 69370], ["common", 86926], ["compressed", 3090], ["distinct", 13562358], ["pairs_refused", 17412], ["pairwise", 69514]], [[0, 69514]], [[0, 69514]]],
+        [
+          [510, 4273],
+          [["additive_pairs", 182440], ["common", 222344], ["compressed", 9964], ["distinct", 12486927], ["pairs_refused", 38592], ["pairwise", 183752], ["third", 8]],
+          [[0, 183744], [1, 8]],
+          [[0, 183752]]
+        ],
+        [[510, 7289], [["additive_pairs", 92858], ["common", 111422], ["compressed", 5085], ["distinct", 10832876], ["pairs_refused", 18420], ["pairwise", 93002]], [[0, 93002]], [[0, 93002]]],
+        [
+          [510, 7319],
+          [["additive_pairs", 196717], ["common", 236861], ["compressed", 10988], ["distinct", 11179786], ["pairs_refused", 38832], ["pairwise", 198029], ["third", 8]],
+          [[0, 198021], [1, 8]],
+          [[0, 198029]]
+        ],
+        [
+          [541, 571],
+          [["additive_pairs", 197053], ["common", 237197], ["compressed", 10879], ["distinct", 12762940], ["pairs_refused", 38832], ["pairwise", 198365], ["third", 8]],
+          [[0, 198357], [1, 8]],
+          [[0, 198365]]
+        ],
+        [
+          [541, 4212],
+          [["additive_pairs", 167515], ["common", 206411], ["compressed", 8857], ["distinct", 12129238], ["pairs_refused", 37584], ["pairwise", 168827], ["third", 8]],
+          [[0, 168819], [1, 8]],
+          [[0, 168827]]
+        ],
+        [[541, 4243], [["additive_pairs", 64892], ["common", 82448], ["compressed", 2374], ["distinct", 12814582], ["pairs_refused", 17412], ["pairwise", 65036]], [[0, 65036]], [[0, 65036]]],
+        [
+          [541, 4273],
+          [["additive_pairs", 182048], ["common", 221952], ["compressed", 9836], ["distinct", 12221620], ["pairs_refused", 38592], ["pairwise", 183360], ["third", 8]],
+          [[0, 183352], [1, 8]],
+          [[0, 183360]]
+        ],
+        [[541, 7289], [["additive_pairs", 92466], ["common", 111030], ["compressed", 4957], ["distinct", 10591309], ["pairs_refused", 18420], ["pairwise", 92610]], [[0, 92610]], [[0, 92610]]],
+        [
+          [541, 7319],
+          [["additive_pairs", 196325], ["common", 236469], ["compressed", 10860], ["distinct", 10933226], ["pairs_refused", 38832], ["pairwise", 197637], ["third", 8]],
+          [[0, 197629], [1, 8]],
+          [[0, 197637]]
+        ],
+        [
+          [571, 4212],
+          [["additive_pairs", 166557], ["common", 205453], ["compressed", 8788], ["distinct", 12946334], ["pairs_refused", 37584], ["pairwise", 167869], ["third", 8]],
+          [[0, 167861], [1, 8]],
+          [[0, 167869]]
+        ],
+        [[571, 4243], [["additive_pairs", 67723], ["common", 85279], ["compressed", 2893], ["distinct", 14149219], ["pairs_refused", 17412], ["pairwise", 67867]], [[0, 67867]], [[0, 67867]]],
+        [
+          [571, 4273],
+          [["additive_pairs", 180332], ["common", 220236], ["compressed", 9662], ["distinct", 12859631], ["pairs_refused", 38592], ["pairwise", 181644], ["third", 8]],
+          [[0, 181636], [1, 8]],
+          [[0, 181644]]
+        ],
+        [[571, 7289], [["additive_pairs", 91211], ["common", 109775], ["compressed", 4888], ["distinct", 11340014], ["pairs_refused", 18420], ["pairwise", 91355]], [[0, 91355]], [[0, 91355]]],
+        [
+          [571, 7319],
+          [["additive_pairs", 195475], ["common", 235619], ["compressed", 10851], ["distinct", 10943594], ["pairs_refused", 38832], ["pairwise", 196787], ["third", 8]],
+          [[0, 196779], [1, 8]],
+          [[0, 196787]]
+        ],
+        [[4212, 4243], [["additive_pairs", 58973], ["common", 76289], ["compressed", 2707], ["distinct", 13019134], ["pairs_refused", 17172], ["pairwise", 59117]], [[0, 59117]], [[0, 59117]]],
+        [
+          [4212, 4273],
+          [["additive_pairs", 160670], ["common", 199566], ["compressed", 8509], ["distinct", 12399872], ["pairs_refused", 37584], ["pairwise", 161982], ["third", 8]],
+          [[0, 161974], [1, 8]],
+          [[0, 161982]]
+        ],
+        [[4212, 7289], [["additive_pairs", 61673], ["common", 78989], ["compressed", 2866], ["distinct", 10753671], ["pairs_refused", 17172], ["pairwise", 61817]], [[0, 61817]], [[0, 61817]]],
+        [
+          [4212, 7319],
+          [["additive_pairs", 165532], ["common", 204428], ["compressed", 8769], ["distinct", 11098930], ["pairs_refused", 37584], ["pairwise", 166844], ["third", 8]],
+          [[0, 166836], [1, 8]],
+          [[0, 166844]]
+        ],
+        [[4243, 4273], [["additive_pairs", 57711], ["common", 75027], ["compressed", 2522], ["distinct", 13569190], ["pairs_refused", 17172], ["pairwise", 57855]], [[0, 57855]], [[0, 57855]]],
+        [[4243, 7289], [["additive_pairs", 68930], ["common", 86486], ["compressed", 2962], ["distinct", 10513296], ["pairs_refused", 17412], ["pairwise", 69074]], [[0, 69074]], [[0, 69074]]],
+        [[4243, 7319], [["additive_pairs", 66995], ["common", 84551], ["compressed", 2874], ["distinct", 12186326], ["pairs_refused", 17412], ["pairwise", 67139]], [[0, 67139]], [[0, 67139]]],
+        [[4273, 7289], [["additive_pairs", 76206], ["common", 94530], ["compressed", 3845], ["distinct", 10839212], ["pairs_refused", 18180], ["pairwise", 76350]], [[0, 76350]], [[0, 76350]]],
+        [
+          [4273, 7319],
+          [["additive_pairs", 181640], ["common", 221544], ["compressed", 9812], ["distinct", 10783811], ["pairs_refused", 38592], ["pairwise", 182952], ["third", 8]],
+          [[0, 182944], [1, 8]],
+          [[0, 182952]]
+        ],
+        [[7289, 7319], [["additive_pairs", 90483], ["common", 109047], ["compressed", 4869], ["distinct", 9649657], ["pairs_refused", 18420], ["pairwise", 90627]], [[0, 90627]], [[0, 90627]]],
+        [
+          [510, 541, 571],
+          [["additive_pairs", 188087], ["common", 228231], ["compressed", 10259], ["distinct", 13991093], ["pairs_refused", 38832], ["pairwise", 189399], ["third", 8]],
+          [[0, 189391], [1, 8]],
+          [[0, 189399]]
+        ],
+        [
+          [510, 541, 4212],
+          [["additive_pairs", 162231], ["common", 201127], ["compressed", 8254], ["distinct", 14368026], ["pairs_refused", 37584], ["pairwise", 163543], ["third", 8]],
+          [[0, 163535], [1, 8]],
+          [[0, 163543]]
+        ],
+        [[510, 541, 4243], [["additive_pairs", 63755], ["common", 81311], ["compressed", 2502], ["distinct", 15757799], ["pairs_refused", 17412], ["pairwise", 63899]], [[0, 63899]], [[0, 63899]]],
+        [
+          [510, 541, 4273],
+          [["additive_pairs", 181100], ["common", 221004], ["compressed", 9964], ["distinct", 15074720], ["pairs_refused", 38592], ["pairwise", 182412], ["third", 8]],
+          [[0, 182404], [1, 8]],
+          [[0, 182412]]
+        ],
+        [[510, 541, 7289], [["additive_pairs", 90906], ["common", 109470], ["compressed", 5085], ["distinct", 13198250], ["pairs_refused", 18420], ["pairwise", 91050]], [[0, 91050]], [[0, 91050]]],
+        [
+          [510, 541, 7319],
+          [["additive_pairs", 194765], ["common", 234909], ["compressed", 10988], ["distinct", 13591941], ["pairs_refused", 38832], ["pairwise", 196077], ["third", 8]],
+          [[0, 196069], [1, 8]],
+          [[0, 196077]]
+        ],
+        [
+          [510, 571, 4212],
+          [["additive_pairs", 162231], ["common", 201127], ["compressed", 8185], ["distinct", 15783418], ["pairs_refused", 37584], ["pairwise", 163543], ["third", 8]],
+          [[0, 163535], [1, 8]],
+          [[0, 163543]]
+        ],
+        [[510, 571, 4243], [["additive_pairs", 68163], ["common", 85719], ["compressed", 3021], ["distinct", 17829758], ["pairs_refused", 17412], ["pairwise", 68307]], [[0, 68307]], [[0, 68307]]],
+        [
+          [510, 571, 4273],
+          [["additive_pairs", 180772], ["common", 220676], ["compressed", 9790], ["distinct", 16320622], ["pairs_refused", 38592], ["pairwise", 182084], ["third", 8]],
+          [[0, 182076], [1, 8]],
+          [[0, 182084]]
+        ],
+        [[510, 571, 7289], [["additive_pairs", 91651], ["common", 110215], ["compressed", 5016], ["distinct", 14538106], ["pairs_refused", 18420], ["pairwise", 91795]], [[0, 91795]], [[0, 91795]]],
+        [
+          [510, 571, 7319],
+          [["additive_pairs", 195915], ["common", 236059], ["compressed", 10979], ["distinct", 14068676], ["pairs_refused", 38832], ["pairwise", 197227], ["third", 8]],
+          [[0, 197219], [1, 8]],
+          [[0, 197227]]
+        ],
+        [[510, 4212, 4243], [["additive_pairs", 55137], ["common", 72453], ["compressed", 2104], ["distinct", 15867786], ["pairs_refused", 17172], ["pairwise", 55281]], [[0, 55281]], [[0, 55281]]],
+        [
+          [510, 4212, 4273],
+          [["additive_pairs", 157799], ["common", 196695], ["compressed", 7981], ["distinct", 15159979], ["pairs_refused", 37584], ["pairwise", 159111], ["third", 8]],
+          [[0, 159103], [1, 8]],
+          [[0, 159111]]
+        ],
+        [[510, 4212, 7289], [["additive_pairs", 57184], ["common", 74500], ["compressed", 2263], ["distinct", 13275716], ["pairs_refused", 17172], ["pairwise", 57328]], [[0, 57328]], [[0, 57328]]],
+        [
+          [510, 4212, 7319],
+          [["additive_pairs", 161043], ["common", 199939], ["compressed", 8166], ["distinct", 13671046], ["pairs_refused", 37584], ["pairwise", 162355], ["third", 8]],
+          [[0, 162347], [1, 8]],
+          [[0, 162355]]
+        ],
+        [[510, 4243, 4273], [["additive_pairs", 58151], ["common", 75467], ["compressed", 2650], ["distinct", 17153402], ["pairs_refused", 17172], ["pairwise", 58295]], [[0, 58295]], [[0, 58295]]],
+        [[510, 4243, 7289], [["additive_pairs", 69370], ["common", 86926], ["compressed", 3090], ["distinct", 13562358], ["pairs_refused", 17412], ["pairwise", 69514]], [[0, 69514]], [[0, 69514]]],
+        [[510, 4243, 7319], [["additive_pairs", 67435], ["common", 84991], ["compressed", 3002], ["distinct", 15535093], ["pairs_refused", 17412], ["pairwise", 67579]], [[0, 67579]], [[0, 67579]]],
+        [[510, 4273, 7289], [["additive_pairs", 76646], ["common", 94970], ["compressed", 3973], ["distinct", 13947487], ["pairs_refused", 18180], ["pairwise", 76790]], [[0, 76790]], [[0, 76790]]],
+        [
+          [510, 4273, 7319],
+          [["additive_pairs", 182080], ["common", 221984], ["compressed", 9940], ["distinct", 13879584], ["pairs_refused", 38592], ["pairwise", 183392], ["third", 8]],
+          [[0, 183384], [1, 8]],
+          [[0, 183392]]
+        ],
+        [[510, 7289, 7319], [["additive_pairs", 90923], ["common", 109487], ["compressed", 4997], ["distinct", 12538762], ["pairs_refused", 18420], ["pairwise", 91067]], [[0, 91067]], [[0, 91067]]],
+        [
+          [541, 571, 4212],
+          [["additive_pairs", 166605], ["common", 205501], ["compressed", 8788], ["distinct", 16104158], ["pairs_refused", 37584], ["pairwise", 167917], ["third", 8]],
+          [[0, 167909], [1, 8]],
+          [[0, 167917]]
+        ],
+        [[541, 571, 4243], [["additive_pairs", 63802], ["common", 81358], ["compressed", 2305], ["distinct", 16932708], ["pairs_refused", 17412], ["pairwise", 63946]], [[0, 63946]], [[0, 63946]]],
+        [
+          [541, 571, 4273],
+          [["additive_pairs", 180380], ["common", 220284], ["compressed", 9662], ["distinct", 16003574], ["pairs_refused", 38592], ["pairwise", 181692], ["third", 8]],
+          [[0, 181684], [1, 8]],
+          [[0, 181692]]
+        ],
+        [[541, 571, 7289], [["additive_pairs", 91259], ["common", 109823], ["compressed", 4888], ["distinct", 14244364], ["pairs_refused", 18420], ["pairwise", 91403]], [[0, 91403]], [[0, 91403]]],
+        [
+          [541, 571, 7319],
+          [["additive_pairs", 195523], ["common", 235667], ["compressed", 10851], ["distinct", 13781419], ["pairs_refused", 38832], ["pairwise", 196835], ["third", 8]],
+          [[0, 196827], [1, 8]],
+          [[0, 196835]]
+        ],
+        [[541, 4212, 4243], [["additive_pairs", 56426], ["common", 73742], ["compressed", 2173], ["distinct", 15657312], ["pairs_refused", 17172], ["pairwise", 56570]], [[0, 56570]], [[0, 56570]]],
+        [
+          [541, 4212, 4273],
+          [["additive_pairs", 160718], ["common", 199614], ["compressed", 8509], ["distinct", 15472394], ["pairs_refused", 37584], ["pairwise", 162030], ["third", 8]],
+          [[0, 162022], [1, 8]],
+          [[0, 162030]]
+        ],
+        [[541, 4212, 7289], [["additive_pairs", 61721], ["common", 79037], ["compressed", 2866], ["distinct", 13562358], ["pairs_refused", 17172], ["pairwise", 61865]], [[0, 61865]], [[0, 61865]]],
+        [
+          [541, 4212, 7319],
+          [["additive_pairs", 165580], ["common", 204476], ["compressed", 8769], ["distinct", 13963109], ["pairs_refused", 37584], ["pairwise", 166892], ["third", 8]],
+          [[0, 166884], [1, 8]],
+          [[0, 166892]]
+        ],
+        [[541, 4243, 4273], [["additive_pairs", 54798], ["common", 72114], ["compressed", 1988], ["distinct", 16279092], ["pairs_refused", 17172], ["pairwise", 54942]], [[0, 54942]], [[0, 54942]]],
+        [[541, 4243, 7289], [["additive_pairs", 64892], ["common", 82448], ["compressed", 2374], ["distinct", 12814582], ["pairs_refused", 17412], ["pairwise", 65036]], [[0, 65036]], [[0, 65036]]],
+        [[541, 4243, 7319], [["additive_pairs", 62957], ["common", 80513], ["compressed", 2286], ["distinct", 14716405], ["pairs_refused", 17412], ["pairwise", 63101]], [[0, 63101]], [[0, 63101]]],
+        [[541, 4273, 7289], [["additive_pairs", 76254], ["common", 94578], ["compressed", 3845], ["distinct", 13661716], ["pairs_refused", 18180], ["pairwise", 76398]], [[0, 76398]], [[0, 76398]]],
+        [
+          [541, 4273, 7319],
+          [["additive_pairs", 181688], ["common", 221592], ["compressed", 9812], ["distinct", 13594930], ["pairs_refused", 38592], ["pairwise", 183000], ["third", 8]],
+          [[0, 182992], [1, 8]],
+          [[0, 183000]]
+        ],
+        [[541, 7289, 7319], [["additive_pairs", 90531], ["common", 109095], ["compressed", 4869], ["distinct", 12272458], ["pairs_refused", 18420], ["pairwise", 90675]], [[0, 90675]], [[0, 90675]]],
+        [[571, 4212, 4243], [["additive_pairs", 58123], ["common", 75439], ["compressed", 2638], ["distinct", 17176280], ["pairs_refused", 17172], ["pairwise", 58267]], [[0, 58267]], [[0, 58267]]],
+        [
+          [571, 4212, 4273],
+          [["additive_pairs", 159497], ["common", 198393], ["compressed", 8350], ["distinct", 16216450], ["pairs_refused", 37584], ["pairwise", 160809], ["third", 8]],
+          [[0, 160801], [1, 8]],
+          [[0, 160809]]
+        ],
+        [[571, 4212, 7289], [["additive_pairs", 60763], ["common", 78079], ["compressed", 2797], ["distinct", 14441646], ["pairs_refused", 17172], ["pairwise", 60907]], [[0, 60907]], [[0, 60907]]],
+        [
+          [571, 4212, 7319],
+          [["additive_pairs", 165027], ["common", 203923], ["compressed", 8760], ["distinct", 13974361], ["pairs_refused", 37584], ["pairwise", 166339], ["third", 8]],
+          [[0, 166331], [1, 8]],
+          [[0, 166339]]
+        ],
+        [[571, 4243, 4273], [["additive_pairs", 56043], ["common", 73359], ["compressed", 2348], ["distinct", 17611760], ["pairs_refused", 17172], ["pairwise", 56187]], [[0, 56187]], [[0, 56187]]],
+        [[571, 4243, 7289], [["additive_pairs", 67723], ["common", 85279], ["compressed", 2893], ["distinct", 14149219], ["pairs_refused", 17412], ["pairwise", 67867]], [[0, 67867]], [[0, 67867]]],
+        [[571, 4243, 7319], [["additive_pairs", 66193], ["common", 83749], ["compressed", 2865], ["distinct", 15239572], ["pairs_refused", 17412], ["pairwise", 66337]], [[0, 66337]], [[0, 66337]]],
+        [[571, 4273, 7289], [["additive_pairs", 74538], ["common", 92862], ["compressed", 3671], ["distinct", 14348191], ["pairs_refused", 18180], ["pairwise", 74682]], [[0, 74682]], [[0, 74682]]],
+        [
+          [571, 4273, 7319],
+          [["additive_pairs", 180332], ["common", 220236], ["compressed", 9662], ["distinct", 12859631], ["pairs_refused", 38592], ["pairwise", 181644], ["third", 8]],
+          [[0, 181636], [1, 8]],
+          [[0, 181644]]
+        ],
+        [[571, 7289, 7319], [["additive_pairs", 89681], ["common", 108245], ["compressed", 4860], ["distinct", 12283242], ["pairs_refused", 18420], ["pairwise", 89825]], [[0, 89825]], [[0, 89825]]],
+        [[4212, 4243, 4273], [["additive_pairs", 50634], ["common", 67950], ["compressed", 2016], ["distinct", 14848040], ["pairs_refused", 17172], ["pairwise", 50778]], [[0, 50778]], [[0, 50778]]],
+        [[4212, 4243, 7289], [["additive_pairs", 58973], ["common", 76289], ["compressed", 2707], ["distinct", 13019134], ["pairs_refused", 17172], ["pairwise", 59117]], [[0, 59117]], [[0, 59117]]],
+        [[4212, 4243, 7319], [["additive_pairs", 57038], ["common", 74354], ["compressed", 2619], ["distinct", 14939515], ["pairs_refused", 17172], ["pairwise", 57182]], [[0, 57182]], [[0, 57182]]],
+        [[4212, 4273, 7289], [["additive_pairs", 54876], ["common", 72192], ["compressed", 2518], ["distinct", 13853664], ["pairs_refused", 17172], ["pairwise", 55020]], [[0, 55020]], [[0, 55020]]],
+        [
+          [4212, 4273, 7319],
+          [["additive_pairs", 160310], ["common", 199206], ["compressed", 8485], ["distinct", 13786130], ["pairs_refused", 37584], ["pairwise", 161622], ["third", 8]],
+          [[0, 161614], [1, 8]],
+          [[0, 161622]]
+        ],
+        [[4212, 7289, 7319], [["additive_pairs", 59738], ["common", 77054], ["compressed", 2778], ["distinct", 12451378], ["pairs_refused", 17172], ["pairwise", 59882]], [[0, 59882]], [[0, 59882]]],
+        [[4243, 4273, 7289], [["additive_pairs", 57711], ["common", 75027], ["compressed", 2522], ["distinct", 13569190], ["pairs_refused", 17172], ["pairwise", 57855]], [[0, 57855]], [[0, 57855]]],
+        [[4243, 4273, 7319], [["additive_pairs", 57351], ["common", 74667], ["compressed", 2498], ["distinct", 15039970], ["pairs_refused", 17172], ["pairwise", 57495]], [[0, 57495]], [[0, 57495]]],
+        [[4243, 7289, 7319], [["additive_pairs", 66995], ["common", 84551], ["compressed", 2874], ["distinct", 12186326], ["pairs_refused", 17412], ["pairwise", 67139]], [[0, 67139]], [[0, 67139]]],
+        [[4273, 7289, 7319], [["additive_pairs", 75846], ["common", 94170], ["compressed", 3821], ["distinct", 12110483], ["pairs_refused", 18180], ["pairwise", 75990]], [[0, 75990]], [[0, 75990]]],
+        [
+          [510, 541, 571, 4212],
+          [["additive_pairs", 158580], ["common", 197476], ["compressed", 7886], ["distinct", 16756424], ["pairs_refused", 37584], ["pairwise", 159892], ["third", 8]],
+          [[0, 159884], [1, 8]],
+          [[0, 159892]]
+        ],
+        [[510, 541, 571, 4243], [["additive_pairs", 56762], ["common", 74318], ["compressed", 1985], ["distinct", 18409524], ["pairs_refused", 17412], ["pairwise", 56906]], [[0, 56906]], [[0, 56906]]],
+        [
+          [510, 541, 571, 4273],
+          [["additive_pairs", 174890], ["common", 214794], ["compressed", 9190], ["distinct", 17426066], ["pairs_refused", 38592], ["pairwise", 176202], ["third", 8]],
+          [[0, 176194], [1, 8]],
+          [[0, 176202]]
+        ],
+        [[510, 541, 571, 7289], [["additive_pairs", 82293], ["common", 100857], ["compressed", 4268], ["distinct", 15564101], ["pairs_refused", 18420], ["pairwise", 82437]], [[0, 82437]], [[0, 82437]]],
+        [
+          [510, 541, 571, 7319],
+          [["additive_pairs", 186557], ["common", 226701], ["compressed", 10231], ["distinct", 15072536], ["pairs_refused", 38832], ["pairwise", 187869], ["third", 8]],
+          [[0, 187861], [1, 8]],
+          [[0, 187869]]
+        ],
+        [[510, 541, 4212, 4243], [["additive_pairs", 53148], ["common", 70464], ["compressed", 1885], ["distinct", 18296482], ["pairs_refused", 17172], ["pairwise", 53292]], [[0, 53292]], [[0, 53292]]],
+        [
+          [510, 541, 4212, 4273],
+          [["additive_pairs", 157394], ["common", 196290], ["compressed", 7981], ["distinct", 18090224], ["pairs_refused", 37584], ["pairwise", 158706], ["third", 8]],
+          [[0, 158698], [1, 8]],
+          [[0, 158706]]
+        ],
+        [[510, 541, 4212, 7289], [["additive_pairs", 56437], ["common", 73753], ["compressed", 2263], ["distinct", 15969178], ["pairs_refused", 17172], ["pairwise", 56581]], [[0, 56581]], [[0, 56581]]],
+        [
+          [510, 541, 4212, 7319],
+          [["additive_pairs", 160296], ["common", 199192], ["compressed", 8166], ["distinct", 16414313], ["pairs_refused", 37584], ["pairwise", 161608], ["third", 8]],
+          [[0, 161600], [1, 8]],
+          [[0, 161608]]
+        ],
+        [[510, 541, 4243, 4273], [["additive_pairs", 54207], ["common", 71523], ["compressed", 2116], ["distinct", 19707784], ["pairs_refused", 17172], ["pairwise", 54351]], [[0, 54351]], [[0, 54351]]],
+        [[510, 541, 4243, 7289], [["additive_pairs", 63755], ["common", 81311], ["compressed", 2502], ["distinct", 15757799], ["pairs_refused", 17412], ["pairwise", 63899]], [[0, 63899]], [[0, 63899]]],
+        [[510, 541, 4243, 7319], [["additive_pairs", 61820], ["common", 79376], ["compressed", 2414], ["distinct", 17931812], ["pairs_refused", 17412], ["pairwise", 61964]], [[0, 61964]], [[0, 61964]]],
+        [[510, 541, 4273, 7289], [["additive_pairs", 75306], ["common", 93630], ["compressed", 3973], ["distinct", 16726832], ["pairs_refused", 18180], ["pairwise", 75450]], [[0, 75450]], [[0, 75450]]],
+        [
+          [510, 541, 4273, 7319],
+          [["additive_pairs", 180740], ["common", 220644], ["compressed", 9940], ["distinct", 16648415], ["pairs_refused", 38592], ["pairwise", 182052], ["third", 8]],
+          [[0, 182044], [1, 8]],
+          [[0, 182052]]
+        ],
+        [[510, 541, 7289, 7319], [["additive_pairs", 88971], ["common", 107535], ["compressed", 4997], ["distinct", 15135989], ["pairs_refused", 18420], ["pairwise", 89115]], [[0, 89115]], [[0, 89115]]],
+        [[510, 571, 4212, 4243], [["additive_pairs", 54432], ["common", 71748], ["compressed", 2035], ["distinct", 20578709], ["pairs_refused", 17172], ["pairwise", 54576]], [[0, 54576]], [[0, 54576]]],
+        [
+          [510, 571, 4212, 4273],
+          [["additive_pairs", 156800], ["common", 195696], ["compressed", 7818], ["distinct", 19373046], ["pairs_refused", 37584], ["pairwise", 158112], ["third", 8]],
+          [[0, 158104], [1, 8]],
+          [[0, 158112]]
+        ],
+        [[510, 571, 4212, 7289], [["additive_pairs", 56437], ["common", 73753], ["compressed", 2194], ["distinct", 17486554], ["pairs_refused", 17172], ["pairwise", 56581]], [[0, 56581]], [[0, 56581]]],
+        [
+          [510, 571, 4212, 7319],
+          [["additive_pairs", 160701], ["common", 199597], ["compressed", 8157], ["distinct", 16954324], ["pairs_refused", 37584], ["pairwise", 162013], ["third", 8]],
+          [[0, 162005], [1, 8]],
+          [[0, 162013]]
+        ],
+        [[510, 571, 4243, 4273], [["additive_pairs", 56483], ["common", 73799], ["compressed", 2476], ["distinct", 21843115], ["pairs_refused", 17172], ["pairwise", 56627]], [[0, 56627]], [[0, 56627]]],
+        [[510, 571, 4243, 7289], [["additive_pairs", 68163], ["common", 85719], ["compressed", 3021], ["distinct", 17829758], ["pairs_refused", 17412], ["pairwise", 68307]], [[0, 68307]], [[0, 68307]]],
+        [[510, 571, 4243, 7319], [["additive_pairs", 66633], ["common", 84189], ["compressed", 2993], ["distinct", 19098828], ["pairs_refused", 17412], ["pairwise", 66777]], [[0, 66777]], [[0, 66777]]],
+        [[510, 571, 4273, 7289], [["additive_pairs", 74978], ["common", 93302], ["compressed", 3799], ["distinct", 18061294], ["pairs_refused", 18180], ["pairwise", 75122]], [[0, 75122]], [[0, 75122]]],
+        [
+          [510, 571, 4273, 7319],
+          [["additive_pairs", 180772], ["common", 220676], ["compressed", 9790], ["distinct", 16320622], ["pairs_refused", 38592], ["pairwise", 182084], ["third", 8]],
+          [[0, 182076], [1, 8]],
+          [[0, 182084]]
+        ],
+        [[510, 571, 7289, 7319], [["additive_pairs", 90121], ["common", 108685], ["compressed", 4988], ["distinct", 15648116], ["pairs_refused", 18420], ["pairwise", 90265]], [[0, 90265]], [[0, 90265]]],
+        [[510, 4212, 4243, 4273], [["additive_pairs", 49971], ["common", 67287], ["compressed", 1756], ["distinct", 17947050], ["pairs_refused", 17172], ["pairwise", 50115]], [[0, 50115]], [[0, 50115]]],
+        [[510, 4212, 4243, 7289], [["additive_pairs", 55137], ["common", 72453], ["compressed", 2104], ["distinct", 15867786], ["pairs_refused", 17172], ["pairwise", 55281]], [[0, 55281]], [[0, 55281]]],
+        [[510, 4212, 4243, 7319], [["additive_pairs", 53202], ["common", 70518], ["compressed", 2016], ["distinct", 18051398], ["pairs_refused", 17172], ["pairwise", 53346]], [[0, 53346]], [[0, 53346]]],
+        [[510, 4212, 4273, 7289], [["additive_pairs", 52005], ["common", 69321], ["compressed", 1990], ["distinct", 16818811], ["pairs_refused", 17172], ["pairwise", 52149]], [[0, 52149]], [[0, 52149]]],
+        [
+          [510, 4212, 4273, 7319],
+          [["additive_pairs", 157439], ["common", 196335], ["compressed", 7957], ["distinct", 16740028], ["pairs_refused", 37584], ["pairwise", 158751], ["third", 8]],
+          [[0, 158743], [1, 8]],
+          [[0, 158751]]
+        ],
+        [[510, 4212, 7289, 7319], [["additive_pairs", 55249], ["common", 72565], ["compressed", 2175], ["distinct", 15221574], ["pairs_refused", 17172], ["pairwise", 55393]], [[0, 55393]], [[0, 55393]]],
+        [[510, 4243, 4273, 7289], [["additive_pairs", 58151], ["common", 75467], ["compressed", 2650], ["distinct", 17153402], ["pairs_refused", 17172], ["pairwise", 58295]], [[0, 58295]], [[0, 58295]]],
+        [[510, 4243, 4273, 7319], [["additive_pairs", 57791], ["common", 75107], ["compressed", 2626], ["distinct", 18866627], ["pairs_refused", 17172], ["pairwise", 57935]], [[0, 57935]], [[0, 57935]]],
+        [[510, 4243, 7289, 7319], [["additive_pairs", 67435], ["common", 84991], ["compressed", 3002], ["distinct", 15535093], ["pairs_refused", 17412], ["pairwise", 67579]], [[0, 67579]], [[0, 67579]]],
+        [[510, 4273, 7289, 7319], [["additive_pairs", 76286], ["common", 94610], ["compressed", 3949], ["distinct", 15444928], ["pairs_refused", 18180], ["pairwise", 76430]], [[0, 76430]], [[0, 76430]]],
+        [[541, 571, 4212, 4243], [["additive_pairs", 55657], ["common", 72973], ["compressed", 2104], ["distinct", 20328764], ["pairs_refused", 17172], ["pairwise", 55801]], [[0, 55801]], [[0, 55801]]],
+        [
+          [541, 571, 4212, 4273],
+          [["additive_pairs", 159545], ["common", 198441], ["compressed", 8350], ["distinct", 19862651], ["pairs_refused", 37584], ["pairwise", 160857], ["third", 8]],
+          [[0, 160849], [1, 8]],
+          [[0, 160857]]
+        ],
+        [[541, 571, 4212, 7289], [["additive_pairs", 60811], ["common", 78127], ["compressed", 2797], ["distinct", 17829758], ["pairs_refused", 17172], ["pairwise", 60955]], [[0, 60955]], [[0, 60955]]],
+        [
+          [541, 571, 4212, 7319],
+          [["additive_pairs", 165075], ["common", 203971], ["compressed", 8760], ["distinct", 17290508], ["pairs_refused", 37584], ["pairwise", 166387], ["third", 8]],
+          [[0, 166379], [1, 8]],
+          [[0, 166387]]
+        ],
+        [[541, 571, 4243, 4273], [["additive_pairs", 53409], ["common", 70725], ["compressed", 1880], ["distinct", 20816191], ["pairs_refused", 17172], ["pairwise", 53553]], [[0, 53553]], [[0, 53553]]],
+        [[541, 571, 4243, 7289], [["additive_pairs", 63802], ["common", 81358], ["compressed", 2305], ["distinct", 16932708], ["pairs_refused", 17412], ["pairwise", 63946]], [[0, 63946]], [[0, 63946]]],
+        [[541, 571, 4243, 7319], [["additive_pairs", 62272], ["common", 79828], ["compressed", 2277], ["distinct", 18159604], ["pairs_refused", 17412], ["pairwise", 62416]], [[0, 62416]], [[0, 62416]]],
+        [[541, 571, 4273, 7289], [["additive_pairs", 74586], ["common", 92910], ["compressed", 3671], ["distinct", 17721910], ["pairs_refused", 18180], ["pairwise", 74730]], [[0, 74730]], [[0, 74730]]],
+        [
+          [541, 571, 4273, 7319],
+          [["additive_pairs", 180380], ["common", 220284], ["compressed", 9662], ["distinct", 16003574], ["pairs_refused", 38592], ["pairwise", 181692], ["third", 8]],
+          [[0, 181684], [1, 8]],
+          [[0, 181692]]
+        ],
+        [[541, 571, 7289, 7319], [["additive_pairs", 89729], ["common", 108293], ["compressed", 4860], ["distinct", 15339579], ["pairs_refused", 18420], ["pairwise", 89873]], [[0, 89873]], [[0, 89873]]],
+        [[541, 4212, 4243, 4273], [["additive_pairs", 49962], ["common", 67278], ["compressed", 1728], ["distinct", 17718717], ["pairs_refused", 17172], ["pairwise", 50106]], [[0, 50106]], [[0, 50106]]],
+        [[541, 4212, 4243, 7289], [["additive_pairs", 56426], ["common", 73742], ["compressed", 2173], ["distinct", 15657312], ["pairs_refused", 17172], ["pairwise", 56570]], [[0, 56570]], [[0, 56570]]],
+        [[541, 4212, 4243, 7319], [["additive_pairs", 54491], ["common", 71807], ["compressed", 2085], ["distinct", 17822146], ["pairs_refused", 17172], ["pairwise", 54635]], [[0, 54635]], [[0, 54635]]],
+        [[541, 4212, 4273, 7289], [["additive_pairs", 54924], ["common", 72240], ["compressed", 2518], ["distinct", 17153402], ["pairs_refused", 17172], ["pairwise", 55068]], [[0, 55068]], [[0, 55068]]],
+        [
+          [541, 4212, 4273, 7319],
+          [["additive_pairs", 160358], ["common", 199254], ["compressed", 8485], ["distinct", 17073395], ["pairs_refused", 37584], ["pairwise", 161670], ["third", 8]],
+          [[0, 161662], [1, 8]],
+          [[0, 161670]]
+        ],
+        [[541, 4212, 7289, 7319], [["additive_pairs", 59786], ["common", 77102], ["compressed", 2778], ["distinct", 15535093], ["pairs_refused", 17172], ["pairwise", 59930]], [[0, 59930]], [[0, 59930]]],
+        [[541, 4243, 4273, 7289], [["additive_pairs", 54798], ["common", 72114], ["compressed", 1988], ["distinct", 16279092], ["pairs_refused", 17172], ["pairwise", 54942]], [[0, 54942]], [[0, 54942]]],
+        [[541, 4243, 4273, 7319], [["additive_pairs", 54438], ["common", 71754], ["compressed", 1964], ["distinct", 17935095], ["pairs_refused", 17172], ["pairwise", 54582]], [[0, 54582]], [[0, 54582]]],
+        [[541, 4243, 7289, 7319], [["additive_pairs", 62957], ["common", 80513], ["compressed", 2286], ["distinct", 14716405], ["pairs_refused", 17412], ["pairwise", 63101]], [[0, 63101]], [[0, 63101]]],
+        [[541, 4273, 7289, 7319], [["additive_pairs", 75894], ["common", 94218], ["compressed", 3821], ["distinct", 15139090], ["pairs_refused", 18180], ["pairwise", 76038]], [[0, 76038]], [[0, 76038]]],
+        [[571, 4212, 4243, 4273], [["additive_pairs", 50013], ["common", 67329], ["compressed", 1912], ["distinct", 19126469], ["pairs_refused", 17172], ["pairwise", 50157]], [[0, 50157]], [[0, 50157]]],
+        [[571, 4212, 4243, 7289], [["additive_pairs", 58123], ["common", 75439], ["compressed", 2638], ["distinct", 17176280], ["pairs_refused", 17172], ["pairwise", 58267]], [[0, 58267]], [[0, 58267]]],
+        [[571, 4212, 4243, 7319], [["additive_pairs", 56593], ["common", 73909], ["compressed", 2610], ["distinct", 18414176], ["pairs_refused", 17172], ["pairwise", 56737]], [[0, 56737]], [[0, 56737]]],
+        [[571, 4212, 4273, 7289], [["additive_pairs", 53703], ["common", 71019], ["compressed", 2359], ["distinct", 17949730], ["pairs_refused", 17172], ["pairwise", 53847]], [[0, 53847]], [[0, 53847]]],
+        [
+          [571, 4212, 4273, 7319],
+          [["additive_pairs", 159497], ["common", 198393], ["compressed", 8350], ["distinct", 16216450], ["pairs_refused", 37584], ["pairwise", 160809], ["third", 8]],
+          [[0, 160801], [1, 8]],
+          [[0, 160809]]
+        ],
+        [[571, 4212, 7289, 7319], [["additive_pairs", 59233], ["common", 76549], ["compressed", 2769], ["distinct", 15546761], ["pairs_refused", 17172], ["pairwise", 59377]], [[0, 59377]], [[0, 59377]]],
+        [[571, 4243, 4273, 7289], [["additive_pairs", 56043], ["common", 73359], ["compressed", 2348], ["distinct", 17611760], ["pairs_refused", 17172], ["pairwise", 56187]], [[0, 56187]], [[0, 56187]]],
+        [[571, 4243, 4273, 7319], [["additive_pairs", 56043], ["common", 73359], ["compressed", 2348], ["distinct", 17611760], ["pairs_refused", 17172], ["pairwise", 56187]], [[0, 56187]], [[0, 56187]]],
+        [[571, 4243, 7289, 7319], [["additive_pairs", 66193], ["common", 83749], ["compressed", 2865], ["distinct", 15239572], ["pairs_refused", 17412], ["pairwise", 66337]], [[0, 66337]], [[0, 66337]]],
+        [[571, 4273, 7289, 7319], [["additive_pairs", 74538], ["common", 92862], ["compressed", 3671], ["distinct", 14348191], ["pairs_refused", 18180], ["pairwise", 74682]], [[0, 74682]], [[0, 74682]]],
+        [[4212, 4243, 4273, 7289], [["additive_pairs", 50634], ["common", 67950], ["compressed", 2016], ["distinct", 14848040], ["pairs_refused", 17172], ["pairwise", 50778]], [[0, 50778]], [[0, 50778]]],
+        [[4212, 4243, 4273, 7319], [["additive_pairs", 50274], ["common", 67590], ["compressed", 1992], ["distinct", 16407137], ["pairs_refused", 17172], ["pairwise", 50418]], [[0, 50418]], [[0, 50418]]],
+        [[4212, 4243, 7289, 7319], [["additive_pairs", 57038], ["common", 74354], ["compressed", 2619], ["distinct", 14939515], ["pairs_refused", 17172], ["pairwise", 57182]], [[0, 57182]], [[0, 57182]]],
+        [[4212, 4273, 7289, 7319], [["additive_pairs", 54516], ["common", 71832], ["compressed", 2494], ["distinct", 15344466], ["pairs_refused", 17172], ["pairwise", 54660]], [[0, 54660]], [[0, 54660]]],
+        [[4243, 4273, 7289, 7319], [["additive_pairs", 57351], ["common", 74667], ["compressed", 2498], ["distinct", 15039970], ["pairs_refused", 17172], ["pairwise", 57495]], [[0, 57495]], [[0, 57495]]],
+        [[510, 541, 571, 4212, 4243], [["additive_pairs", 50997], ["common", 68313], ["compressed", 1700], ["distinct", 21088729], ["pairs_refused", 17172], ["pairwise", 51141]], [[0, 51141]], [[0, 51141]]],
+        [
+          [510, 541, 571, 4212, 4273],
+          [["additive_pairs", 155261], ["common", 194157], ["compressed", 7663], ["distinct", 20484564], ["pairs_refused", 37584], ["pairwise", 156573], ["third", 8]],
+          [[0, 156565], [1, 8]],
+          [[0, 156573]]
+        ],
+        [[510, 541, 571, 4212, 7289], [["additive_pairs", 52786], ["common", 70102], ["compressed", 1895], ["distinct", 18527320], ["pairs_refused", 17172], ["pairwise", 52930]], [[0, 52930]], [[0, 52930]]],
+        [
+          [510, 541, 571, 4212, 7319],
+          [["additive_pairs", 157050], ["common", 195946], ["compressed", 7858], ["distinct", 17973915], ["pairs_refused", 37584], ["pairwise", 158362], ["third", 8]],
+          [[0, 158354], [1, 8]],
+          [[0, 158362]]
+        ],
+        [[510, 541, 571, 4243, 4273], [["additive_pairs", 49467], ["common", 66783], ["compressed", 1672], ["distinct", 22505364], ["pairs_refused", 17172], ["pairwise", 49611]], [[0, 49611]], [[0, 49611]]],
+        [[510, 541, 571, 4243, 7289], [["additive_pairs", 56762], ["common", 74318], ["compressed", 1985], ["distinct", 18409524], ["pairs_refused", 17412], ["pairwise", 56906]], [[0, 56906]], [[0, 56906]]],
+        [[510, 541, 571, 4243, 7319], [["additive_pairs", 55232], ["common", 72788], ["compressed", 1957], ["distinct", 19705390], ["pairs_refused", 17412], ["pairwise", 55376]], [[0, 55376]], [[0, 55376]]],
+        [[510, 541, 571, 4273, 7289], [["additive_pairs", 69096], ["common", 87420], ["compressed", 3199], ["distinct", 19242850], ["pairs_refused", 18180], ["pairwise", 69240]], [[0, 69240]], [[0, 69240]]],
+        [
+          [510, 541, 571, 4273, 7319],
+          [["additive_pairs", 174890], ["common", 214794], ["compressed", 9190], ["distinct", 17426066], ["pairs_refused", 38592], ["pairwise", 176202], ["third", 8]],
+          [[0, 176194], [1, 8]],
+          [[0, 176202]]
+        ],
+        [[510, 541, 571, 7289, 7319], [["additive_pairs", 80763], ["common", 99327], ["compressed", 4240], ["distinct", 16724568], ["pairs_refused", 18420], ["pairwise", 80907]], [[0, 80907]], [[0, 80907]]],
+        [[510, 541, 4212, 4243, 4273], [["additive_pairs", 49827], ["common", 67143], ["compressed", 1696], ["distinct", 20576793], ["pairs_refused", 17172], ["pairwise", 49971]], [[0, 49971]], [[0, 49971]]],
+        [[510, 541, 4212, 4243, 7289], [["additive_pairs", 53148], ["common", 70464], ["compressed", 1885], ["distinct", 18296482], ["pairs_refused", 17172], ["pairwise", 53292]], [[0, 53292]], [[0, 53292]]],
+        [[510, 541, 4212, 4243, 7319], [["additive_pairs", 51213], ["common", 68529], ["compressed", 1797], ["distinct", 20691492], ["pairs_refused", 17172], ["pairwise", 51357]], [[0, 51357]], [[0, 51357]]],
+        [[510, 541, 4212, 4273, 7289], [["additive_pairs", 51600], ["common", 68916], ["compressed", 1990], ["distinct", 19952704], ["pairs_refused", 17172], ["pairwise", 51744]], [[0, 51744]], [[0, 51744]]],
+        [
+          [510, 541, 4212, 4273, 7319],
+          [["additive_pairs", 157034], ["common", 195930], ["compressed", 7957], ["distinct", 19862651], ["pairs_refused", 37584], ["pairwise", 158346], ["third", 8]],
+          [[0, 158338], [1, 8]],
+          [[0, 158346]]
+        ],
+        [[510, 541, 4212, 7289, 7319], [["additive_pairs", 54502], ["common", 71818], ["compressed", 2175], ["distinct", 18162009], ["pairs_refused", 17172], ["pairwise", 54646]], [[0, 54646]], [[0, 54646]]],
+        [[510, 541, 4243, 4273, 7289], [["additive_pairs", 54207], ["common", 71523], ["compressed", 2116], ["distinct", 19707784], ["pairs_refused", 17172], ["pairwise", 54351]], [[0, 54351]], [[0, 54351]]],
+        [[510, 541, 4243, 4273, 7319], [["additive_pairs", 53847], ["common", 71163], ["compressed", 2092], ["distinct", 21583072], ["pairs_refused", 17172], ["pairwise", 53991]], [[0, 53991]], [[0, 53991]]],
+        [[510, 541, 4243, 7289, 7319], [["additive_pairs", 61820], ["common", 79376], ["compressed", 2414], ["distinct", 17931812], ["pairs_refused", 17412], ["pairwise", 61964]], [[0, 61964]], [[0, 61964]]],
+        [[510, 541, 4273, 7289, 7319], [["additive_pairs", 74946], ["common", 93270], ["compressed", 3949], ["distinct", 18411791], ["pairs_refused", 18180], ["pairwise", 75090]], [[0, 75090]], [[0, 75090]]],
+        [[510, 571, 4212, 4243, 4273], [["additive_pairs", 49467], ["common", 66783], ["compressed", 1672], ["distinct", 22505364], ["pairs_refused", 17172], ["pairwise", 49611]], [[0, 49611]], [[0, 49611]]],
+        [[510, 571, 4212, 4243, 7289], [["additive_pairs", 54432], ["common", 71748], ["compressed", 2035], ["distinct", 20578709], ["pairs_refused", 17172], ["pairwise", 54576]], [[0, 54576]], [[0, 54576]]],
+        [[510, 571, 4212, 4243, 7319], [["additive_pairs", 52902], ["common", 70218], ["compressed", 2007], ["distinct", 21972882], ["pairs_refused", 17172], ["pairwise", 53046]], [[0, 53046]], [[0, 53046]]],
+        [[510, 571, 4212, 4273, 7289], [["additive_pairs", 51006], ["common", 68322], ["compressed", 1827], ["distinct", 21321494], ["pairs_refused", 17172], ["pairwise", 51150]], [[0, 51150]], [[0, 51150]]],
+        [
+          [510, 571, 4212, 4273, 7319],
+          [["additive_pairs", 156800], ["common", 195696], ["compressed", 7818], ["distinct", 19373046], ["pairs_refused", 37584], ["pairwise", 158112], ["third", 8]],
+          [[0, 158104], [1, 8]],
+          [[0, 158112]]
+        ],
+        [[510, 571, 4212, 7289, 7319], [["additive_pairs", 54907], ["common", 72223], ["compressed", 2166], ["distinct", 18739652], ["pairs_refused", 17172], ["pairwise", 55051]], [[0, 55051]], [[0, 55051]]],
+        [[510, 571, 4243, 4273, 7289], [["additive_pairs", 56483], ["common", 73799], ["compressed", 2476], ["distinct", 21843115], ["pairs_refused", 17172], ["pairwise", 56627]], [[0, 56627]], [[0, 56627]]],
+        [[510, 571, 4243, 4273, 7319], [["additive_pairs", 56483], ["common", 73799], ["compressed", 2476], ["distinct", 21843115], ["pairs_refused", 17172], ["pairwise", 56627]], [[0, 56627]], [[0, 56627]]],
+        [[510, 571, 4243, 7289, 7319], [["additive_pairs", 66633], ["common", 84189], ["compressed", 2993], ["distinct", 19098828], ["pairs_refused", 17412], ["pairwise", 66777]], [[0, 66777]], [[0, 66777]]],
+        [[510, 571, 4273, 7289, 7319], [["additive_pairs", 74978], ["common", 93302], ["compressed", 3799], ["distinct", 18061294], ["pairs_refused", 18180], ["pairwise", 75122]], [[0, 75122]], [[0, 75122]]],
+        [[510, 4212, 4243, 4273, 7289], [["additive_pairs", 49971], ["common", 67287], ["compressed", 1756], ["distinct", 17947050], ["pairs_refused", 17172], ["pairwise", 50115]], [[0, 50115]], [[0, 50115]]],
+        [[510, 4212, 4243, 4273, 7319], [["additive_pairs", 49611], ["common", 66927], ["compressed", 1732], ["distinct", 19711248], ["pairs_refused", 17172], ["pairwise", 49755]], [[0, 49755]], [[0, 49755]]],
+        [[510, 4212, 4243, 7289, 7319], [["additive_pairs", 53202], ["common", 70518], ["compressed", 2016], ["distinct", 18051398], ["pairs_refused", 17172], ["pairwise", 53346]], [[0, 53346]], [[0, 53346]]],
+        [[510, 4212, 4273, 7289, 7319], [["additive_pairs", 51645], ["common", 68961], ["compressed", 1966], ["distinct", 18510364], ["pairs_refused", 17172], ["pairwise", 51789]], [[0, 51789]], [[0, 51789]]],
+        [[510, 4243, 4273, 7289, 7319], [["additive_pairs", 57791], ["common", 75107], ["compressed", 2626], ["distinct", 18866627], ["pairs_refused", 17172], ["pairwise", 57935]], [[0, 57935]], [[0, 57935]]],
+        [[541, 571, 4212, 4243, 4273], [["additive_pairs", 49467], ["common", 66783], ["compressed", 1672], ["distinct", 22505364], ["pairs_refused", 17172], ["pairwise", 49611]], [[0, 49611]], [[0, 49611]]],
+        [[541, 571, 4212, 4243, 7289], [["additive_pairs", 55657], ["common", 72973], ["compressed", 2104], ["distinct", 20328764], ["pairs_refused", 17172], ["pairwise", 55801]], [[0, 55801]], [[0, 55801]]],
+        [[541, 571, 4212, 4243, 7319], [["additive_pairs", 54127], ["common", 71443], ["compressed", 2076], ["distinct", 21711816], ["pairs_refused", 17172], ["pairwise", 54271]], [[0, 54271]], [[0, 54271]]],
+        [[541, 571, 4212, 4273, 7289], [["additive_pairs", 53751], ["common", 71067], ["compressed", 2359], ["distinct", 21843115], ["pairs_refused", 17172], ["pairwise", 53895]], [[0, 53895]], [[0, 53895]]],
+        [
+          [541, 571, 4212, 4273, 7319],
+          [["additive_pairs", 159545], ["common", 198441], ["compressed", 8350], ["distinct", 19862651], ["pairs_refused", 37584], ["pairwise", 160857], ["third", 8]],
+          [[0, 160849], [1, 8]],
+          [[0, 160857]]
+        ],
+        [[541, 571, 4212, 7289, 7319], [["additive_pairs", 59281], ["common", 76597], ["compressed", 2769], ["distinct", 19098828], ["pairs_refused", 17172], ["pairwise", 59425]], [[0, 59425]], [[0, 59425]]],
+        [[541, 571, 4243, 4273, 7289], [["additive_pairs", 53409], ["common", 70725], ["compressed", 1880], ["distinct", 20816191], ["pairs_refused", 17172], ["pairwise", 53553]], [[0, 53553]], [[0, 53553]]],
+        [[541, 571, 4243, 4273, 7319], [["additive_pairs", 53409], ["common", 70725], ["compressed", 1880], ["distinct", 20816191], ["pairs_refused", 17172], ["pairwise", 53553]], [[0, 53553]], [[0, 53553]]],
+        [[541, 571, 4243, 7289, 7319], [["additive_pairs", 62272], ["common", 79828], ["compressed", 2277], ["distinct", 18159604], ["pairs_refused", 17412], ["pairwise", 62416]], [[0, 62416]], [[0, 62416]]],
+        [[541, 571, 4273, 7289, 7319], [["additive_pairs", 74586], ["common", 92910], ["compressed", 3671], ["distinct", 17721910], ["pairs_refused", 18180], ["pairwise", 74730]], [[0, 74730]], [[0, 74730]]],
+        [[541, 4212, 4243, 4273, 7289], [["additive_pairs", 49962], ["common", 67278], ["compressed", 1728], ["distinct", 17718717], ["pairs_refused", 17172], ["pairwise", 50106]], [[0, 50106]], [[0, 50106]]],
+        [[541, 4212, 4243, 4273, 7319], [["additive_pairs", 49602], ["common", 66918], ["compressed", 1704], ["distinct", 19468302], ["pairs_refused", 17172], ["pairwise", 49746]], [[0, 49746]], [[0, 49746]]],
+        [[541, 4212, 4243, 7289, 7319], [["additive_pairs", 54491], ["common", 71807], ["compressed", 2085], ["distinct", 17822146], ["pairs_refused", 17172], ["pairwise", 54635]], [[0, 54635]], [[0, 54635]]],
+        [[541, 4212, 4273, 7289, 7319], [["additive_pairs", 54564], ["common", 71880], ["compressed", 2494], ["distinct", 18866627], ["pairs_refused", 17172], ["pairwise", 54708]], [[0, 54708]], [[0, 54708]]],
+        [[541, 4243, 4273, 7289, 7319], [["additive_pairs", 54438], ["common", 71754], ["compressed", 1964], ["distinct", 17935095], ["pairs_refused", 17172], ["pairwise", 54582]], [[0, 54582]], [[0, 54582]]],
+        [[571, 4212, 4243, 4273, 7289], [["additive_pairs", 50013], ["common", 67329], ["compressed", 1912], ["distinct", 19126469], ["pairs_refused", 17172], ["pairwise", 50157]], [[0, 50157]], [[0, 50157]]],
+        [[571, 4212, 4243, 4273, 7319], [["additive_pairs", 50013], ["common", 67329], ["compressed", 1912], ["distinct", 19126469], ["pairs_refused", 17172], ["pairwise", 50157]], [[0, 50157]], [[0, 50157]]],
+        [[571, 4212, 4243, 7289, 7319], [["additive_pairs", 56593], ["common", 73909], ["compressed", 2610], ["distinct", 18414176], ["pairs_refused", 17172], ["pairwise", 56737]], [[0, 56737]], [[0, 56737]]],
+        [[571, 4212, 4273, 7289, 7319], [["additive_pairs", 53703], ["common", 71019], ["compressed", 2359], ["distinct", 17949730], ["pairs_refused", 17172], ["pairwise", 53847]], [[0, 53847]], [[0, 53847]]],
+        [[571, 4243, 4273, 7289, 7319], [["additive_pairs", 56043], ["common", 73359], ["compressed", 2348], ["distinct", 17611760], ["pairs_refused", 17172], ["pairwise", 56187]], [[0, 56187]], [[0, 56187]]],
+        [
+          [4212, 4243, 4273, 7289, 7319],
+          [["additive_pairs", 50274], ["common", 67590], ["compressed", 1992], ["distinct", 16407137], ["pairs_refused", 17172], ["pairwise", 50418]],
+          [[0, 50418]],
+          [[0, 50418]]
+        ],
+        [
+          [510, 541, 571, 4212, 4243, 4273],
+          [["additive_pairs", 49467], ["common", 66783], ["compressed", 1672], ["distinct", 22505364], ["pairs_refused", 17172], ["pairwise", 49611]],
+          [[0, 49611]],
+          [[0, 49611]]
+        ],
+        [
+          [510, 541, 571, 4212, 4243, 7289],
+          [["additive_pairs", 50997], ["common", 68313], ["compressed", 1700], ["distinct", 21088729], ["pairs_refused", 17172], ["pairwise", 51141]],
+          [[0, 51141]],
+          [[0, 51141]]
+        ],
+        [
+          [510, 541, 571, 4212, 4243, 7319],
+          [["additive_pairs", 49467], ["common", 66783], ["compressed", 1672], ["distinct", 22505364], ["pairs_refused", 17172], ["pairwise", 49611]],
+          [[0, 49611]],
+          [[0, 49611]]
+        ],
+        [
+          [510, 541, 571, 4212, 4273, 7289],
+          [["additive_pairs", 49467], ["common", 66783], ["compressed", 1672], ["distinct", 22505364], ["pairs_refused", 17172], ["pairwise", 49611]],
+          [[0, 49611]],
+          [[0, 49611]]
+        ],
+        [
+          [510, 541, 571, 4212, 4273, 7319],
+          [["additive_pairs", 155261], ["common", 194157], ["compressed", 7663], ["distinct", 20484564], ["pairs_refused", 37584], ["pairwise", 156573], ["third", 8]],
+          [[0, 156565], [1, 8]],
+          [[0, 156573]]
+        ],
+        [
+          [510, 541, 571, 4212, 7289, 7319],
+          [["additive_pairs", 51256], ["common", 68572], ["compressed", 1867], ["distinct", 19828587], ["pairs_refused", 17172], ["pairwise", 51400]],
+          [[0, 51400]],
+          [[0, 51400]]
+        ],
+        [
+          [510, 541, 571, 4243, 4273, 7289],
+          [["additive_pairs", 49467], ["common", 66783], ["compressed", 1672], ["distinct", 22505364], ["pairs_refused", 17172], ["pairwise", 49611]],
+          [[0, 49611]],
+          [[0, 49611]]
+        ],
+        [
+          [510, 541, 571, 4243, 4273, 7319],
+          [["additive_pairs", 49467], ["common", 66783], ["compressed", 1672], ["distinct", 22505364], ["pairs_refused", 17172], ["pairwise", 49611]],
+          [[0, 49611]],
+          [[0, 49611]]
+        ],
+        [
+          [510, 541, 571, 4243, 7289, 7319],
+          [["additive_pairs", 55232], ["common", 72788], ["compressed", 1957], ["distinct", 19705390], ["pairs_refused", 17412], ["pairwise", 55376]],
+          [[0, 55376]],
+          [[0, 55376]]
+        ],
+        [
+          [510, 541, 571, 4273, 7289, 7319],
+          [["additive_pairs", 69096], ["common", 87420], ["compressed", 3199], ["distinct", 19242850], ["pairs_refused", 18180], ["pairwise", 69240]],
+          [[0, 69240]],
+          [[0, 69240]]
+        ],
+        [
+          [510, 541, 4212, 4243, 4273, 7289],
+          [["additive_pairs", 49827], ["common", 67143], ["compressed", 1696], ["distinct", 20576793], ["pairs_refused", 17172], ["pairwise", 49971]],
+          [[0, 49971]],
+          [[0, 49971]]
+        ],
+        [
+          [510, 541, 4212, 4243, 4273, 7319],
+          [["additive_pairs", 49467], ["common", 66783], ["compressed", 1672], ["distinct", 22505364], ["pairs_refused", 17172], ["pairwise", 49611]],
+          [[0, 49611]],
+          [[0, 49611]]
+        ],
+        [
+          [510, 541, 4212, 4243, 7289, 7319],
+          [["additive_pairs", 51213], ["common", 68529], ["compressed", 1797], ["distinct", 20691492], ["pairs_refused", 17172], ["pairwise", 51357]],
+          [[0, 51357]],
+          [[0, 51357]]
+        ],
+        [
+          [510, 541, 4212, 4273, 7289, 7319],
+          [["additive_pairs", 51240], ["common", 68556], ["compressed", 1966], ["distinct", 21843115], ["pairs_refused", 17172], ["pairwise", 51384]],
+          [[0, 51384]],
+          [[0, 51384]]
+        ],
+        [
+          [510, 541, 4243, 4273, 7289, 7319],
+          [["additive_pairs", 53847], ["common", 71163], ["compressed", 2092], ["distinct", 21583072], ["pairs_refused", 17172], ["pairwise", 53991]],
+          [[0, 53991]],
+          [[0, 53991]]
+        ],
+        [
+          [510, 571, 4212, 4243, 4273, 7289],
+          [["additive_pairs", 49467], ["common", 66783], ["compressed", 1672], ["distinct", 22505364], ["pairs_refused", 17172], ["pairwise", 49611]],
+          [[0, 49611]],
+          [[0, 49611]]
+        ],
+        [
+          [510, 571, 4212, 4243, 4273, 7319],
+          [["additive_pairs", 49467], ["common", 66783], ["compressed", 1672], ["distinct", 22505364], ["pairs_refused", 17172], ["pairwise", 49611]],
+          [[0, 49611]],
+          [[0, 49611]]
+        ],
+        [
+          [510, 571, 4212, 4243, 7289, 7319],
+          [["additive_pairs", 52902], ["common", 70218], ["compressed", 2007], ["distinct", 21972882], ["pairs_refused", 17172], ["pairwise", 53046]],
+          [[0, 53046]],
+          [[0, 53046]]
+        ],
+        [
+          [510, 571, 4212, 4273, 7289, 7319],
+          [["additive_pairs", 51006], ["common", 68322], ["compressed", 1827], ["distinct", 21321494], ["pairs_refused", 17172], ["pairwise", 51150]],
+          [[0, 51150]],
+          [[0, 51150]]
+        ],
+        [
+          [510, 571, 4243, 4273, 7289, 7319],
+          [["additive_pairs", 56483], ["common", 73799], ["compressed", 2476], ["distinct", 21843115], ["pairs_refused", 17172], ["pairwise", 56627]],
+          [[0, 56627]],
+          [[0, 56627]]
+        ],
+        [
+          [510, 4212, 4243, 4273, 7289, 7319],
+          [["additive_pairs", 49611], ["common", 66927], ["compressed", 1732], ["distinct", 19711248], ["pairs_refused", 17172], ["pairwise", 49755]],
+          [[0, 49755]],
+          [[0, 49755]]
+        ],
+        [
+          [541, 571, 4212, 4243, 4273, 7289],
+          [["additive_pairs", 49467], ["common", 66783], ["compressed", 1672], ["distinct", 22505364], ["pairs_refused", 17172], ["pairwise", 49611]],
+          [[0, 49611]],
+          [[0, 49611]]
+        ],
+        [
+          [541, 571, 4212, 4243, 4273, 7319],
+          [["additive_pairs", 49467], ["common", 66783], ["compressed", 1672], ["distinct", 22505364], ["pairs_refused", 17172], ["pairwise", 49611]],
+          [[0, 49611]],
+          [[0, 49611]]
+        ],
+        [
+          [541, 571, 4212, 4243, 7289, 7319],
+          [["additive_pairs", 54127], ["common", 71443], ["compressed", 2076], ["distinct", 21711816], ["pairs_refused", 17172], ["pairwise", 54271]],
+          [[0, 54271]],
+          [[0, 54271]]
+        ],
+        [
+          [541, 571, 4212, 4273, 7289, 7319],
+          [["additive_pairs", 53751], ["common", 71067], ["compressed", 2359], ["distinct", 21843115], ["pairs_refused", 17172], ["pairwise", 53895]],
+          [[0, 53895]],
+          [[0, 53895]]
+        ],
+        [
+          [541, 571, 4243, 4273, 7289, 7319],
+          [["additive_pairs", 53409], ["common", 70725], ["compressed", 1880], ["distinct", 20816191], ["pairs_refused", 17172], ["pairwise", 53553]],
+          [[0, 53553]],
+          [[0, 53553]]
+        ],
+        [
+          [541, 4212, 4243, 4273, 7289, 7319],
+          [["additive_pairs", 49602], ["common", 66918], ["compressed", 1704], ["distinct", 19468302], ["pairs_refused", 17172], ["pairwise", 49746]],
+          [[0, 49746]],
+          [[0, 49746]]
+        ],
+        [
+          [571, 4212, 4243, 4273, 7289, 7319],
+          [["additive_pairs", 50013], ["common", 67329], ["compressed", 1912], ["distinct", 19126469], ["pairs_refused", 17172], ["pairwise", 50157]],
+          [[0, 50157]],
+          [[0, 50157]]
+        ],
+        [
+          [510, 541, 571, 4212, 4243, 4273, 7289],
+          [["additive_pairs", 49467], ["common", 66783], ["compressed", 1672], ["distinct", 22505364], ["pairs_refused", 17172], ["pairwise", 49611]],
+          [[0, 49611]],
+          [[0, 49611]]
+        ],
+        [
+          [510, 541, 571, 4212, 4243, 4273, 7319],
+          [["additive_pairs", 49467], ["common", 66783], ["compressed", 1672], ["distinct", 22505364], ["pairs_refused", 17172], ["pairwise", 49611]],
+          [[0, 49611]],
+          [[0, 49611]]
+        ],
+        [
+          [510, 541, 571, 4212, 4243, 7289, 7319],
+          [["additive_pairs", 49467], ["common", 66783], ["compressed", 1672], ["distinct", 22505364], ["pairs_refused", 17172], ["pairwise", 49611]],
+          [[0, 49611]],
+          [[0, 49611]]
+        ],
+        [
+          [510, 541, 571, 4212, 4273, 7289, 7319],
+          [["additive_pairs", 49467], ["common", 66783], ["compressed", 1672], ["distinct", 22505364], ["pairs_refused", 17172], ["pairwise", 49611]],
+          [[0, 49611]],
+          [[0, 49611]]
+        ],
+        [
+          [510, 541, 571, 4243, 4273, 7289, 7319],
+          [["additive_pairs", 49467], ["common", 66783], ["compressed", 1672], ["distinct", 22505364], ["pairs_refused", 17172], ["pairwise", 49611]],
+          [[0, 49611]],
+          [[0, 49611]]
+        ],
+        [
+          [510, 541, 4212, 4243, 4273, 7289, 7319],
+          [["additive_pairs", 49467], ["common", 66783], ["compressed", 1672], ["distinct", 22505364], ["pairs_refused", 17172], ["pairwise", 49611]],
+          [[0, 49611]],
+          [[0, 49611]]
+        ],
+        [
+          [510, 571, 4212, 4243, 4273, 7289, 7319],
+          [["additive_pairs", 49467], ["common", 66783], ["compressed", 1672], ["distinct", 22505364], ["pairs_refused", 17172], ["pairwise", 49611]],
+          [[0, 49611]],
+          [[0, 49611]]
+        ],
+        [
+          [541, 571, 4212, 4243, 4273, 7289, 7319],
+          [["additive_pairs", 49467], ["common", 66783], ["compressed", 1672], ["distinct", 22505364], ["pairs_refused", 17172], ["pairwise", 49611]],
+          [[0, 49611]],
+          [[0, 49611]]
+        ],
+        [
+          [510, 541, 571, 4212, 4243, 4273, 7289, 7319],
+          [["additive_pairs", 49467], ["common", 66783], ["compressed", 1672], ["distinct", 22505364], ["pairs_refused", 17172], ["pairwise", 49611]],
+          [[0, 49611]],
+          [[0, 49611]]
+        ]
+      ]
+    },
+    {
+      "group": [633, 634, 4386, 4387, 7479, 7480],
+      "counts": [["additive_pairs", 4279992], ["common", 5804120], ["compressed", 132936], ["distinct", 1777937704], ["pairs_refused", 1493440], ["pairwise", 4310680], ["third", 128]],
+      "spectrum": [[0, 4310552], [1, 128]],
+      "widths": [[0, 4310680]],
+      "examples": {
+        "positive": {
+          "mask": [],
+          "baseline": [94, 7],
+          "ids": [15, 32, 42],
+          "names": [[[[196863, 65706, 65706, 131327], -1], [[29, 1]]], [[[200207, 69130, 69130, 131087], -1], [[11, 1]]], [[[196847, 65706, 65706, 131311], -1], [[22, 1]]]],
+          "table": [[[], [0, 0]], [[15], [0, 3]], [[32], [0, 3]], [[42], [0, 3]], [[15, 32], [0, 5]], [[15, 42], [0, 5]], [[32, 42], [0, 5]], [[15, 32, 42], [0, 7]]]
+        }
+      },
+      "settings": [
+        [[], [["additive_pairs", 136639], ["common", 178257], ["compressed", 5444], ["distinct", 10448396], ["pairs_refused", 40165], ["pairwise", 138092], ["third", 8]], [[0, 138084], [1, 8]], [[0, 138092]]],
+        [
+          [633],
+          [["additive_pairs", 136414], ["common", 178032], ["compressed", 5364], ["distinct", 13681518], ["pairs_refused", 40165], ["pairwise", 137867], ["third", 8]],
+          [[0, 137859], [1, 8]],
+          [[0, 137867]]
+        ],
+        [
+          [634],
+          [["additive_pairs", 134254], ["common", 175872], ["compressed", 5311], ["distinct", 21957386], ["pairs_refused", 40165], ["pairwise", 135707], ["third", 8]],
+          [[0, 135699], [1, 8]],
+          [[0, 135707]]
+        ],
+        [[4386], [["additive_pairs", 53270], ["common", 71150], ["compressed", 1645], ["distinct", 15235509], ["pairs_refused", 17725], ["pairwise", 53425]], [[0, 53425]], [[0, 53425]]],
+        [
+          [4387],
+          [["additive_pairs", 126868], ["common", 168486], ["compressed", 4853], ["distinct", 18617884], ["pairs_refused", 40165], ["pairwise", 128321], ["third", 8]],
+          [[0, 128313], [1, 8]],
+          [[0, 128321]]
+        ],
+        [[7479], [["additive_pairs", 59745], ["common", 77625], ["compressed", 2092], ["distinct", 11751692], ["pairs_refused", 17725], ["pairwise", 59900]], [[0, 59900]], [[0, 59900]]],
+        [
+          [7480],
+          [["additive_pairs", 133136], ["common", 174754], ["compressed", 5286], ["distinct", 17160659], ["pairs_refused", 40165], ["pairwise", 134589], ["third", 8]],
+          [[0, 134581], [1, 8]],
+          [[0, 134589]]
+        ],
+        [
+          [633, 634],
+          [["additive_pairs", 127319], ["common", 168937], ["compressed", 4711], ["distinct", 23985136], ["pairs_refused", 40165], ["pairwise", 128772], ["third", 8]],
+          [[0, 128764], [1, 8]],
+          [[0, 128772]]
+        ],
+        [[633, 4386], [["additive_pairs", 48720], ["common", 66600], ["compressed", 1085], ["distinct", 17586198], ["pairs_refused", 17725], ["pairwise", 48875]], [[0, 48875]], [[0, 48875]]],
+        [
+          [633, 4387],
+          [["additive_pairs", 126643], ["common", 168261], ["compressed", 4773], ["distinct", 23283430], ["pairs_refused", 40165], ["pairwise", 128096], ["third", 8]],
+          [[0, 128088], [1, 8]],
+          [[0, 128096]]
+        ],
+        [[633, 7479], [["additive_pairs", 59520], ["common", 77400], ["compressed", 2012], ["distinct", 15235950], ["pairs_refused", 17725], ["pairwise", 59675]], [[0, 59675]], [[0, 59675]]],
+        [
+          [633, 7480],
+          [["additive_pairs", 132911], ["common", 174529], ["compressed", 5206], ["distinct", 21588672], ["pairs_refused", 40165], ["pairwise", 134364], ["third", 8]],
+          [[0, 134356], [1, 8]],
+          [[0, 134364]]
+        ],
+        [[634, 4386], [["additive_pairs", 50885], ["common", 68765], ["compressed", 1512], ["distinct", 29577528], ["pairs_refused", 17725], ["pairwise", 51040]], [[0, 51040]], [[0, 51040]]],
+        [
+          [634, 4387],
+          [["additive_pairs", 119504], ["common", 161122], ["compressed", 4273], ["distinct", 30710842], ["pairs_refused", 40165], ["pairwise", 120957], ["third", 8]],
+          [[0, 120949], [1, 8]],
+          [[0, 120957]]
+        ],
+        [[634, 7479], [["additive_pairs", 57360], ["common", 75240], ["compressed", 1959], ["distinct", 24078506], ["pairs_refused", 17725], ["pairwise", 57515]], [[0, 57515]], [[0, 57515]]],
+        [
+          [634, 7480],
+          [["additive_pairs", 133054], ["common", 174672], ["compressed", 5260], ["distinct", 27279786], ["pairs_refused", 40165], ["pairwise", 134507], ["third", 8]],
+          [[0, 134499], [1, 8]],
+          [[0, 134507]]
+        ],
+        [[4386, 4387], [["additive_pairs", 44315], ["common", 62195], ["compressed", 1051], ["distinct", 22463075], ["pairs_refused", 17725], ["pairwise", 44470]], [[0, 44470]], [[0, 44470]]],
+        [[4386, 7479], [["additive_pairs", 53270], ["common", 71150], ["compressed", 1645], ["distinct", 15235509], ["pairs_refused", 17725], ["pairwise", 53425]], [[0, 53425]], [[0, 53425]]],
+        [[4386, 7480], [["additive_pairs", 49767], ["common", 67647], ["compressed", 1487], ["distinct", 23685184], ["pairs_refused", 17725], ["pairwise", 49922]], [[0, 49922]], [[0, 49922]]],
+        [[4387, 7479], [["additive_pairs", 49974], ["common", 67854], ["compressed", 1501], ["distinct", 20521500], ["pairs_refused", 17725], ["pairwise", 50129]], [[0, 50129]], [[0, 50129]]],
+        [
+          [4387, 7480],
+          [["additive_pairs", 125048], ["common", 166666], ["compressed", 4783], ["distinct", 27279249], ["pairs_refused", 40165], ["pairwise", 126501], ["third", 8]],
+          [[0, 126493], [1, 8]],
+          [[0, 126501]]
+        ],
+        [[7479, 7480], [["additive_pairs", 56242], ["common", 74122], ["compressed", 1934], ["distinct", 18964515], ["pairs_refused", 17725], ["pairwise", 56397]], [[0, 56397]], [[0, 56397]]],
+        [[633, 634, 4386], [["additive_pairs", 42375], ["common", 60255], ["compressed", 792], ["distinct", 29577528], ["pairs_refused", 17725], ["pairwise", 42530]], [[0, 42530]], [[0, 42530]]],
+        [
+          [633, 634, 4387],
+          [["additive_pairs", 118069], ["common", 159687], ["compressed", 4093], ["distinct", 33234432], ["pairs_refused", 40165], ["pairwise", 119522], ["third", 8]],
+          [[0, 119514], [1, 8]],
+          [[0, 119522]]
+        ],
+        [[633, 634, 7479], [["additive_pairs", 50425], ["common", 68305], ["compressed", 1359], ["distinct", 26232496], ["pairs_refused", 17725], ["pairwise", 50580]], [[0, 50580]], [[0, 50580]]],
+        [
+          [633, 634, 7480],
+          [["additive_pairs", 126119], ["common", 167737], ["compressed", 4660], ["distinct", 29615456], ["pairs_refused", 40165], ["pairwise", 127572], ["third", 8]],
+          [[0, 127564], [1, 8]],
+          [[0, 127572]]
+        ],
+        [[633, 4386, 4387], [["additive_pairs", 42995], ["common", 60875], ["compressed", 811], ["distinct", 25487910], ["pairs_refused", 17725], ["pairwise", 43150]], [[0, 43150]], [[0, 43150]]],
+        [[633, 4386, 7479], [["additive_pairs", 48720], ["common", 66600], ["compressed", 1085], ["distinct", 17586198], ["pairs_refused", 17725], ["pairwise", 48875]], [[0, 48875]], [[0, 48875]]],
+        [[633, 4386, 7480], [["additive_pairs", 45217], ["common", 63097], ["compressed", 927], ["distinct", 26815520], ["pairs_refused", 17725], ["pairwise", 45372]], [[0, 45372]], [[0, 45372]]],
+        [[633, 4387, 7479], [["additive_pairs", 49749], ["common", 67629], ["compressed", 1421], ["distinct", 25487910], ["pairs_refused", 17725], ["pairwise", 49904]], [[0, 49904]], [[0, 49904]]],
+        [
+          [633, 4387, 7480],
+          [["additive_pairs", 124823], ["common", 166441], ["compressed", 4703], ["distinct", 33234432], ["pairs_refused", 40165], ["pairwise", 126276], ["third", 8]],
+          [[0, 126268], [1, 8]],
+          [[0, 126276]]
+        ],
+        [[633, 7479, 7480], [["additive_pairs", 56017], ["common", 73897], ["compressed", 1854], ["distinct", 23685696], ["pairs_refused", 17725], ["pairwise", 56172]], [[0, 56172]], [[0, 56172]]],
+        [[634, 4386, 4387], [["additive_pairs", 41175], ["common", 59055], ["compressed", 741], ["distinct", 36020288], ["pairs_refused", 17725], ["pairwise", 41330]], [[0, 41330]], [[0, 41330]]],
+        [[634, 4386, 7479], [["additive_pairs", 50885], ["common", 68765], ["compressed", 1512], ["distinct", 29577528], ["pairs_refused", 17725], ["pairwise", 51040]], [[0, 51040]], [[0, 51040]]],
+        [[634, 4386, 7480], [["additive_pairs", 49685], ["common", 67565], ["compressed", 1461], ["distinct", 36020288], ["pairs_refused", 17725], ["pairwise", 49840]], [[0, 49840]], [[0, 49840]]],
+        [[634, 4387, 7479], [["additive_pairs", 42610], ["common", 60490], ["compressed", 921], ["distinct", 33356058], ["pairs_refused", 17725], ["pairwise", 42765]], [[0, 42765]], [[0, 42765]]],
+        [
+          [634, 4387, 7480],
+          [["additive_pairs", 119504], ["common", 161122], ["compressed", 4273], ["distinct", 30710842], ["pairs_refused", 40165], ["pairwise", 120957], ["third", 8]],
+          [[0, 120949], [1, 8]],
+          [[0, 120957]]
+        ],
+        [[634, 7479, 7480], [["additive_pairs", 56160], ["common", 74040], ["compressed", 1908], ["distinct", 29726314], ["pairs_refused", 17725], ["pairwise", 56315]], [[0, 56315]], [[0, 56315]]],
+        [[4386, 4387, 7479], [["additive_pairs", 44315], ["common", 62195], ["compressed", 1051], ["distinct", 22463075], ["pairs_refused", 17725], ["pairwise", 44470]], [[0, 44470]], [[0, 44470]]],
+        [[4386, 4387, 7480], [["additive_pairs", 42495], ["common", 60375], ["compressed", 981], ["distinct", 32196776], ["pairs_refused", 17725], ["pairwise", 42650]], [[0, 42650]], [[0, 42650]]],
+        [[4386, 7479, 7480], [["additive_pairs", 49767], ["common", 67647], ["compressed", 1487], ["distinct", 23685184], ["pairs_refused", 17725], ["pairwise", 49922]], [[0, 49922]], [[0, 49922]]],
+        [[4387, 7479, 7480], [["additive_pairs", 48154], ["common", 66034], ["compressed", 1431], ["distinct", 29725761], ["pairs_refused", 17725], ["pairwise", 48309]], [[0, 48309]], [[0, 48309]]],
+        [[633, 634, 4386, 4387], [["additive_pairs", 41175], ["common", 59055], ["compressed", 741], ["distinct", 36020288], ["pairs_refused", 17725], ["pairwise", 41330]], [[0, 41330]], [[0, 41330]]],
+        [[633, 634, 4386, 7479], [["additive_pairs", 42375], ["common", 60255], ["compressed", 792], ["distinct", 29577528], ["pairs_refused", 17725], ["pairwise", 42530]], [[0, 42530]], [[0, 42530]]],
+        [[633, 634, 4386, 7480], [["additive_pairs", 41175], ["common", 59055], ["compressed", 741], ["distinct", 36020288], ["pairs_refused", 17725], ["pairwise", 41330]], [[0, 41330]], [[0, 41330]]],
+        [[633, 634, 4387, 7479], [["additive_pairs", 41175], ["common", 59055], ["compressed", 741], ["distinct", 36020288], ["pairs_refused", 17725], ["pairwise", 41330]], [[0, 41330]], [[0, 41330]]],
+        [
+          [633, 634, 4387, 7480],
+          [["additive_pairs", 118069], ["common", 159687], ["compressed", 4093], ["distinct", 33234432], ["pairs_refused", 40165], ["pairwise", 119522], ["third", 8]],
+          [[0, 119514], [1, 8]],
+          [[0, 119522]]
+        ],
+        [[633, 634, 7479, 7480], [["additive_pairs", 49225], ["common", 67105], ["compressed", 1308], ["distinct", 32197344], ["pairs_refused", 17725], ["pairwise", 49380]], [[0, 49380]], [[0, 49380]]],
+        [[633, 4386, 4387, 7479], [["additive_pairs", 42995], ["common", 60875], ["compressed", 811], ["distinct", 25487910], ["pairs_refused", 17725], ["pairwise", 43150]], [[0, 43150]], [[0, 43150]]],
+        [[633, 4386, 4387, 7480], [["additive_pairs", 41175], ["common", 59055], ["compressed", 741], ["distinct", 36020288], ["pairs_refused", 17725], ["pairwise", 41330]], [[0, 41330]], [[0, 41330]]],
+        [[633, 4386, 7479, 7480], [["additive_pairs", 45217], ["common", 63097], ["compressed", 927], ["distinct", 26815520], ["pairs_refused", 17725], ["pairwise", 45372]], [[0, 45372]], [[0, 45372]]],
+        [[633, 4387, 7479, 7480], [["additive_pairs", 47929], ["common", 65809], ["compressed", 1351], ["distinct", 36020288], ["pairs_refused", 17725], ["pairwise", 48084]], [[0, 48084]], [[0, 48084]]],
+        [[634, 4386, 4387, 7479], [["additive_pairs", 41175], ["common", 59055], ["compressed", 741], ["distinct", 36020288], ["pairs_refused", 17725], ["pairwise", 41330]], [[0, 41330]], [[0, 41330]]],
+        [[634, 4386, 4387, 7480], [["additive_pairs", 41175], ["common", 59055], ["compressed", 741], ["distinct", 36020288], ["pairs_refused", 17725], ["pairwise", 41330]], [[0, 41330]], [[0, 41330]]],
+        [[634, 4386, 7479, 7480], [["additive_pairs", 49685], ["common", 67565], ["compressed", 1461], ["distinct", 36020288], ["pairs_refused", 17725], ["pairwise", 49840]], [[0, 49840]], [[0, 49840]]],
+        [[634, 4387, 7479, 7480], [["additive_pairs", 42610], ["common", 60490], ["compressed", 921], ["distinct", 33356058], ["pairs_refused", 17725], ["pairwise", 42765]], [[0, 42765]], [[0, 42765]]],
+        [[4386, 4387, 7479, 7480], [["additive_pairs", 42495], ["common", 60375], ["compressed", 981], ["distinct", 32196776], ["pairs_refused", 17725], ["pairwise", 42650]], [[0, 42650]], [[0, 42650]]],
+        [[633, 634, 4386, 4387, 7479], [["additive_pairs", 41175], ["common", 59055], ["compressed", 741], ["distinct", 36020288], ["pairs_refused", 17725], ["pairwise", 41330]], [[0, 41330]], [[0, 41330]]],
+        [[633, 634, 4386, 4387, 7480], [["additive_pairs", 41175], ["common", 59055], ["compressed", 741], ["distinct", 36020288], ["pairs_refused", 17725], ["pairwise", 41330]], [[0, 41330]], [[0, 41330]]],
+        [[633, 634, 4386, 7479, 7480], [["additive_pairs", 41175], ["common", 59055], ["compressed", 741], ["distinct", 36020288], ["pairs_refused", 17725], ["pairwise", 41330]], [[0, 41330]], [[0, 41330]]],
+        [[633, 634, 4387, 7479, 7480], [["additive_pairs", 41175], ["common", 59055], ["compressed", 741], ["distinct", 36020288], ["pairs_refused", 17725], ["pairwise", 41330]], [[0, 41330]], [[0, 41330]]],
+        [[633, 4386, 4387, 7479, 7480], [["additive_pairs", 41175], ["common", 59055], ["compressed", 741], ["distinct", 36020288], ["pairs_refused", 17725], ["pairwise", 41330]], [[0, 41330]], [[0, 41330]]],
+        [[634, 4386, 4387, 7479, 7480], [["additive_pairs", 41175], ["common", 59055], ["compressed", 741], ["distinct", 36020288], ["pairs_refused", 17725], ["pairwise", 41330]], [[0, 41330]], [[0, 41330]]],
+        [
+          [633, 634, 4386, 4387, 7479, 7480],
+          [["additive_pairs", 41175], ["common", 59055], ["compressed", 741], ["distinct", 36020288], ["pairs_refused", 17725], ["pairwise", 41330]],
+          [[0, 41330]],
+          [[0, 41330]]
+        ]
+      ]
+    },
+    {
+      "group": [2083, 2444],
+      "counts": [["additive_pairs", 14100], ["common", 14100], ["compressed", 340], ["distinct", 56400], ["pairwise", 14100]],
+      "spectrum": [[0, 14100]],
+      "widths": [[0, 14100]],
+      "examples": {},
+      "settings": [
+        [[], [["additive_pairs", 14100], ["common", 14100], ["compressed", 340], ["distinct", 14100], ["pairwise", 14100]], [[0, 14100]], [[0, 14100]]],
+        [[2083], [["distinct", 14100]], [], []],
+        [[2444], [["distinct", 14100]], [], []],
+        [[2083, 2444], [["distinct", 14100]], [], []]
+      ]
+    },
+    {
+      "group": [4208],
+      "counts": [["additive_pairs", 3600], ["common", 3600], ["compressed", 14], ["distinct", 3600], ["pairwise", 3600]],
+      "spectrum": [[0, 3600]],
+      "widths": [[0, 3600]],
+      "examples": {},
+      "settings": [
+        [[], [["additive_pairs", 1800], ["common", 1800], ["compressed", 7], ["distinct", 1800], ["pairwise", 1800]], [[0, 1800]], [[0, 1800]]],
+        [[4208], [["additive_pairs", 1800], ["common", 1800], ["compressed", 7], ["distinct", 1800], ["pairwise", 1800]], [[0, 1800]], [[0, 1800]]]
+      ]
+    },
+    {"group": [7252], "counts": [["distinct", 6480]], "spectrum": [], "widths": [], "examples": {}, "settings": [[[], [["distinct", 3240]], [], []], [[7252], [["distinct", 3240]], [], []]]},
+    {"group": [10791], "counts": [["distinct", 3384]], "spectrum": [], "widths": [], "examples": {}, "settings": [[[], [["distinct", 1692]], [], []], [[10791], [["distinct", 1692]], [], []]]},
+    {
+      "group": [10793],
+      "counts": [["additive_pairs", 18248], ["common", 18248], ["compressed", 56], ["distinct", 18248], ["pairwise", 18248]],
+      "spectrum": [[0, 18248]],
+      "widths": [[0, 18248]],
+      "examples": {},
+      "settings": [
+        [[], [["additive_pairs", 9124], ["common", 9124], ["compressed", 28], ["distinct", 9124], ["pairwise", 9124]], [[0, 9124]], [[0, 9124]]],
+        [[10793], [["additive_pairs", 9124], ["common", 9124], ["compressed", 28], ["distinct", 9124], ["pairwise", 9124]], [[0, 9124]], [[0, 9124]]]
+      ]
+    },
+    {
+      "group": [10854, 11319, 11754],
+      "counts": [["additive_pairs", 35642], ["common", 362242], ["compressed", 5112], ["distinct", 28753170], ["pairs_refused", 322970], ["pairwise", 39272], ["third", 100]],
+      "spectrum": [[-2, 12], [-1, 40], [0, 39172], [1, 48]],
+      "widths": [[0, 39272]],
+      "examples": {
+        "negative": {
+          "mask": [],
+          "baseline": [33, 8],
+          "ids": [1, 12, 30],
+          "names": [[[[209715, 35, 209714, 78371], -1], [[7, 1]]], [[[87381, 1, 87380, 87041], -1], [[0, 0]]], [[[70997, 1, 70996, 70657], -1], [[1, 1]]]],
+          "table": [[[], [0, 0]], [[1], [0, 4]], [[12], [0, 5]], [[30], [0, 5]], [[1, 12], [0, 10]], [[1, 30], [0, 10]], [[12, 30], [0, 9]], [[1, 12, 30], [0, 14]]]
+        },
+        "positive": {
+          "mask": [],
+          "baseline": [33, 8],
+          "ids": [1, 16, 33],
+          "names": [[[[209715, 35, 209714, 78371], -1], [[7, 1]]], [[[87381, 1, 87380, 87041], -1], [[7, 1]]], [[[70997, 1, 70996, 70657], -1], [[6, 0]]]],
+          "table": [[[], [0, 0]], [[1], [0, 4]], [[16], [0, 7]], [[33], [0, 7]], [[1, 16], [0, 10]], [[1, 33], [0, 10]], [[16, 33], [0, 11]], [[1, 16, 33], [0, 14]]]
+        }
+      },
+      "settings": [
+        [
+          [],
+          [["additive_pairs", 6184], ["common", 52682], ["compressed", 1719], ["distinct", 469830], ["pairs_refused", 44845], ["pairwise", 7837], ["third", 50]],
+          [[-2, 6], [-1, 20], [0, 7787], [1, 24]],
+          [[0, 7837]]
+        ],
+        [[10854], [["additive_pairs", 3879], ["common", 42813], ["compressed", 279], ["distinct", 3712941], ["pairs_refused", 38880], ["pairwise", 3933]], [[0, 3933]], [[0, 3933]]],
+        [[11319], [["additive_pairs", 3879], ["common", 42813], ["compressed", 279], ["distinct", 3712941], ["pairs_refused", 38880], ["pairwise", 3933]], [[0, 3933]], [[0, 3933]]],
+        [
+          [11754],
+          [["additive_pairs", 6184], ["common", 52682], ["compressed", 1719], ["distinct", 844814], ["pairs_refused", 44845], ["pairwise", 7837], ["third", 50]],
+          [[-2, 6], [-1, 20], [0, 7787], [1, 24]],
+          [[0, 7837]]
+        ],
+        [[10854, 11319], [["additive_pairs", 3879], ["common", 42813], ["compressed", 279], ["distinct", 5003161], ["pairs_refused", 38880], ["pairwise", 3933]], [[0, 3933]], [[0, 3933]]],
+        [[10854, 11754], [["additive_pairs", 3879], ["common", 42813], ["compressed", 279], ["distinct", 5003161], ["pairs_refused", 38880], ["pairwise", 3933]], [[0, 3933]], [[0, 3933]]],
+        [[11319, 11754], [["additive_pairs", 3879], ["common", 42813], ["compressed", 279], ["distinct", 5003161], ["pairs_refused", 38880], ["pairwise", 3933]], [[0, 3933]], [[0, 3933]]],
+        [[10854, 11319, 11754], [["additive_pairs", 3879], ["common", 42813], ["compressed", 279], ["distinct", 5003161], ["pairs_refused", 38880], ["pairwise", 3933]], [[0, 3933]], [[0, 3933]]]
+      ]
+    },
+    {
+      "group": [10907, 11372, 11807],
+      "counts": [["additive_pairs", 339815], ["common", 339815], ["compressed", 2670], ["distinct", 2218421], ["pairwise", 339815]],
+      "spectrum": [[0, 339815]],
+      "widths": [[0, 339815]],
+      "examples": {},
+      "settings": [
+        [[], [["additive_pairs", 64726], ["common", 64726], ["compressed", 511], ["distinct", 64726], ["pairwise", 64726]], [[0, 64726]], [[0, 64726]]],
+        [[10907], [["additive_pairs", 38878], ["common", 38878], ["compressed", 294], ["distinct", 222662], ["pairwise", 38878]], [[0, 38878]], [[0, 38878]]],
+        [[11372], [["additive_pairs", 62935], ["common", 62935], ["compressed", 444], ["distinct", 283295], ["pairwise", 62935]], [[0, 62935]], [[0, 62935]]],
+        [[11807], [["additive_pairs", 45908], ["common", 45908], ["compressed", 393], ["distinct", 138478], ["pairwise", 45908]], [[0, 45908]], [[0, 45908]]],
+        [[10907, 11372], [["additive_pairs", 31842], ["common", 31842], ["compressed", 257], ["distinct", 377315], ["pairwise", 31842]], [[0, 31842]], [[0, 31842]]],
+        [[10907, 11807], [["additive_pairs", 31842], ["common", 31842], ["compressed", 257], ["distinct", 377315], ["pairwise", 31842]], [[0, 31842]], [[0, 31842]]],
+        [[11372, 11807], [["additive_pairs", 31842], ["common", 31842], ["compressed", 257], ["distinct", 377315], ["pairwise", 31842]], [[0, 31842]], [[0, 31842]]],
+        [[10907, 11372, 11807], [["additive_pairs", 31842], ["common", 31842], ["compressed", 257], ["distinct", 377315], ["pairwise", 31842]], [[0, 31842]], [[0, 31842]]]
+      ]
+    }
+  ],
+  "all_marks": [["third", 61138223117302951183645480084587215346526551903458217812833604356178132449886208]],
+  "local_spectrum": [[-2, 12], [-1, 40], [0, 27557339], [1, 688]],
+  "affected": [["negative", 2], ["positive", 82]]
+}

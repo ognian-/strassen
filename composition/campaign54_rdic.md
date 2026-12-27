@@ -1,6 +1,6 @@
 # Campaign LIV · Which source changes matter together?
 
-[LIII rule and prices](campaign53_decisions.md#where-bill-five-stops-working) · [Prediction before scoring](fiftyfour/prospective.md) · [Parallel Jones updates](campaign54_edits.md#several-different-inputs-at-once) · [Two temporary changes in a calendar](campaign54_owners.md)
+[All simultaneous patches](campaign54_patchclosure.md) · [LIII rule and prices](campaign53_decisions.md#where-bill-five-stops-working) · [Prediction before scoring](fiftyfour/prospective.md) · [Parallel Jones updates](campaign54_edits.md#several-different-inputs-at-once) · [Two temporary changes in a calendar](campaign54_owners.md)
 
 Keep three credits. Change the legal patch menu by withdrawing an offer. As a separate intervention mark **any subset** of the 261 sources. Marked sources get individual tables, with all remaining sources still pooled. Keep the four-channel overlap bill at the resulting width. Every trial uses a proper two-colour component flip at a split predecessor with a potential split destination. Preserve XLV's first strict improvement order in the local optimum solver, then the original predecessor, patch length and lexicographic order in the menu. A withdrawal filters a menu already generated. Refilling an arbitrary deleted tail is a different convention.
 

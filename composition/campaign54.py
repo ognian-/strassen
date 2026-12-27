@@ -21,6 +21,9 @@ PANELS = tuple(
 # Earlier campaign archives remain read-only. These dependencies refer
 # specifically to the LIV --inputs directory for a fresh run.
 REQUIRES = {
+    "patchglobal": ("patchclosure",),
+    "patchclosure": ("thirdpatch",),
+    "thirdfull": ("thirdpatch",),
     "poleadaptive": ("polemenus",),
     "polemenus": ("polecuts",),
     "poleprices": ("principal",),
