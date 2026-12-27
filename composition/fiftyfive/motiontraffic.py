@@ -1,8 +1,8 @@
 """Anisotropic smooth patch controls and exact prices of choosing last exits."""
 
-from collections import Counter
+from collections import Counter, defaultdict
 from itertools import pairwise
-from math import factorial, log, pi, prod, sqrt
+from math import factorial, gcd, log, pi, prod, sqrt
 from time import perf_counter
 
 import numpy as np
@@ -12,10 +12,74 @@ from scipy.special import gammaln, j0, jn_zeros
 from sympy import Matrix
 
 from ..fiftyfour.walkfaces import patch
+from ..liv_pilot.punctures import balanced, necklace, spatial
 from ._ulamsites import rounded
 
 ZERO = float(jn_zeros(0, 1)[0])
 LAMBDA = pi * sqrt(3) * ZERO**2
+
+
+def fixed_origin(edges, d=1):
+    """Exact based price for the counts divided by a permissible repeat d."""
+    visits = Counter()
+    den = 1
+    for (x, y), v in edges.items():
+        assert v % d == 0
+        visits[x] += v // d
+        den *= factorial(v // d)
+    root = (0, 0)
+    points = sorted(set(visits) - {root})
+    M = [[visits[x] if x == y else -edges[x, y] // d for y in points] for x in points]
+    # Fraction-free elimination. Proper principal minors are positive here.
+    last = 1
+    for j in range(len(M) - 1):
+        a = M[j]
+        assert a[j] > 0
+        for b in M[j + 1 :]:
+            for k in range(j + 1, len(M)):
+                b[k] = (b[k] * a[j] - b[j] * a[k]) // last
+        last = a[j]
+    trees = M[-1][-1]
+    num = (
+        trees * factorial(visits[root]) * prod(factorial(visits[x] - 1) for x in points)
+    )
+    assert trees > 0 and num % den == 0
+    return visits[root], num // den
+
+
+def orbit_sizes(edges):
+    """The cyclic group on the visits to the origin may have stabilizers."""
+    r, based = fixed_origin(edges)
+    fixed = based
+    for j in range(1, r):
+        d = r // gcd(j, r)
+        if all(v % d == 0 for v in edges.values()):
+            fixed += fixed_origin(edges, d)[1]
+    assert fixed % r == 0
+    return based, fixed // r, fixed > based
+
+
+def census(n):
+    rows = defaultdict(list)
+    for w in balanced(n):
+        t = spatial(w)
+        rows[tuple(sorted(t))].append(necklace(t))
+    joint = Counter()
+    examples = {}
+    periodic = 0
+    for edges, paths in rows.items():
+        a, b, repeated = orbit_sizes(Counter(edges))
+        assert (a, b) == (len(paths), len(set(paths)))
+        joint[a, b] += 1
+        periodic += int(repeated)
+        examples.setdefault((a, b), edges)
+    return {
+        "tables": len(rows),
+        "joint": sorted((a, b, q) for (a, b), q in joint.items()),
+        "periodic_tables": periodic,
+        "largest_based": examples[max(joint)],
+        "largest_free": examples[max(joint, key=lambda p: p[::-1])],
+    }
 
 
 def weights(n, span, shape, both=True):
@@ -121,6 +185,9 @@ def prices(edges, force=False):
 
 def run(times, inputs):
     result = {"zeros": [rounded(ZERO), rounded(LAMBDA), rounded(sqrt(LAMBDA / 3))]}
+    stamp = perf_counter()
+    result["origin"] = {str(3 * n): census(n) for n in (3, 4)}
+    times["origin"] = perf_counter() - stamp
     triangular = []
     for k in range(1, 11):
         n = k * (k + 1) // 2

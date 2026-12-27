@@ -7,7 +7,7 @@ $$
  \sim \sqrt{\lambda/3}\,\sqrt{L\log L}.
 $$
 
-This sharpens [the two-sided order estimate](campaign54_walkbits.md). Logs are natural. For a fixed-width supplement the deficit from $3n\log_2 3$ bits is asymptotic to $\sqrt{\lambda/\log 2}\sqrt{n\log_2 n}$. The results apply to free or based loops, since forgetting the mark loses at most a factor $L$. They apply also to any specified first direction by rotating the three axes of the lattice as needed, at a constant factor in class size.
+This sharpens [the two-sided order estimate](campaign54_walkbits.md). Logs are natural. For a fixed-width supplement the deficit from $3n\log_2 3$ bits is asymptotic to $\sqrt{\lambda/\log 2}\sqrt{n\log_2 n}$. The results apply to free or based loops, since forgetting the mark loses at most a factor $L$. They apply also to any specified first direction. Some first direction retains at least a third of a maximizing class, and $(x,y)\mapsto(-y,x-y)$ cycles the three steps.
 
 The key is to realize nearly the full continuum energy bound by using **both** directed triangles of each lattice square. Keeping only one orientation charges an extra third on the leading energy term. The logarithm of the last-exit penalty is smaller order for these constructions.
 
@@ -63,7 +63,7 @@ $$
  \qquad A=\sum_i ii^\top=\begin{pmatrix}2&1\\1&2\end{pmatrix}.
 $$
 
-Each triangle contributes half its three squared edge differences. Vertex quadrature for $G^2$ overcounts its integral by $O(\mathcal E(g))$, by integrating an affine square on a triangle. Applied to the indicator of positive vertices it counts $s=\#\{f>t\}$, with support-area error confined to triangles meeting the cut. Thus $|\{G>0\}|\le s+o(\sqrt{L/\log L})$.
+Each triangle contributes half its three squared edge differences. Vertex quadrature for $G^2$ overcounts its integral by exactly $\mathcal E(g)/12$. Indeed integration of the affine square on a triangle of area $1/2$ gives a discrepancy of $1/24$ times the sum of its three squared edge differences. Each edge occurs twice. Applied to the indicator of positive vertices the quadrature counts $s=\#\{f>t\}$, with support-area error confined to triangles meeting the cut. Thus $|\{G>0\}|\le s+o(\sqrt{L/\log L})$.
 
 The continuum inequality here is
 $\int\nabla G^\top A\nabla G\ge\lambda\int G^2/|\{G>0\}|$.
@@ -109,15 +109,32 @@ $$
 $$
 The ellipse with that coefficient attains the frontier. For a looser target $\Delta\le\epsilon L\log3$ with $\epsilon\to0$ and $\epsilon\gg\sqrt{\log L/L}$ the smallest support is asymptotic to $\lambda/(6\epsilon\log3)$. For the lower bound assume $V=O(1/\epsilon)$ and repeat the cutoff argument at heights between $\epsilon^{1/4}\sqrt{\epsilon L}$ and twice that. The mass loss is negligible and the cut size $O(\epsilon^{-3/4})=o(1/\epsilon)$. For the upper bound take $m^2$ a fixed factor just above the proposed size and let that factor decrease toward one. Now $K/m^2\to\infty$ and even $O(V\log L)$ is negligible. Thus retaining almost the entire **logarithm** of the number of orders requires growing support. The fraction of orders itself tends to zero even with the best multiset.
 
-At $n=2^{28}$ the [finite data](../artifacts/campaign55/motiontraffic.json) compare optimized spans. The four losses recorded are local multinomial deficit $H+J$, the labelled reservation bound, the minimum-positive-fraction bound and the determinant price $T$. Large determinants use floating sparse elimination, small ones exact integer arithmetic. The limits come from the proof.
+At $n=2^{28}$ the [finite data](../artifacts/campaign55/motiontraffic.json) compare the spans predicted by asymptotic optimization, rounded to the nearest even integer. The four losses recorded are local multinomial deficit $H+J$, the labelled reservation bound, the minimum-positive-fraction bound and the determinant price $T$. Large determinants use floating sparse elimination, small ones exact integer arithmetic. The limits come from the proof.
 
 | Profile | Orientations | Vertices | Labelled | Minimum fraction | Tree price | Normalized total | Limit |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Ellipse | 2 | 20,513 | 191,648 | 24,424 | 2,552 | 3.145 | 3.239 |
 | Square | 2 | 22,801 | 206,761 | 27,433 | 2,857 | 3.464 | 3.628 |
-| Ellipse | 1 | 24,000 | 218,171 | 28,709 | 2,956 | 3.600 | 3.740 |
+| Ellipse | 1 | 24,000 | 221,127 | 28,709 | 2,956 | 3.600 | 3.740 |
 
 For all [maximal-face triangular patches](campaign54_walkfaces.md) through side ten, direct tree counts recover exactly $\tau_k 2^{\binom{k-1}{2}}$ orders with a fixed starting edge. At $n=55$ this gives 7,856,100,228,608,160,966,740,430,290,944. Such patches use linearly many vertices and lose a linear amount eventually. Many possible holes and many hidden orders have different optimal shapes.
+
+## Exact prices with and without a marked visit
+
+The same determinant counts free targets on the [nine-step](campaign55_motionsummary.md) and [twelve-step](campaign55_motionlarger.md) disclosure classes, with a correction for repeated excursions. For a directed count table $a$, use the actual origin as root and write $r=v_o$. Let $B(a)$ denote the based count. Advancing the start by one visit to zero acts on the list of $r$ excursions by a cyclic shift. Its orbits are exactly the spatial free loops, since any other permitted starting mark must also be at zero. The number of these loops is
+$$
+ \frac{1}{r}\sum_{h=0}^{r-1} B(a/d_h), \qquad d_h=r/\gcd(r,h),
+$$
+with a zero summand unless all entries are divisible by $d_h$. Indeed a fixed point of shift $h$ repeats its initial $r/d_h$ excursions $d_h$ times. Conversely repeating any based walk with counts $a/d_h$ supplies such a fixed point. Counting the fixed pairs (walk, shift) gives exactly $r$ per orbit.
+
+The panel compares both formulas to the actual lists of walks on every table. The following entries give class size followed by the number of tables in parentheses.
+
+| Steps | Tables | Based sizes | Free sizes |
+| ---: | ---: | --- | --- |
+| 9 | 1,076 | 1 (660), 2 (330), 3 (36), 4 (24), 6 (26) | 1 (948), 2 (116), 3 (12) |
+| 12 | 16,641 | 1 (8,418), 2 (5,439), 3 (588), 4 (960), 5 (12), 6 (831), 7 (6), 8 (48), 9 (48), 10 (12), 12 (228), 15 (12), 18 (18), 21 (6), 24 (15) | 1 (12,147), 2 (3,291), 3 (600), 4 (324), 5 (36), 6 (231), 7 (12) |
+
+The repeat correction matters on six tables at nine steps and 75 at twelve. Given the table at both ends, an unrestricted index therefore needs at worst three based bits or two free bits at nine, and five or three at twelve. At twelve the largest based classes have 24 orders but only six free targets. The maximum seven free targets occurs on other tables. The [archive](../artifacts/campaign55/motiontraffic.json) gives the joint census and attaining tables. In particular removing the mark lowers worst unrestricted index width while *raising* the number of early messages needed for a half-size sensor bank from three to four. The latter requires a common installation before the decoder sees the table.
 
 The energy identity sends the signed-edge census to a smooth variational problem, and the reverse test turns the smooth extremizer into actual directed integer circuits. A future test is whether near-extremal integer supports, after discarding low-visit tendrils, converge in area to translated ellipses. Two separated pieces retaining positive mass at the sharp deficit would contradict that proposed stability. The leading deficit alone does not determine the next term or the exact finite maximizer.
 

@@ -1,34 +1,49 @@
 """Direct small Euler, energy, and last-exit checks on the LV patch theorem."""
 
-from collections import Counter
-from itertools import permutations
+import json
+from collections import Counter, defaultdict
 from math import log, sqrt
 from unittest import TestCase
 
 import numpy as np
 
+from composition.campaign55 import ARCHIVE
 from composition.fiftyfive import motiontraffic as p
+from composition.liv_pilot.punctures import balanced, spatial
 
 
 class Costs(TestCase):
     def test_complete_order_classes(self):
-        # Every directed multiset, translated to its most visited root.
-        classes = Counter()
-        for w in set(permutations((1, 1j, -1 - 1j) * 2)):
-            x = 0
-            edges = []
-            for d in w:
-                edges.append(
-                    ((int(x.real), int(x.imag)), (int((x + d).real), int((x + d).imag)))
+        report = json.loads((ARCHIVE / "motiontraffic.json").read_text())["origin"]
+        for n in (2, 3, 4):
+            classes = defaultdict(list)
+            for w in balanced(n):
+                edges = spatial(w)
+                # Only rotate the direction word at actual visits to zero.
+                u = min(w[i:] + w[:i] for i, (x, _) in enumerate(edges) if x == (0, 0))
+                classes[tuple(sorted(edges))].append(u)
+            histogram = Counter()
+            for edges, words in classes.items():
+                a, b = len(words), len(set(words))
+                histogram[a, b] += 1
+                if n <= 3:
+                    prices = p.prices(Counter(edges), True)
+                    visits = sum(x == (0, 0) for x, y in edges)
+                    self.assertEqual(
+                        visits * int(prices["based"]), a * prices["root_visits"]
+                    )
+                    self.assertEqual(
+                        p.orbit_sizes(Counter(edges)), (a, b, b * visits > a)
+                    )
+            if n > 2:
+                self.assertEqual(
+                    sorted([a, b, q] for (a, b), q in histogram.items()),
+                    report[str(3 * n)]["joint"],
                 )
-                x += d
-            classes[tuple(sorted(edges))] += 1
-        for edges, total in classes.items():
-            prices = p.prices(Counter(edges), True)
-            visits = sum(x == (0, 0) for x, y in edges)
-            self.assertEqual(
-                visits * int(prices["based"]), total * prices["root_visits"]
-            )
+                self.assertEqual(
+                    (max(a for a, b in histogram), max(b for a, b in histogram)),
+                    (6, 3) if n == 3 else (24, 7),
+                )
 
     def test_entropy_identity(self):
         for shape in ("disk", "square"):
