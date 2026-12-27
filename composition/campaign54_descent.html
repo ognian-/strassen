@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What a joint reading reveals · Campaign LIV</title>
+<style>
+:root{
+ color-scheme:light dark;
+ --paper:light-dark(#faf9f4,#121d21);
+ --ink:light-dark(#18343a,#e1efef);
+ --dim:light-dark(#496267,#b0c1c4);
+ --rule:light-dark(#cbd4ce,#3a5055);
+ --sea:light-dark(#006c6e,#69d4cd);
+ --rust:light-dark(#a3401c,#ffab7c);
+ --blue:light-dark(#454991,#b8b7ff);
+ --mist:color-mix(in srgb,var(--sea) 8%,var(--paper));
+ background:var(--paper);color:var(--ink);font:16px/1.49 system-ui,sans-serif;
+ font-variant-numeric:tabular-nums
+}
+*{box-sizing:border-box}
+body,h1,h2,h3,p,figure{margin:0}
+main{width:min(100%,1080px);margin:auto;padding:clamp(16px,3vw,36px) clamp(12px,4vw,36px)}
+header,footer,.presets,.field,.ladder{display:flex;align-items:center;justify-content:space-between;gap:8px 14px;flex-wrap:wrap}
+.cap,.kicker{font:650 12px/1.5 system-ui;text-transform:uppercase;letter-spacing:.11em;color:var(--dim)}
+.kicker{color:var(--rust)}
+a,output{color:var(--sea);text-underline-offset:.2em}
+h1,h2,h3,.num{font-family:Georgia,serif;letter-spacing:-.02em;font-weight:normal;line-height:1.13;text-wrap:balance}
+h1{font-size:clamp(32px,4.6vw,50px);margin:9px 0}
+h2{font-size:clamp(24px,3vw,32px);margin:4px 0 10px}
+h3{font-size:22px;margin-bottom:8px}
+p{max-width:84ch}
+header,footer,figcaption,.note,details{font-size:14px;color:var(--dim)}
+section{padding:21px 0;border-top:1px solid var(--rule);margin-top:19px}
+.presets{justify-content:flex-start;gap:8px;margin:14px 0}
+button,select{font:inherit;font-weight:590;font-size:15px;border:1px solid var(--rule);border-radius:8px;cursor:pointer;color:var(--ink);background:var(--paper);padding:7px 10px;min-height:40px}
+select{font-size:16px;padding:4px 6px}
+button:hover,select:hover{border-color:var(--sea);background:var(--mist)}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.expt{display:grid;grid-template-columns:1fr 1.06fr;gap:20px;align-items:start}
+.setup{display:grid;grid-template-columns:1fr auto auto;gap:7px 14px;align-items:center;padding:9px 0}
+.setup label{text-align:center}
+.setup .letters{color:var(--blue)}
+.field{padding:8px 0;border-bottom:1px solid var(--rule)}
+.field output{font-weight:600}
+input[type=range]{width:100%;margin:12px 0;accent-color:var(--sea)}
+.panel{background:var(--mist);padding:17px;border-radius:12px}
+.num{font-size:clamp(26px,3vw,32px);color:var(--sea)}
+.bad{color:var(--rust)}
+.testrow{padding:10px 0 7px;border-top:1px solid var(--rule);margin-top:8px}
+.testrow b{font-size:15px}
+.marks{display:flex;flex-wrap:wrap;gap:4px;margin:6px 0}
+.marks span{display:inline-block;font-size:14px;font-weight:620;padding:4px 7px;border-radius:5px;border:1px solid currentColor}
+.ok{color:var(--sea)}
+.ladder{margin-top:14px}
+.ladder span{display:block}
+.explain{padding:9px 0 5px}
+details{margin-top:12px}
+summary{cursor:pointer;color:var(--sea)}
+details p{margin:8px 0}
+.curves{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin:17px 0}
+.curves figure{padding-top:12px;border-top:2px solid var(--rule)}
+.curves svg{width:100%;max-width:290px;display:block;margin:auto}
+.curves path{stroke:var(--sea);stroke-width:2.4;fill:none}
+.curves circle{stroke:var(--ink);stroke-width:1.6;fill:var(--paper)}
+.curves text{fill:var(--ink);font:17px system-ui;text-anchor:middle}
+.curves .special{stroke:var(--rust);stroke-dasharray:3 3}
+.curves .specialtext{fill:var(--rust);font-size:14px}
+footer{padding-top:16px;border-top:1px solid var(--rule)}
+@media(max-width:740px){.expt,.curves{grid-template-columns:1fr}.curves{gap:9px}.curves svg{max-width:240px}.panel{padding:14px}.presets button{font-size:14px}}
+@media(max-width:365px){.setup{gap:7px}.setup label{font-size:13px}.ladder span{font-size:13px}.ladder .num{font-size:23px}}
+</style>
+</head>
+<body>
+<main>
+<header><span class="kicker">LIV · Descent assessment</span><a href="campaign54_cohomology.md">Research note</a></header>
+<h1>What a joint reading reveals</h1>
+<p>Four branches have the same pairwise contact orders. Can a single polynomial produce all four marked values? Change the positions of C and D, then see which tests catch the difference.</p>
+<div class="presets" aria-label="Examples">
+<button id="four">Only four together fail</button>
+<button id="three">A triple fails</button>
+<button id="match">Different positions, same image</button>
+<button id="coarse">Coarser reading</button>
+</div>
+<div class="expt">
+<div>
+<div class="field"><label for="depth">Precision</label><output id="precision" for="depth"></output></div>
+<input type="range" min="1" max="4" value="4" id="depth" step="1">
+<div class="note">Work over the field of five elements and discard powers s<sup>N</sup> and higher. Positions A and B are fixed at 0 and s.</div>
+<div class="setup">
+<span class="cap">Branch position</span><label class="cap">s term</label><label class="cap">s² term</label>
+<span id="labelC" class="letters"></span><select id="u" aria-label="C linear coefficient"></select><select id="U" aria-label="C quadratic coefficient"></select>
+<span id="labelD" class="letters"></span><select id="v" aria-label="D linear coefficient"></select><select id="V" aria-label="D quadratic coefficient"></select>
+</div>
+<p class="note">Linear coefficients are distinct. Choosing the other branch’s coefficient swaps them.</p>
+<div class="field">Required readings in A–D order <b>(0, s, 2s, 3s)</b></div>
+<div class="field">All six contacts <output>order one</output></div>
+<div class="field">Smith exponents before truncation <output>0, 1, 2, 3</output></div>
+<div class="ladder"><div><span class="num" id="classes"></span><span class="note">possible images</span></div><div><span class="num" id="arity"></span><span class="note">needed together</span></div><div><span class="num" id="excess"></span><span class="note">pairwise excess</span></div></div>
+</div>
+<div class="panel" aria-live="polite">
+<span class="cap">One polynomial per tested subset</span>
+<h2 id="decision"></h2>
+<div id="checks"></div>
+<div class="explain" id="why"></div>
+</div>
+</div>
+<details>
+<summary>How the test works</summary>
+<p>Each subset gets the actual evaluation matrix over the five-element field. Its rows are the coefficient vectors of s<sup>i</sup>X<sup>j</sup> on the chosen positions. Appending the requested readings preserves rank exactly when they are obtainable. A cross means that the rank increased.</p>
+<p>The number needed together is the smallest subset size guaranteeing a joint polynomial for <em>every</em> possible target. Pairwise excess is the ratio of the number of targets passing the pair tests to the number passing the full test. At precision four the 30 images split further than the six possible orders of the two linear coefficients. The order-three terms in the positions do not affect the image in this example.</p>
+<p><a href="campaign54_branches.md">See the proof for arbitrary branch contacts.</a></p>
+</details>
+<section>
+<span class="kicker">Three curves · One arithmetic genus</span>
+<h2>Where the two dimensions come from</h2>
+<p>The number inside each vertex is the genus of its normalization. Each loop represents a pair of marked points identified at a node. The cusp contributes a derivative condition that has no ordinary graph edge.</p>
+<div class="curves">
+<figure>
+<h3>Two nodes</h3>
+<svg viewBox="0 0 250 114" role="img" aria-label="One rational component with two independent loops">
+<path d="M111 48 C42 -34 -19 144 111 70 M139 48 C208 -34 269 144 139 70"/>
+<circle cx="125" cy="59" r="20"/><text x="125" y="65">0</text>
+<text x="62" y="63">Δ₁</text><text x="188" y="63">Δ₂</text>
+</svg>
+<figcaption><strong>0 + 1 + 1 = 2.</strong> The conic has two signed differences at x = 0 and x = 1. Both gluing parameters are multiplicative.</figcaption>
+</figure>
+<figure>
+<h3>One node</h3>
+<svg viewBox="0 0 250 114" role="img" aria-label="One elliptic component with one loop from O to P">
+<path d="M90 47 C200 -31 232 144 90 71"/>
+<circle cx="75" cy="59" r="20"/><text x="75" y="65">1</text>
+<text x="143" y="63">O − P</text>
+</svg>
+<figcaption><strong>1 + 1 = 2.</strong> Identify O and P on the elliptic curve. The gluing parameter is multiplicative. At a nonzero point of order two, the extension retains a sign.</figcaption>
+</figure>
+<figure>
+<h3>One cusp</h3>
+<svg viewBox="0 0 250 114" role="img" aria-label="One elliptic component, no graph loop, one tangent condition">
+<circle cx="75" cy="59" r="20"/><text x="75" y="65">1</text>
+<path class="special" d="M95 59 H186"/><path style="stroke:var(--rust)" d="M176 51 L186 59 176 67"/>
+<text class="specialtext" x="143" y="43">first jet</text>
+</svg>
+<figcaption><strong>1 + 1 = 2.</strong> A doubled point imposes a first derivative condition. Its gluing parameter is additive.</figcaption>
+</figure>
+</div>
+<p class="note">These graphs record the local contributions. The global extension and the compatibility of a family of sheaves require extra data.</p>
+</section>
+<footer><a href="campaign54_conductor.md">From differences to derivatives</a><a href="campaign54_pinch.md">The global obstruction</a></footer>
+</main>
+<script>
+"use strict";
+const el=id=>document.getElementById(id);
+const mod=x=>(x%5+5)%5;
+const inv=x=>[0,1,3,2,4][mod(x)];
+let state=[2,0,3,1];
+const coords=['u','U','v','V'];
+function rank(rows){
+  const piv=[];
+  for(const row of rows){
+    const r=[...row];
+    for(let i=0;i<r.length;i++) if(r[i]){
+      if(!piv[i]){const d=inv(r[i]);piv[i]=r.map(x=>mod(x*d));break;}
+      const c=r[i];
+      for(let j=i;j<r.length;j++)r[j]=mod(r[j]-c*piv[i][j]);
+    }
+  }
+  return piv.filter(Boolean).length;
+}
+function mul(a,b,n){
+  const z=Array(n).fill(0);
+  for(let i=0;i<n;i++)for(let j=0;j<n-i;j++)z[i+j]=mod(z[i+j]+a[i]*b[j]);
+  return z;
+}
+function check(S,n,[u,U,v,V]){
+  const X=[[0,0,0,0],[0,1,0,0],[0,u,U,0],[0,v,V,0]];
+  const rows=[];
+  let vec=S.map(i=>[1,0,0,0].slice(0,n));
+  for(let j=0;j<S.length;j++){
+    for(let t=0;t<n;t++)rows.push(vec.flatMap(r=>Array(t).fill(0).concat(r.slice(0,n-t))));
+    vec=vec.map((r,h)=>mul(r,X[S[h]],n));
+  }
+  const y=S.flatMap(i=>[0,i,0,0].slice(0,n));
+  return rank(rows)===rank([...rows,y]);
+}
+function draw(){
+  const n=Number(el("depth").value);
+  const [u,U,v,V]=state;
+  coords.forEach((id,j)=>el(id).value=String(state[j]));
+  el("precision").textContent="N = "+n;
+  const desc=(i,j)=>i+"s"+(j?" + "+(j===1?"":j)+"s²":"");
+  el("labelC").textContent="C = "+desc(u,U);
+  el("labelD").textContent="D = "+desc(v,V);
+  el("classes").textContent=[0,1,6,30,30][n];
+  el("arity").textContent=Math.min(n+1,4);
+  el("excess").textContent=[0,1,25,125,125][n]+"×";
+  const checks=el("checks");
+  checks.replaceChildren();
+  let first=0;
+  for(let k=2;k<=4;k++){
+    const line=document.createElement("div");
+    line.className="testrow";
+    const tag=document.createElement("b");
+    const marks=document.createElement("div");marks.className="marks";
+    let ok=0;
+    for(let m=1;m<16;m++){
+      const S=[0,1,2,3].filter(i=>m>>i&1);
+      if(S.length!==k)continue;
+      const yes=check(S,n,state);
+      if(yes)ok++;
+      else if(!first)first=k;
+      const cell=document.createElement("span");
+      cell.className=yes?"ok":"bad";
+      cell.textContent=(yes?"✓ ":"× ")+S.map(i=>"ABCD"[i]).join("");
+      marks.append(cell);
+    }
+    tag.textContent=["","","Pairs","Triples","All four"][k]+" · "+ok+" of "+marks.children.length+" pass";
+    line.append(tag,marks);checks.append(line);
+  }
+  el("decision").textContent=first===4?"Every triple passes. The four fail.":first?"A triple already detects the failure.":"One polynomial serves all four.";
+  el("decision").className=first?"bad":"ok";
+  let note;
+  if(n===1)note="Only the common residue is needed for this query. The requested values all vanish modulo s.";
+  else if(first===3)note="A and B fix the first slope. At least one remaining linear coefficient disagrees with that slope.";
+  else if(n===2)note="The first slope works. Another order of precision can expose a conflict between the two quadratic corrections.";
+  else if(first)note="C needs correction "+mod(-U*inv(u*(u-1)))+" and D needs "+mod(-V*inv(v*(v-1)))+" on X(X − s), modulo five. A cubic cannot repair a disagreement at this order.";
+  else note="Both branches use the correction "+mod(-U*inv(u*(u-1)))+" on X(X − s), modulo five. A cubic can fit the remaining terms.";
+  el("why").textContent=note;
+}
+function setExample(u,U,v,V,n){
+  state=[u,U,v,V];el("depth").value=String(n);draw();
+}
+coords.forEach((id,j)=>{
+  for(let i=(j%2?0:2);i<5;i++)el(id).add(new Option(String(i),String(i)));
+  el(id).addEventListener("change",()=>{
+    const k=Number(el(id).value);
+    if(j%2===0&&state[2-j]===k)state[2-j]=state[j];
+    state[j]=k;draw();
+  });
+});
+el("depth").addEventListener("input",draw);
+el("four").onclick=()=>setExample(2,0,3,1,4);
+el("three").onclick=()=>setExample(2,0,4,0,4);
+el("match").onclick=()=>setExample(2,2,3,1,4);
+el("coarse").onclick=()=>setExample(2,0,3,1,2);
+draw();
+</script>
+</body>
+</html>

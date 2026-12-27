@@ -1,1 +1,1 @@
-"""Exact scope checks for the three proposed extensions to Campaign LIV."""
+"""Scope checks for Campaign LIV, including the later descent assessment."""
