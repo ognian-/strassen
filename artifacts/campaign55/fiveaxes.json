@@ -1,0 +1,11 @@
+{
+  "sixth_quads": 0,
+  "four": {
+    "triple": {"pair": 108, "four": 2592},
+    "square": {"pair": 40, "four": 96},
+    "ratio": {"pair": 100, "four": 1536},
+    "unit": {"pair": 504, "moving_2": 1248, "four": 3488, "moving_1": 2048, "moving_0": 192}
+  },
+  "unit": {"5/1": 25, "full_span": 25, "6/3": 80, "5/4": 50, "6/4": 30, "last_row": 90},
+  "ratio": {"5/2": 3, "5/4": 6}
+}
