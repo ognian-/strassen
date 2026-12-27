@@ -1,0 +1,469 @@
+{
+  "winners": [[[15376687, 17255889], [[29486, 15, 691], [31278, 15, 691]]], [[8647004, 9586605], [[29502, 15, 691]]], [[15376687, 17255889], [[29486, 15, 691], [31278, 15, 691]]]],
+  "grades": [
+    [
+      90,
+      {
+        "count": 26,
+        "codes": {
+          "classes": [0, 1, 2, 3, 4, 5, 6, 5, 7, 8, 9, 10, 11, 7, 1, 12],
+          "words": ["0x9ae", "0x3ffffff", "0x10008", "0x3f7dfbe", "0x3b5ddae", "0x125892c", "0x3d75fff", "0x3c61e30", "0x135c9ae", "0x3ffffbe", "0x3d75eba", "0x31c18e", "0x2c21610"],
+          "levels": [13, 4, 12, 4, 7],
+          "adaptive": [4, [1, [18, [10, [], []], [5, [], []]], [2, [], []]], [2, [0, [13, [], []], [13, [], []]], [1, [], [5, [], []]]]],
+          "fixed": [0, 1, 4, 10, 13, 15, 5]
+        },
+        "first": 5808,
+        "sizes": [7, 26, 2, 22, 18, 10, 22, 10, 12, 14, 24, 18, 10, 12, 26, 8],
+        "menu": [29028, 29030, 29038, 29039, 29156, 29165, 29476, 29478, 29486, 29604, 30052, 30061, 30500, 30820, 30822, 30830, 30831, 30948, 30957, 31268, 31270, 31278, 31396, 31844, 31853, 32292],
+        "calendar": {
+          "states": 35,
+          "premium": 2,
+          "greedy": 9,
+          "history": [
+            [5744, 7, 29486, 0, 0],
+            [5776, 7, 29486, 0, 0],
+            [5808, 1, 29039, 3, 3],
+            [5840, 1, 29039, 0, 3],
+            [5872, 1, 29039, 0, 3],
+            [5904, 1, 29039, 0, 3],
+            [5936, 1, 29039, 0, 3],
+            [5968, 1, 29039, 0, 3],
+            [6000, 0]
+          ]
+        },
+        "shifted": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+        "transitions": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+        "obstruction": [5744, 6224]
+      }
+    ],
+    [
+      91,
+      {
+        "count": 175,
+        "codes": {
+          "classes": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 1, 14],
+          "words": [
+            "0x400010004e00000002e000004d3b53b34edeedd3b76e",
+            "0x7fffffffffffffffffffffffffffffffffffffffffff",
+            "0x47801e0088f031f008f03e011e01e047818f81e07c0",
+            "0x7ffffffffeffffffbbeffff77ffffffffffffddfffee",
+            "0x7fffffffdeefffdfbaeffff77fffffff7ffefddfffee",
+            "0x57fff5ffdcffffdfeacffffd5fffdffffffeff5ffffa",
+            "0x7fffff7fffffff5fbffbfff7fffff7fffffffff7ffff",
+            "0x577f15fc5cefe39fe2cfe3fc5dfc5fc77f1cff1fc7f8",
+            "0x7fffffffe0fffe1e130fffc27ffffffffff0f09fff84",
+            "0x577ff5ffdeeffffffaefffff5dffdfff7ffefd9fffec",
+            "0x7fffffffffffffffffffffffffffffffffffffdffffe",
+            "0x7fffffffeaffff5fbbaffff77ffffffffffafddfffee",
+            "0x20c80321e4193ddb0e193b6083003220c1ecc83276c",
+            "0x7fffffffe0fffe1e0b0fffc17ffffffffff0f05fff82",
+            "0x2ef5ebd7a0debe1aa10ebf543bd7bd7ef5f0d51d7ea8"
+          ],
+          "levels": [15, 4, 41, 4, 6],
+          "adaptive": [104, [1, [2, [7, [], []], []], [2, [7, [], []], [3, [], []]]], [32, [0, [19, [], []], [4, [], []]], [1, [2, [], []], [2, [], []]]]],
+          "fixed": [0, 1, 32, 83, 81, 47]
+        },
+        "first": 5808,
+        "sizes": [60, 175, 62, 165, 159, 153, 167, 119, 134, 152, 173, 158, 67, 134, 175, 106],
+        "menu": [
+          29028, 29029, 29030, 29031, 29036, 29038, 29039, 29044, 29046, 29054, 29055, 29156, 29157, 29158, 29164, 29165,
+          29166, 29167, 29172, 29180, 29181, 29476, 29477, 29478, 29479, 29484, 29486, 29487, 29492, 29494, 29502, 29503,
+          29540, 29542, 29550, 29551, 29566, 29604, 29605, 29606, 29612, 29613, 29614, 29615, 29620, 29628, 29629, 29668,
+          29677, 29678, 29692, 30052, 30053, 30054, 30060, 30061, 30062, 30063, 30068, 30076, 30077, 30180, 30189, 30500,
+          30501, 30502, 30508, 30509, 30510, 30511, 30516, 30524, 30525, 30564, 30573, 30574, 30588, 30628, 30637, 30820,
+          30821, 30822, 30823, 30828, 30830, 30831, 30836, 30838, 30846, 30847, 30948, 30949, 30950, 30956, 30957, 30958,
+          30959, 30964, 30972, 30973, 31076, 31078, 31086, 31087, 31204, 31213, 31268, 31269, 31270, 31271, 31276, 31278,
+          31279, 31284, 31286, 31294, 31295, 31332, 31334, 31342, 31343, 31358, 31396, 31397, 31398, 31404, 31405, 31406,
+          31407, 31412, 31420, 31421, 31460, 31469, 31470, 31484, 31524, 31526, 31534, 31535, 31598, 31652, 31661, 31844,
+          31845, 31846, 31852, 31853, 31854, 31855, 31860, 31868, 31869, 31972, 31981, 32100, 32109, 32292, 32293, 32294,
+          32300, 32301, 32302, 32303, 32308, 32316, 32317, 32356, 32365, 32366, 32380, 32420, 32429, 32548, 32557
+        ],
+        "calendar": {
+          "states": 154,
+          "premium": 0,
+          "greedy": 8,
+          "history": [
+            [5744, 60, 29486, 0, 0],
+            [5776, 60, 29486, 0, 0],
+            [5808, 20, 29487, 1, 1],
+            [5840, 20, 29487, 0, 1],
+            [5872, 20, 29487, 0, 1],
+            [5904, 20, 29487, 0, 1],
+            [5936, 20, 29487, 0, 1],
+            [5968, 20, 29487, 0, 1],
+            [6000, 15, 29503, 1, 1],
+            [6032, 15, 29503, 0, 1],
+            [6064, 15, 29503, 0, 1],
+            [6096, 15, 29503, 0, 1],
+            [6128, 10, 29503, 0, 1],
+            [6160, 10, 29503, 0, 1],
+            [6192, 10, 29503, 0, 1],
+            [6224, 5, 29503, 0, 1]
+          ]
+        },
+        "shifted": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+        "transitions": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+        "obstruction": 0
+      }
+    ],
+    [
+      92,
+      {
+        "count": 385,
+        "codes": {
+          "classes": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 1, 14],
+          "words": [
+            "0xcd9d80000000000d9d80000006cedeedc00000000000019dbb700000000d9db3b76eeceddbbb3b76eeeddbbbbb776eee",
+            "0x1ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+            "0x111f023e07c0ffc11f03e07fe08f818fc1f03ff07e0ffc1f03f07fe0ffc11f03e07fe0f81ff83e07fe0fc1ff83ff07fe0",
+            "0x1fffffffffffffffffffffffffffffffddffffffffffffdffff77ffffffdfffffffffffffffffffffffffffffbffffffe",
+            "0x1fffffffffffffffffffffffffffffefddfffffffeefffdffff77ffffffdffffffffffffffffffffffffddfffbffffffe",
+            "0x1dffffffffffffffdfffffffffffffeff5ffffffffffffdffffd7ffffffdfffffffffffffffffffffffffffffbffffffe",
+            "0x1fffffffffffffffffff7ffffffffffffffffffffeffffffffffffffffffffffffffffdffffffffffffffffffffffffff",
+            "0x1ddfebbfc7fafff1dfebfc7ff8eff5cff5febffc7fafff5febfd7ff8fff5dfe3fd7ff8ff1ffe3fd7ff8ff5ffebffc7ffa",
+            "0x1fffffffffffffffffffffffffffff0f09fffffff84fe99fffc27ffffe99ffffffffffffffffffffffff09fd33fffff4c",
+            "0x1ddfffbfffffffffdfffffffffeffffffdffffffffffffffffff7fffffffdffffffffffffffffffffffffbff77fffffdd",
+            "0x1ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffbffffffe",
+            "0x1fffffffffffffffffffffffffffffafddfffffffeeffddffff77fffffddffffffffffffffffffffffffddffbbfffffee",
+            "0x89191232464c99891923264cc48c9eed919326676cd999193b664ccd99891923264cc8c993323264cced9b3332666ccc",
+            "0x1fffffffffffffffffffffffffffff0f05fffffff82fe55fffc17ffffe55ffffffffffffffffffffffff05fcabfffff2a",
+            "0x1bbebfffffffffffbebfffffffdf5f4d51ffffffeeaff95ebf547fffff95fffffffffffffffffffffffdd5ff2bfffffca"
+          ],
+          "levels": [15, 4, 43, 4, 7],
+          "adaptive": [49, [0, [1, [], [105, [], []]], [181, [149, [], []], [2, [], []]]], [150, [5, [1, [], []], [7, [], []]], [2, [4, [], []], [5, [], []]]]],
+          "fixed": [0, 1, 15, 220, 266, 181, 149]
+        },
+        "first": 6160,
+        "sizes": [160, 385, 212, 377, 372, 374, 382, 309, 337, 372, 383, 367, 174, 337, 385, 334]
+      }
+    ],
+    [
+      95,
+      {
+        "count": 1311,
+        "codes": {
+          "classes": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15],
+          "words": [
+            "0x77f77fff7dfbbefbf7dfbf7000000000000000000000000007ffdf7efbf7ee00000000000003bbefbf7dfbf7ef7df7defbd80000000000000000000000001efbf7efdf7df60000000000003fff7dffffdfff7dfbf7efffbf7ffff7ffdfff7efdf7efdfbffefdfbefbefbefbefbffefdfbefbeef9b7fc0000000000fbfe000000dbfedfef80000000003feef800003f7ffdfdffdfffffb7f7ff77fbfffddf000000b7766d",
+            "0x7fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff5ab9b35ab9b3",
+            "0x7ff81ffff13fffe27ffffc4ffff89fffff13ffffe27ffffe3ffffc4fffff89fffff13fffff1ffffe27ffffc4ffffc5ffff1fffffc4fffffc7ffffe3fffffbfffff89ffffc7fffff8ffffff7ffff13ffffe27ffffc4fffffc7fffff89fffff8ffffff13fffff1fffff8fffffeffffff1fffffefffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff001f1f001f1f",
+            "0x7fff9fe79effcf3df9efdffff3cf7e7bf7ffcf7efffbfffffff9e7bf3dfbffe7bf7ffdfffffffcf3df9efdfff7beffefffff9efdfff7ffffff7fffffffffff3dfbffefffffefffffffffffffe79efcf7efff9efdfff7ffffff3dfbffeffffffe7bf7ffdffffffdfffffffffffdfffffffffffc91259892664ccccc92cc99999892cc084d4ccccc4d66acc4d66666924cc9999993333326666626b359999affffffffffff",
+            "0x7fffffffbf7fffffffffefdffffffffffbf7ffffffffffffefffefdffffdfbffffbf7ffffff7fffffffffefdfffffffffff7ffffffffffffdfffffffffffeffffdfbfffffdffffffbfffffdffffffffff7efffffffffffffdffffdfbffffffbfffffffffffff7fffffffffffbffffff7fffffbffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffdbbfbfdbbfbf",
+            "0x7fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffdfffffffffffffffffffffffffbffffffffffff7ffffffffffff7ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffeffffffffffffefffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff9fffffff",
+            "0x7fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff3ffffffffffffffffffffffffffffffffffefdffffff",
+            "0x7ffd1fe7963fcf2c79e3c78ff3cb1e78f1e3cf1e3c78f1e3c7f9e58f3c78f1e78f1e3c78f1e3fcf2c79e3c78f79e79ef3de79e3c78f1e3c78f3cf3cf3cf3cf3c78f1e79e79e3c78f1e79e79fe7963cf1e3c79e3c78f1e3c78f3c78f1e3c78f1e78f1e3c78f1e3cf3cf3cf3cf3c78f1e3cf3cf3ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffc99b96c99b96",
+            "0x7fffffffffffffbf7ffff7efffffffffffffffffbf7ffffbf7fffffffffefdfffffffffffdfbfffbf7ffff7efff861fff187ffff7efffff7efffc30fffc30ffffefdfff861ffffefdfff861fffffffffffffffff7efffff7efffffffffffefdffffdfbffffdfbfff0c3fff0c3ffffdfbfff0c3ffffffffffffffffffffffffffffff00007fffff00003ff007ff803fffffffffffffffffffff80001ffe00c99890c99890",
+            "0x7fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffdbbbb7dbbbb7",
+            "0x7fff9fe79effcf3df9efdffff3cf7e7bf7ffcf7efffbfffffff9e7bf3dfbffe7bf7ffdfffffffcf3df9efdfff7beffefffff9efdfff7ffffff7fffffffffff3dfbffefffffefffffffffffffe79efcf7efff9efdfff7ffffff3dfbffeffffffe7bf7ffdffffffdfffffffffffdffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+            "0x7ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffdf7fffbffffffffffffffffffeffffffffffffffffffdffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffbfffffffffffffffffffffffffffffffffffffffffffffffffffdfefffffffeffffffefffffffffffffffffffffffffffff7ffffffff000000000000",
+            "0x6666198618334cb06583360cd30c1960c1834f183060c1830669860dbc66c1b78c183c78c1a334cb06583360ce18619c318e9e3060c183060c30c30c34c30dbc66c19e1863e3c60d18698619a61830c183069e3060c183060d3c60c1e3c60d1a78c183060c1830c30c30d30c3c78c1a30d30c293e599f2667fccdcf3fcff9ffbf2cc9acd7fccdccd6fbfccd7feefbe4ccff99b9ff3ff7fe66e66b7dffbbe081890081890",
+            "0x7fff9fe79e3fcf3c79e3c78ff3cf1e78f1e3cf1e3c78f1e3dff9e78f3c78f1e78f1e3c78f1effcf3c79e3c78f79679ef3de79e3c78f1e3c7bf3cf3cf3df3ef3c78f1e79e79e3c78f7e7be7dfe79e3cf1e3c79e3c78f1e3c7bf3c78f1e3c78f7e78f1e3c78f1efcf3cf3cf7cfbc78f1efcf7cfbfffffffffffffffffffffffffffffffdffffffffffffffffffffffffffffffffffffffffffffffffffffffc99b96c99b96",
+            "0x7fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+            "0x7fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffefffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffbfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+          ],
+          "levels": [16, 4, 81, 5, 7],
+          "adaptive": [0, [1, [4, [], [15, [], []]], [265, [], []]], [30, [3, [2, [], []], [6, [5, [], []], [1, [], []]]], [25, [], [441, [48, [], []], [478, [], []]]]]],
+          "fixed": [2, 6, 25, 29, 265, 1100, 478]
+        },
+        "first": null,
+        "sizes": [733, 1291, 1143, 1027, 1269, 1303, 1307, 940, 1094, 1299, 1216, 1252, 614, 970, 1311, 1309]
+      }
+    ],
+    [
+      98,
+      {
+        "count": 2785,
+        "codes": {
+          "classes": [0, 1, 2, 3, 1, 1, 4, 5, 6, 1, 1, 7, 8, 1, 1, 1],
+          "words": [
+            "0x1ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffbfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffeffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffeffffffffffeffeffffbffffffffffffffffffeffffbfffffffffffbfffffffffffbfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffeffffbfffffffffffb",
+            "0x1ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+            "0x1ffffffbffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff1fffffff7ffffffdfffffff7ffffffdfffffff7ffffffdfffffff7ffffffdfffffff7ffffffdfffffff7ffffffdfffffff7fffffffffffffffdfffffff7fffffffffffffffdfffffffffffdfffffffffffdfffffff7ffffffdfffffff7ffffffdfffffff7ffffffdfffffff7fffffffffffffffdfffff",
+            "0x1ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff999998cc66330c60c2198cc31830c18c1860c181830cc66318308630618306060c33198630610cca6312630618306060c318930c498c1843189306060c30c4998cc31830c18c1860c181830c60c3060c0c18630618306060c318930c4983030618624fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+            "0x1fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff81fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+            "0x1e1e1e3c787878f1e1e1e3c787878f1e3c3c78f0f0f1e3c3c3c78f0f0f1e3c3c3c78f0f0f1e3c3c3c78f0f0f1e3c3c3c78f0f0f1e3cf3cf3cf3cf3c3c3c78f0f0f1e3cf3cf3cf3cf3c3c3c78f3cf3cf0f0f1e3cf3cf3c7878f1e1e1e3c787878f1e1e1e3c787878f1e1e1e3c787878f1e1e1e3c79e79e79e79e787878f1e79e79fffffefe7fbfcf78f31feff3de3cf1ef1e78f1e1e38ff7f3de3cc7bc79e3c7878e3fdfe7bc798fef7b9b7bc79e3c7878e3dcdbce6def1e63dcdbc7878e3ce6dfeff3de3cf1ef1e78f1e1e38f78f3c78f0f1c7bc79e3c7878e3dcdbce6de3c3c71e736f0f0f1e3c3c3c78f0f0f1e3c3c3c78f0f0f1e3c3c3c78f0f0f1e3c3c3c78f0f0f1e3c3c3c78f0f0f1e3c3c3c78f0f0f1e3c3c3c78f3cf3cf3cf0f0f1e3c3c3c78f3cf3cf3cf0f0f1e3cf3cf0f0f1e3cf3cf0f0f1e3c3c3c78f0f0f1e3c3c3c78f0f0f1e3c3c3c78f0f0f1e3c3c3c78f3cf3cf3cf0f0f1e3cf3c",
+            "0x1fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000007ffffffffffffc00000001fffffc0003ffffffc0001ffffffffffffffffffffffffffffffffffffffffffffffffffc00000001ffffffe0000fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+            "0x1fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff4ccccd9b3333366cccccd9b3333366cccccd9b3333366cccccd9b3333366cccccd9b3333366cccccd9b3333366cccccd9b3333366cf3cf3cf3cccccd9b3333366cf3cf3cf3cccccd9b3cf3cccccd9b3cf3cccccd9b3333366cccccd9b3333366cccccd9b3333366cccccd9b3333366cf3cf3cf3cccccd9b3cf3",
+            "0x1fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffcf3fffcf7ffffffffffffffffffffffffcf7ffe7ffdffe9fff7ffe7ffdfff9fff7ffe7ffdfff9fff7ffe7ffdfff9fff7ffffffffffffffe7ffdfffffffffffffffffffffffffffffffffffffffe78ffffe3bfffffffffffffffffffff8effffffffffffffffffffff9e3ffff8efdcdbceedffffffffffffff8efceedfeffbfe3ff1ffbffeffe1ff8ffcfff7ffcfff7fefffbff87fe3ffdbfe6dfff3ffdfff7fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff3fffdfffffffffffffffffffffffdfffcfffbfff3ffefffdfffbfff3ffefffcfffbfff3ffefffdfffbfff3ffeffffffffffffcfffbffff"
+          ],
+          "levels": [9, 4, 19, 4, 5],
+          "adaptive": [0, [], [1253, [2, [3, [], []], [21, [], []]], [972, [974, [], []], [18, [], []]]]],
+          "fixed": [2, 21, 972, 18, 1255]
+        },
+        "first": null,
+        "sizes": [2772, 2785, 2755, 2262, 2785, 2785, 2779, 1629, 2640, 2785, 2785, 2352, 2635, 2785, 2785, 2785]
+      }
+    ],
+    [
+      99,
+      {
+        "count": 2961,
+        "codes": {
+          "classes": [0, 1, 2, 3, 1, 1, 4, 5, 6, 1, 1, 7, 8, 1, 1, 1],
+          "words": [
+            "0x1fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffeffffbffffffffffffffffffeffffbfffffffffffbfffffffffffbfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffeffffbfffffffffffb",
+            "0x1ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+            "0x1fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffdfffffff7ffffffdfffffff7ffffffdfffffff7ffffffdfffffff7ffffffdfffffff7ffffffdfffffff7ffffffdfffffff7fffffffffffffffdfffffff7fffffffffffffffdfffffffffffdfffffffffffdfffffff7ffffffdfffffff7ffffffdfffffff7ffffffdfffffff7fffffffffffffffdfffff",
+            "0x1ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffe06060c18181830606060c18181830606060c18181830606060c18181830606060c18181830606060c18181830606060c18181830618930c498181830606060c18624c312606060c18624c0c0c1830c498181830606060c18181830606060c18181830606060c18181830606060c18624c312606060c18624fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+            "0x1fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff81fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+            "0x1e1e1e3c787878f1e1e1e3c787878f1e1e1e3c787878f1e1e1e3c787878f1e1e1e3c787878f1e1e1e3c787878f1e1e1e3c787878f1e79e79e79e79e1e1e3c787878f1e79e79e79e79e1e1e3c79e79e787878f1e79e79e1e1e3c787878f1e1e1e3c787878f1e1e1e3c787878f1e1e1e3c787878f1e79e79e79e79e1e1e3c79e79e787878f1e1e1e3c787878f1e1e1e3c787878f1e1e1e3c787878f1e1e1e3c787878f1e1e1e3c787878f1e1e1e3c787878f1e1e1e3c79cdbce6de1e1e3c787878f1e736f39b787878f1e736f0f0f1e3ce6de1e1e3c787878f1e1e1e3c787878f1e1e1e3c787878f1e1e1e3c787878f1e736f39b787878f1e736f0f0f1e3c3c3c78f0f0f1e3c3c3c78f0f0f1e3c3c3c78f0f0f1e3c3c3c78f0f0f1e3c3c3c78f0f0f1e3c3c3c78f0f0f1e3c3c3c78f3cf3cf3cf0f0f1e3c3c3c78f3cf3cf3cf0f0f1e3cf3cf0f0f1e3cf3cf0f0f1e3c3c3c78f0f0f1e3c3c3c78f0f0f1e3c3c3c78f0f0f1e3c3c3c78f3cf3cf3cf0f0f1e3cf3c",
+            "0x1fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff800000001ffffffffffffffe000000007ffffffe0000fffffffc0001fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffe000000007ffffffe0000fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+            "0x1fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffcccccd9b3333366cccccd9b3333366cccccd9b3333366cccccd9b3333366cccccd9b3333366cccccd9b3333366cccccd9b3333366cf3cf3cf3cccccd9b3333366cf3cf3cf3cccccd9b3cf3cccccd9b3cf3cccccd9b3333366cccccd9b3333366cccccd9b3333366cccccd9b3333366cf3cf3cf3cccccd9b3cf3",
+            "0x1fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7ffffffdffffffffffffffdffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff6fffb7fffffffffffffffffffffedffffffffff87ff1fffffff7ff87ff1ffffffffffffffdffffffffff87ff1ffffff9f7fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffbffffffeffffffffffffffeffffffffffffffffffffffffffffffffffff"
+          ],
+          "levels": [9, 4, 17, 4, 5],
+          "adaptive": [0, [], [1293, [2, [3, [], []], [21, [], []]], [972, [974, [], []], [144, [], []]]]],
+          "fixed": [2, 21, 972, 144, 1295]
+        },
+        "first": null,
+        "sizes": [2952, 2961, 2934, 2268, 2961, 2961, 2955, 1647, 2808, 2961, 2961, 2529, 2923, 2961, 2961, 2961]
+      }
+    ]
+  ],
+  "controls": [[5104, 37888, 12], [5136, 38912, 10], [5712, 16384, 9], [5232, 41984, 8], [5264, 43008, 8], [5712, 16384, 9]],
+  "duals": [
+    [
+      0,
+      0.8746434376701215,
+      ["4072070911124562989835646481794082404619393", "4655692520796543701850594903133695652119393"],
+      [
+        [
+          "4173415163380079055826356658201414440751375",
+          "11051286406854805428482074554426307250000000",
+          "17508648290159421360448452640188397425000000",
+          "3193521570397865991217771230243309432523895",
+          "10268438635627686654417558566413102850245410",
+          "12029129051800654525255013621868040052871325",
+          "11317396840826347459600081243808716330797000",
+          "5243505738463199910694492243428739749365350",
+          "12682840950089795331049746724429951237007109",
+          "6191251449333073900848371396379681094203000",
+          "0",
+          "1648247123479681564065018481913022282208891",
+          "12265142551696221449753960396759657675634650",
+          "14589303561628057063410496695762132317973785",
+          "17508648290159421360448452640188397425000000"
+        ],
+        "139670775623896311055517847094010869563581790"
+      ],
+      [
+        [5, 5744, 74],
+        [5, 5744, 239],
+        [5, 5744, 449],
+        [5, 5808, 214],
+        [5, 5968, 11],
+        [5, 5968, 343],
+        [5, 5968, 383],
+        [5, 6000, 214],
+        [5, 6000, 225],
+        [5, 6096, 188],
+        [5, 6096, 466],
+        [5, 6128, 165],
+        [5, 6128, 497],
+        [5, 6224, 53]
+      ],
+      [
+        [
+          "316572742613059263090000000000000000000000",
+          "553963566897795002606660938500000000000000",
+          "323293352338553043203994881211702400000000",
+          "461267742839145155544727291927644175000000",
+          "479552902530776554079307810578426652500000",
+          "179573041803263315972242137664153082500000",
+          "335662867563452847274951858239613247500000",
+          "288806622085510115036380215413938552500000",
+          "387112447017686981917822828501633730000000",
+          "340067974539712274526191764508866050000000",
+          "484145023004902303831209718598577172500000",
+          "237390824284735739516660938500000000000000",
+          "135205296601099575467478161080335599619393",
+          "133078116676851529782966358408804990000000"
+        ],
+        "4655692520796543701850594903133695652119393"
+      ],
+      [
+        [5, 5744, 74],
+        [5, 5744, 239],
+        [5, 5744, 449],
+        [5, 5808, 214],
+        [5, 5968, 11],
+        [5, 5968, 343],
+        [5, 5968, 383],
+        [5, 6000, 214],
+        [5, 6000, 225],
+        [5, 6096, 188],
+        [5, 6096, 466],
+        [5, 6128, 165],
+        [5, 6128, 497],
+        [5, 6224, 53]
+      ]
+    ],
+    [
+      1,
+      0.4964835321667981,
+      ["163728938294", "329777178267"],
+      [["14813126700", "426958021142", "161008415340", "0", "172540850100", "238027814033", "0", "0", "0", "56038119544", "101164452996", "148557913213", "0", "0", "0"], "1319108713068"],
+      [[4, 5840, 2], [4, 5968, 304], [4, 5968, 309], [4, 6128, 55], [4, 6128, 67], [4, 6128, 265], [4, 6128, 267], [4, 6128, 274]],
+      [["101576786120", "20095512794", "48669617584", "87731913281", "4995798390", "17745225442", "22771126144", "26191198512"], "329777178267"],
+      [[4, 5840, 2], [4, 5968, 304], [4, 5968, 305], [4, 5968, 309], [4, 6128, 55], [4, 6128, 56], [4, 6128, 67], [4, 6128, 264], [4, 6128, 265], [4, 6128, 267], [4, 6128, 274]]
+    ],
+    [
+      2,
+      0.8811324662014144,
+      ["87751262725467379141403061528411621538484809", "99589183342392794552535474736108620193484809"],
+      [
+        [
+          "5093561932697894644013311778046334580250000000000",
+          "10083128921311651986756096464096886000000000000000",
+          "18940672987080664657811861132315197848000000000000",
+          "2658273927398927180433426212552192304000000000000",
+          "11586609250603908161870062013866241938621848000000",
+          "18940672987080664657811861132315197848000000000000",
+          "16221701647457500279833174849468425111361532800000",
+          "9886261409697904327330306941533291903100081600000",
+          "11887787310191630513399123791212175158916184472357",
+          "2718972759378884254018647673170548776701553600000",
+          "0",
+          "7052885676889034144412737341103022689083815527643",
+          "9054411577382760330481554190781905944899918400000",
+          "16277079973576381488072734924997174358640760000000",
+          "18940672987080664657811861132315197848000000000000"
+        ],
+        "159342693347828471284056759577773792309575694400000"
+      ],
+      [
+        [5, 4336, 0],
+        [5, 4432, 178],
+        [5, 5136, 351],
+        [5, 5168, 510],
+        [5, 5232, 484],
+        [5, 5264, 464],
+        [5, 5744, 239],
+        [5, 5744, 449],
+        [5, 5808, 214],
+        [5, 5936, 57],
+        [5, 5968, 383],
+        [5, 6000, 225],
+        [5, 6096, 188],
+        [5, 6128, 497]
+      ],
+      [
+        [
+          "5226895535427598701624660881114124300156250",
+          "11692907343347892475612518719707273335000000",
+          "1558143717821050241461215219221169000000000",
+          "7353561667385410226494099886450504340000000",
+          "11760163934704529894695620603027515385000000",
+          "11716793869077039535614592794796052512968750",
+          "0",
+          "9778171607598784212646956831427856190000000",
+          "9573933539424346153364397346269772387500000",
+          "6105641193143483692285630518165000000",
+          "11837920616925415411132413207696998655000000",
+          "10279775881497499645757249274204076627500000",
+          "8467259440641842301769763560366603650000000",
+          "343650082900192608878294126196155645359809"
+        ],
+        "99589183342392794552535474736108620193484809"
+      ],
+      [
+        [5, 4336, 0],
+        [5, 4336, 1],
+        [5, 4336, 2],
+        [5, 4336, 3],
+        [5, 4336, 4],
+        [5, 4432, 175],
+        [5, 4432, 176],
+        [5, 4432, 178],
+        [5, 5136, 351],
+        [5, 5168, 0],
+        [5, 5168, 1],
+        [5, 5168, 510],
+        [5, 5232, 484],
+        [5, 5264, 464],
+        [5, 5264, 465],
+        [5, 5264, 466],
+        [5, 5264, 467],
+        [5, 5264, 472],
+        [5, 5744, 239],
+        [5, 5744, 449],
+        [5, 5808, 214],
+        [5, 5936, 57],
+        [5, 5968, 383],
+        [5, 6000, 225],
+        [5, 6096, 188],
+        [5, 6096, 466],
+        [5, 6128, 497]
+      ]
+    ],
+    [
+      3,
+      0.8540081282015796,
+      ["208192535295197824151210063247762090660485112007562503", "243782849858375318052466759313905116099936032525127823"],
+      [
+        [
+          "10435130723793046707979887691601516785935666081624936",
+          "19008083310178624986886509854505458413457022279903687",
+          "145036687945705433897251014220114861765021729049888862",
+          "24975037934436978084704675872050868044227175696446800",
+          "24526487241381739842991387083974411125705040274911311",
+          "177951572815887469506283480330715127197254602587826600",
+          "177951572815887469506283480330715127197254602587826600",
+          "24071147561526092654200267571081852202793829799091233",
+          "0",
+          "0",
+          "0",
+          "177951572815887469506283480330715127197254602587826600",
+          "136062875838742723158961875082186662150529668579990387",
+          "122992507472562072904224257871149441222991620512475499",
+          "177951572815887469506283480330715127197254602587826600"
+        ],
+        "1218914249291876590262333796569525580499680162625639115"
+      ],
+      [[5, 4336, 0], [5, 4432, 178], [5, 5136, 351], [5, 5168, 2], [5, 5168, 510], [5, 5200, 34], [5, 5200, 145], [5, 5232, 484], [5, 5264, 40], [5, 5264, 43], [5, 5264, 328], [5, 5264, 464]],
+      [
+        [
+          "18423018750357679467669439534424365398417461155528828",
+          "33171757282187115086910819884432834933461340432753580",
+          "25986999262870449292745713226319714128737967348395500",
+          "7168948834849943498927689040958959575681741732711755",
+          "13639558309939100950400508817729058696836525967526240",
+          "11030126154224382011059705305822808882068498311560560",
+          "11732704827260883624541803647929813056525066783445800",
+          "35590314563177493901256696066143025439450920517565320",
+          "22963401363649661253864189814824570795088279704928650",
+          "4176115604981999383252297913757194070364812413880930",
+          "25003214253993702278011295531234983907201376443146110",
+          "34896690650882907303826600530327787216102041713684550"
+        ],
+        "243782849858375318052466759313905116099936032525127823"
+      ],
+      [
+        [5, 4336, 0],
+        [5, 4336, 1],
+        [5, 4336, 2],
+        [5, 4336, 3],
+        [5, 4336, 4],
+        [5, 4432, 175],
+        [5, 4432, 176],
+        [5, 4432, 178],
+        [5, 5136, 351],
+        [5, 5168, 0],
+        [5, 5168, 1],
+        [5, 5168, 2],
+        [5, 5168, 510],
+        [5, 5200, 34],
+        [5, 5200, 145],
+        [5, 5232, 484],
+        [5, 5264, 40],
+        [5, 5264, 43],
+        [5, 5264, 328],
+        [5, 5264, 464],
+        [5, 5264, 465],
+        [5, 5264, 466],
+        [5, 5264, 467],
+        [5, 5264, 472]
+      ]
+    ]
+  ]
+}
