@@ -1,0 +1,250 @@
+{
+  "panels": 430,
+  "bytewise": 423,
+  "measured": [
+    "arrivals",
+    "chartalternating",
+    "chartstream",
+    "direct",
+    "installs",
+    "lifetimes",
+    "restarts"
+  ],
+  "archive": "20a89a25e562b6cbb290b628f8eb5a0e09df6724505e4575fd1a868a17450697",
+  "repeat_archive": "50f628a428b276b687dadc814bd87a2b3fa53df8e7b8698a55e00cb427cf2451",
+  "first": {
+    "early_wins": {
+      "sorted": [
+        14,
+        0,
+        0
+      ],
+      "install": [
+        0,
+        0,
+        0
+      ],
+      "wait": [
+        0,
+        0,
+        0
+      ]
+    },
+    "late_ns": [
+      2387522455,
+      247492231,
+      190636596,
+      400069937,
+      347830617
+    ],
+    "calendar_wins": 53,
+    "calendar_group_wins": 4,
+    "display_correct": [
+      36,
+      36,
+      27,
+      27
+    ],
+    "display_288_saving_ns": {
+      "cold": -5559524324,
+      "ready": 18419976788,
+      "reuse": -3318316470
+    },
+    "cache_wins": [
+      0,
+      0
+    ]
+  },
+  "repeat": {
+    "early_wins": {
+      "sorted": [
+        5,
+        1,
+        0
+      ],
+      "install": [
+        0,
+        0,
+        0
+      ],
+      "wait": [
+        0,
+        0,
+        0
+      ]
+    },
+    "late_ns": [
+      4078929283,
+      328870716,
+      278488544,
+      586456346,
+      482753558
+    ],
+    "calendar_wins": 53,
+    "calendar_group_wins": 4,
+    "display_correct": [
+      36,
+      36,
+      27,
+      27
+    ],
+    "display_288_saving_ns": {
+      "cold": 5759720878,
+      "ready": 10576898825,
+      "reuse": -5679012981
+    },
+    "cache_wins": [
+      0,
+      0
+    ]
+  },
+  "runs": [
+    {
+      "payloads": "b770bc21f21f8b73760e2fafc8e9aa03ac8a6ef1c5b069dfee20d5bf66254db0",
+      "seconds": "386f0c9f8413df6e9a0e98fa4a92cb60a35cdd0b7eaae23cfeabe9ba161b215f",
+      "sum_panel_seconds": 28543.172,
+      "metrics": {
+        "early_wins": {
+          "sorted": [
+            10,
+            0,
+            0
+          ],
+          "install": [
+            0,
+            0,
+            0
+          ],
+          "wait": [
+            0,
+            0,
+            0
+          ]
+        },
+        "late_ns": [
+          4113023169,
+          545906806,
+          435852088,
+          892220544,
+          791285636
+        ],
+        "calendar_wins": 53,
+        "calendar_group_wins": 4,
+        "display_correct": [
+          36,
+          36,
+          27,
+          27
+        ],
+        "display_288_saving_ns": {
+          "cold": -12780575132,
+          "ready": 14299592024,
+          "reuse": -97263980565
+        },
+        "cache_wins": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "payloads": "0f1db60fd71e6e73b88b48ca19bcf1d88cc49c316322db9f0dfa6c1dba0f4af5",
+      "seconds": "6fabb10e1de92bab212901744b0f4c755053e5511637f497e5e6549158b71111",
+      "sum_panel_seconds": 28750.704,
+      "metrics": {
+        "early_wins": {
+          "sorted": [
+            0,
+            0,
+            0
+          ],
+          "install": [
+            0,
+            0,
+            0
+          ],
+          "wait": [
+            0,
+            0,
+            0
+          ]
+        },
+        "late_ns": [
+          2694055515,
+          303746968,
+          229419004,
+          535442077,
+          458531251
+        ],
+        "calendar_wins": 56,
+        "calendar_group_wins": 4,
+        "display_correct": [
+          36,
+          36,
+          27,
+          27
+        ],
+        "display_288_saving_ns": {
+          "cold": -4629790843,
+          "ready": 8929997024,
+          "reuse": -4410504493
+        },
+        "cache_wins": [
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "post_hoc": {
+    "varying_signs": [
+      [
+        [
+          96,
+          "cold",
+          96
+        ],
+        [
+          "----",
+          "----",
+          "++-+",
+          "----"
+        ]
+      ],
+      [
+        [
+          288,
+          "cold",
+          0
+        ],
+        [
+          "----",
+          "++++",
+          "++-+",
+          "----"
+        ]
+      ]
+    ],
+    "lower_closed": [
+      "11186780749/13185129734",
+      [
+        288,
+        "reuse",
+        0
+      ],
+      2,
+      3
+    ],
+    "upper_open": [
+      "2776799888/2754277553",
+      [
+        288,
+        "cold",
+        0
+      ],
+      2,
+      0
+    ],
+    "calendar_always_wins": 47
+  }
+}
