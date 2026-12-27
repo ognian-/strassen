@@ -163,3 +163,13 @@ The [assessment](../campaign54_cohomology.md) fixed the baseline. Its examples, 
 ### Can a smaller binary restriction use a carry?
 
 The eighteen-word class with nine varying bits and one constant trit just passed the integral price and readback tests. To assess minimality at allowance two, test **every** affine relation on binary words through nine bits. Permute coordinates, complement bits and absorb zero coefficients before scanning. Test the divided row first on its whole zero set. Predict that nonconstant coefficient types can reduce the dimension from nine. If the prediction fails, try to prove the sharp size of a first support using the bilinear pairing of its weighted relation.
+
+### An actual three-way test from the branch calculation
+
+On the Abel family all two-slot projections can miss a five-way condition. The feasibility and payment rules of [physical RDIC patches](../campaign54_rdic.md) are different. After inspecting only the predecessor cones and possible outgoing lists, there are up to nine distinct patch addresses able to reach a common strict descendant. Test **every** triple in the 350 local source settings for each of the following effects.
+
+* All pairs execute under the unchanged-input contract yet the triple fails. I expect at least one such case from deleting two copies of a repeated incoming offer.
+* All subfamilies execute and each pair pays exactly the additive bill, yet the triple does not. I expect at least one such case outside the three historical difficult names.
+* When pair additivity fails, test the full third alternating difference anyway. Predict that a charge computed only from single and double changes fails on some admissible triple.
+
+Keep multiplicities, simultaneous width, named interventions and the same contact and input-list conventions. Replay a surviving example on the full graph. An empty obstruction class is a result only after covering all candidate cones.
