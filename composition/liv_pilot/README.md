@@ -4,7 +4,7 @@
 
 The initial seven checks assess three supplied notes against the completed LIII baseline `0256cac`. They are pre-campaign results. No later PRIMEGAME segment or fresh phylogeny treatment was scored. The additions to the proposed register are `primegame` and `hodge`. All 52 inherited assignments remain. Carry unrun extensions, unavailable inputs and changes of domain into the [closing disclosure](../AGENTS.md#permanent-end-of-campaign-disclosure) when LIV is executed.
 
-During a later pause the [arithmetic cohomology assessment](../campaign54_cohomology.md) added a separate pilot, `descent`. Run `python -B -m composition.liv_pilot --only descent` to check its [archive](../../artifacts/campaign54_pilot/descent.json). Run `python -B -m unittest -q test_descent_pilot` for independent controls, including mixed characteristic and the entire decision tree. It uses no held campaign outcomes. The proposal leaves the 54 assignments unchanged pending a scope decision.
+During a later pause the [arithmetic cohomology assessment](../campaign54_cohomology.md) added a separate pilot, `descent`. Run `python -B -m composition.liv_pilot --only descent` to check its [archive](../../artifacts/campaign54_pilot/descent.json). Run `python -B -m unittest -q test_descent_pilot` for independent controls, including mixed characteristic and the entire decision tree. It uses no held campaign outcomes. The [adopted addendum](../campaign54_plan.md#singular-arithmetic-geometry-and-rdic-descent) keeps all 54 assignments and adds `singular-descent`.
 
 At repository root use Python 3.11 or later with assertions on, plus `g++` with C++20. No scientific package is required for these checks.
 

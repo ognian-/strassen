@@ -20,13 +20,16 @@ class Scope(unittest.TestCase):
     def test_extensions(self):
         before = frontier.identifiers(frontier.ROOT / "campaign53.md")
         plan = frontier.ROOT / "campaign54_plan.md"
-        self.assertEqual(frontier.identifiers(plan), before | {"primegame", "hodge"})
+        self.assertEqual(
+            frontier.identifiers(plan),
+            before | {"primegame", "hodge", "singular-descent"},
+        )
         self.assertEqual(len(before), 52)
-        self.assertIn(("campaign54_plan.md", 52, 2), frontier.check())
+        self.assertIn(("campaign54_plan.md", 52, 3), frontier.check())
         self.assertIn("21 nominal returns", plan.read_text())
         for line in plan.read_text().splitlines():
             row = frontier.ROW.fullmatch(line)
-            if row and row[1] in {"hodge", "primegame"}:
+            if row and row[1] in {"hodge", "primegame", "singular-descent"}:
                 self.assertIn("campaign54_pilot/", row[3])
         for doc in (
             *frontier.ROOT.glob("campaign54_*.md"),

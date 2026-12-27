@@ -28,6 +28,8 @@ Every campaign report from LII onward ends with a
   connect counted histories, protected digits and Hodge classes in
   [one example](composition/campaign54_bridge.md) with an
   [interactive six-label comparison](composition/campaign54_bridge.html).
+  The [singular descent study](composition/campaign54_cohomology.md) adds
+  a 55th recurring question, with an [interactive branch test](composition/campaign54_descent.html).
 
 - [Campaign LII](composition/campaign52.md) proves that optimal reduction
   can require a merge across every edge, with identical product counts

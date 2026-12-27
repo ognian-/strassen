@@ -4,7 +4,7 @@
 
 **Include this as one recurring investigation, proposed identifier `singular-descent`.** Keep all 54 present assignments. The most useful question is how much information is needed to glue a given set of local readings, especially when two branches collide. The project already has the local node and cusp law. The deeper opportunity is to follow the same restriction map through a change of precision, a new branch, a change of analytic domain and a global descent problem.
 
-LIV is paused for this assessment of `/tmp/aithmetic_cohomology.md`. These deductions and checks are scope pilots. They leave the registered experiments and their prior predictions unchanged.
+LIV paused for this assessment of `/tmp/aithmetic_cohomology.md`. These deductions and checks are scope pilots. On resumption [the addendum](campaign54_plan.md#singular-arithmetic-geometry-and-rdic-descent) adopted the line, preserving the existing experiments and their prior predictions.
 
 ## Three results that change the proposed starting point
 
