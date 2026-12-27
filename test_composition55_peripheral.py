@@ -24,6 +24,12 @@ class Meridian(unittest.TestCase):
             self.assertEqual(act(P.X, t), act(P.X, cert))
         self.assertIsNone(P.realize(((1,), (-3, 2, 3), (3,), (-3, 4, 3))))
 
+    def test_spellings(self):
+        self.assertEqual(P.realize(((1, 1, -1),)), P.realize(((1,),)))
+        self.assertEqual(P.realize(((1, -1, 1),)), P.realize(((1,),)))
+        self.assertIsNone(P.realize(((1, 2),)))
+        self.assertIsNone(P.realize(((),)))
+
     def test_path(self):
         self.assertEqual(act(P.X, (-3, -3))[0], P.Z)
         self.assertEqual(act(P.Z, (-2, -2))[0], P.Y)

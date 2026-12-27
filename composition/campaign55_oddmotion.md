@@ -82,7 +82,7 @@ For $m\ge10$ this mean is increasing at the allowed odd lengths. Three nonadjace
 
 ## On the instruments
 
-For the three original ten-site prime records on each side include all cyclic shifts. The panel reconstructs the six prime masks. Among the support of the resulting difference, the cheapest change is four. Interchange neighboring positions at zero-based left indices $0,4,6,5$ in that order. The window starting at one now contains $0,2,3,5,7$. Left minus right has mass $-1$ there and offset difference $-256$. Since the entire support was checked, every schedule costing three or fewer moves fails. This witness attains the upper threshold.
+For the three original ten-site prime records on each side include all cyclic shifts. The panel reconstructs the six prime masks. Among the support of the resulting difference, the cheapest change is four. Interchange neighboring positions at zero-based left indices $0,4,6,5$ in that order. Start the shortcut at position six to put the target half last. The window starting at one now contains $0,2,3,5,7$. Left minus right has mass $-1$ there and offset difference $-256$. Since the entire support was checked, every schedule costing three or fewer moves fails. This witness attains the upper threshold.
 
 The [archive](../artifacts/campaign55/oddmotion.json) supplies explicit orders for $3\le m\le8$. For each new row the panel constructs the affine offset by actually running the shortcut on the unique positive representative between 1 and $4^m$ of every required word. It verifies the whole vector of measurements against the nearest-endpoint calculation and the [factor $4^{m-1}$](campaign54_bridge.md#which-coordinate-does-an-offset-read). A separate Hermite computation checks every budget through full rank.
 

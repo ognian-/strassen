@@ -64,6 +64,10 @@ def reduce_tuple(T):
 
 
 def realize(T):
+    """Recognize a tuple of free-group elements, allowing unreduced spellings."""
+    T = tuple(reduce_word(w) for w in T)
+    if any(not 1 <= abs(a) <= len(T) for w in T for a in w):
+        return None
     certificate = reduce_tuple(T)
     if certificate is not None:
         assert tuple(motion(w, certificate) for w in canonical(len(T))) == T
