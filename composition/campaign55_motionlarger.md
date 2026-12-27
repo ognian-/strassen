@@ -1,0 +1,3 @@
+# LV follow-up · A summary at twelve steps
+
+After the [nine-step optimum and uniform four-bit construction](campaign55_motionsummary.md), test every balanced twelve-step walk with the same compass, rays and message contract. The exact question is whether four messages again suffice at half the decoder-only installation of 54 cells. Use only count summaries, no public first edge. Retain every bounded face in the primary observation and test based and cyclic targets separately. Try to prove a lower bound from classes forcing specified cells. If a candidate bank exists, verify it on the actual ray words for every walk. Use the same compartment between copy losses and whole-cell losses. This is a new size, explored after the nine-step results.
