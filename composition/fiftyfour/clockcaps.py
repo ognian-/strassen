@@ -1,6 +1,5 @@
 """The strict neighbor under independent slope errors and every affected pair."""
 
-
 from gmpy2 import mpq as Q
 
 from ..fortyseven.common import get

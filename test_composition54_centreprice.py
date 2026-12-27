@@ -33,7 +33,10 @@ class Upper(TestCase):
         for letter, o in (("ordered", True), ("jump", False)):
             for mode, data in D[letter].items():
                 groups = data["parts"]
-                self.assertEqual(sorted(functools.reduce(operator.iadd, groups, [])), list(range(1, 33)))
+                self.assertEqual(
+                    sorted(functools.reduce(operator.iadd, groups, [])),
+                    list(range(1, 33)),
+                )
                 for r, proof in enumerate(data["upper"], 1):
                     R = [set(), *[allowed(o, r, i) for i in range(1, 33)]]
                     for H, p in zip(groups, proof, strict=True):

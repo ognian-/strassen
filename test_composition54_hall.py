@@ -92,7 +92,9 @@ class TestIntervals(unittest.TestCase):
             self.assertEqual(
                 rankholes.relative(4, (), (), slack), {(0, 2), (0, 3), (0, 4)}
             )
-        self.assertIn((16, 2), rankholes.missing(9, (2, 4, 0, 1, 8), (3, 8, 7, 0, 1), 0))
+        self.assertIn(
+            (16, 2), rankholes.missing(9, (2, 4, 0, 1, 8), (3, 8, 7, 0, 1), 0)
+        )
 
     def test_chain(self):
         for m in (1, 5, 11, 101):

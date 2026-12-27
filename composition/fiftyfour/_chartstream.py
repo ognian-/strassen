@@ -9,7 +9,31 @@ from ..fortyseven.common import get
 from ._prioritysets import build
 from .orderflips import cohorts, patterns, windows
 
-FIELDS = ["queries", "approvals", "hits", "markedHits", "misses", "evictions", "comparisons", "descent", "normalized", "keys", "flags", "early", "late", "equations", "xors", "images", "direct", "bypass", "negativeHits", "peak", "discarded", "cold", "linkWrites"]
+FIELDS = [
+    "queries",
+    "approvals",
+    "hits",
+    "markedHits",
+    "misses",
+    "evictions",
+    "comparisons",
+    "descent",
+    "normalized",
+    "keys",
+    "flags",
+    "early",
+    "late",
+    "equations",
+    "xors",
+    "images",
+    "direct",
+    "bypass",
+    "negativeHits",
+    "peak",
+    "discarded",
+    "cold",
+    "linkWrites",
+]
 MODES = ("direct", "six", "six-natural", "grid", "ten", "grid-natural", "ten-natural")
 LANES = (
     "thin",
