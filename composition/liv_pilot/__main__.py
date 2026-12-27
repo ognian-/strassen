@@ -1,15 +1,39 @@
-"""Replay the initial scope controls and the separate mid-campaign pilot."""
+"""Replay scope controls and the separate mid-campaign pilots."""
 
 import argparse
 import json
 from pathlib import Path
 
-from . import bridge, centers, chronology, cm, codes, cycles, descent, edits
+from . import (
+    bridge,
+    bytebook,
+    centers,
+    chronology,
+    cm,
+    codes,
+    cycles,
+    descent,
+    edits,
+    frames,
+    shells,
+)
 
 BASE = Path(__file__).resolve().parents[2] / "artifacts" / "campaign54_pilot"
 PANELS = {
     m.__name__.rsplit(".", 1)[-1]: m.run
-    for m in (bridge, centers, chronology, cm, codes, cycles, edits, descent)
+    for m in (
+        bridge,
+        centers,
+        chronology,
+        cm,
+        codes,
+        cycles,
+        edits,
+        descent,
+        bytebook,
+        frames,
+        shells,
+    )
 }
 
 

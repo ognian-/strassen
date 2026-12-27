@@ -6,6 +6,17 @@ The initial seven checks assess three supplied notes against the completed LIII 
 
 During a later pause the [arithmetic cohomology assessment](../campaign54_cohomology.md) added a separate pilot, `descent`. Run `python -B -m composition.liv_pilot --only descent` to check its [archive](../../artifacts/campaign54_pilot/descent.json). Run `python -B -m unittest -q test_descent_pilot` for independent controls, including mixed characteristic and the entire decision tree. It uses no held campaign outcomes. The [adopted addendum](../campaign54_plan.md#singular-arithmetic-geometry-and-rdic-descent) keeps all 54 assignments and adds `singular-descent`.
 
+The [geometric compression assessment](../campaign54_compression.md) adds three separate calibration checks during the next pause. The proposed line would be `geometric-compression`. No held-out file was scored. Open the [two interactive examples](../campaign54_compression.html) locally to inspect every destination on the 32-position board or to emit and verify a short file. The handoff `/tmp/geometric_compression.md` had SHA-256 `cc4631ff2d3e768fbe5e95d165f4725fd53aefb0f2a9b279b6f56a8321c9ae7f`. All definitions required by the replay are in the repository.
+
+~~~sh
+python -B -m composition.liv_pilot --only bytebook
+python -B -m composition.liv_pilot --only shells
+python -B -m composition.liv_pilot --only frames
+python -B -m unittest -q test_geometric_pilot
+~~~
+
+The [independent tests](../../test_geometric_pilot.py) recover the price of every two-byte block by width class, count maximizing interval unions, walk the spiral, verify cliques and codes, inspect every checkpoint transition, try hostile files and compare the unpruned delayed decisions. The default driver also replays these three archives. The shell enumeration compiles a C++20 program in a temporary directory.
+
 At repository root use Python 3.11 or later with assertions on, plus `g++` with C++20. No scientific package is required for these checks.
 
 ~~~sh
@@ -30,6 +41,9 @@ python -B -m composition.liv_pilot --only cm --sibling "$HOME/poly_complex/poly_
 | [codes](codes.py) | Uniform lower bound and all winners by [deletion enumeration](supplement.cpp) and [independent LCS calculation](independent.cpp), actual word costs, position and colour controls and the two hidden priors |
 | [cycles](cycles.py) | Primitive products, every coefficient of each pairing through six pairs, integer arithmetic at the three declared loop values, edge actions and sweep tests through nine pairs |
 | [cm](cm.py) | Integral product representatives and dual probes through six pairs of factors, explicit rank-two section and projection |
+| [bytebook](bytebook.py) | The fixed 6,544-entry forward dictionary, eight complete two-byte payloads, a prefix-capacity bound with matching files and nearest-price disagreements |
+| [shells](shells.py) | Centre-dependent alphabets, [all one-bit disclosures](shells.cpp), optimal read costs and exact names for five radii |
+| [frames](frames.py) | Directed checkpoints, record changes on all 18,278 short inputs, emitted bytes, a constant price cutoff and a repeating obstruction to bounded commitment |
 | [theory347](../../artifacts/campaign54_pilot/theory347.json) | Optional comparison with the pinned exact source for both target classes and the surface. The source's separate twelve tests also passed. |
 
 The default run does not label the optional comparison as verified. The executable formulas test finite consequences. The accompanying notes give the deductions for arbitrary lengths, ranks and numbers of factors.

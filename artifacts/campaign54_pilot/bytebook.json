@@ -1,0 +1,621 @@
+{
+  "certificate": {
+    "adjusted_scores": [
+      29508,
+      29509,
+      29510,
+      29505,
+      29506,
+      29507,
+      29508,
+      29509,
+      29510,
+      29511,
+      29512,
+      29507
+    ],
+    "blocks": 2695,
+    "isolated_interior": 1323,
+    "largest": 67,
+    "ten_bit_first_last": [
+      689,
+      14457
+    ]
+  },
+  "extremes": [
+    6544,
+    3405,
+    65533,
+    65549,
+    2248091
+  ],
+  "formats": {
+    "all_names": {
+      "address_bits": 119988,
+      "bits": 1095542,
+      "bytes": 136943,
+      "correction_bits": 27490,
+      "count_with_literal_tie": 0,
+      "first": [
+        3,
+        3,
+        28,
+        [
+          2
+        ],
+        16,
+        "1010100101010011"
+      ],
+      "nearest_capped_bits": 1095805,
+      "nearest_misses": 263,
+      "optimum_counts": [
+        [
+          1,
+          65317
+        ],
+        [
+          2,
+          219
+        ]
+      ],
+      "sha256": "7700411514b8f824b4d9160e7f015c70b7e60fcb452f8d2fcc04586c3dbde508",
+      "widths": [
+        [
+          10,
+          330
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          12,
+          2737
+        ],
+        [
+          13,
+          73
+        ],
+        [
+          14,
+          1
+        ],
+        [
+          26,
+          3402
+        ]
+      ],
+      "winning_lengths": [
+        [
+          12,
+          330
+        ],
+        [
+          13,
+          1
+        ],
+        [
+          14,
+          3397
+        ],
+        [
+          15,
+          75
+        ],
+        [
+          16,
+          6575
+        ],
+        [
+          17,
+          55158
+        ]
+      ]
+    },
+    "graded": {
+      "address_bits": 17376,
+      "bits": 1110867,
+      "bytes": 138859,
+      "correction_bits": 3619,
+      "count_with_literal_tie": 2723,
+      "first": [
+        4,
+        4,
+        14,
+        [
+          3,
+          5
+        ],
+        10,
+        "1000001011"
+      ],
+      "nearest_capped_bits": 1111274,
+      "nearest_misses": 169,
+      "optimum_counts": [
+        [
+          1,
+          62727
+        ],
+        [
+          2,
+          2806
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "sha256": "8fe6e032dae08ea3b2ab10a4c5e52605ca9f359a9a4e5c369bc7bcc1b2f2b045",
+      "widths": [
+        [
+          6,
+          32
+        ],
+        [
+          12,
+          528
+        ],
+        [
+          15,
+          5984
+        ]
+      ],
+      "winning_lengths": [
+        [
+          8,
+          32
+        ],
+        [
+          10,
+          52
+        ],
+        [
+          12,
+          43
+        ],
+        [
+          14,
+          495
+        ],
+        [
+          16,
+          893
+        ],
+        [
+          17,
+          64021
+        ]
+      ]
+    },
+    "grid": {
+      "address_bits": 147456,
+      "bits": 1093632,
+      "bytes": 136704,
+      "correction_bits": 28672,
+      "count_with_literal_tie": 0,
+      "first": null,
+      "nearest_capped_bits": 1093632,
+      "nearest_misses": 0,
+      "optimum_counts": [
+        [
+          1,
+          65536
+        ]
+      ],
+      "sha256": "441223ab7cc4fd5d5b8ad621a54c9f2bb9589bb09d470f6f2f6d8ddc1af5b9c0",
+      "widths": [
+        [
+          12,
+          4096
+        ]
+      ],
+      "winning_lengths": [
+        [
+          14,
+          4096
+        ],
+        [
+          16,
+          8192
+        ],
+        [
+          17,
+          53248
+        ]
+      ]
+    },
+    "inside": {
+      "address_bits": 109980,
+      "bits": 1098137,
+      "bytes": 137268,
+      "correction_bits": 20685,
+      "count_with_literal_tie": 0,
+      "first": null,
+      "nearest_capped_bits": 1098137,
+      "nearest_misses": 0,
+      "optimum_counts": [
+        [
+          1,
+          65166
+        ],
+        [
+          2,
+          370
+        ]
+      ],
+      "sha256": "e606d509f99033aab1f9232b130df02ded71ddc662f512e8950b496e00c4210b",
+      "widths": [
+        [
+          12,
+          3405
+        ]
+      ],
+      "winning_lengths": [
+        [
+          14,
+          3405
+        ],
+        [
+          16,
+          5760
+        ],
+        [
+          17,
+          56371
+        ]
+      ]
+    },
+    "joint": {
+      "address_bits": 44265,
+      "bits": 1107302,
+      "bytes": 138413,
+      "correction_bits": 3405,
+      "count_with_literal_tie": 5760,
+      "first": null,
+      "nearest_capped_bits": 1107302,
+      "nearest_misses": 0,
+      "optimum_counts": [
+        [
+          1,
+          59776
+        ],
+        [
+          2,
+          5390
+        ],
+        [
+          3,
+          370
+        ]
+      ],
+      "sha256": "ed244793bc167f6497609d95af5d081c71571955f3f1014481ac3e6f45cd0780",
+      "widths": [
+        [
+          13,
+          6544
+        ]
+      ],
+      "winning_lengths": [
+        [
+          15,
+          3405
+        ],
+        [
+          17,
+          62131
+        ]
+      ]
+    },
+    "spaced": {
+      "address_bits": 67584,
+      "bits": 1097728,
+      "bytes": 137216,
+      "correction_bits": 14336,
+      "count_with_literal_tie": 6030,
+      "first": null,
+      "nearest_capped_bits": 1097728,
+      "nearest_misses": 0,
+      "optimum_counts": [
+        [
+          1,
+          59506
+        ],
+        [
+          2,
+          5311
+        ],
+        [
+          3,
+          719
+        ]
+      ],
+      "sha256": "502c87d2861b465da02350495c19285b520aff2946d97ea9b2b76a151946acfc",
+      "widths": [
+        [
+          11,
+          2048
+        ]
+      ],
+      "winning_lengths": [
+        [
+          13,
+          2048
+        ],
+        [
+          15,
+          4096
+        ],
+        [
+          17,
+          59392
+        ]
+      ]
+    },
+    "truncated": {
+      "address_bits": 71213,
+      "bits": 1103271,
+      "bytes": 137909,
+      "correction_bits": 10554,
+      "count_with_literal_tie": 3377,
+      "first": null,
+      "nearest_capped_bits": 1103271,
+      "nearest_misses": 0,
+      "optimum_counts": [
+        [
+          1,
+          61880
+        ],
+        [
+          2,
+          3565
+        ],
+        [
+          3,
+          91
+        ]
+      ],
+      "sha256": "6980e1ad4ae5fdc951964a3664442b5c3d0db552dfecdf623054d97e3daa9adf",
+      "widths": [
+        [
+          12,
+          1648
+        ],
+        [
+          13,
+          4896
+        ]
+      ],
+      "winning_lengths": [
+        [
+          14,
+          1648
+        ],
+        [
+          15,
+          1757
+        ],
+        [
+          16,
+          2383
+        ],
+        [
+          17,
+          59748
+        ]
+      ]
+    },
+    "variable": {
+      "address_bits": 119987,
+      "bits": 1095541,
+      "bytes": 136943,
+      "correction_bits": 27490,
+      "count_with_literal_tie": 0,
+      "first": null,
+      "nearest_capped_bits": 1095541,
+      "nearest_misses": 0,
+      "optimum_counts": [
+        [
+          1,
+          65317
+        ],
+        [
+          2,
+          219
+        ]
+      ],
+      "sha256": "ce29f2578f543f4c01e8eb9a0ba9312b630caafe3c1309a2c36ba22004f941b7",
+      "widths": [
+        [
+          10,
+          330
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          12,
+          2737
+        ],
+        [
+          13,
+          74
+        ]
+      ],
+      "winning_lengths": [
+        [
+          12,
+          330
+        ],
+        [
+          13,
+          1
+        ],
+        [
+          14,
+          3397
+        ],
+        [
+          15,
+          76
+        ],
+        [
+          16,
+          6574
+        ],
+        [
+          17,
+          55158
+        ]
+      ]
+    }
+  },
+  "ring": [
+    [
+      5,
+      2,
+      -1
+    ],
+    [
+      7,
+      2,
+      1
+    ],
+    [
+      9,
+      3,
+      -1
+    ],
+    [
+      11,
+      3,
+      1
+    ],
+    [
+      13,
+      4,
+      -1
+    ],
+    [
+      15,
+      4,
+      1
+    ],
+    [
+      21,
+      5,
+      -1
+    ],
+    [
+      23,
+      5,
+      1
+    ],
+    [
+      25,
+      6,
+      -1
+    ],
+    [
+      27,
+      6,
+      1
+    ],
+    [
+      33,
+      7,
+      -1
+    ],
+    [
+      35,
+      7,
+      1
+    ],
+    [
+      37,
+      8,
+      -1
+    ],
+    [
+      39,
+      8,
+      1
+    ],
+    [
+      45,
+      9,
+      -1
+    ],
+    [
+      47,
+      9,
+      1
+    ]
+  ],
+  "upper": [
+    [
+      0,
+      749
+    ],
+    [
+      1,
+      988
+    ],
+    [
+      2,
+      1468
+    ],
+    [
+      3,
+      1920
+    ],
+    [
+      4,
+      2832
+    ],
+    [
+      5,
+      3648
+    ],
+    [
+      6,
+      5312
+    ],
+    [
+      7,
+      6656
+    ],
+    [
+      8,
+      9472
+    ],
+    [
+      9,
+      11264
+    ],
+    [
+      10,
+      15360
+    ],
+    [
+      11,
+      16384
+    ],
+    [
+      12,
+      20480
+    ],
+    [
+      13,
+      16384
+    ],
+    [
+      14,
+      16384
+    ],
+    [
+      15,
+      0
+    ]
+  ]
+}

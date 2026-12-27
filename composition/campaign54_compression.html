@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What does a coordinate cost? · LIV scope pilot</title>
+<style>
+:root{
+ --paper:#f7f6f0; --text:#192f34; --dim:#495e61; --line:#cad2ce; --deep:#005f60;
+ --accent:#ae4222; --wash:#dceee8; --light:#fffffc; --trace:#8e9e9a; --sand:#fbebdc;
+ background:var(--paper); color:var(--text); font:16px/1.48 system-ui,sans-serif;
+ font-variant-numeric:tabular-nums; color-scheme:light
+}
+*{box-sizing:border-box}
+body{margin:0 auto;width:min(1080px,100%);padding:24px clamp(14px,4vw,48px) 36px}
+header,footer,.row,.top,.legend,.choices{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{border-bottom:1px solid var(--line);padding-bottom:18px}
+.eyebrow,small,b.kicker{font-size:.73rem; font-weight:710; color:var(--deep);text-transform:uppercase;letter-spacing:.11em}
+h1,h2,h3,p{margin:0}
+h1,h2,h3,.num{font-family:Georgia,"Times New Roman",serif;font-weight:450;line-height:1.04}
+h1{font-size:clamp(2rem,4vw,3rem);margin-top:9px;letter-spacing:-.035em}
+h2{font-size:clamp(1.7rem,2.9vw,2.3rem);letter-spacing:-.02em}
+h3{font-size:1.38rem;margin:10px 0}
+a{color:var(--deep);text-underline-offset:3px}
+nav,.tabs{display:flex;gap:6px;flex-wrap:wrap}
+nav a,.tabs button{border:1px solid var(--line);padding:8px 13px;border-radius:20px;text-decoration:none}
+button,select,input{font:inherit;color:inherit;background:var(--light);border:1px solid var(--line);border-radius:7px;min-height:40px;padding:7px 10px;max-width:100%}
+button,select{cursor:pointer}
+button:hover,a:hover{color:var(--accent);border-color:var(--accent)}
+button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #d56a24;outline-offset:3px}
+.tabs button[aria-pressed=true], button.primary{background:var(--deep);color:white;border-color:var(--deep)}
+main{margin:24px auto}
+.intro{margin-top:12px;color:var(--dim);max-width:76ch;line-height:1.53}
+.layout{display:grid;grid-template-columns: minmax(0, 1fr) minmax(0, .92fr);gap:clamp(18px,4vw,50px);margin-top:26px}
+.left{min-width:0}
+#board{position:relative;display:grid;grid-template-columns:repeat(6,1fr);grid-template-rows:repeat(6,1fr);aspect-ratio:1;margin:0 auto;width:min(100%,476px);border:1px solid var(--line);background:var(--light);padding:0;border-radius:16px}
+#track{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#track polyline{fill:none;stroke:var(--trace);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+#track rect{fill:none;stroke:var(--accent);stroke-width:2;stroke-dasharray:6 6}
+.dot{align-self:center;justify-self:center;position:relative;display:flex;flex-direction:column;justify-content:center;align-items:center;line-height:1.05;font-size:clamp(.97rem,2vw,1.22rem);border:1px solid var(--line);border-radius:50%;font-weight:620;min-height:0;aspect-ratio:1;width:66%;padding:0}
+.dot.centre{background:var(--accent);color:white;border-color:var(--accent);width:74%}
+.dot.target{background:var(--wash);border-color:var(--deep);color:var(--deep);width:78%}
+.dot.target.on{background:var(--deep);color:white}
+.dot:hover{outline:3px solid var(--accent)}
+.dot span{font:500 clamp(.64rem,1.15vw,.77rem)/1.08 ui-monospace,monospace;margin-top:3px}
+.legend{font-size:.83rem;color:var(--dim);justify-content:flex-start;gap:16px;margin:12px 0}
+.legend i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px;background:var(--accent)}
+.legend span:last-child i{border:1px solid var(--deep);background:var(--wash)}
+fieldset{padding:0;border:none;margin:0;min-width:0}
+label,legend{display:block;color:var(--dim);font-size:.88rem;font-weight:590}
+label select{margin-top:6px;font-size:.95rem;font-weight:500;display:block;width:100%;color:var(--text)}
+#rules{display:grid;gap:12px;grid-template-columns:1fr minmax(0,2fr)}
+#rules label:last-child{grid-column:span 2}
+.prices{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:18px 0}
+.metric{border-top:2px solid var(--deep);padding-top:10px;min-width:0}
+.metric small{font-size:.68rem;letter-spacing:.04em}
+.num{font-size:clamp(1.9rem,4vw,2.7rem);margin-top:4px;display:block}
+.sub{font-size:.81rem;color:var(--dim)}
+.readout{padding:13px 15px;border-radius:10px;background:var(--wash);margin:14px 0;font-size:.94rem}
+.readout b{color:var(--deep)}
+#answer:empty{display:none}
+#choose{width:100%;margin-top:6px}
+.note{font-size:.89rem;color:var(--dim)}
+.explain{color:var(--dim);font-size:.94rem;margin-bottom:12px}
+#numbers{width:100%;font:1rem/1.35 ui-monospace,monospace;margin-top:6px;padding:12px;color:var(--text)}
+#trace{margin-top:22px}
+.choices{justify-content:flex-start;margin:12px 0;gap:7px}
+.choices button{font-size:.88rem}
+pre,code{font:500 .9rem/1.4 ui-monospace,monospace;overflow-wrap:anywhere;white-space:normal}
+.tape{margin:20px 0 8px;display:grid;gap:9px}
+.tape article{padding:13px 15px;background:var(--light);border:1px solid var(--line);border-radius:10px}
+.tape article.win{border-color:var(--deep);background:var(--wash)}
+.tape article .row{margin-bottom:7px;gap:6px}
+.tape article .heading{font-weight:700}
+.tape article .sum{font-size:.91rem}
+.tape .rail{display:flex;gap:2px;align-items:stretch;width:100%;height:15px;margin-bottom:10px}
+.tape .rail b{background:var(--trace);border-radius:2px;min-width:0}
+.rail b:nth-child(even){filter:brightness(.93)}
+.rail b.hit{background:var(--deep)}
+.rail b.alt{background:var(--accent)}
+.tape .detail{display:grid;grid-template-columns:82px 1fr;gap:4px;font-size:.85rem;line-height:1.5}
+.tape .detail span{color:var(--dim)}
+.tape .detail code{min-width:0}
+.tape .detail .hex{color:var(--deep)}
+summary{cursor:pointer}
+#outcome{margin-top:12px}
+footer{padding-top:15px;border-top:1px solid var(--line);font-size:.82rem;color:var(--dim)}
+[hidden]{display:none!important}
+@media(max-width:750px){
+ body{padding-top:16px}.layout{grid-template-columns:1fr;gap:12px}
+ .dot{font-size:clamp(.9rem,3.8vw,1.25rem)}
+ .dot span{font-size:clamp(.56rem,2.38vw,.81rem)}
+ .tabs button{font-size:.91rem;padding:8px 11px}
+ .legend{justify-content:center;gap:10px}
+ #rules{grid-template-columns:minmax(0,.7fr) minmax(0,1.8fr)}
+ .metric small{font-size:.65rem}
+}
+@media(max-width:365px){.dot.target{width:86%}.layout{margin-top:18px}.legend{font-size:.75rem}.choices button{font-size:.8rem}body{padding-left:12px;padding-right:12px}}
+</style>
+</head>
+<body>
+<header>
+ <div><p class="eyebrow">Scope pilot &nbsp; / &nbsp; LIV</p><h1>What does a coordinate cost?</h1></div>
+ <div class="tabs" aria-label="Experiments"><button type="button" id="sTab" aria-controls="angular" aria-pressed="true">01 &nbsp; Angular names</button><button type="button" id="mTab" aria-controls="moving" aria-pressed="false">02 &nbsp; Moving records</button></div>
+</header>
+<main>
+<section id="angular">
+<h2>Who knows the centre?</h2>
+<p class="intro">The receiver knows the centre and the radius. The sender must name one highlighted destination. Change the information available to the sender to see how many names the whole board needs.</p>
+<div class="layout">
+ <div class="left">
+  <div id="board" aria-label="Square spiral of 32 centre buttons">
+    <svg id="track" viewBox="0 0 600 600" aria-hidden="true"><polyline id="route"></polyline><rect id="square"></rect></svg>
+  </div>
+  <div class="legend"><span><i></i>Chosen centre</span><span><i></i>Destination and binary name</span></div>
+  <p class="note">Select a circle to move the centre. The dashed square marks the radius in the original coordinates. The last ring is incomplete.</p>
+ </div>
+ <div>
+  <div id="rules">
+   <label>Radius<select id="radius"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option></select></label>
+   <label>Order<select id="order"><option value="free">Across blocks</option><option value="forward">Sorted indices only</option></select></label>
+   <label>What the sender receives<select id="info">
+    <option value="public">Centre and radius</option><option value="hidden" selected>Radius alone</option>
+    <option value="few_reads">Radius and a hint from a short decision tree</option>
+    <option value="one_product">Radius and a hint from one AND gate</option>
+    <option value="binary_only">Radius and the parity of two centre digits</option>
+    <option value="blind">Neither centre nor radius</option>
+   </select></label>
+  </div>
+  <div class="prices" aria-live="polite">
+   <div class="metric"><small>Here</small><span class="num" id="here"></span><span class="sub">destinations</span></div>
+   <div class="metric"><small>Board</small><span class="num" id="alphabet"></span><span class="sub">names</span></div>
+   <div class="metric"><small>Forward</small><span class="num" id="bits"></span><span class="sub">fixed bits</span></div>
+  </div>
+  <p class="explain" id="explain"></p>
+  <label>Decode a transmitted name<select id="choose"></select></label>
+  <div id="answer" class="readout" aria-live="polite"></div>
+  <p class="note" id="priceNote"></p>
+ </div>
+</div>
+</section>
+<section id="moving" hidden>
+<h2>Which record starts the best file?</h2>
+<p class="intro">Try a stream of bytes. Each predictive record can name one of nine base values plus a signed correction, or emit a literal. The simulation tests every choice at each state and verifies every file by decoding it.</p>
+<div id="trace">
+ <label>Input bytes in decimal, up to 80<input id="numbers" value="5 2 7" autocomplete="off" spellcheck="false"></label>
+ <div class="choices">
+  <button type="button" data-word="5 2 7">Record switch</button>
+  <button type="button" data-word="0 15 15 2 13">Merge A</button>
+  <button type="button" data-word="0 15 15 2 3">Merge B</button>
+  <select id="stall" aria-label="Copies of 23"><option value="3">3 repeats</option><option value="7">7 repeats</option><option value="15">15 repeats</option><option value="31">31 repeats</option><option value="63">63 repeats</option></select>
+  <button type="button" data-tail="2 7 7">Delay A</button>
+  <button type="button" data-tail="17 2 7">Delay B</button>
+ </div>
+ <p class="readout" id="outcome" aria-live="polite"></p>
+ <p class="note">The strips show body bits in green for the prediction, orange for another index and grey for raw bytes. File sizes include a mode and length header and final padding. A dot in a path means literal.</p>
+ <div class="tape" id="files"></div>
+ <p class="note">The values at labels 1 to 9 are 2, 3, 5, 7, 11, 13, 17, 19 and 23. The line uses 16 directed edges. The square uses 24. The catalogue and both predictors are public. This comparison tests particular rules, without measuring setup or execution time.</p>
+</div>
+</section>
+</main>
+<footer><span>Exact finite examples · no network requests</span><nav><a href="campaign54_compression.md">Assessment</a><a href="campaign54_shells.md">Proofs</a><a href="campaign54_frames.md">File format</a></nav></footer>
+<script id="certificate" type="application/json">
+{"free":[{"public":8,"hidden":9,"code":[0,1,2,3,7,4,8,5,6,8,4,7,8,5,6,8,5,2,1,6,3,7,2,3,7,2,5,0,3,6,1,0]},{"public":16,"hidden":23,"code":[0,1,2,3,11,4,12,5,6,13,7,15,14,8,9,10,11,20,21,22,12,16,17,18,19,13,20,21,22,15,14,16]},{"public":11,"hidden":17,"code":[6,9,16,4,3,11,6,7,8,9,13,15,16,10,0,4,3,11,5,12,6,7,1,2,8,9,13,5,14,15,16,10]},{"public":11,"hidden":15,"code":[-1,-1,-1,-1,1,11,9,2,3,10,4,11,5,6,7,0,1,11,12,13,9,2,6,7,3,10,4,11,12,14,5,8]},{"public":10,"hidden":10,"code":[-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,1,2,3,4,5,6,7,8,9,0,1,2,3,4,6,7]},{"public":16,"hidden":31,"code":[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,30,18,19,20,21,22,23,24,25,30,26,27,28,29]}],"forward":[{"public":8,"hidden":8,"code":[-1,7,5,2,4,1,6,0,3,6,1,4,5,3,0,5,4,2,3,1,4,5,2,4,3,5,2,0,1,2,0,4]},{"public":16,"hidden":16,"code":[-1,-1,-1,-1,10,14,1,4,5,2,11,10,3,6,4,0,12,13,14,15,1,7,8,9,5,2,11,12,13,15,3,6]},{"public":11,"hidden":15,"code":[-1,-1,-1,-1,-1,-1,-1,-1,-1,9,10,11,5,6,7,0,1,13,14,9,2,3,6,7,4,10,11,13,14,12,5,8]},{"public":11,"hidden":12,"code":[-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,8,9,10,11,0,1,2,3,4,5,8,9,10,11,6,7]},{"public":7,"hidden":7,"code":[-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,0,1,2,3,4,5,6]},{"public":16,"hidden":18,"code":[-1,2,3,6,12,11,0,5,1,2,16,15,4,3,5,6,12,14,17,11,0,7,8,13,1,2,9,14,16,15,4,10]}],"binary_only":{"code":[[[0,1,5,2,7,3,0,4,6,2,6,3,7,4,5,6,4,7,1,2,6,7,5,7,3,-1,4,7,0,1,2,6],[0,1,2,5,3,5,4,6,3,1,4,7,3,6,4,7,0,1,7,2,-1,7,6,2,5,6,7,0,7,5,-1,0]],[[1,3,1,9,7,6,5,0,4,1,2,0,7,6,11,3,10,8,9,13,15,4,14,5,12,8,12,10,13,2,8,11],[2,3,4,3,0,5,3,0,5,7,1,9,14,6,1,9,8,2,10,6,11,12,7,2,8,15,10,4,11,13,8,11]],[[10,0,6,8,7,8,10,4,5,0,2,5,6,9,3,1,7,10,0,2,4,3,1,8,11,5,11,12,3,8,6,9],[10,1,8,4,10,1,0,5,3,10,8,7,2,6,7,4,9,6,2,4,7,11,9,2,6,3,1,0,5,8,10,1]],[[-1,-1,-1,-1,1,9,2,3,4,0,2,5,3,7,8,6,1,6,8,9,2,5,3,7,4,0,5,2,9,4,3,1],[-1,-1,-1,-1,1,4,7,3,6,2,7,8,6,5,9,0,3,4,7,8,1,3,0,9,4,7,5,8,10,2,6,5]],[[-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,2,3,4,5,0,1,3,4,5,2,0,3,4,5,1,6],[-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,1,2,3,4,5,6,7,8,9,0,1,2,3,4,5,6]]],"mask":1431677610},"exact":{"few_reads":2695867050,"one_product":2505484650,"code":{"few_reads":[[[0,1,0,2,7,3,6,4,5,3,5,6,7,3,4,1,6,7,5,2,7,1,6,2,7,0,4,2,7,1,4,2],[0,1,2,1,5,3,6,3,4,6,5,7,0,4,6,7,0,2,4,7,0,5,2,7,0,2,6,3,6,7,1,3]],[[5,0,7,1,11,2,10,3,5,1,7,3,4,2,12,0,14,8,13,9,15,5,11,10,6,9,13,4,12,8,9,6],[0,6,3,6,2,9,3,9,2,5,1,7,6,11,1,4,8,11,4,12,10,7,5,12,0,15,8,13,10,14,3,10]],[[9,1,10,0,8,9,7,2,5,0,2,1,7,6,3,4,5,2,0,1,9,3,4,6,8,7,3,4,6,8,10,5],[1,8,2,10,0,9,1,4,0,8,5,9,6,3,7,4,5,6,3,7,4,5,7,6,3,8,9,2,1,10,0,2]],[[-1,-1,-1,-1,6,7,8,2,4,1,7,8,3,4,5,0,6,7,8,9,10,1,3,4,2,0,3,1,6,2,4,5],[-1,-1,-1,-1,0,5,3,2,8,4,5,6,3,8,9,2,1,5,6,7,2,1,8,9,10,4,0,5,6,7,3,0]],[[-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,1,2,3,4,5,6,7,8,9,0,1,2,3,4,6,7],[-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,0,2,3,4,1,2,3,4,5,0,2,3,4,5,1,0]]],"one_product":[[[2,0,6,3,7,4,5,2,1,3,6,4,7,1,5,0,7,6,1,1,0,7,6,3,4,2,5,7,2,0,3,5],[0,3,2,6,4,6,2,1,3,5,4,7,0,7,1,5,0,7,3,5,7,4,2,6,7,0,1,1,6,5,1,3]],[[0,11,8,3,4,2,5,1,6,0,1,6,4,2,8,3,14,9,10,12,15,13,11,5,7,9,12,7,9,10,11,8],[3,0,4,5,9,2,0,9,2,10,1,6,4,5,1,6,12,13,8,7,11,10,7,3,14,13,8,11,12,15,7,11]],[[10,2,7,5,3,2,5,6,4,0,9,8,6,0,1,9,8,4,0,9,1,7,3,10,2,5,7,3,2,10,8,4],[6,10,3,9,5,7,1,3,4,5,9,2,8,1,7,3,6,0,2,10,9,6,2,8,0,4,7,1,10,5,3,7]],[[-1,-1,-1,-1,4,8,9,0,5,2,4,9,0,6,7,3,4,0,9,10,3,1,5,6,7,2,1,8,9,5,6,8],[-1,-1,-1,-1,1,2,3,5,6,2,3,8,5,6,7,0,4,1,8,9,3,5,4,10,1,7,0,8,9,2,6,4]],[[-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,1,2,3,4,5,6,7,8,9,0,1,2,3,4,6,0],[-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,0,2,3,4,1,2,3,4,5,0,1,2,3,4,5,6]]]}}}
+</script>
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+const cert=JSON.parse($("certificate").textContent);
+const labels=Array.from({length:32},(_,i)=>i+1);
+const xy=[null,[0,0]];
+for(let run=1,x=0,y=0,u=1,v=0;xy.length<=32;run++){
+ for(let side=0;side<2;side++){
+  for(let k=0;k<run;k++){x+=u;y+=v;xy.push([x,y])}
+  [u,v]=[-v,u];
+ }
+}
+const measure=(i,j)=>Math.max(Math.abs(xy[i][0]-xy[j][0]),Math.abs(xy[i][1]-xy[j][1]));
+const digits=(n,w)=>n.toString(2).padStart(w,"0");
+const labelXY=i=>[(xy[i][0]+2.5)*100,(3.5-xy[i][1])*100];
+const hints=["few_reads","one_product","binary_only"];
+let centre=1;
+$("route").setAttribute("points",labels.map(i=>labelXY(i).join(",")).join(" "));
+for(const i of labels){
+ const el=document.createElement("button");
+ el.className="dot";el.id="point"+i;el.type="button";el.textContent=i;
+ el.style.gridColumn=xy[i][0]+3;
+ el.style.gridRow=4-xy[i][1];
+ el.addEventListener("click",()=>{centre=i;angular()});
+ $("board").append(el);
+}
+function getCode(i,r,ord,mode){
+ const ids=labels.filter(j=>measure(i,j)===r&&(ord==="free"||j>=i));
+ const proof=cert[ord][r-1];
+ let word,alphabet,hint=null;
+ if(mode==="public"){
+  alphabet=proof.public;word=labels.map(j=>ids.indexOf(j));
+ }else if(mode==="blind"||mode==="hidden"){
+  const p=mode==="blind"?cert[ord][5]:proof;
+  alphabet=p.hidden;word=p.code;
+ }else{
+  const c=mode==="binary_only"?cert.binary_only:cert.exact;
+  const mask=mode==="binary_only"?c.mask:c[mode];
+  hint=(mask>>>(i-1))&1;
+  const pair=(mode==="binary_only"?c.code:c.code[mode])[r-1];
+  word=pair[hint];alphabet=1+Math.max(...pair.flat());
+ }
+ const bits=Math.ceil(Math.log2(alphabet));
+ const code=j=>digits(word[j-1],bits);
+ if(ids.some(j=>word[j-1]<0)||new Set(ids.map(code)).size!==ids.length)throw Error("Invalid names");
+ return {ids,alphabet,bits,code,hint};
+}
+function angular(){
+ const r=Number($("radius").value),ord=$("order").value;
+ for(const el of $("info").options)el.disabled=ord==="forward"&&hints.includes(el.value);
+ if(ord==="forward"&&hints.includes($("info").value))$("info").value="hidden";
+ const mode=$("info").value;
+ const {ids,bits,alphabet,code,hint}=getCode(centre,r,ord,mode);
+ const [x,y]=labelXY(centre);
+ for(const [k,v] of Object.entries({x:x-r*100,y:y-r*100,width:200*r,height:200*r}))$("square").setAttribute(k,v);
+ for(const j of labels){
+   const b=$("point"+j);
+   b.className="dot"+(j===centre?" centre":ids.includes(j)?" target":"");
+   b.setAttribute("aria-pressed",j===centre);
+   b.textContent=j;
+   b.setAttribute("aria-label","Choose centre "+j+(ids.includes(j)?", destination code "+code(j):""));
+   if(ids.includes(j)){const tag=document.createElement("span");tag.textContent=code(j);b.append(tag)}
+ }
+ $("here").textContent=ids.length;
+ $("alphabet").textContent=alphabet;
+ $("bits").textContent=bits;
+ const statements={
+  public:"With the centre shared, rank the allowed destinations in index order. The largest list sets the fixed width.",
+  hidden:"A name must work for every possible centre at this radius. Any two labels visible together need distinct names.",
+  blind:ord==="free"?"One code works for all centres and radii. Only labels 19 and 28 can share a name on this board.":"One code works for all centres and radii with the new index at least as large as the old one.",
+  few_reads:"A centre bit computed with at most three digit reads achieves the smallest alphabet at every radius.",
+  one_product:"A centre bit computed by parities and one AND gate achieves the smallest alphabet at every radius.",
+  binary_only:"Taking the parity of the first and last centre digits gives the best fixed width at all radii. The displayed colouring can use spare names."
+ };
+ $("explain").textContent=statements[mode];
+ $("priceNote").textContent=hint===null?"Only the forward name is charged here. The receiver already has the radius and centre.":
+   "The centre label minus one is "+digits(centre-1,5)+". The receiver sends a separate hint bit "+hint+". Its computation and the lookup table cost extra.";
+ const sel=$("choose");
+ sel.replaceChildren();sel.disabled=ids.length===0;
+ if(!ids.length)sel.add(new Option("No allowed destination",""));
+ for(const j of ids)sel.add(new Option(code(j),code(j)));
+ function read(){
+   const selected=ids.find(j=>code(j)===sel.value);
+   for(const j of ids)$("point"+j).classList.toggle("on",j===selected);
+   if(!selected){$("answer").textContent="No destination for centre "+centre+" at this radius. Try a different centre or radius.";return}
+   $("answer").textContent="At centre "+centre+" the name "+code(selected)+" selects label "+selected+" at ("+xy[selected].join(", ")+").";
+ }
+ sel.onchange=read;read();
+}
+for(const id of ["info","radius","order"])$(id).addEventListener("change",angular);
+angular();
+
+const base=[0,2,3,5,7,11,13,17,19,23];
+function step(mode,i,q,j){
+ if(!j||j===i)return [i,q];
+ if(mode===1){
+  const next=j+Math.sign(j-i);return [j,next<1||next>9?2*j-next:next];
+ }
+ const [a,b]=xy[j],dx=a-xy[i][0],dy=b-xy[i][1];
+ const u=Math.abs(dx)>=Math.abs(dy)?Math.sign(dx):0,v=u?0:Math.sign(dy);
+ const pos=(x,y)=>labels.slice(0,9).find(k=>xy[k][0]===x&&xy[k][1]===y);
+ return [j,pos(a+u,b+v)||pos(a-u,b-v)];
+}
+function record(q,x,j){
+ if(j===0)return "0"+digits(x,8);
+ const e=x-base[j],t=(e<0?-2*e:2*e+1).toString(2);
+ return (j===q?"10":"11"+digits(j-(j>q?2:1),3))+"0".repeat(t.length-1)+t;
+}
+function choose(mode,A,greedy=false){
+ let states=[[1,2,"",0]];
+ for(const x of A){
+  const T=new Map();
+  for(const [i,q,path,cost] of states){
+   for(let j=0;j<=9;j++){
+    const [u,v]=step(mode,i,q,j),k=10*u+v,c=cost+record(q,x,j).length,w=path+j,old=T.get(k);
+    if(!old||c<old[3]||(c===old[3]&&w<old[2]))T.set(k,[u,v,w,c]);
+   }
+  }
+  states=[...T.values()].sort((e,f)=>e[3]-f[3]||(e[2]<f[2]?-1:1));
+  if(greedy)states.length=1;
+ }
+ return states[0][2];
+}
+function decode(blob){
+ let n=0,shift=0,k=0;
+ for(;k<blob.length;){
+  const d=blob[k++];n+=(d&127)*2**shift;if(d<128)break;shift+=7;
+ }
+ const mode=n%4;n=Math.floor(n/4);
+ if(!mode)return blob.slice(k);
+ const seq=blob.slice(k).map(x=>digits(x,8)).join("");
+ let h=0,i=1,q=2;
+ function take(m){const t=seq.slice(h,h+m);if(t.length!==m)throw Error("Short input");h+=m;return m?parseInt(t,2):0}
+ const out=[];
+ while(out.length<n){
+  if(!take(1)){out.push(take(8));continue}
+  let j=q;
+  if(take(1)){j=take(3)+1;if(j>=q)j++}
+  let zeros=0;while(!take(1))zeros++;
+  const z=2**zeros+take(zeros);
+  out.push(base[j]+(z%2?(z-1)/2:-z/2));
+  [i,q]=step(mode,i,q,j);
+ }
+ if(seq.slice(h)!=="0".repeat((8-h%8)%8))throw Error("Padding");
+ return out;
+}
+function build(mode,A,name,path){
+ let i=1,q=2,parts=[],kind=[];
+ for(let k=0;k<A.length;k++){
+  const j=mode?Number(path[k]):0;
+  parts.push(mode?record(q,A[k],j):digits(A[k],8));kind.push(!j?"":q===j?"hit":"alt");
+  if(mode)[i,q]=step(mode,i,q,j);
+ }
+ let n=4*A.length+mode;
+ const file=[];
+ while(n>=128){file.push((n&127)+128);n>>=7}
+ file.push(n);
+ const s=parts.join("");
+ for(let k=0;k<s.length;k+=8)file.push(parseInt(s.slice(k,k+8).padEnd(8,"0"),2));
+ if(decode(file).join()!==A.join())throw Error("Readback failure");
+ return {name,path,parts:parts.map(z=>z.length),kind,cost:s.length,size:file.length,
+         hex:file.map(b=>b.toString(16).padStart(2,"0")).join("")};
+}
+function trial(A){
+ const line=choose(1,A);
+ return [build(0,A,"Raw",""),build(1,A,"Best line",line),build(2,A,"Square on the line’s choices",line),
+         build(2,A,"Greedy square",choose(2,A,true)),build(2,A,"Best square",choose(2,A))];
+}
+function moving(){
+ const tokens=$("numbers").value.trim().split(/[\s,]+/);
+ const files=$("files");files.replaceChildren();
+ if(tokens.length>80||tokens.some(z=>!/^\d{1,3}$/.test(z)||Number(z)>255)){
+  $("outcome").textContent="Use 1 to 80 decimal bytes from 0 to 255, separated by spaces or commas.";return;
+ }
+ const A=tokens.map(Number),result=trial(A),best=Math.min(...result.map(r=>r.size));
+ const top=Math.max(...result.map(r=>r.cost));
+ for(const r of result){
+  const el=document.createElement("article");
+  if(r.size===best)el.classList.add("win");
+  el.innerHTML='<div class="row"><span class="heading"></span><span class="sum"></span></div><div class="rail" aria-hidden="true"></div><div class="detail"><span>Labels</span><code></code><span>Lengths</span><code></code><span>File hex</span><code class="hex"></code></div>';
+  el.querySelector(".heading").textContent=r.name;
+  el.querySelector(".sum").textContent=r.cost+" body bits · "+r.size+" bytes";
+  const bar=el.querySelector(".rail");
+  bar.style.width=100*r.cost/top+"%";
+  r.parts.forEach((v,j)=>{const b=document.createElement("b");b.className=r.kind[j];b.style.flex=v;bar.append(b)});
+  const [rec,parts,hex]=el.querySelectorAll("code");
+  rec.textContent=r.path?r.path.replaceAll("0","·").split("").join(" "):"Raw bytes";
+  parts.textContent=r.parts.join(" ");hex.textContent=r.hex;
+  files.append(el);
+ }
+ const [raw,line,same,quick,square]=result;
+ const diff=same.cost-square.cost;
+ $("outcome").textContent="All five files decode exactly. The smallest uses "+best+" bytes. Reoptimizing the square’s records saves "+diff+" body bit"+(diff===1?"":"s")+" over keeping the line’s choices. Ties use the first label path in order.";
+}
+$("numbers").oninput=moving;
+let tail="2 7 7";
+function delay(){
+ $("numbers").value=["2",...Array(Number($("stall").value)).fill("23"),tail].join(" ");
+ moving();
+}
+for(const b of document.querySelectorAll("[data-word]"))b.onclick=()=>{$("numbers").value=b.dataset.word;moving()};
+for(const b of document.querySelectorAll("[data-tail]"))b.onclick=()=>{tail=b.dataset.tail;delay()};
+$("stall").onchange=delay;
+function tab(show){
+ $("angular").hidden=show;$("moving").hidden=!show;
+ $("sTab").setAttribute("aria-pressed",!show);$("mTab").setAttribute("aria-pressed",show);
+}
+$("sTab").onclick=()=>tab(false);$("mTab").onclick=()=>tab(true);
+moving();
+window.scopePilot={getCode,trial,angular,moving};
+</script>
+</body>
+</html>
