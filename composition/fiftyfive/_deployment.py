@@ -187,15 +187,83 @@ def exchange(t, z):
     return out
 
 
+def async_prices(t, z):
+    from .mailquotes import NOW, POST, REVISED, decisions
+
+    b, e, build, internal = t["build"]
+    host(b, e, build)
+    assert build >= internal[0] >= internal[1] > 0
+    assert len(t["workers"]) == len(t["immediate"]) == 6 and len(t["overlap"]) == 5
+    same(z["now"], list(NOW), "leases")
+    same(z["post"], list(POST), "posted")
+    same(z["revision"], list(REVISED), "edits")
+    answer = []
+    parallel = []
+    updates = []
+    totals = []
+    gains = []
+    for i, (job, rent) in enumerate(zip(t["workers"], NOW, strict=True)):
+        start, end, wall, data = job
+        prep, load, compare, rows, internal = data
+        host(start, end, wall)
+        assert [x[-1] for x in rows] == expected()[:36]
+        for x in rows:
+            clocks(x, 5)
+        py, c, *_ = map(sum, zip(*rows, strict=True))
+        assert wall >= internal >= prep + load + compare + py + c
+        x, y = t["immediate"][i]
+        assert y > x
+        if i < len(POST):
+            s, f, a, b = t["overlap"][i]
+            assert s <= a < b and f - s >= wall
+            # Lower bound after deducting all work outside the worker.
+            overlap = max(0, min(f, b) - max(s, a) - (f - s - wall))
+            parallel.append(overlap)
+            updates.append(b - a)
+        result = decisions(i, rent, POST[i - 1] if i else 3000)
+        answer.append(result)
+        saving = py - c - load - rent * 10**6
+        gains.append(saving)
+        price = [
+            0,
+            updates[i - 1] if i else 0,
+            (updates[i - 1] if i else 0) + (y - x) * int(i in REVISED),
+            y - x,
+        ]
+        totals.append(
+            [
+                [
+                    q,
+                    r,
+                    max(0, saving) - pick * saving + q * 10**6 * COST,
+                    max(0, saving) - pick * saving + price[k],
+                ]
+                for k, (pick, q, r) in enumerate(result)
+            ]
+        )
+    same(answer, z["decisions"], "asynchronous predictions")
+    return {
+        "build": build,
+        "gains": gains,
+        "policies": [
+            list(map(sum, zip(*g, strict=True))) for g in zip(*totals, strict=True)
+        ],
+        "overlap": parallel,
+        "lag": updates,
+    }
+
+
 def check(name, receipt):
     t = json.loads(Path(receipt).read_text())
     z = past(55, name)
-    return (display if name == "quotes" else exchange)(t, z)
+    return {"quotes": display, "mailquotes": async_prices, "predecessors": exchange}[
+        name
+    ](t, z)
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("name", choices=("quotes", "predecessors"))
+    parser.add_argument("name", choices=("quotes", "predecessors", "mailquotes"))
     parser.add_argument("receipt", type=Path)
     opt = parser.parse_args()
     print(json.dumps(check(opt.name, opt.receipt), indent=2))
