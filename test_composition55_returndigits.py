@@ -60,11 +60,15 @@ class ReturnTests(unittest.TestCase):
                 sum(a for j, a in enumerate(w) if s >> j & 1) % (1 << k)
                 for s in range(1 << k)
             ]
-            if k % 2:
-                self.assertEqual(r.degree(values), k - 2)
-            else:
-                self.assertGreaterEqual(r.degree(values), k - 3)
-            self.assertLessEqual(r.degree(values), k - 2)
+            inverse = [None] * len(values)
+            for x, y in enumerate(values):
+                inverse[y] = x
+            for z in (values, inverse):
+                if k % 2:
+                    self.assertEqual(r.degree(z), k - 2)
+                else:
+                    self.assertGreaterEqual(r.degree(z), k - 3)
+                self.assertLessEqual(r.degree(z), k - 2)
 
     def test_inverse_degree_with_changed_marks(self):
         for k in range(5, 11):
