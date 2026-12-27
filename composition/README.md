@@ -2,6 +2,18 @@
 
 **17 December 2026** · [Research overview](../README.md) · [Code and reproduction](#7-reproduce-the-campaign)
 
+[Campaign LV](campaign55.md) tests when two legal orders can be connected.
+See the [six-move counterexample](campaign55_squares.md), [arithmetic prices](campaign55_pricecut.md),
+[four-copy bound](campaign55_lastmarks.md),
+[prime populations and movement](campaign55_motion.html), [fractional returns](campaign55_gain.html),
+[all 56 lines](campaign55.md#recurring-results), [replay](fiftyfive/protocol.md),
+[disclosure](campaign55.md#research-omissions-and-constraints) and [LVI plan](campaign56_plan.md).
+
+[Campaign LIV](campaign54.md) settles the signed return census and studies
+[primitive order changes](campaign54_orders.md), [singular descent](campaign54_cohomology.md)
+and [moving centres](campaign54_flows.md). See the [replay](fiftyfour/protocol.md),
+[disclosure](campaign54.md#research-omissions-and-constraints) and [LV plan](campaign55_plan.md).
+
 [Campaign LIII](campaign53.md) traces [one compulsory product](campaign53_proofs.md)
 through both outputs and studies [which inventory returns preserve the pairs](campaign53_stock.md).
 It includes [the exact product count at every edit budget](campaign53_tradeoff.md),

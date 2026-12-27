@@ -14,6 +14,17 @@ Every campaign report from LII onward ends with a
 
 ## Read first
 
+- [Campaign LV](composition/campaign55.md) gives a six-move obstruction to
+  [changing order](composition/campaign55_squares.md) and narrows the
+  [four-copy rational interval](composition/campaign55_lastmarks.md) to 44–49.
+  On actual prime populations
+  [four swaps reveal the last missing direction](composition/campaign55_motion.html).
+  A [single calibrated return](composition/campaign55_gain.html) reads every switch on a closed path.
+  See [all 56 results](composition/campaign55.md#recurring-results),
+  [checks](composition/fiftyfive/protocol.md),
+  [limits and omissions](composition/campaign55.md#research-omissions-and-constraints)
+  and the [Campaign LVI plan](composition/campaign56_plan.md).
+
 - [Periodic moving centres](composition/campaign55_spirals.md) link the [complex wave comparison](composition/campaign55_orbit.html) to Collatz-preserving maps, [quadratic Julia curves](composition/campaign55_curves.html) and piecewise RDIC.
 - [Integer geometry on the Ulam spiral](composition/campaign55_ulam.md) connects prime positions, digit and Collatz histories, planar matchings and [zeta frequencies](composition/campaign55_waves.md). Explore the [six sites offline](composition/campaign55_six.html) and the [extended LV scope](composition/campaign55_plan.md#integer-geometry-and-ulam-observations).
 - [Campaign LIV](composition/campaign54.md) settles the [signed repayment question](composition/campaign54_stock.md)
