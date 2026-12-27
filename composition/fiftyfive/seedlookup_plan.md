@@ -1,0 +1,5 @@
+# LV · Seeded controllers after four hidden moves
+
+Fix the [LIV readiness controller](../campaign54_lights.md), buy its seed once at initialization, and distinguish every mask at each of the first four public dates without a later question. Test both a single code per (seed, mask) and a single code per mask through the entire graph, with one common update table. A shared mask need not keep different codes for different seeds. Record peak and cumulative flips and price the initialization separately. Count all completable paths and replay optimal resumptions.
+
+First test whether local cube geometry on one seed already precludes the lower bound of eight cells and four flips. I expect at least one of the two models to fail at that price. Test nine cells as well. If the obstruction survives, isolate whether it comes from adjacency alone or from identification of repeated update addresses. In the reverse direction use the same local tests to constrain the total work a controller must pay, and compare with feasible tables. Search failures alone carry no optimality claim.
