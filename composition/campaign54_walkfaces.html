@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Which face did we miss? · LIV</title>
+<style>
+:root{--ink:#16393c;--paper:#f6f5ee;--soft:#dfede6;--teal:#086257;--rust:#a43d20;--hot:#ffdcc6;--line:#c8d3ca;--card:#fffffb;
+font:16px/1.48 system-ui,sans-serif;color:var(--ink);background:var(--paper);font-variant-numeric:tabular-nums}
+*{box-sizing:border-box}
+body{max-width:1100px;margin:0 auto;padding:clamp(16px,3vw,40px)}
+h1,h2,p{margin:0}h1,h2,.number{font:normal clamp(2.4rem,5vw,3.8rem)/1.07 Georgia,serif;letter-spacing:-.03em}
+h2{font-size:1.55rem}a{color:var(--teal);text-underline-offset:3px}
+nav,footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.88rem}
+nav{border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:24px}
+.caps,dt{font-weight:680;letter-spacing:.11em;color:var(--teal);font-size:.77rem;text-transform:uppercase}
+header p{max-width:76ch;margin:12px 0 20px}
+main,.grid{display:grid;grid-template-columns:1.03fr 1fr;gap:18px}
+section{min-width:0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+label,button{font-weight:600}button,input{font-family:inherit;font-size:.95rem;cursor:pointer;accent-color:var(--teal)}
+button{border:1px solid var(--teal);background:transparent;color:var(--teal);border-radius:8px;min-height:40px;padding:6px 12px}
+button:hover{background:var(--soft)}button:focus-visible,input:focus-visible{outline:3px solid #c27021;outline-offset:3px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+input[type=range]{width:100%;margin:12px 0}output{color:var(--rust);font-weight:bold}
+svg{display:block;width:100%;max-height:350px;margin:auto;overflow:visible}
+.face{fill:#e2ede6;cursor:pointer;stroke:transparent;stroke-width:3}.face:hover{fill:#bfdad1}.face.active{fill:var(--hot)}
+.route{font:600 clamp(.93rem,1.8vw,1.14rem)/1.75 ui-monospace,monospace;overflow-wrap:anywhere;letter-spacing:.15em;margin-top:8px}
+mark{color:var(--rust);background:var(--hot);border-radius:3px}
+.item{border-top:1px solid var(--line);padding:13px 0}.item:first-of-type{margin-top:16px}
+.item small{font-weight:500;float:right;font-size:.82rem}small,.hint,footer{color:#456365}
+.hint{font-size:.88rem}.note{border-radius:10px;background:var(--soft);padding:14px;margin:7px 0 16px}
+#toggle{width:100%;background:var(--teal);color:white;margin:10px 0 15px}
+dl{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:15px 0 12px}
+dl div{border-top:2px solid var(--ink);padding:10px 4px}dd{margin:0}.number{font-size:2.1rem}
+footer{padding-top:10px}
+@media(max-width:750px){main{grid-template-columns:1fr}section{padding:15px}dt{font-size:.67rem}.item small{float:none;display:block}}
+</style>
+</head>
+<body>
+<nav><strong class="caps">Campaign LIV &nbsp; / &nbsp; Order and geometry</strong><a href="campaign54_walkfaces.md">Read the proof ↗</a></nav>
+<header>
+<h1>Which face did we miss?</h1>
+<p>Choose a triangle. Two walks use every arrow exactly once. If the triangle loses its only marker, the walks become indistinguishable by ordered crossings, even when the reader already knows the edge counts.</p>
+</header>
+<main>
+<section>
+<div class="row"><label for="size">Copies of each direction</label><output id="n" for="size">6</output></div>
+<input type="range" min="3" max="21" value="6" step="1" id="size">
+<svg id="map" viewBox="0 0 420 340" role="img" aria-label="Triangular lattice with directed edges. Select a face with the buttons below."></svg>
+<div class="row"><button id="prev" aria-label="Previous face">←</button><strong id="pick"></strong><button id="next" aria-label="Next face">→</button></div>
+<p class="hint" style="margin-top:12px">The dark ring is the starting vertex. Each dot is a marker. The three directions E, N and D are drawn at equal angles. The same lattice coordinates are used for both walks.</p>
+</section>
+<section>
+<h2>Two visits, one missing circuit</h2>
+<p class="hint" style="margin-top:9px">Remove three arrows, take a tour of the remainder, then insert the circuit at either of two visits to its vertices.</p>
+<div aria-live="polite">
+<div class="item"><b>Tour A</b> <small id="whereA"></small><p class="route" id="tourA"></p></div>
+<div class="item"><b>Tour B</b> <small id="whereB"></small><p class="route" id="tourB"></p></div>
+<button id="toggle">Remove the selected marker</button>
+<div class="note"><b id="verdict"></b><p id="detail"></p></div>
+</div>
+<p class="hint">With all faces marked the graph retains the order of the walks. Each arrow occurs once, so the two orders still differ under cyclic rotation. Clearing the chosen face lets either highlighted detour shrink to a point.</p>
+</section>
+</main>
+<dl>
+<div><dt>Counts absent</dt><dd class="number" id="none"></dd></div>
+<div><dt>Counts at decoding</dt><dd class="number" id="late"></dd></div>
+<div><dt>Counts before choice</dt><dd class="number" id="early"></dd></div>
+</dl>
+<footer><span>Exact worst number of installed markers, without failures.</span><a href="campaign54_walkbits.md">What does the order cost in bits? ↗</a></footer>
+<script>
+"use strict";
+const byId=id=>document.getElementById(id);
+function instance(n){
+ const k=Math.floor((Math.sqrt(8*n+1)-1)/2),s=n-k*(k+1)/2;
+ const edges=[],faces=[];
+ function add(x,y){
+  const u=[x,y],v=[x+1,y],w=[x+1,y+1];
+  edges.push([u,v,"E"],[v,w,"N"],[w,u,"D"]);
+ }
+ for(let i=0;i<k;i++)for(let j=0;j<=i;j++)add(i,j);
+ for(let j=1;j<=s;j++)add(k,j);
+ const end=(p,q)=>edges.findIndex(([a,b])=>String(a)===String(p)&&String(b)===String(q));
+ edges.forEach(([u,v,d],i)=>{
+  if(d!=="D")return;
+  for(const w of [[u[0],v[1]],[v[0],u[1]]]){
+   const j=end(v,w),h=end(w,u);
+   if(j>=0&&h>=0)faces.push([i,j,h]);
+  }
+ });
+ if(faces.length!==2*n-k-Number(s>0))throw Error("Face count");
+ return {edges,faces};
+}
+function routes(edges,F){
+ const adj={},back=[],stack=[["1,1",-1]];
+ edges.forEach(([u,v],j)=>{if(!F.includes(j))(adj[u]??=[]).push(j)});
+ while(stack.length){
+  const [u,j]=stack.at(-1),i=adj[u]?.pop();
+  if(i===undefined){stack.pop();if(j>=0)back.push(j)}
+  else stack.push([String(edges[i][1]),i]);
+ }
+ const core=back.reverse(),tours=[];
+ for(let t=0;t<core.length&&tours.length<2;t++){
+  const p=edges[core[t]][0],j=F.findIndex(i=>String(edges[i][0])===String(p));
+  if(j<0)continue;
+  const ids=[...core.slice(0,t),...F.slice(j),...F.slice(0,j),...core.slice(t)];
+  if(new Set(ids).size!==edges.length||
+     ids.some((id,h)=>String(edges[id][1])!==String(edges[ids[(h+1)%ids.length]][0])))throw Error("Invalid tour");
+  tours.push({t,p,ids});
+ }
+ if(tours.length!==2)throw Error("Missing visit");
+ return {core,tours};
+}
+let selected=2,marked=true;
+function show(){
+ const n=Number(byId("size").value),{edges,faces}=instance(n);
+ selected=(selected+faces.length)%faces.length;
+ const F=faces[selected],{core,tours}=routes(edges,F);
+ const word=ids=>ids.map(i=>edges[i][2]).join("");
+ const raw=([a,b])=>[a-b/2,-Math.sqrt(3)*b/2];
+ const bounds=[0,1].map(j=>{
+  const xs=edges.map(e=>raw(e[0])[j]);
+  return [Math.min(...xs),Math.max(...xs)];
+ });
+ const scale=Math.min(...bounds.map(([a,b],j)=>(j?292:370)/(b-a)));
+ const xy=p=>raw(p).map((x,j)=>(j?170:210)+scale*(x-(bounds[j][0]+bounds[j][1])/2));
+ const circle=(p,r,c)=>'<circle cx="'+p[0]+'" cy="'+p[1]+'" r="'+r+'" fill="'+c+'"/>';
+ let svg="",ink="";
+ faces.forEach((face,j)=>{
+  const P=face.map(i=>xy(edges[i][0]));
+  const mid=[0,1].map(a=>P.reduce((s,p)=>s+p[a]/3,0));
+  svg+='<polygon class="face '+(j===selected?'active':'')+'" data-index="'+j+'" points="'+P.join(" ")+'"><title>Face '+(j+1)+'</title></polygon>';
+  if(j!==selected||marked)ink+=circle(mid,j===selected?5:3.3,j===selected?"#a43d20":"#086257");
+ });
+ edges.forEach(([a,b],i)=>{
+  const [x,y]=xy(a),[u,v]=xy(b),d=Math.atan2(v-y,u-x)*180/Math.PI;
+  const c=F.includes(i)?"#a43d20":"#6c9188";
+  ink+='<path d="M'+[x,y]+'L'+[u,v]+'" stroke="'+c+'" stroke-width="'+(F.includes(i)?3:1.75)+'"/>';
+  ink+='<path transform="translate('+[(x+u)/2,(y+v)/2]+') rotate('+d+')" d="M-4,-4 L5,0 L-4,4Z" fill="'+c+'"/>';
+ });
+ const O=xy([1,1]);
+ byId("map").innerHTML=svg+'<g pointer-events="none">'+ink+circle(O,7,"#16393c")+circle(O,3.8,"white")+"</g>";
+ const put=(id,t)=>{byId(id).textContent=t};
+ put("n",n);
+ put("pick","Face "+(selected+1)+" of "+faces.length);
+ tours.forEach(({t,p,ids},j)=>{
+  const lab=j?"B":"A",w=word(ids);
+  put("where"+lab,marked?"Steps "+(t+1)+"–"+(t+3)+" from ("+p.map(a=>a-1).join(", ")+")":"After contraction");
+  byId("tour"+lab).innerHTML=marked?w.slice(0,t)+"<mark>"+w.slice(t,t+3)+"</mark>"+w.slice(t+3):word(core);
+ });
+ put("toggle",marked?"Remove the selected marker":"Restore the selected marker");
+ put("verdict",marked?"Different orders on the same edges":"The two paths now agree up to deformation");
+ put("detail",marked?"The highlighted circuit occupies a different place in each "+3*n+"-step tour. All winding numbers agree.":"Contracting that circuit in each tour leaves exactly the same "+core.length+" arrows in the same order.");
+ put("none",6*n*n-6);put("late",6*(n-1)**2);put("early",faces.length);
+}
+byId("map").onclick=e=>{if(e.target.dataset.index!==undefined){selected=Number(e.target.dataset.index);show()}};
+byId("prev").onclick=()=>{selected--;show()};
+byId("next").onclick=()=>{selected++;show()};
+byId("size").oninput=()=>{selected=0;show()};
+byId("toggle").onclick=()=>{marked=!marked;show()};
+show();
+</script>
+</body>
+</html>

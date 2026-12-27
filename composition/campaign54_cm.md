@@ -62,7 +62,7 @@ Take four of the six degree-two slots on four projective lines. Send the first f
 \]
 All entries can be attained independently. To see the lower bound integrate the complementary copy factors of the probe and project to one degree-one leg on each of the four selected curves. These are integral Künneth operations. In this summand every rational Hodge class is spanned by the four products of $R,T$. Indeed $g$ can reverse either of the $i$ and $u$ signs independently. Every supported eigenmonomial therefore has opposite signs on each like pair. The four products span those four dimensions and their coordinate minor is a unit. This proves integrality in the indicated basis even for probes with extra components.
 
-At mask zero the four readings are $8W_0^*,-8W_1^*,-4W_3^*,-4W_2^*$. At a single switched copy they are $8W_2^*,-8W_3^*,-8W_1^*,-8W_0^*$. Two additional switches multiply a row by two. This proves both bounds. As in the [pilot](campaign54_hodge.md#Why-the-distinction-matters-for-correspondences), intersecting a return correspondence with a complementary reference slot gives exactly such a probe. Direct synthesis gives **least algebraic round trip eight**.
+At mask zero the four readings are $8W_0^*,-8W_1^*,-4W_3^*,-4W_2^*$. At a single switched copy they are $8W_2^*,-8W_3^*,-8W_1^*,-8W_0^*$. Two additional switches multiply a row by two. This proves both bounds. As in the [pilot](campaign54_hodge.md#why-the-distinction-matters-for-correspondences), intersecting a return correspondence with a complementary reference slot gives exactly such a probe. Direct synthesis gives **least algebraic round trip eight**.
 
 Restrict synthesis instead to the four *unscaled* coefficient cycles from the displayed surface. The two costs now interact.
 
@@ -78,7 +78,7 @@ Finally the product-surface method itself has a limit. On any product of two cur
 
 ## The price of a moving label on the original sector
 
-Return to $C_1^{2p}$ and $U+iV$ of the [assessment](campaign54_hodge.md#A-sharp-algebraic-readback-price-on-the-actual-cm-target). Let $M=2^p$. Integral algebraic readback has row lattice $M\mathbb Z^2$. Twist the first elliptic factor by multiplication by $i$ over the punctured line. Concretely use the cyclic cover $w^4=t$ and quotient the constant product by the simultaneous deck and fibre actions, choosing the generating loop so cohomology acts by $g=[i]^*$ on the first leg. The deck action is free. On $U,V$ the matrix is
+Return to $C_1^{2p}$ and $U+iV$ of the [assessment](campaign54_hodge.md#a-sharp-algebraic-readback-price-on-the-actual-cm-target). Let $M=2^p$. Integral algebraic readback has row lattice $M\mathbb Z^2$. Twist the first elliptic factor by multiplication by $i$ over the punctured line. Concretely use the cyclic cover $w^4=t$ and quotient the constant product by the simultaneous deck and fibre actions, choosing the generating loop so cohomology acts by $g=[i]^*$ on the first leg. The deck action is free. On $U,V$ the matrix is
 \[
          J=\begin{pmatrix}0&-1\\1&0\end{pmatrix}
 \]
