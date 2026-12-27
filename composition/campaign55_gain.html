@@ -1,0 +1,632 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A path in a fraction · Campaign LV</title>
+<style>
+:root {
+ --paper:#f6f5ee; --panel:#fffffb; --ink:#142f33; --muted:#465e60; --line:#cbd6ce;
+ --teal:#00665b; --wash:#e1f1e8; --clay:#a63d1d; --peach:#f9e8d9;
+ --blue:#33588a; --mist:#e8eff7; --ghost:#677878;
+ font:16px/1.45 system-ui,sans-serif; font-variant-numeric:tabular-nums;
+ background:var(--paper); color:var(--ink)
+}
+* {box-sizing:border-box}
+body {max-width:1180px; margin:auto; padding:clamp(12px,2.1vw,26px)}
+h1,h2,p {margin:0}
+h1,h2,.display {font-family:Georgia,"Times New Roman",serif; font-weight:normal;
+ line-height:1.13; letter-spacing:-.03em}
+h1 {font-size:clamp(2rem,4vw,3rem); margin:.18rem 0 .4rem}
+h2 {font-size:clamp(1.33rem,2.2vw,1.58rem)}
+p {color:var(--muted)}
+strong {color:var(--ink)}
+small,.hint {font-size:.875rem; color:var(--muted)}
+.mono {font-family:ui-monospace,monospace; letter-spacing:.025em}
+button,input,select {font:inherit; font-weight:600; color:var(--ink); background:var(--panel);
+ border:1px solid #aebfb7; min-height:38px; border-radius:8px; padding:6px 11px; min-width:0}
+button,select,summary {cursor:pointer; touch-action:manipulation}
+button:hover,select:hover {border-color:var(--teal); box-shadow:inset 0 0 0 1px var(--teal)}
+button[aria-pressed=true] {background:var(--teal); border-color:var(--teal); color:white}
+:focus-visible {outline:3px solid #345fbe; outline-offset:3px}
+button:disabled {opacity:.48; cursor:default; box-shadow:none}
+.row,.keys,header,.legend,.jumper {display:flex; align-items:center; flex-wrap:wrap; gap:9px}
+.row,header,.jumper {justify-content:space-between}
+header {margin-bottom:18px}
+header p {max-width:68ch}
+.kicker,.sub {color:var(--teal); text-transform:uppercase; font-weight:740;
+ font-size:.72rem; letter-spacing:.12em}
+.sub {color:var(--tone,var(--muted)); margin:0 0 4px; font-size:.69rem}
+.keys {gap:5px}
+.control {font-size:.92rem; font-weight:630; display:flex; align-items:center; gap:10px}
+#size {min-width:60px}
+#reset {font-size:.9rem}
+main {display:grid; gap:14px}
+.split {display:grid; grid-template-columns:1.32fr 1fr; gap:14px}
+article,.jumper,details {min-width:0; border:1px solid var(--line); background:var(--panel);
+ padding:clamp(13px,1.65vw,20px); border-radius:14px}
+article {--tone:var(--teal); display:flex; flex-direction:column; gap:10px; border-top:3px solid var(--tone)}
+.readout {--tone:var(--blue)}
+article button {font-size:.92rem}
+svg {display:block; width:100%; overflow:visible; height:auto}
+svg text {font:600 13px system-ui,sans-serif; fill:var(--muted); text-anchor:middle; dominant-baseline:central}
+svg .axis {font-size:12px; font-weight:500}
+svg .stamp {font:normal 26px Georgia,"Times New Roman",serif; fill:var(--blue)}
+svg .hot {fill:var(--clay)}
+#path {height:140px; margin:auto 0; touch-action:manipulation}
+#path [data-peak] {cursor:pointer}
+#path [data-peak]:hover .hit {fill:var(--wash); opacity:.5}
+svg .sign {font-size:14px; fill:var(--teal); font-weight:700}
+.legend {gap:8px 18px; font-size:.81rem; color:var(--muted); margin-top:auto}
+.legend span {display:inline-flex; align-items:center; gap:6px}
+.sample {width:23px; border-top:3px solid var(--teal)}
+.sample.old {border-top:2px dashed var(--ghost)}
+.sample.close {border-top:2px dashed var(--ink)}
+#movement {color:var(--ink); font-size:.9rem; font-weight:600}
+.pads {display:grid; grid-template-columns:repeat(var(--cols),minmax(0,1fr)); gap:6px;
+ max-width:min(100%,calc(var(--cols)*60px)); width:100%; margin:auto; justify-content:center}
+.pads button {padding:2px; min-height:44px; font-size:1.13rem; position:relative;
+ border-color:#a1bcb2; line-height:1.25}
+.pads .index {display:block; font-size:.72rem; font-weight:550; margin-bottom:2px}
+#signs button {justify-self:center; width:min(100%,70px)}
+.pads .selected {box-shadow:0 0 0 2px var(--panel),0 0 0 4px var(--clay)}
+.calibration {background:#edf5ee; border-radius:8px; padding:9px 11px; display:grid; gap:4px}
+#logs {font-family:Georgia,"Times New Roman",serif; font-size:1.16rem; line-height:1.3}
+#logs strong {color:var(--blue); white-space:nowrap}
+#bits button {min-height:40px; font:660 1rem ui-monospace,monospace; border-color:#9cacc1; border-radius:6px}
+#bits button[aria-pressed=true] {background:var(--blue); border-color:var(--blue)}
+#bits {max-width:min(100%,calc(var(--cols)*42px)); margin:0; gap:4px}
+#binary {color:var(--blue); font-weight:650; font-size:.93rem}
+.gauge {display:grid; grid-template-columns:minmax(0,1fr) minmax(140px,.92fr); align-items:center; gap:12px;
+ margin:auto 0}
+#dial {max-width:200px; margin:auto; cursor:crosshair; touch-action:manipulation}
+.dialtext {display:grid; align-content:center; gap:7px; min-width:0}
+.dialtext label,.label {font-size:.85rem; font-weight:650}
+#tick {width:100%; padding:2px 3px; text-align:center; font-size:1.02rem; appearance:textfield}
+#tick::-webkit-outer-spin-button,#tick::-webkit-inner-spin-button {appearance:none; margin:0}
+.count {display:grid; grid-template-columns:40px 1fr 40px; gap:4px; max-width:192px}
+.count button {padding:4px;font-size:1rem}
+#back,#next {color:var(--blue); background:var(--mist); border-color:#bdccdf}
+#decimal {font-size:.9rem; color:var(--blue); font-weight:650}
+#tickError {color:var(--clay)}
+footer {border-top:1px solid var(--line); padding-top:11px; margin-top:5px}
+.jumper {background:#fff5e9; border-color:#e3cab7; gap:10px 16px; padding-block:15px}
+.jumper h2 {font-size:1.29rem; color:#853216; margin-bottom:4px}
+.jumper p {font-size:.89rem; color:#653f30}
+.jumper .keys {gap:8px}
+.jumper button {border-color:#ca9c81; color:#8d3619; font-size:.95rem; min-width:108px; padding:8px 12px}
+.jumper button[data-current=true] {background:var(--clay); color:#fff; border-color:var(--clay)}
+.stepper {--tone:var(--clay)}
+#progress {font-size:.9rem; font-weight:650; color:var(--clay); min-width:60px; text-align:center}
+#earlier,#later {font-size:1.1rem; line-height:1}
+#stages {display:grid; grid-template-columns:repeat(var(--cols),minmax(0,1fr)); gap:4px;
+ max-width:min(100%,calc(var(--cols)*66px))}
+#stages button {border-color:#d6b49b; background:#fff8ef; font-size:.86rem;
+ font-weight:600; padding:4px 1px; min-height:36px}
+#stages button[aria-current=step] {background:var(--clay); color:#fff; border-color:var(--clay)}
+#trace {padding:12px 14px; background:#fcf1e6; border-radius:9px; display:grid; gap:5px}
+#trace p {color:#55392c; font-size:.92rem}
+#trace .display {font-size:1.35rem; letter-spacing:-.01em; color:#773315}
+.inset {display:flex; align-items:center; gap:10px 18px; flex-wrap:wrap}
+.inset .caption {display:grid; gap:3px; flex:1; min-width:138px}
+#peak {width:clamp(99px,16vw,156px)}
+#flipHere {justify-self:start; margin-top:5px}
+#decoded {font-weight:680; font-size:1.03rem; color:var(--teal); letter-spacing:.06em}
+.vector {display:grid; grid-template-columns:minmax(0,.82fr) minmax(155px,1.18fr); gap:8px; align-items:center}
+#arrows {max-width:177px; margin:auto}
+#weights {display:grid; gap:7px; font-size:.89rem; color:var(--muted)}
+#weights b {display:block; color:var(--ink)}
+#weights .b {color:var(--teal)}
+#weights .c {color:var(--clay)}
+#change {border-top:1px solid var(--line); padding-top:9px; margin-top:auto; font-size:.9rem}
+details {padding-block:14px; font-size:.96rem}
+summary {font-weight:700; color:var(--teal)}
+details p {max-width:94ch; margin:10px 0}
+table {border-collapse:collapse; width:100%; max-width:700px; margin:12px 0}
+th,td {padding:6px; border-bottom:1px solid var(--line); text-align:right}
+th {font-size:.8rem}
+th:first-child,td:first-child {text-align:left}
+tr[aria-current=step] {background:var(--peach)}
+.sr {position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden;
+ clip:rect(0,0,0,0); white-space:nowrap; border:0}
+@media(max-width:900px) {
+ .split {grid-template-columns:1.15fr 1fr}
+ .gauge,.vector {gap:6px}
+ .control {margin-top:4px}
+}
+@media(max-width:760px) {
+ .split {grid-template-columns:1fr}
+ header {margin-bottom:13px}
+ .gauge {grid-template-columns:1fr 1fr}
+ .control {justify-content:space-between; width:100%}
+ #path {height:123px}
+ #path.dense {height:85px}
+ #dial {max-width:176px}
+}
+@media(max-width:420px) {
+ .gauge,.vector {grid-template-columns:1fr minmax(132px,1.1fr); gap:5px}
+ article,.jumper,details {padding:13px}
+ .split,main {gap:11px}
+ .count {grid-template-columns:36px 1fr 36px}
+ .row {gap:6px}
+ #trace {padding:10px}
+ th,td {padding:5px 2px; font-size:.8rem}
+ .jumper .keys,.jumper button {flex:1}
+}
+@media(max-width:345px) {
+ .gauge,.vector {grid-template-columns:1fr}
+ .dialtext {justify-items:center; text-align:center}
+ #arrows {max-width:143px}
+ #path {height:116px}
+}
+@media(forced-colors:active) {
+ .pads .selected {outline:2px dashed CanvasText}
+ button[aria-pressed=true], button[aria-current=step] {border:3px solid Highlight}
+}
+</style>
+</head>
+<body>
+<header>
+ <div>
+   <div class="kicker">Campaign LV · Marked waves</div>
+   <h1>A path in a fraction</h1>
+   <p>Each peak can sit on the left or the right. One lap gives a multiplier <i>M</i>. The fractional part of its calibrated logarithm recovers every choice.</p>
+ </div>
+ <div class="control">
+   <div class="keys">
+     <label for="size">Switches <i>k</i></label>
+     <button id="shorter" aria-label="Remove last switch">−</button>
+     <select id="size" aria-label="Number of switches"></select>
+     <button id="longer" aria-label="Add one switch">+</button>
+   </div>
+   <button id="reset">Reset</button>
+ </div>
+</header>
+<noscript>Enable JavaScript to move the peaks and decode a reading.</noscript>
+<main>
+ <div class="split">
+  <article>
+   <div class="row"><div><div class="sub">01 · Path</div><h2>Choose the peaks</h2></div>
+    <button id="reference">All left</button>
+   </div>
+   <p class="hint">Tap a peak or its switch. Minus puts it on the left, plus on the right.</p>
+   <svg id="path" role="img"></svg>
+   <div id="signs" class="pads" role="group" aria-label="Switches in chronological order, starting at zero"></div>
+   <div class="legend">
+    <span><i class="sample"></i>Current path</span>
+    <span><i class="sample old"></i>Previous peaks</span>
+    <span><i class="sample close"></i><span id="chord"></span></span>
+   </div>
+   <div class="calibration">
+     <p class="hint">Subtract the log of the all-left reference <i>M</i>₋. Keep the fraction.</p>
+     <div id="logs"></div>
+   </div>
+   <footer><p id="movement"></p></footer>
+  </article>
+  <article class="readout">
+   <div><div class="sub">02 · Measurement</div><h2>Read the fraction</h2></div>
+   <div class="gauge">
+    <svg id="dial" viewBox="0 0 208 208" role="img"></svg>
+    <div class="dialtext">
+     <label for="tick">Numerator <i>Y</i></label>
+     <div class="count">
+      <button id="back" aria-label="Subtract one tick, wrapping at zero">−1</button>
+      <input id="tick" type="number" step="1" min="0" inputmode="numeric" required aria-describedby="range">
+      <button id="next" aria-label="Add one tick, wrapping after the last tick">+1</button>
+     </div>
+     <span id="range" class="hint"></span>
+     <span id="tickError" class="hint" role="alert" hidden></span>
+     <span id="decimal" class="mono"></span>
+     <span id="guides" class="hint"></span>
+    </div>
+   </div>
+   <div class="row"><span class="label">Edit the binary digits</span><span id="binary" class="mono"></span></div>
+   <div id="bits" class="pads" role="group" aria-label="Toggle measured digits, most significant first"></div>
+   <footer><p class="hint" id="precision"></p></footer>
+  </article>
+ </div>
+ <section class="jumper" aria-labelledby="jumpTitle">
+  <div><h2 id="jumpTitle">One tick can move every peak</h2>
+   <p>Try either jump. The dashed outline keeps the path just before the change.</p></div>
+  <div class="keys">
+   <button id="jump0"></button><button id="jump1"></button>
+  </div>
+ </section>
+ <div class="split">
+  <article class="stepper">
+   <div class="row"><div><div class="sub">03 · Inverse</div><h2>Decode from the last switch</h2></div>
+    <div class="keys">
+     <button id="earlier" aria-label="Previous decoding step">←</button>
+     <span id="progress"></span>
+     <button id="later" aria-label="Next decoding step">→</button>
+    </div>
+   </div>
+   <p class="hint">Read the row from left to right. At each step, only the last remaining switch has an odd weight. Select its number to see the calculation.</p>
+   <div id="stages" role="group" aria-label="Decoding steps, from the last switch back to the first"></div>
+   <div id="trace"></div>
+   <div class="inset">
+    <svg id="peak" viewBox="0 0 154 112" role="img"></svg>
+    <div class="caption">
+     <span class="label">Recovered so far, in path order</span>
+     <span id="decoded" class="mono"></span>
+     <button id="flipHere"></button>
+    </div>
+   </div>
+  </article>
+  <article>
+   <div><div class="sub">04 · Marks</div><h2 id="markTitle">Why the switch is visible</h2></div>
+   <p class="hint">The marks rotate the two steps through the peak. Each doubling of a mark adds an angle of arccos(¼). The dial uses the horizontal projections.</p>
+   <div class="vector">
+    <svg id="arrows" viewBox="0 0 172 172" role="img"></svg>
+    <div id="weights"></div>
+   </div>
+   <p id="change"></p>
+  </article>
+ </div>
+ <details>
+  <summary>Show every decoding step</summary>
+  <p>The numerator starts at <i>Y</i>. An odd numerator identifies a right peak. Subtract the indicated amount, wrap within the current grid and halve. Each row leaves a grid half the size.</p>
+  <table>
+   <thead><tr><th>Switch</th><th>Grid</th><th>Start</th><th>Sign</th><th>Subtract</th><th>Next</th></tr></thead>
+   <tbody id="steps"></tbody>
+  </table>
+ </details>
+ <details>
+  <summary>From the wave to an exact integer calculation</summary>
+  <p><strong>The unknowns are the signs.</strong> Fix the axes, the starting point and the labels on the departures. Switch <i>j</i> begins at (4<i>j</i>, 0). Walk one unit east, then take the two marked steps <i>B</i> and <i>C</i> through the peak, then one unit east again. The peak is two units high and sits one or three units from the start of the switch. After the last switch, return along the baseline to zero.</p>
+  <p><strong>The supplied marks set the angles.</strong> Use the labels 2<sup>j</sup> at <i>B</i> and 2<sup>j+1</sup> at <i>C</i>. Use 1 elsewhere, including the closing chord. Set γ = arccos(¼) / ln 2. A label <i>p</i> rotates the complex step <i>v</i> by γ ln <i>p</i>. Add all rotated steps to get the wave <i>W</i>. The gain at that step is two raised to the horizontal component of the rotated step. Multiplying the gains over the lap gives the multiplier <i>M</i>, so log₂ <i>M</i> = Re <i>W</i>.</p>
+  <p><strong>Calibrate with the all-left path.</strong> Subtract its log multiplier using the same marks. This removes the common steps and vertical contributions. If that offset is unknown, it needs a separate reference reading. Keep only the fractional part of the difference, <i>X</i>. Moving one peak from left to right adds 2 to the horizontal step at <i>B</i> and subtracts 2 at <i>C</i>. Thus it adds 2(<i>C</i><sub>j</sub> − <i>C</i><sub>j+1</sub>) to the log difference, where <i>C</i><sub>j</sub> = cos(<i>j</i> arccos(¼)).</p>
+  <p><strong>Exact arithmetic.</strong> Set <i>u</i><sub>j</sub> = 2<sup>j+1</sup><i>C</i><sub>j</sub>. The cosine recurrence gives <i>u</i><sub>0</sub> = 2, <i>u</i><sub>1</sub> = 1 and <i>u</i><sub>j+1</sub> = <i>u</i><sub>j</sub> − 4<i>u</i><sub>j−1</sub>. Every term after the first is odd. The change in <i>X</i> is therefore an odd integer divided by 2<sup>j+1</sup>, taken modulo one. Earlier switches have even weight on this grid. This is why parity identifies the last remaining switch. Only the diagrams use rounded coordinates.</p>
+  <p><strong>Precision.</strong> There are 2<sup>k</sup> paths and as many distinct equally spaced readings. Storing the calibrated result takes exactly <i>k</i> binary digits. The strict error bound includes reference error. At half a tick two answers can tie. If <i>S</i> is the numerator for all right peaks, the complementary path has numerator <i>S</i> − <i>Y</i> modulo 2<sup>k</sup>. Exactly one switch has odd weight on the full dial, so <i>S</i> is odd. Exactly two starts satisfy 2<i>Y</i> = <i>S</i> − 1 modulo 2<sup>k</sup>, so exactly two forward ticks flip every sign.</p>
+ </details>
+ <div id="status" role="status" class="sr"></div>
+</main>
+<script id="arithmetic">
+"use strict";
+// The recurrence, grid arithmetic, and inverse use exact integers through k = 12.
+function grid(k) {
+  if (!Number.isInteger(k) || k < 1 || k > 12) throw new RangeError("Choose 1 to 12 switches");
+  const n = 2 ** k, u = [2, 1], rows = [];
+  for (let j = 0; j < k; j++) {
+    if (j) u.push(u[j] - 4 * u[j - 1]);
+    const size = 2 ** (j + 1), delta = 2 * u[j] - u[j + 1];
+    const odd = (delta % size + size) % size;
+    rows.push({j, size, delta, odd, ticks: odd * (n / size)});
+  }
+  function encode(bits) {
+    return rows.reduce((y, r) => y + r.ticks * bits[r.j], 0) % n;
+  }
+  function decode(y) {
+    let q = y;
+    const steps = [], bits = [];
+    for (let j = k - 1; j >= 0; j--) {
+      const row = rows[j], bit = q % 2, sub = bit * row.odd;
+      const wrapped = (q + row.size - sub) % row.size;
+      bits[j] = bit;
+      steps.push({...row, q, bit, sub, wrapped, next: wrapped / 2});
+      q = wrapped / 2;
+    }
+    return {y, steps, bits};
+  }
+  const first = (encode(rows.map(() => 1)) - 1) / 2;
+  return {k, n, u, rows, encode, decode, jumps: [first, first + n / 2]};
+}
+</script>
+<script>
+"use strict";
+const $ = id => document.getElementById(id);
+const sign = b => b ? "+" : "−";
+const names = b => b ? "right" : "left";
+const signed = t => String(t).replace("-", "−");
+const polar = (x, y, r, a) => [x + r * Math.cos(a), y - r * Math.sin(a)];
+const ink = "#142f33", teal = "#00665b", rust = "#a63d1d", blue = "#33588a";
+const ghost = "#677878", line = "#d1dcd5";
+let model, state, before, stage;
+
+function segment(a, b, color, width, extra = "") {
+  return `<line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" stroke="${color}" stroke-width="${width}" ${extra}/>`;
+}
+function dot(point, radius, color, extra = "") {
+  return `<circle cx="${point[0]}" cy="${point[1]}" r="${radius}" fill="${color}" ${extra}/>`;
+}
+function text(x, y, value, cls = "") {
+  return `<text class="${cls}" x="${x}" y="${y}">${value}</text>`;
+}
+function arrow(tip, angle, color, length) {
+  const x = polar(...tip, length, angle + Math.PI + .48);
+  const y = polar(...tip, length, angle + Math.PI - .48);
+  return `<polygon points="${tip} ${x} ${y}" fill="${color}"/>`;
+}
+function pathChart() {
+  const {k} = model, svg = $("path"), active = state.steps[stage].j;
+  svg.classList.toggle("dense",svg.clientWidth < 32+4*k*10);
+  const w = svg.clientWidth, h = svg.clientHeight;
+  const s = Math.min((w - 32) / (4 * k), (h - 62) / 2);
+  if (!(s > 0)) return;
+  const left = (w - 4 * k * s) / 2, y = h / 2 + s;
+  const hi = y - 2 * s, right = w - left, dotSize = Math.min(4, s / 3);
+  $("signs").style.maxWidth = Number($("signs").style.getPropertyValue("--cols"))===k ?
+    `${4*k*s+6}px` : "";
+  svg.setAttribute("viewBox", `0 0 ${w} ${h}`);
+  svg.setAttribute("aria-label", `Peaks from left to right: ${state.bits.map(names).join(", ")}. The path ends at ${4*k} then returns to zero along the baseline.`);
+  const guide = 'stroke-dasharray="2 4"';
+  let out = segment([left, hi], [right, hi], line, 1, guide);
+  out += segment([left, hi + s], [right, hi + s], line, 1, guide);
+  out += segment([right, y], [left, y], ink, 1.8, 'stroke-dasharray="4 3"');
+  for (let j = 0; j <= k; j++) {
+    const x = left + 4 * j * s;
+    out += segment([x, hi - 13], [x, y + 9], line, 1);
+    if (j === 0 || j === k || s >= 18) out += text(x+(j===0?-7:j===k?7:0), y + 20, 4*j, "axis");
+  }
+  const stroke = Math.min(3.3, s / 3);
+  for (let j = 0; j < k; j++) {
+    const b = state.bits[j], x = left + 4 * j * s, marked = active === j;
+    const A = [x, y], B = [x+s, y], C = [x+(1+2*b)*s, hi], D = [x+3*s, y], E = [x+4*s, y];
+    const old = before && before.bits[j] !== b;
+    const length = Math.min(8, s * .72);
+    out += `<g data-peak="${j}"><title>Switch ${j} · ${names(b)} · move ${names(!b)}</title>`;
+    out += `<rect class="hit" x="${x}" y="0" width="${4*s}" height="${h}" fill="transparent"/>`;
+    out += `<polygon points="${B} ${C} ${D}" fill="#cee7da" opacity=".8"/>`;
+    if (old) {
+      const prev = [x+(3-2*b)*s, hi];
+      out += `<polyline points="${B} ${prev} ${D}" fill="none" stroke="${ghost}" stroke-width="1.7" stroke-dasharray="4 3"/>`;
+      out += dot(prev, Math.max(dotSize - 1, 1.5), "#fffffb", `stroke="${ghost}" stroke-width="1.5"`);
+    }
+    out += `<polyline points="${A} ${B} ${C} ${D} ${E}" fill="none" stroke="${teal}" stroke-linejoin="round" stroke-width="${stroke}"/>`;
+    out += arrow([x+1.79*s, y], Math.PI, ink, length);
+    if (s >= 13) out += arrow([x+.83*s, y], 0, teal, length);
+    out += dot(C, dotSize, marked ? rust : teal);
+    if (marked) {
+      out += dot(B, dotSize, teal);
+      out += text(C[0], hi - 15, "C", "hot");
+      out += text(B[0]+(s<10?4:0), y + 17, "B", "sign");
+    }
+    out += "</g>";
+  }
+  svg.innerHTML = out;
+}
+
+function peakChart(t) {
+  const {j,bit} = t;
+  const left=[17,84], right=[137,84], B=[47,84], C=[47+60*bit,24], D=[107,84];
+  const ghostPeak=[107-60*bit,24];
+  let out = segment(left,right,ink,1.8,'stroke-dasharray="4 3"');
+  out += `<polygon points="${B} ${C} ${D}" fill="#cee7da"/>
+    <polyline points="${B} ${ghostPeak} ${D}" fill="none" stroke="${ghost}" stroke-width="1.7" stroke-dasharray="3 4"/>
+    <polyline points="${left} ${B} ${C} ${D} ${right}" fill="none" stroke="${teal}" stroke-linejoin="round" stroke-width="3"/>`;
+  out += arrow([70,84],Math.PI,ink,9) + arrow([136,84],0,teal,10);
+  out += dot(B,4,teal) + dot(C,4,rust);
+  out += text(B[0],100,"B","sign") + text(C[0],10,"C","hot");
+  out += text(17,100,4*j,"axis") + text(137,100,4*j+4,"axis");
+  $("peak").innerHTML=out;
+  $("peak").setAttribute("aria-label",`Switch ${j} from ${4*j} to ${4*j+4}. B at (${4*j+1}, 0), C at (${4*j+1+2*bit}, 2). The alternative is dashed.`);
+  $("flipHere").textContent=`Move peak ${j} ${names(!bit)}`;
+}
+
+function dialChart() {
+  const {n} = model, {y} = state;
+  const angle = t => Math.PI / 2 - 2 * Math.PI * t / n;
+  const p = (t,r) => polar(104,104,r,angle(t));
+  let out = `<title>Choose a point on the dial. ${n>64?`Guides every ${n/64} ticks.`:"Each tick is marked."}</title>`;
+  out += dot([104,104], 70, "#fafcfb", 'stroke="#e1e9f1" stroke-width="9"');
+  const end = p(y,70);
+  if (y) out += `<path d="M104 34 A70 70 0 ${y>n/2?1:0} 1 ${end.join(" ")}" fill="none" stroke="${blue}" stroke-width="8"/>`;
+  for (let i=0; i < n; i+= Math.max(1,n/64)) {
+    const major = (4*i)%n === 0;
+    out += segment(p(i,78),p(i,major ? 88 : 82),major ? ink : "#819699",major ? 2 : 1);
+  }
+  out += text(104,8,"0") + text(104,200,"½");
+  if (n > 2) out += text(200,104,"¼") + text(8,104,"¾");
+  if (before) out += dot(p(before.y,81),4, "#fffffb", `stroke="${ghost}" stroke-width="1.7"`);
+  out += dot(end,7,blue,'stroke="#fffffb" stroke-width="2.3"');
+  out += text(104,83,"Fraction X","axis");
+  out += text(104,111,`${y} / ${n}`,"stamp");
+  $("dial").innerHTML=out;
+  $("dial").setAttribute("aria-label", `Calibrated fractional log ${y} over ${n}. Zero at top, increasing clockwise. Use the numerator input for exact changes.`);
+}
+
+function marksChart(step) {
+  const {j, size, delta, odd, ticks} = step, marks=[2**j,size];
+  const theta = Math.acos(.25);
+  const angles = [theta*j,theta*(j+1)];
+  const tips = angles.map(a=>polar(86,86,60,a));
+  let out = dot([86,86],60,"#f8fbf8",`stroke="${line}" stroke-width="1.5"`);
+  out += segment([86,13],[86,159],line,1) + segment([13,86],[159,86],line,1);
+  out += segment([tips[0][0],86],[tips[1][0],86],"#adbece",5);
+  for (let i=0; i<2; i++) {
+    const t=tips[i], a=angles[i], color=i?rust:teal, proj=[t[0],86];
+    out += segment(t,proj,color,1.3,'stroke-dasharray="3 3"') + dot(proj,2.4,color);
+    out += segment([86,86], t,color,2.6) + arrow(t,a,color,10);
+    out += text(...polar(86,86,75,a),i?"C":"B",i?"hot":"sign");
+  }
+  $("arrows").innerHTML=out + dot([86,86],3,ink);
+  $("arrows").setAttribute("aria-label",`Two unit vectors at angles ${j} and ${j+1} times arccosine of one quarter. Their horizontal projections determine this switch's effect.`);
+  $("markTitle").textContent=`The two marks on switch ${j}`;
+  $("weights").innerHTML=marks.map((m,i)=>{
+    const exponent = j+i;
+    const value = exponent === 0 ? "1" : `${signed(model.u[exponent])}/${2*m}`;
+    return `<div><b class="${i?"c":"b"}">${i?"C":"B"} · mark ${m}</b>Cosine ${value}</div>`;
+  }).join("");
+  const change = `${signed(delta)}/${size}`;
+  const wrapped = delta === odd ? "" : ` (equivalent to ${odd}/${size} on the dial)`;
+  $("change").innerHTML=`Switching from left to right adds twice the difference of the cosines to the log. That's <strong>${change}</strong>${wrapped}, or <strong>+${ticks} ${ticks===1?"tick":"ticks"}</strong> on the full dial.`;
+}
+
+function showStage(i) {
+  stage=i;
+  const t = state.steps[i], {k}=model;
+  const {q, bit, j, sub, next, odd, size}=t;
+  $("progress").textContent=`${i+1} of ${k}`;
+  $("earlier").disabled=i===0;
+  $("later").disabled=i===k-1;
+  for (let a=0;a<k;a++) {
+    $("stages").children[a].setAttribute("aria-current", a===stage?"step":"false");
+    $("signs").children[a].classList.toggle("selected", a===j);
+    $("steps").children[a].setAttribute("aria-current", a===stage?"step":"false");
+  }
+  const subline = bit ? `Subtract its full odd weight, ${odd}.` : `Its odd weight is ${odd}. Subtract zero for a left peak.`;
+  const warning = sub > 1 ? ` Subtracting just one would give ${(q-1)/2}.` : "";
+  $("trace").innerHTML=`<p class="display">${q} is ${bit?"odd":"even"} → switch ${j} is ${sign(bit)}1</p>
+  <p>${subline} ${q<sub?`Wrap by adding ${size}.`:""} Then halve.</p>
+  <p class="mono">(${q} − ${sub}${q<sub?` + ${size}`:""}) ÷ 2 = <strong>${next}</strong></p>
+  <p>${j===0?"Done. The remaining numerator is zero.":`Use ${next} on the smaller grid of ${size/2} ticks.`}${warning}</p>`;
+  $("decoded").textContent=state.bits.map((b,a)=>a<j?"·":sign(b)).join("");
+  $("decoded").setAttribute("aria-label",`From switch ${j} onwards: ${state.bits.slice(j).map(names).join(", ")}`);
+  pathChart();
+  peakChart(t);
+  marksChart(t);
+}
+
+function columns() {
+  for (const id of ["bits","signs","stages"]) {
+    const panel = $(id);
+    const capacity = Math.floor((panel.parentElement.clientWidth - 32) / (id==="signs"?38:33));
+    panel.style.setProperty("--cols", model.k <= capacity ? model.k : Math.ceil(model.k/2));
+  }
+}
+function announce() {
+  const {q, j, bit} = state.steps[stage];
+  $("status").textContent=`Reading ${state.y} over ${model.n}. ${$("movement").textContent} Decoding step ${stage+1}. ${q} is ${bit?"odd":"even"}. Peak ${j} is ${names(bit)}.`;
+}
+function refresh(fromInput = false) {
+  const {k,n} = model, {bits,y} = state;
+  const binary = y.toString(2).padStart(k,"0");
+  const raw = model.rows.reduce((sum,r)=>sum+bits[r.j]*r.delta*(n/r.size),0);
+  const offset = (raw-y)/n;
+  $("logs").innerHTML=`log₂ <i>M</i> − log₂ <i>M</i>₋ = ${signed(raw/n)} = ${signed(offset)} + <strong>${y}/${n}</strong>`;
+  if (!fromInput) $("tick").value = y;
+  $("tick").setAttribute("aria-invalid","false");
+  $("tickError").hidden=true;
+  $("decimal").textContent = String(y/n);
+  $("binary").textContent = `0.${binary}₂`;
+  $("chord").textContent=`Closing chord ← ${4*k} units`;
+  $("precision").innerHTML=`<strong>${n} paths · ${k} ${k===1?"bit":"bits"}</strong> · For guaranteed recovery, keep the total circular error below <strong>1/${2*n}</strong>.`;
+  for (let j=0; j<k; j++) {
+    const a=$("signs").children[j], d=$("bits").children[j];
+    a.innerHTML=`<span class="index">${j}</span>${sign(bits[j])}`;
+    a.setAttribute("aria-pressed",String(Boolean(bits[j])));
+    a.setAttribute("aria-label",`Switch ${j}. Peak on the ${names(bits[j])}. Move it ${names(!bits[j])}.`);
+    a.title=`Switch ${j} · ${names(bits[j])} · toggle by ${bits[j]?"−":"+"}${model.rows[j].ticks} ticks`;
+    d.textContent=binary[j];
+    d.setAttribute("aria-pressed",String(binary[j]==="1"));
+    d.setAttribute("aria-label",`Binary place ${j+1}, one over ${2**(j+1)}. Currently ${binary[j]}. Toggle digit.`);
+    d.title=`Toggle 1/${2**(j+1)}`;
+  }
+  $("steps").innerHTML=state.steps.map(t=>
+    `<tr><th scope="row">${t.j}</th><td>${t.size}</td><td>${t.q}</td><td>${sign(t.bit)}1</td><td>${t.sub}</td><td>${t.next}</td></tr>`).join("");
+  for (const i of [0,1]) {
+    const b=$("jump"+i), a=model.jumps[i], end=(a+1)%n;
+    b.textContent=`${a} → ${end}`;
+    b.setAttribute("aria-label",`Compare ticks ${a} and ${end}, flipping every peak`);
+    b.dataset.current=String(Boolean(before && before.y===a && y===end));
+    b.setAttribute("aria-current",b.dataset.current);
+  }
+  if (before) {
+    const count=bits.filter((b,j)=>b!==before.bits[j]).length;
+    const moved=count===1?"1 peak moved":count===k?`All ${k} peaks moved`:`${count} peaks moved`;
+    $("movement").textContent=`Tick ${before.y} → ${y} · ${moved}`;
+  } else {
+    $("movement").textContent=`Tick ${y} · ${k} ${k===1?"switch":"switches"} along the path`;
+  }
+  columns();
+  dialChart();
+  showStage(stage);
+  announce();
+}
+function toTick(y, i=0, compare=state, fromInput=false) {
+  const {n}=model;
+  state=model.decode((y+n)%n);
+  before=compare && compare.y!==state.y ? compare : null;
+  stage=i;
+  refresh(fromInput);
+}
+function flip(j) {
+  const bits=state.bits.slice();
+  bits[j]=1-bits[j];
+  toTick(model.encode(bits),model.k-1-j);
+}
+function jump(i) {
+  const a=model.jumps[i];
+  toTick(a+1,0,model.decode(a));
+}
+function selectStage(i) {
+  showStage(i);
+  announce();
+}
+function resizeFamily(k, demo=false) {
+  const prior=state ? state.bits : [];
+  model=grid(k);
+  $("size").value=k;
+  $("shorter").disabled=k===1;
+  $("longer").disabled=k===12;
+  $("tick").max=model.n-1;
+  $("range").textContent=`Use 0–${model.n-1} or tap the dial.`;
+  $("guides").textContent=model.n>64?`Guides every ${model.n/64} ticks.`:"Every tick is marked.";
+  for (const id of ["signs","bits","stages"]) {
+    const group=$(id);
+    group.replaceChildren();
+    for (let i=0;i<k;i++) {
+      const button=document.createElement("button");
+      if (id==="stages") {
+        button.textContent=k-1-i;
+        button.setAttribute("aria-label", `Step ${i+1}, read switch ${k-1-i}`);
+        button.onclick=()=>selectStage(i);
+      } else if (id==="signs") {
+        button.onclick=()=>flip(i);
+      } else {
+        button.onclick=()=>toTick(state.y ^ (1<<(k-1-i)));
+      }
+      group.append(button);
+    }
+  }
+  if (demo) jump(0);
+  else toTick(model.encode(Array.from({length:k},(_,i)=>prior[i]||0)),0,null);
+}
+for (let i=1;i<=12;i++) $("size").add(new Option(i,i));
+$("size").onchange=()=>resizeFamily(Number($("size").value));
+$("shorter").onclick=()=>resizeFamily(model.k-1);
+$("longer").onclick=()=>resizeFamily(model.k+1);
+$("reset").onclick=()=>resizeFamily(8,true);
+$("reference").onclick=()=>toTick(0);
+$("flipHere").onclick=()=>flip(state.steps[stage].j);
+$("jump0").onclick=()=>jump(0);
+$("jump1").onclick=()=>jump(1);
+$("back").onclick=()=>toTick(state.y-1);
+$("next").onclick=()=>toTick(state.y+1);
+$("earlier").onclick=()=>selectStage(stage-1);
+$("later").onclick=()=>selectStage(stage+1);
+$("tick").oninput=()=>{
+  const y=$("tick").valueAsNumber;
+  if (Number.isInteger(y) && y>=0 && y<model.n) {
+    toTick(y,0,state,true);
+  } else {
+    $("tick").setAttribute("aria-invalid","true");
+    $("tickError").textContent=`Enter an integer from 0 to ${model.n-1}.`;
+    $("tickError").hidden=false;
+  }
+};
+$("tick").onblur=()=>{
+  $("tick").value=state.y;
+  $("tick").setAttribute("aria-invalid","false");
+  $("tickError").hidden=true;
+};
+$("tick").onkeydown=e=>{
+  if (e.key==="Escape" || (e.key==="Enter" && $("tick").validity.valid)) $("tick").blur();
+};
+$("path").onclick=e=>{
+  const target=e.target.closest("[data-peak]");
+  if (target) flip(Number(target.dataset.peak));
+};
+$("dial").onclick=e=>{
+  const r=$("dial").getBoundingClientRect();
+  const x=e.clientX-r.left-r.width/2, z=e.clientY-r.top-r.height/2;
+  if (Math.hypot(x,z)<r.width/5) return;
+  // Keep the labelled quarter turns selectable when several ticks share a pixel.
+  const axis=d=>Math.abs(d)<1.5 ? 0 : d;
+  toTick(Math.round(Math.atan2(axis(x),axis(-z))*model.n/(2*Math.PI)));
+};
+window.addEventListener("resize",()=>{columns(); pathChart()});
+resizeFamily(8,true);
+</script>
+</body>
+</html>
