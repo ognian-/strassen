@@ -1,0 +1,44 @@
+{
+  "frequency_times_1000": [
+    21021,
+    21023
+  ],
+  "cubic_frequency_times_1e6": [
+    14134724,
+    14134726
+  ],
+  "cubic_real": [
+    {
+      "sign": -1,
+      "interval_times_1000": [
+        192,
+        197
+      ]
+    },
+    {
+      "sign": 1,
+      "interval_times_1000": [
+        5130,
+        5135
+      ]
+    }
+  ],
+  "real_part": [
+    {
+      "sign": -1,
+      "centre_value_floor_times_1e6": -706562,
+      "interval_times_1000": [
+        -762,
+        -651
+      ]
+    },
+    {
+      "sign": 1,
+      "centre_value_floor_times_1e6": 120666,
+      "interval_times_1000": [
+        65,
+        176
+      ]
+    }
+  ]
+}

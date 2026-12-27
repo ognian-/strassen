@@ -1,6 +1,6 @@
 # Integer geometry on the Ulam spiral
 
-[LV plan](campaign55_plan.md) · [Interactive six sites](campaign55_six.html) · [Zeta frequencies](campaign55_waves.md) · [Diagonals](campaign55_diagonals.md) · [Radius and dimension](campaign55_radius.md) · [Branch compatibility](campaign55_rays.md) · [Products, unions and edits](campaign55_interactions.md)
+[LV plan](campaign55_plan.md) · [Periodic centres and Julia dynamics](campaign55_spirals.md) · [Interactive six sites](campaign55_six.html) · [Zeta frequencies](campaign55_waves.md) · [Diagonals](campaign55_diagonals.md) · [Radius and dimension](campaign55_radius.md) · [Branch compatibility](campaign55_rays.md) · [Products, unions and edits](campaign55_interactions.md)
 
 **What property of an integer configuration survives forgetting the starting point, disappears under reflection and escapes all pair counts?** This is a question we can answer on the third ring of the spiral. A good objective for this recurring line is to find such properties, name exactly which observations lose them, then learn whether they arise from the arithmetic, the chosen geometry or their interaction. A storage improvement has no role in the test.
 
@@ -92,4 +92,4 @@ The [new comparison](campaign55_waves.md) measures the cumulative prime-power fi
 
 The [pre-outcome protocol](lv_pilot/ulam_protocol.md) at `d55d203` fixes the three bands, low frequencies, projections and six-site comparisons. The additional curvature and single-site measurements, the sixth-site change, scaled waves, orientation example and other bridges were developed during this assessment. They need fresh comparisons before any statistical interpretation. No confidence level, priority claim, zeta hypothesis, global Collatz conclusion or target Hodge result is inferred. The original `/tmp/collatz-fractal.md` was unavailable during review. The dimension study uses the preserved [LIII assessment](campaign53_fractal.md) and LIV proof.
 
-[Replay instructions](lv_pilot/README.md) include all ten evidence files. The [next scope](campaign55_plan.md#integer-geometry-and-ulam-observations) targets arithmetic effects that survive the new controls. No campaign completion is claimed here.
+[Replay instructions](lv_pilot/README.md) include the ten initial evidence files and a separate periodic supplement. The [next scope](campaign55_plan.md#integer-geometry-and-ulam-observations) targets arithmetic effects that survive the new controls. No campaign completion is claimed here.

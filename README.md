@@ -14,6 +14,7 @@ Every campaign report from LII onward ends with a
 
 ## Read first
 
+- [Periodic moving centres](composition/campaign55_spirals.md) link the [complex wave comparison](composition/campaign55_orbit.html) to Collatz-preserving maps, [quadratic Julia curves](composition/campaign55_curves.html) and piecewise RDIC.
 - [Integer geometry on the Ulam spiral](composition/campaign55_ulam.md) connects prime positions, digit and Collatz histories, planar matchings and [zeta frequencies](composition/campaign55_waves.md). Explore the [six sites offline](composition/campaign55_six.html) and the [extended LV scope](composition/campaign55_plan.md#integer-geometry-and-ulam-observations).
 - [Campaign LIV](composition/campaign54.md) settles the [signed repayment question](composition/campaign54_stock.md)
   for all 594 words and isolates [the choices that obstruct reordering](composition/campaign54_signedorder.md).

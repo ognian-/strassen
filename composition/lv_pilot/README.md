@@ -7,7 +7,7 @@ Run at repository root with assertions enabled. The recorded environment used CP
 ~~~sh
 set -e
 tempdir=$(mktemp -d)
-for panel in waves sites six move waveorders scaled diagonals radius rays interactions
+for panel in waves sites six move waveorders scaled diagonals radius rays interactions marked crossing bending julia periodic holonomy
 do
     python -B -m "composition.lv_pilot.$panel" >"$tempdir/$panel.json"
     cmp "$tempdir/$panel.json" "artifacts/campaign55_pilot/$panel.json"
@@ -28,6 +28,17 @@ python -B -m composition.frontier
 | [radius](radius.py) | Counts, two clocks, gaps and legal joins | [Radius data](../../artifacts/campaign55_pilot/radius.json) |
 | [rays](rays.py) | Polynomial extension tests on rays | [Restrictions](../../artifacts/campaign55_pilot/rays.json) |
 | [interactions](interactions.py) | Union, product, chart and common-centre controls | [Exact cases](../../artifacts/campaign55_pilot/interactions.json) |
+
+The [periodic extension](../campaign55_spirals.md) adds six checks. The [marked-wave protocol](period_protocol.md) precedes its frequency comparisons. The Julia membership interval and the periodic dimension expansion are subsequent deductions.
+
+| Module | What to check | Evidence |
+| --- | --- | --- |
+| [marked](marked.py) | Complex sums and normalized powers on known labels | [Frequency comparisons](../../artifacts/campaign55_pilot/marked.json) |
+| [crossing](crossing.py) | Rational cubic and multiplier bounds in bands containing the first two ordinates | [Intervals](../../artifacts/campaign55_pilot/crossing.json) |
+| [bending](bending.py) | Inverse-branch checks on the periodic quadratic family | [Dimension coefficients](../../artifacts/campaign55_pilot/bending.json) |
+| [julia](julia.py) | Entire local maps, prescribed jets and return derivatives | [Jet checks](../../artifacts/campaign55_pilot/julia.json) |
+| [periodic](periodic.py) | Geometric separation, legal histories and pressures | [Order comparisons](../../artifacts/campaign55_pilot/periodic.json) |
+| [holonomy](holonomy.py) | Closed transport and the dimensions in each degree | [Periodic sections](../../artifacts/campaign55_pilot/holonomy.json) |
 
 The two large field calculations use a running sum in NumPy extended precision, rounded to binary64 for the field, and trigonometric evaluations in binary64. The frequency and conditioning tables include numerical approximations. A last-place difference between numerical libraries or long-double formats should be inspected separately from an exact disagreement. The [small independent tests](../../test_lv_ulam.py) use elementary least common multiples for jumps, complex powers for predictions, individual integer paths for parity, explicit triple sums for Taylor and limiting determinants, and a high-precision check of the asymptotic constant.
 
