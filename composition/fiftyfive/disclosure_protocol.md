@@ -1,0 +1,13 @@
+# Campaign LV · Predictions on private sites and paid observations
+
+These are pre-outcome predictions for the second mathematical tranche, using the [campaign plan](../campaign55_plan.md). Keep LIV data, raw row and mark identities, costs and ties.
+
+* [Private clients](../campaign54_activations.md). I expect two distinct pair sums to attain the extra two directions for both a shared endpoint and disjoint endpoints under unrestricted prices, with no second direction on repeated sums. Seek literal private witnesses at finite supply and account for cap exceptions.
+* [Marked paths](../campaign54_gates.md). I expect pairwise sharing to give a false positive for a joint purchase with one common gate. Test physical trees and compare sharing on the same delivered tree to sharing after choosing the cheapest tree independently. Separate subscriptions, substitutions and pads. Register the third mark before the first new enumeration below.
+* [Fox readings](../campaign54_fox.md). I expect the original two forced losses to constrain the gain event when both instruments are upgraded. Distinguish the first change in the active maximum, the guaranteed contact and the choice of a purchase with a hidden side. Preserve the old row and loss conventions, segments, isolated points and exact arithmetic.
+* [Pole tariffs](../campaign54_polebits.md). On the repeated six-entry support compare the cheapest binary decision from a fixed or transcript-dependent policy under changing priors. Keep the public support and every charged leading digit. I expect at least one decision to be cheaper than identifying the list. Price the policy too.
+* [Clock drift](../campaign54_clocks.md). I expect the bit on row 12 to stop sufficing after a change of active jobs. Locate the first transition rather than imposing the old small box. Check both cap neighbors, the one-bit threshold, independent and common errors.
+* [Variation repairs](../campaign54_variations.md). I expect some histories to require a nonconstant message about the first loss when the replacement can itself be erased. Price purchased, offered and reused rows separately across the inherited loss range, with both residual conditions.
+* [Marked games](../campaign54_fees.md). I expect a second order-one game to change the sharp disclosure price. Compare the order-zero formula, serial renewals, shared invalids and two paid choices. Check anonymous naming and information flow explicitly.
+
+Use original analytical deductions and deterministic finite checks. Record additional hypotheses arising during execution as exploratory. Keep exact witnesses, local exclusions and unresolved global bounds distinct.
