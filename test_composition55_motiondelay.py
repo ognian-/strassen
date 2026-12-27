@@ -10,6 +10,23 @@ from composition.fiftyfive import motiondelay as m
 from composition.liv_pilot.frames import VALUES
 
 
+def cheapest(mode, word, state, end=lambda s: 0):
+    states = {state: 0}
+    for x in word:
+        after = {}
+        for s, y in states.items():
+            for j in range(10):
+                charge = (
+                    9
+                    if j == 0
+                    else 6 - 3 * (j == s[1]) + 2 * abs(x - VALUES[j - 1]).bit_length()
+                )
+                t = m.change(mode, s, j)
+                after[t] = min(after.get(t, 10**9), y + charge)
+        states = after
+    return min(u + end(s) for s, u in states.items())
+
+
 class Immediate(TestCase):
     def test_policies(self):
         for mode in [m.G, m.L]:
@@ -61,19 +78,25 @@ class Immediate(TestCase):
                 self.assertEqual(m.decode(encoded), src)
                 actual.append(sum(bits))
             self.assertEqual(actual, [16 + 22 * n, 13 + 16 * n])
-            states = {m.START: 0}
-            for x in src:
-                after = {}
-                for s, y in states.items():
-                    for j in range(10):
-                        charge = (
-                            9
-                            if j == 0
-                            else 6
-                            - 3 * (j == s[1])
-                            + 2 * abs(x - VALUES[j - 1]).bit_length()
-                        )
-                        t = m.change(m.G, s, j)
-                        after[t] = min(after.get(t, 10**9), y + charge)
-                states = after
-            self.assertEqual(actual[1], min(states.values()))
+            self.assertEqual(actual[1], cheapest(m.G, src, m.START))
+
+    def test_bias_and_restarts(self):
+        data = json.loads((ARCHIVE / "motiondelay.json").read_text())
+
+        def end(s):
+            return 19 - 3 * (s[1] == 4)
+
+        for s in data["square"]["states"]:
+            s = tuple(s)
+            self.assertEqual(cheapest(m.G, (7, 18, 1), s), end(s))
+            self.assertEqual(cheapest(m.G, (7, 18, 1), s, end), 16 + end(s))
+        self.assertEqual(cheapest(m.G, (18, 1), m.START), 13)
+        self.assertEqual(cheapest(m.G, (18, 1), m.START, end), 29)
+        for label, mode, fees in (
+            ("square", m.G, [24, 12, 6]),
+            ("line", m.L, [23, 9, 8]),
+        ):
+            q = data[label]["whole_stream_reset"]
+            x, y = q["source"]
+            self.assertEqual([cheapest(mode, w, m.START) for w in [x + y, x, y]], fees)
+            self.assertEqual(q["combined_then_pieces"], fees)

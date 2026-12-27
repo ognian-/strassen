@@ -126,6 +126,34 @@ def periodic(mode, C, N, H, forced, policy):
     return {"start": start, "bytes_and_actions": moves, "replay": rows}
 
 
+def backward(C, N, word, end=None):
+    f = np.zeros(len(N), dtype=int) if end is None else end
+    for x in reversed(word):
+        f = (C[x] + f[N]).min(axis=1)
+    return f
+
+
+def repeat_certificate(states, C, N, trace):
+    steps = trace["bytes_and_actions"]
+    k = trace["start"]
+    prefix, cycle = [tuple(row[0] for row in s) for s in (steps[:k], steps[k:])]
+    assert prefix == (18, 1) and cycle == (7, 18, 1)
+    v = backward(C, N, cycle)
+    assert v.tolist() == [19 - 3 * (q == 4) for _, q in states]
+    assert (backward(C, N, cycle, v) == v + 16).all()
+    a = int(backward(C, N, prefix)[0])
+    b = int(backward(C, N, prefix, v)[0])
+    assert (a, b) == (13, 29)
+    return {"period_values": v.tolist(), "shift": 16, "prefix_values": [a, b]}
+
+
+def restart(mode, C, N):
+    left, right = ((11, 23), (3, 2)) if mode == G else ((3, 7), (4, 5))
+    bills = [int(backward(C, N, w)[0]) for w in (left + right, left, right)]
+    assert bills[0] - sum(bills[1:]) == 6
+    return {"source": [left, right], "combined_then_pieces": bills}
+
+
 def suffix(C, N):
     g = np.zeros(len(N), dtype=np.int16)
     best = (0, 0, 0, 0)
@@ -197,6 +225,7 @@ def run(times, inputs):
             "lower_initial": int(H[0, 0]),
             "terminal_control": control(C, N),
             "reset_saving": suffix(C, N),
+            "whole_stream_reset": restart(m, C, N),
             "two_bytes": two(C, N),
             "hidden_run": [rewrite(m, 3, h) for h in (4, 32, 3000)],
         }
@@ -204,6 +233,9 @@ def run(times, inputs):
             report["two_paths"] = two_paths(C, N)
         if m == G:
             report["periodic"] = periodic(m, C, N, H, X, choices)
+            report["repeat_certificate"] = repeat_certificate(
+                states, C, N, report["periodic"]
+            )
             report["early_patch"] = pilot_patch(3003)
         result["square" if m == G else "line"] = report
         times[str(m)] = perf_counter() - stamp
