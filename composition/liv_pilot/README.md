@@ -15,7 +15,15 @@ python -B -m composition.liv_pilot --only frames
 python -B -m unittest -q test_geometric_pilot
 ~~~
 
-The [independent tests](../../test_geometric_pilot.py) recover the price of every two-byte block by width class, count maximizing interval unions, walk the spiral, verify cliques and codes, inspect every checkpoint transition, try hostile files and compare the unpruned delayed decisions. The default driver also replays these three archives. The shell enumeration compiles a C++20 program in a temporary directory.
+A [follow-up on moving spiral centres](../campaign54_flows.md) adds two panels on given label lists, with a separate [puncture theorem](../campaign54_punctures.md). The [interactive viewer](../campaign54_flows.html) runs locally. In the fourth view, remove a dot to see an actual collision if one occurs. In the fifth, inspect every ambiguous gap pattern and the first label beyond the 32-site board. The [tests](../../test_flow_pilot.py) independently walk square sides, compare Fourier samples, multiply the Hermitian matrices, compute signed word coefficients and repeat the nine-step comparison with vertical cuts through a different set of face interiors.
+
+~~~sh
+python -B -m composition.liv_pilot --only flows
+python -B -m composition.liv_pilot --only punctures
+python -B -m unittest -q test_flow_pilot
+~~~
+
+The [independent tests](../../test_geometric_pilot.py) recover the price of every two-byte block by width class, count maximizing interval unions, walk the spiral, verify cliques and codes, inspect every checkpoint transition, try hostile files and compare the unpruned delayed decisions. The default driver replays all five geometry archives. The shell enumeration compiles a C++20 program in a temporary directory.
 
 At repository root use Python 3.11 or later with assertions on, plus `g++` with C++20. No scientific package is required for these checks.
 
@@ -44,6 +52,8 @@ python -B -m composition.liv_pilot --only cm --sibling "$HOME/poly_complex/poly_
 | [bytebook](bytebook.py) | The fixed 6,544-entry forward dictionary, eight complete two-byte payloads, a prefix-capacity bound with matching files and nearest-price disagreements |
 | [shells](shells.py) | Centre-dependent alphabets, [all one-bit disclosures](shells.cpp), optimal read costs and exact names for five radii |
 | [frames](frames.py) | Directed checkpoints, record changes on all 18,278 short inputs, emitted bytes, a constant price cutoff and a repeating obstruction to bounded commitment |
+| [flows](flows.py) | All 5,984 triples, antipodal decoding, powers of switch schedules, exact winding menus, equal-flow words and ordered matrix traces |
+| [punctures](punctures.py) | Complete word, winding and exterior coefficient counts on 6, 90, 1,680 and 34,650 walks, missing-site witnesses, two-point tests and ordered series through five recursion levels |
 | [theory347](../../artifacts/campaign54_pilot/theory347.json) | Optional comparison with the pinned exact source for both target classes and the surface. The source's separate twelve tests also passed. |
 
 The default run does not label the optional comparison as verified. The executable formulas test finite consequences. The accompanying notes give the deductions for arbitrary lengths, ranks and numbers of factors.

@@ -1,0 +1,689 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What a moving spiral remembers · LIV</title>
+<style>
+:root{
+ --paper:#f6f5ee;--fg:#18343b;--green:#00675e;--light:#d9ebe4;--rust:#a94123;--peach:#fce6d4;
+ --muted:#486166;--edge:#c6d1ca;--card:#fffffb;--gray:#ebeee9;
+ font:16px/1.48 system-ui,sans-serif;color:var(--fg);background:var(--paper);font-variant-numeric:tabular-nums
+}
+*{box-sizing:border-box}
+body{max-width:1130px;margin:auto;padding:clamp(16px,3vw,34px) clamp(13px,3.8vw,48px)}
+a{color:var(--green);text-underline-offset:3px}
+h1,h2,h3,p{margin:0}
+h1,h2,h3,.measure b,.big{font:normal 2.2rem/1.1 Georgia,serif;letter-spacing:-.03em}
+h1{font-size:clamp(2rem,4.4vw,3.3rem);margin:.3rem 0}
+h2{font-size:clamp(1.7rem,3vw,2.25rem)}
+h3{font-size:1.55rem}
+header,.row,.tools,.lead,.switches,footer,.dial,.line{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header,.row,.lead,footer{justify-content:space-between}
+.small,footer,header a{color:var(--muted);font-size:.875rem}
+.label,.kicker{display:block;color:var(--green);font-size:.724rem;text-transform:uppercase;letter-spacing:.11em;font-weight:730}
+nav{display:flex;gap:2px;margin:21px 0 25px;border:solid var(--edge);border-width:1px 0}
+button,select{color:var(--fg);background:var(--card);border:1px solid var(--edge);border-radius:8px;
+ font:inherit;font-weight:580;font-size:.92rem;padding:8px 13px;min-height:39px;cursor:pointer}
+button:hover,select:hover{border-color:var(--green);color:var(--green)}
+button:focus-visible,select:focus-visible,input:focus-visible,[tabindex]:focus-visible{outline:3px solid #2966b7;outline-offset:3px}
+button[aria-pressed=true]{background:var(--green);border-color:var(--green);color:white}
+button:disabled{opacity:.5;cursor:default}
+button svg{vertical-align:middle}
+nav button{flex:1;background:none;border:0;border-bottom:3px solid transparent;border-radius:0;color:var(--muted);font-weight:620;padding:13px 5px 11px}
+nav button[aria-pressed=true]{color:var(--green);background:none;border-bottom:3px solid var(--green)}
+input{accent-color:var(--green)}
+input[type=range]{width:min(230px,48vw);cursor:pointer}
+input[type=checkbox]{width:17px;height:17px;margin:0}
+label{display:inline-flex;gap:7px;align-items:center;font-size:.92rem;font-weight:580}
+.tools{gap:7px}
+.lead{margin-bottom:16px}
+.lead p{margin-top:5px;color:var(--muted);max-width:72ch}
+.figure,.panel,.measure{background:var(--card);border-radius:13px;border:1px solid var(--edge);padding:clamp(12px,1.8vw,21px);min-width:0}
+.panel{margin-top:14px}
+.two,.three,.side{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.three{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:14px}
+.side{grid-template-columns:1.15fr 1fr}
+.figure .row{gap:6px}
+.figure{--tone:var(--green);--wash:var(--light);border-top:3px solid var(--tone)}
+.figure.orange{--tone:var(--rust);--wash:var(--peach)}
+.tag,.pill{display:inline-block;font-weight:680;letter-spacing:.005em;border-radius:6px;
+ color:var(--tone,var(--green));background:var(--wash,var(--light));font-size:.85rem;padding:4px 8px}
+.pill.bad{color:var(--rust);background:var(--peach)}
+canvas,svg{display:block;width:100%;height:auto;overflow:visible}
+.board{margin:6px 0 2px}
+.grid{stroke:#dbe1dc;stroke-width:1;stroke-dasharray:3 3}
+.trace{stroke:var(--tone);stroke-width:2.9;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.wash{fill:var(--wash);stroke:none}
+svg text{font:600 14px system-ui;fill:var(--fg);text-anchor:middle;dominant-baseline:central}
+svg text.note{font-size:12px;fill:var(--muted);font-weight:500}
+svg text.step{fill:white;font-size:12px;letter-spacing:0}
+.hr{border-top:1px solid var(--edge);margin-top:10px;padding-top:12px}
+.dial{display:grid;grid-template-columns:82px 1fr;gap:13px}
+.dial svg{width:82px}
+.dial p{font-size:.875rem}
+.metric{color:var(--tone);font-weight:700}
+.mono,output{font-family:ui-monospace,monospace;font-size:.93rem;overflow-wrap:anywhere}
+.monitor{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pad{margin-top:12px}
+.stack{display:grid;gap:12px;align-content:start}
+.measure b{display:block;margin-bottom:4px;color:var(--green)}
+.measure{padding:14px 17px}
+.measure span{font-size:.9rem;color:var(--muted)}
+.tip{border-left:3px solid var(--green);padding:10px 15px;background:#e6efe9;font-size:.95rem;margin-top:16px}
+#spectral .tools{justify-content:flex-start}
+#spectral .switches{gap:6px}
+.switch{display:flex;flex-direction:column;align-items:center;gap:4px;flex:1}
+.switch button{padding:7px 4px;min-width:38px;width:100%}
+.switch span{font-size:.83rem;color:var(--muted)}
+.switch button[data-s="1"]{color:var(--rust);background:var(--peach);border-color:#e2af97}
+.switch button[data-s="-1"]{color:var(--green);background:var(--light);border-color:#83bbae}
+.switch button[data-probe="1"]{color:var(--fg);background:var(--gray);border-color:var(--edge)}
+.switch button[data-probe="1"][aria-pressed=true]{color:white;background:var(--fg)}
+.line{gap:6px}
+.word{font:1.27rem/1.55 Georgia,serif;letter-spacing:.04em}
+.word sup{font-size:.7em}
+.wordline{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;min-height:2.3em}
+#survivors{max-height:180px;overflow:auto;display:flex;gap:6px 14px;flex-wrap:wrap}
+#survivors span{display:inline-block;letter-spacing:.13em;color:var(--muted)}
+#survivors span.true{color:var(--green);font-weight:790;text-decoration:underline;text-underline-offset:3px}
+#menus .figure{padding:10px}
+#triples table{width:100%;margin-top:10px;border-collapse:collapse;font-size:.92rem}
+#triples th,#triples td{padding:6px;border-bottom:1px solid var(--edge);text-align:center}
+#triples th:first-child,#triples td:first-child{text-align:left}
+#triples .split{background:var(--light);color:var(--green);font-weight:680}
+#plotted{max-width:430px;margin:6px auto}
+#verdict{font-size:.96rem}
+@media(min-width:781px){nav button{font-size:.86rem}}
+@media(max-width:780px){nav button:last-child{grid-column:span 2}}
+.tri{cursor:pointer;outline:none}
+.tri polygon{stroke:#708b86;stroke-width:.8;fill:var(--light)}
+.tri.off polygon{fill:#fff9ed}
+.tri:hover polygon,.tri:focus-visible polygon{stroke:var(--rust);stroke-width:2.5;fill:var(--peach)}
+.tri:focus-visible{outline:none}
+.tint{color:var(--rust)}
+footer{border-top:1px solid var(--edge);padding-top:16px;margin-top:25px}
+[hidden]{display:none!important}
+@media(max-width:780px){
+ header{gap:4px}
+ nav{display:grid;grid-template-columns:repeat(2,1fr);margin:14px 0 20px}
+ nav button{min-height:42px;padding:8px 4px}
+ .side,.monitor{grid-template-columns:1fr}
+ #gridSites{max-width:470px;margin:auto}
+ .two{gap:10px}
+ .dial{grid-template-columns:68px 1fr;gap:8px}
+ .dial svg{width:68px}
+ .three{gap:8px}
+ .measure{padding:10px}
+}
+@media(max-width:625px){
+ .two{grid-template-columns:1fr}
+ .figure{padding:12px}
+ .board{max-width:400px;margin:auto}
+ .three{grid-template-columns:1fr}
+ .measure{display:flex;align-items:center;gap:10px}
+ .measure b{margin:0;font-size:1.7rem}
+ #spectral .switches{display:grid;grid-template-columns:repeat(4,1fr)}
+ h3{font-size:1.42rem}
+ .small{font-size:.83rem}
+ button,select{padding:7px 10px}
+}
+</style>
+</head>
+<body>
+<header>
+ <div><span class="kicker">LIV &nbsp; / &nbsp; Geometry of the index sequence</span>
+ <h1>What a moving spiral remembers</h1></div>
+ <a href="campaign54_compression.html">Earlier experiments ↗</a>
+</header>
+<nav aria-label="Experiments">
+ <button data-tab="centre">1 &nbsp; Change the centre</button>
+ <button data-tab="spectral">2 &nbsp; Sample the power</button>
+ <button data-tab="loops">3 &nbsp; Follow the visits</button>
+ <button data-tab="menus">4 &nbsp; Place the points</button>
+ <button data-tab="triples">5 &nbsp; Check the triples</button>
+</nav>
+<main>
+<section id="centre">
+ <div class="lead">
+  <div><h2 id="ctitle">Only one centre changes</h2>
+  <p>Place one label from either of two earlier sites. Draw the moves in time order and close along the baseline.</p></div>
+  <label>Ring <select id="ring" aria-label="Size of the switch"><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></label>
+ </div>
+ <div class="row pad">
+  <div class="tools"><span class="small">Probe</span><button data-probe-at="left">Left</button><button data-probe-at="right">Right</button><button data-probe-at="outside">Outside</button></div>
+  <div class="tools"><label>Twist <input type="range" min="0" max="360" step="1" value="210" id="twist"></label><output id="deg"></output></div>
+ </div>
+ <div id="pair" class="two pad" aria-live="polite"></div>
+ <div class="monitor panel">
+  <div><span class="label">Equal measurements</span><p class="pad" id="same"></p></div>
+  <div><span class="label">Common power at every frequency</span><p id="lags" class="pad mono"></p><p class="small pad">Exact correlation coefficients for the chronological steps, before closing.</p></div>
+ </div>
+ <p class="tip">The twist multiplies each ray crossing by a phase. Follow the solid dot on the circle as the twist goes from 0° to 360°. One place clockwise means winding −1. A fixed dot means zero.</p>
+</section>
+<section id="spectral" hidden>
+ <div class="lead">
+  <div><h2>Which choices can a spectrum recover?</h2>
+  <p>Join the triangles end to end. Each block has two legal centre choices. The first 32 labels fit one block. Larger examples extend the list.</p></div>
+  <label>Blocks <select id="length" aria-label="Number of blocks"><option>1</option><option>2</option><option>3</option><option selected>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select></label>
+ </div>
+ <div class="tools"><button data-grid="all">All frequencies</button><button data-grid="cyclic">Unpadded samples</button><button id="mirrored">Reverse and swap</button></div>
+ <div class="panel">
+  <div class="row"><span class="label">Choose L or R in each block</span><span class="small" id="span"></span></div>
+  <div id="blocks" class="pad"></div>
+  <div id="switchRow" class="switches pad"></div>
+  <div class="row pad"><span class="small">Read a marked point to narrow the list.</span>
+  <div class="tools"><button id="auto">Read one useful point</button><button id="clearP">Clear reads</button></div></div>
+ </div>
+ <div id="sstat" class="three" aria-live="polite"></div>
+ <div class="panel"><div class="row"><span class="label">Choices still possible</span><span class="small">Input underlined</span></div>
+  <div class="mono pad" id="survivors"></div>
+  <p class="small hr" id="menuSize"></p>
+ </div>
+ <p class="tip">The comparison uses exact integer correlations. The ordinary transform samples as many frequencies as there are steps. Full power also sees what happens between those samples. Sending a spectrum has a cost of its own.</p>
+</section>
+<section id="loops" hidden>
+ <div class="lead"><div><h2>Same edges, different visits</h2>
+  <p>Each path uses every arrow once. Drag the step control to follow the order. The face letters and traces below describe the complete walks.</p></div>
+ </div>
+ <div class="row">
+  <div class="tools"><label>Step <input type="range" min="0" max="9" value="3" id="move"></label><output id="step"></output></div>
+  <div class="tools"><button data-preset="rm">Two points</button><button data-preset="lrm">Three points</button><button data-preset="lrbm">All faces</button></div>
+ </div>
+ <div class="two pad" id="walks"></div>
+ <div class="panel" aria-live="polite">
+  <div class="row"><span class="label">Retain faces</span><label><input id="based" type="checkbox">Keep the starting visit</label></div>
+  <div class="tools pad"><button data-face="l">Left · l</button><button data-face="r">Right · r</button><button data-face="b">Bottom · b</button><button data-face="m">Middle · m</button></div>
+  <div id="words" class="pad"></div>
+  <div class="hr row"><b id="decision"></b><span id="counts" class="small"></span></div>
+ </div>
+ <p class="tip">Removing a point erases its letter. Adjacent inverse letters cancel. With the start forgotten, inverse letters can cancel across the ends and rotations agree. Try two points, toggle the starting visit, then add a third point.</p>
+</section>
+<section id="menus" hidden>
+ <div class="lead">
+  <div><h2>Which points have to stay?</h2><p>Each triangle can hold a puncture. Select any cell to add or remove a point. The whole family is recounted after each change.</p></div>
+  <label>Copies of each gap <select id="n"><option>1</option><option>2</option><option selected>3</option><option>4</option></select></label>
+ </div>
+ <div class="side">
+  <div class="figure"><div id="gridSites"></div><p class="small" style="text-align:center">A dot marks a retained point. The orange cross marks the origin.</p></div>
+  <div class="stack">
+   <div class="tools"><button id="minimum">Minimum set</button><button id="every">All</button><button id="none">Clear</button></div>
+   <div id="stats" class="stack" aria-live="polite"></div>
+   <div class="panel" style="margin-top:0" id="example"></div>
+   <p class="small">The drawing uses equilateral cells. The gaps 1, 3 and 6 give the three directions. Counts compare whole ordered crossing words, with adjacent inverses removed.</p>
+  </div>
+ </div>
+</section>
+<section id="triples" hidden>
+ <div class="lead">
+  <div><h2>Which middle label went missing?</h2>
+  <p>Restart at the previous label with a fixed compass. Supply the two outer labels, both gap rings and the full step power. These pairs still agree.</p></div>
+ </div>
+ <div class="row">
+  <label>Pair <select id="triplePair" aria-label="Two possible index lists"></select></label>
+  <div class="tools"><button id="powerExample">Triangle</button><button id="backtrack">Retracing</button><button id="extra">Label 33</button></div>
+ </div>
+ <div class="side pad">
+  <div class="figure">
+   <div class="row"><span id="tupleA" class="tag"></span><span id="tupleB" class="tag" style="color:var(--rust);background:var(--peach)"></span></div>
+   <div id="plotted"></div>
+   <label><input id="zoom" type="checkbox">Magnify the five probes near O</label>
+   <p class="small">Arrows give the two moves. Dashes close each path. Enlarged points 1–5 follow the order in the table.</p>
+  </div>
+  <div class="stack">
+   <div class="panel" style="margin-top:0">
+    <span class="label">Common measurements</span>
+    <p id="measurement" class="pad"></p><p id="translates" class="small pad"></p>
+   </div>
+   <div class="panel" style="margin-top:0">
+    <span class="label">Winding at five points</span>
+    <table><thead><tr><th>Point</th><th>Path A</th><th>Path B</th></tr></thead><tbody id="pointRows"></tbody></table>
+    <p class="small pad">The last row takes the sign of the first nonzero coordinate of the initial step, looking horizontally first.</p>
+   </div>
+   <p id="verdict" aria-live="polite"></p>
+  </div>
+ </div>
+ <div class="three" id="tripleStats"></div>
+ <p class="tip">The list shows each gap pattern once, starting at 1. Moving all three indices up by the same amount preserves the path. The label 33 example lies just beyond the catalogue.</p>
+</section>
+</main>
+<footer><span>Exact finite examples · No network required</span><div class="tools"><a href="campaign54_flows.md">Centre and spectrum proofs</a> · <a href="campaign54_punctures.md">Puncture theorem</a></div></footer>
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+const all=s=>Array.from(document.querySelectorAll(s));
+const seq=n=>Array.from({length:n},(_,i)=>i);
+const set=(el,on)=>el.setAttribute('aria-pressed',String(on));
+const metric=(x,t)=>`<div class="measure"><b>${x}</b><span>${t}</span></div>`;
+const svg=(w,h,desc,body)=>`<svg viewBox="0 0 ${w} ${h}" role="img" aria-label="${desc}">${body}</svg>`;
+const line=(a,b,t='')=>`<line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" ${t}/>`;
+const circle=([x,y],r,t='')=>`<circle cx="${x}" cy="${y}" r="${r}" ${t}/>`;
+const txt=([x,y],s,t='')=>`<text x="${x}" y="${y}" ${t}>${s}</text>`;
+const pts=a=>a.map(p=>p.join(',')).join(' ');
+const join=(a,b)=>a.map((x,i)=>x+b[i]);
+const vel=z=>z.slice(1).map(([x,y],i)=>[x-z[i][0],y-z[i][1]]);
+const det=([a,b],[x,y])=>a*y-b*x;
+function arrow(a,b,f=.6,size=5,color="var(--tone)"){
+ const u=b[0]-a[0],v=b[1]-a[1],t=Math.atan2(v,u),x=a[0]+u*f,y=a[1]+v*f;
+ return `<polygon points="${-size},${-size} ${size},0 ${-size},${size}" transform="translate(${x} ${y}) rotate(${180*t/Math.PI})" fill="${color}"/>`;
+}
+function lags(v,periodic=false){
+ return seq(v.length).map(h=>{
+  let a=0,b=0;
+  for(let j=0;j<v.length-(periodic?0:h);j++){
+   const p=v[j],q=v[(j+h)%v.length];
+   a+=p[0]*q[0]+p[1]*q[1];b+=det(p,q);
+  }
+  return [a,b];
+ });
+}
+function wind(z,p){
+ let w=0;
+ z.forEach(([x,y],i)=>{
+  const [u,v]=z[(i+1)%z.length],a=det([u-x,v-y],[p[0]-x,p[1]-y]);
+  if(y<=p[1]&&p[1]<v&&a>0)w++;
+  if(v<=p[1]&&p[1]<y&&a<0)w--;
+ });
+ return w;
+}
+
+function block(r,s){
+ return [[0,0],[1,0],[r+s,r],[2*r-1,0],[2*r,0]];
+}
+let probe="left";
+function dial(w,phi){
+ const point=(j,t)=>[44+32*Math.sin((2*Math.PI*j+t*w)/5),44-32*Math.cos((2*Math.PI*j+t*w)/5)];
+ const ring=circle([44,44],32,'stroke="#a7b9b2" fill="none" stroke-width="1.5"');
+ const marks=seq(5).map(j=>circle(point(j,0),4.7,'stroke="#9aafa7" fill="var(--card)"')).join('');
+ const live=seq(5).map(j=>circle(point(j,phi),j===0?5.8:3.3,'fill="var(--tone)"')).join('');
+ const spoke=line([44,44],point(0,phi),'stroke="var(--tone)" stroke-width="1.8"');
+ return svg(88,88,'Phases of the five eigenvalues',ring+marks+spoke+live);
+}
+function change(){
+ const r=Number($('ring').value),phi=Number($('twist').value);
+ const d=(2*r-1)**2+2*r+1,h=(4*r-3)**2+2*r-1,ids=[1,2,d,h,h+1];
+ $('ctitle').textContent=`Only the centre for ${d} changes`;
+ $('deg').textContent=phi+'°';
+ all('[data-probe-at]').forEach(e=>set(e,e.dataset.probeAt===probe));
+ const p=[{left:(r+1)/2,right:2*r-(r+1)/2,outside:0}[probe],r/2];
+ const scale=366/(2*r),screen=([x,y])=>[34+x*scale,216-y*scale],P=screen(p);
+ const panels=[-1,1].map(s=>{
+  const z=block(r,s),v=vel(z),w=wind(z,p),g=z.map(screen);
+  let img=`<polygon points="${pts(g)}" class="wash"/>`;
+  for(let i=0;i<=2*r;i++)img+=line(screen([i,0]),screen([i,r]),'class="grid"');
+  for(let j=0;j<=r;j++)img+=line(screen([0,j]),screen([2*r,j]),'class="grid"');
+  img+=line(P,[414,P[1]],'stroke="#91783a" stroke-dasharray="4 4" stroke-width="1.7"');
+  img+=line([400,224],[34,224],'stroke="var(--muted)" stroke-dasharray="4 3"');
+  img+=arrow([400,224],[34,224],.52,4,'var(--muted)');
+  for(let j=0;j<4;j++)img+=line(g[j],g[j+1],'class="trace"')+arrow(g[j],g[j+1],.53,(j===0||j===3)?3.8:5.5);
+  g.forEach(([x,y],j)=>{
+   img+=circle([x,y],4.7,'fill="var(--tone)" stroke="white" stroke-width="1.3"');
+   img+=txt([x+(j===4?4:j===3?-4:0),y+(j===2?-18:25)],ids[j]);
+  });
+  img+=circle(P,9,'stroke="#815719" stroke-width="2" fill="var(--card)"')+circle(P,3.8,'fill="#815719"');
+  const label=s<0?'Label 1 as centre':'Label 2 as centre';
+  return `<article class="figure ${s>0?'orange':''}"><div class="row"><h3>${label}</h3>
+   <span class="tag">Winding ${w===-1?'−1':'0'}</span></div>
+   <div class="board">${svg(436,260,`Label ${d} at ${z[2].join(', ')}, probe winding ${w}`,img)}</div>
+   <div class="dial hr">${dial(w,phi*Math.PI/180)}<div>
+   <p class="metric">${w?'Five phases move clockwise':'All five phases stay still'}</p>
+   <p>${w?'A full twist advances each phase one place.':'No net crossing of the dashed ray.'}</p>
+   </div></div></article>`;
+ });
+ $('pair').innerHTML=panels.join('');
+ $('same').textContent=`Both end at (${2*r}, 0) with signed area −${r*(r-1)}. The probe is at (${p.join(', ')}). Numbers on the path are indices.`;
+ const lag=lags(vel(block(r,-1)));
+ $('lags').textContent='C = ('+lag.map(([a,b])=>b?`${a}${b<0?'−':'+'}${Math.abs(b)}i`:a).join(', ')+')';
+}
+$('ring').onchange=change;
+$('twist').oninput=change;
+all('[data-probe-at]').forEach(e=>e.onclick=()=>{probe=e.dataset.probeAt;change()});
+
+let signs=[-1,1,1,1],grid='all',reads=new Set(),choice=-1;
+const signName=w=>w.map(t=>t===1?'R':'L').join('');
+function schedule(w){
+ return w.flatMap(s=>vel(block(2,s)));
+}
+function classes(k,periodic){
+ const groups=new Map();
+ for(let mask=0;mask<2**k;mask++){
+  const w=seq(k).map(j=>(mask>>j)&1?1:-1);
+  const c=String(lags(schedule(w),periodic));
+  if(!groups.has(c))groups.set(c,[]);
+  groups.get(c).push(w);
+ }
+ return groups;
+}
+function timeline(){
+ const k=signs.length,periodic=grid==='cyclic';
+ const data=classes(k,periodic),cand=data.get(String(lags(schedule(signs),periodic)));
+ const left=cand.filter(u=>Array.from(reads).every(j=>u[j]===signs[j]));
+ const weights=seq(k).map(i=>left.filter(w=>w[i]===1).length).map(b=>Math.min(b,left.length-b));
+ choice=left.length<2?-1:weights.indexOf(Math.max(...weights));
+ $('auto').disabled=choice<0;
+ $('clearP').disabled=reads.size===0;
+ $('span').textContent=`Labels 1 to ${1+k*28}`;
+ all('[data-grid]').forEach(e=>set(e,e.dataset.grid===grid));
+ const h=93,w=k*80+8;
+ let img='';
+ signs.forEach((s,j)=>{
+  const x=4+j*80;
+  const g=block(2,s).map(([a,b])=>[x+a*20,55-b*20]);
+  const ink=s<0?'#00675e':'#a94123';
+  img+=`<path d="M ${g.map(p=>p.join(' ')).join(' L ')}" fill="${s<0?'#d9ebe4':'#fce6d4'}" stroke-linejoin="round" stroke="${ink}" stroke-width="2.1"/>`;
+  if(reads.has(j))img+=circle([x+30,35],4,'stroke="#815719" stroke-width="2" fill="#fffffb"');
+  img+=txt([x+40,76],j+1,'class="note"');
+ });
+ $('blocks').style.maxWidth=(k*98+10)+'px';
+ $('blocks').style.margin='12px auto 0';
+ $('blocks').innerHTML=svg(w,h,'Sequence of left and right triangles',img);
+ $('switchRow').innerHTML=signs.map((s,i)=>`<div class="switch"><span>${i+1}</span>
+ <button data-switch="${i}" data-s="${s}" aria-label="Change block ${i+1}, currently ${s<0?'left':'right'}">${s<0?'L':'R'}</button>
+ <button data-read="${i}" data-probe="1" aria-pressed="${reads.has(i)}" aria-label="Read winding at site ${i+1}">${reads.has(i)?(s<0?'−1':'0'):'Read'}</button></div>`).join('');
+ all('[data-switch]').forEach(e=>e.onclick=()=>{signs[+e.dataset.switch]*=-1;timeline();$('switchRow').querySelector('[data-switch="'+e.dataset.switch+'"]').focus()});
+ all('[data-read]').forEach(e=>e.onclick=()=>{const j=+e.dataset.read;if(reads.has(j))reads.delete(j);else reads.add(j);timeline();$('switchRow').querySelector('[data-read="'+j+'"]').focus()});
+ $('sstat').innerHTML=metric(data.size,`spectra among ${2**k} schedules`)+metric(cand.length,'choices at this power')+metric(left.length,`left after ${reads.size} winding read${reads.size===1?'':'s'}`);
+ $('survivors').innerHTML=left.map(u=>`<span class="${signName(u)===signName(signs)?'true':''}">${signName(u)}</span>`).join('');
+ const m=periodic?(k%2?k:k-1):(k%2?1:k/2);
+ $('menuSize').textContent=`A fixed set that works for all schedules at this length needs ${m} winding site${m===1?'':'s'}. ${choice<0?'This schedule is determined.':'Site '+(choice+1)+' would split the current list.'}`;
+}
+$('length').onchange=()=>{signs=seq(+$('length').value).map(j=>signs[j]??(j%3===0?-1:1));reads.clear();timeline()};
+all('[data-grid]').forEach(e=>e.onclick=()=>{grid=e.dataset.grid;timeline()});
+$('mirrored').onclick=()=>{signs.reverse();signs=signs.map(x=>-x);timeline()};
+$('auto').onclick=()=>{if(choice>=0)reads.add(choice);timeline()};
+$('clearP').onclick=()=>{reads.clear();timeline()};
+
+const paths=['116631363','161316633'];
+const axis={'1':[1,0],'3':[0,1],'6':[-1,-1]};
+const faces={l:[1/3,-1/3],r:[4/3,-1/3],b:[1/3,-4/3],m:[2/3,-2/3]};
+let mask=new Set('lrm');
+function productWord(a){
+ const z=[[0,0]],labels=[1];
+ let word='',q=[1,0,0,0];
+ const basis={1:[0,0,0,1],3:[1,0,1,0],6:[1,1,0,0]};
+ for(const t of a){
+  const u=z[z.length-1];
+  word+=({'0,0:1':'l','2,0:6':'rm','0,-2:3':'b','1,-1:3':'M'})[u.join(',')+':'+t]||'';
+  z.push(join(u,axis[t]));
+  labels.push(labels[labels.length-1]+Number(t));
+  const [x,y,b,d]=q,[r,i,j,k]=basis[t];
+  q=[x*r-y*i-b*j-d*k,x*i+y*r+b*k-d*j,x*j-y*k+b*r+d*i,x*k+y*j-b*i+d*r];
+ }
+ return {z,labels,word,trace9:36*q[0]/8};
+}
+function reduce(w,unmarked){
+ const inverse=(x,y)=>x!==y&&x.toLowerCase()===y.toLowerCase();
+ const tail=[];
+ for(const a of w){
+  if(tail.length&&inverse(a,tail[tail.length-1]))tail.pop();
+  else tail.push(a);
+ }
+ if(unmarked){
+  while(tail.length>1&&inverse(tail[0],tail[tail.length-1])){tail.pop();tail.shift()}
+  if(tail.length)return seq(tail.length).map(j=>tail.slice(j).concat(tail.slice(0,j)).join('')).sort()[0];
+ }
+ return tail.join('');
+}
+function typeset(w){
+ return w?Array.from(w,a=>a===a.toLowerCase()?a:a.toLowerCase()+'<sup>−1</sup>').join(' '):'1';
+}
+function visits(){
+ const t=+$('move').value,unmarked=!$('based').checked;
+ $('step').textContent=t+' / 9';
+ const map=([x,y])=>[59+(x-y/2)*126,27-y*109.12];
+ const records=paths.map(productWord);
+ const forms=records.map(r=>reduce(Array.from(r.word).filter(x=>mask.has(x.toLowerCase())),unmarked));
+ $('walks').innerHTML=records.map((r,j)=>{
+  const g=r.z.map(map);
+  let img='';
+  for(let i=0;i<9;i++){
+   const a=g[i],b=g[i+1],ink=i<t?'var(--tone)':'#b0c1ba';
+   img+=line(a,b,`stroke="${ink}" stroke-width="${i===t-1?5:2.4}" stroke-linecap="round"`);
+   img+=arrow(a,b,.72,5.6,ink);
+   const p=[(a[0]+b[0])/2,(a[1]+b[1])/2];
+   img+=circle(p,10,`fill="${i<t?'var(--tone)':'#607779'}"`)+txt(p,i+1,'class="step"');
+  }
+  Object.entries(faces).forEach(([name,p])=>{
+   const active=mask.has(name),q=map(p);
+   img+=circle(q,13,`fill="${active?'#fff5cd':'var(--card)'}" stroke="${active?'#815719':'#d4ddd8'}" stroke-dasharray="${active?'none':'3 2'}"`);
+   img+=txt(q,name,`style="fill:${active?'#60430f':'#758480'};font-size:16px"`);
+  });
+  for(const p of g)img+=circle(p,3.8,'fill="var(--fg)"');
+  img+=circle(g[t],7,'fill="var(--tone)" stroke="white" stroke-width="2"');
+  img+=circle(g[t],11,'fill="none" stroke="var(--tone)" stroke-width="2"');
+  img+=txt([31,25],'O','class="note"');
+  const label=r.labels.map((i,k)=>k===t?'['+i+']':i).join(' ');
+  return `<article class="figure ${j?'orange':''}"><div class="row"><h3>Walk ${j?'B':'A'}</h3>
+   <span class="tag">Index ${r.labels[t]}</span></div>
+   <div class="board">${svg(370,270,`Walk ${j+1} through index ${r.labels[t]}`,img)}</div>
+   <p class="mono">${label}</p><p class="small hr">Ninth trace moment with direction weights <b class="metric">${r.trace9>0?'+18':'−18'}</b></p></article>`;
+ }).join('');
+ all('[data-face]').forEach(e=>set(e,mask.has(e.dataset.face)));
+ all('[data-preset]').forEach(e=>set(e,e.dataset.preset.length===mask.size&&Array.from(e.dataset.preset).every(x=>mask.has(x))));
+ $('words').innerHTML=forms.map((w,j)=>`<div class="wordline"><span class="small">${j?'B':'A'} · ${unmarked?'Cyclic representative':'Based word'}</span><span class="word">${typeset(w)}</span></div>`).join('');
+ $('decision').textContent=forms[0]===forms[1]?'These observations agree.':'The order is distinguishable.';
+ const read=Object.entries(faces).filter(([x,p])=>mask.has(x)).map(([x,p])=>x+' '+wind(records[0].z,p));
+ $('counts').textContent=read.length?'Common winding values   '+read.join('   ·   '):'Every face is filled in.';
+}
+$('move').oninput=visits;
+$('based').onchange=visits;
+all('[data-face]').forEach(e=>e.onclick=()=>{const name=e.dataset.face;if(mask.has(name))mask.delete(name);else mask.add(name);visits()});
+all('[data-preset]').forEach(e=>e.onclick=()=>{mask=new Set(e.dataset.preset);visits()});
+
+function cells(n){
+ const out=[];
+ const inside=([x,y])=>Math.max(Math.abs(x),Math.abs(y),Math.abs(x-y))<=n;
+ for(let x=-n;x<n;x++)for(let y=-n;y<n;y++)for(const [a,b] of [[0,1],[1,0]]){
+  const z=[[x,y],[x+a,y+b],[x+1,y+1]];
+  if(!z.every(inside))continue;
+  const u=3*x+1+a,v=3*y+1+b;
+  const [lo,mid,hi]=[0,u,v].sort((a,b)=>a-b);
+  const omit=n===1?u===-2&&v===-1:n===2?['-5,-4','1,5','4,-1'].includes([u,v].join(',')):hi-lo===3*n-1&&mid-lo===4;
+  out.push({u,v,z,omit});
+ }
+ return out;
+}
+function family(n){
+ const tiles=cells(n),ray=6*n+3,cache=new Map(),records=[];
+ function edge(x,y,t){
+  const key=[x,y,t].join(',');
+  if(cache.has(key))return cache.get(key);
+  const [u,v]=join([x,y],axis[t]),h=3*(ray*y-x),k=3*(ray*v-u);
+  const cuts=[];
+  tiles.forEach(({u:i,v:j},l)=>{
+   const b=ray*j-i,area=(3*x-i)*(3*v-j)-(3*y-j)*(3*u-i);
+   if(h<b&&b<k&&area>0)cuts.push([b,l+1]);
+   if(k<b&&b<h&&area<0)cuts.push([-b,-l-1]);
+  });
+  const result=cuts.sort((a,b)=>a[0]-b[0]).map(q=>q[1]);
+  cache.set(key,result);
+  return result;
+ }
+ const counts=[n,n,n];
+ function generate(x,y,w,path){
+  if(w.length===3*n){records.push({w,path});return}
+  for(let j=0;j<3;j++)if(counts[j]){
+   counts[j]--;
+   const t=[1,3,6][j],a=axis[t];
+   generate(x+a[0],y+a[1],w+String(t),path.concat(edge(x,y,t)));
+   counts[j]++;
+  }
+ }
+ generate(0,0,'',[]);
+ return {tiles,records,n};
+}
+function summary(data,keep){
+ const strings=new Map(),cycles=new Set();
+ let example=null;
+ for(const {w,path} of data.records){
+  const stack=[];
+  for(const j of path)if(keep.has(Math.abs(j)-1)){
+   if(stack[stack.length-1]===-j)stack.pop();
+   else stack.push(j);
+  }
+  // One nonzero character per signed generator gives an unambiguous key.
+  let s=String.fromCharCode(...stack.map(i=>i+128));
+  if(!example&&strings.has(s))example=[strings.get(s),w];
+  strings.set(s,w);
+  while(s.length>1&&s.charCodeAt(0)+s.charCodeAt(s.length-1)===256)s=s.slice(1,-1);
+  let best=s;
+  for(let j=1;j<s.length;j++){
+   if(s.charCodeAt(j)>best.charCodeAt(0))continue;
+   const shift=s.slice(j)+s.slice(0,j);
+   if(shift<best)best=shift;
+  }
+  cycles.add(best);
+ }
+ return {based:strings.size,free:cycles.size,example};
+}
+let board=null,active=new Set();
+function layout(which){
+ if(!board||board.n!==+$('n').value){
+  board=family(+$('n').value);
+  board.target=summary(board,new Set(seq(board.tiles.length)));
+ }
+ if(which)active=new Set(seq(board.tiles.length).filter(j=>which==='every'||(which==='minimum'&&!board.tiles[j].omit)));
+ const {n,tiles,target}=board;
+ const p=([x,y])=>[228+(x-y*.5)*201/n,196-y*174/n];
+ const on=active.size,stats=summary(board,active);
+ const ok=stats.based===target.based&&stats.free===target.free;
+ const lowest=tiles.filter(t=>!t.omit).length;
+ const figure=tiles.map(({z,u,v},i)=>{
+  const q=p([u/3,v/3]),yes=active.has(i);
+  return `<g class="tri ${yes?'':'off'}" tabindex="0" role="button" aria-pressed="${yes}" data-cell="${i}" aria-label="Cell ${i+1} of ${tiles.length}"><polygon points="${pts(z.map(p))}"/>${yes?circle(q,Math.min(7,18/n),'fill="var(--green)" pointer-events="none"'):''}</g>`;
+ }).join('');
+ $('gridSites').innerHTML=`<svg viewBox="0 0 456 392" role="group" aria-label="Select triangles to change the punctures">${figure}
+ <path d="M219 196H237M228 187V205" fill="none" stroke="var(--rust)" stroke-linecap="round" stroke-width="4" pointer-events="none"/></svg>`;
+ all('[data-cell]').forEach(e=>{
+  function flip(byKey){
+   const j=+e.dataset.cell;
+   if(active.has(j))active.delete(j);else active.add(j);
+   layout();
+   if(byKey)document.querySelector('[data-cell="'+j+'"]').focus();
+  }
+  e.onclick=()=>flip(false);
+  e.onkeydown=ev=>{if(['Enter',' '].includes(ev.key)){ev.preventDefault();flip(true)}};
+ });
+ const fmt=n=>n.toLocaleString('en-US');
+ $('stats').innerHTML=metric(`${on} / ${tiles.length}`,`points installed · minimum ${lowest}`)+metric(`${fmt(stats.based)} / ${fmt(target.based)}`,'distinctions with the start marked')+metric(`${fmt(stats.free)} / ${fmt(target.free)}`,'loop classes with the start forgotten');
+ $('example').innerHTML=`<span class="pill ${ok?'':'bad'}">${ok?'All distinctions retained':'Some distinctions lost'}</span>`+
+  (stats.example?`<p class="small pad">Two gap words now agree even with the start marked.</p><p class="mono pad">${stats.example.join('<br>')}</p>`:`<p class="small pad">Try removing ${on===lowest?'one more point':'a point from the interior'}. A triangle without a dot allows its boundary walk to contract.</p>`);
+}
+$('n').onchange=()=>layout('minimum');
+for(const id of ['minimum','every','none'])$(id).onclick=()=>layout(id);
+// Independent walk of the original spiral up to and including the boundary check.
+function catalogue(){
+ const S=[[0,0]];
+ for(let j=0;S.length<=32;j++){
+  const d=[[1,0],[0,1],[-1,0],[0,-1]][j%4];
+  for(let i=0;i<1+Math.floor(j/2);i++)S.push(join(S[S.length-1],d));
+ }
+ const probes=[[6,1],[4,7],[-1,6],[-7,5],[-6,1]].map(([x,y])=>[x/64,y/64]);
+ const shape=(d,n)=>{
+  const u=S[d],v=S[n-d],z=[[0,0],u,join(u,v)];
+  return {z,mid:d+1,end:n+1,c:lags([u,v]),rings:[u,v].map(([x,y])=>Math.max(Math.abs(x),Math.abs(y))),
+          winds:probes.map(p=>wind(z,p)),sign:Math.sign(u[0]||u[1])};
+ };
+ const pairs=[];
+ for(let n=0;n<32;n++){
+  const groups=new Map();
+  for(let d=0;d<=n;d++){
+   const h=shape(d,n),key=JSON.stringify([h.rings,h.c]);
+   if(groups.has(key))pairs.push([groups.get(key),h]);
+   else groups.set(key,h);
+  }
+ }
+ pairs.push([shape(25,32),shape(31,32)]);
+ return {pairs,probes};
+}
+const {pairs,probes}=catalogue();
+const hits=(a,b)=>a.winds.some((w,j)=>w!==b.winds[j]);
+function triples(){
+ const index=Number($('triplePair').value),[a,b]=pairs[index];
+ const beyond=a.end===33;
+ const r=Math.max(...[a,b].flatMap(h=>h.z.flat().map(Math.abs)));
+ const enlarged=$('zoom').checked,scale=enlarged?1152:146/r;
+ const xy=([x,y])=>[187+x*scale,175-y*scale];
+ let panel='';
+ if(enlarged){
+  panel+='<defs><clipPath id="window"><rect x="14" y="12" width="346" height="326" rx="8"/></clipPath></defs><g clip-path="url(#window)">';
+  for(let i=-8;i<=8;i+=2){
+   panel+=line(xy([-.16,i/64]),xy([.16,i/64]),'class="grid"')+line(xy([i/64,-.16]),xy([i/64,.16]),'class="grid"');
+  }
+ }else for(let i=-r;i<=r;i++){
+  panel+=line(xy([-r,i]),xy([r,i]),'class="grid"')+line(xy([i,-r]),xy([i,r]),'class="grid"');
+ }
+ const labels=[];
+ const segments=[a,b].flatMap(h=>[[0,1],[1,2],[2,0]].map(([i,k])=>[xy(h.z[i]),xy(h.z[k])]));
+ function distance([x,y],[[s,t],[u,v]]){
+  const m=u-s,n=v-t,d=Math.max(0,Math.min(1,((x-s)*m+(y-t)*n)/(m*m+n*n||1)));
+  return Math.hypot(s+m*d-x,t+n*d-y);
+ }
+ function outside(x,y){
+  let best=-1,place;
+  for(let j=0;j<16;j++){
+   const point=[x+20*Math.cos(j*Math.PI/8),y+18*Math.sin(j*Math.PI/8)];
+   const [u,v]=point;
+   const gap=Math.min(u-8,v-1,366-u,349-v,...segments.map(z=>distance(point,z)),...labels.map(([l,m])=>Math.hypot(l-u,m-v)-6));
+   if(gap>best){best=gap;place=point}
+  }
+  labels.push(place);return place;
+ }
+ for(const [j,h] of [a,b].entries()){
+  const tone=j?'#a94123':'#00675e',path=h.z.map(xy);
+  panel+=`<polygon points="${pts(path)}" fill="${tone}" fill-opacity=".12"/>`;
+  panel+=line(path[2],path[0],`stroke="${tone}" stroke-width="1.8" stroke-dasharray="4 4"`);
+  for(let i=0;i<2;i++)panel+=line(path[i],path[i+1],`stroke="${tone}" stroke-width="2.7"`)+arrow(path[i],path[i+1],.63,5,tone);
+  for(let i=1;i<=2;i++){
+   const [x,y]=path[i];
+   if(enlarged||(x===187&&y===175))continue;
+   panel+=circle([x,y],4,'fill="'+tone+'"')+txt(outside(x,y),i===1?h.mid:h.end,`style="fill:${tone}"`);
+  }
+ }
+ if(enlarged){
+  panel+='</g>';
+  probes.forEach((point,i)=>{
+   const same=a.winds[i]===b.winds[i],color=same?'#526668':a.winds[i]?'#00675e':'#a94123';
+   panel+=circle(xy(point),11,'fill="'+color+'" stroke="white" stroke-width="2"')+txt(xy(point),i+1,'class="step"');
+  });
+ }
+ panel+=circle([187,175],11,'fill="var(--fg)"')+txt([187,175],'O','class="step"');
+ $('plotted').innerHTML=svg(374,350,'Paths for the two possible middle labels',panel);
+ $('tupleA').textContent='A · 1, '+a.mid+', '+a.end;
+ $('tupleB').textContent='B · 1, '+b.mid+', '+b.end;
+ const [x,y]=a.c[1];
+ const lag=(x||!y?String(x):'')+(y?(y<0?' − ':x?' + ':'')+(Math.abs(y)===1?'':Math.abs(y))+'i':'');
+ $('measurement').textContent=`Gap rings (${a.rings.join(', ')}). Energy ${a.c[0][0]}. Lag one is ${lag}.`;
+ $('translates').textContent=beyond?'This pair lies outside the 32-label board.':`This shape occurs at ${33-a.end} starting label${a.end===32?'':'s'} in the catalogue.`;
+ const row=(s,x,y)=>`<tr class="${x===y?'':'split'}"><td>${s}</td><td>${x}</td><td>${y}</td></tr>`;
+ $('pointRows').innerHTML=probes.map(([x,y],i)=>row(`(${64*x}, ${64*y}) / 64`,a.winds[i],b.winds[i])).join('')+row('Initial sign',a.sign,b.sign);
+ $('verdict').textContent=beyond?'All five windings and the initial sign agree. The finite rule already fails here.':hits(a,b)?'A winding reading separates this pair. The initial sign works too.':'Both paths retrace a segment. Winding vanishes everywhere off the segments. The initial sign still separates them.';
+}
+$('triplePair').innerHTML=pairs.map(([a,b],j)=>`<option value="${j}">1, ${a.mid} or ${b.mid}, ${a.end}</option>`).join('');
+$('triplePair').onchange=triples;
+$('zoom').onchange=triples;
+function pairAt(m,end){$('triplePair').value=pairs.findIndex(([a])=>a.mid===m&&a.end===end);triples()}
+$('powerExample').onclick=()=>pairAt(3,10);
+$('backtrack').onclick=()=>pairAt(2,7);
+$('extra').onclick=()=>pairAt(26,33);
+const inside=pairs.filter(([a])=>a.end<=32);
+const num=ps=>ps.reduce((s,[h])=>s+33-h.end,0);
+$('tripleStats').innerHTML=metric(num(inside),'power pairs among 5,984 triples')+metric(num(inside.filter(([a,b])=>hits(a,b))),'pairs separated by five locations')+metric(num(inside.filter(([a,b])=>!hits(a,b))),'pairs still tied after winding');
+pairAt(3,10);
+
+function show(id){
+ all('[data-tab]').forEach(e=>set(e,e.dataset.tab===id));
+ all('main section').forEach(e=>e.hidden=e.id!==id);
+ if(id==='menus'&&!board)layout('minimum');
+}
+all('[data-tab]').forEach(e=>e.onclick=()=>{show(e.dataset.tab);history.replaceState(null,"","#"+e.dataset.tab)});
+function display(){
+ const id=location.hash.slice(1);
+ show(['centre','spectral','loops','menus','triples'].includes(id)?id:'centre');
+}
+window.addEventListener('hashchange',display);
+change();timeline();visits();display();
+window.flowDemo={classes,block,wind,vel,lags,family,summary,productWord,reduce,pairs};
+</script>
+</body>
+</html>

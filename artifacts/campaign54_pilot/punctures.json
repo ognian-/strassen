@@ -1,0 +1,166 @@
+{
+  "deletion_witnesses_by_size": {
+    "1": 24,
+    "2": 60
+  },
+  "minimum_panels": [
+    {
+      "all_cells": 6,
+      "based_missed_pairs": 0,
+      "based_quadratic_classes": 6,
+      "based_words": 6,
+      "copies_per_direction": 1,
+      "omitted_centres_times_three": [
+        [
+          -2,
+          -1
+        ]
+      ],
+      "retained": 5,
+      "unbased_cubic_classes": 6,
+      "unbased_loops": 6,
+      "unbased_missed_pairs": 0,
+      "winding_classes": 6
+    },
+    {
+      "all_cells": 24,
+      "based_missed_pairs": 0,
+      "based_quadratic_classes": 90,
+      "based_words": 90,
+      "copies_per_direction": 2,
+      "omitted_centres_times_three": [
+        [
+          -5,
+          -4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          4,
+          -1
+        ]
+      ],
+      "retained": 21,
+      "unbased_cubic_classes": 75,
+      "unbased_loops": 75,
+      "unbased_missed_pairs": 0,
+      "winding_classes": 75
+    },
+    {
+      "all_cells": 54,
+      "based_missed_pairs": 0,
+      "based_quadratic_classes": 1680,
+      "based_words": 1680,
+      "copies_per_direction": 3,
+      "omitted_centres_times_three": [
+        [
+          -8,
+          -4
+        ],
+        [
+          -4,
+          -8
+        ],
+        [
+          -4,
+          4
+        ],
+        [
+          4,
+          -4
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          8,
+          4
+        ]
+      ],
+      "retained": 48,
+      "unbased_cubic_classes": 1216,
+      "unbased_loops": 1216,
+      "unbased_missed_pairs": 0,
+      "winding_classes": 1076
+    },
+    {
+      "all_cells": 96,
+      "based_missed_pairs": 15,
+      "based_quadratic_classes": 34635,
+      "based_words": 34650,
+      "copies_per_direction": 4,
+      "omitted_centres_times_three": [
+        [
+          -11,
+          -7
+        ],
+        [
+          -7,
+          -11
+        ],
+        [
+          -4,
+          7
+        ],
+        [
+          4,
+          11
+        ],
+        [
+          7,
+          -4
+        ],
+        [
+          11,
+          4
+        ]
+      ],
+      "retained": 90,
+      "unbased_cubic_classes": 23418,
+      "unbased_loops": 23475,
+      "unbased_missed_pairs": 204,
+      "winding_classes": 16641
+    }
+  ],
+  "nine_step_free_pairs_surviving_all_two_point_tests": 438,
+  "order_d_blocks_first_based_first_marked_cyclic_coefficient": [
+    [
+      1,
+      2,
+      2,
+      3,
+      1
+    ],
+    [
+      2,
+      4,
+      3,
+      4,
+      1
+    ],
+    [
+      3,
+      8,
+      4,
+      5,
+      2
+    ],
+    [
+      4,
+      16,
+      5,
+      6,
+      8
+    ],
+    [
+      5,
+      32,
+      6,
+      7,
+      64
+    ]
+  ]
+}

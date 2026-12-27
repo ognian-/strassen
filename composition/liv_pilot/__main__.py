@@ -14,7 +14,9 @@ from . import (
     cycles,
     descent,
     edits,
+    flows,
     frames,
+    punctures,
     shells,
 )
 
@@ -31,7 +33,9 @@ PANELS = {
         edits,
         descent,
         bytebook,
+        flows,
         frames,
+        punctures,
         shells,
     )
 }

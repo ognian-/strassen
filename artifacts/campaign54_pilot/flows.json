@@ -1,0 +1,707 @@
+{
+  "balanced_walks": [
+    {
+      "directed_edge_classes": 6,
+      "first_separating_jet_counts_for_power_pairs": {
+        "1": 2
+      },
+      "joint_classes": 6,
+      "nonrotation_pairs": [],
+      "power_classes": 4,
+      "repetitions": 1,
+      "rotation_pairs": 0,
+      "walks": 6,
+      "with_trace": 6
+    },
+    {
+      "directed_edge_classes": 75,
+      "first_separating_jet_counts_for_power_pairs": {
+        "1": 36,
+        "2": 3
+      },
+      "joint_classes": 89,
+      "nonrotation_pairs": [],
+      "power_classes": 51,
+      "repetitions": 2,
+      "rotation_pairs": 1,
+      "walks": 90,
+      "with_trace": 89
+    },
+    {
+      "directed_edge_classes": 1076,
+      "first_distinct_pair": {
+        "denominator": 8,
+        "indices": [
+          [
+            1,
+            2,
+            3,
+            9,
+            15,
+            18,
+            19,
+            22,
+            28,
+            31
+          ],
+          [
+            1,
+            2,
+            8,
+            9,
+            12,
+            13,
+            19,
+            25,
+            28,
+            31
+          ]
+        ],
+        "power_lags": [
+          [
+            12,
+            0
+          ],
+          [
+            -1,
+            -2
+          ],
+          [
+            -3,
+            -3
+          ],
+          [
+            -4,
+            2
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            -2,
+            -1
+          ],
+          [
+            -1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "products_numerators": [
+          [
+            -4,
+            4,
+            4,
+            -4
+          ],
+          [
+            4,
+            -4,
+            4,
+            -4
+          ]
+        ]
+      },
+      "first_separating_jet_counts_for_power_pairs": {
+        "1": 760,
+        "2": 62,
+        "3": 2
+      },
+      "joint_classes": 1652,
+      "nonrotation_pairs": [
+        [
+          "116631363",
+          "161316633"
+        ],
+        [
+          "161336613",
+          "136611363"
+        ],
+        [
+          "611363136",
+          "613161336"
+        ],
+        [
+          "316633161",
+          "363116631"
+        ],
+        [
+          "631363116",
+          "633161316"
+        ],
+        [
+          "363136611",
+          "336613161"
+        ]
+      ],
+      "power_classes": 856,
+      "repetitions": 3,
+      "rotation_pairs": 22,
+      "walks": 1680,
+      "with_trace": 1658
+    }
+  ],
+  "ordered_triples": {
+    "antipodal_gaps_and_multiplicity": [
+      [
+        1,
+        5,
+        26
+      ],
+      [
+        2,
+        6,
+        24
+      ],
+      [
+        3,
+        7,
+        22
+      ],
+      [
+        4,
+        8,
+        20
+      ],
+      [
+        9,
+        17,
+        6
+      ],
+      [
+        10,
+        18,
+        4
+      ],
+      [
+        11,
+        19,
+        2
+      ]
+    ],
+    "modes": {
+      "absolute": {
+        "area2": {
+          "classes": 5007,
+          "largest": 6,
+          "remaining_fixed_bits_over_census": 2487,
+          "singletons": 4317
+        },
+        "endpoint": {
+          "classes": 2022,
+          "largest": 14,
+          "remaining_fixed_bits_over_census": 13546,
+          "singletons": 1140
+        },
+        "endpoint_area": {
+          "classes": 5007,
+          "largest": 6,
+          "remaining_fixed_bits_over_census": 2487,
+          "singletons": 4317
+        },
+        "endpoint_area_flag": {
+          "classes": 5007,
+          "largest": 6,
+          "remaining_fixed_bits_over_census": 2487,
+          "singletons": 4317
+        },
+        "power": {
+          "classes": 5776,
+          "largest": 2,
+          "remaining_fixed_bits_over_census": 416,
+          "singletons": 5568
+        },
+        "power_and_winding": {
+          "classes": 5956,
+          "largest": 2,
+          "remaining_fixed_bits_over_census": 56,
+          "singletons": 5928
+        },
+        "public": {
+          "classes": 2022,
+          "largest": 14,
+          "remaining_fixed_bits_over_census": 13546,
+          "singletons": 1140
+        },
+        "winding_field": {
+          "classes": 5919,
+          "largest": 4,
+          "remaining_fixed_bits_over_census": 158,
+          "singletons": 5871
+        }
+      },
+      "first": {
+        "area2": {
+          "classes": 4676,
+          "largest": 5,
+          "remaining_fixed_bits_over_census": 3208,
+          "singletons": 3675
+        },
+        "endpoint": {
+          "classes": 2022,
+          "largest": 14,
+          "remaining_fixed_bits_over_census": 13546,
+          "singletons": 1140
+        },
+        "endpoint_area": {
+          "classes": 4676,
+          "largest": 5,
+          "remaining_fixed_bits_over_census": 3208,
+          "singletons": 3675
+        },
+        "endpoint_area_flag": {
+          "classes": 4676,
+          "largest": 5,
+          "remaining_fixed_bits_over_census": 3208,
+          "singletons": 3675
+        },
+        "power": {
+          "classes": 5851,
+          "largest": 2,
+          "remaining_fixed_bits_over_census": 266,
+          "singletons": 5718
+        },
+        "power_and_winding": {
+          "classes": 5984,
+          "largest": 1,
+          "remaining_fixed_bits_over_census": 0,
+          "singletons": 5984
+        },
+        "public": {
+          "classes": 2022,
+          "largest": 14,
+          "remaining_fixed_bits_over_census": 13546,
+          "singletons": 1140
+        },
+        "winding_field": {
+          "classes": 5933,
+          "largest": 2,
+          "remaining_fixed_bits_over_census": 102,
+          "singletons": 5882
+        }
+      },
+      "inherited": {
+        "area2": {
+          "classes": 4136,
+          "largest": 5,
+          "remaining_fixed_bits_over_census": 4583,
+          "singletons": 2906
+        },
+        "endpoint": {
+          "classes": 5009,
+          "largest": 4,
+          "remaining_fixed_bits_over_census": 2230,
+          "singletons": 4192
+        },
+        "endpoint_area": {
+          "classes": 5803,
+          "largest": 3,
+          "remaining_fixed_bits_over_census": 450,
+          "singletons": 5666
+        },
+        "endpoint_area_flag": {
+          "classes": 5823,
+          "largest": 3,
+          "remaining_fixed_bits_over_census": 370,
+          "singletons": 5686
+        },
+        "power": {
+          "classes": 5474,
+          "largest": 3,
+          "remaining_fixed_bits_over_census": 1312,
+          "singletons": 5110
+        },
+        "power_and_winding": {
+          "classes": 5920,
+          "largest": 2,
+          "remaining_fixed_bits_over_census": 128,
+          "singletons": 5856
+        },
+        "public": {
+          "classes": 2022,
+          "largest": 14,
+          "remaining_fixed_bits_over_census": 13546,
+          "singletons": 1140
+        },
+        "winding_field": {
+          "classes": 5695,
+          "largest": 5,
+          "remaining_fixed_bits_over_census": 802,
+          "singletons": 5528
+        }
+      },
+      "previous": {
+        "area2": {
+          "classes": 4310,
+          "largest": 4,
+          "remaining_fixed_bits_over_census": 4044,
+          "singletons": 3080
+        },
+        "endpoint": {
+          "classes": 4169,
+          "largest": 5,
+          "remaining_fixed_bits_over_census": 4212,
+          "singletons": 2662
+        },
+        "endpoint_area": {
+          "classes": 5880,
+          "largest": 2,
+          "remaining_fixed_bits_over_census": 208,
+          "singletons": 5776
+        },
+        "endpoint_area_flag": {
+          "classes": 5984,
+          "largest": 1,
+          "remaining_fixed_bits_over_census": 0,
+          "singletons": 5984
+        },
+        "power": {
+          "classes": 5560,
+          "largest": 2,
+          "remaining_fixed_bits_over_census": 848,
+          "singletons": 5136
+        },
+        "power_and_five_probes": {
+          "classes": 5880,
+          "largest": 2,
+          "remaining_fixed_bits_over_census": 208,
+          "singletons": 5776
+        },
+        "power_and_sign": {
+          "classes": 5984,
+          "largest": 1,
+          "remaining_fixed_bits_over_census": 0,
+          "singletons": 5984
+        },
+        "power_and_winding": {
+          "classes": 5880,
+          "largest": 2,
+          "remaining_fixed_bits_over_census": 208,
+          "singletons": 5776
+        },
+        "public": {
+          "classes": 2022,
+          "largest": 14,
+          "remaining_fixed_bits_over_census": 13546,
+          "singletons": 1140
+        },
+        "winding_field": {
+          "classes": 5776,
+          "largest": 3,
+          "remaining_fixed_bits_over_census": 624,
+          "singletons": 5672
+        }
+      }
+    },
+    "power_doublets": {
+      "retracings": 104,
+      "triangles": 320
+    },
+    "winding_points_times_64": [
+      [
+        6,
+        1
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        -1,
+        6
+      ],
+      [
+        -7,
+        5
+      ],
+      [
+        -6,
+        1
+      ]
+    ]
+  },
+  "schedule_census": {
+    "by_length": [
+      {
+        "all_frequencies_classes": 1,
+        "all_frequencies_fixed_menu": 1,
+        "blocks": 1,
+        "cyclic_classes": 1,
+        "cyclic_classes_with_multiple_orbits": 0,
+        "cyclic_fixed_menu": 1,
+        "cyclic_largest": 2
+      },
+      {
+        "all_frequencies_classes": 3,
+        "all_frequencies_fixed_menu": 1,
+        "blocks": 2,
+        "cyclic_classes": 2,
+        "cyclic_classes_with_multiple_orbits": 0,
+        "cyclic_fixed_menu": 1,
+        "cyclic_largest": 2
+      },
+      {
+        "all_frequencies_classes": 4,
+        "all_frequencies_fixed_menu": 1,
+        "blocks": 3,
+        "cyclic_classes": 2,
+        "cyclic_classes_with_multiple_orbits": 0,
+        "cyclic_fixed_menu": 3,
+        "cyclic_largest": 6
+      },
+      {
+        "all_frequencies_classes": 10,
+        "all_frequencies_fixed_menu": 2,
+        "blocks": 4,
+        "cyclic_classes": 4,
+        "cyclic_classes_with_multiple_orbits": 0,
+        "cyclic_fixed_menu": 3,
+        "cyclic_largest": 8
+      },
+      {
+        "all_frequencies_classes": 16,
+        "all_frequencies_fixed_menu": 1,
+        "blocks": 5,
+        "cyclic_classes": 4,
+        "cyclic_classes_with_multiple_orbits": 0,
+        "cyclic_fixed_menu": 5,
+        "cyclic_largest": 10
+      },
+      {
+        "all_frequencies_classes": 36,
+        "all_frequencies_fixed_menu": 3,
+        "blocks": 6,
+        "cyclic_classes": 8,
+        "cyclic_classes_with_multiple_orbits": 0,
+        "cyclic_fixed_menu": 5,
+        "cyclic_largest": 12
+      },
+      {
+        "all_frequencies_classes": 64,
+        "all_frequencies_fixed_menu": 1,
+        "blocks": 7,
+        "cyclic_classes": 9,
+        "cyclic_classes_with_multiple_orbits": 0,
+        "cyclic_fixed_menu": 7,
+        "cyclic_largest": 28
+      },
+      {
+        "all_frequencies_classes": 136,
+        "all_frequencies_fixed_menu": 4,
+        "blocks": 8,
+        "cyclic_classes": 18,
+        "cyclic_classes_with_multiple_orbits": 0,
+        "cyclic_fixed_menu": 7,
+        "cyclic_largest": 32
+      },
+      {
+        "blocks": 9,
+        "cyclic_classes": 23,
+        "cyclic_classes_with_multiple_orbits": 0,
+        "cyclic_largest": 36
+      },
+      {
+        "blocks": 10,
+        "cyclic_classes": 44,
+        "cyclic_classes_with_multiple_orbits": 0,
+        "cyclic_largest": 40
+      },
+      {
+        "blocks": 11,
+        "cyclic_classes": 63,
+        "cyclic_classes_with_multiple_orbits": 0,
+        "cyclic_largest": 44
+      },
+      {
+        "blocks": 12,
+        "cyclic_classes": 118,
+        "cyclic_classes_with_multiple_orbits": 4,
+        "cyclic_largest": 96
+      }
+    ],
+    "first_extra_cyclic_collision": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        1,
+        -1,
+        -1,
+        -1,
+        1,
+        -1,
+        1,
+        1
+      ]
+    ]
+  },
+  "switch": [
+    {
+      "area2": -4,
+      "chronological_rings": [
+        1,
+        2,
+        2,
+        1
+      ],
+      "labels": [
+        1,
+        2,
+        14,
+        28,
+        29
+      ],
+      "parent_rings": [
+        1,
+        2,
+        3,
+        1
+      ],
+      "parents_zero_based": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "path": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ]
+      ],
+      "power_lags": [
+        [
+          14,
+          0
+        ],
+        [
+          -2,
+          0
+        ],
+        [
+          2,
+          -4
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "winding_at_left_and_right": [
+        -1,
+        0
+      ]
+    },
+    {
+      "area2": -4,
+      "chronological_rings": [
+        1,
+        2,
+        2,
+        1
+      ],
+      "labels": [
+        1,
+        2,
+        14,
+        28,
+        29
+      ],
+      "parent_rings": [
+        1,
+        2,
+        3,
+        1
+      ],
+      "parents_zero_based": [
+        0,
+        1,
+        0,
+        3
+      ],
+      "path": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ]
+      ],
+      "power_lags": [
+        [
+          14,
+          0
+        ],
+        [
+          -2,
+          0
+        ],
+        [
+          2,
+          -4
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "winding_at_left_and_right": [
+        0,
+        -1
+      ]
+    }
+  ]
+}

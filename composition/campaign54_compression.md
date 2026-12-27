@@ -2,7 +2,7 @@
 
 27 December 2026 · [Current scope](campaign54_plan.md) · [Interactive comparison](campaign54_compression.html) · [Dictionary](campaign54_bytebook.md) · [Angular recovery](campaign54_shells.md) · [Moving frames](campaign54_frames.md) · [Replay](liv_pilot/README.md)
 
-**Include as a recurring line, proposed identifier `geometric-compression`.** Keep all 55 existing assignments. The proposal would make this the 56th. The most productive question is when a change of coordinates reduces the cost of a **complete, executable description** once we pay for deciding, retaining and communicating the frame. The pilots already give three ways to distinguish these costs.
+**Include as a recurring line, proposed identifier `geometric-compression`.** Keep all 55 existing assignments. The proposal would make this the 56th. The most productive question is when a change of coordinates reduces the cost of a **complete, executable description** once we pay for deciding, retaining and communicating the frame. The first three pilots distinguish these costs. The [moving-centre follow-up](campaign54_flows.md) asks which choices can be read from winding, temporal spectra and ordered crossings.
 
 This is an assessment of Ognian Milanov's 27 December handoff `/tmp/geometric_compression.md`, made during a pause in LIV. The prime-index idea, the suggested comparisons and the one-ring example come from that handoff. The deductions, calibration models and checks below were developed for this assessment. They carry no priority claim. No new line has been entered in the register yet. No fresh source was opened for a compression benchmark.
 
@@ -15,6 +15,14 @@ This is an assessment of Ognian Milanov's 27 December handoff `/tmp/geometric_co
 | Can geometry change the search? | On $(5,2,7)$ the line wins 17 to 23 in body bits for the same records. Joint choice gives the square 16. In the nine-name grammar an optimal prefix can fall five bits behind and still be uniquely needed. No fixed lookahead suffices for the first optimal record. [Actual encoded files and proof](campaign54_frames.md) | Track encoder decisions, timing and checkpoint information separately. The example uses unequal state counts. The bitwise control with the same transported predictor ties exactly. |
 
 [Try the two controls offline](campaign54_compression.html). Move the centre, switch the order or change the information given to the sender. In **Moving records**, choose Delay A and Delay B with the same number of repetitions. The first label changes before the first differing input byte. The displayed bytes are emitted and decoded in the page.
+
+### Follow-up on varying centres
+
+Keep the index list $(1,2,14,28,29)$ fixed. Changing the centre for 14 preserves every frequency of the chronological step power and moves a triangle past a marked point. For an arbitrary sequence of these switches, the full power leaves at most two schedules. One winding query selected after seeing the power resolves the pair. For the original 5,984 triples, give the outer labels and the two gap rings. In the fixed-compass moving chart, power leaves 424 pairs. Five fixed winding locations resolve 320. The remaining 104 antipodal pairs also survive the endpoint and signed area. One bit of initial direction with power resolves every pair on this board. [Exact decoder and measurements](campaign54_flows.md) · [Try the examples](campaign54_flows.html)
+
+Even the entire winding field can miss the order around a loop. On a family of 1,680 walks, ordered crossings on two points suffice per comparison for different histories with equal winding, and three are needed for the ones still different after forgetting the start. The minimum installed set has 48 locations. [Puncture theorem and degree limits](campaign54_punctures.md) · [Change the installed set](campaign54_flows.html#menus)
+
+These follow-up controls keep the campaign paused. For the proposed moving-frame comparison, charge the centre choice, measurement and recovery separately. A deterministic shared schedule can be replayed. A selected schedule needs to be communicated only to the extent required by future decoding.
 
 ### Three distinctions to keep throughout
 
