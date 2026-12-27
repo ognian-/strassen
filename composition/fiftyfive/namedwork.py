@@ -108,7 +108,9 @@ def assess(tape, z):
         score("old" + str(j), 2 + flag * 2 + j, n + int(A[f].sum()))
     score("reported", np.where(S[:, 9] == service, 9, 11))
     for j, (base, extra, b, c, count) in enumerate(legacy):
-        x, y = [reports[str(2 * j + 2 + k) if j < 2 else "old" + str(k)] for k in (0, 1)]
+        x, y = [
+            reports[str(2 * j + 2 + k) if j < 2 else "old" + str(k)] for k in (0, 1)
+        ]
         assert (
             x[0][0] == base
             and y[0][1] == extra
