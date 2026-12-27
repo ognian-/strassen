@@ -1,0 +1,10 @@
+{
+  "cover": ["1", "0", "0", "d + 2", "0", "0", "1"],
+  "cubic": ["1", "-6", "9", "d"],
+  "gram": [[2, -1], [-1, 2]],
+  "split_value": "1+omega",
+  "target": ["-6*d - 27", "d**2 + 18*d + 54"],
+  "non_torsion": ["3/4 + 3*sqrt(3)/4", "2955/16 + 1947*sqrt(3)/16"],
+  "twice_valuations": [-3, -7, 0],
+  "trace_coefficients": [2, -1, 1]
+}

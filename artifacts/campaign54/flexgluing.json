@@ -1,0 +1,13 @@
+{
+  "trace": "(2*u**2 + 8*u - 1)/(1 - u)**2",
+  "flex_price": [[3, 14, 122], [11, 14, 1634], [121, 14, 197654], [1331, 14, 23916074]],
+  "j_repair": "-89915392/6859",
+  "translations": [
+    {"location": "origin", "points": 1, "ordinary": 2, "full": 2, "test": "constant"},
+    {"location": "at_zero", "points": 2, "ordinary": 2, "full": 14, "test": "cube root"},
+    {"location": "complex_pair", "points": 4, "ordinary": 14, "full": null, "test": "nonreal trace"},
+    {"location": "ramified", "points": 2, "ordinary": 14, "full": null, "test": "first jet"}
+  ],
+  "norm11": 167362709161,
+  "trace11": "T**5 + T**4 - 4*T**3 - 3*T**2 + 3*T + 1"
+}
