@@ -34,7 +34,7 @@ Choose $q$ least with $4q\ge r$ and $\gcd(q,6)=1$. Then $q=2m+1$ and $0\le4q-r\l
 \[
                         (q+j,\ 3q+i,\ 2q+j).
 \]
-The two adjacent sums are $4q+i+j$ and $5q+i+j$. The values of $i+j$ fill $m+2,\ldots,3m+2$ once, by interlacing the two parities. The bands are disjoint. The triple sums $6q+i+2j$ are above both bands since $i+2j\ge m+4$. They are mutually distinct since modulo $q$ their increments have slope three. Thus the distance condition holds. Discard excess gaps and split the affected triples into singleton paths on their remaining numbers.
+The two adjacent sums are $4q+i+j$ and $5q+i+j$. The values of $i+j$ fill $m+2,\ldots,3m+2$ once, by interlacing the two parities. The bands are disjoint. For $q>1$ the triple sums $6q+i+2j$ are above both bands since $i+2j\ge m+4$. For $q=1$ the single triple $(2,4,3)$ gives adjacent sums 6 and 7 and total 9. They are mutually distinct since modulo $q$ their increments have slope three. Thus the distance condition holds. Discard excess gaps and split the affected triples into singleton paths on their remaining numbers.
 
 For $1\le r<1200$ a direct finite bridge suffices. Assign paths in descending total length to whichever of two lists is currently shorter, charging one additional site per bin. Pack the first list tightly. On the second delay a bin just until none of its holes coincides with any hole of the first list in these coordinates. If $W$ is the longer final length, the largest $2W-T(r)-\lceil r/2\rceil$ is 52, first at $r=149$. The panel verifies all 1,199 cases. Use the two lists on opposite halves of any even calendar of length at least $2W$. For odd lengths concatenate with padding.
 
