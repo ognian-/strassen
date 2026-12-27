@@ -2,7 +2,7 @@
 
 [Physical instance and adaptive prices](campaign54_walsh.md) · [Prospective comparison](fiftyfive/observer_protocol.md) · [Search](fiftyfive/stalerows.py) · [Raw policy replay](fiftyfive/stalerows.cpp) · [Certificate](../artifacts/campaign55/stalerows.json)
 
-**With no location signal a single preselected refresh is worthless, even at zero fee.** At a fee of one, exact choice with verified returns needs one honest location bit to recover the adaptive price. With exposed returns one preselected query needs two honest bits, or five transmitted bits under one independent corruption of the advice. At lower fees even knowing the potentially stale group can fail to make a single exposed read competitive.
+**With no location signal a single preselected refresh is worthless, even at zero fee.** At a fee of one, exact choice with a verified batch needs one honest location bit to recover the adaptive price. Limiting the batch to one preselected query needs two honest bits, or five transmitted bits under one independent corruption of the advice, for either verified or exposed returns. At lower fees even knowing the potentially stale group can fail to make a single exposed read competitive.
 
 ## The timing and information
 
@@ -64,6 +64,6 @@ For each $p$ compare the linear forms in the first tables against the adaptive e
 
 Thus the noisy signal need only locate a **list** of groups which admit common preselected repairs. The worst-case list can contain three of the four possible groups. This gives a direct analogue of the simultaneous site outage in [the removal problem](campaign54_harmonics.md) and a reverse test for representing posted summaries by a correction code. Requiring a unique decoded location would overcharge by three bits in these cases. Conversely, requiring only that every pair have a repair misses the obstruction when no triple can afford one. For example at $p=1$ all verified exact batch pairs meet 7, whereas every triple needs 8.
 
-The tariff counts signal bits separately from the service bill. Verified and exposed refers only to the refreshed ORs. Neither repairs the posted table for a second instance, and the guarantee assumes the raw inputs stay fixed. A reusable permanent installation would have to price its writes and the lifetime of the location indicator.
+The tariff counts signal bits separately from the service bill. Verified and exposed refer only to the refreshed ORs. Neither repairs the posted table for a second instance, and the guarantee assumes the raw inputs stay fixed. A reusable permanent installation would have to price its writes and the lifetime of the location indicator.
 
 Run `python -B -m composition.campaign55 stalerows` and `python -B -m unittest test_composition55_stalerows`.
