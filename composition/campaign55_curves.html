@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Two periodic Julia curves · Campaign LV</title>
+<style>
+:root{
+ --paper:#f6f5ee;--ink:#173337;--muted:#496365;--rule:#cad5cd;--panel:#fffffb;
+ --teal:#00665b;--rust:#ad4321;
+ background:var(--paper);color:var(--ink);font:16px/1.45 system-ui,sans-serif;font-variant-numeric:tabular-nums
+}
+*{box-sizing:border-box}
+body{max-width:1090px;margin:auto;padding:clamp(14px,2.4vw,27px)}
+nav,.row,footer{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+nav{padding-bottom:12px;border-bottom:1px solid var(--rule)}
+nav,footer,small{font-size:.865rem}
+nav strong{font-size:.73rem;text-transform:uppercase;letter-spacing:.11em;color:var(--teal)}
+a{color:var(--teal);text-underline-offset:3px}
+h1,h2{font:normal clamp(2rem,4vw,3rem)/1.1 Georgia,serif;letter-spacing:-.03em;margin:.32em 0 .17em}
+h2{font-size:1.45rem;margin:0}
+p,small,footer{color:var(--muted)}
+p{margin:0}
+.controls{display:grid;grid-template-columns:1fr 1.15fr 1fr;gap:clamp(12px,3vw,32px);align-items:end;margin:18px 0}
+.control{min-width:0;display:grid;gap:5px}
+label,.label,output{font-size:.88rem;font-weight:650}
+output{color:var(--teal)}
+input,select,button{accent-color:var(--teal);cursor:pointer;font:inherit;min-width:0;min-height:36px;margin:0}
+input,select{width:100%}
+button,select{font-size:.88rem;color:var(--ink);background:var(--panel);border:1px solid #afc1ba;border-radius:7px;padding:4px 8px}
+button:hover,select:hover{border-color:var(--teal)}
+button[aria-pressed=true]{color:white;border-color:var(--teal);background:var(--teal)}
+:focus-visible{outline:3px solid #2b5dbe;outline-offset:3px}
+.keys{display:flex;gap:4px}
+.keys button{flex:1}
+main{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+article,.plot{min-width:0;background:var(--panel);border:1px solid var(--rule);border-radius:13px;padding:14px 18px}
+article{--tone:var(--teal);--pale:#e2f0e9;border-top:3px solid var(--tone)}
+article+article{--tone:var(--rust);--pale:#fbe8da}
+article h2{color:var(--tone)}
+.badge{font-size:.84rem;color:var(--tone);background:var(--pale);font-weight:650;padding:4px 9px;border-radius:5px}
+canvas{display:block;width:100%}
+article canvas{height:clamp(245px,31vw,322px)}
+.info{font-size:.86rem;color:var(--muted)}
+.info b{color:var(--tone)}
+.plot{grid-column:1/-1}
+#radial{height:159px;cursor:crosshair;touch-action:pan-y}
+.keys b{font-size:.87rem}
+#a{color:var(--teal)}
+#b{color:var(--rust)}
+.controls2{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:12px;margin-bottom:8px}
+.controls2 button{white-space:nowrap;flex:1 0 auto;padding:5px 11px}
+#step{color:white;background:var(--teal);border-color:var(--teal)}
+#step:hover{background:#044b43}
+.legend{display:flex;flex-wrap:wrap;gap:5px 16px;font-size:.84rem}
+.legend span{font-weight:500;white-space:nowrap}
+#angle{min-width:60px;display:inline-block;text-align:right}
+#summary{border-top:1px solid var(--rule);font-size:.9rem;padding-top:10px}
+#summary strong{color:var(--ink)}
+summary{cursor:pointer;color:var(--teal);font-weight:600}
+details,footer{margin-top:14px}
+details p{max-width:83ch;margin-top:8px;font-size:.925rem}
+sub,sup{line-height:0}
+@media(max-width:710px){
+ .controls{grid-template-columns:1fr 1fr;margin:12px 0}
+ .wide{grid-column:1/-1}
+ main{gap:9px}
+ article,.plot{padding:10px}
+ article canvas{height:44vw}
+ article h2{font-size:1.2rem}
+ .info{display:grid;gap:3px;font-size:.78rem}
+ .info span{display:grid}
+ .badge{font-size:.79rem;padding:3px 6px}
+ .controls2{grid-template-columns:auto 1fr}
+ .controls2 .keys{grid-column:1/-1}
+ .controls2 button{font-size:.84rem;padding:4px 6px}
+ #radial{height:170px}
+ .control select{font-size:.82rem;padding-left:4px}
+ .control label,.control output{font-size:.81rem}
+}
+@media(max-width:430px){
+ header p{font-size:.9rem}
+ .info{font-size:.75rem}
+ .controls{gap:8px}
+ .legend{font-size:.8rem}
+ article{padding:9px}
+ .plot h2{font-size:1.3rem}
+ article .row{gap:5px}
+}
+</style>
+</head>
+<body>
+<nav><strong>Campaign LV &nbsp; / &nbsp; Periodic paths</strong><a href="campaign55_orbit.html">Compare the paths ↗</a></nav>
+<header>
+<h1>Two periodic Julia curves</h1>
+<p>Move one centre in a five-step cycle. Compare the quadratic boundaries of gⱼ(z) = z² + εwⱼ in local coordinates. The dashed circle is the unforced case.</p>
+</header>
+<section class="controls" aria-label="Map controls">
+ <div class="control">
+  <div class="row"><label for="eps">Forcing ε</label><output id="force" for="eps"></output></div>
+  <input id="eps" type="range" min="0" max="0.03" step="0.001" value="0.025">
+ </div>
+ <div class="control">
+  <label for="freq">Frequency γ</label>
+  <select id="freq">
+   <option value="0">No twist · 0</option>
+   <option value="1" selected>First zero · 14.135</option>
+   <option value="2">Midpoint · 17.578</option>
+   <option value="3">Second zero · 21.022</option>
+  </select>
+ </div>
+ <div class="control wide">
+  <div class="row"><span id="phaselabel" class="label">Phase j</span><output id="departure"></output></div>
+  <div class="keys" id="phases" role="group" aria-labelledby="phaselabel"></div>
+ </div>
+</section>
+<noscript>Enable JavaScript to compute the boundaries.</noscript>
+<main>
+ <article>
+  <div class="row"><h2>Switch −1</h2><span class="badge">1 + 2i</span></div>
+  <canvas id="left" role="img" aria-label="Julia curve for the lower real coordinate"></canvas>
+  <div class="row info"><span>εwⱼ <b id="w0"></b></span><span>Radius <b id="r0"></b></span></div>
+ </article>
+ <article>
+  <div class="row"><h2>Switch +1</h2><span class="badge">3 + 2i</span></div>
+  <canvas id="right" role="img" aria-label="Julia curve for the higher real coordinate"></canvas>
+  <div class="row info"><span>εwⱼ <b id="w1"></b></span><span>Radius <b id="r1"></b></span></div>
+ </article>
+ <section class="plot">
+  <div class="row"><h2>Radial change from the unit circle</h2><div class="legend"><span id="a">━ Switch −1 &nbsp;<b id="pct0"></b></span><span id="b">┄ Switch +1 &nbsp;<b id="pct1"></b></span></div></div>
+  <canvas id="radial" role="img" aria-label="Signed percentage change in radius versus the angle on the original circle"></canvas>
+  <div class="controls2">
+   <label for="probe">Angle <output id="angle" for="probe"></output></label>
+   <input type="range" id="probe" min="0" max="8191" value="512" aria-label="Angle on the original circle">
+   <div class="keys"><button id="peak">Largest gap</button><button id="step" title="Apply the quadratic map to both marked points and double the circle angle">Follow one step →</button></div>
+  </div>
+  <p id="summary" aria-live="polite"></p>
+ </section>
+</main>
+<details>
+ <summary>How the curves are computed</summary>
+ <p>Phases 0 through 4 use the centres 0, 1, either 1 + 2i or 3 + 2i, then 3, 4 and back to 0. The departure labels pⱼ are 2, 3, 43, 107 and 109. Multiply each step by exp(i γ log pⱼ) to obtain wⱼ. The frequency options use the ordinates of the first two nontrivial zeta zeros, their midpoint, and zero.</p>
+ <p>At phase j the local map is gⱼ(z) = z² + εwⱼ. Each dot marks hⱼ(u) at the same original point u on the unit circle. Choose “Follow one step” to apply gⱼ to both points and see hⱼ₊₁(u²). This doubles the original angle. On this dyadic grid every sample reaches angle zero in at most 13 steps. The lower graph shows 100(|hⱼ(u)| − 1), with a shared vertical scale. The horizontal coordinate is the angle of u, which can differ from the angle after deformation.</p>
+ <p>Write hⱼ(u) = u exp(ηⱼ(u)). Start with zero and apply 40 backward steps of ηⱼ(u) = ½[a + log(1 − εwⱼu⁻² exp(−a))], where a = ηⱼ₊₁(u²). Use the principal logarithm. Doubling a grid index modulo 8,192 evaluates the next angle exactly on this grid.</p>
+ <p>For ε ≤ 0.03 the forcing has magnitude at most 0.12. The ball ‖η‖∞ ≤ 0.2 is preserved and the contraction factor is at most 0.59. At each sampled angle the log truncation error is at most 0.2 × 0.59⁴⁰ before rounding. Segments between samples are for display. The numerical check below compares the quadratic image with a separate 40-step computation at the next phase.</p>
+ <p id="check"></p>
+</details>
+<footer><span>These curves come from a periodic quadratic control. Collatz dynamics are outside this model.</span><a href="campaign55_spirals.md">Read the spiral study ↗</a></footer>
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+const N=8192, turn=2*Math.PI, gamma1=14.134725141734695, gamma2=21.022039638771556;
+const labels=[2,3,43,107,109], choices=[0,gamma1,(gamma1+gamma2)/2,gamma2];
+const inks=["#00665b","#ad4321"];
+function shifts(s,gamma,eps){
+ const c=[[0,0],[1,0],[2+s,2],[3,0],[4,0],[0,0]];
+ return labels.map((p,j)=>{
+  const x=c[j+1][0]-c[j][0],y=c[j+1][1]-c[j][1],q=gamma*Math.log(p);
+  return [eps*(x*Math.cos(q)-y*Math.sin(q)),eps*(y*Math.cos(q)+x*Math.sin(q))];
+ });
+}
+function solve(j,coeff){
+ const x=new Float64Array(N), y=new Float64Array(N), r=new Float64Array(N);
+ // At depth k only multiples of 2^k occur. Once 2^k reaches N only the
+ // root 1 remains. Distinct arrays leave the previous layer untouched.
+ let a=x,b=y,c=new Float64Array(N),d=new Float64Array(N);
+ for(let k=39;k>=0;k--){
+  const [v,w]=coeff[(j+k)%5],stride=Math.min(N,2**k);
+  for(let i=0;i<N;i+=stride){
+   const t=(2*i)%N,A=a[t],B=b[t],theta=2*turn*i/N+B;
+   const scale=Math.exp(-A),co=Math.cos(theta)*scale,si=Math.sin(theta)*scale;
+   const re=v*co+w*si,im=w*co-v*si;
+   c[i]=A/2+Math.log1p(re*re+im*im-2*re)/4;
+   d[i]=B/2+Math.atan2(-im,1-re)/2;
+  }
+  [a,c]=[c,a]; [b,d]=[d,b];
+ }
+ let min=Infinity,max=0;
+ for(let i=0;i<N;i++){
+  const radius=Math.exp(a[i]),theta=turn*i/N+b[i];
+  x[i]=radius*Math.cos(theta);y[i]=radius*Math.sin(theta);r[i]=radius;
+  min=Math.min(min,radius);max=Math.max(max,radius);
+ }
+ return {x,y,r,min,max};
+}
+function pair(j,gamma,eps){
+ let error=0,gap=0,peak=0,limit=0;
+ const curves=[-1,1].map(s=>{
+  const coeff=shifts(s,gamma,eps),u=solve(j,coeff),v=solve((j+1)%5,coeff);
+  u.force=coeff[j];
+  for(let i=0;i<N;i++){
+   const k=2*i%N,x=u.x[i],y=u.y[i];
+   error=Math.max(error,Math.hypot(x*x-y*y+u.force[0]-v.x[k],2*x*y+u.force[1]-v.y[k]));
+  }
+  limit=Math.max(limit,u.max-1,1-u.min);
+  return u;
+ });
+ const [p,q]=curves;
+ for(let i=0;i<N;i++){
+  const distance=Math.hypot(p.x[i]-q.x[i],p.y[i]-q.y[i]);
+  if(distance>gap){peak=i;gap=distance}
+ }
+ return {curves,error,peak,gap,limit:Math.max(1,Math.ceil(limit*100))};
+}
+let phase=2,result,pending=0,chart=null;
+function canvas(id){
+ const el=$(id),W=el.clientWidth,H=el.clientHeight,dpr=Math.min(devicePixelRatio||1,3);
+ el.width=Math.round(W*dpr);el.height=Math.round(H*dpr);
+ const ctx=el.getContext("2d");
+ ctx.scale(el.width/W,el.height/H);
+ ctx.lineJoin="round";ctx.lineCap="round";
+ ctx.font="12px system-ui";ctx.textBaseline="middle";
+ return {ctx,W,H};
+}
+function line(ctx,x,y,X,Y,color,width=1){
+ ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(X,Y);
+ ctx.strokeStyle=color;ctx.lineWidth=width;ctx.stroke();
+}
+function dot(ctx,x,y,color,size=4){
+ ctx.beginPath();ctx.arc(x,y,size,0,turn);ctx.fillStyle=color;ctx.fill();
+ ctx.lineWidth=1.6;ctx.strokeStyle="white";ctx.stroke();
+}
+function boundary(u,key,probe){
+ const {ctx,W,H}=canvas(key?"right":"left"),R=Math.min(W,H)*.428,X=W/2,Y=H/2;
+ const color=inks[key];
+ for(let k=-2;k<=2;k++){
+  const shade=k?"#e5ebe6":"#bfcfc8";
+  line(ctx,X-1.11*R,Y+k*R/2,X+1.11*R,Y+k*R/2,shade);
+  line(ctx,X+k*R/2,Y-1.11*R,X+k*R/2,Y+1.11*R,shade);
+ }
+ ctx.beginPath();
+ for(let i=0;i<N;i++)ctx.lineTo(X+R*u.x[i],Y-R*u.y[i]);
+ ctx.closePath();
+ ctx.fillStyle=key?"#ad432111":"#00665b11";ctx.fill();
+ ctx.lineWidth=W<220?1.6:2;ctx.strokeStyle=color;ctx.stroke();
+ ctx.setLineDash([3,5]);ctx.beginPath();ctx.arc(X,Y,R,0,turn);
+ ctx.strokeStyle="#657b79";ctx.lineWidth=1;ctx.stroke();ctx.setLineDash([]);
+ if(W>245){
+  ctx.fillStyle="#526968";ctx.textAlign="center";
+  ctx.fillText("i",X+11,Y-R-10);ctx.fillText("1",X+R+13,Y+10);
+ }
+ const px=X+R*u.x[probe],py=Y-R*u.y[probe];
+ line(ctx,X,Y,px,py,color+"90");
+ dot(ctx,X,Y,"#405f5c",2.5);
+ dot(ctx,px,py,color,W<220?3.5:5);
+}
+function profile(probe){
+ const {ctx,W,H}=canvas("radial"),L=42,R=W-19,top=18,bottom=H-24,mid=(top+bottom)/2;
+ const X=i=>L+(R-L)*i/N,Y=r=>mid-(r-1)*100*(mid-top)/result.limit;
+ chart={L,R};
+ ctx.fillStyle="#526968";
+ for(const k of [-1,0,1]){
+  const y=mid-k*(mid-top);
+  line(ctx,L,y,R,y,k?"#dce4de":"#95aaa5");
+  ctx.textAlign="right";
+  ctx.fillText((k>0?"+":"")+k*result.limit+"%",L-7,y);
+ }
+ const divisions=W<510?4:8;
+ for(let k=0;k<=divisions;k++){
+  const x=X(k*N/divisions);
+  line(ctx,x,top,x,bottom,"#e0e7e2");
+  ctx.textAlign="center";ctx.fillText(k*360/divisions+"°",x,H-9);
+ }
+ result.curves.forEach(({r},key)=>{
+  ctx.beginPath();
+  for(let i=0;i<=N;i++)ctx.lineTo(X(i),Y(r[i%N]));
+  ctx.strokeStyle=inks[key];ctx.lineWidth=1.65;
+  if(key)ctx.setLineDash([6,3]);
+  ctx.stroke();ctx.setLineDash([]);
+ });
+ line(ctx,X(probe),top-4,X(probe),bottom+4,"#415459",1);
+ result.curves.forEach(({r},key)=>dot(ctx,X(probe),Y(r[probe]),inks[key],4));
+}
+function complex([x,y]){
+ const clean=a=>Math.abs(a)<.00005?0:a;
+ return clean(x).toFixed(4)+(clean(y)<0?" − ":" + ")+Math.abs(clean(y)).toFixed(4)+"i";
+}
+function percent(r){const t=(r-1)*100;return (t>0?"+":"")+t.toFixed(3)+"%"}
+function draw(){
+ const i=Number($("probe").value),angle=(360*i/N).toFixed(2)+"°";
+ $("angle").value=angle;$("probe").setAttribute("aria-valuetext",angle);
+ result.curves.forEach((u,key)=>{
+  boundary(u,key,i);
+  $("w"+key).textContent=complex(u.force);
+  $("r"+key).textContent=u.min.toFixed(4)+" – "+u.max.toFixed(4);
+  $("pct"+key).textContent=percent(u.r[i]);
+ });
+ profile(i);
+ const [p,q]=result.curves,dist=Math.hypot(p.x[i]-q.x[i],p.y[i]-q.y[i]);
+ $("summary").innerHTML=result.gap?
+  "At this angle the marked points are <strong>"+dist.toFixed(6)+"</strong> apart. The largest sampled separation at a common angle is <strong>"+result.gap.toFixed(6)+"</strong>.":
+  "With no forcing, both curves are exactly the unit circle at every phase.";
+}
+function refresh(){
+ const eps=Number($("eps").value),gamma=choices[Number($("freq").value)];
+ $("force").value=eps.toFixed(3);$("eps").setAttribute("aria-valuetext",eps.toFixed(3));
+ $("departure").value="Label "+labels[phase];
+ [...$("phases").children].forEach((el,i)=>el.setAttribute("aria-pressed",i===phase));
+ result=pair(phase,gamma,eps);
+ $("check").textContent="Maximum sampled residual |gⱼ(hⱼ(u)) − hⱼ₊₁(u²)| over both curves is "+result.error.toExponential(2)+".";
+ if(!(result.error<1e-9))throw Error("Boundary equation failed");
+ draw();
+}
+function schedule(){
+ cancelAnimationFrame(pending);
+ pending=requestAnimationFrame(refresh);
+}
+labels.forEach((p,j)=>{
+ const b=document.createElement("button");
+ b.textContent=j;b.title="Departure label "+p;
+ b.onclick=()=>{phase=j;schedule()};
+ $("phases").appendChild(b);
+});
+$("eps").oninput=$("freq").onchange=schedule;
+$("probe").oninput=draw;
+$("peak").onclick=()=>{$("probe").value=result.peak;draw()};
+$("step").onclick=()=>{
+ phase=(phase+1)%5;
+ $("probe").value=2*Number($("probe").value)%N;
+ schedule();
+};
+function move(event){
+ const rect=$("radial").getBoundingClientRect();
+ const x=event.clientX-rect.left;
+ $("probe").value=Math.round((x-chart.L)/(chart.R-chart.L)*N);
+ draw();
+}
+$("radial").onpointerdown=e=>{e.currentTarget.setPointerCapture(e.pointerId);move(e)};
+$("radial").onpointermove=e=>{if(e.buttons===1)move(e)};
+window.addEventListener("resize",schedule);
+refresh();
+</script>
+</body>
+</html>
