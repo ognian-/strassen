@@ -1,0 +1,257 @@
+[
+  {
+    "masks": [1, 1],
+    "differences": [1, 1],
+    "phase_max": 1,
+    "one_lost": [2, 2],
+    "periodic": {
+      "classes": 1,
+      "largest": 2,
+      "early": [1, 2, 2, 1],
+      "late": {"by_class": [1, 2, 2], "depths": [[1, 1]], "digest": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"},
+      "fixed_after": [[1, 1]]
+    },
+    "full": {
+      "classes": 1,
+      "largest": 2,
+      "early": [1, 2, 2, 1],
+      "late": {"by_class": [1, 2, 2], "depths": [[1, 1]], "digest": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"},
+      "fixed_after": [[1, 1]]
+    }
+  },
+  {
+    "masks": [1, 1],
+    "differences": [1, 1],
+    "phase_max": 2,
+    "one_lost": [2, 2],
+    "periodic": {
+      "classes": 2,
+      "largest": 2,
+      "early": [1, 4, 4, 1],
+      "late": {"by_class": [1, 4, 4], "depths": [[1, 2]], "digest": "96a296d224f285c67bee93c30f8a309157f0daa35dc5b87e410b78630a09cfc7"},
+      "fixed_after": [[1, 2]]
+    },
+    "full": {
+      "classes": 3,
+      "largest": 2,
+      "early": [1, 4, 4, 1],
+      "late": {"by_class": [1, 2, 2], "depths": [[0, 2], [1, 1]], "digest": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"},
+      "fixed_after": [[0, 2], [1, 1]]
+    },
+    "periodic_damaged": {"early": [1, 4, 4, 1], "late": {"by_class": [1, 4, 4], "depths": [[1, 2]], "digest": "9dcf97a184f32623d11a73124ceb99a5709b083721e878a16d78f596718ba7b2"}}
+  },
+  {
+    "masks": [3, 1],
+    "differences": [7, 2],
+    "phase_max": 1,
+    "one_lost": [6, 2],
+    "periodic": {
+      "classes": 2,
+      "largest": 6,
+      "early": [3, 20, 20, 13],
+      "late": {"by_class": [3, 18, 18], "depths": [[1, 1], [3, 1]], "digest": "116216cc383a277aa02f9eb57fad00f56ee27b6dfa9c558396a6a6fb9e67ba39"},
+      "fixed_after": [[1, 1], [3, 1]]
+    },
+    "full": {
+      "classes": 4,
+      "largest": 2,
+      "early": [1, 8, 8, 7],
+      "late": {"by_class": [1, 8, 8], "depths": [[1, 4]], "digest": "76cc5805dab9b4eacefdb477f498020fd82bccdbc9c6a2d9ce10586ac85512b4"},
+      "fixed_after": [[1, 4]]
+    }
+  },
+  {
+    "masks": [3, 2],
+    "differences": [7, 3],
+    "phase_max": 6,
+    "one_lost": [4, 4],
+    "periodic": {
+      "classes": 4,
+      "largest": 8,
+      "early": [3, 48, 48, 33],
+      "late": {"by_class": [3, 36, 36], "depths": [[1, 2], [2, 1], [3, 1]], "digest": "4abb560673caa0eb644309bf7152b15d5c0946d1ef89c676f617f5165c272f32"},
+      "fixed_after": [[1, 2], [2, 1], [3, 1]]
+    },
+    "full": {
+      "classes": 10,
+      "largest": 2,
+      "early": [2, 32, 32, 13],
+      "late": {"by_class": [1, 12, 12], "depths": [[0, 4], [1, 6]], "digest": "f117822a51e0d16a6fe1362da507dcff756049c3298f5f08ec834a4cbe204480"},
+      "fixed_after": [[0, 4], [1, 6]]
+    },
+    "periodic_damaged": {"early": [3, 48, 48, 33], "late": {"by_class": [3, 36, 36], "depths": [[1, 2], [2, 1], [3, 1]], "digest": "32f68c5cf9d967d9eac512e3d30d659b445ee783f585a4a9e0857bfd3a1f1660"}}
+  },
+  {
+    "masks": [5, 1],
+    "differences": [31, 4],
+    "phase_max": 1,
+    "one_lost": [10, 2],
+    "periodic": {
+      "classes": 4,
+      "largest": 10,
+      "early": [4, 128, 128, 151],
+      "late": {"by_class": [4, 104, 104], "depths": [[1, 1], [4, 3]], "digest": "4cb9879a21610b817aa4d657f00bbfcc576e34cf5618d93b0c0f7dda56994be1"},
+      "fixed_after": [[1, 1], [4, 1], [5, 2]]
+    },
+    "full": {
+      "classes": 16,
+      "largest": 2,
+      "early": [1, 32, 32, 49],
+      "late": {"by_class": [1, 32, 32], "depths": [[1, 16]], "digest": "86df638589360563c73f1d06f19294a906b9f5e85427bb9621ecdcfa31c5a06c"},
+      "fixed_after": [[1, 16]]
+    }
+  },
+  {
+    "masks": [5, 3],
+    "differences": [31, 7],
+    "phase_max": 14,
+    "one_lost": [6, 6],
+    "periodic": {
+      "classes": 8,
+      "largest": 12,
+      "early": [5, 272, 272, 353],
+      "late": {"by_class": [5, 216, 216], "depths": [[1, 2], [3, 2], [4, 2], [5, 2]], "digest": "9cd17caf0308e1c8247332e8963423c45c2782f7f580437279f5b3c7b37c660d"},
+      "fixed_after": [[1, 2], [3, 2], [5, 4]]
+    },
+    "full": {
+      "classes": 36,
+      "largest": 2,
+      "early": [3, 192, 192, 127],
+      "late": {"by_class": [1, 56, 56], "depths": [[0, 8], [1, 28]], "digest": "6e4d63a574dfb3cd752ca48db075d17767aa8f3aa03dd628aaef82e2c616d9ab"},
+      "fixed_after": [[0, 8], [1, 28]]
+    },
+    "periodic_damaged": {"early": [5, 272, 272, 353], "late": {"by_class": [5, 216, 216], "depths": [[1, 2], [3, 2], [4, 2], [5, 2]], "digest": "a9b6a0cf437263183b372012254a87ee0a73911e938bb442670e0f48686bc37a"}}
+  },
+  {
+    "masks": [7, 1],
+    "differences": [127, 8],
+    "phase_max": 1,
+    "one_lost": [14, 2],
+    "periodic": {
+      "classes": 9,
+      "largest": 28,
+      "early": [6, 624, 624, 1387],
+      "late": {"by_class": [6, 522, 522], "depths": [[1, 1], [4, 6], [5, 1], [6, 1]], "digest": "0b796cdcbdeff640dfc751c89f8691085e93bfc84d745fa3e6554f377dffbe89"},
+      "fixed_after": [[1, 1], [5, 3], [6, 1], [7, 4]]
+    },
+    "full": {
+      "classes": 64,
+      "largest": 2,
+      "early": [1, 128, 128, 343],
+      "late": {"by_class": [1, 128, 128], "depths": [[1, 64]], "digest": "f22c64bcd098012b86ab1e0aa5859b4f30f08cc488881beae238ee05142df817"},
+      "fixed_after": [[1, 64]]
+    }
+  },
+  {
+    "masks": [7, 4],
+    "differences": [127, 15],
+    "phase_max": 30,
+    "one_lost": [8, 8],
+    "periodic": {
+      "classes": 18,
+      "largest": 32,
+      "early": [7, 1472, 1472, 3825],
+      "late": {"by_class": [7, 1080, 1080], "depths": [[1, 2], [2, 1], [3, 3], [4, 8], [5, 1], [7, 3]], "digest": "dd843781491fd813d06f752ebac9102a189d7c8885fb8773dad02aa66490e022"},
+      "fixed_after": [[1, 2], [2, 1], [3, 1], [4, 2], [5, 6], [6, 3], [7, 3]]
+    },
+    "full": {
+      "classes": 136,
+      "largest": 2,
+      "early": [4, 896, 1024, 1105],
+      "late": {"by_class": [1, 240, 240], "depths": [[0, 16], [1, 120]], "digest": "41e7aa1d71fee1ceeb2b22a20b1f27e4d6ca25f86ae0a88b0c0fe506ef49792d"},
+      "fixed_after": [[0, 16], [1, 120]]
+    },
+    "periodic_damaged": {
+      "early": [7, 1472, 1472, 3825],
+      "late": {"by_class": [7, 1080, 1080], "depths": [[1, 2], [2, 1], [3, 3], [4, 8], [5, 1], [7, 3]], "digest": "a644bb93749e76339fa4c4bdd57efcefc3fd5be511f5ddf5ee3479c1b683e113"}
+    }
+  },
+  {
+    "masks": [9, 1],
+    "differences": [511, 16],
+    "phase_max": 1,
+    "one_lost": [18, 2],
+    "periodic": {
+      "classes": 23,
+      "largest": 36,
+      "early": [8, 3216, 3216, 13159],
+      "late": {"by_class": [8, 2420, 2420], "depths": [[1, 1], [3, 1], [5, 13], [6, 7], [8, 1]], "digest": "b7d4b3b25c81cf2e92084f33e2c843f0a96d04d241453dd08b71781f277e9b44"},
+      "fixed_after": [[1, 1], [3, 1], [5, 3], [6, 7], [7, 3], [8, 1], [9, 7]]
+    },
+    "full": {
+      "classes": 256,
+      "largest": 2,
+      "early": [1, 512, 512, 2401],
+      "late": {"by_class": [1, 512, 512], "depths": [[1, 256]], "digest": "3c19d8456934d233301958b6567721a506c6a9a9e8b1d31e5ecf0e99ecaa442d"},
+      "fixed_after": [[1, 256]]
+    }
+  },
+  {
+    "masks": [9, 5],
+    "differences": [511, 31],
+    "phase_max": 62,
+    "one_lost": [10, 10],
+    "periodic": {
+      "classes": 44,
+      "largest": 40,
+      "early": [9, 7216, 7216, 36865],
+      "late": {"by_class": [9, 4968, 4968], "depths": [[1, 2], [4, 6], [5, 22], [6, 12], [9, 2]], "digest": "be5f8b68b8114648ab4426c43cf7bf7a30cf49b4557c1568037309c076c8d29b"},
+      "fixed_after": [[1, 2], [4, 2], [5, 10], [6, 4], [7, 8], [8, 12], [9, 6]]
+    },
+    "full": {
+      "classes": 528,
+      "largest": 2,
+      "early": [5, 3840, 5120, 9031],
+      "late": {"by_class": [1, 992, 992], "depths": [[0, 32], [1, 496]], "digest": "4e0c1135bfedd7fc31a1a3f17ea151c92f191d65db523d58042e53ca84b2a255"},
+      "fixed_after": [[0, 32], [1, 496]]
+    },
+    "periodic_damaged": {
+      "early": [9, 7216, 7216, 36865],
+      "late": {"by_class": [9, 4968, 4968], "depths": [[1, 2], [4, 6], [5, 22], [6, 12], [9, 2]], "digest": "79b7b777b6be241596ed03cc5436a07fc4550b869442dc2f8e31816bb697130d"}
+    }
+  },
+  {
+    "masks": [11, 1],
+    "differences": [2047, 32],
+    "phase_max": 1,
+    "one_lost": [22, 2],
+    "periodic": {
+      "classes": 63,
+      "largest": 44,
+      "early": [10, 15032, 15032, 120407],
+      "late": {"by_class": [10, 10712, 10712], "depths": [[1, 1], [5, 25], [6, 36], [10, 1]], "digest": "061d3dfbe15fb1a88e5aa26de0fce3f3a6a6a210070d5fc8144a634860d5a8ee"},
+      "fixed_after": [[1, 1], [5, 5], [6, 5], [7, 20], [8, 10], [9, 5], [10, 1], [11, 16]]
+    },
+    "full": {
+      "classes": 1024,
+      "largest": 2,
+      "early": [1, 2048, 2048, 16807],
+      "late": {"by_class": [1, 2048, 2048], "depths": [[1, 1024]], "digest": "9e7b399d85fd560fa8e95d0dfd857042b9475f739dcb36fbca4f8329f77dd71d"},
+      "fixed_after": [[1, 1024]]
+    }
+  },
+  {
+    "masks": [11, 6],
+    "differences": [2047, 63],
+    "phase_max": 126,
+    "one_lost": [12, 12],
+    "periodic": {
+      "classes": 118,
+      "largest": 96,
+      "early": [11, 34144, 34144, 353729],
+      "late": {"by_class": [11, 22268, 22268], "depths": [[1, 2], [2, 1], [3, 3], [4, 5], [5, 39], [6, 57], [7, 6], [8, 2], [11, 3]], "digest": "19ed65f829f753c868037242d6f3d9578cb74d358418b5a78937e065c2ff08f3"},
+      "fixed_after": [[1, 2], [2, 1], [3, 3], [4, 1], [5, 8], [6, 19], [7, 9], [8, 49], [9, 15], [10, 6], [11, 5]]
+    },
+    "full": {
+      "classes": 2080,
+      "largest": 2,
+      "early": [6, 15872, 24576, 70993],
+      "late": {"by_class": [1, 4032, 4032], "depths": [[0, 64], [1, 2016]], "digest": "12b36a07ba03c374f3a6137ebfbcea7581b3eb9f3dd501e35c6be64586ae24a0"},
+      "fixed_after": [[0, 64], [1, 2016]]
+    },
+    "periodic_damaged": {
+      "early": [11, 34240, 34240, 353729],
+      "late": {"by_class": [11, 22268, 22268], "depths": [[1, 2], [2, 1], [3, 3], [4, 5], [5, 39], [6, 57], [7, 6], [8, 2], [11, 3]], "digest": "2bda02cfa3f3c41b9cc5df59aeb4498003f7f0fa3f19e7286405789b77138008"}
+    }
+  }
+]

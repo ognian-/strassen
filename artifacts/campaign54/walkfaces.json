@@ -1,0 +1,44 @@
+{
+  "face_hist": [
+    [1, 1, "012", 5, [6]],
+    [2, 2, "001212", 90, [18, 72]],
+    [3, 4, "001120212", 1749, [78, 594, 954, 54]],
+    [4, 5, "000112021212", 36750, [570, 3888, 14328, 13776, 2088]],
+    [5, 7, "000112021120212", 811733, [4626, 32400, 134190, 306090, 223560, 54270, 1620]],
+    [6, 9, "000111202021120212", 18540522, [40626, 301392, 1296558, 3853656, 6276528, 4062690, 1225368, 94446, 1872]],
+    [7, 10, "000011120202112021212", 433742165, [367758, 3018204, 13330800, 43686594, 99860544, 128803752, 79801680, 26572518, 3475962, 155148]]
+  ],
+  "lower": [4, 5, 7, 9, 10, 12, 14, 16, 17, 19, 21, 23, 25, 26, 28, 30, 32, 34, 36, 37, 39, 41, 43, 45, 47, 49, 50, 52, 54, 56, 58, 60, 62, 64, 65, 67, 69, 71, 73, 75, 77, 79, 81],
+  "counts": [[6, 6, [[1, 6]]], [90, 75, [[1, 18], [2, 72]]], [1680, 1216, [[1, 78], [2, 594], [3, 954], [4, 54]]], [34650, 23475, [[1, 570], [2, 3888], [3, 14328], [4, 13776], [5, 2088]]]],
+  "losses": [
+    [[[1, false, false], 6], [[2, true, true], 15]],
+    [[[1, false, false], 18], [[1, true, false], 6], [[2, false, false], 63], [[2, true, true], 213]],
+    [[[1, false, false], 30], [[1, true, true], 24], [[2, false, false], 255], [[2, true, true], 1176]]
+  ],
+  "sides": [
+    {"size": 1, "free": false, "compulsory": 0, "flexible": 6, "omissions": [1, 6], "through_six_losses": [5, 6, 11, 12, 17, 18, 23]},
+    {"size": 1, "free": true, "compulsory": 0, "flexible": 6, "omissions": [1, 6], "through_six_losses": [5, 6, 11, 12, 17, 18, 23]},
+    {"size": 2, "free": false, "compulsory": 6, "flexible": 18, "omissions": [1, 18, 63, 16], "through_six_losses": [21, 30, 51, 60, 81, 90, 111]},
+    {"size": 2, "free": true, "compulsory": 0, "flexible": 24, "omissions": [1, 24, 63, 16], "through_six_losses": [21, 24, 45, 48, 69, 72, 93]},
+    {"size": 3, "free": false, "compulsory": 24, "flexible": 30, "omissions": [1, 30, 255, 580, 255, 30, 1], "through_six_losses": [48, 78, 126, 156, 204, 234, 282]},
+    {"size": 3, "free": true, "compulsory": 24, "flexible": 30, "omissions": [1, 30, 255, 580, 255, 30, 1], "through_six_losses": [48, 78, 126, 156, 204, 234, 282]},
+    {"size": 4, "free": false, "compulsory": 54, "flexible": 42, "omissions": [1, 42, 567, 2828, 5103, 3402, 729], "through_six_losses": [90, 150, 240, 300, 390, 450, 540]},
+    {"size": 4, "free": true, "compulsory": 54, "flexible": 42, "omissions": [1, 42, 567, 2828, 5103, 3402, 729], "through_six_losses": [90, 150, 240, 300, 390, 450, 540]},
+    {"size": 5, "free": false, "compulsory": 96, "flexible": 54, "omissions": [1, 54, 999, 7668, 24975, 33750, 15625], "through_six_losses": [144, 246, 390, 492, 636, 738, 882]},
+    {"size": 5, "free": true, "compulsory": 96, "flexible": 54, "omissions": [1, 54, 999, 7668, 24975, 33750, 15625], "through_six_losses": [144, 246, 390, 492, 636, 738, 882]},
+    {"size": 6, "free": false, "compulsory": 150, "flexible": 66, "omissions": [1, 66, 1551, 16060, 75999, 158466, 117649], "through_six_losses": [210, 366, 576, 732, 942, 1098, 1308]},
+    {"size": 6, "free": true, "compulsory": 150, "flexible": 66, "omissions": [1, 66, 1551, 16060, 75999, 158466, 117649], "through_six_losses": [210, 366, 576, 732, 942, 1098, 1308]},
+    {"size": 7, "free": false, "compulsory": 216, "flexible": 78, "omissions": [1, 78, 2223, 28964, 180063, 511758, 531441], "through_six_losses": [288, 510, 798, 1020, 1308, 1530, 1818]},
+    {"size": 7, "free": true, "compulsory": 216, "flexible": 78, "omissions": [1, 78, 2223, 28964, 180063, 511758, 531441], "through_six_losses": [288, 510, 798, 1020, 1308, 1530, 1818]},
+    {"size": 8, "free": false, "compulsory": 294, "flexible": 90, "omissions": [1, 90, 3015, 47340, 364815, 1317690, 1771561], "through_six_losses": [378, 678, 1056, 1356, 1734, 2034, 2412]},
+    {"size": 8, "free": true, "compulsory": 294, "flexible": 90, "omissions": [1, 90, 3015, 47340, 364815, 1317690, 1771561], "through_six_losses": [378, 678, 1056, 1356, 1734, 2034, 2412]},
+    {"size": 9, "free": false, "compulsory": 384, "flexible": 102, "omissions": [1, 102, 3927, 72148, 663663, 2913222, 4826809], "through_six_losses": [480, 870, 1350, 1740, 2220, 2610, 3090]},
+    {"size": 9, "free": true, "compulsory": 384, "flexible": 102, "omissions": [1, 102, 3927, 72148, 663663, 2913222, 4826809], "through_six_losses": [480, 870, 1350, 1740, 2220, 2610, 3090]},
+    {"size": 10, "free": false, "compulsory": 486, "flexible": 114, "omissions": [1, 114, 4959, 104348, 1115775, 5771250, 11390625], "through_six_losses": [594, 1086, 1680, 2172, 2766, 3258, 3852]},
+    {"size": 10, "free": true, "compulsory": 486, "flexible": 114, "omissions": [1, 114, 4959, 104348, 1115775, 5771250, 11390625], "through_six_losses": [594, 1086, 1680, 2172, 2766, 3258, 3852]},
+    {"size": 11, "free": false, "compulsory": 600, "flexible": 126, "omissions": [1, 126, 6111, 144900, 1766079, 10523646, 24137569], "through_six_losses": [720, 1326, 2046, 2652, 3372, 3978, 4698]},
+    {"size": 11, "free": true, "compulsory": 600, "flexible": 126, "omissions": [1, 126, 6111, 144900, 1766079, 10523646, 24137569], "through_six_losses": [720, 1326, 2046, 2652, 3372, 3978, 4698]},
+    {"size": 12, "free": false, "compulsory": 726, "flexible": 138, "omissions": [1, 138, 7383, 194764, 2665263, 17984298, 47045881], "through_six_losses": [858, 1590, 2448, 3180, 4038, 4770, 5628]},
+    {"size": 12, "free": true, "compulsory": 726, "flexible": 138, "omissions": [1, 138, 7383, 194764, 2665263, 17984298, 47045881], "through_six_losses": [858, 1590, 2448, 3180, 4038, 4770, 5628]}
+  ]
+}
