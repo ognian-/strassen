@@ -1,0 +1,154 @@
+{
+  "closed": [
+    {
+      "k": 1,
+      "coefficients": [1],
+      "slots": 2,
+      "digits_degree": 1,
+      "inverse_degree": 1,
+      "half_turn_classes": 2,
+      "hidden_last": [[1, 2]],
+      "adjacent_changes": [[1, 2]],
+      "repeat_classes": 1,
+      "example": [0, 1]
+    },
+    {
+      "k": 2,
+      "coefficients": [2, 1],
+      "slots": 4,
+      "digits_degree": 1,
+      "inverse_degree": 1,
+      "half_turn_classes": 3,
+      "hidden_last": [[1, 2], [2, 2]],
+      "adjacent_changes": [[1, 2], [2, 2]],
+      "repeat_classes": 2,
+      "example": [0, 2]
+    },
+    {
+      "k": 3,
+      "coefficients": [4, 2, 5],
+      "slots": 8,
+      "digits_degree": 1,
+      "inverse_degree": 1,
+      "half_turn_classes": 5,
+      "hidden_last": [[1, 2], [2, 4], [3, 2]],
+      "adjacent_changes": [[2, 6], [3, 2]],
+      "repeat_classes": 4,
+      "example": [0, 5]
+    },
+    {
+      "k": 4,
+      "coefficients": [8, 4, 10, 9],
+      "slots": 16,
+      "digits_degree": 1,
+      "inverse_degree": 1,
+      "half_turn_classes": 9,
+      "hidden_last": [[1, 2], [2, 6], [3, 6], [4, 2]],
+      "adjacent_changes": [[2, 12], [3, 2], [4, 2]],
+      "repeat_classes": 8,
+      "example": [0, 9]
+    },
+    {
+      "k": 5,
+      "coefficients": [16, 8, 20, 18, 5],
+      "slots": 32,
+      "digits_degree": 3,
+      "inverse_degree": 3,
+      "half_turn_classes": 17,
+      "hidden_last": [[1, 2], [2, 8], [3, 12], [4, 8], [5, 2]],
+      "adjacent_changes": [[3, 20], [4, 10], [5, 2]],
+      "repeat_classes": 16,
+      "example": [0, 22]
+    },
+    {
+      "k": 6,
+      "coefficients": [32, 16, 40, 36, 10, 1],
+      "slots": 64,
+      "digits_degree": 3,
+      "inverse_degree": 3,
+      "half_turn_classes": 33,
+      "hidden_last": [[1, 2], [2, 10], [3, 20], [4, 20], [5, 10], [6, 2]],
+      "adjacent_changes": [[1, 32], [4, 20], [5, 10], [6, 2]],
+      "repeat_classes": 32,
+      "example": [0, 32]
+    },
+    {
+      "k": 7,
+      "coefficients": [64, 32, 80, 72, 20, 2, 109],
+      "slots": 128,
+      "digits_degree": 5,
+      "inverse_degree": 5,
+      "half_turn_classes": 65,
+      "hidden_last": [[1, 2], [2, 12], [3, 30], [4, 40], [5, 30], [6, 12], [7, 2]],
+      "adjacent_changes": [[2, 32], [3, 16], [4, 32], [5, 32], [6, 14], [7, 2]],
+      "repeat_classes": 64,
+      "example": [0, 80]
+    },
+    {
+      "k": 8,
+      "coefficients": [128, 64, 160, 144, 40, 4, 218, 233],
+      "slots": 256,
+      "digits_degree": 5,
+      "inverse_degree": 5,
+      "half_turn_classes": 129,
+      "hidden_last": [[1, 2], [2, 14], [3, 42], [4, 70], [5, 70], [6, 42], [7, 14], [8, 2]],
+      "adjacent_changes": [[3, 32], [4, 144], [5, 40], [6, 32], [7, 6], [8, 2]],
+      "repeat_classes": 128,
+      "example": [0, 159]
+    },
+    {
+      "k": 9,
+      "coefficients": [256, 128, 320, 288, 80, 8, 436, 466, 309],
+      "slots": 512,
+      "digits_degree": 7,
+      "inverse_degree": 7,
+      "half_turn_classes": 257,
+      "hidden_last": [[1, 2], [2, 16], [3, 56], [4, 112], [5, 140], [6, 112], [7, 56], [8, 16], [9, 2]],
+      "adjacent_changes": [[3, 64], [4, 192], [5, 48], [6, 72], [7, 104], [8, 30], [9, 2]],
+      "repeat_classes": 256,
+      "example": [0, 375]
+    },
+    {
+      "k": 10,
+      "coefficients": [512, 256, 640, 576, 160, 16, 872, 932, 618, 913],
+      "slots": 1024,
+      "digits_degree": 7,
+      "inverse_degree": 7,
+      "half_turn_classes": 513,
+      "hidden_last": [[1, 2], [2, 18], [3, 72], [4, 168], [5, 252], [6, 252], [7, 168], [8, 72], [9, 18], [10, 2]],
+      "adjacent_changes": [[4, 320], [5, 352], [6, 160], [7, 128], [8, 48], [9, 14], [10, 2]],
+      "repeat_classes": 512,
+      "example": [0, 575]
+    },
+    {
+      "k": 11,
+      "coefficients": [1024, 512, 1280, 1152, 320, 32, 1744, 1864, 1236, 1826, 701],
+      "slots": 2048,
+      "digits_degree": 9,
+      "inverse_degree": 9,
+      "half_turn_classes": 1025,
+      "hidden_last": [[1, 2], [2, 20], [3, 90], [4, 240], [5, 420], [6, 504], [7, 420], [8, 240], [9, 90], [10, 20], [11, 2]],
+      "adjacent_changes": [[4, 128], [5, 448], [6, 576], [7, 464], [8, 328], [9, 84], [10, 18], [11, 2]],
+      "repeat_classes": 1024,
+      "example": [0, 1388]
+    },
+    {
+      "k": 12,
+      "coefficients": [2048, 1024, 2560, 2304, 640, 64, 3488, 3728, 2472, 3652, 1402, 1145],
+      "slots": 4096,
+      "digits_degree": 10,
+      "inverse_degree": 10,
+      "half_turn_classes": 2049,
+      "hidden_last": [[1, 2], [2, 22], [3, 110], [4, 330], [5, 660], [6, 924], [7, 924], [8, 660], [9, 330], [10, 110], [11, 22], [12, 2]],
+      "adjacent_changes": [[4, 768], [5, 640], [6, 960], [7, 704], [8, 560], [9, 320], [10, 120], [11, 22], [12, 2]],
+      "repeat_classes": 2048,
+      "example": [0, 2402]
+    }
+  ],
+  "unrestricted": [
+    {"multisets": 3, "assignments": 4, "uniform": 2},
+    {"multisets": 21, "assignments": 81, "uniform": 16},
+    {"multisets": 220, "assignments": 4096, "uniform": 288},
+    {"multisets": 3060, "assignments": 390625, "uniform": 9216}
+  ]
+}
