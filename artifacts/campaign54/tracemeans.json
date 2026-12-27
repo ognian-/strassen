@@ -1,0 +1,49 @@
+{
+  "K": 320,
+  "series_tail": "1.5747819547e-7",
+  "critical_limit": "0.39243610782",
+  "strong_limit": "0.25386471865",
+  "rows": [
+    {"depth": 2, "critical_norm2": "1.6524052997", "half_squared": "0.11738342056", "half_scaled": "0.16272797401", "square_squared": "0.2547727814", "strong_scaled": "0.24966826064", "reads_half": 1},
+    {"depth": 4, "critical_norm2": "2.515465304", "half_squared": "0.08329512854", "half_scaled": "0.23094313401", "square_squared": "0.35383158082", "strong_scaled": "0.25284352136", "reads_half": 2},
+    {"depth": 8, "critical_norm2": "4.2786636213", "half_squared": "0.052477760921", "half_scaled": "0.2909984962", "square_squared": "0.4201295183", "strong_scaled": "0.25380172187", "reads_half": 5},
+    {"depth": 12, "critical_norm2": "6.0437367258", "half_squared": "0.038290871836", "half_scaled": "0.31849451825", "square_squared": "0.44508634637", "strong_scaled": "0.25386078487", "reads_half": 15},
+    {"depth": 16, "critical_norm2": "7.8088214772", "half_squared": "0.030140179404", "half_scaled": "0.33426528601", "square_squared": "0.45816172928", "strong_scaled": "0.2538644728", "reads_half": 58},
+    {
+      "depth": 20,
+      "critical_norm2": "9.5739062782",
+      "half_squared": "0.024849843211",
+      "half_scaled": "0.34449197518",
+      "square_squared": "0.46620838946",
+      "strong_scaled": "0.25386470329",
+      "reads_half": 229
+    },
+    {
+      "depth": 32,
+      "critical_norm2": "14.869160682",
+      "half_squared": "0.016277555094",
+      "half_scaled": "0.36104772544",
+      "square_squared": "0.47857247164",
+      "strong_scaled": "0.25386471865",
+      "reads_half": null
+    },
+    {
+      "depth": 64,
+      "critical_norm2": "28.989839092",
+      "half_squared": "0.0084779858789",
+      "half_scaled": "0.37609548856",
+      "square_squared": "0.48915477304",
+      "strong_scaled": "0.25386471865",
+      "reads_half": null
+    },
+    {
+      "depth": 128,
+      "critical_norm2": "57.231195911",
+      "half_squared": "0.0043291453855",
+      "half_scaled": "0.38409406953",
+      "square_squared": "0.49454395729",
+      "strong_scaled": "0.25386471865",
+      "reads_half": null
+    }
+  ]
+}
