@@ -177,3 +177,7 @@ Keep multiplicities, simultaneous width, named interventions and the same contac
 ### Geometric compression on resumption
 
 Adopt [the 56th assignment](../campaign54_plan.md#geometric-compression) with the [predeclared splits, instruments and forecasts](compression_plan.md). No held file has been scored for this study. Keep the five pilot checks as calibration. In particular a smaller sum of address lengths does not establish a smaller file.
+
+### The forest instrument
+
+Keep the formal positive definite six-axis class and allow zero, one or two edges. First recover the whole partition detected by the binary tests. Determine fixed and adaptive costs, truthful and with one incorrect bit. Expect a strict fixed/adaptive gap with a lie. Test the analogous promise of exactly two edges. Then price pair **magnitudes** given the partition using the same two fault budgets independently. Keep the known-scalar promise separate. For a missed calibration consider a missing or corrupted single increase before reading the pair panel. Give a robust decoding criterion for the entire labelled model. Ask if reliable pairs make repetition of the suspect reading dispensable, including one further bad pair reading. Record preconditions on the use of each instrument.
