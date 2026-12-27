@@ -21,6 +21,13 @@ PANELS = tuple(
 # Earlier campaign archives remain read-only. These dependencies refer
 # specifically to the LIV --inputs directory for a fresh run.
 REQUIRES = {
+    "stars": ("intact",),
+    "starcounts": ("intact",),
+    "ordertrace": ("orderpeak", "blockexposure"),
+    "orderpeak": ("blockexposure",),
+    "blockexposure": ("intact", "twoheight"),
+    "twoheight": ("exposure", "intact"),
+    "exposure": ("fourteen", "intact"),
     "involutions": ("framepairs",),
     "writeroutes": ("writecensus", "writeplans", "onerow"),
     "writecensus": ("writeplans", "projectbills"),
