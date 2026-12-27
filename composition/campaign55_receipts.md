@@ -1,0 +1,11 @@
+# LV · A count receipt at the second reset
+
+[Three prices](campaign54_renewals.md) · [Client and original rules](campaign53_renewals.md) · [Scope](campaign55_plan.md)
+
+## Choice before the calculation
+
+Follow all four original reads, the first two disjoint. Only reads three and four can reset. At the second reset, let the last logical count on $x$ use one earlier **paid count** on $y$. Both questions must satisfy the original splitting and variable-position restrictions where they occur. If $y$ is a proper subset of $x$, only count the difference $z=x\setminus y$, then add the registered $y$ answer. If $x$ is a proper subset of $y$, allow subtraction by counting $z=y\setminus x$ on ordinary positions. In both cases $z$ must itself be a legal varying count, with the original compulsory digit exception, and must be smaller than $x$. Charge $|z|$ instead of $|x|$ contacts. Setup, quota, certificates, overlap and mark prices remain on the logical instruction $x$. Thus a receipt authorizes a repeated request without pretending to have read a new position twice. Reading exactly the same mask again would have only one answer on that branch.
+
+Compare no receipts, the previous receipt alone (its address is still in the reset register), and any named receipt. In this last model a node may select the old instruction by its ordinal in the route. Count the disclosure between the two games at zero, then one unit at its actual branch. Compare receipt retrieval tolls zero through two, the last covering a fixed-width ordinal. The controller already sees the answer history and all installed instructions. The only new right is to have a named paid answer honored by the physical reader. An anonymous token entitling the user to redeem *any* of three past answers for free would already confer this right.
+
+Use the original masks, the one-digit deletion, all masks giving the original child sets, and unrestricted trees. Test all seven mark allowances and the old release, waiver and preload prices under the original 18-unit path cap. Seek the first nonnegative integer tariffs in LIV order and check continuous boundaries. I expect at least one price change upon reuse in the full model. Identity of a pre-reset count might matter even if a last-answer receipt costs nothing. Any stronger operational interpretation would require its own read and storage rules.
