@@ -1,0 +1,458 @@
+{
+  "a": {
+    "filetrial": {
+      "Raw": {
+        "before_kib": 23944,
+        "NativeRaw/0": {
+          "encode": 0.00022188104048836976,
+          "first_encode": 6.6350039560347795e-06,
+          "sweep": 0.00033314398024231195,
+          "first_sweep": 5.237990990281105e-06,
+          "lookup": 0.0009955849527614191,
+          "first_lookup": 1.9625003915280104e-05,
+          "encode_traced": 17208,
+          "decode_traced": 17208
+        },
+        "Raw/0": {
+          "encode": 0.0003047219797736034,
+          "first_encode": 6.14600139670074e-06,
+          "sweep": 0.0006231960869627073,
+          "first_sweep": 1.63429940585047e-05,
+          "lookup": 0.006277888867771253,
+          "first_lookup": 8.527599857188761e-05,
+          "encode_traced": 33837,
+          "decode_traced": 35072
+        },
+        "Raw/64": {
+          "encode": 0.0003017210401594639,
+          "first_encode": 3.912005922757089e-06,
+          "sweep": 0.0005924609140492976,
+          "first_sweep": 7.1929971454665065e-06,
+          "lookup": 0.0060675300628645346,
+          "first_lookup": 7.710499630775303e-05,
+          "encode_traced": 33837,
+          "decode_traced": 35072
+        },
+        "Raw/256": {
+          "encode": 0.00030184902425389737,
+          "first_encode": 3.7709978641942143e-06,
+          "sweep": 0.0006262650131247938,
+          "first_sweep": 6.704998668283224e-06,
+          "lookup": 0.006165172933833674,
+          "first_lookup": 7.724399620201439e-05,
+          "encode_traced": 33837,
+          "decode_traced": 35072
+        },
+        "after_kib": 23944
+      },
+      "Gzip": {
+        "before_kib": 25216,
+        "NativeGzip/0": {
+          "encode": 0.018889414001023397,
+          "first_encode": 0.00015728299331385642,
+          "sweep": 0.0039692150021437556,
+          "first_sweep": 7.626699516549706e-05,
+          "lookup": 0.35755728399090003,
+          "first_lookup": 0.0034017590078292415,
+          "encode_traced": 300977,
+          "decode_traced": 92491
+        },
+        "Gzip/0": {
+          "encode": 0.018725982066825964,
+          "first_encode": 0.0001508570130681619,
+          "sweep": 0.004734192028990947,
+          "first_sweep": 5.349799175746739e-05,
+          "lookup": 0.40494368791405577,
+          "first_lookup": 0.0036901340063195676,
+          "encode_traced": 300960,
+          "decode_traced": 95854
+        },
+        "Gzip/64": {
+          "encode": 0.47131749098480213,
+          "first_encode": 0.004704649007180706,
+          "sweep": 0.14828952596872114,
+          "first_sweep": 0.0014385899994522333,
+          "lookup": 0.24165720304881688,
+          "first_lookup": 0.003076438995776698,
+          "encode_traced": 316741,
+          "decode_traced": 102011
+        },
+        "Gzip/256": {
+          "encode": 0.13273266796022654,
+          "first_encode": 0.0014324450021376833,
+          "sweep": 0.041253707982832566,
+          "first_sweep": 0.0003926470089936629,
+          "lookup": 0.25423352704092395,
+          "first_lookup": 0.0030913849914213642,
+          "encode_traced": 308869,
+          "decode_traced": 93951
+        },
+        "after_kib": 25216
+      },
+      "Bzip2": {
+        "before_kib": 25216,
+        "NativeBzip2/0": {
+          "encode": 0.05275615712162107,
+          "first_encode": 0.0008670100069139153,
+          "sweep": 0.020885194913716987,
+          "first_sweep": 0.0003810539928963408,
+          "lookup": 2.240771263008355,
+          "first_lookup": 0.04424766699958127,
+          "encode_traced": 7553036,
+          "decode_traced": 49945
+        },
+        "Bzip2/0": {
+          "encode": 0.053190642996924,
+          "first_encode": 0.0008437530050287023,
+          "sweep": 0.022320576958009042,
+          "first_sweep": 0.0004092699964530766,
+          "lookup": 2.3085330170724774,
+          "first_lookup": 0.04437547700945288,
+          "encode_traced": 7553019,
+          "decode_traced": 52856
+        },
+        "Bzip2/64": {
+          "encode": 0.5249599200178636,
+          "first_encode": 0.005120414003613405,
+          "sweep": 0.34653989401704166,
+          "first_sweep": 0.003407206997508183,
+          "lookup": 0.5508241799252573,
+          "first_lookup": 0.006729626999003813,
+          "encode_traced": 7572000,
+          "decode_traced": 66335
+        },
+        "Bzip2/256": {
+          "encode": 0.17489564391144086,
+          "first_encode": 0.0025184070109389722,
+          "sweep": 0.10043442503956612,
+          "first_sweep": 0.0013193709892220795,
+          "lookup": 0.602789866970852,
+          "first_lookup": 0.010263666001264937,
+          "encode_traced": 7559200,
+          "decode_traced": 53764
+        },
+        "after_kib": 25216
+      },
+      "XZ": {
+        "before_kib": 25216,
+        "NativeXZ/0": {
+          "encode": 0.8051049190980848,
+          "first_encode": 0.011278320002020337,
+          "sweep": 0.009767163064680062,
+          "first_sweep": 7.438099419232458e-05,
+          "lookup": 0.983053814896266,
+          "first_lookup": 0.0048268009995808825,
+          "encode_traced": 97633314,
+          "decode_traced": 8474145
+        },
+        "XZ/0": {
+          "encode": 0.8105767090019071,
+          "first_encode": 0.01009737300046254,
+          "sweep": 0.011154273961437866,
+          "first_sweep": 7.619700045324862e-05,
+          "lookup": 1.0169103560619988,
+          "first_lookup": 0.004840000998228788,
+          "encode_traced": 97633297,
+          "decode_traced": 8476734
+        },
+        "XZ/64": {
+          "encode": 57.4725136289635,
+          "first_encode": 0.5699701230041683,
+          "sweep": 0.25370649808610324,
+          "first_sweep": 0.0021096260024933144,
+          "lookup": 0.40577277503325604,
+          "first_lookup": 0.004280501991161145,
+          "encode_traced": 97660723,
+          "decode_traced": 8486137
+        },
+        "XZ/256": {
+          "encode": 14.286344656997244,
+          "first_encode": 0.14182132099813316,
+          "sweep": 0.07262481203360949,
+          "first_sweep": 0.0006136949959909543,
+          "lookup": 0.42921611602650955,
+          "first_lookup": 0.004503017000388354,
+          "encode_traced": 97642431,
+          "decode_traced": 8477991
+        },
+        "after_kib": 37136
+      },
+      "Zstd": {
+        "before_kib": 25216,
+        "NativeZstd/0": {
+          "encode": 0.0071482560015283525,
+          "first_encode": 8.918700041249394e-05,
+          "sweep": 0.0034197070490336046,
+          "first_sweep": 4.881899803876877e-05,
+          "lookup": 0.37320535999606363,
+          "first_lookup": 0.003467410002485849,
+          "encode_traced": 19375,
+          "decode_traced": 49857
+        },
+        "Zstd/0": {
+          "encode": 0.0072347180102951825,
+          "first_encode": 5.9084995882585645e-05,
+          "sweep": 0.004125806051888503,
+          "first_sweep": 5.580400465987623e-05,
+          "lookup": 0.4173805248719873,
+          "first_lookup": 0.0037761779967695475,
+          "encode_traced": 19358,
+          "decode_traced": 53016
+        },
+        "Zstd/64": {
+          "encode": 0.035576940965256654,
+          "first_encode": 0.0015073139948071912,
+          "sweep": 0.1778171070618555,
+          "first_sweep": 0.0018046990007860586,
+          "lookup": 0.2908247600280447,
+          "first_lookup": 0.003581950004445389,
+          "encode_traced": 45036,
+          "decode_traced": 66335
+        },
+        "Zstd/256": {
+          "encode": 0.014122394015430473,
+          "first_encode": 0.00034683199191931635,
+          "sweep": 0.04964185695280321,
+          "first_sweep": 0.0004477519978536293,
+          "lookup": 0.3128414739330765,
+          "first_lookup": 0.0035267760104034096,
+          "encode_traced": 22796,
+          "decode_traced": 53689
+        },
+        "after_kib": 25216
+      },
+      "total": 95.77913659300248
+    },
+    "fileturns": {"total": 0.9871766110009048},
+    "filereport": {"total": 0.20142701698932797},
+    "filewitness": {"total": 4.42066891999275}
+  },
+  "b": {
+    "filetrial": {
+      "Raw": {
+        "before_kib": 24132,
+        "NativeRaw/0": {
+          "encode": 0.00023829810379538685,
+          "first_encode": 7.753013051114976e-06,
+          "sweep": 0.00035451290023047477,
+          "first_sweep": 5.726993549615145e-06,
+          "lookup": 0.0010379820741945878,
+          "first_lookup": 2.4793000193312764e-05,
+          "encode_traced": 17208,
+          "decode_traced": 17208
+        },
+        "Raw/0": {
+          "encode": 0.0003053480322705582,
+          "first_encode": 6.14600139670074e-06,
+          "sweep": 0.0006377859535859898,
+          "first_sweep": 1.6762001905590296e-05,
+          "lookup": 0.006268676050240174,
+          "first_lookup": 0.0001000829943222925,
+          "encode_traced": 33837,
+          "decode_traced": 35072
+        },
+        "Raw/64": {
+          "encode": 0.00030122003227006644,
+          "first_encode": 3.841007128357887e-06,
+          "sweep": 0.0005897409864701331,
+          "first_sweep": 7.752998499199748e-06,
+          "lookup": 0.006209939019754529,
+          "first_lookup": 7.857099990360439e-05,
+          "encode_traced": 33837,
+          "decode_traced": 35072
+        },
+        "Raw/256": {
+          "encode": 0.0003016440605279058,
+          "first_encode": 3.911001840606332e-06,
+          "sweep": 0.0006074090051697567,
+          "first_sweep": 6.704998668283224e-06,
+          "lookup": 0.006286838019150309,
+          "first_lookup": 7.899000775068998e-05,
+          "encode_traced": 33837,
+          "decode_traced": 35072
+        },
+        "after_kib": 24132
+      },
+      "Gzip": {
+        "before_kib": 25452,
+        "NativeGzip/0": {
+          "encode": 0.019244277937104926,
+          "first_encode": 0.00016552400484215468,
+          "sweep": 0.00401293694449123,
+          "first_sweep": 6.488300277851522e-05,
+          "lookup": 0.36459114207536913,
+          "first_lookup": 0.0033832509943749756,
+          "encode_traced": 300977,
+          "decode_traced": 92491
+        },
+        "Gzip/0": {
+          "encode": 0.019951764959841967,
+          "first_encode": 0.00017132000357378274,
+          "sweep": 0.004999105120077729,
+          "first_sweep": 6.194999150466174e-05,
+          "lookup": 0.42687468494114,
+          "first_lookup": 0.0042473970097489655,
+          "encode_traced": 300960,
+          "decode_traced": 95854
+        },
+        "Gzip/64": {
+          "encode": 0.48986510709801223,
+          "first_encode": 0.005048617007560097,
+          "sweep": 0.15373135294066742,
+          "first_sweep": 0.0015399999974761158,
+          "lookup": 0.250047099951189,
+          "first_lookup": 0.0030163759947754443,
+          "encode_traced": 316741,
+          "decode_traced": 102011
+        },
+        "Gzip/256": {
+          "encode": 0.133482971941703,
+          "first_encode": 0.0015888189955148846,
+          "sweep": 0.04188074203557335,
+          "first_sweep": 0.0003934859996661544,
+          "lookup": 0.25320308603113517,
+          "first_lookup": 0.003232394010410644,
+          "encode_traced": 308869,
+          "decode_traced": 93951
+        },
+        "after_kib": 25452
+      },
+      "Bzip2": {
+        "before_kib": 25452,
+        "NativeBzip2/0": {
+          "encode": 0.05176098892115988,
+          "first_encode": 0.0010783499892568216,
+          "sweep": 0.02107411707402207,
+          "first_sweep": 0.0004830920079257339,
+          "lookup": 2.1905854719952913,
+          "first_lookup": 0.044152403992484324,
+          "encode_traced": 7553036,
+          "decode_traced": 49945
+        },
+        "Bzip2/0": {
+          "encode": 0.0497656909719808,
+          "first_encode": 0.0008084829896688461,
+          "sweep": 0.020976200059521943,
+          "first_sweep": 0.0003987240052083507,
+          "lookup": 2.1365464789414546,
+          "first_lookup": 0.043243139996775426,
+          "encode_traced": 7553019,
+          "decode_traced": 52856
+        },
+        "Bzip2/64": {
+          "encode": 0.44405591300164815,
+          "first_encode": 0.004650172995752655,
+          "sweep": 0.2957555679604411,
+          "first_sweep": 0.0031088450050447136,
+          "lookup": 0.4654060549510177,
+          "first_lookup": 0.006229074002476409,
+          "encode_traced": 7572000,
+          "decode_traced": 66335
+        },
+        "Bzip2/256": {
+          "encode": 0.1579007449472556,
+          "first_encode": 0.0024528960057068616,
+          "sweep": 0.09026616014307365,
+          "first_sweep": 0.0010922479996224865,
+          "lookup": 0.5388437438668916,
+          "first_lookup": 0.008748877997277305,
+          "encode_traced": 7559200,
+          "decode_traced": 53764
+        },
+        "after_kib": 25452
+      },
+      "XZ": {
+        "before_kib": 25452,
+        "NativeXZ/0": {
+          "encode": 0.7788635929464363,
+          "first_encode": 0.009980948001611978,
+          "sweep": 0.009603876009350643,
+          "first_sweep": 5.531498754862696e-05,
+          "lookup": 0.9393164720240748,
+          "first_lookup": 0.004122172002098523,
+          "encode_traced": 97633314,
+          "decode_traced": 8474145
+        },
+        "XZ/0": {
+          "encode": 0.7558253880270058,
+          "first_encode": 0.009745023999130353,
+          "sweep": 0.00998157802678179,
+          "first_sweep": 7.549900328740478e-05,
+          "lookup": 0.9609192980278749,
+          "first_lookup": 0.0045700640039285645,
+          "encode_traced": 97633297,
+          "decode_traced": 8476734
+        },
+        "XZ/64": {
+          "encode": 56.92462850410084,
+          "first_encode": 0.5415872529993067,
+          "sweep": 0.24841106894018594,
+          "first_sweep": 0.0019367689965292811,
+          "lookup": 0.3906209151027724,
+          "first_lookup": 0.004040387997520156,
+          "encode_traced": 97660723,
+          "decode_traced": 8486137
+        },
+        "XZ/256": {
+          "encode": 16.085659071992268,
+          "first_encode": 0.1615859160083346,
+          "sweep": 0.08861894997244235,
+          "first_sweep": 0.0006504319899249822,
+          "lookup": 0.5260903160669841,
+          "first_lookup": 0.004917944010230713,
+          "encode_traced": 97642431,
+          "decode_traced": 8477991
+        },
+        "after_kib": 37440
+      },
+      "Zstd": {
+        "before_kib": 25452,
+        "NativeZstd/0": {
+          "encode": 0.007687425037147477,
+          "first_encode": 9.491499804425985e-05,
+          "sweep": 0.0038254920073086396,
+          "first_sweep": 4.672400245908648e-05,
+          "lookup": 0.41072388796601444,
+          "first_lookup": 0.0036540259898174554,
+          "encode_traced": 19375,
+          "decode_traced": 49857
+        },
+        "Zstd/0": {
+          "encode": 0.008321800996782258,
+          "first_encode": 6.956199649721384e-05,
+          "sweep": 0.00464388495311141,
+          "first_sweep": 5.622199387289584e-05,
+          "lookup": 0.4570557560073212,
+          "first_lookup": 0.004045695997774601,
+          "encode_traced": 19358,
+          "decode_traced": 53016
+        },
+        "Zstd/64": {
+          "encode": 0.03946396008541342,
+          "first_encode": 0.001441943008103408,
+          "sweep": 0.205768421976245,
+          "first_sweep": 0.001956253996468149,
+          "lookup": 0.3314782619709149,
+          "first_lookup": 0.004138584990869276,
+          "encode_traced": 45036,
+          "decode_traced": 66335
+        },
+        "Zstd/256": {
+          "encode": 0.016570124978898093,
+          "first_encode": 0.00042491499334573746,
+          "sweep": 0.056970440957229584,
+          "first_sweep": 0.0004860250046476722,
+          "lookup": 0.35826666600769386,
+          "first_lookup": 0.0038216450047912076,
+          "encode_traced": 22796,
+          "decode_traced": 53689
+        },
+        "after_kib": 25452
+      },
+      "total": 97.36688351799967
+    },
+    "fileturns": {"total": 0.9674846509878989},
+    "filereport": {"total": 0.20565716399869416},
+    "filewitness": {"total": 4.111845352003002}
+  }
+}
