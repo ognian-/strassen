@@ -1,0 +1,407 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One switch, two complex waves · LV</title>
+<style>
+:root{
+ --paper:#f6f5ee;--ink:#173337;--muted:#4b6264;--panel:#fffffb;--teal:#00665b;--green:#dceee5;
+ --clay:#ad4321;--peach:#fce8d7;--line:#c9d4cd;--fog:#eaf0ec;
+ font:16px/1.45 system-ui,sans-serif;font-variant-numeric:tabular-nums;color:var(--ink);background:var(--paper)
+}
+*{box-sizing:border-box}
+body{max-width:1160px;margin:auto;padding:clamp(14px,2.4vw,28px)}
+h1,h2,p{margin:0}
+h1,h2,.power{font-family:Georgia,"Times New Roman",serif;font-weight:450;line-height:1.12;letter-spacing:-.03em}
+h1{font-size:clamp(2rem,4vw,3rem);margin:.3rem 0}
+h2{font-size:1.45rem}
+p,small{color:var(--muted)}
+small{font-size:.865rem}
+.kicker,.sub{font-size:.73rem;font-weight:750;color:var(--teal);letter-spacing:.11em;text-transform:uppercase}
+.sub{color:var(--tone);font-size:.69rem}
+header,.row,.keys,.steps,.legend,.paneltop{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+header,.row,.paneltop{justify-content:space-between}
+header{margin-bottom:17px}
+button,select{cursor:pointer;color:var(--ink);font:inherit;font-weight:600;background:var(--panel);
+ border:1px solid var(--line);border-radius:8px;min-height:36px;padding:5px 11px}
+button:hover,select:hover{border-color:var(--teal);color:var(--teal)}
+button[aria-pressed=true],#run{background:var(--teal);border-color:var(--teal);color:white}
+:focus-visible{outline:3px solid #345fbe;outline-offset:3px}
+button:disabled{opacity:.42;cursor:default}
+.keys,.steps{gap:5px}
+.controls{display:grid;grid-template-columns:1fr 1.65fr 1fr;align-items:center;gap:clamp(12px,2vw,24px);
+ padding:12px 0;border:solid var(--line);border-width:1px 0;margin-bottom:12px}
+.control{display:grid;gap:6px;min-width:0}
+.controls label,.controls .row,.controls .label{font-size:.87rem;font-weight:650}
+.controls select{min-width:0;width:100%;font-size:.9rem}
+.keys button{flex:1;padding:5px 2px;font-size:.94rem}
+output{color:var(--teal);font-weight:750}
+input[type=range]{accent-color:var(--teal);cursor:pointer;min-width:0;width:100%;margin:0;height:36px}
+#progress{margin-bottom:12px}
+#progress p{font-size:.9rem}
+.steps button{min-width:36px;padding:4px 8px}
+#run{min-width:106px}
+main{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+article,.spectrum{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:13px;
+ min-width:0;padding:clamp(12px,1.5vw,19px)}
+article{--tone:var(--teal);--wash:var(--green);border-top:3px solid var(--tone)}
+article+article{--tone:var(--clay);--wash:var(--peach)}
+.badge{font-size:.85rem;font-weight:650;background:var(--wash);color:var(--tone);padding:5px 9px;border-radius:6px}
+svg{display:block;width:100%;height:auto}
+svg text{font:600 14px system-ui;fill:var(--muted);text-anchor:middle;dominant-baseline:central}
+svg .label{fill:var(--tone);font-size:16px;font-weight:700}
+svg .axis{font-size:13px;fill:var(--muted);font-weight:450}
+.physical{max-height:150px}
+.wave{max-height:234px}
+.caption{padding-top:10px;border-top:1px solid var(--line)}
+.power{font-size:1.82rem;color:var(--tone)}
+.measure{padding:10px 12px;border-radius:7px;background:var(--wash)}
+.measure span{display:block;font-size:.8rem;color:var(--ink)}
+.controls #family{width:auto;min-height:28px;padding:2px 6px}
+#probe{display:flex;justify-content:space-between;align-items:center;gap:14px;font-size:.92rem;color:var(--ink)}
+#probe button{font-size:.865rem;white-space:nowrap;min-height:33px}
+#reading{margin:8px 0}
+.curve output{color:inherit}
+.curve{font-size:.85rem;font-weight:600;color:var(--tone);padding-top:10px}
+.endpoint{font-family:ui-monospace,monospace;font-size:.93rem;font-weight:600;color:var(--tone)}
+.spectrum{margin-top:15px}
+.legend{gap:16px;margin:6px 0}
+.legend span{font-size:.85rem;color:var(--muted);display:inline-flex;align-items:center;gap:6px}
+.swatch{display:inline-block;width:25px;border-top:3px solid var(--teal)}
+.swatch.plus{border-top:3px dashed var(--clay)}
+#distance{font-size:.875rem;color:var(--muted);margin-right:12px}
+#chart{cursor:crosshair;touch-action:manipulation}
+#reading{font-size:.93rem}
+details{margin-top:16px;border-top:1px solid var(--line);padding:14px 0}
+summary{cursor:pointer;font-weight:650;color:var(--teal)}
+details p{max-width:92ch;margin:9px 0}
+@media(max-width:850px){
+ .controls{grid-template-columns:1fr 1fr;gap:10px 20px}
+ .controls>div:nth-child(2){grid-row:2;grid-column:span 2}
+ .measure .power{font-size:1.5rem}
+ .endpoint{font-size:.8rem}
+ .paneltop{gap:4px}
+ h2{font-size:1.28rem}
+}
+@media(max-width:650px){
+ main{grid-template-columns:1fr}
+ #probe{align-items:flex-start;flex-direction:column;gap:8px}
+ .steps{gap:4px}
+ .controls{gap:8px 14px}
+ .controls select{font-size:.83rem;padding:5px}
+ .steps button{min-width:31px}
+ #run{min-width:93px}
+}
+</style>
+</head>
+<body>
+<header>
+ <div>
+  <div class="kicker">Campaign LV · Periodic paths</div>
+  <h1>One switch, two complex waves</h1>
+  <p>Moving the centre for index 14 shifts the peak. Rotate each step by its departure label and watch the sums separate.</p>
+ </div>
+</header>
+<section class="controls" aria-label="Frequency and marks">
+ <div class="control">
+  <label for="marks">Departure labels</label>
+  <select id="marks">
+   <option value="primes">Given primes</option>
+   <option value="indices">Prime indices</option>
+   <option value="clock">Collatz clock 1, 2</option>
+  </select>
+ </div>
+ <div class="control">
+  <div class="row"><label for="family">Frequency panel</label>
+   <select id="family">
+    <option value="zeros">Zeta ordinates</option>
+    <option value="mid">Midpoints</option>
+    <option value="even">Even spacing</option>
+   </select>
+  </div>
+  <div class="keys" id="presets" role="group" aria-label="Choose frequency">
+   <button data-i="-1">γ = 0</button>
+   <button data-i="0">1</button><button data-i="1">2</button><button data-i="2">3</button>
+   <button data-i="3">4</button><button data-i="4">5</button>
+  </div>
+ </div>
+ <div class="control">
+  <div class="row"><label for="freq">Frequency γ</label><output id="gamma" for="freq"></output></div>
+  <input type="range" min="0" max="38" step="any" id="freq" aria-label="Continuous frequency">
+ </div>
+</section>
+<div class="row" id="progress">
+ <div class="steps">
+  <button id="run">Play steps</button><button id="back" aria-label="Previous step">−</button>
+  <output id="step"></output>
+  <button id="forward" aria-label="Next step">+</button>
+  <button id="finish">End</button>
+ </div>
+ <p id="phase" aria-live="polite"></p>
+</div>
+<noscript>Enable JavaScript to compare the waves and step through the paths.</noscript>
+<main id="cards"></main>
+<section class="spectrum">
+ <div class="row"><h2>Power across frequencies</h2><div class="keys"><span id="distance"></span><strong id="gap" aria-live="polite"></strong></div></div>
+ <div class="legend">
+  <span><i class="swatch"></i>Switch −1</span>
+  <span><i class="swatch plus"></i>Switch +1</span>
+  <small>Choose a point on the plot to move γ.</small>
+ </div>
+ <svg id="chart" role="img" aria-label="Normalized power for both paths against frequency"></svg>
+ <p id="reading"></p>
+ <div id="probe"><p id="relation"></p><button id="coincide">Next equal endpoint</button></div>
+</section>
+<details>
+ <summary>How the periodic paths and complex sums are built</summary>
+ <p><b>One switch.</b> Use the square spiral starting east at zero, turning anticlockwise. With fixed axes, place indices 2 and 28 relative to 1, then 29 relative to 28. Index 14 lands at (1, 2) from index 1 or (3, 2) from index 2. A straight chord returns from (4, 0) to (0, 0). The arrows show the order of visits. The dashed chord retraces the baseline. The small target at (1.5, 1) lies inside only the first triangle, which goes around it once clockwise.</p>
+ <p><b>Two different measurements.</b> Before closure, the four chronological steps in one path are the conjugates of the other steps in reverse. Their ordinary Fourier powers agree at every frequency. Here the fifth step closes the path, and the departure labels rotate the steps individually.</p>
+ <p><b>Marked wave.</b> The given labels are 2, 3, 43, 107, 109. Their indices are 1, 2, 14, 28, 29. At step j, multiply the complex displacement vⱼ by exp(i γ log mⱼ), using its departure label mⱼ and the natural logarithm. Add the rotated steps head to tail from zero. The final point is S. Displayed power is |S|² / L² for the whole period, where L is the sum of step lengths. The two complex plots use the same scale.</p>
+ <p><b>When do the endpoints agree?</b> For a single lap label the five departures A, B, C, D, E. Moving the peak two units right adds 2 to the second displacement and subtracts 2 from the third. The endpoint difference S₊ − S₋ is exactly 2(exp(i γ log B) − exp(i γ log C)). For B &lt; C the endpoints meet at multiples of 2π / log(C/B). Equal powers alone can occur more often.</p>
+ <p><b>Near zero.</b> At γ = 0 the closed path has S = 0, so its power P has second derivative 2|Σ vⱼ log mⱼ|² / L². The difference P₊″(0) − P₋″(0) simplifies to 8 log(B/C) log(ABCD/E⁴) / L². Both logs are negative for any strictly increasing positive labels. Every such list separates the two powers for sufficiently small nonzero frequencies.</p>
+ <p><b>Clock control.</b> The shortcut Collatz orbit alternates 1 and 2. Each five-edge path therefore takes two laps to return to the same clock reading. Every edge departs once under each label, so the two-lap sum vanishes at every frequency. The animation shows this cancellation over ten steps.</p>
+ <p><b>Frequencies.</b> The first five positive imaginary parts of nontrivial zeta zeros are compared with the midpoint from each to the next and an evenly spaced grid from the first to the fifth. The sixth ordinate supplies the last midpoint. The power gap is the absolute difference at the current frequency. Panel distance combines the five gaps at the dashed guides by taking the square root of the sum of their squares. The buttons use the full stored frequencies. Displayed values are rounded. These finite readings test the marked paths. A gap alone does not establish a special role for zeta frequencies.</p>
+</details>
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+const zeros=[14.134725141734695,21.022039638771556,25.01085758014569,30.424876125859512,32.93506158773919,37.586178158825675];
+const panels={zeros:zeros.slice(0,5),mid:zeros.slice(0,5).map((g,j)=>(g+zeros[j+1])/2),
+ even:zeros.slice(0,5).map((g,j)=>zeros[0]+j*(zeros[4]-zeros[0])/4)};
+const marks={primes:[2,3,43,107,109],indices:[1,2,14,28,29],clock:[1,2,1,2,1,2,1,2,1,2]};
+const colours=["#00665b","#ad4321"];
+const paths=[-1,1].map(s=>[[0,0],[1,0],[2+s,2],[3,0],[4,0],[0,0]]);
+function wave(points,labels,gamma){
+ let x=0,y=0,length=0,u=0,v=0;
+ const sums=[[0,0]];
+ labels.forEach((value,i)=>{
+  const j=i%5,dx=points[j+1][0]-points[j][0],dy=points[j+1][1]-points[j][1];
+  const a=gamma*Math.log(value),c=Math.cos(a),s=Math.sin(a);
+  x+=dx*c-dy*s;
+  y+=dx*s+dy*c;
+  length+=Math.hypot(dx,dy);
+  u+=dx*Math.log(value);v+=dy*Math.log(value);
+  sums.push([x,y]);
+ });
+ return {sums,length,curvature:2*(u*u+v*v)/(length*length),power:(x*x+y*y)/(length*length)};
+}
+let gamma=zeros[0],step=5,mode="primes",selected=0,timer=null;
+const fmt=(x,n=4)=>(Math.abs(x)<0.5*10**(-n)?0:x).toFixed(n).replace("-","−");
+function complex([x,y]){return fmt(x)+" "+(y<-.00005?"−":"+")+" "+fmt(Math.abs(y))+"i"}
+function tag(name,attrs,content=""){
+ return "<"+name+" "+Object.entries(attrs).map(([k,v])=>k+'="'+v+'"').join(" ")+">"+content+"</"+name+">";
+}
+const line=([x1,y1],[x2,y2],attrs={})=>tag("line",{x1,y1,x2,y2,...attrs});
+const circle=([cx,cy],r,fill,attrs={})=>tag("circle",{cx,cy,r,fill,...attrs});
+const text=([x,y],msg,cls="")=>tag("text",{x,y,class:cls},msg);
+function arrow(from,to,colour,width,active=false,chord=false){
+ const [x,y]=from,dx=to[0]-x,dy=to[1]-y,D=Math.hypot(dx,dy);
+ const a=Math.atan2(dy,dx)*180/Math.PI;
+ const len=Math.min(9,D*.31);
+ const arrowhead=tag("path",{d:"M0 0 L-"+len+" "+len*.48+" L-"+len+" -"+len*.48+" Z",
+   fill:colour,transform:"translate("+(x+dx*.53)+" "+(y+dy*.53)+") rotate("+a+")"});
+ return (active?line(from,to,{stroke:colour,"stroke-width":width+7,opacity:.14}):"")+
+  line(from,to,{stroke:colour,"stroke-width":width,"stroke-linecap":"round","stroke-dasharray":chord?"6 5":"none"})+arrowhead;
+}
+function cards(){
+ $("cards").innerHTML=paths.map((_,i)=>'<article>'+
+  '<div class="paneltop"><h2>Switch '+(i?"+1":"−1")+'</h2><span class="badge">14 from index '+(i?"2":"1")+'</span></div>'+
+  '<svg id="path'+i+'" viewBox="0 0 450 168" class="physical" role="img"></svg>'+
+  '<div class="row caption"><span class="sub">Rotated steps</span><small id="partial'+i+'"></small></div>'+
+  '<svg id="wave'+i+'" viewBox="0 0 450 236" class="wave" role="img"></svg>'+
+  '<div class="row measure"><div><span>Final point S</span><div class="endpoint" id="end'+i+'"></div></div>'+
+  '<div><span>Power |S|² / L²</span><div class="power" id="pow'+i+'"></div></div></div>'+
+  '<div class="row curve"><span>Curvature P″(0)</span><output id="curve'+i+'"></output></div>'+
+  '</article>').join("");
+}
+function physical(i,labels){
+ const colour=colours[i],points=paths[i].map(([x,y])=>[113+56*x,138-56*y]);
+ const lap=step>5?5:0,j=step-lap;
+ let t=tag("polygon",{points:points.slice(1,4).join(" "),fill:"var(--wash)"});
+ // The closing chord is the same straight segment as the bottom edge.
+ t+=arrow(points[4],points[5],j===5?colour:"#99aaa7",2,j===5,true);
+ for(let u=0;u<4;u++){
+  t+=arrow(points[u],points[u+1],u<j?colour:"#9eafab",2.5,u===j-1);
+ }
+ for(let u=0;u<5;u++){
+  const p=points[u],here=u===j%5;
+  t+=circle(p,here?6:4,here?colour:"#fff",{stroke:colour,"stroke-width":2});
+  if(here)t+=circle(p,10,"none",{stroke:colour,opacity:.6});
+  t+=text([p[0],p[1]+(u===2?-17:18)],labels[u+lap],"label");
+ }
+ t+=text([47,27],"Physical");
+ t+=text([47,45],"path");
+ t+=text([395,108],"Winding","axis");
+ t+=text([395,128],i?"0":"−1","label");
+ const probe=[113+56*1.5,138-56];
+ t+=circle(probe,4,"#fff",{stroke:"#24383a","stroke-width":1.8})+circle(probe,1.3,"#24383a");
+ const svg=$("path"+i);
+ svg.innerHTML=t;
+ svg.setAttribute("aria-label","Physical vertices "+paths[i].map(p=>"("+p+")").join(", ")+". Winding about (1.5,1) equals "+(i?0:-1)+".");
+}
+function commonFrame(results){
+ const xy=results.flatMap(z=>z.sums);
+ const xs=xy.map(v=>v[0]),ys=xy.map(v=>v[1]);
+ const x0=Math.min(...xs),x1=Math.max(...xs),y0=Math.min(...ys),y1=Math.max(...ys);
+ const scale=Math.min(68,376/(x1-x0),180/(y1-y0));
+ const map=([x,y])=>[225+(x-(x0+x1)/2)*scale,118-(y-(y0+y1)/2)*scale];
+ const unit=scale<24?2:1, [X,Y]=map([0,0]);
+ let grid="";
+ for(let n=-24;n<=24;n+=unit){
+  const [x,y]=map([n,n]),stroke=n===0?"#9baca8":"#e0e8e3";
+  if(x>=23&&x<=426)grid+=line([x,13],[x,216],{stroke})+text([x,226],n,"axis");
+  if(y>=16&&y<=206)grid+=line([22,y],[430,y],{stroke})+text([12,y],n,"axis");
+ }
+ grid+=text([439,Y],"Re","axis")+text([X,9],"Im","axis");
+ return {map,grid};
+}
+function drawWave(i,result,frame){
+ const tone=colours[i],points=result.sums.map(frame.map);
+ let t=frame.grid;
+ for(let j=step;j<points.length-1;j++){
+  t+=line(points[j],points[j+1],{stroke:tone,"stroke-width":2,opacity:.22,"stroke-dasharray":"4 4"});
+ }
+ for(let j=0;j<step;j++){
+  t+=arrow(points[j],points[j+1],tone,2.9,j===step-1);
+ }
+ for(let j=1;j<step;j++)t+=circle(points[j],3.7,"#fff",{stroke:tone,"stroke-width":1.8});
+ const here=points[step],start=points[0];
+ t+=circle(start,5,"#fff",{stroke:"#1c3539","stroke-width":2});
+ t+=circle(here,6,tone,{stroke:"#fff","stroke-width":1.5});
+ t+=circle(here,9,"none",{stroke:tone,"stroke-width":1.5});
+ const svg=$("wave"+i);
+ svg.innerHTML=t;
+ svg.setAttribute("aria-label","Cumulative sum of rotated displacements through step "+step+" is "+complex(result.sums[step]));
+ $("end"+i).textContent=complex(result.sums.at(-1));
+ $("pow"+i).textContent=fmt(result.power,6);
+ $("curve"+i).textContent=fmt(result.curvature,6);
+ $("partial"+i).textContent=step===points.length-1?"Full period":"Now "+complex(result.sums[step]);
+}
+const W=1000,H=157;
+const px=g=>44+g*(W-67)/38;
+let plotScale;
+const py=p=>H-28-(H-44)*p/plotScale;
+function chart(){
+ const svg=$("chart"),narrow=svg.clientWidth<600;
+ const width=narrow?500:1000;
+ const x=g=>px(g)*width/W;
+ const lines=paths.map(path=>Array.from({length:1141},(_,i)=>wave(path,marks[mode],i/30).power));
+ plotScale=Math.max(.2,Math.ceil(5*Math.max(...lines.flat()))/5);
+ svg.setAttribute("viewBox","0 0 "+width+" "+H);
+ const differences=panels[$("family").value].map(g=>wave(paths[0],marks[mode],g).power-wave(paths[1],marks[mode],g).power);
+ $("distance").textContent="Panel distance  "+fmt(Math.hypot(...differences),6);
+ let t="";
+ for(let i=0;i<=4;i++){
+  const p=i*plotScale/4,y=py(p);
+  t+=line([x(0),y],[x(38),y],{stroke:"#dce4df"});
+  if(!narrow||i%2===0)t+=text([x(0)-(narrow?13:19),y],fmt(p,narrow?1:2),"axis");
+ }
+ for(let g=0;g<38;g+=narrow?10:5){
+  t+=text([x(g),H-11],g,"axis");
+ }
+ t+=text([x(38),H-11],"γ","axis");
+ for(const g of panels[$("family").value]){
+  t+=line([x(g),10],[x(g),H-28],{stroke:"#a2b3ad","stroke-dasharray":"3 3"});
+ }
+ lines.forEach((v,i)=>{
+  t+=tag("polyline",{points:v.map((p,j)=>x(j/30)+","+py(p)).join(" "),
+    fill:"none",stroke:colours[i],"stroke-width":i===0?2.3:2.6,"stroke-dasharray":i===0?"none":"6 4"});
+ });
+ svg.innerHTML=t+'<g id="indicator"></g>';
+}
+function coincidence(labels){
+ const unit=2*Math.PI/Math.log(labels[2]/labels[1]);
+ const target=(Math.floor(gamma/unit+1e-10)+1)*unit;
+ return target>38?unit:target;
+}
+function draw(){
+ const labels=marks[mode],results=paths.map(path=>wave(path,labels,gamma));
+ const frame=commonFrame(results),end=labels.length;
+ $("step").textContent=step+" / "+end;
+ $("back").disabled=step===0;
+ $("forward").disabled=$("finish").disabled=step===end;
+ $("phase").textContent=step===0?"Ready at the origin. The label belongs to the departing step.":
+  "Step "+step+" · departure "+labels[step-1]+" · rotation "+fmt(gamma*Math.log(labels[step-1])%(2*Math.PI),3)+" rad"+
+  (step%5===0?" · closing chord":"");
+ $("freq").value=gamma;
+ $("gamma").textContent=fmt(gamma,6);
+ $("freq").setAttribute("aria-valuetext",fmt(gamma,6));
+ for(const b of document.querySelectorAll("[data-i]")){
+  const i=Number(b.dataset.i),v=i<0?0:panels[$("family").value][i];
+  b.setAttribute("aria-pressed",i===selected);
+  b.title="γ = "+fmt(v,10);
+  b.setAttribute("aria-label","Frequency "+(i<0?"zero":(i+1)+", "+fmt(v,6)));
+ }
+ const x=px(gamma)*$("chart").viewBox.baseVal.width/W;
+ let cursor=line([x,6],[x,H-24],{stroke:"#344949","stroke-width":1.5});
+ results.forEach((v,i)=>{
+  physical(i,labels);
+  drawWave(i,v,frame);
+  cursor+=circle([x,py(v.power)],5-i,colours[i],{stroke:"#fff","stroke-width":1.1});
+ });
+ $("indicator").innerHTML=cursor;
+ $("gap").textContent="Power gap  "+fmt(Math.abs(results[0].power-results[1].power),6);
+ const clock=mode==="clock";
+ $("coincide").hidden=clock;
+ if(!clock)$("coincide").textContent="Next meeting · γ = "+fmt(coincidence(labels),4);
+ const a=results[0].sums.at(-1),b=results[1].sums.at(-1);
+ const separation=Math.hypot(b[0]-a[0],b[1]-a[1]);
+ const heading=separation<1e-10?"The endpoints agree. Winding still distinguishes the triangles.":
+   "Endpoint distance "+fmt(separation,5)+". The sums meet whenever the phases at "+labels[1]+" and "+labels[2]+" agree.";
+ $("relation").textContent=clock?"Try the given primes or indices to compare departures on one lap.":heading;
+ $("reading").textContent=(mode==="clock"?
+   "Over two laps the clock labels swap on every edge. Each displacement occurs under both phases, so the sum closes for any γ.":
+   gamma===0?"Every rotation is zero. The final chord closes both paths exactly.":
+   "The darker vertical line marks the selected frequency. The five dashed guides mark the current frequency panel.")+
+   " Total length L = "+fmt(results[0].length,4)+".";
+}
+function stop(){
+ clearInterval(timer);timer=null;
+ $("run").textContent="Play steps";
+}
+function advance(t){
+ stop();step=t;draw();
+}
+function choose(i){
+ selected=i;
+ gamma=i===-1?0:panels[$("family").value][i];
+ draw();
+}
+function manual(g){
+ selected=g===0?-1:null;
+ gamma=g;draw();
+}
+$("marks").onchange=()=>{
+ const full=step===marks[mode].length;
+ mode=$("marks").value;
+ stop();
+ step=full?marks[mode].length:Math.min(step,marks[mode].length);
+ chart();draw();
+};
+$("family").onchange=()=>{chart();choose(selected===null||selected<0?0:selected)};
+for(const b of document.querySelectorAll("[data-i]"))b.onclick=()=>choose(Number(b.dataset.i));
+$("coincide").onclick=()=>manual(coincidence(marks[mode]));
+$("freq").oninput=()=>manual(Number($("freq").value));
+$("chart").onclick=e=>{
+ const bounds=$("chart").getBoundingClientRect();
+ const g=((e.clientX-bounds.left)/bounds.width*W-44)*38/(W-67);
+ manual(Math.max(0,Math.min(38,g)));
+};
+$("back").onclick=()=>advance(Math.max(0,step-1));
+$("forward").onclick=()=>advance(Math.min(marks[mode].length,step+1));
+$("finish").onclick=()=>advance(marks[mode].length);
+$("run").onclick=()=>{
+ if(timer!==null){stop();return}
+ if(step===marks[mode].length)step=0;
+ $("run").textContent="Pause";draw();
+ timer=setInterval(()=>{
+  step++;draw();
+  if(step===marks[mode].length)stop();
+ },950);
+};
+window.addEventListener("resize",()=>{chart();draw()});
+cards();chart();draw();
+</script>
+</body>
+</html>
