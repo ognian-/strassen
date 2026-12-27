@@ -6,7 +6,7 @@ For the $16\times16$ Walsh matrix, a rational solution of
 $$
  \sum_{x,y}(-1)^{x\cdot y} P_x\otimes Q_y=I_5\otimes I_{10}
 $$
-with all sixteen matrices on each side of rank at most one **must have $\dim\langle P_x\rangle>5$**. In particular no diagonal grouping of the row side works, even allowing coupled columns. This rules out the entire architecture of [the 44 construction](campaign55_wirecheck.md) at 50. The four-copy rational interval remains **44–50**.
+with all sixteen matrices on each side of rank at most one **must have $\dim\langle P_x\rangle>5$**. In particular no diagonal grouping of the row side works, even allowing coupled columns. This rules out the entire architecture of [the 44 construction](campaign55_wirecheck.md) at 50. This step alone left the four-copy rational interval at 44–50. The [completed exclusion](campaign55_lastmarks.md) reduces it to **44–49**.
 
 ## Four or more singleton columns
 
@@ -68,6 +68,8 @@ All $d$ independent column evaluations map into the line through $e$, proving th
 * With six equal marks a scalar on four nonzero addresses is impossible by all 1,365 augmented systems. Hence a singleton forces at least three triples alongside it. None of the 80 such choices survives. With four triples 30 lists remain, each admitting three possible column profiles, all requiring a pair. Solve the six mark equations on the four remaining row addresses, permitting zeros. For every potential pair both of its readings on this last group are identically one. Adding this last row kills that pair. The [archive](../artifacts/campaign55/fiveaxes.json) counts all 90 cases.
 
 ## What is left at fifty?
+
+**Update within LV.** The following was the intermediate frontier after the scalar test. The [conic reductions](campaign55_sevenaxes.md) and [common projective centre](campaign55_lastmarks.md) subsequently excluded all remaining profiles at fifty. The resulting rational interval is 44–49.
 
 A row component of rank two and dimension three needs at least **six** addresses. For five, LIV gives five distinct points, any three independent. Let $V$ now consist of the signs on four marks, one column per address. The same rank bound gives $\operatorname{rank} V\le3$, so at most four projected addresses occur. They span dimension at least three since each has at most two lifts. In the two-dimensional relation space on the five points we therefore have all vectors obtained by applying forms vanishing at the mark target to $V$. Two positions give identical columns. Some nonzero relation then vanishes at both positions, contradicting independence of three points.
 

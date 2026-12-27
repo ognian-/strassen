@@ -1,0 +1,89 @@
+{
+  "archive": "96fa8173f086d8ef2c3be0229a713015b828932c3c656c4fa76bd7dd5438ae49",
+  "bytewise": 153,
+  "dependencies": {
+    "cachegroups": [
+      "boundarydraws"
+    ],
+    "countstops": [
+      "primestops"
+    ],
+    "gradechanges": [
+      "gradebook"
+    ],
+    "guardpairs": [
+      "guardstreams"
+    ],
+    "incidencecost": [
+      "lastmarks"
+    ],
+    "jetpaths": [
+      "predecessors",
+      "jetgates"
+    ],
+    "longdates": [
+      "peakdates"
+    ],
+    "namedwork": [
+      "tiechambers"
+    ],
+    "paidquestions": [
+      "jetpaths"
+    ],
+    "receiptfees": [
+      "receipts"
+    ],
+    "repairreads": [
+      "crossedits"
+    ],
+    "tiechoice": [
+      "tiechambers"
+    ],
+    "ulamfields": [
+      "ulamfreq"
+    ],
+    "ulamshift": [
+      "ulamfreq"
+    ],
+    "windowplay": [
+      "windowsamples"
+    ]
+  },
+  "physical": {
+    "mailquotes": [
+      "d997009ee51bb1be76a67201efa7a01a296d9d8e74ce7f437a5bc7ced5f8c789",
+      "a14a38097489b6dffd7b9cc709679de555aa1c9d73eab1fac8f518870bcc86fa"
+    ],
+    "predecessors": [
+      "8eabecd0309ad3ac3176d2659318177564e638d8726c3d1089420310881b6388",
+      "a0463702ad910d9e64c4fe481ba2481383cb21627e80fad47f2463bed6dbcd85"
+    ],
+    "quotes": [
+      "3a25a9472cb687d4d9201a5e8bb585c603b71e9a270eb6fb3b6545df273921f1",
+      "a216355e5072618e54c493548320d97972c34beb1fdb99020e989a94c6a7d1bb"
+    ]
+  },
+  "raw": "9a9085f7073cb52326163edd8608b3181e4ea9a0a8a1a70d25436088e593e36b",
+  "runs": [
+    {
+      "archive": "96fa8173f086d8ef2c3be0229a713015b828932c3c656c4fa76bd7dd5438ae49",
+      "physical": {
+        "mailquotes": "c5d588a835a9d7ab63e13cff0dbe7f9c5078a2c41ec0cbc03876c529985d8a7e",
+        "predecessors": "87a1207e3c6b50fbc42035359ad7fe7dcd26ce7242b4ba2c1a368388c8e1ab6e",
+        "quotes": "4f2690e709c17f8fb6ab3fe206cb56dd92864150e2315f2339d85192e5ab19ee"
+      },
+      "sum_panel_seconds": 26871.685,
+      "times": "80bd244fa138be791e5928a5930425b249729103b3ac3c0965d3a745e624793d"
+    },
+    {
+      "archive": "96fa8173f086d8ef2c3be0229a713015b828932c3c656c4fa76bd7dd5438ae49",
+      "physical": {
+        "mailquotes": "1d97d4ad50388948e2e529852e3d3bf9feccccecb6b881438c70fadb8f9d2559",
+        "predecessors": "caa07b9cd49b11e426a8ae25dc70d117cfafe45b81c1cacf4e713cc2c32b9a05",
+        "quotes": "1bc47ad31405f4c47e9f6c9af1886f06d0fc1f30312914062e45cbee0039ccb3"
+      },
+      "sum_panel_seconds": 25179.128,
+      "times": "94afc043c3807f7b3057d4d8f686ba4bda44520830a38d074aa829f1dcf63dda"
+    }
+  ]
+}

@@ -64,4 +64,3 @@ $$
 The passage to fractions uses ordinary lattice area sums, with the equality curves of area zero. Three menus at half capacity would need at least half the sites private. This proves the claimed eventual obstruction.
 
 The turn census now constrains a planar area, and the area makes a falsifiable prediction about actual menu incompatibilities. The direct lattice projection check recovers the exact union area on each grid through side seven. The twelve-step marked example also guards against a stronger assertion at every finite size. A next question is whether four messages eventually suffice, or a further obstruction comes from sites appearing in exactly two menus. The current general upper bound is sixteen messages. No onset threshold is inferred from this limit.
-

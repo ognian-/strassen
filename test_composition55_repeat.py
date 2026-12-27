@@ -10,6 +10,26 @@ from composition.fiftyfive import _repeat as r
 
 
 class Evidence(unittest.TestCase):
+    def test_recorded_regenerations(self):
+        from composition.fiftyfive._observations import all_runs
+
+        check = r.verify()
+        self.assertEqual(check["bytewise"], len(PANELS))
+        self.assertEqual(len(check["runs"]), 2)
+        obs = all_runs()
+        self.assertEqual([x["positive_delayed"] for x in obs], [3, 3, 6, 6])
+        self.assertEqual([x["positive_by_load"][-1][-1] for x in obs], [1, 1, 2, 0])
+        for x in obs:
+            self.assertEqual([n for n, _, _ in x["positive_by_load"]], [36, 96, 288])
+            self.assertEqual([j for _, j, _ in x["positive_by_load"]], [4, 4, 4])
+            self.assertEqual(sum(j for _, _, j in x["positive_by_load"][:-1]), 0)
+            a, b, c, d = x["delayed_regret_seconds"]
+            self.assertGreater(a, b)
+            self.assertLess(d, min(a, b, c))
+            for row in x["suffix_milliseconds"]:
+                self.assertLess(max(row[5:]), row[0])
+                self.assertLess(row[2], min(row[5:]))
+
     def test_hash_and_inventory(self):
         with TemporaryDirectory() as d:
             folder = Path(d)

@@ -72,4 +72,3 @@ The two old delayed endings behave very differently. The pilot run of 3,003 repe
 Tracking a collection of possible future costs is useful on both sides. A single disclosed rival loses line lower-bound strength, while two compatible rivals regain at least $5/24$ bits per byte in certified rate. Conversely a vector satisfying all rivals at once achieves the square optimum. Test analogous bounds on ordered sensor readings by keeping two possible unseen walks with the same response prefix. Reject a proposed scalar state if the successor inequalities demand conflicting actions. The line gap, exact rates with free pending revisions, nonzero delays and the mixed-width game remain open.
 
 [Protocol](fiftyfive/motion_plan.md) · [independent tests](../test_composition55_motiondelay.py)
-

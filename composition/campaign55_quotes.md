@@ -134,4 +134,3 @@ PYTHONPATH=. python -B -m composition.fiftyfive._deployment mailquotes artifacts
 ```
 
 The [auditor](fiftyfive/_deployment.py) checks all forecasts, lengths, work sums and ordered intervals against the deterministic archive. A new measurement need not reproduce the timing rankings.
-

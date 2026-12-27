@@ -116,4 +116,3 @@ $$
 The free frontier has just $(144,61642)$ and $(147,61560)$. A second dynamic program projects the actual words and minimizes only the sum under a fixed cap. It verifies every point by replaying the orders and checking the optimum **one bit below** every listed peak plus the uncapped optimum.
 
 **Transfer.** Each legal swap of triangle circuits preserves its directed table. Taking the union over tables generates a connected incompatibility graph. Sending that graph back to the installation problem rules out a single early bit. The two triple demands then rule out the last three-menu candidates. Sending the installation inequalities back to actual ray paths reproduces full recovery at bounded degree here. Test the bounded-degree return at twelve steps, where higher degrees can already matter in other observation models. A collision of the bounded-degree reading inside a count class separated by the same full-word subpanel would refute that extension.
-
