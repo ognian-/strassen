@@ -1,0 +1,671 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Four swaps to tell two samples apart · Campaign LV</title>
+<style>
+:root{
+ color-scheme:light dark;
+ --paper:light-dark(#faf9f4,#121d21);
+ --ink:light-dark(#18343a,#e1efef);
+ --dim:light-dark(#496267,#b0c1c4);
+ --rule:light-dark(#cbd4ce,#3a5055);
+ --sea:light-dark(#006c6e,#69d4cd);
+ --rust:light-dark(#a3401c,#ffab7c);
+ --mist:color-mix(in srgb,var(--sea) 9%,var(--paper));
+ --faint:color-mix(in srgb,var(--ink) 4%,var(--paper));
+ --line:color-mix(in srgb,var(--ink) 30%,var(--paper));
+ --ring:light-dark(#455394,#b9bfff);
+ --serif:Georgia,"Times New Roman",serif;
+ --mono:ui-monospace,Menlo,Consolas,monospace;
+ font:16px/1.48 system-ui,sans-serif;
+ font-variant-numeric:tabular-nums;
+ color:var(--ink);background:var(--paper)
+}
+@supports not (color:light-dark(white,black)){
+ :root{color-scheme:light;--paper:#faf9f4;--ink:#18343a;--dim:#496267;--rule:#cbd4ce;--sea:#006c6e;--rust:#a3401c;--mist:#e3ece8;--faint:#f1f1ec;--line:#b6c0bd;--ring:#455394}
+}
+*{box-sizing:border-box}
+body,h1,h2,h3,p,figure,dl,dd{margin:0}
+main{width:min(100%,1120px);margin:auto;padding:clamp(16px,3vw,34px) clamp(13px,3.8vw,40px)}
+h1,h2,h3{font-family:var(--serif);font-weight:normal;line-height:1.13;letter-spacing:-.02em;text-wrap:balance}
+h1{font-size:clamp(33px,4.6vw,53px);margin:8px 0}
+h2{font-size:clamp(23px,3vw,30px)}
+h3{font-size:21px}
+a{color:var(--sea);text-underline-offset:.18em}
+code{font:1em var(--mono)}
+b{font-weight:650}
+p{max-width:83ch}
+header,footer,.line,.legend,.stepper,.set,.reading{display:flex;align-items:center;flex-wrap:wrap;gap:8px 14px}
+header,footer,.line,.stepper,.reading{justify-content:space-between}
+header,.small,footer{font-size:14px;color:var(--dim)}
+.eyebrow,.cap{font:670 12px/1.45 system-ui;text-transform:uppercase;letter-spacing:.11em}
+.eyebrow{color:var(--rust)}
+.cap{color:var(--dim)}
+button,input,summary{font:inherit;cursor:pointer}
+button{color:inherit;background:var(--paper);font-size:14px;border:1px solid var(--rule);border-radius:6px;min-height:40px;padding:5px 12px;font-weight:600;line-height:1.3}
+button:disabled{opacity:.48;cursor:default}
+button:not(:disabled):hover{background:var(--mist);border-color:var(--sea)}
+button[aria-pressed=true],button.primary{color:var(--paper);background:var(--sea);border-color:var(--sea)}
+button[aria-pressed=true]:not(:disabled):hover,button.primary:not(:disabled):hover{background:color-mix(in srgb,var(--sea) 76%,var(--ink))}
+:focus-visible{outline:3px solid var(--ring);outline-offset:3px}
+#routes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:22px 0 16px}
+#routes button{display:flex;align-items:center;gap:14px;text-align:left;padding:9px 16px}
+.letter{font:25px/1 var(--serif);border-right:1px solid;padding-right:15px}
+#routes b{display:block;font-size:16px}
+#routes small{display:block;margin-top:3px;font-size:13px;font-weight:450}
+.set{gap:6px}
+.stepper{padding-bottom:16px}
+#steps{display:flex;flex-wrap:nowrap;align-items:center;gap:0}
+#steps button{border-radius:50%;min-height:34px;width:34px;padding:0}
+#steps button[data-complete]{background:var(--mist);color:var(--sea);border-color:var(--sea)}
+#steps span{width:clamp(7px,2vw,24px);height:1px;background:var(--line)}
+#next{min-width:122px}
+#restart{color:var(--dim)}
+#stepLabel{white-space:nowrap;font-size:14px}
+#lab{border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);display:grid;grid-template-columns:minmax(0,1.52fr) minmax(0,1fr);gap:clamp(22px,4vw,47px);padding:19px 0 21px}
+#board{--gutter:46px;min-width:0}
+#board .line{gap:3px 8px}
+.legend{gap:5px 13px;font-size:13px;color:var(--dim)}
+.legend span{display:inline-flex;align-items:center;gap:5px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;background:var(--ink)}
+.legend .swatch{background:var(--mist);border:1px solid var(--sea);border-radius:2px}
+#order{display:block;width:100%;height:auto;overflow:visible}
+#board .track{margin-left:var(--gutter)}
+#braid{margin-top:5px;position:relative}
+#braid::before,#braid::after{position:absolute;left:calc(-1 * var(--gutter));transform:translateY(-50%);font-size:12px;color:var(--dim)}
+#braid::before{content:'Pos.';top:10%}
+#braid::after{content:'Label';top:82%}
+#readHelp{font-size:13px;color:var(--dim);margin-top:4px}
+#order text{font:500 17px var(--mono);text-anchor:middle;fill:var(--dim)}
+#order .digit{font-size:21px;font-weight:700;fill:var(--ink)}
+#order .litDigit{fill:var(--paper)}
+.slotRow{display:grid;align-items:stretch;grid-template-columns:var(--gutter) repeat(10,minmax(0,1fr))}
+.slotRow>span{display:flex;align-items:center;justify-content:center;min-height:30px}
+.slotRow>.sample{justify-content:flex-start;font-size:14px;letter-spacing:.03em;font-weight:650}
+.a .sample{color:var(--sea)}
+.b .sample{color:var(--rust)}
+.slotRow .zone{background:var(--mist)}
+.dot{width:clamp(11px,1.4vw,15px);height:clamp(11px,1.4vw,15px);border:1px solid var(--line);border-radius:50%}
+.a .marked{background:var(--sea);border-color:var(--sea)}
+.b .marked{background:var(--rust);border-color:var(--rust)}
+.slotRow:nth-child(4){margin-top:5px;border-top:1px solid var(--rule);padding-top:5px}
+.slotRow.match>span:first-child::after{content:"✓";font-size:16px;margin-left:3px}
+.slotRow.match .zone .dot{outline:1.5px solid var(--ink);outline-offset:2px}
+#swapPad{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));margin:7px 5% 0}
+#swapPad button{font:22px/1 system-ui;width:100%;max-width:40px;min-width:0;justify-self:center;min-height:38px;padding:0}
+#swapPad button.hint{background:var(--mist);border-color:var(--sea);color:var(--sea);font-weight:750}
+#swapHelp{font-size:13px;color:var(--dim);margin-top:6px;text-align:center}
+input{width:17px;height:17px;accent-color:var(--sea)}
+label{display:flex;align-items:center;gap:4px;padding-block:4px;font-size:14px}
+#turn{margin:10px 0 13px}
+#turn p{font-size:13px;color:var(--dim)}
+#cuts{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:3px;margin-top:7px}
+#cuts button{min-width:0;padding:5px 0;line-height:1.35}
+#cuts .hit:not([aria-pressed=true]){color:var(--rust);border-color:var(--rust)}
+#cuts small{display:block;font:600 13px/1.25 var(--mono);margin-top:4px}
+#cuts .zero{opacity:.77}
+#side{min-width:0}
+#signal{padding:18px 20px;background:var(--mist);border-radius:8px}
+#signal h2{font-family:system-ui,sans-serif;font-size:14px;color:var(--dim);letter-spacing:0;font-weight:600}
+#delta{font:normal clamp(48px,5.6vw,66px)/1.08 var(--serif);color:var(--sea);letter-spacing:-.04em}
+#delta[data-nonzero]{color:var(--rust)}
+#status{font-size:15px;font-weight:620;max-width:18ch}
+.reading{margin-top:6px}
+#totals{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--rule);margin-top:10px;padding-top:10px;gap:8px}
+dt{font-size:14px;color:var(--dim);font-weight:600}
+dd{font:28px/1.25 var(--serif)}
+#totals small{font-size:13px;color:var(--dim)}
+#math{border-top:1px solid var(--rule);padding-top:10px;margin-top:8px;font:600 16px var(--mono)}
+#explain{margin-top:8px;font-size:15px}
+#example{font-size:14px;padding-bottom:0}
+#example p{font-size:14px}
+#work td{white-space:nowrap;font-family:var(--mono)}
+#rank{margin-top:18px;position:relative}
+#rank b{font-size:19px}
+#scale{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;margin:8px 0 9px}
+#scale span{display:block;height:8px;border:1px solid var(--line);border-radius:2px}
+#scale [data-on]{background:var(--sea);border-color:var(--sea)}
+#hint{font-size:15px}
+details{margin-top:16px;border-top:1px solid var(--rule);padding:12px 0}
+summary{color:var(--sea);font-weight:650}
+details p{font-size:15px;margin-top:10px}
+table{width:100%;border-spacing:0;margin:12px 0;font-size:14px;text-align:right}
+th,td{font-weight:normal;padding:6px 5px;border-bottom:1px solid var(--rule)}
+thead th{font-weight:600;color:var(--dim);vertical-align:bottom}
+th:first-child{text-align:left}
+#kept{font-family:var(--mono)}
+#kept th{font-family:system-ui,sans-serif}
+article{display:grid;grid-template-columns:1fr 1fr;gap:clamp(22px,4vw,48px);margin:21px 0}
+article section{min-width:0}
+article p{font-size:15px;margin-top:10px}
+article .cap{display:block;margin-bottom:5px}
+#sources{margin-top:16px}
+#why details{border:0;margin-top:8px;padding:0}
+#proof th{font-size:13px}
+footer{padding-top:14px;border-top:1px solid var(--rule);font-size:13px}
+.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+@media(min-width:861px){#lab{align-items:start}}
+@media(max-width:860px){
+ #lab,article{grid-template-columns:minmax(0,1fr);gap:18px}
+ main{max-width:690px}
+ #side{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
+ #rank{margin:0}
+ #status{max-width:none}
+ #signal{padding:13px}
+ .stepper{gap:10px}
+ #stepLabel{display:none}
+}
+@media(max-width:600px){
+ .letter{display:none}
+ #routes{gap:6px;margin:13px 0}
+ #routes button{padding:9px 8px;align-items:flex-start}
+ #routes b{font-size:14px}
+ #routes small{font-size:12px}
+ #routes small .extra{display:none}
+ .stepper{display:grid;grid-template-columns:1fr;justify-items:stretch}
+ .stepper>.set{display:grid;grid-template-columns:auto 1fr auto}
+ #stepLabel{display:block}
+ #steps button{width:32px;min-height:32px}
+ #steps span{flex:1}
+ #board{--gutter:36px}
+ #board h2{font-size:21px}
+ #order text{font-size:21px}
+ #order .digit{font-size:25px}
+ #side{display:block}
+ #rank{margin-top:15px}
+ #signal{padding:14px}
+ #intro{font-size:15px}
+ #status{max-width:18ch}
+ #turn label{font-size:13px}
+ .legend{font-size:12px}
+ #swapPad{column-gap:2px}
+ #swapPad button{font-size:19px}
+ #cuts{gap:2px}
+ #cuts small{font-size:12px}
+ .slotRow>span{min-height:26px}
+ .slotRow>.sample{font-size:13px}
+ #swapHelp{text-align:left}
+ #lab{padding-top:15px}
+ #mobileDelta{display:block;font-weight:650;font-size:15px;background:var(--mist);padding:8px 12px;border-radius:5px;margin-bottom:10px}
+}
+@media(min-width:601px){#mobileDelta{display:none}}
+@media(max-width:390px){
+ #routes button{padding:7px}
+ .stepper button{font-size:13px;padding:4px 8px}
+ .slotRow.match>span:first-child::after{font-size:12px}
+ .slotRow>span{min-height:24px}
+ #next{min-width:0}
+ #sources table{font-size:12px}
+ th,td{padding:5px 3px}
+ #status{max-width:15ch}
+ #order text{font-size:23px}
+ #order .digit{font-size:27px}
+ #swapPad{margin-inline:4%}
+ #swapPad button{min-height:36px}
+}
+@media(forced-colors:active){
+ .dot.marked,#scale [data-on]{background:CanvasText;forced-color-adjust:none}
+ .slotRow .zone{border-inline:1px dotted CanvasText}
+ button[aria-pressed=true]{border:3px solid Highlight}
+}
+@media print{
+ button{border-color:currentColor}#swapPad,#swapHelp,.stepper,#turn,.links{display:none}
+ #lab{break-inside:avoid}
+ details>summary{list-style:none}
+ details>*{display:block}
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+ <span class="eyebrow">Campaign LV &nbsp; / &nbsp; Moving the clock</span>
+ <nav class="links"><a href="#sources">Prime records</a> &nbsp; <a href="#why">Why four?</a></nav>
+</header>
+<h1>Four swaps to tell two samples apart</h1>
+<p id="intro">Each row marks five places where a prime occurs. Count how often any four marks occur together across all rotations. Samples A and B tie on all 210 tests. Can a score that depends on order tell them apart?</p>
+<noscript><p>Enable JavaScript to run this offline experiment. The four moves exchange positions 0–1, 4–5, 6–7 and 5–6. Starting at position 6 then gives totals 46,669 and 46,925.</p></noscript>
+<section aria-label="Interactive routes" id="experiment" hidden>
+ <div id="routes" role="group" aria-label="Choose a route">
+  <button type="button" id="short" aria-pressed="true"><span class="letter" aria-hidden="true">01</span><span><b>Separate the samples</b><small>4 moves<span class="extra"> · Find the first unequal reading</span></small></span></button>
+  <button type="button" id="long" aria-pressed="false"><span class="letter" aria-hidden="true">02</span><span><b>Collect four independent readings</b><small>5 moves<span class="extra"> · Keep moving without a reset</span></small></span></button>
+ </div>
+ <div class="stepper">
+  <div class="set">
+   <button id="back" type="button" aria-label="Undo the most recent swap">← Back</button>
+   <button id="next" type="button" class="primary">Next swap →</button>
+   <button id="restart" type="button" aria-label="Restart this route">Restart</button>
+  </div>
+  <div id="steps" role="group" aria-label="Jump to a move on this route"></div>
+  <div id="stepLabel"></div>
+ </div>
+ <div id="mobileDelta" aria-hidden="true"></div>
+ <div id="lab">
+  <figure id="board" aria-labelledby="boardTitle">
+   <div class="line"><h2 id="boardTitle">The ten labels</h2><div class="legend"><span><i></i> Prime</span><span><i class="swatch"></i> Last five</span></div></div>
+   <p id="readHelp">Read right from the underline, wrapping once. The last five slots decide the difference.</p>
+   <div id="braid" class="track"><svg id="order" viewBox="0 0 500 111" role="img"></svg></div>
+   <div id="patterns"></div>
+   <div class="track"><div id="swapPad" role="group" aria-label="Swap any two neighboring labels"></div></div>
+   <div id="swapHelp"></div>
+   <div id="turn" class="line"><label><input id="align" type="checkbox" checked>Show the closest rotation of each row</label><p>All 10 rotations always count.</p></div>
+   <div class="line"><b>Start reading at position</b><span id="focusSet" class="small"></span></div>
+   <div id="cuts" role="group" aria-describedby="cutHelp" aria-label="Starting position"></div>
+   <figcaption class="small" id="cutHelp">The lower numbers show the difference in exact matches for each start. Changing the start is free.</figcaption>
+  </figure>
+  <section id="side" aria-label="Calculated results">
+   <div id="signal">
+    <h2>Offset total · sample A minus sample B</h2>
+    <div class="reading"><output id="delta" aria-live="off"></output><span id="status"></span></div>
+    <dl id="totals">
+     <div><dt>Sample A</dt><dd id="aSum"></dd><small id="aHits"></small></div>
+     <div><dt>Sample B</dt><dd id="bSum"></dd><small id="bHits"></small></div>
+    </dl>
+    <p id="math"></p>
+    <p id="explain"></p>
+    <details id="example">
+     <summary>How is one record scored?</summary>
+     <p id="one"></p>
+     <div id="work"></div>
+     <p>Each mark triples the score so far, then adds a power of two. This addition doubles with each position read, even an empty one. Each sample sums 30 final scores.</p>
+    </details>
+   </div>
+   <div id="rank">
+    <div class="line"><h3>Independent readings</h3><b id="rankNum"></b></div>
+    <div id="scale" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+    <p id="hint"></p>
+    <details>
+     <summary>Which readings did we keep?</summary>
+     <p>Each move can open one new linearly independent question. We keep it automatically, even if its answer on these samples is zero. Of two equivalent starts with opposite signs we use the one six places past the left position of the swap, wrapping at ten.</p>
+     <div id="kept"></div>
+     <p>Each row shows the four coefficients in the <a href="campaign55_ulamodd.md">orientation basis</a>. The first coefficient is the answer for this example, divided by 256. Changing your view of the clock leaves the saved questions intact.</p>
+    </details>
+   </div>
+  </section>
+ </div>
+ <div class="sr" id="announce" role="status" aria-atomic="true"></div>
+</section>
+<article>
+ <section id="why">
+  <span class="cap">The measurement</span><h2>Why the last five matter</h2>
+  <p>Start at the chosen position and read to the right, wrapping around once. Each record has five prime marks. Start its score at zero. At each mark, triple the score and add 2 raised to the number of positions already read. Empty positions just advance the clock.</p>
+  <p>This score is the <a href="campaign55_ulamodd.md">affine offset</a> of a parity word. Add all 30 scores in each sample. Because the samples agree on all four-slot counts, their difference equals <b>256 times the difference in exact matches</b> to the highlighted five labels.</p>
+  <details>
+   <summary>Where does 256 come from?</summary>
+   <p>Number the positions in reading order from 0. Write <i>xᵢ</i> for the mark at position <i>i</i>, either 0 or 1. Its final contribution is 2<sup>i</sup> <i>xᵢ</i> multiplied by (1 + 2<i>xⱼ</i>) for each later position <i>j</i>. Every product of at most four marks cancels between samples. The smaller counts agree by summing the four-slot counts over extensions, since each record has five marks.</p>
+   <p>Only products of five marks remain. A record with first mark at <i>i</i> contributes 16 × 2<sup>i</sup> at this order. Now 2<sup>i</sup> starts at 1 and adds 1, 2, 4, 8, 16 for successive initial empty slots. Counts of records starting with one to four empty slots agree by inclusion and exclusion. Five empty slots force all five marks to be in the last half. This leaves 16 × 16 per extra match.</p>
+  </details>
+  <details id="proof">
+   <summary>Can fewer moves work?</summary>
+   <p>Try every order reachable in four swaps or fewer. For each order check all ten starting positions. A signal means at least one unequal total. Rank counts the independent questions available across all orders up to that cost, with a fresh start allowed for each question.</p>
+   <div id="census"></div>
+   <p id="prefixes"></p>
+  </details>
+ </section>
+ <section>
+  <span class="cap">The route</span><h2>One difference, four directions</h2>
+  <p>Take differences between full sets of rotations that change sign under reflection. Four independent changes of this kind can hide from the four-slot counts. The prime example displays one of them. A reading can test a different direction and give an informative zero.</p>
+  <p>If we may restart for each test, four swaps are enough to reach any of the four independent questions in a suitable set. On one continuous route we need <b>five swaps</b>. The second swap prepares a position without supplying a new question.</p>
+  <details id="sources">
+   <summary>See the six original prime records</summary>
+   <p>For radius <i>r</i> and start <i>j</i>, label <i>i</i> is marked when the integer <span style="white-space:nowrap">(2<i>r</i> − 1)² + <i>j</i> + 4<i>ri</i>/5</span> is prime. Each original pattern contributes all ten cyclic shifts of its marks.</p>
+   <div id="sourceTable"></div>
+   <p id="check"></p>
+  </details>
+ </section>
+</article>
+<footer>
+ <span>Campaign LV · Local calculations, no network required</span>
+ <span><a href="campaign55_ulamodd.md">Prime example</a> &nbsp; <a href="campaign55_oddmotion.md">Motion proof</a> &nbsp; <a href="campaign54_bridge.html">Six-label experiment</a></span>
+</footer>
+</main>
+<script type="application/json" id="observations">
+{
+ "seeds":[[2050,562,"13679"],[2055,438,"01368"],[2060,1480,"01467"],[2070,1506,"12579"],[2050,1548,"03568"],[2055,1356,"03469"]],
+ "paths":[[0,4,6,5],[1,3,4,2,7]],
+ "positive":["01235","01236","01245","01246","01247","01256","01346","01357","01358","01367"],
+ "columns":[[0,0,0,0,0,0,0,1,-1,-1],[1,0,0,-1,0,-1,0,0,0,0],[0,0,0,1,-1,-1,-1,0,-1,1],[1,-1,-1,0,0,1,0,-1,-1,0]]
+}
+</script>
+<script id="model">
+function experiment(data) {
+  'use strict';
+  const labels = Array.from({length:10}, (_,i) => i);
+  const mask = a => a.reduce((s,n) => s | (1 << n), 0);
+  const turns = s => labels.map(k => mask([...s].map(i => (+i+k)%10)));
+  const records = data.seeds.map(x => turns(x[2]));
+  const pools = [records.slice(0,3).flat(),records.slice(3).flat()];
+  const columns = new Map();
+  data.positive.forEach((s,i) => {
+    for (const sign of [1,-1]) {
+      const t = sign===1 ? s : [...s].map(k => 9-k).join('');
+      for (const key of turns(t)) columns.set(key,data.columns.map(v => sign*v[i]));
+    }
+  });
+  const letters = key => labels.filter(i => key & 1<<i).join('');
+  const shared = key => pools.map(L => L.reduce((c,m) => c+Number((m&key)===key),0));
+  const controls = [];
+  for (let key=0; key<1024; key++) {
+    if (letters(key).length===4) {
+      const [a,b] = shared(key);
+      if (a!==b) throw Error('Mismatch in four-slot totals');
+      controls.push([key,a]);
+    }
+  }
+  function swap(p,i) {
+    const q = p.slice();
+    [q[i],q[i+1]] = [q[i+1],q[i]];
+    return q;
+  }
+  function half(p,c) {
+    let v=0;
+    for(let i=5;i<10;i++) v |= 1<<p[(c+i)%10];
+    return v;
+  }
+  const row = key => columns.get(key) || [0,0,0,0];
+  function reading(p,c) {
+    const key = half(p,c), totals = [0,0], matches = [0,0];
+    for(let s=0;s<2;s++) {
+      for(const m of pools[s]) {
+        let b=0;
+        for(let i=0;i<10;i++) {
+          if(m & 1<<p[(c+i)%10]) b=3*b+2**i;
+        }
+        totals[s]+=b;
+        if(m===key) matches[s]++;
+      }
+    }
+    const gap=totals[0]-totals[1], r=row(key);
+    if(gap!==256*(matches[0]-matches[1]) || gap!==256*r[0])
+      throw Error('Offset, pattern counts and orientation do not agree');
+    return {key,totals,matches,gap,r};
+  }
+  function best(key,s) {
+    let winner=-1, shift=0;
+    records[s].forEach((m,k) => {
+      const count=letters(m & key).length;
+      if(count>winner) { winner=count; shift=k; }
+    });
+    return shift;
+  }
+  // Fraction-free row elimination. Four columns suffice on this sector.
+  function extend(basis,v) {
+    let a=v.slice();
+    for(const {j,r} of basis) {
+      const d=a[j];
+      if(d) a=a.map((x,i) => r[j]*x-d*r[i]);
+    }
+    const j=a.findIndex(x=>x!==0);
+    return j===-1 ? basis : basis.concat({j,r:a});
+  }
+  function move(state,i) {
+    const p=swap(state.p,i), c=(i+6)%10, v=row(half(p,c));
+    const basis=extend(state.basis,v);
+    return {p,c,basis,v,gain:basis!==state.basis};
+  }
+  function trail(gates) {
+    let state={p:labels,basis:[],gain:false};
+    const orders=[labels],kept=[];
+    gates.forEach((t,index) => {
+      state=move(state,t);
+      orders.push(state.p);
+      if(state.gain) kept.push({step:index+1,cut:state.c,row:state.v});
+    });
+    return {...state,orders,kept};
+  }
+  // All distinct orders by minimum distance. For a four-move route
+  // to collect four independent rows, every move must increase rank.
+  function census() {
+    const counts=[], prefixes=[0,0,0,0,0], visited=new Set([labels.join('')]);
+    let layer=[labels], basis=[];
+    for (let d=0;d<=4;d++) {
+      const next=[];
+      let hits=0;
+      for(const p of layer) {
+        let found=false;
+        for(let c=0;c<10;c++) {
+          const r=reading(p,c);
+          basis=extend(basis,r.r);
+          if(r.gap) found=true;
+        }
+        if(found) hits++;
+        if(d<4) for(let j=0;j<9;j++) {
+          const q=swap(p,j),k=q.join('');
+          if(!visited.has(k)) {visited.add(k); next.push(q);}
+        }
+      }
+      counts.push([d,layer.length,hits,basis.length]);
+      layer=next;
+    }
+    function walk(state,d) {
+      prefixes[d]++;
+      if(d===4) return;
+      for(let j=0;j<9;j++) {
+        const q=move(state,j);
+        if(q.gain) walk(q,d+1);
+      }
+    }
+    walk({p:labels,basis:[]},0);
+    return {counts,prefixes};
+  }
+  return {labels,records,pools,controls,letters,row,swap,half,reading,best,extend,trail,census};
+}
+</script>
+<script id="controls">
+(() => {
+  'use strict';
+  const $ = id => document.getElementById(id);
+  const data = JSON.parse($('observations').textContent);
+  const M = experiment(data), num=n=>n.toLocaleString('en-US');
+  const label=i=>(i<3?'A':'B')+(1+i%3);
+  const signed=x=>x<0?'−'+(-x):x>0?'+'+x:'0';
+  const saySlots=key=>[...M.letters(key)].join(' ');
+  function button(parent,title,action){
+    const b=document.createElement('button');
+    b.type='button';
+    b.textContent=title;
+    b.addEventListener('click',action);
+    $(parent).appendChild(b);
+    return b;
+  }
+  function table(caption,columns,rows) {
+    return '<table><caption class="sr">'+caption+'</caption><thead><tr>'+
+      columns.map(s=>'<th scope="col">'+s+'</th>').join('')+
+      '</tr></thead><tbody>'+rows.map(r=>'<tr><th scope="row">'+r[0]+'</th>'+
+      r.slice(1).map(s=>'<td>'+s+'</td>').join('')+'</tr>').join('')+'</tbody></table>';
+  }
+  let mode=0, gates=[], cut=6;
+  const path=()=>data.paths[mode];
+  const featured=()=>!mode ? 6 : gates.length ? (gates.at(-1)+6)%10 : 5;
+  function common() {
+    let j=0;
+    while(j<gates.length && gates[j]===path()[j]) j++;
+    return j;
+  }
+  function jump(n) {gates=path().slice(0,n); cut=featured(); draw();}
+  function press(gate) {
+    gates.push(gate);
+    cut=common()===gates.length ? featured() : (gate+6)%10;
+    draw();
+  }
+  function choose(index) {
+    mode=index;
+    $('short').setAttribute('aria-pressed',mode===0);
+    $('long').setAttribute('aria-pressed',mode===1);
+    $('steps').replaceChildren();
+    for(let j=0;j<=path().length;j++) {
+      if(j) $('steps').appendChild(document.createElement('span'));
+      button('steps',j,()=>jump(j)).setAttribute('aria-label',j?'Go to swap '+j:'Start before any swaps');
+    }
+    jump(0);
+  }
+  $('short').onclick=()=>choose(0);
+  $('long').onclick=()=>choose(1);
+  $('back').onclick=()=>{
+    if(gates.length) gates.pop();
+    cut=common()===gates.length ? featured() : gates.length ? (gates.at(-1)+6)%10 : featured();
+    draw();
+  };
+  $('next').onclick=()=>jump(common()===gates.length?gates.length+1:common());
+  $('restart').onclick=()=>jump(0);
+  $('align').onchange=draw;
+  const swaps=M.labels.slice(0,9).map(i=>button('swapPad','↔',()=>press(i)));
+  const cuts=M.labels.map(c=>button('cuts',c,()=>{cut=c; draw();}));
+  function braid(state,key) {
+    const p=state.p, points=state.orders.slice(-6), n=points.length-1;
+    const pos=j=>25+50*j;
+    const start=points[0];
+    const svg=$('order');
+    svg.setAttribute('aria-label','Order of labels '+p.join(', ')+'. Reading from position '+cut+
+      '. The last five labels are '+saySlots(key)+'.');
+    let body='';
+    for(let j=0;j<10;j++) {
+      const x=pos(j);
+      body+='<text x="'+x+'" y="17">'+j+'</text>';
+      if(j===cut) body+='<path d="M'+(x-8)+' 24h16" stroke="var(--rust)" stroke-width="3"/>';
+    }
+    for (const k of start) {
+      let x=pos(start.indexOf(k)), y=31;
+      let d='M'+x+' '+y;
+      if(!n) d+='v40';
+      for(let j=1;j<=n;j++){
+        const end=pos(points[j].indexOf(k)), ny=31+40*j/n, mid=(y+ny)/2;
+        d+=' C'+x+' '+mid+' '+end+' '+mid+' '+end+' '+ny;
+        x=end; y=ny;
+      }
+      const color=key & 1<<k?'sea':'line';
+      body+='<path d="'+d+'" stroke="var(--paper)" stroke-width="6" fill="none"/>'+
+        '<path d="'+d+'" stroke="var(--'+color+')" stroke-linecap="round" stroke-width="2.6" fill="none"/>';
+    }
+    for(let j=0;j<10;j++) {
+      const x=pos(j), active=key & 1<<p[j];
+      body+='<rect x="'+(x-20)+'" y="74" width="40" height="34" rx="6" fill="var(--'+(active?'sea':'faint')+')" stroke="var(--'+(active?'sea':'rule')+')"/>'+
+        '<text x="'+x+'" y="98" class="digit'+(active?' litDigit':'')+'">'+p[j]+'</text>';
+    }
+    svg.innerHTML=body;
+  }
+  function patterns(p,key) {
+    let markup='';
+    for(let i=0;i<6;i++) {
+      const shift=$('align').checked?M.best(key,i):0;
+      const m=M.records[i][shift], ok=m===key;
+      const desc='Record '+label(i)+', rotated by '+shift+' slots, marks at labels '+saySlots(m)+(ok?', exact match':'');
+      markup+='<div class="slotRow '+(i<3?'a':'b')+(ok?' match':'')+'" role="img" aria-label="'+desc+'" title="'+desc+'"><span class="sample">'+label(i)+'</span>';
+      for(const k of p) markup+='<span class="'+(key & 1<<k?'zone':'')+'"><i class="dot'+(m & 1<<k?' marked':'')+'"></i></span>';
+      markup+='</div>';
+    }
+    $('patterns').innerHTML=markup;
+  }
+  function example(p,key,i) {
+    const shift=$('align').checked?M.best(key,i):0, mask=M.records[i][shift];
+    $('one').textContent='Follow row '+label(i)+' as displayed, shifted by '+shift+
+      '. Start at position '+cut+' with a score of zero.';
+    let score=0;
+    const rows=M.labels.map(j=>{
+      const k=p[(cut+j)%10], active=mask & 1<<k;
+      if(active) score=3*score+2**j;
+      return [j,k,active?'× 3 + '+2**j:'hold',num(score)];
+    });
+    $('work').innerHTML=table('One record in reading order',['Step','Label','Action','Score'],rows);
+  }
+  function note(state,manual) {
+    const rank=state.kept.length;
+    if(rank===4) return 'All four directions are covered. The saved rows form an independent set.'+
+      (manual?'':' The second move set up the third.');
+    if(manual) return (state.gain?'The last swap added a new question.':'The last swap added no new question.')+
+      ' Try another neighbor or return to the guided route.';
+    if(!mode) return [
+      'The count measures different questions we can ask. A new question can give a zero difference for these particular samples.',
+      'Our first swap tests one hidden direction. The samples agree on this test.',
+      'This move puts label 5 in place. At start 6 the same five labels still come last.',
+      'Label 7 is in reach. The last swap will move it across the boundary of the highlighted half at start 6.',
+      'This path separates the samples with two independent questions. Try the five-move route to collect all four.'
+    ][gates.length];
+    return [
+      'The original order tests none of the four hidden directions. Every swap can add at most one.',
+      'This question is new, even though its answer is zero for this pair of samples.',
+      'This question repeats the first one. The swap puts a label in position for the next new question.',
+      'A second independent question. Both answers so far are zero.',
+      'Three directions covered. One more swap reaches the fourth.'
+    ][gates.length];
+  }
+  function draw(){
+    const state=M.trail(gates), p=state.p, step=gates.length, route=path();
+    const prefix=common(), manual=prefix!==step, done=!manual && step===route.length;
+    const next=manual?null:route[step], rank=state.kept.length;
+    $('back').disabled=step===0;
+    $('next').disabled=done;
+    $('next').textContent=manual?'Rejoin route':done?'Finished ✓':'Next swap →';
+    $('stepLabel').textContent=manual?'Free play · '+step+(step===1?' move':' moves'):'Move '+step+' of '+route.length;
+    $('steps').querySelectorAll('button').forEach((b,j)=>{
+      b.setAttribute('aria-pressed',!manual&&step===j);
+      b.toggleAttribute('data-complete',j<prefix);
+    });
+    const all=cuts.map((b,j)=>{
+      const r=M.reading(p,j), x=r.gap/256;
+      b.innerHTML=j+'<small class="'+(x?'':'zero')+'">'+signed(x)+'</small>';
+      b.classList.toggle('hit',x!==0);
+      b.setAttribute('aria-label','Start at position '+j+', match difference '+signed(x));
+      b.setAttribute('aria-pressed',j===cut);
+      return r;
+    });
+    const {key,totals,matches,gap}=all[cut];
+    braid(state,key);
+    patterns(p,key);
+    swaps.forEach((b,j)=>{
+      const text='Swap positions '+j+' and '+(j+1)+', labels '+p[j]+' and '+p[j+1];
+      b.title=text;
+      b.setAttribute('aria-label',text+(next===j?', next guided move':''));
+      b.classList.toggle('hint',next===j);
+    });
+    $('swapHelp').textContent=step>5?'Lines show the last five swaps. Choose an arrow to continue.':
+      manual||done?'Choose any arrow to swap neighboring labels.':
+      'Next move swaps labels '+p[next]+' and '+p[next+1]+'. Or try any arrow.';
+    $('focusSet').textContent='Last five labels · {'+[...M.letters(key)].join(', ')+'}';
+    $('delta').textContent=signed(gap);
+    $('delta').toggleAttribute('data-nonzero',!!gap);
+    $('mobileDelta').textContent='A − B = '+signed(gap)+'   ·   '+rank+' of 4 independent';
+    const hits=all.filter(v=>v.gap).length;
+    $('status').textContent=gap?'Sample '+(gap>0?'A':'B')+' is higher':hits?'Equal at this start':'Equal at all ten starts';
+    ['a','b'].forEach((name,i)=>{
+      $(name+'Sum').textContent=num(totals[i]);
+      $(name+'Hits').textContent=matches[i]+' exact match'+(matches[i]===1?'':'es');
+    });
+    const match=M.records.findIndex(R=>R.includes(key));
+    $('math').textContent='256 × ('+matches[0]+' − '+matches[1]+') = '+signed(gap);
+    example(p,key,match<0?0:match);
+    let msg=hits?'Choose a start with a nonzero match difference.':'No rotation of any row fills the five highlighted positions exactly.';
+    if(gap) {
+      const shift=M.records[match].indexOf(key);
+      msg=label(match)+' matches all five after a shift of '+shift+'. One extra match changes the difference by 256.'+
+        ($('align').checked?'':' Turn on closest rotation to see it.');
+    }
+    $('explain').textContent=msg;
+    $('rankNum').textContent=rank+' of 4';
+    [...$('scale').children].forEach((s,j)=>s.toggleAttribute('data-on',j<rank));
+    $('hint').textContent=note(state,manual);
+    $('kept').innerHTML=rank?table('Saved independent questions',['Move','Start','I','II','III','IV'],
+      state.kept.map(x=>[x.step,x.cut,...x.row.map(signed)])):'<p>No independent readings yet.</p>';
+    $('announce').textContent=$('stepLabel').textContent+'. Labels '+p.join(' ')+'. Start '+cut+
+      '. Sample A '+totals[0]+', B '+totals[1]+'. Difference '+signed(gap)+'. '+rank+' independent readings. '+$('hint').textContent;
+  }
+  $('sourceTable').innerHTML=table('The six original masks',['Row','Radius','Start','Marked labels'],
+    data.seeds.map(([r,j,s],i)=>[label(i),r,j,'<code>'+[...s].join(' ')+'</code>']));
+  $('check').textContent='Checked here for all '+M.controls.length+' choices of four labels. Every choice is contained in the same number of records on both sides.';
+  const proof=M.census();
+  $('census').innerHTML=table('Distinct orders by minimum swaps',['Swaps','Orders','With a signal','Rank so far'],proof.counts);
+  $('prefixes').textContent='Each swap can change only two five-slot windows, which are complements and give opposite differences. To reach four independent readings in four moves, every move must add one. The numbers of such paths after moves 1 to 4 are '+proof.prefixes.slice(1).join(', ')+'.';
+  $('experiment').hidden=false;
+  choose(0);
+  for(const a of document.querySelectorAll('a[href^="#"]')) a.addEventListener('click',()=>{
+    const dest=$(a.hash.slice(1));
+    if(dest.tagName==='DETAILS') dest.open=true;
+    else if(dest.id==='why') $('proof').open=true;
+  });
+})();
+</script>
+</body>
+</html>
