@@ -13,8 +13,10 @@ class Transmission(TestCase):
             t = sp.kronecker_product(L.word(w).T, sp.eye(3) + 8 * L.N)
             eq = sp.eye(6) - t
             for n in (1, 2, 4):
-                boundary = sp.Matrix.hstack(eq, *[sp.eye(6)] * n)
+                boundary = sp.Matrix.hstack(eq, *[-t] * n)
                 z = sp.Matrix.hstack(*boundary.nullspace())
+                end = sp.Matrix.hstack(*[sp.eye(6)] * (n + 1)) * z
+                self.assertEqual(z[:6, :], t * end)
                 d = sp.diag(*range(1, n + 1))
                 derivative = sp.zeros(6 * n, 6).row_join(
                     sp.kronecker_product(d, sp.eye(6))

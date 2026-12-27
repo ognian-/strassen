@@ -28,7 +28,7 @@ Coalescing groups cannot increase the price since the joined response is a funct
 
 For $\delta=m-n$ and $f=n-t$, the live count $A_t=B_t-{\bf1}_{t\ge2}$ has the useful form
 \[
- A_t=[x^t](1-fx)^{-\delta}\prod_{j=1}^{f+1}(1-jx)^{-1}
+ A_t=[x^t]\,(1-fx)^{-\delta}\prod_{j=1}^{f+1}(1-jx)^{-1}
  =h_t(S_f),\qquad S_f=(1,\ldots,f+1,\underbrace{f,\ldots,f}_{\delta}).
 \]
 Before the final block is introduced in the LIV partition description, each free return has as many choices as there are blocks already present. Afterwards there are $f$ ordinary choices and one saturated one. With $r$ saturated returns the last segment contributes $x^r/(1-fx)^{r+1}$. Sum over $r\ge\delta$ and remove the compulsory factor $x^\delta$. This proves the formula including $f=0$.

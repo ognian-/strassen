@@ -6,7 +6,7 @@
 
 ## A domain independent of the word
 
-Use any finite metric graph with oriented unit edges. Each vertex and each open edge carries copies of $W^\bullet=\mathbb C^2\otimes V^\bullet$ where $V$ is the [three-term complex](campaign54_branchtransmission.md#an-actual-transmission-domain) with matrices $J,S$ and cohomology dimensions $(1,1,0)$. Every edge $e$ carries an invertible chain map $U_e$ from source to target, and we write its interior section in target coordinates. Use the same rule on every graph and in every degree. Take
+Use any finite metric graph with oriented unit edges and no isolated vertices. An isolated vertex can be included by appending its own copy of the vertical complex separately. Each vertex and each open edge carries copies of $W^\bullet=\mathbb C^2\otimes V^\bullet$ where $V$ is the [three-term complex](campaign54_branchtransmission.md#an-actual-transmission-domain) with matrices $J,S$ and cohomology dimensions $(1,1,0)$. Every edge $e$ carries an invertible chain map $U_e$ from source to target, and we write its interior section in target coordinates. Use the same rule on every graph and in every degree. Take
 $$
  D^j(a,b)=(d_ja,(-1)^j a'+d_{j-1}b),\qquad
  a_e\in H^1(W^j),\quad b_e\in L^2(W^{j-1}).
