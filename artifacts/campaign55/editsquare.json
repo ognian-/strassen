@@ -1,0 +1,204 @@
+{
+  "cases": [
+    {"id": [0, -1, null], "reserve": 0, "distance": 5, "direct": 5, "counts": [18, 33, 14, 30, 20, 3, 3, 1], "splits": []},
+    {"id": [0, 0, null], "reserve": 0, "distance": 2, "direct": 2, "counts": [4, 4, 1, 2, 2, 1, 1, 1], "splits": []},
+    {"id": [0, 1, null], "reserve": 0, "distance": 4, "direct": 4, "counts": [16, 32, 24, 24, 24, 1, 1, 1], "splits": []},
+    {"id": [0, 2, null], "reserve": 1, "distance": 6, "direct": 7, "counts": [48, 128, 136, 360, 0, 1, 1, 1], "splits": []},
+    {"id": [0, 3, null], "reserve": 0, "distance": 3, "direct": 3, "counts": [8, 12, 6, 6, 6, 1, 1, 1], "splits": []},
+    {"id": [0, 4, null], "reserve": 1, "distance": 6, "direct": null, "counts": [32, 72, 52, 120, 0, 3, 3, 1], "splits": []},
+    {"id": [0, 5, null], "reserve": 1, "distance": 6, "direct": 6, "counts": [56, 152, 134, 420, 180, 6, 6, 1], "splits": []},
+    {"id": [0, 6, null], "reserve": 1, "distance": 7, "direct": 7, "counts": [128, 432, 592, 4200, 3360, 2, 2, 1], "splits": []},
+    {"id": [0, 7, null], "reserve": 0, "distance": 3, "direct": 3, "counts": [8, 12, 6, 6, 6, 1, 1, 1], "splits": []},
+    {"id": [0, 8, 0], "reserve": 1, "distance": 2, "direct": 2, "counts": [4, 4, 1, 2, 2, 1, 1, 1], "splits": []},
+    {"id": [0, 8, 1], "reserve": 1, "distance": 3, "direct": 3, "counts": [6, 7, 2, 3, 3, 1, 1, 1], "splits": []},
+    {"id": [0, 9, null], "reserve": 0, "distance": 1, "direct": 1, "counts": [2, 1, 0, 1, 1, 1, 1, 1], "splits": []},
+    {"id": [0, 10, null], "reserve": 0, "distance": 4, "direct": 4, "counts": [12, 20, 11, 12, 12, 1, 1, 1], "splits": []},
+    {"id": [0, 11, null], "reserve": 2, "distance": 6, "direct": 6, "counts": [20, 36, 21, 30, 30, 1, 1, 1], "splits": []},
+    {"id": [0, 12, null], "reserve": 0, "distance": 6, "direct": 6, "counts": [64, 192, 240, 720, 720, 1, 1, 1], "splits": []},
+    {"id": [0, 13, null], "reserve": 0, "distance": 6, "direct": null, "counts": [48, 128, 136, 360, 0, 1, 1, 1], "splits": []},
+    {"id": [0, 14, null], "reserve": 0, "distance": 3, "direct": 3, "counts": [8, 12, 6, 6, 6, 1, 1, 1], "splits": []},
+    {"id": [0, 15, null], "reserve": 0, "distance": 4, "direct": 4, "counts": [16, 32, 24, 24, 24, 1, 1, 1], "splits": []},
+    {"id": [1, -1, null], "reserve": 0, "distance": 8, "direct": 9, "counts": [72, 180, 154, 1176, 0, 3, 3, 1], "splits": []},
+    {"id": [1, 0, null], "reserve": 0, "distance": 3, "direct": 3, "counts": [8, 12, 6, 6, 6, 1, 1, 1], "splits": []},
+    {"id": [1, 1, null], "reserve": 1, "distance": 5, "direct": 5, "counts": [48, 136, 140, 240, 120, 3, 3, 1], "splits": []},
+    {"id": [1, 2, null], "reserve": 1, "distance": 4, "direct": 4, "counts": [20, 44, 29, 36, 12, 3, 3, 1], "splits": []},
+    {
+      "id": [1, 3, null],
+      "reserve": 1,
+      "distance": 5,
+      "direct": 5,
+      "counts": [34, 66, 20, 78, 4, 30, 12, 4],
+      "splits": [
+        {
+          "moves": [[1, 9, 9, 48, 1], [1, 10, 12, 28, 1], [1, 23, 26, 48, 2], [1, 23, 28, 2, 62], [1, 29, 35, 20, 62]],
+          "representatives": [[0, 1, 4, 3, 2], [4, 3, 2, 0, 1]],
+          "orders": 2,
+          "prices": [[1, 2, 2], [2, 24, 1]]
+        },
+        {
+          "moves": [[1, 9, 9, 48, 1], [1, 10, 12, 28, 1], [1, 23, 26, 48, 62], [1, 27, 28, 2, 20], [1, 27, 35, 20, 62]],
+          "representatives": [[0, 1, 2, 3, 4], [2, 3, 4, 0, 1]],
+          "orders": 2,
+          "prices": [[1, 10, 2], [2, 40, 1]]
+        },
+        {
+          "moves": [[1, 9, 9, 48, 1], [1, 10, 12, 28, 1], [1, 23, 26, 48, 62], [1, 27, 28, 2, 62], [1, 29, 35, 20, 62]],
+          "representatives": [[0, 1, 2, 3, 4], [0, 1, 4, 3, 2], [2, 3, 4, 0, 1], [4, 3, 2, 0, 1]],
+          "orders": 4,
+          "prices": [[1, 4, 4], [2, 48, 1]]
+        },
+        {
+          "moves": [[1, 9, 9, 48, 1], [1, 10, 12, 28, 1], [1, 23, 28, 48, 62], [1, 27, 28, 2, 48], [1, 29, 35, 20, 62]],
+          "representatives": [[0, 1, 3, 2, 4], [3, 2, 4, 0, 1]],
+          "orders": 2,
+          "prices": [[1, 10, 2], [2, 40, 1]]
+        },
+        {
+          "moves": [[1, 9, 9, 48, 28], [1, 9, 12, 28, 1], [1, 23, 26, 48, 2], [1, 23, 28, 2, 62], [1, 29, 35, 20, 62]],
+          "representatives": [[0, 1, 4, 3, 2], [4, 3, 2, 0, 1]],
+          "orders": 2,
+          "prices": [[1, 2, 2], [2, 18, 1]]
+        },
+        {
+          "moves": [[1, 9, 9, 48, 28], [1, 9, 12, 28, 1], [1, 23, 26, 48, 62], [1, 27, 28, 2, 20], [1, 27, 35, 20, 62]],
+          "representatives": [[0, 1, 2, 3, 4], [2, 3, 4, 0, 1]],
+          "orders": 2,
+          "prices": [[1, 10, 2], [2, 30, 1]]
+        },
+        {
+          "moves": [[1, 9, 9, 48, 28], [1, 9, 12, 28, 1], [1, 23, 26, 48, 62], [1, 27, 28, 2, 62], [1, 29, 35, 20, 62]],
+          "representatives": [[0, 1, 2, 3, 4], [0, 1, 4, 3, 2], [2, 3, 4, 0, 1], [4, 3, 2, 0, 1]],
+          "orders": 4,
+          "prices": [[1, 4, 4], [2, 36, 1]]
+        },
+        {
+          "moves": [[1, 9, 9, 48, 28], [1, 9, 12, 28, 1], [1, 23, 28, 48, 62], [1, 27, 28, 2, 48], [1, 29, 35, 20, 62]],
+          "representatives": [[0, 1, 3, 2, 4], [3, 2, 4, 0, 1]],
+          "orders": 2,
+          "prices": [[1, 10, 2], [2, 30, 1]]
+        },
+        {
+          "moves": [[1, 9, 12, 48, 1], [1, 10, 12, 28, 48], [1, 23, 26, 48, 2], [1, 23, 28, 2, 62], [1, 29, 35, 20, 62]],
+          "representatives": [[0, 1, 4, 3, 2], [4, 3, 2, 0, 1]],
+          "orders": 2,
+          "prices": [[1, 2, 2], [2, 18, 1]]
+        },
+        {
+          "moves": [[1, 9, 12, 48, 1], [1, 10, 12, 28, 48], [1, 23, 26, 48, 62], [1, 27, 28, 2, 20], [1, 27, 35, 20, 62]],
+          "representatives": [[0, 1, 2, 3, 4], [2, 3, 4, 0, 1]],
+          "orders": 2,
+          "prices": [[1, 10, 2], [2, 30, 1]]
+        },
+        {
+          "moves": [[1, 9, 12, 48, 1], [1, 10, 12, 28, 48], [1, 23, 26, 48, 62], [1, 27, 28, 2, 62], [1, 29, 35, 20, 62]],
+          "representatives": [[0, 1, 2, 3, 4], [0, 1, 4, 3, 2], [2, 3, 4, 0, 1], [4, 3, 2, 0, 1]],
+          "orders": 4,
+          "prices": [[1, 4, 4], [2, 36, 1]]
+        },
+        {
+          "moves": [[1, 9, 12, 48, 1], [1, 10, 12, 28, 48], [1, 23, 28, 48, 62], [1, 27, 28, 2, 48], [1, 29, 35, 20, 62]],
+          "representatives": [[0, 1, 3, 2, 4], [3, 2, 4, 0, 1]],
+          "orders": 2,
+          "prices": [[1, 10, 2], [2, 30, 1]]
+        }
+      ]
+    },
+    {"id": [1, 4, null], "reserve": 0, "distance": 4, "direct": 4, "counts": [16, 32, 24, 24, 24, 1, 1, 1], "splits": []},
+    {
+      "id": [1, 5, null],
+      "reserve": 1,
+      "distance": 7,
+      "direct": 7,
+      "counts": [56, 112, 49, 214, 68, 18, 7, 4],
+      "splits": [
+        {
+          "moves": [[0, 17, 20, 2, 50], [0, 21, 22, 2, 62], [0, 23, 24, 2, 5], [0, 25, 26, 2, 44], [0, 27, 27, 61, 44], [1, 2, 8, 3, 2], [1, 9, 12, 50, 2]],
+          "representatives": [[0, 1, 4, 3, 2, 5, 6], [3, 4, 2, 1, 0, 5, 6], [3, 4, 5, 6, 0, 1, 2], [3, 4, 5, 6, 2, 1, 0]],
+          "orders": 4,
+          "prices": [[1, 68, 4], [2, 1028, 1]]
+        },
+        {
+          "moves": [[0, 17, 20, 2, 50], [0, 21, 22, 2, 62], [0, 23, 24, 2, 5], [0, 25, 27, 2, 44], [0, 27, 27, 61, 2], [1, 2, 8, 3, 2], [1, 9, 12, 50, 2]],
+          "representatives": [[0, 1, 4, 3, 2, 5, 6], [4, 3, 2, 1, 0, 5, 6], [4, 3, 5, 6, 0, 1, 2], [4, 3, 5, 6, 2, 1, 0]],
+          "orders": 4,
+          "prices": [[1, 56, 4], [2, 624, 1]]
+        },
+        {
+          "moves": [[0, 17, 20, 2, 50], [0, 21, 24, 2, 62], [0, 23, 24, 62, 5], [0, 25, 26, 2, 44], [0, 27, 27, 61, 44], [1, 2, 8, 3, 2], [1, 9, 12, 50, 2]],
+          "representatives": [[2, 4, 3, 1, 0, 5, 6], [3, 4, 5, 6, 2, 1, 0]],
+          "orders": 2,
+          "prices": [[1, 32, 2], [2, 652, 1]]
+        },
+        {
+          "moves": [[0, 17, 20, 2, 50], [0, 21, 24, 2, 62], [0, 23, 24, 62, 5], [0, 25, 27, 2, 44], [0, 27, 27, 61, 2], [1, 2, 8, 3, 2], [1, 9, 12, 50, 2]],
+          "representatives": [[2, 4, 3, 1, 0, 5, 6], [4, 3, 5, 6, 2, 1, 0]],
+          "orders": 2,
+          "prices": [[1, 26, 2], [2, 418, 1]]
+        },
+        {
+          "moves": [[0, 17, 20, 2, 50], [0, 21, 26, 2, 62], [0, 23, 24, 62, 5], [0, 25, 26, 62, 44], [0, 27, 27, 61, 44], [1, 2, 8, 3, 2], [1, 9, 12, 50, 2]],
+          "representatives": [[2, 4, 3, 1, 0, 5, 6], [4, 5, 6, 2, 3, 1, 0]],
+          "orders": 2,
+          "prices": [[1, 12, 2], [2, 252, 1]]
+        },
+        {
+          "moves": [[0, 17, 20, 2, 50], [0, 21, 26, 2, 62], [0, 23, 24, 62, 5], [0, 25, 27, 62, 44], [0, 27, 27, 61, 62], [1, 2, 8, 3, 2], [1, 9, 12, 50, 2]],
+          "representatives": [[2, 3, 4, 1, 0, 5, 6], [5, 6, 2, 3, 4, 1, 0]],
+          "orders": 2,
+          "prices": [[1, 4, 2], [2, 94, 1]]
+        },
+        {
+          "moves": [[0, 17, 20, 2, 50], [0, 21, 27, 2, 62], [0, 23, 24, 62, 5], [0, 25, 27, 62, 44], [0, 27, 27, 61, 2], [1, 2, 8, 3, 2], [1, 9, 12, 50, 2]],
+          "representatives": [[2, 3, 4, 1, 0, 5, 6], [4, 5, 6, 2, 3, 1, 0]],
+          "orders": 2,
+          "prices": [[1, 16, 2], [2, 294, 1]]
+        }
+      ]
+    },
+    {"id": [1, 6, null], "reserve": 0, "distance": 3, "direct": 3, "counts": [8, 12, 6, 6, 6, 1, 1, 1], "splits": []},
+    {"id": [1, 7, null], "reserve": 0, "distance": 7, "direct": null, "counts": [40, 92, 78, 210, 0, 1, 1, 1], "splits": []},
+    {"id": [1, 8, null], "reserve": 0, "distance": 5, "direct": 5, "counts": [24, 52, 42, 60, 60, 1, 1, 1], "splits": []},
+    {"id": [1, 9, null], "reserve": 0, "distance": 3, "direct": 3, "counts": [8, 12, 6, 6, 6, 1, 1, 1], "splits": []},
+    {"id": [1, 10, null], "reserve": 0, "distance": 5, "direct": 6, "counts": [24, 52, 42, 60, 0, 1, 1, 1], "splits": []},
+    {"id": [1, 11, null], "reserve": 0, "distance": 3, "direct": 3, "counts": [8, 12, 6, 6, 6, 1, 1, 1], "splits": []},
+    {"id": [1, 12, null], "reserve": 0, "distance": 3, "direct": 3, "counts": [8, 12, 6, 6, 6, 1, 1, 1], "splits": []},
+    {"id": [1, 13, null], "reserve": 0, "distance": 3, "direct": 3, "counts": [8, 12, 6, 6, 6, 1, 1, 1], "splits": []},
+    {"id": [1, 14, null], "reserve": 0, "distance": 1, "direct": 1, "counts": [2, 1, 0, 1, 1, 1, 1, 1], "splits": []},
+    {"id": [1, 15, null], "reserve": 1, "distance": 6, "direct": 7, "counts": [36, 84, 73, 180, 0, 1, 1, 1], "splits": []},
+    {"id": [2, -1, null], "reserve": 0, "distance": 9, "direct": 9, "counts": [288, 1104, 1736, 90720, 45360, 2, 2, 1], "splits": []},
+    {"id": [2, 0, null], "reserve": 0, "distance": 4, "direct": 4, "counts": [12, 20, 11, 12, 12, 1, 1, 1], "splits": []},
+    {"id": [2, 1, null], "reserve": 0, "distance": 2, "direct": 2, "counts": [3, 2, 0, 1, 1, 1, 1, 1], "splits": []},
+    {"id": [2, 2, null], "reserve": 0, "distance": 2, "direct": 2, "counts": [4, 4, 1, 2, 2, 1, 1, 1], "splits": []},
+    {"id": [2, 3, null], "reserve": 0, "distance": 4, "direct": 4, "counts": [20, 44, 29, 36, 12, 3, 3, 1], "splits": []},
+    {"id": [2, 4, null], "reserve": 0, "distance": 2, "direct": 2, "counts": [4, 4, 1, 2, 2, 1, 1, 1], "splits": []},
+    {"id": [2, 5, null], "reserve": 1, "distance": 7, "direct": 7, "counts": [136, 460, 542, 3990, 1050, 11, 11, 1], "splits": []},
+    {"id": [2, 6, null], "reserve": 1, "distance": 5, "direct": 5, "counts": [24, 52, 42, 60, 60, 1, 1, 1], "splits": []},
+    {"id": [2, 7, null], "reserve": 1, "distance": 3, "direct": 3, "counts": [8, 12, 6, 6, 6, 1, 1, 1], "splits": []},
+    {"id": [2, 8, null], "reserve": 0, "distance": 1, "direct": 1, "counts": [2, 1, 0, 1, 1, 1, 1, 1], "splits": []},
+    {"id": [2, 9, null], "reserve": 0, "distance": 3, "direct": 3, "counts": [8, 12, 4, 6, 3, 2, 2, 1], "splits": []},
+    {"id": [2, 10, null], "reserve": 1, "distance": 6, "direct": null, "counts": [32, 72, 56, 120, 0, 2, 2, 1], "splits": []},
+    {"id": [2, 11, null], "reserve": 1, "distance": 5, "direct": null, "counts": [12, 18, 6, 11, 0, 2, 2, 1], "splits": []},
+    {"id": [2, 12, null], "reserve": 0, "distance": 2, "direct": 2, "counts": [4, 4, 1, 2, 2, 1, 1, 1], "splits": []},
+    {"id": [2, 13, null], "reserve": 0, "distance": 3, "direct": 3, "counts": [8, 12, 6, 6, 6, 1, 1, 1], "splits": []},
+    {"id": [2, 14, null], "reserve": 0, "distance": 8, "direct": 8, "counts": [72, 186, 170, 2100, 392, 2, 2, 1], "splits": []},
+    {"id": [2, 15, null], "reserve": 0, "distance": 3, "direct": 3, "counts": [10, 17, 2, 9, 2, 7, 7, 1], "splits": []},
+    {"id": [3, -1, null], "reserve": 0, "distance": 6, "direct": 6, "counts": [48, 128, 136, 360, 360, 1, 1, 1], "splits": []},
+    {"id": [3, 0, null], "reserve": 0, "distance": 3, "direct": 3, "counts": [10, 17, 6, 9, 3, 3, 3, 1], "splits": []},
+    {"id": [3, 1, null], "reserve": 0, "distance": 7, "direct": 7, "counts": [128, 448, 672, 5040, 5040, 1, 1, 1], "splits": []},
+    {"id": [3, 2, null], "reserve": 0, "distance": 4, "direct": 4, "counts": [12, 20, 11, 12, 12, 1, 1, 1], "splits": []},
+    {"id": [3, 3, null], "reserve": 0, "distance": 3, "direct": 3, "counts": [8, 12, 6, 6, 6, 1, 1, 1], "splits": []},
+    {"id": [3, 4, null], "reserve": 0, "distance": 6, "direct": null, "counts": [30, 65, 51, 120, 0, 1, 1, 1], "splits": []},
+    {"id": [3, 5, null], "reserve": 0, "distance": 5, "direct": null, "counts": [18, 33, 20, 30, 0, 1, 1, 1], "splits": []},
+    {"id": [3, 6, null], "reserve": 0, "distance": 3, "direct": 3, "counts": [4, 3, 0, 1, 1, 1, 1, 1], "splits": []},
+    {"id": [3, 7, null], "reserve": 0, "distance": 1, "direct": 1, "counts": [2, 1, 0, 1, 1, 1, 1, 1], "splits": []},
+    {"id": [3, 8, null], "reserve": 0, "distance": 4, "direct": 4, "counts": [12, 20, 11, 12, 12, 1, 1, 1], "splits": []},
+    {"id": [3, 9, null], "reserve": 1, "distance": 9, "direct": 10, "counts": [204, 692, 915, 27576, 0, 3, 3, 1], "splits": []},
+    {"id": [3, 10, null], "reserve": 0, "distance": 2, "direct": 2, "counts": [4, 4, 1, 2, 2, 1, 1, 1], "splits": []},
+    {"id": [3, 11, null], "reserve": 0, "distance": 4, "direct": 5, "counts": [12, 20, 11, 12, 0, 1, 1, 1], "splits": []},
+    {"id": [3, 12, null], "reserve": 0, "distance": 2, "direct": 2, "counts": [4, 4, 1, 2, 2, 1, 1, 1], "splits": []},
+    {"id": [3, 13, null], "reserve": 0, "distance": 6, "direct": null, "counts": [32, 72, 56, 120, 0, 2, 2, 1], "splits": []},
+    {"id": [3, 14, null], "reserve": 0, "distance": 5, "direct": 5, "counts": [32, 80, 72, 120, 60, 2, 2, 1], "splits": []},
+    {"id": [3, 15, null], "reserve": 0, "distance": 4, "direct": 4, "counts": [16, 32, 24, 24, 24, 1, 1, 1], "splits": []}
+  ],
+  "totals": [2141, 5907, 6699, 139172, 57155, 160, 131]
+}
