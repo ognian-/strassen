@@ -1,0 +1,25 @@
+# LVI · Paid observations before a route is known
+
+This file freezes the display and steering protocols before generating the new workers or schedules. Historical LV comparisons are controls.
+
+## Display
+
+Use the original A15 installation, interpreter, native loader and verified calls. Commission one persistent installation. On each of nine rounds commission a fresh independent build, then two interpreters running installed and rebuilt service paired with their own literal controls, beginning at address zero. Alternate serial pairs and concurrent pairs beginning serially. Reverse the order of the two trials after each three jobs. Use 36,96,288 calls per three jobs in that order. Keep setup, load, checks, wall, CPU, call lengths and host counters. Pay the first installation separately. Reuse should win with a supplied binary. At a 20 s cold charge predict deferral for all lengths using 50 ms gain per call and 1 ms load. With actual build charges predict that 288 again has a cold exception on at least one of the two physical passes.
+
+Each job has its own three possible fee postings in milliseconds. At job number $i=1,\ldots,9$ add $11i$ to both fees of the corresponding row of this table. The decision maker knows the three possibilities. L, H and B name the alternatives in order.
+
+| Calls | L | H | B |
+|---|---|---|---|
+| 36 | 1000,9100 | 4100,3900 | 2350,1200 |
+| 96 | 2100,7600 | 6900,8800 | 8500,3400 |
+| 288 | 6200,11400 | 16100,16700 | 14300,7600 |
+
+The new current postings in order are **HBL BLH LHB**. Jobs five and eight expire. Only those pending quotes differ, both from the next alternative cyclically. The first job has no pending quote or flag. Issue the next quote to a subprocess during each preceding worker pair, withholding its answer until the pair finishes. Read all nine current fees independently by subprocess too. Verify equality for every unexpired reply. Retain all measured query times and overlap. Count work even when hidden behind a worker. For the posted comparison replace the build charge by the second tariff, keeping the loader. Report both the separate paired Python baselines and their shared arithmetic mean. A refreshed reading in the model costs 100 ms against 35 for a pending reading.
+
+A decision begins with deferral available. Before any reading pay 40 ms per additional route enabled for this job. Once the public expiry flag is known, a valid pending answer supplies both fees. If the fees are unknown, a current query can be bought. Permit one more route to be enabled at 70 ms after this choice. These acquisition and enabling fees debit the same finite balance. Actual end service payments do not debit this balance. For fixed deferral, early only, late only and joint policies compare credit 300,600,900 and unlimited. The early or late restriction applies to enabling routes. Also isolate pending and immediate readings. The adversary chooses any posting independently, at most two expiries on the last eight jobs, and a common pre-fee surplus in $[45n-1,55n-1]$ ms. A lapsed reading conveys no information. Minimize worst loss against the best informed unrestricted service with no acquisition costs. At a prefix stopping immediately after a job charge all pending purchases for the next job made during it. Retain all branches attaining the worst value, count independent endpoint choices and compare to known-endpoint guarantees. Also check the previous 5,201 ms stopping premium on its original bands.
+
+Predict that the joint rule can lower worst loss compared to **both** restricted activation rules at some listed finite balance. A tie across all three balances refutes this. Test whether a 5,201 ms allowance over the corresponding robust prefix optima suffices. For the measured service compare the policy fixed from that interval to fixed deferral and a free choice from the initial prices at job one. Predict that a 600 ms joint policy beats fixed deferral at the nominal service level. Record every violation when using actual costs.
+
+## Hidden steering writes
+
+Run all seven streams at 56,081, with LV's original workload, prior streams and monitoring fees. Test every stopping prefix. Keep the two third-check histories and a swap followed by its inverse. Charge each write attempted on a counter, including a failed update. A single write per retained record can fail to register and the reader sees no address. Compare a conservative check under one missed update, a redundant independently attempted saturation flag, a two-edit geometric certificate, and a tracker assuming no faults. Use both fixed prices and the cyclic price streams from LV. Prefer locally certified pairs requiring no reread then the first eligible block. Hold the full worst exposure before issue and acceptance. Compare this with requiring a fee that expires after purchase under the same prefix accounting. Predict that two hidden edits break at least one single-edit certificate and that a two-edit certificate remains attainable on a full read of some initial schedules. Record actual legal violations separately from the relaxed cut model.
