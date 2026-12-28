@@ -1,0 +1,137 @@
+{
+  "lower": {
+    "e": [6111, [[6038, [""]], [6069, ["h", "k"]], [6048, ["hk"]], [6031, ["bhk", "dhk", "fhk"]], [6014, ["bdhk", "bfhk", "dfhk"]], [5995, ["abdhk", "abfhk", "adfhk"]], [5974, ["abdfhk"]]]],
+    "h": [
+      6129,
+      [
+        [6090, [""]],
+        [6079, ["e", "k"]],
+        [6054, ["ek"]],
+        [6033, ["aek", "bek", "dek", "efk"]],
+        [6012, ["abek", "adek", "aefk", "bdek", "befk", "defk"]],
+        [5991, ["abdek", "abefk", "adefk", "bdefk"]],
+        [5970, ["abdefk"]]
+      ]
+    ],
+    "k": [
+      6150,
+      [
+        [6136, [""]],
+        [6125, ["e", "h"]],
+        [6100, ["eh"]],
+        [6079, ["aeh", "beh", "deh", "efh"]],
+        [6058, ["abeh", "adeh", "aefh", "bdeh", "befh", "defh"]],
+        [6037, ["abdeh", "abefh", "adefh", "bdefh"]],
+        [6016, ["abdefh"]]
+      ]
+    ]
+  },
+  "paths": [
+    [0, "dfga", "hm"],
+    [0, "dfgb", "hm"],
+    [0, "dfge", "hm"],
+    [0, "dfgk", "hm"],
+    [0, "bfja", "hm"],
+    [0, "bfjd", "hm"],
+    [0, "bfje", "hm"],
+    [0, "bfjk", "hm"],
+    [0, "dfga", "ei"],
+    [0, "dfgb", "ei"],
+    [0, "dfgh", "ei"],
+    [0, "dfgk", "ei"],
+    [0, "bfja", "ei"],
+    [0, "bfjd", "ei"],
+    [0, "bfjh", "ei"],
+    [0, "bfjk", "ei"],
+    [0, "dfga", "ko"],
+    [0, "dfgb", "ko"],
+    [0, "dfge", "ko"],
+    [0, "dfgh", "ko"],
+    [0, "bfja", "ko"],
+    [0, "bfjd", "ko"],
+    [0, "bfje", "ko"],
+    [0, "bfjh", "ko"],
+    [1, "dfga", "hm"],
+    [1, "dfgb", "hm"],
+    [1, "dfge", "hm"],
+    [1, "dfgk", "hm"],
+    [1, "bfja", "hm"],
+    [1, "bfjd", "hm"],
+    [1, "bfje", "hm"],
+    [1, "bfjk", "hm"],
+    [1, "dfga", "ei"],
+    [1, "dfgb", "ei"],
+    [1, "dfgh", "ei"],
+    [1, "dfgk", "ei"],
+    [1, "bfja", "ei"],
+    [1, "bfjd", "ei"],
+    [1, "bfjh", "ei"],
+    [1, "bfjk", "ei"],
+    [1, "dfga", "ko"],
+    [1, "dfgb", "ko"],
+    [1, "dfge", "ko"],
+    [1, "dfgh", "ko"],
+    [1, "bfja", "ko"],
+    [1, "bfjd", "ko"],
+    [1, "bfje", "ko"],
+    [1, "bfjh", "ko"]
+  ],
+  "witnesses": [
+    {
+      "start": [0, 511],
+      "width": 9,
+      "dates": [
+        {"histories": 2, "masks": 2, "outputs": 2, "two_codes": 0, "peak": 0, "total": 0, "histogram": [[0, 2]]},
+        {"histories": 14, "masks": 13, "outputs": 14, "two_codes": 1, "peak": 1, "total": 12, "histogram": [[0, 2], [1, 12]]},
+        {"histories": 90, "masks": 42, "outputs": 48, "two_codes": 6, "peak": 2, "total": 154, "histogram": [[1, 26], [2, 64]]},
+        {"histories": 542, "masks": 95, "outputs": 114, "two_codes": 19, "peak": 3, "total": 1388, "histogram": [[1, 14], [2, 210], [3, 318]]},
+        {"histories": 3094, "masks": 166, "outputs": 210, "two_codes": 44, "peak": 4, "total": 10512, "histogram": [[1, 12], [2, 248], [3, 1332], [4, 1502]]}
+      ],
+      "total": 12066,
+      "graph": [6272, 26179, 2172, 224, 250, 251],
+      "addresses": 1876
+    },
+    {
+      "start": [0, 511],
+      "width": 9,
+      "dates": [
+        {"histories": 2, "masks": 2, "outputs": 2, "two_codes": 0, "peak": 0, "total": 0, "histogram": [[0, 2]]},
+        {"histories": 14, "masks": 13, "outputs": 14, "two_codes": 1, "peak": 1, "total": 12, "histogram": [[0, 2], [1, 12]]},
+        {"histories": 90, "masks": 42, "outputs": 48, "two_codes": 6, "peak": 2, "total": 154, "histogram": [[1, 26], [2, 64]]},
+        {"histories": 542, "masks": 95, "outputs": 114, "two_codes": 19, "peak": 3, "total": 1388, "histogram": [[1, 12], [2, 214], [3, 316]]},
+        {"histories": 3094, "masks": 166, "outputs": 210, "two_codes": 44, "peak": 4, "total": 10520, "histogram": [[2, 232], [3, 1392], [4, 1470]]}
+      ],
+      "total": 12074,
+      "graph": [6272, 26179, 3122, 236, 262, 263],
+      "addresses": 1780
+    },
+    {
+      "start": [0, 3],
+      "width": 10,
+      "dates": [
+        {"histories": 2, "masks": 2, "outputs": 2, "two_codes": 0, "peak": 0, "total": 0, "histogram": [[0, 2]]},
+        {"histories": 14, "masks": 13, "outputs": 13, "two_codes": 0, "peak": 1, "total": 12, "histogram": [[0, 2], [1, 12]]},
+        {"histories": 90, "masks": 42, "outputs": 42, "two_codes": 0, "peak": 2, "total": 153, "histogram": [[0, 1], [1, 25], [2, 64]]},
+        {"histories": 542, "masks": 95, "outputs": 95, "two_codes": 0, "peak": 3, "total": 1374, "histogram": [[1, 20], [2, 212], [3, 310]]},
+        {"histories": 3094, "masks": 166, "outputs": 166, "two_codes": 0, "peak": 4, "total": 10420, "histogram": [[2, 251], [3, 1454], [4, 1389]]}
+      ],
+      "total": 11959,
+      "graph": [4129, 17679, 1424, 189, 306, 307],
+      "addresses": 1997
+    },
+    {
+      "start": [0, 3],
+      "width": 11,
+      "dates": [
+        {"histories": 2, "masks": 2, "outputs": 2, "two_codes": 0, "peak": 0, "total": 0, "histogram": [[0, 2]]},
+        {"histories": 14, "masks": 13, "outputs": 13, "two_codes": 0, "peak": 1, "total": 12, "histogram": [[0, 2], [1, 12]]},
+        {"histories": 90, "masks": 42, "outputs": 42, "two_codes": 0, "peak": 2, "total": 153, "histogram": [[0, 1], [1, 25], [2, 64]]},
+        {"histories": 542, "masks": 95, "outputs": 95, "two_codes": 0, "peak": 3, "total": 1372, "histogram": [[0, 1], [1, 25], [2, 201], [3, 315]]},
+        {"histories": 3094, "masks": 166, "outputs": 166, "two_codes": 0, "peak": 4, "total": 10368, "histogram": [[1, 30], [2, 311], [3, 1296], [4, 1457]]}
+      ],
+      "total": 11905,
+      "graph": [4129, 17679, 1436, 175, 191, 192],
+      "addresses": 1451
+    }
+  ]
+}
