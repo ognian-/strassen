@@ -63,3 +63,19 @@ class Six(TestCase):
             ),
             15,
         )
+
+    def test_free_destination(self):
+        z = past(57, "uniqueprice")
+        self.assertEqual(z["allowed"], [6672, 1, 1064])
+        self.assertEqual(z["costs"], [83, 63])
+        for h, row, count in zip(
+            range(20, 27), z["outcomes"], (0, 0, 144, 144, 432, 432, 720), strict=True
+        ):
+            self.assertEqual(row["budget"], h)
+            self.assertEqual(len(row["solutions"]), int(count > 0))
+            self.assertEqual(len(g.calendar(z["marks"], h)), count)
+            if count:
+                ((instructions, n, groups, pairs),) = row["solutions"]
+                self.assertEqual([x[-1] for x in instructions], [5, 5, 23, 23, 61, 61])
+                self.assertEqual([n, pairs], [count, 15])
+                self.assertEqual(groups, [48, 48, 48] if count == 144 else [count])

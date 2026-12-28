@@ -292,14 +292,16 @@ def schedule(S, x, y0, y, moves, fees):
     # Here it is the endpoint that has zero excess.
     D, _ = old.states(S, p, moves, [x, y0], bills)
     D[0] = F
-    start = [p[c] - 2 for l, a, b, r, c in moves[::2]]
+    (d,) = {p[c] - p[r] for l, a, b, r, c in moves}
+    assert d > 0
+    start = [p[c] - 2 * d for l, a, b, r, c in moves[::2]]
     for m in range(64):
         assert D[m] == sum(
-            [f, f + 1, f + 1, 0][(m >> i) & 3]
+            [f, f + d, f + d, 0][(m >> i) & 3]
             for i, f in zip((0, 2, 4), start, strict=True)
         )
     cases = []
-    for h in range(F, F + 4):
+    for h in range(F, F + 3 * d + 1):
         visited, g = alternatives(S, x, y0, p, bills[1], h, names)
         items = []
         for z, V in sorted(g.items()):
