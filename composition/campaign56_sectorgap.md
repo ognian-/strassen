@@ -86,3 +86,38 @@ $$
 by bounding positive integer depths $D$ and allowing two triangles per anchor. For a single sector use $2t(r-t)\le L^2/2$, so $D\le3L/8+3+3/L$. This counts at most $L^2-(5L/8-3-3/L)^2$ sites, within the same bound. For three owned sectors $2LD+D^2\le12L+12$ gives $D\le6$, hence at most $36L-108$ across the three. Three copies of the displayed upper bound fall short of $6L^2-F$ since $L^2-49L-95/2>0$. This proves the claimed all-scale exclusion.
 
 A future test for four messages must address cells occurring in two menus, because no private site is forced by capacity alone at that price. The cyclic return witness also tests simultaneous obligations beyond pairs. At each of several disjoint selected triangles insert its own helper while avoiding one other marked vertex. If the smaller prefix cube admits that ordered list, all the selected triangles become compulsory together. Such a failure of a four-menu candidate can occur even after passing every pair test. A universal solution must also meet the larger bounded-face obligations of the ray words.
+
+## A quantitative margin beyond half
+
+There is a stronger asymptotic price for **three** early messages. For any $n\ge5$ let $F$ now denote an arbitrary uniform cap. Put
+$$
+ u=\frac{1}{2(1+\log 2)}<\frac3{10}.
+$$
+Any successful bank of three must satisfy
+$$
+ F>(3+u)(n-3)^2 .
+$$
+Thus the liminf of the required fraction of the $6(n-1)^2$ cells is at least $(3+u)/6$, about **54.92 percent**. The all-$n$ bound with $u$ only improves on the exclusion at exactly half once the outer layers are comparatively small.
+
+Suppose the cap is at most that threshold. Counting appearances among the $6(L+2)^2$ compulsory cells and discarding the outer two layers leaves at least
+$$
+ 6(L+2)^2+6L^2-3F\ \ge\ 3(1-u)L^2+24L+24
+$$
+private sites in the smaller sectors. Some one menu must therefore have at least $(1-u)L^2+8L+8$ private sites there. It owns at most three sectors. Use exactly the contacts and the exterior sector assignments proved above.
+
+* One sector. Since $2t(r-t)\le L^2/2$, the depth satisfies $D\le9L/20$. This gives at most $(1-(11/20)^2)L^2<0.7L^2$ private sites.
+* Two sectors. Let $a,b$ be the two outside allocations, each paying both assigned sectors, divided by $L^2$. Thus $a+b\le1+u$. The separate contacts in either allocation imply $2D(L+t)+t^2\le aL^2$ on the first side, and the same with $b$ on the second. For $x=t/L$ there are at most two triangles per positive integer depth. Together at this $t$ there are at most
+  $$
+   L\frac{(a-x^2)_++(b-x^2)_+}{1+x}
+   \le L\left(1-x+\frac u{1+x}\right)
+  $$
+  private triangles. The inequality follows by concentrating the two nonnegative allocations on one side at fixed sum. Sum over $t=0,\ldots,L-1$. The decreasing function on the right, after removing $L$, has integral $1/2+u\log 2=1-u$. The left endpoint sum is therefore at most $(1-u)L^2+(1+u)L$ including its rounding term.
+* Three sectors. The middle sector uses $D\le uL/2$, giving at most $uL^2$ sites. Allocate distinct neighboring sectors to the two flanks. Now $a+b\le u$, and $2LD-D^2+t^2\ge LD+t^2$. As before both flanks together contribute at most $2L(u-x^2)_+$ at that $t$. Integrating and retaining the endpoint error bounds this by $\tfrac43u^{3/2}L^2+2uL$ in total. Even with the middle sector this is below $0.52L^2+0.6L$.
+
+Each case contradicts the required count. The logarithm in the margin is the integral of a reciprocal affine function coming from the two simultaneous outside contacts. It arises before any estimation of actual message traffic.
+
+This also constrains physical revisions. Suppose four half-size menus work. For every ordered pair $i\ne j$ one must have
+$$
+ |M_i\setminus M_j|>uL^2-12L-12 .
+$$
+Otherwise retire menu $i$, extend $j$ by those sites and reroute each former $i$ table to $j$. Forgetting extra punctures gives the old reading, contradicting the three-message bound. The lower bound is useful for large $L$. Even arbitrary reassignment of the retired tables would still require some recipient to grow past the same absolute cap. This prices a loss of one **installation choice** separately from the reported erasure of a physical copy.
