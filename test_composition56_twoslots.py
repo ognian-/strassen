@@ -11,6 +11,9 @@ class TestTwoSlots(TestCase):
     def test_schedule(self):
         data = past(56, "twoslots")
         word = past(55, "sixpairs")["words"][42][3]
+        self.check_order(data, word, 45)
+
+    def check_order(self, data, word, expected):
         X, Y = np.ogrid[:512, :512]
         store = {}
         for op, values in zip("xy", (X, Y), strict=True):
@@ -44,7 +47,7 @@ class TestTwoSlots(TestCase):
             out ^= r * v
             writes += v.bit_count()
         self.assertEqual(sorted(products), list(range(15)))
-        self.assertEqual(adds + writes - 8, 45)
+        self.assertEqual(adds + writes - 8, expected)
         truth = np.zeros_like(out)
         for i, col in enumerate(old("lift")["target"]):
             for j in range(9):
