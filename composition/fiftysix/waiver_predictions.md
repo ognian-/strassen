@@ -1,0 +1,5 @@
+# A reduced rejection test for the larger interrogations
+
+[Original fee registration](fee_predictions.md) · [Larger working books](../campaign56_bookbounds.md)
+
+Earlier full searches at fixed truthful deadlines 8 and 9 respectively rejected both large instances without exclusions. They used millions of states, and retracing one deadline at a time for each protected profile has proved expensive. Test every relaxation which waives at most two labels from the truthful deadline, on the 14-action game at 8 and on the six-action game at 8 and 9. Drop all deadlines of clients outside the remaining forced actions. Keep all clients as potential damaged explanations. Use one bit per exemption and a last-query guard. Check the guard by unrolling the last two decisions on the smaller games and replay nonrejections as a control. I predict at least one of the fourteen-action two-label waivers will allow a truthful deadline of 8. Transfer rejections into lower bounds on the tariff with both header conventions. Preserve the single-action deadline tests and the simpler depth bound.
