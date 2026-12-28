@@ -1,0 +1,50 @@
+{
+  "lower": {
+    "": [7, 83, 722, 5353],
+    "a": [6, 78, 710, 5416],
+    "b": [6, 78, 710, 5426],
+    "d": [6, 78, 710, 5426],
+    "e": [6, 77, 684, 5143],
+    "e?": [6, 76, 678, 5110],
+    "f": [6, 78, 706, 5358],
+    "h": [6, 77, 685, 5150],
+    "h?": [6, 76, 678, 5106],
+    "k": [6, 77, 686, 5184],
+    "k?": [6, 76, 680, 5152]
+  },
+  "direct": {"hmn": [6, 76, 678, 5108], "ei": [6, 76, 679, 5134], "ko": [6, 76, 681, 5176]},
+  "forced": [
+    ["e", [["bdf", "j", "g"], ["bfh", "j", "m"], ["bfk", "j", "o"], ["dfh", "g", "m"], ["dfk", "g", "o"], ["hk", "m", "o"]]],
+    ["h", [["bdf", "j", "g"], ["bef", "j", "i"], ["bfk", "j", "o"], ["def", "g", "i"], ["dfk", "g", "o"], ["ek", "i", "o"]]],
+    ["k", [["bdf", "j", "g"], ["bef", "j", "i"], ["bfh", "j", "m"], ["def", "g", "i"], ["dfh", "g", "m"], ["eh", "i", "m"]]]
+  ],
+  "slope_previous": [[1, 1], [1, 1]],
+  "new": [
+    {
+      "start": [0, 1023],
+      "width": 10,
+      "dates": [
+        {"histories": 2, "masks": 2, "outputs": 2, "two_codes": 0, "peak": 0, "total": 0, "histogram": [[0, 2]]},
+        {"histories": 14, "masks": 13, "outputs": 14, "two_codes": 1, "peak": 1, "total": 12, "histogram": [[0, 2], [1, 12]]},
+        {"histories": 90, "masks": 42, "outputs": 48, "two_codes": 6, "peak": 2, "total": 152, "histogram": [[0, 2], [1, 24], [2, 64]]},
+        {"histories": 542, "masks": 95, "outputs": 114, "two_codes": 19, "peak": 3, "total": 1358, "histogram": [[1, 36], [2, 196], [3, 310]]},
+        {"histories": 3094, "masks": 166, "outputs": 210, "two_codes": 44, "peak": 4, "total": 10268, "histogram": [[2, 394], [3, 1320], [4, 1380]]}
+      ],
+      "total": 11790,
+      "graph": [6272, 26179, 3170, 224, 224, 225]
+    },
+    {
+      "start": [4, 1],
+      "width": 12,
+      "dates": [
+        {"histories": 2, "masks": 2, "outputs": 2, "two_codes": 0, "peak": 0, "total": 0, "histogram": [[0, 2]]},
+        {"histories": 14, "masks": 13, "outputs": 13, "two_codes": 0, "peak": 1, "total": 12, "histogram": [[0, 2], [1, 12]]},
+        {"histories": 90, "masks": 42, "outputs": 42, "two_codes": 0, "peak": 2, "total": 153, "histogram": [[0, 1], [1, 25], [2, 64]]},
+        {"histories": 542, "masks": 95, "outputs": 95, "two_codes": 0, "peak": 3, "total": 1374, "histogram": [[1, 20], [2, 212], [3, 310]]},
+        {"histories": 3094, "masks": 166, "outputs": 166, "two_codes": 0, "peak": 4, "total": 10420, "histogram": [[2, 242], [3, 1472], [4, 1380]]}
+      ],
+      "total": 11959,
+      "graph": [4129, 17679, 2204, 197, 197, 198]
+    }
+  ]
+}
