@@ -1,0 +1,337 @@
+{
+  "barred": [
+    {
+      "paths": 40,
+      "components": [10, 10, 10, 10],
+      "intervals": 229,
+      "tested": 1032,
+      "collisions": 0,
+      "first": [],
+      "group_classes": 4,
+      "corners": [["AXCWYZ", "AYCWXZ", true], ["AXCZYW", "AYCZXW", true], ["CXAWYZ", "CYAWXZ", true], ["CXAZYW", "CYAZXW", true]]
+    },
+    {
+      "paths": 40,
+      "components": [5, 5, 10, 10, 10],
+      "intervals": 229,
+      "tested": 1032,
+      "collisions": 0,
+      "first": [],
+      "group_classes": 4,
+      "corners": [["AXCWYZ", "AYCWXZ", true], ["AXCZYW", "AYCZXW", true], ["CXAWYZ", "CYAWXZ", false], ["CXAZYW", "CYAZXW", true]]
+    },
+    {
+      "paths": 40,
+      "components": [5, 5, 10, 10, 10],
+      "intervals": 229,
+      "tested": 1032,
+      "collisions": 0,
+      "first": [],
+      "group_classes": 4,
+      "corners": [["AXCWYZ", "AYCWXZ", true], ["AXCZYW", "AYCZXW", true], ["CXAWYZ", "CYAWXZ", true], ["CXAZYW", "CYAZXW", false]]
+    },
+    {
+      "paths": 40,
+      "components": [5, 5, 5, 5, 10, 10],
+      "intervals": 229,
+      "tested": 1032,
+      "collisions": 0,
+      "first": [],
+      "group_classes": 6,
+      "corners": [["AXCWYZ", "AYCWXZ", true], ["AXCZYW", "AYCZXW", true], ["CXAWYZ", "CYAWXZ", false], ["CXAZYW", "CYAZXW", false]]
+    },
+    {
+      "paths": 40,
+      "components": [5, 5, 10, 10, 10],
+      "intervals": 229,
+      "tested": 1032,
+      "collisions": 0,
+      "first": [],
+      "group_classes": 4,
+      "corners": [["AXCWYZ", "AYCWXZ", false], ["AXCZYW", "AYCZXW", true], ["CXAWYZ", "CYAWXZ", true], ["CXAZYW", "CYAZXW", true]]
+    },
+    {
+      "paths": 40,
+      "components": [5, 5, 5, 5, 10, 10],
+      "intervals": 229,
+      "tested": 1032,
+      "collisions": 0,
+      "first": [],
+      "group_classes": 6,
+      "corners": [["AXCWYZ", "AYCWXZ", false], ["AXCZYW", "AYCZXW", true], ["CXAWYZ", "CYAWXZ", false], ["CXAZYW", "CYAZXW", true]]
+    },
+    {
+      "paths": 40,
+      "components": [5, 5, 5, 5, 10, 10],
+      "intervals": 229,
+      "tested": 1032,
+      "collisions": 0,
+      "first": [],
+      "group_classes": 6,
+      "corners": [["AXCWYZ", "AYCWXZ", false], ["AXCZYW", "AYCZXW", true], ["CXAWYZ", "CYAWXZ", true], ["CXAZYW", "CYAZXW", false]]
+    },
+    {
+      "paths": 40,
+      "components": [5, 5, 5, 5, 5, 5, 10],
+      "intervals": 229,
+      "tested": 1032,
+      "collisions": 0,
+      "first": [],
+      "group_classes": 7,
+      "corners": [["AXCWYZ", "AYCWXZ", false], ["AXCZYW", "AYCZXW", true], ["CXAWYZ", "CYAWXZ", false], ["CXAZYW", "CYAZXW", false]]
+    },
+    {
+      "paths": 40,
+      "components": [5, 5, 10, 10, 10],
+      "intervals": 229,
+      "tested": 1032,
+      "collisions": 0,
+      "first": [],
+      "group_classes": 4,
+      "corners": [["AXCWYZ", "AYCWXZ", true], ["AXCZYW", "AYCZXW", false], ["CXAWYZ", "CYAWXZ", true], ["CXAZYW", "CYAZXW", true]]
+    },
+    {
+      "paths": 40,
+      "components": [5, 5, 5, 5, 10, 10],
+      "intervals": 229,
+      "tested": 1032,
+      "collisions": 0,
+      "first": [],
+      "group_classes": 6,
+      "corners": [["AXCWYZ", "AYCWXZ", true], ["AXCZYW", "AYCZXW", false], ["CXAWYZ", "CYAWXZ", false], ["CXAZYW", "CYAZXW", true]]
+    },
+    {
+      "paths": 40,
+      "components": [5, 5, 5, 5, 10, 10],
+      "intervals": 229,
+      "tested": 1032,
+      "collisions": 0,
+      "first": [],
+      "group_classes": 6,
+      "corners": [["AXCWYZ", "AYCWXZ", true], ["AXCZYW", "AYCZXW", false], ["CXAWYZ", "CYAWXZ", true], ["CXAZYW", "CYAZXW", false]]
+    },
+    {
+      "paths": 40,
+      "components": [5, 5, 5, 5, 5, 5, 10],
+      "intervals": 229,
+      "tested": 1032,
+      "collisions": 0,
+      "first": [],
+      "group_classes": 7,
+      "corners": [["AXCWYZ", "AYCWXZ", true], ["AXCZYW", "AYCZXW", false], ["CXAWYZ", "CYAWXZ", false], ["CXAZYW", "CYAZXW", false]]
+    },
+    {
+      "paths": 40,
+      "components": [5, 5, 5, 5, 10, 10],
+      "intervals": 229,
+      "tested": 1032,
+      "collisions": 0,
+      "first": [],
+      "group_classes": 6,
+      "corners": [["AXCWYZ", "AYCWXZ", false], ["AXCZYW", "AYCZXW", false], ["CXAWYZ", "CYAWXZ", true], ["CXAZYW", "CYAZXW", true]]
+    },
+    {
+      "paths": 40,
+      "components": [5, 5, 5, 5, 5, 5, 10],
+      "intervals": 229,
+      "tested": 1032,
+      "collisions": 0,
+      "first": [],
+      "group_classes": 7,
+      "corners": [["AXCWYZ", "AYCWXZ", false], ["AXCZYW", "AYCZXW", false], ["CXAWYZ", "CYAWXZ", false], ["CXAZYW", "CYAZXW", true]]
+    },
+    {
+      "paths": 40,
+      "components": [5, 5, 5, 5, 5, 5, 10],
+      "intervals": 229,
+      "tested": 1032,
+      "collisions": 0,
+      "first": [],
+      "group_classes": 7,
+      "corners": [["AXCWYZ", "AYCWXZ", false], ["AXCZYW", "AYCZXW", false], ["CXAWYZ", "CYAWXZ", true], ["CXAZYW", "CYAZXW", false]]
+    },
+    {
+      "paths": 40,
+      "components": [5, 5, 5, 5, 5, 5, 5, 5],
+      "intervals": 229,
+      "tested": 1032,
+      "collisions": 0,
+      "first": [],
+      "group_classes": 8,
+      "corners": [["AXCWYZ", "AYCWXZ", false], ["AXCZYW", "AYCZXW", false], ["CXAWYZ", "CYAWXZ", false], ["CXAZYW", "CYAZXW", false]]
+    }
+  ],
+  "deleted": [
+    {
+      "paths": 72,
+      "components": [18, 18, 18, 18],
+      "intervals": 381,
+      "tested": 2160,
+      "collisions": 0,
+      "first": [],
+      "group_classes": 4,
+      "corners": [["AXxCWYZ", "AYCWXxZ", true], ["AXxCZYW", "AYCZXxW", true], ["CXxAWYZ", "CYAWXxZ", true], ["CXxAZYW", "CYAZXxW", true]]
+    },
+    {
+      "paths": 68,
+      "components": [7, 7, 18, 18, 18],
+      "intervals": 377,
+      "tested": 2062,
+      "collisions": 0,
+      "first": [],
+      "group_classes": 4,
+      "corners": [["AXxCWYZ", "AYCWXxZ", true], ["AXxCZYW", "AYCZXxW", true], ["CXxAWYZ", "CYAWXxZ", false], ["CXxAZYW", "CYAZXxW", true]]
+    },
+    {
+      "paths": 68,
+      "components": [7, 7, 18, 18, 18],
+      "intervals": 377,
+      "tested": 2062,
+      "collisions": 0,
+      "first": [],
+      "group_classes": 4,
+      "corners": [["AXxCWYZ", "AYCWXxZ", true], ["AXxCZYW", "AYCZXxW", true], ["CXxAWYZ", "CYAWXxZ", true], ["CXxAZYW", "CYAZXxW", false]]
+    },
+    {
+      "paths": 64,
+      "components": [7, 7, 7, 7, 18, 18],
+      "intervals": 373,
+      "tested": 1964,
+      "collisions": 0,
+      "first": [],
+      "group_classes": 6,
+      "corners": [["AXxCWYZ", "AYCWXxZ", true], ["AXxCZYW", "AYCZXxW", true], ["CXxAWYZ", "CYAWXxZ", false], ["CXxAZYW", "CYAZXxW", false]]
+    },
+    {
+      "paths": 68,
+      "components": [7, 7, 18, 18, 18],
+      "intervals": 377,
+      "tested": 2062,
+      "collisions": 0,
+      "first": [],
+      "group_classes": 4,
+      "corners": [["AXxCWYZ", "AYCWXxZ", false], ["AXxCZYW", "AYCZXxW", true], ["CXxAWYZ", "CYAWXxZ", true], ["CXxAZYW", "CYAZXxW", true]]
+    },
+    {
+      "paths": 64,
+      "components": [7, 7, 7, 7, 18, 18],
+      "intervals": 373,
+      "tested": 1964,
+      "collisions": 0,
+      "first": [],
+      "group_classes": 6,
+      "corners": [["AXxCWYZ", "AYCWXxZ", false], ["AXxCZYW", "AYCZXxW", true], ["CXxAWYZ", "CYAWXxZ", false], ["CXxAZYW", "CYAZXxW", true]]
+    },
+    {
+      "paths": 64,
+      "components": [7, 7, 7, 7, 18, 18],
+      "intervals": 373,
+      "tested": 1964,
+      "collisions": 0,
+      "first": [],
+      "group_classes": 6,
+      "corners": [["AXxCWYZ", "AYCWXxZ", false], ["AXxCZYW", "AYCZXxW", true], ["CXxAWYZ", "CYAWXxZ", true], ["CXxAZYW", "CYAZXxW", false]]
+    },
+    {
+      "paths": 60,
+      "components": [7, 7, 7, 7, 7, 7, 18],
+      "intervals": 369,
+      "tested": 1866,
+      "collisions": 0,
+      "first": [],
+      "group_classes": 7,
+      "corners": [["AXxCWYZ", "AYCWXxZ", false], ["AXxCZYW", "AYCZXxW", true], ["CXxAWYZ", "CYAWXxZ", false], ["CXxAZYW", "CYAZXxW", false]]
+    },
+    {
+      "paths": 68,
+      "components": [7, 7, 18, 18, 18],
+      "intervals": 377,
+      "tested": 2062,
+      "collisions": 0,
+      "first": [],
+      "group_classes": 4,
+      "corners": [["AXxCWYZ", "AYCWXxZ", true], ["AXxCZYW", "AYCZXxW", false], ["CXxAWYZ", "CYAWXxZ", true], ["CXxAZYW", "CYAZXxW", true]]
+    },
+    {
+      "paths": 64,
+      "components": [7, 7, 7, 7, 18, 18],
+      "intervals": 373,
+      "tested": 1964,
+      "collisions": 0,
+      "first": [],
+      "group_classes": 6,
+      "corners": [["AXxCWYZ", "AYCWXxZ", true], ["AXxCZYW", "AYCZXxW", false], ["CXxAWYZ", "CYAWXxZ", false], ["CXxAZYW", "CYAZXxW", true]]
+    },
+    {
+      "paths": 64,
+      "components": [7, 7, 7, 7, 18, 18],
+      "intervals": 373,
+      "tested": 1964,
+      "collisions": 0,
+      "first": [],
+      "group_classes": 6,
+      "corners": [["AXxCWYZ", "AYCWXxZ", true], ["AXxCZYW", "AYCZXxW", false], ["CXxAWYZ", "CYAWXxZ", true], ["CXxAZYW", "CYAZXxW", false]]
+    },
+    {
+      "paths": 60,
+      "components": [7, 7, 7, 7, 7, 7, 18],
+      "intervals": 369,
+      "tested": 1866,
+      "collisions": 0,
+      "first": [],
+      "group_classes": 7,
+      "corners": [["AXxCWYZ", "AYCWXxZ", true], ["AXxCZYW", "AYCZXxW", false], ["CXxAWYZ", "CYAWXxZ", false], ["CXxAZYW", "CYAZXxW", false]]
+    },
+    {
+      "paths": 64,
+      "components": [7, 7, 7, 7, 18, 18],
+      "intervals": 373,
+      "tested": 1964,
+      "collisions": 0,
+      "first": [],
+      "group_classes": 6,
+      "corners": [["AXxCWYZ", "AYCWXxZ", false], ["AXxCZYW", "AYCZXxW", false], ["CXxAWYZ", "CYAWXxZ", true], ["CXxAZYW", "CYAZXxW", true]]
+    },
+    {
+      "paths": 60,
+      "components": [7, 7, 7, 7, 7, 7, 18],
+      "intervals": 369,
+      "tested": 1866,
+      "collisions": 0,
+      "first": [],
+      "group_classes": 7,
+      "corners": [["AXxCWYZ", "AYCWXxZ", false], ["AXxCZYW", "AYCZXxW", false], ["CXxAWYZ", "CYAWXxZ", false], ["CXxAZYW", "CYAZXxW", true]]
+    },
+    {
+      "paths": 60,
+      "components": [7, 7, 7, 7, 7, 7, 18],
+      "intervals": 369,
+      "tested": 1866,
+      "collisions": 0,
+      "first": [],
+      "group_classes": 7,
+      "corners": [["AXxCWYZ", "AYCWXxZ", false], ["AXxCZYW", "AYCZXxW", false], ["CXxAWYZ", "CYAWXxZ", true], ["CXxAZYW", "CYAZXxW", false]]
+    },
+    {
+      "paths": 56,
+      "components": [7, 7, 7, 7, 7, 7, 7, 7],
+      "intervals": 365,
+      "tested": 1768,
+      "collisions": 0,
+      "first": [],
+      "group_classes": 8,
+      "corners": [["AXxCWYZ", "AYCWXxZ", false], ["AXxCZYW", "AYCZXxW", false], ["CXxAWYZ", "CYAWXxZ", false], ["CXxAZYW", "CYAZXxW", false]]
+    }
+  ],
+  "Y": {
+    "paths": 68,
+    "components": [1, 67],
+    "intervals": 212,
+    "tested": 1290,
+    "collisions": 2,
+    "first": [["", "XXYZ", "right", "XXYZ", "YXXZ"], ["XY", "XXYYZZ", "left", "XYZZ", "XZZY"]],
+    "positive": ["YXXYZZ", "YXYXZZ", "YXYZXZ", "YXZYXZ", "YXZYZX", "YXZZYX", "YXZZXY", "YXZXZY", "YXXZZY"]
+  },
+  "chords": {"paths": 27, "components": [2, 5, 20], "intervals": 157, "tested": 672, "collisions": 9, "first": [["Z", "XXYZZ", "left", "YXXZ", "YZXX"], ["Z", "XYYZZ", "left", "XYYZ", "XZYY"]]},
+  "lift": {"paths": 1680, "components": [1, 1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3, 4, 6, 6, 6, 6, 27, 35, 400, 1165], "intervals": 1000, "tested": 32724, "collisions": 0, "first": []}
+}
