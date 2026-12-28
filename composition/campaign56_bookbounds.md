@@ -1,6 +1,6 @@
 # Fourteen decisions in a shorter time window
 
-Use the [joint one-error rules](campaign56_paidlength.md) for the other two [installed games](campaign55_stopaddress.md). New interrogation trees save up to **two** on the fourteen-decision task, even with no change in header width. Exposing the header can remove the improvement at a fixed width. The following are achievable upper bounds from the displayed books. Except at fixed length, optimality over arbitrary trees remains open on these two larger games.
+Use the [joint one-error rules](campaign56_paidlength.md) for the other two [installed games](campaign55_stopaddress.md). New interrogation trees save up to **two** on the fourteen-decision task, even with no change in header width. Exposing the header can remove the improvement at a fixed width. The following are achievable upper bounds from the displayed books. The [subsequent waiver test](campaign56_waived.md#outcomes) proves the fourteen-decision price of 16 for two lengths, improves two entries on six decisions and updates the fee thresholds.
 
 | Counts | LV reliable, $b=0,1,2,3$ | Here, reliable | Here, exposed, $b=0,\ldots,5$ |
 |---|---|---|---|
