@@ -1,0 +1,5 @@
+# Tests of the two-thirds threshold
+
+The [LV family](../campaign55_phasepair.md) needs a quarter-lap of readings. Before the new enumeration, use two balanced blocks ENNDED and NDENED of length six with equal slope-two value. Compare three marked blocks on a blank circular array, at successive gaps $6(h-1),6h,6(h+1)$ against the reverse cyclic order. Predict full power agreement and first unequal reading window at $12h-7$ for $n=18h$, a failure one date earlier for the joint record. Check all origins, the unreduced lifts and neighboring rational slopes.
+
+The companion upper argument should work for any alphabet. Compare Euler circuits in the overlap graph with vertices of length $L=\lceil 2n/3\rceil$. Use a switch of successors to create two circuits, then another to join them. I expect each such exchange to be invisible up to rotation because either a return is short enough to fix the other connector or the overlapping periods connect. Check the possible four path lengths independently using just the equalities of letters required at their endpoints. Keep exact finite thresholds distinct from a sharp leading constant.
