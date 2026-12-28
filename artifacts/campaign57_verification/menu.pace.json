@@ -1,0 +1,13 @@
+{
+  "affinity": [
+    13
+  ],
+  "duty": 30,
+  "end_mC": 81125,
+  "exit": 0,
+  "extra_half_seconds": 25,
+  "peak_mC": 89000,
+  "pulses": 34202,
+  "seconds": 3652.2902411130017,
+  "start_mC": 63750
+}
