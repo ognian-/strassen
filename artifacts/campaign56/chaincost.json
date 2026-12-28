@@ -1,0 +1,24 @@
+{
+  "chains": [
+    {"p": 2, "height": 2, "blocks": [1, 1, 2], "precision": [[0, 2, 3, 3], [0, 1, 1, 1], [0, 0, 0, 0]], "price": {"named": 2, "unnamed": 3, "nonzero_bound": 2}},
+    {"p": 2, "height": 3, "blocks": [1, 1, 2, 4], "precision": [[0, 4, 6, 7, 7], [0, 3, 4, 4, 4], [0, 2, 2, 2, 2], [0, 0, 0, 0, 0]], "price": {"named": 4, "unnamed": 15, "nonzero_bound": 4}},
+    {
+      "p": 2,
+      "height": 4,
+      "blocks": [1, 1, 2, 4, 8],
+      "precision": [[0, 8, 12, 14, 15, 15], [0, 7, 10, 11, 11, 11], [0, 6, 8, 8, 8, 8], [0, 4, 4, 4, 4, 4], [0, 0, 0, 0, 0, 0]],
+      "price": {"named": 8, "unnamed": 71, "nonzero_bound": 8}
+    },
+    {
+      "p": 2,
+      "height": 5,
+      "blocks": [1, 1, 2, 4, 8, 16],
+      "precision": [[0, 16, 24, 28, 30, 31, 31], [0, 15, 22, 25, 26, 26, 26], [0, 14, 20, 22, 22, 22, 22], [0, 12, 16, 16, 16, 16, 16], [0, 8, 8, 8, 8, 8, 8], [0, 0, 0, 0, 0, 0, 0]],
+      "price": {"named": 16, "unnamed": 311, "nonzero_bound": 16}
+    },
+    {"p": 3, "height": 2, "blocks": [1, 2, 6], "precision": [[0, 3, 4, 4], [0, 2, 2, 2], [0, 0, 0, 0]], "price": {"named": 3, "unnamed": 13, "nonzero_bound": 6}},
+    {"p": 3, "height": 3, "blocks": [1, 2, 6, 18], "precision": [[0, 9, 12, 13, 13], [0, 8, 10, 10, 10], [0, 6, 6, 6, 6], [0, 0, 0, 0, 0]], "price": {"named": 9, "unnamed": 157, "nonzero_bound": 18}},
+    {"p": 5, "height": 2, "blocks": [1, 4, 20], "precision": [[0, 5, 6, 6], [0, 4, 4, 4], [0, 0, 0, 0]], "price": {"named": 5, "unnamed": 81, "nonzero_bound": 20}}
+  ],
+  "small": [32, 83, 3, 2]
+}
