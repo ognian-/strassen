@@ -22,6 +22,9 @@ Every campaign report from LII onward ends with a
   lost by [adding the readings](composition/campaign56_layersignals.md).
   [Campaign LVII](composition/campaign57_plan.md) asks how long a choice
   can be postponed when erasures or a return home must also be covered.
+  The [return-calendar assessment](composition/campaign57_calendar.md)
+  shows when two anonymous prime layers can trade places and how a pair
+  of unfinished walks recovers addition.
 
 - [LVI scope pilots](composition/lvi_pilot/README.md) recover hidden order from
   [two 2-adic readings](composition/campaign56_cohomology.md) and
