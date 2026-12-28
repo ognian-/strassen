@@ -20,7 +20,15 @@ def threshold(s, m, drop, value):
     return (p > q) - (p < q)
 
 
-def tail(K, near10):
+def lookthreshold(s, m, drop, value):
+    p = 4 * s - 5 * drop
+    q = 4 * m - 6 * drop + 4 * value
+    left = 3 ** max(p, 0) << max(-q, 0)
+    right = 3 ** max(-p, 0) << max(q, 0)
+    return (left > right) - (left < right)
+
+
+def tail(K, near10, look=False):
     k, r = K, 5 * 3**K - 1
     pre = "101" if near10 else "01"
     for b in map(int, pre):
@@ -29,15 +37,18 @@ def tail(K, near10):
     assert k in (K, K - 1)
     s = m = 0
     fast = True
+    check = lookthreshold if look else threshold
+    limit = 64 if look else LIMIT
+    delayed = 0
     actual = []
     ends = []
     while k > 24:
         V = 3**k
         i = 100 * (r + 1 - V) // V
-        if fast and i >= 3 and threshold(s, m, equivalent - k, LIMIT) >= 0:
+        if fast and i >= 3 and check(s, m, equivalent - k, limit) >= 0:
             ends.append(["H", m, s, k])
             fast = False
-        if not fast and threshold(s, m, equivalent - k, 0) <= 0:
+        if not fast and check(s, m, equivalent - k, 0) <= 0:
             ends.append(["L", m, s, k])
             fast = True
         if fast:
@@ -50,12 +61,21 @@ def tail(K, near10):
                 else i < 105 or i < 158 and (r & -r) > ((V - 1) & -(V - 1))
             )
         letter = "1" if one else "01"
+        if (
+            fast
+            and look
+            and not one
+            and 1000 * (r + 1 - V) < 1516 * V
+            and (r - 2 * V) % 8 == 0
+        ):
+            letter = "101"
+            delayed += 1
         actual.append(("H" if fast else "L", letter))
         m += len(letter)
-        s += 1
+        s += letter.count("1")
         for b in map(int, letter):
             (k, r), _ = spaced.move(k, r, b)
-        assert threshold(s, m, equivalent - k, -6) >= 0
+        assert check(s, m, equivalent - k, -6) >= 0
     assert k == 24
     ends.append(["H" if fast else "L", m, s, k])
     term = ""
@@ -72,8 +92,11 @@ def tail(K, near10):
         if arm == "H":
             interior = list(map(len, bits.split("0")[1:-1]))[3:]
             if interior:
-                assert min(interior) >= 4 and max(interior) <= 14
-                assert sum(interior) >= 5 * len(interior) - 1
+                if look:
+                    assert min(interior) >= 2 and max(interior) <= 15
+                else:
+                    assert min(interior) >= 4 and max(interior) <= 14
+                    assert sum(interior) >= 5 * len(interior) - 1
                 lengths.extend(interior)
     w = pre + "".join(pieces) + term
     q, M = spaced.heights(w)
@@ -82,6 +105,7 @@ def tail(K, near10):
     assert q - 5 == (spaced.heights(c)[0] - 1) / 3**K
     assert 100 * (s + m) <= 2675 * equivalent + 80000
     return w, {
+        "delays": delayed,
         "phases": ends,
         "ordinary": m + s,
         "lengths": sorted(set(lengths)),
@@ -97,8 +121,8 @@ def bits(q):
     return b
 
 
-def near10(K, a=7):
-    w, cost = tail(K, True)
+def near10(K, a=7, look=False):
+    w, cost = tail(K, True, look)
     suf = "110" * K + w
     M = 1 << len(suf)
     n = (spaced.from_bits(suf) + 5) * pow(3, -2 * a, M) % M or M
@@ -123,8 +147,8 @@ def near10(K, a=7):
     }
 
 
-def near70(K):
-    w, cost = tail(K, False)
+def near70(K, look=False):
+    w, cost = tail(K, False, look)
     row = speed.certificate(w, K)
     j = row["levels"][0]
     if j < K:
@@ -172,11 +196,45 @@ def old_controls():
     return out
 
 
+def neutral(count):
+    """Finite trajectories near the fixed point of a five-one gap."""
+    K = 8 * count + 32
+    V = 3**K
+    W = "011111" * count
+    C = "100000" * count
+    modulus = 1 << len(W)
+    aim = 422 * V // 179 - 1
+    R = aim + (spaced.from_bits(C) - V * spaced.from_bits(W) - aim) % modulus
+    k, v = K, R
+    for i, b in enumerate(map(int, W)):
+        A = 3**k
+        h = Q(v + 1, A) - 1
+        if i % 6 == 0:
+            assert Q(135, 100) < h < Q(136, 100)
+            assert (v - 2 * A) % 8
+        else:
+            assert h < Q(101, 100)
+        (k, v), c = spaced.move(k, v, b)
+        assert c == int(C[i])
+    assert k == K - 4 * count
+    w = W + spacing.continue_tail(k, v)
+    x = spaced.from_bits(w)
+    y = V * x + R
+    X, Y = [spaced.walk(t, len(w)) for t in (x, y)]
+    assert X[-1][0] == Y[-1][0] and X[-1][1] - Y[-1][1] == K
+    assert spaced.word(Y)[: len(C)] == tuple(map(int, C))
+    assert spaced.heights(w)[1] < 10
+    return [count, K, str(R), len(w), str(x), str(y)]
+
+
 def run(times, inputs):
     seeds = (32, 64, 128, 256, 512)
     return {
         "ten": [near10(k) for k in seeds],
         "seventy": [near70(k) for k in seeds],
+        "delay_ten": [near10(k, look=True) for k in seeds],
+        "delay_seventy": [near70(k, look=True) for k in seeds],
+        "neutral": [neutral(c) for c in (1, 4, 16)],
         "old_ninetyfour": old_controls(),
         "rotation": rotation(),
     }

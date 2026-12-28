@@ -35,7 +35,7 @@ def physical(x, steps):
 
 class TestCalendar(TestCase):
     def test_ten(self):
-        for row in R["ten"]:
+        for row in R["ten"] + R["delay_ten"]:
             x, y = map(int, row["starts"])
             m, N = row["steps"]
             pair, p, w = physical(x, N)
@@ -48,7 +48,7 @@ class TestCalendar(TestCase):
             self.assertLessEqual((p - 10) * 2 ** row["bits"], 1)
 
     def test_seventy(self):
-        for row in R["seventy"]:
+        for row in R["seventy"] + R["delay_seventy"]:
             m, x, y, i, d, g = row["meeting"]
             N = row["ordinary"]
             (n, s, j), p, w = physical(int(x), N)
@@ -68,6 +68,32 @@ class TestCalendar(TestCase):
         self.assertEqual([x[0] for x in R["rotation"]], [2, 3])
         self.assertEqual([a[:2] for a in R["rotation"][1][2] if a[3]], [[5, 6]])
         self.assertTrue(all(not a[3] for a in R["rotation"][0][2]))
+
+    def test_three_bits(self):
+        for k in range(25, 33):
+            for r in range(8):
+                w = "101" if (r - 2 * 3**k) % 8 == 0 else "011"
+                x = 1 if w == "101" else 6
+                y = 3**k * x + r
+                departure = []
+                for _ in range(3):
+                    departure.append(y % 2)
+                    y = (3 * y + 1) // 2 if y % 2 else y // 2
+                self.assertGreaterEqual(sum(departure), 1 + int(w == "101"))
+
+    def test_neutral(self):
+        for c, k, a, N, x, y in R["neutral"]:
+            x, y = int(x), int(y)
+            self.assertEqual(y - 3**k * x, int(a))
+            u = v = 0
+            for i in range(N):
+                if i < 6 * c:
+                    self.assertEqual((x % 2, y % 2), (int(i % 6 != 0), int(i % 6 == 0)))
+                u += x % 2
+                v += y % 2
+                x = (3 * x + 1) // 2 if x % 2 else x // 2
+                y = (3 * y + 1) // 2 if y % 2 else y // 2
+            self.assertEqual((x, u - v), (y, k))
 
     def test_four_vs_six(self):
         # Rigorous upper destinations after a forced zero and four or five ones.

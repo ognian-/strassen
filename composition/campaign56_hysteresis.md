@@ -4,17 +4,18 @@
 
 Use the [LV synchronized positive-integer problem](campaign55_deadline.md#definition-and-joint-bounds). Each pair has the same number of shortcuts and odd departures and reaches the same terminal integer. $N(D,\eta)$ minimizes the ordinary calendar over decreases of at least $D$ with isolated zeros in the reference and backward height at most $10+\eta$. Put
 $$
- E=\log_2(1/\eta),\quad a=\log_2 3,\quad u=a-1,\quad r=u-\tfrac15 .
+ E=\log_2(1/\eta),\quad a=\log_2 3,\quad u=a-1,\quad
+ r=u-\tfrac15,\qquad r_*=(5u-1)/4.
 $$
 For $D\ge1,\ 0<\eta\le1$ the new bounds are
 $$
  \boxed{\quad
  5\log_2(D+1)+(5/a+2/u)E-O(1)
  \ \le N(D,\eta)\le\
- 5\log_2(D+5)+\frac{127}{4r}E+O(1).
+ 5\log_2(D+5)+\frac{127}{4r_*}E+O(1).
  \quad}
 $$
-This narrows the coefficient on $E$ from about $3.419$ through $264.584$ to **6.573671 through 82.475566**. The sharp coefficient and whether the asymptotic ratio has a limit are open here. The coefficient on the first logarithm stays sharp. The new upper construction also raises the guaranteed rate near 70 for the **least** accepting level to $0.04826302$ bits per ordinary step. The two problems charge displacement differently.
+This narrows the coefficient on $E$ from about $3.419$ through $264.584$ to **6.573671 through 65.980453**. The sharp coefficient and whether the asymptotic ratio has a limit are open here. The coefficient on the first logarithm stays sharp. Near 70 the guaranteed rate for the **least** accepting level rises to **0.04962320 bits per ordinary step**. The two problems charge displacement differently. We prove both claims first with the simpler control at $r$, then use [three further bits of state](#a-further-improvement-by-observing-three-low-bits) to reach $r_*$. The [joint real and low-bit cover](campaign56_macroblocks.md) builds on these proofs to attain **47.625** and **0.05147755**.
 
 ## The peak after the last block gives an extra charge
 
@@ -41,6 +42,13 @@ $$
           E\le aK-\log_2(4/3),\qquad E\le as-m\le u(m+s)/2 .
 $$
 Pay for $5K$ and $m+s$ independently, proving the new lower bound. At $\eta=0$ the first inequality excludes the decrease outright.
+
+This also isolates the remaining sharp-coefficient problem. Let $T(\eta)$ be the minimum of $5K+m+s$ over words $A$ beginning $101$ without consecutive zeros, with $M(A)\le10+\eta$, $2q(A)\le10+\eta$, accepting the initial state $(K,5\cdot3^K-1)$ by the exact recurrence above. A prefix ending $10$ at the split cannot terminate there because the affine offset is still positive, so the third letter one is forced. The argument just given and the positive entrance below show
+$$
+  5\lceil\log_2(D+1)\rceil-14
+   \le N(D,\eta)-T(\eta)\le 5\lceil\log_2(D+5)\rceil.
+$$
+For the upper implication each preceding $110$ against $111$ uses one level. Its height action $q\mapsto5+(8/9)(q-5)$ never creates a larger peak than $2q(A)$ since $q(A)>5$. Thus optimizing the coefficient involves only one exposed tail with level-dependent costs. Optimizing over earlier positive pairs can change the answer by at most a bounded additive term at a given $D$.
 
 ## Two controls sharing one height state
 
@@ -140,3 +148,54 @@ Install an actual comparison at each boundary by prepending $t$ copies of $110$ 
 This experiment uses a distinct repeated block per quarter unit as an explicit conversion. It prices no physical rotation by Collatz steps. It shows precisely when the stored displacement suffices for a local test and why a record of earlier contacts is needed by the calendar.
 
 Run `python -B -m composition.campaign56 hysteresis` and `python -B -m unittest test_composition56_hysteresis`.
+
+## A further improvement by observing three low bits
+
+The preceding construction never consulted the candidate inside H. Returning the [changed-level tests](campaign54_levels.md) to this arm gives a stronger result. Use
+$$
+                     r_*=(5u-1)/4=0.48120312590\ldots .
+$$
+**Both bounds (5) remain valid with $r_*$ replacing $r$.** Thus the improved upper coefficient on $E$ is **65.980453** rounded up, and the guaranteed rate near 70 rises to **0.04962320** rounded down. Use $r_*$ in the same rate formula, since $r_*<a$ and $t<5\rho$. The lower bound near ten and upper bound near 70 are unchanged.
+
+Use $S=G-r_*d$ and change the upper switching threshold from 36 to 64. To compare $S$ against $L$ compare $3^{4s-5d}$ and $2^{4m-6d+4L}$ by clearing possible negative powers. At a regular H peak $1.01\le h<1.516$ delay the zero by a single one, emitting $101$ in place of $01$, **exactly when**
+$$
+                         R\equiv2\cdot3^k\pmod8 .
+$$
+The three transient peaks above this range, if present, still use the original rule. Switch arms only at decisions, so a delayed triple is never interrupted.
+
+Write $V=3^k$. For an ordinary peak the first three reference letters of its complete block are $011$. All three companion bits vanish exactly when the test above holds, by two halvings and the level recurrence. Thus a regular undelayed block always gives at least one companion one. In the delayed case the first companion bit is one, with new offset $(5V+1)/2$ modulo four. For even $k$ this offset is odd, giving another companion one immediately. For odd $k$ it vanishes modulo four since $V\equiv3\bmod8$. The second bit is then zero and the third one. A delayed block always gives at least **two** companion ones.
+
+Group from a regular peak through the ones preceding the next decision at or above threshold. A short block has one zero and $j\ge4$ ones. A delayed block has one zero and $3\le j\le5$ ones including the initial extra one. Indeed immediately after the delayed zero the parameter lies between $0.2575$ and $0.638$, so two to four further ones are needed. Both kinds finish below $1.516$ by the threshold test. All height and terminal envelopes still apply. In particular a delayed triple can never leave a decision below level 24, since it starts at level at least 25 and uses at least two companion ones.
+
+For $t$ companion ones the slack gain is
+$$
+                 (u-r_*)j-1+r_*t.
+$$
+Write $v=u-r_*>0$. For a short block this gain is at least $v(j-5)$, while a delayed block gains at least $r_*-2v>v$. Every short four followed after short fives by another short four would violate the peak estimates proved above. So on complete regular blocks the total gain is at least $-v$. Allow three transient $01$ decisions and an unfinished peak block, each costing at most one unit of slack for its zero. This proves $\Delta S\ge-5$ again.
+
+Every complete regular block satisfies $\Delta G\ge0.10\Delta f$ by $j\ge3$. The three transient $01$ decisions each lose less than $0.72$ on this inequality and a partial block at most $1.1$, so $\Delta G\ge0.10\Delta f-4$ on H segments between decisions. A complete H visit reaching 64 has more than 218 ordinary ticks since each one gains at most $u$ on slack and each zero loses slack. Its extra $0.04\Delta f$ pays both constants of four from H and L. Therefore (3) still holds on every segment. Inside H use $S\le68$ in the remaining-duration proof. The same coefficient follows since $r_*/0.06<107/4$. This proves (4) and (5) with the improved rate exactly as before.
+
+### Why the local guarantee has a limit
+
+The new coefficient $r_*$ is sharp for a **uniform H-interval estimate from arbitrary entering states** of this rule. Consider $l$ copies of $011111$ against $100000$ repeated $l$ times. The control in the limit of vanishing $3^{-k}$ corrections maps the height by $h\mapsto 243(h-1)/64$ per block, fixing $243/179$. This height is above threshold but its next five interior values are below threshold. The first companion one ensures the delay test fails, so a block contributes $G=5u-1$, drops four levels and restores exactly the starting slack.
+
+For literal paths choose $K=8l+32$. The two prescribed finite words fix two starting residues modulo $2^{6l}$ and hence fix one offset residue $R$ in $y=3^Kx+R$. Choose $R$ in that class within $2^{6l}+1$ of $3^K(1+243/179)-1$. Throughout the word $k\ge K-4l$. The maximum perturbation in $h$ is at most
+$$
+ (3/2)^{6l}\left((2^{6l}+1)3^{-K}+3\cdot3^{-(K-4l)}\right),
+$$
+by summing the geometric one-step errors. It is below $10^{-10}$ for every $l\ge1$. This preserves all decisions. Append the finite termination control at the ending state, choosing the positive reference start for the full word. This preserves the prefix and gives a genuine endpoint equality with the stipulated **initial level difference $K$**. The check includes $l=1,4,16$. Arbitrarily long neutral runs preclude improving $r_*$ with only a bounded additive term on these H intervals.
+
+The initial offset in this obstruction is free, while the actual entry problem prescribes $5\cdot3^K-1$. Reachability of long nearly neutral blocks from that prescribed start is an extra question. The local sharpness result gives no matching lower bound for the global calendar coefficient.
+## New paths with the three-bit intervention
+
+Use the same seeds, the same decrease of 123 near ten, and the same meaning of bits. The two delay counts are the actual numbers of interventions in H.
+
+| Seed | Delays near ten | Bits over ten | Ordinary deadline | Delays near 70 | Least level | Bits over 70 | Ordinary deadline |
+|---:|---:|---:|---:|---:|---:|---:|---:|
+|32|2|19|348|0|30|17|305|
+|64|1|53|693|0|64|49|606|
+|128|7|121|1,398|9|126|141|1,349|
+|256|3|191|2,500|9|228|232|2,352|
+|512|8|320|4,737|4|368|399|4,010|
+
+Every changed path has a higher ratio of these full bits to ordinary time than the corresponding earlier path in this study. At the two smallest seeds near 70 the intervention is never used. At the larger three seeds both clocks of the respective pair are checked across one H to L handover. All four changed-level controls near 70 again have lag two when the seed is used in place of the least accepting level. These individual prices neither attain nor bound from above the sharp asymptotic rates.
