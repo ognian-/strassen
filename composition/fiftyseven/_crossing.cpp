@@ -37,11 +37,66 @@ static int successes;
 static vector<pair<W, string>> wins;
 static bool insured;
 static W looking;
+static bool several;
+static string stem;
+static int exactRow[65536][30];
+static map<int, long long> rejections;
+
+static bool passes(const string &w) {
+  int t = int(w.size());
+  assert(t <= 40);
+  Front g;
+  g.start();
+  W supply[40] = {};
+  for (int a = 0; a < t; ++a) {
+    int i = w[a];
+    g.swap(i, (i + 1) % 16, i % 8);
+    supply[a] = g.slot[i % 8];
+  }
+  for (int p : {3, 5, 7, 11, 13, 17, 19, 23, 29, 31}) {
+    int A[30][70] = {};
+    int rank = 0;
+    U hit = 0;
+    for (int a = 0; a < t; ++a) {
+      int v[70] = {};
+      for (int j = 0; j < 30; ++j)
+        v[j] = (exactRow[supply[a]][j] % p + p) % p;
+      v[30 + a] = 1;
+      bool stored = false;
+      for (int i = 0; i < 30; ++i)
+        if (v[i]) {
+          if (!A[i][i]) {
+            int u = 1;
+            while (u * v[i] % p != 1)
+              ++u;
+            for (int j = i; j < 30 + t; ++j)
+              A[i][j] = (v[j] * u) % p;
+            ++rank;
+            stored = true;
+            break;
+          }
+          int u = p - v[i];
+          for (int j = i; j < 30 + t; ++j)
+            v[j] = (v[j] + u * A[i][j]) % p;
+        }
+      if (!stored)
+        for (int j = 0; j < t; ++j)
+          if (v[30 + j])
+            hit |= U(1) << j;
+    }
+    if (rank < 30 || hit != (U(1) << t) - 1) {
+      ++rejections[p];
+      return false;
+    }
+  }
+  return true;
+}
 
 static bool visitMore(int left, W possible, W sleep) {
   if (++steps > allowance)
     return true;
-  if (current.rank == 30 && (!insured || current.covered == (1u << 30) - 1)) {
+  if (current.rank == 30 && (!insured || current.covered == (1u << 30) - 1) &&
+      (!several || passes(stem + suffixPath))) {
     wins.emplace_back(possible, suffixPath);
     if (looking) {
       looking &= ~possible;
@@ -119,7 +174,7 @@ static Key prepare(const string &w, int k, int lost = -1,
     x.swap(i, (i + 1) % 16, i % 8);
     if (t != lost) {
       current.append(x.slot[i % 8]);
-      key.second.push_back(modrow[x.slot[i % 8]]);
+      key.second.push_back(several ? x.slot[i % 8] : modrow[x.slot[i % 8]]);
     }
   }
   sort(key.second.begin(), key.second.end());
@@ -140,6 +195,7 @@ static void loadBoard() {
     assert(scanf("%d", &s) == 1);
     for (int j = 0; j < d; ++j) {
       assert(scanf("%d", &a) == 1);
+      exactRow[s][j] = a;
       if (a % 2)
         modrow[s] |= 1u << j;
     }
@@ -168,7 +224,9 @@ int main() {
   int k, fee, mode;
   while (scanf("%d%d%d%d%lld%d", &k, &fee, &mode, &cap, &allowance,
                &successes) == 6) {
-    insured = mode == 0;
+    insured = mode != 1;
+    several = mode == 2;
+    rejections.clear();
     int lost = insured ? -1 : k - 1;
     map<Key, Group> classes;
     for (int i = 0; i < b; ++i) {
@@ -186,6 +244,7 @@ int main() {
     for (const auto &[key, g] : classes) {
       ++tried;
       prepare(g.representative, k, lost);
+      stem = g.representative.substr(0, k);
       size_t last = wins.size();
       bool reached = visitMore(fee - k, g.cuts, 0);
       for (size_t j = last; j < wins.size(); ++j) {
@@ -199,6 +258,9 @@ int main() {
       if (reached)
         break;
     }
+    if (several)
+      for (auto [p, z] : rejections)
+        printf("reject %d %lld\n", p, z);
     printf("result %d %d %d %zu %d %lld %zu %s\n", k, fee, mode, classes.size(),
            tried, steps, wins.size(),
            steps > allowance               ? "limit"

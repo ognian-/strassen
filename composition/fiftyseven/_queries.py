@@ -20,13 +20,22 @@ def batch(folder, sources, jobs):
     data.write_text(text(board(8)) + text([(len(sources),), *formatted, *jobs]))
     with data.open() as a, result.open("w") as b:
         check_call([exe], stdin=a, stdout=b)
-    stream = iter(result.read_text().splitlines())
+    yield from parse(sources, jobs, result.read_text())
+
+
+def parse(sources, jobs, raw):
+    stream = iter(raw.splitlines())
     for k, fee, mode, cap, bound, successes in jobs:
         names = []
+        rejected = []
         for line in stream:
             tag, *items = line.split()
             if tag == "result":
                 break
+            if tag == "reject":
+                assert mode == 2
+                rejected.append(list(map(int, items)))
+                continue
             assert tag == "win"
             j, cut, *suffix = map(int, items)
             assert cut & sources[j][1]
@@ -44,5 +53,8 @@ def batch(folder, sources, jobs):
             "limit" if visits > bound else "hit" if found == successes else "complete"
         )
         assert expected == status
-        yield [k, fee, groups, tried, visits, found, status], names
+        meta = [k, fee, groups, tried, visits, found, status]
+        if mode == 2:
+            meta.append(rejected)
+        yield meta, names
     assert not list(stream)
