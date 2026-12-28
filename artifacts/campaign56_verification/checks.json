@@ -1,0 +1,143 @@
+{
+  "archive": "06b2db078afd5d4f0ea7d5a665f023f654ebcbd0dcd7f69975b3e19e522c44e5",
+  "bytewise": 205,
+  "dependencies": {
+    "anglepick": [
+      "angleseries"
+    ],
+    "cacheflip": [
+      "boundaryflip"
+    ],
+    "causalbill": [
+      "causalcode"
+    ],
+    "causalprice": [
+      "causalcode"
+    ],
+    "cutwitness": [
+      "lastowners",
+      "transfercuts",
+      "carrypair",
+      "fourcarry",
+      "gateproof"
+    ],
+    "cycleprice": [
+      "relay"
+    ],
+    "frontbounds": [
+      "cutwitness",
+      "fivecarry",
+      "latepacking",
+      "transfercuts"
+    ],
+    "lastcuts": [
+      "crosscuts"
+    ],
+    "offsettour": [
+      "nocolumn"
+    ],
+    "onecell": [
+      "latedebt"
+    ],
+    "paidread": [
+      "jointread"
+    ],
+    "pinturns": [
+      "eighteenpins"
+    ],
+    "publicray": [
+      "radialjoins"
+    ],
+    "pullfirst": [
+      "latebranch"
+    ],
+    "radiallag": [
+      "physicalodd"
+    ],
+    "ratebank": [
+      "beforerate"
+    ],
+    "returnface": [
+      "jointread"
+    ],
+    "rewardlower": [
+      "latereward"
+    ],
+    "sevenprice": [
+      "sevenlabels"
+    ],
+    "sidebill": [
+      "sidebanks",
+      "tripleclock"
+    ],
+    "sitespectrum": [
+      "wavekeys"
+    ],
+    "sliding": [
+      "physicalodd"
+    ],
+    "slotprices": [
+      "registerfee"
+    ],
+    "stoplists": [
+      "stopnames"
+    ],
+    "stopwork": [
+      "stoplists"
+    ],
+    "swapfault": [
+      "swapstreams"
+    ],
+    "swapsafe": [
+      "swapstreams"
+    ],
+    "twostars": [
+      "threebanks"
+    ],
+    "wavearcs": [
+      "wavekeys"
+    ],
+    "waveblind": [
+      "wavekeys"
+    ],
+    "witnessbasis": [
+      "physicalodd"
+    ]
+  },
+  "panels": 213,
+  "physical": {
+    "menuclock": [
+      "5e8f9f7c8b222b3ce511f512ad87912f3ec2cba97e99d046f75a10b6b65a1b15"
+    ],
+    "tripleclock": [
+      "47235e980eb3fbd1e213f8b9bb804d7a4e150dbc42d7409762e6912acb662a62",
+      "8ffbe0ed12b4d755bfb6559076a698187ec1471334a0f3acd2268d2eeeb889aa"
+    ]
+  },
+  "runs": [
+    {
+      "archive": "06b2db078afd5d4f0ea7d5a665f023f654ebcbd0dcd7f69975b3e19e522c44e5",
+      "count": 213,
+      "label": "a",
+      "sum_panel_seconds": 71649.666,
+      "times": "35d6b268d5ed363903dc37436e9673208ee3b90000ea92b946ea2a936449734a"
+    },
+    {
+      "archive": "35881dd94de1528e3a3add334096cb4d2bd0f98cd37ad371205335983ae59b49",
+      "count": 205,
+      "label": "b",
+      "sum_panel_seconds": 50574.891,
+      "times": "eeb357d83fcbf25d4303cb9db38cb764399250955e193d8f0348e2eabe452ffc"
+    }
+  ],
+  "single": [
+    "menuclock",
+    "missbranch",
+    "nocolumn",
+    "oldtriangle",
+    "outercaps",
+    "poleprices",
+    "twoports",
+    "waived"
+  ]
+}
