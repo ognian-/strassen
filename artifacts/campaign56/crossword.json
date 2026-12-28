@@ -1,0 +1,7 @@
+{
+  "flags": 44,
+  "eliminated": [[8, "support", [3, []]], [9, "support", [3, []]], [36, "support", [2, []]], [38, "residual", "uuuuuuuuuuuyyyy"], [39, "residual", "uuuuuuuuuuuyyyy"], [42, "support", [2, []]]],
+  "normalization_needed": [8, 9],
+  "residual": {"high": ["uuuuuuuuuuuuyyyy"], "early": [[[1, 2, 4]], [[2, 2, 4], [4, 4]]], "possible": "uuuuuuuuuuuyyyy"},
+  "switch": [9, 32, 39]
+}
