@@ -26,7 +26,7 @@ A profile is the cumulative test count $P$ of the window, with $P_0=0$. Upon the
 The worst additional replay including the first restart is
 $$
  C_i(t)=P_i-P_a+
- \max\left\{[t>i+1](P_{t-1}-P_a),\
+ \max\left\{\mathbf{1}_{t>i+1}\,(P_{t-1}-P_a),\quad
                  P_{h-1}-P_{\min(t,h-1)}\right\}.
 $$
 Each term covers a consecutive interval of second losses and uses its latest date. The null action has the same value as $t=i$ or greater when $P_i\ge P_a$. More importantly $t=h-1$ is never worse than $t=h$, so the availability of the null action alone causes no boundary issue.

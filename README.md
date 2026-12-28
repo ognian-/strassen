@@ -14,6 +14,15 @@ Every campaign report from LII onward ends with a
 
 ## Read first
 
+- [Campaign LVI](composition/campaign56.md) identifies 2,688 shortest walks
+  with the same missing parity. [All of them](composition/campaign56_highroute.md)
+  can still switch to an optimal integral route after 28 swaps. None can
+  after 29. The [first-return study](composition/campaign56_returnlayers.md)
+  compares every polygon layer with every other and follows the information
+  lost by [adding the readings](composition/campaign56_layersignals.md).
+  [Campaign LVII](composition/campaign57_plan.md) asks how long a choice
+  can be postponed when erasures or a return home must also be covered.
+
 - [LVI scope pilots](composition/lvi_pilot/README.md) recover hidden order from
   [two 2-adic readings](composition/campaign56_cohomology.md) and
   [two octonion triples](composition/campaign56_octonions.md).
