@@ -1,0 +1,22 @@
+# LVII experimental record
+
+Start at `2dcb492`. The [extended scope](../campaign57_plan.md), including the anonymous calendar, and all [LVI limitations](../campaign56.md#research-omissions-and-constraints) are the question list. The [calendar assessment](../campaign57_calendar.md), known optima, archived failures and the seven LVI pilots are controls. New work must be distinguishable from them. This file records the overall design. Subsequent experiment notes specify the remaining predictions before their first runs. Mark tests motivated by actual outcomes separately.
+
+The comparison throughout is between a history chosen under a public request and a common history which must still work when the request arrives later. A right to a later action includes the answer already obtained, its location, the remaining installation and correction rights and any outstanding charge. On each finite problem test merging two such histories against the complete specified continuation domain, or give the precise restricted domain. An optimality statement requires a lower certificate and a legal witness at the same tariff. A timed-out search leaves its interval open. Keep signed populations separate from physically reachable positive ones.
+
+## Work order
+
+1. Recheck LVI observations. Study movement, bases, hidden losses and returns, with actual paths checked at every intermediate permutation. Keep the 16-site disclosure and 14-site index-three controls.
+2. Execute both arithmetic fronts and the programs sharing their resources. Keep the given 538 stock, four-copy alphabets and the two controller sites. Then change one resource at a time.
+3. Execute all five first-return questions. Preserve the difference between layer, point, pinned point and timed carry. Compare the charts with the actual eligibility rules and test full periods after a loss.
+4. Execute the six integer studies, the four periodic studies, the original instruments and the arithmetic cohomology and octonion tests. Freeze fresh distributions and signs before inspecting validation outcomes. Assess labelled and unlabelled readings and the reverse transfers to physical schedules.
+5. Process each of the 57 recurring assignments, every reciprocal test and the four deadline comparisons in the plan. Tie a new experiment to each identifier. Studies can share a certificate when the maps and price conversions are checked. Maintain the full register even for unsuccessful forecasts. Reconcile results, departures and unresolved intervals against the plan before closing.
+6. Reproduce the results and check the handoff. Separate native timing comparisons from exact computations. Preserve partial searches, reversals and missing inputs in the end disclosure.
+
+## First physical comparison
+
+Run the earlier receipt verifier first. Seek new complete runs for the eight panels previously observed once, using the original scripts unmodified. Keep the original collections intact. Compare each new deterministic output bytewise to the committed file. If a repeat fails, record the reason. Never adopt a changed result based on elapsed time. Pin the campaign to one logical CPU. The native display protocol deliberately overlaps selected workers on this same CPU. Do not mix rates measured with other affinities. Record full physical timings independently of deterministic claims.
+
+For `menuclock` take **two fresh collections**, in order, prior to any tariff changes. Recompute worker selection and stopping costs in each. Use the first as calibration, reserving the second for evaluation. At each lifetime and worker order estimate the smallest common interval from all calibration observations of that lifetime, first without the order, then stratifying by simultaneous versus sequential service. Compare the paired and common baselines, with and without a reading paid immediately on each changed advisory fee. Expect at least one failure of the smaller envelope out of sample and a service overrun without a simultaneous credit overrun. Recheck the older nine-job script and all prefix bills. Baseline choice, reading time, busy host and native compilation belong to the result. A measured price is conditional on this machine and experiment.
+
+All computations are about the supplied algebraic, geometric and operational configurations within the [project scope](../../README.md#research-scope). A successful structural reconstruction on a supplied board does not establish a law for the distribution of primes.
