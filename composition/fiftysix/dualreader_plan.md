@@ -1,0 +1,3 @@
+# LVI · One count message for two targets
+
+The first verified marked triple on fifteen steps covers every compulsory set of triangles and misses 4,368 cyclic histories. After adding faces we have an exploratory second triple (starting at $1,2,3,5$) with both marked and free success, using separate first-sufficient selection rules. Retain all three panels at exactly these addresses. Require the early message to be sent before deciding whether the observation and target are both marked or both free. I expect at least one failure of that strengthened requirement, due to the larger face obligations at a marked start. If so return the failure to a search over a new common triple. Retain n=3 and n=4 as controls where the free price is already four by the old obstructions.
