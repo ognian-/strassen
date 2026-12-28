@@ -1,0 +1,11 @@
+# New paired physical signs
+
+[Predeclared choices](fiftysix/observer_contract.md) · [Graph calculation](fiftyfour/sectors.cpp) · [Population driver](fiftysix/angleseries.py) · [Draws, margins, signs and replay](../artifacts/campaign56/angleseries.json) · [Replay tests](../test_composition56_angleseries.py) · [Decision prices](campaign56_anglepick.md)
+
+The first 32 eligible unseen rearrangements occur at draws 0 through 44 including rejections. Training uses the 64 LIV charts labelled 242–305. The 48 LV charts labelled 306–353 stay as controls. New charts 354–417 use both macro shapes under every fresh rearrangement of the 16 positions. Run the native graph calculation on every new chart and repeat 276 and 277. Compare all raw scores on the latter two, including both macro counts and every signed margin from the tied terminals. All agree. These two charts still have frequencies 1,5,2,6,0 on the selected overlaps with different physical signs and the old [−48 versus +2 reversal](campaign54_angles.md#frequency-alone-would-have-given-the-wrong-explanation).
+
+For each new chart there are 38 physical margins including 14 in the old cell $((3,0),(2,0))$. Map them to minus, zero and plus within overlap bins 0–4. Retain the supplied order, then expose the identical bins in reverse order. Reserve two positions per bin even when blank. Each exposure then scores 2,120,320,54,0 held rows across the 64 charts. Both train and test cells of the new comparison are paired by physical chart, so one exposure cannot be treated as an independent replication of the other.
+
+The [LV outcome](campaign55_sectorside.md) also replays in full on its original 48 test charts. For overlap 2 the supplied-order baseline, second sign, count and both give 74,74,74,67 errors. The predeclared LV shuffles give 73,84,84,86. Neither single extra observation helped on either order at a positive price. The reversal here keeps every mark and count but exchanges which end is observed first.
+
+Archive fields give draw index and permutation, fresh scores by chart and graph row, then the five ordered bins for every training and fresh chart, with the old fixed-purchase tests last. Reproduce with `python -B -m composition.campaign56 angleseries`. The native step takes several minutes under load and requires g++ with C++20.
