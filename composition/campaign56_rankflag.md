@@ -1,0 +1,7 @@
+# LVI · Which rank question is useful on the seven directions?
+
+[LV zero flags and ordinary decision rules](campaign55_paidflag.md) · [LIV normalized chart](campaign54_unlabelled.md) · [Scope](campaign56_plan.md)
+
+## Choice before pricing
+
+Keep all $2^{36}$ keys and all old question permissions. Add **one** fixed binary question about the rank of a passed operator. Its truth set can be any proper subset of ranks 0 through 3 up to complementation. Test each both alone and alongside the old zero question. Charge the same nonnegative tariff per bit. A pass costs one and only a pass unlocks a rank question. Stop on either logically forced verdict. I predict at least one other rank question will be useful above the previous zero-only cutoff, and that asking about parity will be competitive because idempotents encode ranks in their trace. Test at $1/16$, including the two LV cohorts, as controls. For a transfer without refitting add two interleaved cohorts of 4,096 disjoint 36-bit keys sampled by Python `Random(560843)` after excluding the original shear and all LIV and LV held addresses. Use ordinary uniform candidate draws in both. On the second cohort fix a cycling direction from 1 to 7 to an independent uniformly selected rank-three idempotent killing 15. Use the increasing packed matrix order, selection by `randrange` after each candidate draw and the old first-coordinate correction. Reject duplicate addresses, advance the cycle on acceptance. The second sample tests physical action on a shifted population.
