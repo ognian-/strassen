@@ -1,0 +1,51 @@
+{
+  "twentyfive": [[50, [[4, 125]], []], [50, [[4, 125]], []], [50, [[4, 125]], []], [50, [[4, 125]], []], [50, [[4, 125]], []], [40, [[4, 125]], []], [44, [[0, 1], [4, 124]], [6]]],
+  "classes": [[3, 300, 2525], [3, 300, 2525], [3, 300, 2525], [126, 1, 2525], [126, 1, 2525], [128, 2, 12625]],
+  "formal": [
+    {
+      "seam": 0,
+      "constant_counts": [[0, 3], [1, 5], [2, 3], [3, 2], [4, 2]],
+      "label_length": 18,
+      "distinct_conductors": [[1, 4], [2, 6], [4, 5]],
+      "outer_edges": [[2, 4], [4, 2], [1, 3], [3, 1], [1, 0], [0, 1], [4, 3], [3, 4]],
+      "sum_missing": 9,
+      "intersection_constant": 23
+    },
+    {
+      "seam": 1,
+      "constant_counts": [[0, 3], [1, 5], [2, 3], [3, 2], [4, 2]],
+      "label_length": 18,
+      "distinct_conductors": [[1, 4], [2, 6], [4, 5]],
+      "outer_edges": [[0, 4], [4, 2], [1, 0], [3, 1], [2, 0], [0, 1], [4, 2], [3, 4]],
+      "sum_missing": 9,
+      "intersection_constant": 23
+    },
+    {
+      "seam": 2,
+      "constant_counts": [[0, 3], [1, 5], [2, 3], [3, 2], [4, 2]],
+      "label_length": 18,
+      "distinct_conductors": [[1, 4], [2, 6], [4, 5]],
+      "outer_edges": [[0, 4], [2, 2], [1, 0], [3, 3], [2, 0], [1, 1], [4, 2], [3, 3]],
+      "sum_missing": 10,
+      "intersection_constant": 22
+    },
+    {
+      "seam": 3,
+      "constant_counts": [[0, 3], [1, 5], [2, 3], [3, 2], [4, 2]],
+      "label_length": 18,
+      "distinct_conductors": [[1, 4], [2, 6], [4, 5]],
+      "outer_edges": [[0, 4], [2, 2], [1, 0], [3, 3], [2, 0], [1, 1], [4, 2], [3, 3]],
+      "sum_missing": 10,
+      "intersection_constant": 22
+    },
+    {
+      "seam": 4,
+      "constant_counts": [[0, 3], [1, 5], [2, 3], [3, 2], [4, 2]],
+      "label_length": 18,
+      "distinct_conductors": [[1, 4], [2, 6], [4, 5]],
+      "outer_edges": [[0, 1], [2, 2], [4, 0], [3, 3], [2, 4], [1, 1], [0, 2], [3, 3]],
+      "sum_missing": 10,
+      "intersection_constant": 22
+    }
+  ]
+}
