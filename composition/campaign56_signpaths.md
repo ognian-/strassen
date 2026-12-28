@@ -4,7 +4,7 @@
 
 For a balanced switch word $w$, let $w^*$ reverse the order and interchange A and B. Use the same label increments $1,13,27,28$ and close along the baseline. The words have identical directed displacement counts on the cylinder. On reversing the open velocity list and conjugating each complex velocity, each A block becomes a B block and conversely. This operation preserves every open lag. The last chord is real, so the closed lists agree in cyclic power too.
 
-With the two [pilot cut transports](campaign56_transport.md#one-common-physical-connection), the column-action returns satisfy
+With the two [pilot cut transports](campaign56_transport.md#a-common-physical-connection), the column-action returns satisfy
 \[
   H(w^*)=Z^{\,\#\mathrm{AAB}(w)+\#\mathrm{ABB}(w)}H(w),\qquad
   Z=\mathrm{diag}(1,1,-1,-1,-1,-1,1,1).

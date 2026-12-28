@@ -1,6 +1,6 @@
 # LVI · Two increasing jumps fit the origin's exact bill
 
-[Scope](campaign56_plan.md) · [Prediction before repair](campaign56_ahead.md) · [LV palettes](campaign55_turnboard.md#A-single-increasing-path) · [Moves](fiftysix/_stepshift.json) · [Replay](fiftysix/stepshift.py) · [Tests](../test_composition56_stepshift.py)
+[Scope](campaign56_plan.md) · [Prediction before repair](campaign56_ahead.md) · [LV palettes](campaign55_turnboard.md#a-single-increasing-path) · [Moves](fiftysix/_stepshift.json) · [Replay](fiftysix/stepshift.py) · [Tests](../test_composition56_stepshift.py)
 
 On the first 625 sites of the original ordered square spiral, the first centre is known only at reception. With two increasing jumps of four each, the least alphabet is **704**. This closes the 704–714 interval. It uses one message for both landings. Transmitting the identity of the first centre to the sender for free would leave the optimum unchanged.
 
