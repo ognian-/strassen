@@ -1,0 +1,89 @@
+{
+  "fixed": {"rows": 13, "early": []},
+  "groups": {"rows": 90, "early": []},
+  "full": {
+    "rows": 668,
+    "early": [
+      [104, 36, false],
+      [240, 25, false],
+      [303, 152, false],
+      [343, 170, false],
+      [359, 300, true],
+      [360, 300, true],
+      [367, 209, false],
+      [368, 326, true],
+      [377, 344, true],
+      [383, 233, false],
+      [384, 242, false],
+      [407, 39, false],
+      [460, 227, false],
+      [461, 227, false],
+      [481, 210, false],
+      [482, 210, false],
+      [483, 210, false],
+      [484, 300, false],
+      [500, 248, false],
+      [501, 370, false],
+      [505, 273, false],
+      [511, 310, false],
+      [512, 3, false],
+      [518, 21, false],
+      [533, 56, true],
+      [555, 163, false],
+      [577, 267, false],
+      [578, 267, false],
+      [586, 311, false],
+      [601, 34, false],
+      [613, 81, false],
+      [622, 140, false],
+      [623, 140, false],
+      [642, 17, false]
+    ]
+  },
+  "drop": {
+    "one": {
+      "1": {
+        "dynamic>earlyfree": [true, false, true, true, false],
+        "dynamic>latest": [true, false, true, true, false],
+        "dynamic>2": [true, false, true, true, false],
+        "dynamic>3": [true, false, true, true, false]
+      },
+      "2": {
+        "dynamic>earlyfree": [true, false, true, true, false],
+        "dynamic>latest": [true, false, true, true, false],
+        "dynamic>2": [true, false, true, true, false],
+        "dynamic>3": [true, false, true, true, false]
+      },
+      "3": {
+        "dynamic>earlyfree": [true, false, true, true, false],
+        "dynamic>latest": [true, false, true, true, false],
+        "dynamic>2": [true, false, true, true, false],
+        "dynamic>3": [true, false, true, true, false]
+      },
+      "4": {"latest>none": [true, false, true, false, false], "dynamic>1": [true, false, true, false, false], "dynamic>2": [true, false, true, false, false]},
+      "5": {"latest>none": [true, false, true, false, false], "dynamic>1": [true, false, true, false, false], "dynamic>2": [true, false, true, false, false]}
+    },
+    "separate_previous": {
+      "1": {
+        "dynamic>earlyfree": [true, false, true, true, false],
+        "dynamic>latest": [true, false, true, true, false],
+        "dynamic>2": [true, false, true, true, false],
+        "dynamic>3": [true, false, true, true, false]
+      },
+      "2": {
+        "dynamic>earlyfree": [true, false, true, true, false],
+        "dynamic>latest": [true, false, true, true, false],
+        "dynamic>2": [true, false, true, true, false],
+        "dynamic>3": [true, false, true, true, false]
+      },
+      "3": {
+        "dynamic>earlyfree": [true, false, true, true, false],
+        "dynamic>latest": [true, false, true, true, false],
+        "dynamic>2": [true, false, true, true, false],
+        "dynamic>3": [true, false, true, true, false]
+      },
+      "4": {"latest>none": [true, false, true, false, false]},
+      "5": {"latest>none": [true, false, true, false, false]}
+    }
+  }
+}
