@@ -1,0 +1,55 @@
+{
+  "columns": [
+    "associator_squared",
+    "left_squared",
+    "right_squared"
+  ],
+  "trials": [
+    {
+      "edges": 33,
+      "linear": [
+        "4",
+        "17/4",
+        "1/4"
+      ],
+      "quadratic": [
+        "0",
+        "89/8",
+        "89/8"
+      ],
+      "signed_images": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "word": "AAABBABB"
+    },
+    {
+      "edges": 33,
+      "linear": [
+        "4",
+        "1/4",
+        "17/4"
+      ],
+      "quadratic": [
+        "16",
+        "57/8",
+        "89/8"
+      ],
+      "signed_images": [
+        1,
+        -2,
+        -3,
+        -4,
+        -5,
+        6,
+        7
+      ],
+      "word": "AABAABBB"
+    }
+  ]
+}

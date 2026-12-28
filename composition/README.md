@@ -2,6 +2,10 @@
 
 **17 December 2026** · [Research overview](../README.md) · [Code and reproduction](#7-reproduce-the-campaign)
 
+[LVI scope pilots](lvi_pilot/README.md) connect [arithmetic cohomology and the LV wave](campaign56_cohomology.md)
+to [octonion observations and Julia connectedness](campaign56_octonions.md).
+[Try two lags on the six prime records](campaign56_contacts.html) or open the [extended plan](campaign56_plan.md).
+
 [Campaign LV](campaign55.md) tests when two legal orders can be connected.
 See the [six-move counterexample](campaign55_squares.md), [arithmetic prices](campaign55_pricecut.md),
 [four-copy bound](campaign55_lastmarks.md),

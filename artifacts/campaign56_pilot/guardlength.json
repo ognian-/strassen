@@ -1,0 +1,46 @@
+{
+  "adjusted_after_three_divisions": {
+    "degree": 2117,
+    "maximum": 274820042,
+    "minimum": 2,
+    "positive": 2118,
+    "sum": 285790720864
+  },
+  "denominator_powers": [
+    1060,
+    1057
+  ],
+  "first_lifts": [
+    1,
+    3,
+    7,
+    7,
+    7,
+    39,
+    103,
+    103,
+    103,
+    615
+  ],
+  "independent_sets_each": 7881196,
+  "q2_content": [
+    2,
+    8
+  ],
+  "q3_floor_scaled_exp_gap": 2131430084320,
+  "raw_after_one_division": {
+    "degree": 2116,
+    "maximum": 653004,
+    "minimum": 0,
+    "positive": 241,
+    "sum": 23643588
+  },
+  "reflected": true,
+  "scale": 1000000000000,
+  "terms_each": 230,
+  "unique_lifts_checked": 1055,
+  "words": [
+    "AAABBABB",
+    "AABAABBB"
+  ]
+}

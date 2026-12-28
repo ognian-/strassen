@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>When two lags reveal a difference · Campaign LVI</title>
+<style>
+:root{--ink:#172f35;--soft:#445d61;--line:#c8d3ce;--teal:#006358;--red:#963511;--mint:#dbf1e7;--sand:#f9e3d3;--white:#fffefa;
+font:16px/1.48 system-ui,sans-serif;font-variant-numeric:tabular-nums;background:#f7f6ef;color:var(--ink)}
+*{box-sizing:border-box}
+body,h1,h2,p{margin:0}
+main{width:min(100%,1130px);margin:auto;padding:clamp(12px,3vw,34px)}
+h1,h2{font:normal clamp(32px,4.2vw,52px)/1.1 Georgia,serif;letter-spacing:-.03em;text-wrap:balance;margin:7px 0}
+h2{font-size:clamp(23px,2.4vw,28px)}
+p{max-width:83ch}
+small,.hint{color:var(--soft);font-size:.875rem}
+.cap{font-size:.75rem;font-weight:720;letter-spacing:.11em;text-transform:uppercase;color:var(--teal)}
+button,select{font:600 .92rem/1.2 system-ui;color:inherit;background:var(--white);border:1px solid #95a9a4;border-radius:6px;min-height:40px;padding:7px 11px}
+button,select,summary{cursor:pointer;touch-action:manipulation}
+button:hover,select:hover{border-color:var(--teal);box-shadow:inset 0 0 0 1px var(--teal)}
+button[aria-pressed=true]{color:white;background:var(--teal);border-color:var(--teal)}
+:focus-visible{outline:3px solid #2e57b0;outline-offset:2px;position:relative;z-index:2}
+.row,.tools,.group,.status{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.row,.tools,.status{justify-content:space-between}
+.tools{margin:20px 0 14px;gap:13px 20px}
+label,legend{font-size:.88rem;font-weight:650;color:var(--soft)}
+fieldset{padding:0;margin:0;border:0;min-width:0}
+legend{margin-bottom:5px;padding:0}
+.group{gap:4px}
+#bits button{min-width:42px}
+#lag{min-width:48px}
+#lag:disabled{opacity:.55}
+.status{background:var(--ink);color:white;gap:6px 18px;font-size:.95rem;padding:11px 16px;border-radius:8px}
+.status strong{font:normal 1.4rem Georgia,serif}
+.lab{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,3.8vw,46px);margin:23px 0}
+section{min-width:0}
+section>p{margin-top:8px}
+.a{color:var(--teal)}.b{color:var(--red)}
+table{width:100%;border-spacing:3px;table-layout:fixed;margin:12px 0 5px}
+th{font-size:.8rem;color:var(--soft);font-weight:600}
+td{padding:0}
+#matrix button{width:100%;font-size:.84rem;padding:3px 0;background:#e6e9e3;border:1px solid transparent;letter-spacing:-.03em}
+#matrix .moreA{background:var(--mint);color:var(--teal);border-color:#67a79b}
+#matrix .moreB{background:var(--sand);color:var(--red);border-color:#c88166}
+#matrix button.chosen{box-shadow:inset 0 0 0 2px var(--ink)}
+#matrix button:hover{border-color:var(--ink)}
+#matrix .empty{text-align:center;color:#768889}
+#active{font-size:.96rem;padding:8px 0;border-bottom:1px solid var(--line);margin-bottom:9px}
+#active b{white-space:nowrap}
+#inspect label{display:grid;gap:4px;flex-grow:1}
+#inspect select{width:100%;min-width:0}
+#inspect{margin:12px 0 9px}
+#digits th:first-child{width:52px;text-align:left}
+#digits td{text-align:center;font:600 1rem/2.1 ui-monospace,monospace;color:#637375;background:#ecece6;border-radius:5px}
+#digits .on{background:#d4e4e6;color:var(--ink)}
+#digits .found{background:var(--teal);color:white}
+#digits .target{box-shadow:inset 0 0 0 2px var(--teal)}
+#readings div{border-top:1px solid var(--line);padding:.56rem 0}
+#readings p{font-size:.9rem}
+#readings strong{color:var(--teal)}
+#sample{margin-top:5px}
+details{border-top:1px solid var(--line);padding-top:12px;font-size:.9rem;color:var(--soft)}
+details p{margin:8px 0}
+summary{font-weight:650;color:var(--ink)}
+sup{line-height:0}
+@media(max-width:850px){.lab{grid-template-columns:1fr}main{max-width:620px}.tools{justify-content:flex-start}}
+@media(max-width:520px){table{border-spacing:2px}#matrix button{font-size:clamp(.65rem,2.95vw,.83rem);border-radius:4px;min-height:36px}
+#matrix.dense{border-spacing:1px}#matrix.dense button{font-size:clamp(.60rem,2.8vw,.8rem);min-height:34px}
+button,select{padding:6px 8px}#digits th:first-child{width:43px}#digits td{font-size:.86rem}th{font-size:.73rem}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="cap">Campaign LVI · Integer geometry</div>
+<h1>When two lags reveal a difference</h1>
+<p>Three prime masks per side, ten starting positions each. Every lag alone gives identical counts. Read two lags on the <strong>same start</strong> and change the precision from ten to eleven bits.</p>
+</header>
+<noscript>Enable JavaScript to compute the counts and inspect a record.</noscript>
+<div class="tools">
+<fieldset><legend>Precision in bits</legend><div class="group" id="bits"></div></fieldset>
+<fieldset><legend>Readings per start</legend><div class="group" id="modes">
+<button data-lags="13">1 &amp; 3</button><button data-lags="12">1 &amp; 2</button><button data-lags="single">Single lag</button>
+<select aria-label="Lag for single reading" id="lag"></select>
+</div></fieldset>
+<button id="reset">Reset example</button>
+</div>
+<div class="status" role="status" aria-atomic="true"><strong id="verdict"></strong><span id="counts"></span></div>
+<div class="lab">
+<section>
+<h2>Count the starts</h2>
+<p class="hint">Each cell shows <b class="a">A</b> / <b class="b">B</b> counts. A dot means both counts are zero. Choose any occupied cell to see one contributing start.</p>
+<p id="axes" class="cap"></p>
+<table id="matrix" aria-labelledby="axes"></table>
+<div id="active"></div>
+<p class="hint" id="explain"></p>
+</section>
+<section>
+<h2>Follow one start</h2>
+<div id="inspect" class="row">
+<label>Prime mask<select id="record"></select></label>
+<label>Start position<select id="start"></select></label>
+</div>
+<div class="group" id="sample">
+<button id="first">A2 at 2</button><button id="second">B2 at 9</button>
+<span class="hint">Together at 10 bits, apart at 11 for lags 1 &amp; 3.</span>
+</div>
+<p id="word"></p>
+<table id="digits" aria-label="Mask and its shifted copies, low bit first"></table>
+<p class="hint">Bits run from low to high. Shift right on the page, filling with zeros. An outlined 1 lines up with a 1 above in the original mask. The solid one is the first such match.</p>
+<div id="readings" aria-live="polite"></div>
+<p class="hint">The length is the first matching position plus three, capped at the precision. Zero residue means the length has reached the cap.</p>
+</section>
+</div>
+<details>
+<summary>Where the residues and prime masks come from</summary>
+<p>For a lag s set m = 1 + 2<sup>s</sup>. The residue is F(mx) − F(m)F(x) modulo 2<sup>n</sup>. The chart F replaces each binary weight 2<sup>j</sup> by β<sup>j</sup>, where β is the even root of 2β² − β + 2 = 0. This is the normalized closed wave with consecutive marks and a fixed orientation. The displayed length counts trailing zeros in the residue up to n. It equals the base-two logarithm of the number of pairs (u,v) satisfying v = F(x)u and F(m)v = F(mx)u at this precision.</p>
+<p>Mask bit i records primality of (2r − 1)² + j + 4ri/5 for 0 ≤ i &lt; 10. Starting at position t sends original position t to bit zero, then proceeds cyclically. The later shift for an overlap test stops at the end of this ten-bit word.</p>
+<p id="sources"></p>
+<p>The comparison uses these six records from Campaign LV. The counts measure information available from the readings. They do not measure the cost of acquiring a shared start along a physical route.</p>
+</details>
+</main>
+<script>
+"use strict";
+const el=id=>document.getElementById(id);
+const range=(n,lo=0)=>Array.from({length:n},(_,i)=>i+lo);
+const records=[[2050,562,714],[2055,438,331],[2060,1480,211],[2070,1506,678],[2050,1548,361],[2055,1356,601]];
+const nameOf=i=>(i<3?"A":"B")+(1+i%3);
+const options=a=>a.map((text,i)=>'<option value="'+i+'">'+text+'</option>').join("");
+el("record").innerHTML=options(records.map((r,i)=>nameOf(i)+" · "+r[2]));
+el("start").innerHTML=options(range(10));
+el("lag").innerHTML=range(9,1).map(s=>'<option>'+s+'</option>').join("");
+el("sources").textContent="The six pairs (r, j) are "+records.map(([r,j],i)=>nameOf(i)+" ("+r+", "+j+")").join(", ")+".";
+el("bits").innerHTML=range(5,9).map(n=>'<button>'+n+'</button>').join("");
+let n=11,mode="13";
+function gain(x){
+ const q=2**n;
+ let beta=0,v=0,w=1;
+ for(let j=0;j<n;j++)beta=(2*beta*beta+2)%q;
+ for(let j=0;j<n;j++){
+  if((x>>j)&1)v=(v+w)%q;
+  w=w*beta%q;
+ }
+ return v;
+}
+function probe(x,s){
+ const m=1+2**s,q=2**n,delta=((gain(x*m)-gain(x)*gain(m))%q+q)%q;
+ const length=delta?31-Math.clz32(delta&-delta):n;
+ const j=range(10).find(i=>x&(x<<s)&(1<<i));
+ if(length!==Math.min(n,j===undefined?n:j+3))throw Error("Inconsistent overlap");
+ return {s,delta,length,j};
+}
+function selectRecord(i,t){
+ el("record").value=i;el("start").value=t;render();
+}
+function render(){
+ const single=mode==="single",lags=single?[+el("lag").value]:[1,+mode[1]];
+ el("lag").disabled=!single;
+ for(const b of el("bits").children)b.setAttribute("aria-pressed",+b.textContent===n);
+ for(const b of el("modes").querySelectorAll("button"))b.setAttribute("aria-pressed",b.dataset.lags===mode);
+ const bins=new Map();
+ let chosen;
+ records.forEach(([, ,w],i)=>range(10).forEach(t=>{
+  const x=((w>>t)|(w<<(10-t)))&1023;
+  const readings=lags.map(s=>probe(x,s));
+  const key=readings.map(d=>d.length).join(", ");
+  if(!bins.has(key))bins.set(key,{a:0,b:0,i,t});
+  const bin=bins.get(key);
+  bin[i<3?"a":"b"]++;
+  if(i===+el("record").value&&t===+el("start").value)chosen={i,t,x,readings,key};
+ }));
+ const diffs=[...bins.values()].filter(z=>z.a!==z.b);
+ el("verdict").textContent=diffs.length?"The counts separate":"All counts agree";
+ el("counts").textContent=diffs.length+" of "+bins.size+" occupied cells differ · 30 starts per side";
+ el("axes").textContent=single?"Length at lag "+lags[0]:"Rows · lag 1      /      Columns · lag "+lags[1];
+ const low=Math.min(n,3+lags.at(-1)), cols=range(1+n-low,low), rows=single?["L"]:range(n-3,4);
+ const cell=(y,x)=>{
+  const key=single?String(x):y+", "+x;
+  if(!bins.has(key))return '<td class="empty">·</td>';
+  const {a,b,i,t}=bins.get(key);
+  const css=(a>b?"moreA":a<b?"moreB":"")+(key===chosen.key?" chosen":"");
+  return '<td><button class="'+css+'" data-word="'+i+'" data-start="'+t+'" aria-label="Lengths '+key+', A '+a+', B '+b+'"'+(key===chosen.key?' aria-current="true"':'')+'>'+a+'/'+b+'</button></td>';
+ };
+ el("matrix").classList.toggle("dense",cols.length>8);
+ el("matrix").innerHTML='<thead><tr><td></td>'+cols.map(x=>'<th scope="col">'+x+'</th>').join("")+'</tr></thead><tbody>'+
+ rows.map(y=>'<tr><th scope="row">'+y+'</th>'+cols.map(x=>cell(y,x)).join("")+'</tr>').join("")+'</tbody>';
+ const {key,x,i,t,readings}=chosen, {a,b}=bins.get(key);
+ el("active").innerHTML='Cell <b>('+key+')</b> &nbsp; <b class="a">A '+a+'</b> / <b class="b">B '+b+'</b> &nbsp; Difference A − B = <b>'+(a>b?"+":"")+(a-b)+'</b>';
+ el("explain").textContent=single?"Reversing the circle preserves the gaps between matching pairs. One lag at a time loses the orientation, even with unlimited precision.":n<=10?"Only the first "+(n-3)+" bits of each mask can affect these lengths. The two sides have identical counts of those initial strings.":mode==="13"&&n===11?"At ten bits the cell (10, 7) holds one start from each side. The extra bit moves the A start to (11, 7) while the B start stays put.":"The row totals and column totals still agree separately. Joint counts keep the link between measurements on the same rotated mask.";
+ el("word").innerHTML='<strong class="'+(i<3?"a":"b")+'">'+nameOf(i)+' · start '+t+'</strong> &nbsp; Rotated mask x = '+x;
+ const bit=(u,j)=>(u>>j)&1;
+ const bits=(s,j)=>'<tr><th scope="row">'+(s?"+"+s:"x")+'</th>'+range(10).map(p=>{
+   const value=bit(x<<s,p),hit=s&&value&&bit(x,p);
+   return '<td class="'+(value?"on ":"")+(hit?(j===p?"found":"target"):"")+'">'+value+'</td>';
+ }).join("")+'</tr>';
+ el("digits").innerHTML='<thead><tr><th>Bit</th>'+range(10).map(j=>'<th scope="col">'+j+'</th>').join("")+'</tr></thead><tbody>'+bits(0)+readings.map(d=>bits(d.s,d.j)).join("")+'</tbody>';
+ el("readings").innerHTML=readings.map(({s,j,delta,length})=>'<div><p><b>Lag '+s+'</b> · '+(j===undefined?"No overlap":"First pair at bits "+(j-s)+" and "+j)+'</p><p>Residue '+delta+' mod '+2**n+' &nbsp; <strong>Length '+length+'</strong>'+(length===n?" (capped)":"")+'</p></div>').join("");
+}
+el("matrix").onclick=e=>{
+ const b=e.target.closest("button");if(!b)return;
+ selectRecord(+b.dataset.word,+b.dataset.start);
+ el("matrix").querySelector(".chosen").focus({preventScroll:true});
+};
+el("bits").onclick=e=>{if(e.target.tagName==="BUTTON"){n=+e.target.textContent;render();}};
+el("modes").onclick=e=>{if(e.target.dataset.lags){mode=e.target.dataset.lags;render();}};
+for(const id of ["record","start","lag"])el(id).onchange=render;
+el("first").onclick=()=>selectRecord(1,2);
+el("second").onclick=()=>selectRecord(4,9);
+el("reset").onclick=()=>{n=11;mode="13";el("lag").value=1;selectRecord(4,9);};
+el("reset").click();
+</script>
+</body>
+</html>

@@ -1,0 +1,247 @@
+{
+  "homometric": [
+    [
+      0,
+      1,
+      4,
+      10,
+      12,
+      17
+    ],
+    [
+      0,
+      1,
+      8,
+      11,
+      13,
+      17
+    ]
+  ],
+  "pair_tests": [
+    {
+      "add_failures": 0,
+      "bits": 1,
+      "multiply_failures": 0,
+      "pairs": 4
+    },
+    {
+      "add_failures": 0,
+      "bits": 2,
+      "multiply_failures": 0,
+      "pairs": 16
+    },
+    {
+      "add_failures": 0,
+      "bits": 3,
+      "multiply_failures": 0,
+      "pairs": 64
+    },
+    {
+      "add_failures": 64,
+      "bits": 4,
+      "multiply_failures": 0,
+      "pairs": 256
+    },
+    {
+      "add_failures": 448,
+      "bits": 5,
+      "multiply_failures": 64,
+      "pairs": 1024
+    },
+    {
+      "add_failures": 2368,
+      "bits": 6,
+      "multiply_failures": 704,
+      "pairs": 4096
+    },
+    {
+      "add_failures": 11200,
+      "bits": 7,
+      "multiply_failures": 5184,
+      "pairs": 16384
+    },
+    {
+      "add_failures": 49984,
+      "bits": 8,
+      "multiply_failures": 30400,
+      "pairs": 65536
+    },
+    {
+      "add_failures": 215488,
+      "bits": 9,
+      "multiply_failures": 156992,
+      "pairs": 262144
+    }
+  ],
+  "physical_paths": 16382,
+  "prime_test": {
+    "panels": [
+      {
+        "bins": [
+          [
+            4,
+            8
+          ],
+          [
+            5,
+            8
+          ],
+          [
+            6,
+            9
+          ],
+          [
+            10,
+            7
+          ]
+        ],
+        "bits": 11,
+        "index": 1,
+        "lags": [
+          1,
+          3
+        ],
+        "minor": [
+          [
+            0,
+            -1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            -1
+          ],
+          [
+            0,
+            0,
+            1,
+            -2
+          ],
+          [
+            -1,
+            0,
+            0,
+            -1
+          ]
+        ]
+      },
+      {
+        "bins": [
+          [
+            4,
+            9
+          ],
+          [
+            4,
+            10
+          ],
+          [
+            8,
+            5
+          ],
+          [
+            11,
+            5
+          ]
+        ],
+        "bits": 11,
+        "index": 2,
+        "lags": [
+          1,
+          2
+        ],
+        "minor": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            -1,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0,
+            2
+          ],
+          [
+            1,
+            0,
+            -1,
+            -2
+          ]
+        ]
+      },
+      {
+        "bins": [
+          [
+            4,
+            9
+          ],
+          [
+            4,
+            10
+          ],
+          [
+            5,
+            11
+          ],
+          [
+            8,
+            9
+          ]
+        ],
+        "bits": 12,
+        "index": 1,
+        "lags": [
+          1,
+          2
+        ],
+        "minor": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            -1,
+            0,
+            0,
+            1
+          ],
+          [
+            -1,
+            -1,
+            1,
+            1
+          ],
+          [
+            0,
+            -1,
+            -1,
+            1
+          ]
+        ]
+      }
+    ],
+    "prime_records_per_side": 30,
+    "words": [
+      714,
+      331,
+      211,
+      678,
+      361,
+      601
+    ]
+  },
+  "support_checks": 8188
+}

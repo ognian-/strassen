@@ -14,6 +14,11 @@ Every campaign report from LII onward ends with a
 
 ## Read first
 
+- [LVI scope pilots](composition/lvi_pilot/README.md) recover hidden order from
+  [two 2-adic readings](composition/campaign56_cohomology.md) and
+  [two octonion triples](composition/campaign56_octonions.md).
+  [Explore the ten slots](composition/campaign56_contacts.html) or read the [extended plan](composition/campaign56_plan.md).
+
 - [Campaign LV](composition/campaign55.md) gives a six-move obstruction to
   [changing order](composition/campaign55_squares.md) and narrows the
   [four-copy rational interval](composition/campaign55_lastmarks.md) to 44–49.
