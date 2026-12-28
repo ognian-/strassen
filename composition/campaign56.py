@@ -7,8 +7,7 @@ from importlib import import_module
 from pathlib import Path
 from time import perf_counter
 
-from .campaign6 import report_json
-from .campaign28 import render
+from .fiftysix._output import render, report_json
 
 ARCHIVE = Path(__file__).resolve().parents[1] / "artifacts" / "campaign56"
 PANELS = tuple(
