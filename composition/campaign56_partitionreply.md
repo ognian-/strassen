@@ -19,6 +19,8 @@ At four rows, the following are exact strict-improvement regions over those cont
 | 20 | $Hx<1/6$ | $x>3-1/(2H)$ | $x>5/2$ |
 | 10 | $Hx<1/6$ | Never | $8/3<x<3$ |
 
+The four marked controls use at most four named orders as forecast. Restricting the four-row census to that same alphabet leaves 187 words. In table order their counts are 131, 14, 4, 12, 16 and 10. The full classification includes all 16 additional words needing five or six orders.
+
 In particular two pools are already sufficient for a stable list under fixed message prices. At $H=114$, $x=64$ every one of the twenty strict wins requires a pair of distance cuts which disagree on shared distances even after complementing one. Each saves exactly two receiver inspections per pool in the read-only objective, and 13,909 units in the full bill. At common $x=1/(12H)$, each of the 58 strict wins saves half a unit and admits a policy asking the sender only on one branch. Exactly the same twenty words as in the expensive-read experiment also have an incompatible optimum here. Thus different optimal implementations of a single response need not preserve its value as prices change.
 
 No example exists through three rows. Two rows give no question. At three an active policy must use line distance to split the two hits, identifying all pairs. A sender-first split followed by inspecting one distinguishing row in the two-pair child can realize the same orders at the same or cheaper installation. It takes three responses and two inspections per pool. The paid policy takes three inspections, two responses and three returns. Inactive policies are already covered by the controls.
