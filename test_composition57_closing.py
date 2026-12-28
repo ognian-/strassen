@@ -82,3 +82,31 @@ class TestReturns(unittest.TestCase):
                         return h, Counter(min(a, tuple(-v for v in a)) for a in G)
 
                     self.assertEqual(multiset(w), multiset(w[::-1]))
+
+
+class TestOrigins(unittest.TestCase):
+    def test_detour(self):
+        board = past(57, "origins")["7"]
+        self.assertEqual(board["by_peak_index"], [[13, 1, 265728]])
+        self.assertEqual(board["proper_ideals"], 1128)
+        self.assertEqual(board["full"], [])
+        data = board["detour"]
+        word = data["word"]
+        peak, H = manual(7, word[1:] + word[:1])
+        self.assertLessEqual(peak, 13)
+        self.assertEqual(Matrix(H).rank(), 21)
+        self.assertFalse(any(Matrix(H) * Matrix(data["primitive"])))
+        x, y = data["proofs"]
+        self.assertEqual(y["word"], x["word"][1:] + x["word"][:1])
+        for r in (x, y):
+            peak, H = manual(7, r["word"])
+            self.assertEqual(peak, 13)
+            self.assertEqual(
+                abs(Matrix([H[j] for j in r["dates"]]).det(method="domain-ge")), 1
+            )
+        self.assertEqual(
+            sum(
+                a * b for a, b in zip(H[data["at"] - 1], data["primitive"], strict=True)
+            ),
+            -1,
+        )
