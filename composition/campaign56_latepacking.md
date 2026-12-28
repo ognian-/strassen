@@ -2,7 +2,7 @@
 
 [Static packing and all physical masks](fiftysix/latepacking.py) · [Results and a six-edit witness](../artifacts/campaign56/latepacking.json) · [Checks](../test_composition56_latepacking.py)
 
-**The [105-edit lower bound](campaign56_transfercuts.md) for swapping dates 59 and 80 strengthens to impossibility at price 95.** The attainable eight edits at 96 are therefore the whole frontier. This holds under both public rules, on both plans. There is a second example still open after these reductions. Swapping 59 and 78 takes six edits at 96 and would need at least 101 for 95.
+**The [105-edit lower bound](campaign56_transfercuts.md) for swapping dates 59 and 80 strengthens to impossibility at price 95.** The attainable eight edits at 96 are therefore the whole frontier. This holds under both public rules, on both plans. There is a second example still open after these reductions. Swapping 59 and 78 takes six edits at 96 and would need at least 101 for 95 using the same contact bound. [Charging first replacements](campaign56_firstvacancy.md) raises this to 108.
 
 ## The new obstruction
 

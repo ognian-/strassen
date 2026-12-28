@@ -2,7 +2,7 @@
 
 [Complete floor census](../artifacts/campaign56/lastowners.json) · [Charged paths](../artifacts/campaign56/transfercuts.json) · [Two physical swaps](../artifacts/campaign56/cutwitness.json) · [Tests](../test_composition56_lastowners.py)
 
-**On either plan, swapping dates 59 and 80 takes eight edits at peak price 96. A path at price 95, if one exists, requires at least 105 edits.** This proves an initial interval from eight through 104. A [further packing argument](campaign56_latepacking.md) closes this case at every length and gives another interval through 100. At another pair, 12 and 71 on the original plan, retaining public service after its first appearance makes 95 impossible at *every* length. Ten edits at 96 are then optimal.
+**On either plan, swapping dates 59 and 80 takes eight edits at peak price 96. A path at price 95, if one exists, requires at least 105 edits.** This proves an initial interval from eight through 104. A [further packing argument](campaign56_latepacking.md) closes this case at every length and gives another interval through 100, [extended to 107](campaign56_firstvacancy.md) by charging first replacements. At another pair, 12 and 71 on the original plan, retaining public service after its first appearance makes 95 impossible at *every* length. Ten edits at 96 are then optimal.
 
 These bounds come from the chronology of a [fully occupied calendar](campaign56_gateproof.md). The last dates in a connected component are rigid, and even moving within the component can require a long sequence of paid transfers.
 
