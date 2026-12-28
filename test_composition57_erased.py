@@ -69,3 +69,20 @@ class Erasures(unittest.TestCase):
                         ):
                             valid.append(i)
                     self.assertEqual(valid, [4] if j == 3 else [13])
+
+
+class CommonSuffix(unittest.TestCase):
+    def test_blind_extension(self):
+        cases = past(57, "insured")["cases"]
+        ends = past(57, "erased")["ends"]
+        self.assertEqual(len(cases), 28)
+        a = setup(8)[3]
+        for j, e in enumerate(ends):
+            self.assertEqual([15 - i for i in e["order"][::-1]], ends[13 - j]["order"])
+            early, late = cases[2 * j : 2 * j + 2]
+            self.assertEqual(early[1], late[1])
+            self.assertEqual(len(late[1]), 8 if j in (2, 11) else 7)
+            H = hr.trail(e["word"] + late[1], a, 13)[0]
+            if j in (0, 2):
+                for i in range(len(H)):
+                    self.assertTrue(works(H[:i] + H[i + 1 :]))
