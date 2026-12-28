@@ -36,10 +36,10 @@ def det(rows):
     )
 
 
-def vectors(i):
+def vectors(i, masks=MASKS):
     shifts = [max(0, comb(i + 1, j + 1).bit_length() - 25) for j in ROWS]
     yield shifts
-    for start, offsets in MASKS:
+    for start, offsets in masks:
         end = start + len(offsets) + 1
         table = [[comb(i - h, j) for j in ROWS[start:end]] for h in offsets]
         c = [0] * 4
