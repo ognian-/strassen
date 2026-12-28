@@ -1,0 +1,5 @@
+# Endpoint and placement tests
+
+The [572 forecast](../campaign56_plan.md) uses the LIV inequalities. The first 100 million prefix attempts on each of seven maximal-path palettes had no complete placement before the thermal slowdown. Those are exploration only. Count all profiles analytically before making an exclusion. The working forecast is that the tight 11 paths fail. A single valid path packing with at most one antipodal pair disproves it.
+
+For the growing comparison, choose $q=2m+1$ with $m=2\bmod3$ just above $r/5$. Use the four-gap list $(q+i,4q+i,3q+j,2q+j-1)$ with $j=i+m$ reduced to $1,\ldots,q$. Break at $j=1$ and $i=1$, and split the last gap when the right triple could collide with an odd four-gap sum. I predict at most $5r/12+260$ paths plus packing overhead in total for $r\ge8000$. Test an interval through all residues at the threshold and a growing sequence up to $10^5$. Reprice on even circles with antipodal positions compared directly. On the lower side use all nonsingleton paths and the two-endpoint inequality together. Predict a tenfold increase of the harmonic epsilon in LIV, with the same seven-term positive square.
