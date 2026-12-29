@@ -8,6 +8,7 @@ from pathlib import Path
 BASE = Path(__file__).resolve().parents[3]
 ARCHIVE = BASE / "artifacts" / "campaign57_pilot"
 PANELS = (
+    "shift_grid",
     "odd_twists",
     "acquisition",
     "real_traces",
