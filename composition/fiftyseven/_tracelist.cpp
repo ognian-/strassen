@@ -149,6 +149,12 @@ static void shift(const Node &cur, const string &w) {
   if (rank < d - 1)
     return;
   ++near[rank];
+  if (rank == d) {
+    std::printf("option %llu", cur.mask);
+    for (int a : w)
+      std::printf(" %d", a);
+    std::puts("");
+  }
   if (shiftExample[rank].empty()) {
     shiftExample[rank] = w;
     answer_id[rank] = cur.mask;
@@ -159,13 +165,18 @@ static void process(const string &w, int copies) {
   Front x;
   x.start();
   bits = 0;
+  int rat = 0;
   for (int i = 0; i < L; ++i) {
     int j = static_cast<unsigned char>(w[i]);
     assert(j >= 0 && j + 1 < n);
     x.swap(j, j + 1, j % m);
     masks[i] = x.slot[j % m];
     bits += add_binary(masks[i]) >= 0;
+    rat += add(masks[i]) >= 0;
   }
+  assert(rat == d);
+  for (int i = 0; i < d; ++i)
+    basis[i].nz = 0;
   for (int i = 0; i < n; ++i)
     assert(x.p[i] == i);
   for (int i = 0; i < d; ++i)

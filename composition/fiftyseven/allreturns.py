@@ -1,10 +1,13 @@
-"""Enumerate the complete minimum at 16 sites by traces of legal exchanges."""
+"""Replay a systematic sample at 16 sites and count the full closure of its traces."""
 
+import json
+from base64 import b64decode
 from hashlib import sha256
 from pathlib import Path
 from subprocess import check_call
 from tempfile import TemporaryDirectory
 from time import perf_counter
+from zlib import decompress
 
 from ..fiftysix import itinerary as it
 from ..fiftysix.rebase import evaluate
@@ -35,13 +38,15 @@ def count(m, native, source, folder):
     out = directory / "counts.txt"
     with words.open() as f, out.open("w") as g:
         check_call([native], stdin=f, stdout=g)
-    counts, shifts = [], []
+    counts, shifts, options = [], [], []
     raw = groups = 0
     for line in out.read_text().splitlines():
         status, *data = line.split()
         z = list(map(int, data))
         if status == "totals":
             raw, span, groups, examined, possible = z
+        elif status == "option":
+            options.append(z)
         elif status == "count":
             h, b, num, *word = z
             rank = None
@@ -63,7 +68,7 @@ def count(m, native, source, folder):
                 assert evaluate(m, rest + first, it.setup(m)[3])[1] == r
             shifts.append([r, total, mask, word])
     assert raw and raw == rows.count("root ") and groups > 0
-    assert len(shifts) == 2
+    assert len(shifts) == 2 and shifts[1][1] == len(options)
     return {
         "visits": source[0],
         "roots": raw,
@@ -75,27 +80,53 @@ def count(m, native, source, folder):
         "orders": sum(r[2] for r in counts),
         "peak_binary": counts,
         "shifts": shifts,
+        "options": options,
     }
 
 
-def source8(folder, seconds):
-    f = Path(folder) / "roots.txt"
-    run = compile_solver(folder)
-    start = perf_counter()
-    job = (21, 16, 42, 3_000_000_000)
+def archive():
+    j = Path(__file__).with_name("_journeys.json")
+    return json.loads(j.read_text())
+
+
+def source8():
+    data = archive()
+    raw = decompress(b64decode("".join(data["pairs_deflate_base64"]), validate=True))
+    assert data["stopped"] == "21 16 42 3000000001 limit"
+    assert len(raw) == 21 * data["kept"]
+    assert data["kept"] == data["roots"] // data["stride"]
+    assert all(x < 15 and y < 15 for x, y in (divmod(a, 16) for a in raw))
+    return (
+        data["job"][-1] + 1,
+        text(
+            [
+                ("root", *(int(c, 16) for c in raw[j : j + 21].hex()))
+                for j in range(0, len(raw), 21)
+            ]
+        ),
+    )
+
+
+def reconstruct(folder):
+    """Optional independent regeneration of the interrupted stream up to its limit."""
+    data = archive()
     jobs = Path(folder) / "jobs.txt"
-    jobs.write_text(text(board(8)) + text([job]))
-    with f.open("w") as out, jobs.open() as inp:
-        check_call([run], stdin=inp, stdout=out)
-    seconds["enumerate"] = perf_counter() - start
-    return parse(f)
-
-
-def parse(path):
-    head, tail = path.read_text().rstrip().rsplit("\n", 1)
-    cap, mode, length, nodes, status = tail.split()
-    assert [int(cap), int(mode), int(length), status] == [21, 16, 42, "complete"]
-    return int(nodes), head + "\n"
+    jobs.write_text(text(board(8)) + text([data["job"]]))
+    solver = compile_solver(folder)
+    path = Path(folder) / "stream.txt"
+    with path.open("w") as out, jobs.open() as inp:
+        check_call([solver], stdin=inp, stdout=out)
+    h = sha256()
+    checks = iter(source8()[1].splitlines())
+    with path.open("rb") as f:
+        for i in range(1, data["roots"] + 1):
+            b = next(f)
+            assert b.startswith(b"root ")
+            h.update(b)
+            if i % data["stride"] == 0:
+                assert b.decode().strip() == next(checks)
+        assert f.read().decode().strip() == data["stopped"]
+    assert h.hexdigest() == data["root_lines_sha256"] and next(checks, None) is None
 
 
 def calculate(folder, inputs, times, eight):
@@ -111,9 +142,11 @@ def calculate(folder, inputs, times, eight):
     start = perf_counter()
     e = count(8, native, eight, folder)
     times["traces"] = perf_counter() - start
-    return {"control": c, "sixteen": e}
+    data = archive()
+    data.pop("pairs_deflate_base64")
+    return {"control": c, "collection": data, "sixteen": e}
 
 
 def run(times, inputs):
     with TemporaryDirectory() as folder:
-        return calculate(folder, inputs, times, source8(folder, times))
+        return calculate(folder, inputs, times, source8())
