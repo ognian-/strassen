@@ -27,7 +27,7 @@ Ratios refer to positive $k$. The inequality is componentwise, so a single purch
 | Available columns | Used | $k$ | $K$ | $r$ | Obstruction | Sum on all sites | Sum on indicated set |
 |---|---:|---:|---:|---:|---|---:|---:|
 | LVI 77 | 75 | 10 | 160 | 16 | $A_0$ | 2 | 32 |
-| All 1,246 | 213 | 250,000 | 1,000,000 | 4 | $A_3$ | 2 | 8 |
+| All 1,246 | 159 | 20 | 80 | 4 | $A_3$ | 2 | 8 |
 
 For each row the [witness file](fiftyseven/_signedcover.json) gives an integer functional $y$ with $y^tM\ge0$. Every candidate obeys
 $$
@@ -48,13 +48,13 @@ $$
 |---|---:|---:|---:|---:|
 | LVI original construction | 525 | 210,000 | 300,056,396 | $1/52500$ |
 | Rebalanced inherited family | 3 | 76,800 | 109,734,908 | $1/19200$ |
-| Expanded family | 5 | 5,000,000,000,000 | 7,144,197,500,000,000 | $1/2000$ |
+| Expanded family | 5 | 32,000 | 45,722,864 | $1/2000$ |
 
-In the last row the column $\{1,66,81\}$ paired with itself has mass $23680^2$ and a required withdrawal of $2803712000=5\cdot23680^2$. Thus the five copies pay a real simultaneous demand for this particular witness. The [archive](../artifacts/campaign57/signedcover.json) records the limiting rectangles. Minimizing $r$ leaves open whether a different choice improves the actual product allocation.
+In the last row the column $\{2,37,74\}$ paired with $\{6,17,24,80,83\}$ has mass $12\cdot9$ and a required withdrawal of $540=5\cdot12\cdot9$. Thus the five copies pay a real simultaneous demand for this particular witness. The [archive](../artifacts/campaign57/signedcover.json) records the limiting rectangles. Minimizing $r$ leaves open whether a different choice improves the actual product allocation.
 
-Order the occurrences of each word. With $m$ names needed for the suffix take enough complete tables to cover $m$ occurrences. Choose the occurrence indexed by the suffix name. When the second centre arrives the first two letters and their occurrence number are determined. Recursing on the remaining letters gives a two-step recurrence with the displayed multiplier and a bounded additive term. One final unpaired letter costs 38. This proves the claimed base. The procedure uses counted multiplicities. There is no requirement to allocate a table with trillions of rows.
+Order the occurrences of each word. With $m$ names needed for the suffix take enough complete tables to cover $m$ occurrences. Choose the occurrence indexed by the suffix name. When the second centre arrives the first two letters and their occurrence number are determined. Recursing on the remaining letters gives a two-step recurrence with the displayed multiplier and a bounded additive term. One final unpaired letter costs 38. This proves the claimed base. The procedure uses counted multiplicities. The expanded witness saves 16 names per complete table and needs fewer copies of each word than either inherited construction.
 
-For provenance, minimizing the total of five separate weighted absolute values first reduced the old factor 525 to 305 with the old coverage. Minimizing the **common** coverage changed the problem. A preliminary linear separation removed unsupported columns, leaving 885 candidates for the search. Independent numerical rounding on the resulting support failed the exact equations. I fixed the tight signs, solved 458 pivots over the rationals, and varied the common denominator for the remaining 99 free coordinates. A first exact solution had an unnecessarily large denominator. The displayed certificate uses a grid of 250,000. The lower bound tests all 1,246 sets, independently of these exploratory eliminations.
+For provenance, minimizing the total of five separate weighted absolute values first reduced the old factor 525 to 305 with the old coverage. Minimizing the **common** coverage changed the problem. A preliminary linear separation removed unsupported columns, leaving 885 candidates for the search. Independent numerical rounding on the resulting support failed the exact equations. I fixed the tight signs, solved 458 pivots over the rationals, and varied the common denominator for the remaining 99 free coordinates. A first exact solution had an unnecessarily large denominator. A grid of 250,000 reached the target ratio at demand five trillion on 213 columns. Retaining those columns and freeing the tight signs, a further integer feasibility search reached the same ratio with only 159 columns at demand **32,000**, a reduction by 156,250,000. Smaller grids remain open. On the fixed tight-sign pattern the scale-five pilot reported infeasibility and the 10, 20 and 50 trials stopped at the solver time budget. Without fixed signs the scale-five and ten pilots likewise stopped. These solver outcomes give no general scale lower bound. The lower bound tests all 1,246 sets, independently of these exploratory eliminations.
 
 ## Returning the late observation to the whole board
 

@@ -114,12 +114,17 @@ def certify(E, M):
         largest = max(largest, v)
         paid += v
         e = (v + a * b - 1) // (a * b)
-        if e > R:
+        if e > R or (
+            e == R
+            and v == R * a * b
+            and (not forced or v > forced[-1] or forced[-1] < R * forced[2] * forced[3])
+        ):
             R = e
             forced = [U, V, a, b, v]
         if v > 0:
             z += 1
     assert paid * 25 == 26 * k**2 and 0 < R <= 5
+    assert forced and forced[-1] == R * forced[2] * forced[3]
     cost = R * w * w - paid + k * k
     demand = R * K * K
     save = Fraction(189**2, 25) - Fraction(cost, demand)
