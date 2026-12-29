@@ -23,3 +23,7 @@ Strengthen the terminal test before computing the alternatives. At 12 moves, tes
 ## Cost after losing the new winner
 
 The 1,430-dimensional winners are 21,198 (three moves out), 18,930 (one move out), and bin 1,749. Hold the revised receivers fixed. Lose that particular extra scalar and prohibit buying the same one again. Optimize the reading for recovering that one scalar, then optimize for reconstituting the full population and the whole catalogue. My prediction is that the scalar winner disagrees with both full winners on at least one instrument. For the two physical schedules price detours from the revised checkpoints with a fixed return, separately at radii zero through three. Report the integer projections at the most expensive rows and keep the original LVII commitment in the comparison.
+
+## Beyond two promotions
+
+With two promotions the 41-loss allowance is easy on the original menu at price 13, with 28 exceptions. I predict at least one further saving under arbitrary reassignment without increasing the cap. Compute the maximum union of unit positions less the number of suppliers under the private-address condition through six suppliers. Start at 13 on the old and 15 on the revised design. Where six cheap suppliers attain the bound, exhibit the resulting basis and price all responses. Where fewer than six might do better, require the address constraint and any expensive positions before claiming sharpness. Compare the next cap where practical.
