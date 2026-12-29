@@ -1,0 +1,46 @@
+"""Reproduce the finite mathematics of the gln review without invoking a Lean project."""
+
+import argparse
+import json
+from importlib import import_module
+from pathlib import Path
+
+BASE = Path(__file__).resolve().parents[3]
+ARCHIVE = BASE / "artifacts" / "campaign57_pilot"
+PANELS = ("chambers",)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("panels", nargs="*")
+    parser.add_argument("--out", type=Path, help="write to a fresh directory")
+    parser.add_argument(
+        "--poly-complex", type=Path, help="also read the Theory 199 Fano file"
+    )
+    args = parser.parse_args()
+    if not __debug__:
+        parser.error("checks require assertions")
+    if args.out:
+        args.out.mkdir(exist_ok=True, parents=True)
+        if args.out.resolve() == ARCHIVE.resolve():
+            parser.error("choose a separate destination")
+    for s in args.panels or PANELS:
+        if s not in PANELS:
+            parser.error(f"unknown panel {s}, choose from {PANELS}")
+        module = import_module(f".{s}", package=__package__)
+        r = module.run()
+        if args.poly_complex and s == "chambers":
+            print("Theory 199", module.old_panel(args.poly_complex))
+        data = (
+            json.dumps(r, sort_keys=True, allow_nan=False, indent=2) + "\n"
+        ).encode()
+        name = f"gln_{s}.json"
+        if args.out:
+            (args.out / name).write_bytes(data)
+        elif (ARCHIVE / name).read_bytes() != data:
+            raise SystemExit(f"verification failed for {s}")
+        print(s, len(data), flush=True)
+
+
+if __name__ == "__main__":
+    main()
