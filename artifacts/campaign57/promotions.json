@@ -1,0 +1,38 @@
+{
+  "old": {
+    "original": [41, 13, 13],
+    "high": [267],
+    "high_masks": [8605],
+    "hard": [267, [3, 5, 0, 3, -3, 0], [13, 1, -1, -1, 0, -1, -1]],
+    "box": {"columns": [236, 87, 159, 80, 346, 57], "det": 481452, "box": [4, 2, 2, 5, 4, 4], "half": 100237},
+    "through_twelve": 77,
+    "bound": {"high": 1, "roots": 15, "counts": [1, 15, 105, 408, 270, 0], "upper": [0, 179, 277, 334, 364, 0], "cost": 65},
+    "single": [897, [30, 14, 13, 5, 155], [37, 13, 13, 4, 387], [41, 13, 13, 0, 98]],
+    "pair": {"moves": 219196, "front": [[26, 16, 13, 0, 5, 156, 194], [28, 13, 13, 3, 5, 179, 196]], "cheapest": [99, 111, 11, 1, 1, 4, 195, 267], "under41": [28, 13, 13, 3, 5, 179, 196]},
+    "policies": [
+      {"swap": [], "inverse": 51, "service": [41, 13, 13], "full": 443, "example": 346, "suppliers": 6},
+      {"swap": [5, 155], "inverse": 47, "service": [30, 14, 13], "full": 421, "example": 74, "suppliers": 6},
+      {"swap": [4, 387], "inverse": 51, "service": [37, 13, 13], "full": 500, "example": 89, "suppliers": 6},
+      {"swap": [0, 5, 156, 194], "inverse": 43, "service": [26, 16, 13], "full": 456, "example": 94, "suppliers": 6},
+      {"swap": [3, 5, 179, 196], "inverse": 47, "service": [28, 13, 13], "full": 500, "example": 89, "suppliers": 6}
+    ]
+  },
+  "new": {
+    "original": [68, 17, 15],
+    "high": [117],
+    "high_masks": [5074],
+    "hard": [267, [2, 8, 0, 2, -1, 1], [9, 0, 0, 0, 1, 1, 0]],
+    "box": {"columns": [327, 89, 313, 117, 402, 87], "det": 672054, "box": [2, 2, 3, 4, 4, 4], "half": 63787},
+    "through_twelve": 44,
+    "bound": {"high": 1, "roots": 7, "counts": [1, 7, 21, 32, 21, 0], "upper": [0, 169, 267, 315, 347, 0], "cost": 82},
+    "single": [788, [48, 16, 15, 2, 196], [60, 15, 15, 2, 233], null],
+    "pair": {"moves": 170838, "front": [[36, 16, 15, 4, 5, 55, 226], [40, 15, 15, 3, 4, 55, 155]], "cheapest": [222, 233, 11, 1, 2, 3, 117, 222], "under41": [40, 15, 15, 3, 4, 55, 155]},
+    "policies": [
+      {"swap": [], "inverse": 75, "service": [68, 17, 15], "full": 695, "example": 117, "suppliers": 6},
+      {"swap": [2, 196], "inverse": 75, "service": [48, 16, 15], "full": 695, "example": 117, "suppliers": 6},
+      {"swap": [2, 233], "inverse": 70, "service": [60, 15, 15], "full": 698, "example": 22, "suppliers": 6},
+      {"swap": [4, 5, 55, 226], "inverse": 54, "service": [36, 16, 15], "full": 695, "example": 117, "suppliers": 6},
+      {"swap": [3, 4, 55, 155], "inverse": 58, "service": [40, 15, 15], "full": 695, "example": 117, "suppliers": 6}
+    ]
+  }
+}

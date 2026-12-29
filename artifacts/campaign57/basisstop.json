@@ -1,0 +1,25 @@
+{
+  "types": [1, 13, 84, 341, 930, 1701, 1944, 1093],
+  "alternatives": [[12, true, 1], [13, false, 4], [13, true, 51], [14, false, 19], [14, true, 116]],
+  "distinct": [[0, false, 1], [0, true, 4], [1, false, 7], [1, true, 46], [2, false, 3], [2, true, 18], [3, true, 5], [4, true, 1]],
+  "new_designs": 76,
+  "rejected": [
+    [1, false, false, 4],
+    [1, false, true, 1],
+    [1, true, false, 28],
+    [1, true, true, 5],
+    [2, false, false, 2],
+    [2, false, true, 1],
+    [2, true, false, 11],
+    [2, true, true, 3],
+    [3, true, false, 4],
+    [4, true, false, 1]
+  ],
+  "bases": [[false, 1, false, 2], [false, 1, true, 9], [false, 2, true, 3], [false, 3, true, 1], [true, 1, true, 1]],
+  "survive": 1,
+  "summary": [[68, 1]],
+  "touches_hard": 1,
+  "all": [[68, 17, 10, "014569a", "58769ba", [70], [5364], 14, 14]],
+  "hard": [[68, 17, 10, "014569a", "58769ba", [70], [5364], 14, 14]],
+  "preserved": [[[68, 17, 10, "014569a", "58769ba", [70], [5364], 14, 14], [75, 2011]]]
+}
