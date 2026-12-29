@@ -1,0 +1,1198 @@
+{
+  "charts": [
+    {
+      "delta": 27,
+      "first": {
+        "Ytw": [
+          13,
+          45,
+          18
+        ],
+        "factor": 3,
+        "hesse": [
+          2,
+          21,
+          2,
+          24
+        ]
+      },
+      "outside_chart": 4,
+      "parameter": 2,
+      "prime": 61,
+      "root": 7,
+      "tested": 6
+    },
+    {
+      "delta": 34,
+      "first": {
+        "Ytw": [
+          2,
+          10,
+          2
+        ],
+        "factor": 3,
+        "hesse": [
+          2,
+          21,
+          2,
+          24
+        ]
+      },
+      "outside_chart": 2,
+      "parameter": 2,
+      "prime": 61,
+      "root": 7,
+      "tested": 6
+    },
+    {
+      "delta": 27,
+      "first": {
+        "Ytw": [
+          39,
+          0,
+          8
+        ],
+        "factor": 3,
+        "hesse": [
+          2,
+          21,
+          2,
+          24
+        ]
+      },
+      "outside_chart": 5,
+      "parameter": 2,
+      "prime": 61,
+      "root": 11,
+      "tested": 6
+    },
+    {
+      "delta": 34,
+      "first": {
+        "Ytw": [
+          27,
+          8,
+          55
+        ],
+        "factor": 3,
+        "hesse": [
+          2,
+          21,
+          2,
+          24
+        ]
+      },
+      "outside_chart": 4,
+      "parameter": 2,
+      "prime": 61,
+      "root": 11,
+      "tested": 6
+    },
+    {
+      "delta": 27,
+      "first": {
+        "Ytw": [
+          46,
+          48,
+          55
+        ],
+        "factor": 3,
+        "hesse": [
+          2,
+          21,
+          2,
+          24
+        ]
+      },
+      "outside_chart": 4,
+      "parameter": 2,
+      "prime": 61,
+      "root": 43,
+      "tested": 6
+    },
+    {
+      "delta": 34,
+      "first": {
+        "Ytw": [
+          46,
+          14,
+          6
+        ],
+        "factor": 3,
+        "hesse": [
+          2,
+          21,
+          2,
+          24
+        ]
+      },
+      "outside_chart": 4,
+      "parameter": 2,
+      "prime": 61,
+      "root": 43,
+      "tested": 6
+    },
+    {
+      "delta": 27,
+      "first": {
+        "Ytw": [
+          13,
+          40,
+          41
+        ],
+        "factor": 3,
+        "hesse": [
+          2,
+          49,
+          2,
+          24
+        ]
+      },
+      "outside_chart": 3,
+      "parameter": 11,
+      "prime": 61,
+      "root": 8,
+      "tested": 6
+    },
+    {
+      "delta": 34,
+      "first": {
+        "Ytw": [
+          37,
+          36,
+          58
+        ],
+        "factor": 3,
+        "hesse": [
+          2,
+          49,
+          2,
+          24
+        ]
+      },
+      "outside_chart": 4,
+      "parameter": 11,
+      "prime": 61,
+      "root": 8,
+      "tested": 6
+    },
+    {
+      "delta": 27,
+      "first": {
+        "Ytw": [
+          47,
+          19,
+          34
+        ],
+        "factor": 3,
+        "hesse": [
+          2,
+          49,
+          2,
+          30
+        ]
+      },
+      "outside_chart": 4,
+      "parameter": 11,
+      "prime": 61,
+      "root": 53,
+      "tested": 6
+    },
+    {
+      "delta": 34,
+      "first": {
+        "Ytw": [
+          40,
+          16,
+          48
+        ],
+        "factor": 3,
+        "hesse": [
+          2,
+          49,
+          2,
+          30
+        ]
+      },
+      "outside_chart": 4,
+      "parameter": 11,
+      "prime": 61,
+      "root": 53,
+      "tested": 6
+    },
+    {
+      "delta": 27,
+      "first": {
+        "Ytw": [
+          13,
+          40,
+          41
+        ],
+        "factor": 3,
+        "hesse": [
+          2,
+          49,
+          2,
+          24
+        ]
+      },
+      "outside_chart": 3,
+      "parameter": 50,
+      "prime": 61,
+      "root": 8,
+      "tested": 6
+    },
+    {
+      "delta": 34,
+      "first": {
+        "Ytw": [
+          37,
+          36,
+          58
+        ],
+        "factor": 3,
+        "hesse": [
+          2,
+          49,
+          2,
+          24
+        ]
+      },
+      "outside_chart": 4,
+      "parameter": 50,
+      "prime": 61,
+      "root": 8,
+      "tested": 6
+    },
+    {
+      "delta": 27,
+      "first": {
+        "Ytw": [
+          47,
+          19,
+          34
+        ],
+        "factor": 3,
+        "hesse": [
+          2,
+          49,
+          2,
+          30
+        ]
+      },
+      "outside_chart": 4,
+      "parameter": 50,
+      "prime": 61,
+      "root": 53,
+      "tested": 6
+    },
+    {
+      "delta": 34,
+      "first": {
+        "Ytw": [
+          40,
+          16,
+          48
+        ],
+        "factor": 3,
+        "hesse": [
+          2,
+          49,
+          2,
+          30
+        ]
+      },
+      "outside_chart": 4,
+      "parameter": 50,
+      "prime": 61,
+      "root": 53,
+      "tested": 6
+    },
+    {
+      "delta": 17,
+      "first": {
+        "Ytw": [
+          29,
+          5,
+          54
+        ],
+        "factor": 3,
+        "hesse": [
+          1,
+          11,
+          4,
+          32
+        ]
+      },
+      "outside_chart": 2,
+      "parameter": 2,
+      "prime": 73,
+      "root": 10,
+      "tested": 6
+    },
+    {
+      "delta": 56,
+      "first": {
+        "Ytw": [
+          72,
+          60,
+          12
+        ],
+        "factor": 3,
+        "hesse": [
+          1,
+          11,
+          4,
+          32
+        ]
+      },
+      "outside_chart": 2,
+      "parameter": 2,
+      "prime": 73,
+      "root": 10,
+      "tested": 6
+    },
+    {
+      "delta": 17,
+      "first": {
+        "Ytw": [
+          70,
+          21,
+          48
+        ],
+        "factor": 3,
+        "hesse": [
+          1,
+          11,
+          4,
+          32
+        ]
+      },
+      "outside_chart": 2,
+      "parameter": 2,
+      "prime": 73,
+      "root": 67,
+      "tested": 6
+    },
+    {
+      "delta": 56,
+      "first": {
+        "Ytw": [
+          64,
+          19,
+          55
+        ],
+        "factor": 3,
+        "hesse": [
+          1,
+          11,
+          4,
+          32
+        ]
+      },
+      "outside_chart": 2,
+      "parameter": 2,
+      "prime": 73,
+      "root": 67,
+      "tested": 6
+    },
+    {
+      "delta": 17,
+      "first": {
+        "Ytw": [
+          71,
+          13,
+          4
+        ],
+        "factor": 3,
+        "hesse": [
+          1,
+          11,
+          4,
+          32
+        ]
+      },
+      "outside_chart": 2,
+      "parameter": 2,
+      "prime": 73,
+      "root": 69,
+      "tested": 6
+    },
+    {
+      "delta": 56,
+      "first": {
+        "Ytw": [
+          11,
+          40,
+          4
+        ],
+        "factor": 3,
+        "hesse": [
+          1,
+          11,
+          4,
+          32
+        ]
+      },
+      "outside_chart": 2,
+      "parameter": 2,
+      "prime": 73,
+      "root": 69,
+      "tested": 6
+    },
+    {
+      "delta": 17,
+      "first": {
+        "Ytw": [
+          57,
+          14,
+          20
+        ],
+        "factor": 3,
+        "hesse": [
+          2,
+          17,
+          4,
+          32
+        ]
+      },
+      "outside_chart": 1,
+      "parameter": 27,
+      "prime": 73,
+      "root": 21,
+      "tested": 6
+    },
+    {
+      "delta": 56,
+      "first": {
+        "Ytw": [
+          5,
+          15,
+          58
+        ],
+        "factor": 3,
+        "hesse": [
+          2,
+          17,
+          4,
+          32
+        ]
+      },
+      "outside_chart": 2,
+      "parameter": 27,
+      "prime": 73,
+      "root": 21,
+      "tested": 6
+    },
+    {
+      "delta": 17,
+      "first": {
+        "Ytw": [
+          42,
+          1,
+          5
+        ],
+        "factor": 3,
+        "hesse": [
+          2,
+          17,
+          4,
+          32
+        ]
+      },
+      "outside_chart": 1,
+      "parameter": 27,
+      "prime": 73,
+      "root": 52,
+      "tested": 6
+    },
+    {
+      "delta": 56,
+      "first": {
+        "Ytw": [
+          56,
+          70,
+          63
+        ],
+        "factor": 3,
+        "hesse": [
+          2,
+          17,
+          4,
+          32
+        ]
+      },
+      "outside_chart": 1,
+      "parameter": 27,
+      "prime": 73,
+      "root": 52,
+      "tested": 6
+    },
+    {
+      "delta": 17,
+      "first": {
+        "Ytw": [
+          57,
+          14,
+          20
+        ],
+        "factor": 3,
+        "hesse": [
+          2,
+          17,
+          4,
+          32
+        ]
+      },
+      "outside_chart": 1,
+      "parameter": 46,
+      "prime": 73,
+      "root": 21,
+      "tested": 6
+    },
+    {
+      "delta": 56,
+      "first": {
+        "Ytw": [
+          5,
+          15,
+          58
+        ],
+        "factor": 3,
+        "hesse": [
+          2,
+          17,
+          4,
+          32
+        ]
+      },
+      "outside_chart": 2,
+      "parameter": 46,
+      "prime": 73,
+      "root": 21,
+      "tested": 6
+    },
+    {
+      "delta": 17,
+      "first": {
+        "Ytw": [
+          42,
+          1,
+          5
+        ],
+        "factor": 3,
+        "hesse": [
+          2,
+          17,
+          4,
+          32
+        ]
+      },
+      "outside_chart": 1,
+      "parameter": 46,
+      "prime": 73,
+      "root": 52,
+      "tested": 6
+    },
+    {
+      "delta": 56,
+      "first": {
+        "Ytw": [
+          56,
+          70,
+          63
+        ],
+        "factor": 3,
+        "hesse": [
+          2,
+          17,
+          4,
+          32
+        ]
+      },
+      "outside_chart": 1,
+      "parameter": 46,
+      "prime": 73,
+      "root": 52,
+      "tested": 6
+    },
+    {
+      "delta": 10,
+      "first": {
+        "Ytw": [
+          75,
+          28,
+          43
+        ],
+        "factor": 3,
+        "hesse": [
+          2,
+          36,
+          3,
+          57
+        ]
+      },
+      "outside_chart": 2,
+      "parameter": 2,
+      "prime": 103,
+      "root": 16,
+      "tested": 6
+    },
+    {
+      "delta": 93,
+      "first": {
+        "Ytw": [
+          65,
+          1,
+          81
+        ],
+        "factor": 3,
+        "hesse": [
+          2,
+          36,
+          3,
+          57
+        ]
+      },
+      "outside_chart": 2,
+      "parameter": 2,
+      "prime": 103,
+      "root": 16,
+      "tested": 6
+    },
+    {
+      "delta": 10,
+      "first": {
+        "Ytw": [
+          91,
+          30,
+          67
+        ],
+        "factor": 3,
+        "hesse": [
+          2,
+          36,
+          3,
+          57
+        ]
+      },
+      "outside_chart": 3,
+      "parameter": 2,
+      "prime": 103,
+      "root": 21,
+      "tested": 6
+    },
+    {
+      "delta": 93,
+      "first": {
+        "Ytw": [
+          68,
+          97,
+          100
+        ],
+        "factor": 3,
+        "hesse": [
+          2,
+          36,
+          3,
+          57
+        ]
+      },
+      "outside_chart": 4,
+      "parameter": 2,
+      "prime": 103,
+      "root": 21,
+      "tested": 6
+    },
+    {
+      "delta": 10,
+      "first": {
+        "Ytw": [
+          3,
+          21,
+          57
+        ],
+        "factor": 3,
+        "hesse": [
+          2,
+          36,
+          3,
+          57
+        ]
+      },
+      "outside_chart": 3,
+      "parameter": 2,
+      "prime": 103,
+      "root": 66,
+      "tested": 6
+    },
+    {
+      "delta": 93,
+      "first": {
+        "Ytw": [
+          78,
+          102,
+          34
+        ],
+        "factor": 3,
+        "hesse": [
+          2,
+          36,
+          3,
+          57
+        ]
+      },
+      "outside_chart": 2,
+      "parameter": 2,
+      "prime": 103,
+      "root": 66,
+      "tested": 6
+    },
+    {
+      "delta": 18,
+      "first": {
+        "Ytw": [
+          100,
+          76,
+          92
+        ],
+        "factor": 3,
+        "hesse": [
+          3,
+          44,
+          0,
+          29
+        ]
+      },
+      "outside_chart": 106,
+      "parameter": 3,
+      "prime": 109,
+      "root": 4,
+      "tested": 6
+    },
+    {
+      "delta": 91,
+      "first": {
+        "Ytw": [
+          16,
+          98,
+          6
+        ],
+        "factor": 3,
+        "hesse": [
+          3,
+          44,
+          0,
+          83
+        ]
+      },
+      "outside_chart": 106,
+      "parameter": 3,
+      "prime": 109,
+      "root": 4,
+      "tested": 6
+    },
+    {
+      "delta": 18,
+      "first": {
+        "Ytw": [
+          88,
+          30,
+          40
+        ],
+        "factor": 3,
+        "hesse": [
+          3,
+          44,
+          0,
+          29
+        ]
+      },
+      "outside_chart": 106,
+      "parameter": 3,
+      "prime": 109,
+      "root": 8,
+      "tested": 6
+    },
+    {
+      "delta": 91,
+      "first": {
+        "Ytw": [
+          61,
+          71,
+          62
+        ],
+        "factor": 3,
+        "hesse": [
+          3,
+          44,
+          0,
+          83
+        ]
+      },
+      "outside_chart": 106,
+      "parameter": 3,
+      "prime": 109,
+      "root": 8,
+      "tested": 6
+    },
+    {
+      "delta": 18,
+      "first": {
+        "Ytw": [
+          75,
+          59,
+          103
+        ],
+        "factor": 3,
+        "hesse": [
+          3,
+          44,
+          5,
+          48
+        ]
+      },
+      "outside_chart": 108,
+      "parameter": 3,
+      "prime": 109,
+      "root": 97,
+      "tested": 6
+    },
+    {
+      "delta": 91,
+      "first": {
+        "Ytw": [
+          16,
+          70,
+          6
+        ],
+        "factor": 3,
+        "hesse": [
+          3,
+          44,
+          0,
+          83
+        ]
+      },
+      "outside_chart": 107,
+      "parameter": 3,
+      "prime": 109,
+      "root": 97,
+      "tested": 6
+    },
+    {
+      "delta": 18,
+      "first": {
+        "Ytw": [
+          32,
+          102,
+          60
+        ],
+        "factor": 3,
+        "hesse": [
+          0,
+          5,
+          0,
+          29
+        ]
+      },
+      "outside_chart": 2,
+      "parameter": 33,
+      "prime": 109,
+      "root": 49,
+      "tested": 6
+    },
+    {
+      "delta": 91,
+      "first": {
+        "Ytw": [
+          15,
+          54,
+          9
+        ],
+        "factor": 3,
+        "hesse": [
+          0,
+          5,
+          0,
+          29
+        ]
+      },
+      "outside_chart": 2,
+      "parameter": 33,
+      "prime": 109,
+      "root": 49,
+      "tested": 6
+    },
+    {
+      "delta": 18,
+      "first": {
+        "Ytw": [
+          6,
+          81,
+          108
+        ],
+        "factor": 3,
+        "hesse": [
+          0,
+          5,
+          0,
+          29
+        ]
+      },
+      "outside_chart": 2,
+      "parameter": 33,
+      "prime": 109,
+      "root": 60,
+      "tested": 6
+    },
+    {
+      "delta": 91,
+      "first": {
+        "Ytw": [
+          16,
+          102,
+          15
+        ],
+        "factor": 3,
+        "hesse": [
+          0,
+          5,
+          0,
+          29
+        ]
+      },
+      "outside_chart": 2,
+      "parameter": 33,
+      "prime": 109,
+      "root": 60,
+      "tested": 6
+    },
+    {
+      "delta": 18,
+      "first": {
+        "Ytw": [
+          88,
+          44,
+          45
+        ],
+        "factor": 3,
+        "hesse": [
+          0,
+          15,
+          0,
+          29
+        ]
+      },
+      "outside_chart": 2,
+      "parameter": 73,
+      "prime": 109,
+      "root": 12,
+      "tested": 6
+    },
+    {
+      "delta": 91,
+      "first": {
+        "Ytw": [
+          67,
+          94,
+          61
+        ],
+        "factor": 3,
+        "hesse": [
+          0,
+          15,
+          0,
+          29
+        ]
+      },
+      "outside_chart": 3,
+      "parameter": 73,
+      "prime": 109,
+      "root": 12,
+      "tested": 6
+    },
+    {
+      "delta": 18,
+      "first": {
+        "Ytw": [
+          33,
+          54,
+          35
+        ],
+        "factor": 3,
+        "hesse": [
+          0,
+          15,
+          0,
+          29
+        ]
+      },
+      "outside_chart": 1,
+      "parameter": 73,
+      "prime": 109,
+      "root": 101,
+      "tested": 6
+    },
+    {
+      "delta": 91,
+      "first": {
+        "Ytw": [
+          20,
+          33,
+          63
+        ],
+        "factor": 3,
+        "hesse": [
+          0,
+          15,
+          0,
+          29
+        ]
+      },
+      "outside_chart": 2,
+      "parameter": 73,
+      "prime": 109,
+      "root": 101,
+      "tested": 6
+    },
+    {
+      "delta": 18,
+      "first": {
+        "Ytw": [
+          17,
+          94,
+          38
+        ],
+        "factor": 3,
+        "hesse": [
+          0,
+          15,
+          0,
+          29
+        ]
+      },
+      "outside_chart": 2,
+      "parameter": 73,
+      "prime": 109,
+      "root": 105,
+      "tested": 6
+    },
+    {
+      "delta": 91,
+      "first": {
+        "Ytw": [
+          43,
+          11,
+          84
+        ],
+        "factor": 3,
+        "hesse": [
+          0,
+          15,
+          0,
+          29
+        ]
+      },
+      "outside_chart": 2,
+      "parameter": 73,
+      "prime": 109,
+      "root": 105,
+      "tested": 6
+    },
+    {
+      "delta": 18,
+      "first": {
+        "Ytw": [
+          32,
+          102,
+          60
+        ],
+        "factor": 3,
+        "hesse": [
+          0,
+          5,
+          0,
+          29
+        ]
+      },
+      "outside_chart": 2,
+      "parameter": 76,
+      "prime": 109,
+      "root": 49,
+      "tested": 6
+    },
+    {
+      "delta": 91,
+      "first": {
+        "Ytw": [
+          15,
+          54,
+          9
+        ],
+        "factor": 3,
+        "hesse": [
+          0,
+          5,
+          0,
+          29
+        ]
+      },
+      "outside_chart": 2,
+      "parameter": 76,
+      "prime": 109,
+      "root": 49,
+      "tested": 6
+    },
+    {
+      "delta": 18,
+      "first": {
+        "Ytw": [
+          6,
+          81,
+          108
+        ],
+        "factor": 3,
+        "hesse": [
+          0,
+          5,
+          0,
+          29
+        ]
+      },
+      "outside_chart": 2,
+      "parameter": 76,
+      "prime": 109,
+      "root": 60,
+      "tested": 6
+    },
+    {
+      "delta": 91,
+      "first": {
+        "Ytw": [
+          16,
+          102,
+          15
+        ],
+        "factor": 3,
+        "hesse": [
+          0,
+          5,
+          0,
+          29
+        ]
+      },
+      "outside_chart": 2,
+      "parameter": 76,
+      "prime": 109,
+      "root": 60,
+      "tested": 6
+    }
+  ],
+  "symbolic": {
+    "all_remainders": 0,
+    "discriminant": "108 - 27*A**2",
+    "quartics": 2
+  },
+  "trials": 324
+}
