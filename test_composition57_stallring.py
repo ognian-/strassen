@@ -1,9 +1,10 @@
 import unittest
 from collections import Counter
-from itertools import combinations, permutations
+from itertools import combinations, pairwise, permutations
 from math import comb
 
-from composition.fiftyseven import stalldates as d, stallring as s
+from composition.fiftyseven import stalldates as d
+from composition.fiftyseven import stallring as s
 from composition.fortyseven.common import past
 
 
@@ -40,7 +41,7 @@ class SignedTurns(unittest.TestCase):
             trail = (0, 1, *body, 0)
             raw = s.path(root[0], u, p, trail)
             self.assertEqual(s.local(params[2], root, raw)[-1], root)
-            if Counter(zip(trail, trail[1:])) == direct:
+            if Counter(pairwise(trail)) == direct:
                 paired[
                     tuple(
                         int(trail[trail.index(i) - 1 if i else -2] == 3)

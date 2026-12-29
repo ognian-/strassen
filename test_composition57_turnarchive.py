@@ -1,6 +1,6 @@
 import unittest
 from fractions import Fraction as Q
-from itertools import permutations, accumulate
+from itertools import accumulate, pairwise, permutations
 
 from composition.fortyseven.common import past
 
@@ -47,7 +47,7 @@ class Exterior(unittest.TestCase):
                 continue
             mob = sum((-1) ** i.bit_count() * a for i, a in enumerate(f))
             changes = max(
-                sum(f[a] != f[b] for a, b in zip(w, w[1:]))
+                sum(f[a] != f[b] for a, b in pairwise(w))
                 for p in permutations(range(6))
                 for w in [list(accumulate((1 << i for i in p), initial=0))]
             )

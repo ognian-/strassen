@@ -2,7 +2,7 @@
 
 from collections import Counter
 from fractions import Fraction as Q
-from itertools import combinations, permutations
+from itertools import combinations, pairwise, permutations
 from math import prod
 
 from ..fortyseven.common import get
@@ -16,7 +16,7 @@ def values(labels, cells, n):
     def moment(v):
         return tm.moments(labels, cells, {i: int(i in v) for i in cells}, n)
 
-    D, G, I, O = labels
+    D, G, I, _O = labels
     A = tuple(cells)
     means = {i: moment({i}) for i in A}
     mixed = moment(A) - prod(means.values())
@@ -71,7 +71,7 @@ def main(key, frozen):
         for j in seq:
             indices.append(indices[-1] | 1 << j)
         bits, signs, _ = zip(*(status[m] for m in indices), strict=True)
-        recovered = any(x > y for x, y in zip(bits, bits[1:]))
+        recovered = any(x > y for x, y in pairwise(bits))
         change = next((k for k, u in enumerate(signs) if u == -signs[0]), -1)
         changes[bits.index(1) if 1 in bits else -1, int(recovered), change] += 1
     keep = [0, *[1 << i for i in range(len(others))], count - 1]

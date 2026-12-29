@@ -126,7 +126,7 @@ def trial(r):
     W = [double(r, p) for p in controls]
     assert len(set(W)) == len(W)
     assert all(
-        len(set(tuple(v[:i] + v[i + 1 :]) for v in map(turns, controls))) == len(W)
+        len({tuple(v[:i] + v[i + 1 :]) for v in map(turns, controls)}) == len(W)
         for i in range(r)
     )
     small, n = disagreements(W)
