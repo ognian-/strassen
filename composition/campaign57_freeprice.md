@@ -1,0 +1,16 @@
+# Losing the origin removes 174 pairs and saves no sites
+
+[Based calculation and construction for both modes](campaign57_coreprice.md) · [Cyclic seeds](fiftyseven/coregraph.py) · [Directed classes](../artifacts/campaign57/coregraph.json) · [Proof](fiftyseven/freeprice.py) · [Additional prices](fiftyseven/_cyclicprices.json) · [All cases](../artifacts/campaign57/freeprice.json) · [Tests](../test_composition57_freeprice.py)
+
+At 21 steps the minimum largest menu for three indices is **110** even when the reader only needs a cyclic answer. Together with the [four-menu census](campaign57_sevenbank.md) this gives exactly four indices at the 108-site half allowance. In either mode, $e$ reported copy losses give the exact three-menu price $110(e+1)$ under the same argument of retaining the sites with at least $e+1$ copies.
+
+Use the 96 separate cyclic seeds with 1,083 based circuits before symmetry. A collision counts only if it joins different cyclic classes. The resulting 5,358 compulsory pairs lose 174 of the earlier pairs. Every lost pair joins one hub to one of the nine outer sites of a 25-site core. This comparison concerns the two **selected seed families**. The lower bound needs no assumption that they list every compulsory pair. All six cores are still cliques. The 10,446 compulsory triples in the new family need their own verification.
+
+Keep the six-sector word and the [membership and privacy constraints](campaign57_coreprice.md#necessary-conditions-for-a-given-pattern). Mark a used menu label as thin if **all** its private core sites are among the nine outer sites of their cores. This designation concerns a label globally across all sectors.
+
+* An unmarked used label has some inner private core site. Every hub is required there, so all six hubs must belong to that menu.
+* For a marked label forbid private sites among the first 16 of any core. In every sector carrying this label, force the whole core and the hubs common to the nine possible outer neighbourhoods. There must be a private site there. It forces at least that intersection.
+
+Modulo the stabilizer of each sector word the 95 words give 468 cases with these marks. The tests expand them back to every sector assignment and every subset of its used labels exactly once up to stabilizer. Ninety-three unmarked patterns reuse the old integer weights *after* regenerating all necessary conditions from the cyclic data. For the other 375 patterns use new weights. The symmetry reductions in each sequence of private-site exclusions use only transformations preserving the marks as well as the word.
+
+A remaining hypothesis may be split by a membership variable. Its children impose $x_{ij}\le0$ and $-x_{ij}\le-1$. Any additional triple condition is checked against the new seed family. The 514 recorded endings and preliminary exclusions use 455 triple conditions with multiplicity and 256,175 nonzero integer weights. Thirty-six exclusions are immediate by overload or absence of a possible private site in a labelled sector. All other weighted sums give a rational lower bound strictly greater than 109. The [full upper replay](../artifacts/campaign57/sevenplus.json) has zero uncovered cyclic tables at 110. No numerical solver tolerance enters either certificate.
