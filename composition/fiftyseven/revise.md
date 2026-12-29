@@ -19,3 +19,7 @@ Descend first by the largest absolute minor, then by the sum of absolute minors 
 ## Terminal alternatives
 
 Strengthen the terminal test before computing the alternatives. At 12 moves, test **all** robust six-mask terminal menus on the original 429 and the newly surviving checkpoint 10. Filter for reachability from the previous order before paying for the full bipartition. I expect at least one alternative robust six-mask menu with more than 41 charged losses on the initial designation. If present, use the direct-supplier condition to test whether a better designation can change this. Keep the two-candidate comparison of intact inverse, scalar repair and whole reassembly.
+
+## Cost after losing the new winner
+
+The 1,430-dimensional winners are 21,198 (three moves out), 18,930 (one move out), and bin 1,749. Hold the revised receivers fixed. Lose that particular extra scalar and prohibit buying the same one again. Optimize the reading for recovering that one scalar, then optimize for reconstituting the full population and the whole catalogue. My prediction is that the scalar winner disagrees with both full winners on at least one instrument. For the two physical schedules price detours from the revised checkpoints with a fixed return, separately at radii zero through three. Report the integer projections at the most expensive rows and keep the original LVII commitment in the comparison.
