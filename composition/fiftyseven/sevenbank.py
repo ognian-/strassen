@@ -49,8 +49,8 @@ def banks(n):
     return [a, b, c]
 
 
-def feed(n):
-    s = banks(n)
+def feed(n, extra=()):
+    s = [*banks(n), *extra]
     out = [[6 * n * n, len(s)], *symfaces.site_table(n)]
     for bank in s:
         out.append([len(bank)])
@@ -147,8 +147,8 @@ def explain(n, bank, tag, code, g, h, f):
     }
 
 
-def finish(n, ref, raw, inputs):
-    result = [{"panels": p, "controls": []} for p in banks(n)]
+def finish(n, ref, raw, inputs, additional=()):
+    result = [{"panels": p, "controls": []} for p in [*banks(n), *additional]]
     it = iter(raw.splitlines())
     for line in it:
         tag, *z = line.split()
@@ -176,11 +176,17 @@ def finish(n, ref, raw, inputs):
         for key in ("panels", "based", "free", "both"):
             assert result[0][key] == old[key]
     else:
-        assert [r["both"]["tables"][-1] for r in result] == [2898, 15, 0]
+        assert [r["both"]["tables"][-1] for r in result] == [2898, 15, 0] + [0] * len(
+            additional
+        )
     return {"n": n, "results": result}
 
 
 def run(times, inputs):
+    return replay(inputs)
+
+
+def replay(inputs, extra=()):
     ref = get("symfaces", inputs)
     out = []
     with TemporaryDirectory() as h:
@@ -201,11 +207,11 @@ def run(times, inputs):
             ],
             check=True,
         )
-        for n in (6, 7):
+        for n in (7,) if extra else (6, 7):
             census = symfaces.parse(
                 n, check_output([str(f), str(r)], input=symfaces.feed(n), text=True)
             )
             assert json.loads(json.dumps(census)) == ref[n - 3]
-            raw = check_output([str(exe), str(r)], input=feed(n), text=True)
-            out.append(finish(n, census, raw, inputs))
+            raw = check_output([str(exe), str(r)], input=feed(n, extra), text=True)
+            out.append(finish(n, census, raw, inputs, extra))
     return out
