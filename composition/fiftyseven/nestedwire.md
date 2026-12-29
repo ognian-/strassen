@@ -1,0 +1,5 @@
+# Can installation be postponed across wire budgets?
+
+The minimum-change installations for four, five and six spares all purchase five new projected addresses. Test whether a single set of five survives three designations obtained by successively restoring omitted old addresses. Compute the last shared read with three spares, retaining the actual reading names. Price a second version keeping a single-supplier convention and the best scalar and then full response caps under that convention. A common investment need not yield a common best plan. Require the candidate minimum lists to work after losing any reading, not only a promoted one.
+
+With the names frozen, test the matching private-column criterion on every first-budget installation. I expect at least one early optimum to have full coverage under unrestricted cap-one relations but to lack private columns. A designation may change within the same menu, so distinguish its cap from the installed list's cap. Send the price of changing two columns back to the signed measurements with a path check.
