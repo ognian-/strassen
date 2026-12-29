@@ -1,0 +1,255 @@
+{
+  "degree_two": [
+    [
+      2,
+      0
+    ],
+    [
+      -2,
+      0
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      -2,
+      1
+    ]
+  ],
+  "groups": {
+    "0": {
+      "lift": 64,
+      "multiplier": 1,
+      "negative": 0,
+      "projection": 64
+    },
+    "1": {
+      "lift": 64,
+      "multiplier": 1,
+      "negative": 0,
+      "projection": 64
+    },
+    "8": {
+      "lift": 2048,
+      "multiplier": 16,
+      "negative": 4096,
+      "projection": 128
+    },
+    "9": {
+      "lift": 2048,
+      "multiplier": 16,
+      "negative": 4096,
+      "projection": 128
+    }
+  },
+  "one_bit": {
+    "even_orientation": 928,
+    "even_shift": 96,
+    "odd_exact": 640,
+    "odd_orientation": 64,
+    "odd_shift": 320
+  },
+  "three_legs": [
+    {
+      "lift": 0,
+      "orientation": 0,
+      "phase": 0,
+      "polar": 16,
+      "scalar": [
+        18,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "trace": 2
+    },
+    {
+      "lift": 0,
+      "orientation": 1,
+      "phase": 0,
+      "polar": -16,
+      "scalar": [
+        -14,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "trace": 2
+    },
+    {
+      "lift": 1,
+      "orientation": 0,
+      "phase": 0,
+      "polar": 16,
+      "scalar": [
+        14,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "trace": -2
+    },
+    {
+      "lift": 1,
+      "orientation": 1,
+      "phase": 0,
+      "polar": -16,
+      "scalar": [
+        -18,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "trace": -2
+    },
+    {
+      "lift": 8,
+      "orientation": 0,
+      "phase": 9,
+      "polar": -16,
+      "scalar": [
+        0,
+        0,
+        0,
+        0,
+        -16,
+        0,
+        0,
+        0,
+        0,
+        -2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "trace": -2
+    },
+    {
+      "lift": 8,
+      "orientation": 1,
+      "phase": 9,
+      "polar": 16,
+      "scalar": [
+        0,
+        0,
+        0,
+        0,
+        16,
+        0,
+        0,
+        0,
+        0,
+        -2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "trace": -2
+    },
+    {
+      "lift": 9,
+      "orientation": 0,
+      "phase": 9,
+      "polar": -16,
+      "scalar": [
+        0,
+        0,
+        0,
+        0,
+        -16,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "trace": 2
+    },
+    {
+      "lift": 9,
+      "orientation": 1,
+      "phase": 9,
+      "polar": 16,
+      "scalar": [
+        0,
+        0,
+        0,
+        0,
+        16,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "trace": 2
+    }
+  ]
+}
