@@ -1,0 +1,102 @@
+# Twenty-four parameters, nine spherical systems and an involution of the curve
+
+[Langlands review](langlands.md) · [Crossed cover](descent.md) · [Triality](triality.md) · [Calculations](fibres.py) · [Certificate](../../../artifacts/campaign57_pilot/gln_fibres.json)
+
+Keep the crossed example over $\mathbb F_{17}(T)$ and include all pinned triality translates. The full collection has **24 global classes above nine spherical systems**. At a *single* good place one can observe the diagram coordinate, or part of the arithmetic coordinate, never both. This separation gives an integral price of 128 for polynomial recovery of arbitrary tables on the nine systems. A second symmetry, inversion of the **base curve**, exchanges arithmetic classes which remain apart under diagram automorphisms. Together the symmetries act transitively within every spherical fibre.
+
+## 1. The two coordinates
+
+Use $z,s$ for the pinned triality rotation and the outer involution of [the geometric example](triality.md#1-six-parameters-and-three-local-systems-of-classes). Here $s$ denotes the diagram operation only in expressions for the action on parameters. Take
+\[
+  \rho_{k,\epsilon,c}=z^k s^\epsilon\rho_c,
+  \qquad k\in\mathbb Z/3,\quad\epsilon\in\mathbf F_2,\qquad
+  c\in\{1,E_1,J,E_1J\}.
+\]
+Restriction to the geometric quotient distinguishes the six $(k,\epsilon)$ up to inner conjugacy by the [geometric proof](triality.md). The [extension calculation](descent.md#2-frobenius-structures-and-the-three-systems) distinguishes the four $c$ over each geometric parameter. The diagram index $k$ can itself be read on a single element with geometric part $\delta(1,0)$ and degree zero modulo four, by the three squared vector traces around triality. Thus the original classification of *full* fibres gives, for each $k$, the following three possibilities for the spherical coordinate $b$.
+
+| $b$ | choices of $c$ | orientations | size |
+|---|---|---:|---:|
+| 0 | $1$ | 2 | 2 |
+| 1 | $E_1$ | 2 | 2 |
+| 2 | $J,E_1J$ | 2 each | 4 |
+
+Single-place classes form a $3\times3$ array with indices $(k,b)$. The following exhaustive rule explains how this array can be measured. A vector lift of each local element has eigenvalues in $\{1,-1,i,-i\}$, with even positive or negative real multiplicities and at least one real pair. Represent it in the torus in units of $\pi/4$ by $0$ per positive pair, $4$ per negative pair and $2$ per conjugate imaginary pair. One real pair allows the orientation adjustment. Apply $z^k$ by the explicit orthogonal matrix of the triality calculation. Reduce by permutations, even sign changes and the simultaneous translation by $(4,4,4,4)$. This gives the entire semisimple conjugacy class over the algebraic closure, including when squared traces alone might tie.
+
+| dependence of the array | elements of the 128-element arithmetic quotient | possible distinctions |
+|---|---:|---|
+| constant | 102 | none |
+| diagram only | 20 | all three $k$ |
+| arithmetic only | 6 | one $b$ against the other two |
+
+These are **element counts**, with no equidistribution assumption on degrees. To reproduce the finite exhaustion, enumerate $a,b'$ modulo four, $e$ modulo two and $j$ modulo four in $\delta(a,b')\tau^e r^j$. The only arithmetic distinctions occur at $j=2,e=1$ with $(a,b')=(0,0),(2,2)$ or the four odd-odd pairs. In each other case the array either has all entries equal or is one of the diagram patterns below. The [tests](../../../test_composition57_gln_fibres.py) compare canonical representatives with the full Weyl and central orbits.
+
+Three good places are therefore necessary and sufficient for all nine systems. This is also the worst-case adaptive minimum. Every odd degree is constant, so the minimum total degree is six. The quadratic points below attain it, writing $D_0^2=3$. The triple is the vector trace squared around triality at $k=0$ and is cyclically shifted for the other $k$.
+
+| $T$ | $s/\lambda$ for $s^2=T$ | $b=0$ | $b=1$ | $b=2$ |
+|---|---|---|---|---|
+| $3+2D_0$ | $3+3D_0$ | $(4,8,8)$ | same | same |
+| $3D_0$ | $D_0$ | $(64,64,64)$ | $(0,0,0)$ | $(0,0,0)$ |
+| $6+2D_0$ | $5+7D_0$ | $(0,0,0)$ | $(0,0,0)$ | $(16,16,16)$ |
+
+One **marked** tuple separates all 24 classes. Use [the same four places](descent.md#3-a-panel-of-minimum-size) of total degree five. There the ratio $Z$ is the first coordinate rotation. Let $c_j(Z)$ be the squared vector trace after $z^j$ and let $P$ denote the scalar $V+H+K$ of that panel. The single regular function
+\[
+    \sum_{j=0}^2(8-c_{-j}(Z))
+            \big(10000j+P(z^{-j}\cdot\text{tuple})\big)
+\]
+has just its $j=k$ term surviving, with coefficient four. The eight values inside each range are distinct. Minimality follows already on the original eight. As in that proof we compare one common tuple to one common tuple. Separate families of readings have a different contract.
+
+## 2. A sharp spherical lattice
+
+On the nine systems take all good places and the ring generated by their integral conjugation-invariant regular functions in the split adjoint Chevalley model. No denominators from an additional Satake normalization are included. This ring of value tables has Smith factors
+\[
+             \boxed{1,\ 4,\ 4,\ 8,\ 32,\ 32,\ 32,\ 128,\ 128}.
+\]
+
+Here is a proof that allowing every integral regular class function does not reduce the price. Restrict to the split torus. An integral Weyl-invariant sum of root-lattice monomials is a polynomial over $\mathbb Z$ in the following characters and their products
+\[
+              t_0^2,\ t_1^2,\ t_2^2,\ \operatorname{tr}_{\rm ad},\
+              t_0t_1t_2 .
+\]
+Indeed on the simply connected cover the vector, two half-spin and adjoint characters are the four fundamental characters. A dominant weight is a nonnegative integral combination of their highest weights. The corresponding product contains its highest orbit with coefficient one, and only lower dominant orbits otherwise. Induct downward in dominance from an orbit sum. All terms have the same central character. The three eight-dimensional representations have the three different nonzero characters of the center $C_2^2$, so the three exponents must have equal parity. This proves the claimed generation for the restriction. For attainment only squared vector traces with triality and adjoint traces are needed, all integral in the split adjoint model. This uses the same torus and central descent conventions as [the six-class calculation](integral.md).
+
+Take the two axes separately. The functions that vary only with $k$ lie in
+\[
+ \mathcal O_D=\{(x,y,z):x=y=z\bmod4\}.
+\]
+Indeed the varying triples for squared traces are permutations of $(4,8,8)$ or $(16,0,0)$, while adjoint and the triple product are diagram invariant. All of $\mathcal O_D$ is attained using the first point and the constant. The functions of $b$ lie in
+\[
+ \mathcal O_A=\{(x,y,z):x=y\bmod32,\ x=z\bmod8\}.
+\]
+For the three nonconstant arithmetic patterns, the adjoint triples are $(28,-4,-4)$, $(-4,28,-4)$ and $(0,0,8)$ respectively. The squared traces give the corresponding coordinate indicators times $64,64,16$ and the triple product times $512,512,64$ **on the same respective supports** in the stated convention. This follows by the vector eigenvalues above, using $\operatorname{tr}_{\rm ad}(g)=((\operatorname{tr}g)^2-\operatorname{tr}(g^2))/2$ on orthogonal lifts. In particular the first and third adjoint triples and the constant generate $\mathcal O_A$.
+
+The full order is precisely $\mathcal O_D\otimes\mathcal O_A$, by the single-place rule and multiplication of readings. The factors multiply from $(1,4,4)$ and $(1,8,32)$. For a lower bound one can also take a mixed rectangular difference comparing two diagram indices and the first two arithmetic columns. It vanishes modulo 128 on every product and equals one on a corner indicator. In particular the third quadratic point is chosen for pricing as well as separation. Just the two different identity tests on the arithmetic axis leave a coarser integral lattice. This argument concerns integral *spherical* measurements on nine systems. The earlier order of multiplier 64 concerns *all joint* measurements on a different set of six parameters.
+
+## 3. Inversion exchanges the hidden pair
+
+The automorphism $T\mapsto 3/T$ of the rational curve over $\mathbb F_{17}$ preserves the branch divisor. It lifts, fixing the quartic constants, to
+\[
+             s\mapsto D_0/s,\qquad u\mapsto 2u,\qquad v\mapsto 2/v.
+\]
+Substitute $D_0=\lambda^2=-\mu^2$ into the two Kummer equations, using $2^4=-1$. The square of the lift is $\delta(1,0)$. Conjugation induces
+\[
+     \beta(a,b,e)=(a+e,-b-e,e),\qquad \beta(r)=\delta(1,0)\tau r .
+\]
+In the coordinates of [the conjugator calculation](descent.md#4-why-no-three-legs-suffice) let $Q$ first exchange planes three and four, then reflect plane two, and then rotate by $(1,-1,0,2)$ units of $\pi/4$. It has determinant $-1$. Directly $Q\rho(g)Q^{-1}=\rho(\beta g)$ on the geometric group. For the arithmetic generator there are precisely the following changes
+\[
+ \rho_c(\beta r)=Q c' W Q^{-1}\ \text{projectively},\qquad
+ (c')=(1,E_1,E_2J,E_1E_2J).
+\]
+Modulo $B$ this fixes the first two choices and interchanges the last two. The [computation](fibres.py) checks the base equations, group law and intertwining separately with the tests. In all four cases the improper $Q$ reverses orientation. The triple of a diagram index, orientation and arithmetic label therefore transforms by
+\[
+               (k,\epsilon,c)\mapsto(k,\epsilon+1,\pi c),
+               \qquad \pi=(J\ \ E_1J).
+\]
+It commutes with the pinned $S_3$ on the left. The action of $S_3\times C_2$ has orbit sizes $6,6,12$ and is free on the orbit of size 12. On the four-element spherical fibre the diagram reflection fixing $k$ and this curve involution generate a regular Klein four action. This explains why a change of **base** can restore a symmetry missed by changing only the target.
+
+## 4. Consequence at a stable automorphic level
+
+Use [V. Lafforgue, Theorem 12.3, Remark 12.4 and Proposition 12.5](https://arxiv.org/pdf/1209.5352#page=151) in the same split simply connected setting as [the first cover](triality.md#5-what-can-be-said-on-the-automorphic-side). Choose a common level stable under the pinned group and the curve involution, hyperspecial on the common good open. Intersect finitely many translates, or pass to a stable sufficiently deep principal level. The proposition gives transport under the pinned maps. For clarity the additional transport under a curve isomorphism follows by reindexing [the construction](https://arxiv.org/pdf/1209.5352#page=13), as follows.
+
+Pull back a bundle, its level and its modifications together along the isomorphism, transporting each leg by the inverse map. This identifies the stacks for every partition of the legs and every bound, preserving degrees and the truncations. Pullback commutes with relative Frobenius since the isomorphism is over the constant field. It identifies the formal discs with their positive loop groups and modification diagrams. Thus the Satake intersection complexes with their normalized open restrictions, the diagonal maps, creation, annihilation and partial Frobenii are transported together. The same holds for taking cohomology and the Hecke-finite part since the places are just permuted. On the geometric generic fibre use an extension of the field isomorphism. It transports the Galois action by conjugating each input simultaneously, so a change of that extension only conjugates the parameter. For zero legs the resulting map on cusp functions is the ordinary pullback. This is covariance under an isomorphism of the entire input curve. It needs no base-change theorem along a nontrivial covering.
+
+Consequently at such a level the dimensions within each full spherical fibre are equal, including the possibility of zero. For the three columns the dimensions of the **sums of generalized excursion spaces** per row are $2d_0,2d_1,4d_2$, independent of the row. The twelve summands for the last column together form $d_2$ copies of the regular representation of $S_3\times C_2$, by transporting a basis freely. One occurrence per column, at some levels, would force all 24 at a common stable level. [Realization](realization.md) discusses what supplies occurrence conditionally. None of these counts asserts that every summand is an irreducible automorphic representation or that a nonzero Whittaker value survives passing to a simultaneous eigenvector.
