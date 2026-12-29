@@ -1,0 +1,5 @@
+# Known erasures at five
+
+Use the [LVI nonconstant profile and displacement definitions](../campaign56_fourlost.md) and retain a common public weight. I predict at least six surviving gap profiles with five losses. The possible count from two exceptional ones in a sea of threes is the number of edges of a triangle-free graph on the five holes. For a common endpoint it may fall to five, since moving a one along an observed run of equal lengths changes the representation of the inverse path. Keep gaps and displacements separate.
+
+Test a finite universal bound via the ranks of the holes **not** carrying a fixed length. In a block with only intervening observations of one length $d$, their positions must agree with their increasing ranks modulo $d$, up to displacement of the origin when all readings are $d$. Test distinct multisets of missing lengths separately. Try to identify which marks force the largest ambiguity and price a final separating observation. Carry the six-loss shift control and seek the true first shared survivor with different total squares.
