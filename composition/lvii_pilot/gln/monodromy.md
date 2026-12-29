@@ -18,7 +18,7 @@ Work over $\mathbb C$, with a Weil group $W$ having inertia $I$, $W/I\simeq\math
 \]
 Write $S_k$ for a chain of length $k$, with basis $e_0,\ldots,e_{k-1}$ of characters $1,\nu,\ldots,\nu^{k-1}$ and $S e_j=e_{j+1}$, with the last image zero. For an irreducible $\tau$ set $B_{\tau,k}=\tau^\vee\otimes S_k$, with zero monodromy on the first factor.
 
-**Kernel identity.** The coefficient of $e_{k-1}$ identifies
+**Kernel identity.** [The coordinate proof in Lean](Chain.lean) checks both projections and their transport. The coefficient of $e_{k-1}$ identifies
 \[
  \ker (N\otimes 1+1\otimes S)\ \simeq\ (\ker N^k)\otimes\nu^{k-1}
 \]

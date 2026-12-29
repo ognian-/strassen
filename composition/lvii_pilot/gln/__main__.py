@@ -7,7 +7,15 @@ from pathlib import Path
 
 BASE = Path(__file__).resolve().parents[3]
 ARCHIVE = BASE / "artifacts" / "campaign57_pilot"
-PANELS = ("chambers", "crossings", "flags", "excursion", "monodromy", "satake")
+PANELS = (
+    "chambers",
+    "crossings",
+    "flags",
+    "excursion",
+    "monodromy",
+    "satake",
+    "normalization",
+)
 
 
 def main():
