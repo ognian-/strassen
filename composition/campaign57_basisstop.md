@@ -59,3 +59,14 @@ Let $B$ be the six-by-six matrix of multipliers of a family of six, and $J$ the 
 ||16|248|87,424|392|400|29|
 
 At cap 13 promote all six original spares and demote slots 24, 63, 156, 194, 196, 397. This attains 22 combination losses and prices 47 intact and 471 composed. At 14 use slots 63, 85, 147, 156, 196, 427, giving 19 combinations and prices 86 and 738. An improvement in service does not imply cheaper eventual reassembly. On the revised schedule at price 15, promote all six into slots 26, 85, 192, 196, 226, 384. Its selected policy pays 207 and 2950. These certificates use the same fixed terminal readings as above.
+
+## Closing the six-supplier search at travel twelve
+
+[Enumeration](fiftyseven/_terminal.cpp) · [Physical replay](fiftyseven/twelve.py) · [All attaining tickets](../artifacts/campaign57/twelve.json)
+
+Allow all 1,716 unoriented terminal masks as proposals. Choose six distinct masks. Every affected coordinate must have an odd supplier. Branch on the first selected eligible mask covering a missing coordinate in increasing order of supply, deleting just the earlier alternatives in this branch. When all are covered, complete the set in order. This partitions the eligible sets without duplication. Require exact gcd one and count positions with no unit contributor. Then apply the [LV two-stop test](fiftyfive/_sixanswers.cpp), excluding assignments with an impossible triple at a stop and minimizing over both orders and every permitted orientation. Reprice the accepted paths separately.
+
+* The original schedule leaves 20,601,932 sets after parity, 12,777,649 after the integer check and 1,952,472 after the triple filter. **Exactly two** fit in twelve moves. The old six give 41 combinations. Replacing 6501 by 6025 gives 45. Its paths are `04321439` then `ba9b`.
+* The revised stop has 25,604,429, 15,274,765 and 2,335,538 respectively. **Only the old six** fit. They need 68 combinations. The common path is `432439` then `ba987b`.
+
+These prices fix the primary slots. The promotion results above concern the named six, with primary slots allowed to change. Reassignment on the other physical six is a separate question.
