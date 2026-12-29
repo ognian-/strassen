@@ -40,3 +40,22 @@ For each pair of rows reporting two promotions the two displayed points give the
 On any reassignment with price through twelve, an expensive position must be a spare. All cheap direct suppliers vanish there. Indeed a direct supplier only uses its one spare with a unit, which would otherwise restore that expensive position. In addition every supplier needs a separate spare on which its row is a unit while all other chosen rows vanish. These private columns are the same constraint used for [physical wire decoders](campaign57_wirebills.md).
 
 Filter relations by these properties. For a family of $r$ rows, the union of their unit positions minus $r$ bounds the number of primaries having direct service. [Enumerating](fiftyseven/_donors.py) all families yields at most 364 or 347 such primaries. Thus any cap-twelve redesign would need at least **65** combinations on the original schedule or **82** on the revised one. These are necessary bounds with fixed physical readings under arbitrary promotions. The conclusion depends on the single-supplier rule.
+
+## All designations at the next prices
+
+[Families with private addresses](fiftyseven/_private.cpp) · [Basis verification](fiftyseven/direct.py) · [Certified assignments](../artifacts/campaign57/direct.json)
+
+Here the private-column bound becomes exact. Choose any set of at most six signed supplier relations, one representative per overall sign, with distinct private unit positions. For each partial family keep the set of possible private positions of each row. When adding a row, remove its support from every earlier set and its predecessors' combined support from its unit positions. An empty set can never recover. Otherwise the surviving private positions of different rows are automatically disjoint. The recursion tries every ordered-by-index combination once.
+
+Let $B$ be the six-by-six matrix of multipliers of a family of six, and $J$ the six chosen private positions. Then $B G[:,J]$ is a signed permutation matrix. As both factors are integral, both are unimodular. Declare $J$ the spares. The remaining columns are a valid integral primary basis, and all direct offers are realized by these very rows. For the other primary losses use the unrestricted restoration. It fits the cap by the independently checked scalar bounds here. Thus if six rows attain the largest net unit coverage among **all** sizes, the lower bound is attained. This last condition is checked separately in every row below.
+
+| Schedule | Cap | Nonzero relations up to sign | Six-supplier families | Largest net coverage through five | With six | Minimum combination losses |
+|---|---:|---:|---:|---:|---:|---:|
+|Original|13|123|57,201|399|407|22|
+||14|195|211,103|399|410|19|
+||15|298|473,422|399|410|19|
+||16|444|1,174,376|399|410|19|
+|Revised|15|169|26,190|392|400|29|
+||16|248|87,424|392|400|29|
+
+At cap 13 promote all six original spares and demote slots 24, 63, 156, 194, 196, 397. This attains 22 combination losses and prices 47 intact and 471 composed. At 14 use slots 63, 85, 147, 156, 196, 427, giving 19 combinations and prices 86 and 738. An improvement in service does not imply cheaper eventual reassembly. On the revised schedule at price 15, promote all six into slots 26, 85, 192, 196, 226, 384. Its selected policy pays 207 and 2950. These certificates use the same fixed terminal readings as above.
