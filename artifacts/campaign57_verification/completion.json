@@ -1,0 +1,45 @@
+{
+  "combined_coverage": 213,
+  "menu": [
+    "119b3b0c92d8ea84188c9e7fc38ee4a96b4feed6f0de8c39362c747ad02af58e",
+    "5e3e1dac4687040ebf6b844c8c13daf743ff8e0127f49efdc4c8ed561ecfed04"
+  ],
+  "original": "06b2db078afd5d4f0ea7d5a665f023f654ebcbd0dcd7f69975b3e19e522c44e5",
+  "pacing": {
+    "affinity": [
+      13
+    ],
+    "duty": 16,
+    "end_mC": 72875,
+    "exit": 0,
+    "extra_half_seconds": 245,
+    "peak_mC": 89500,
+    "pulses": 84247,
+    "seconds": 9093.315129591996,
+    "start_mC": 70500
+  },
+  "records": {
+    "missbranch": {
+      "total": 187.5921253460001
+    },
+    "nocolumn": {
+      "total": 2364.5626202340027
+    },
+    "oldtriangle": {
+      "total": 1842.6515111109984
+    },
+    "outercaps": {
+      "total": 1402.9145342800002
+    },
+    "poleprices": {
+      "total": 684.7269472299959
+    },
+    "twoports": {
+      "total": 1107.189777296997
+    },
+    "waived": {
+      "total": 1489.0117033429997
+    }
+  },
+  "repeated_unchanged": "6990a8169f6342dc1f377847cc61dbe2e93053293147db15e02f372ff8eea750"
+}
