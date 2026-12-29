@@ -1,0 +1,560 @@
+{
+  "common": {
+    "W0_sums": [
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    "counts": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        8
+      ],
+      [
+        3,
+        16
+      ],
+      [
+        4,
+        24
+      ],
+      [
+        5,
+        20
+      ],
+      [
+        6,
+        8
+      ]
+    ],
+    "size": 81
+  },
+  "fields": {
+    "2": {
+      "actual_size": 16,
+      "chambers": 45,
+      "compared_fourier_entries": 32,
+      "opposite": 16,
+      "probes": [
+        {
+          "a_d": [
+            0,
+            0
+          ],
+          "content": 1,
+          "multiplicity_by_radius": [
+            1,
+            4,
+            8,
+            16,
+            16
+          ]
+        },
+        {
+          "a_d": [
+            1,
+            0
+          ],
+          "content": 3,
+          "multiplicity_by_radius": [
+            0,
+            2,
+            4,
+            8,
+            16
+          ]
+        },
+        {
+          "a_d": [
+            0,
+            1
+          ],
+          "content": 3,
+          "multiplicity_by_radius": [
+            0,
+            2,
+            4,
+            8,
+            16
+          ]
+        },
+        {
+          "a_d": [
+            1,
+            1
+          ],
+          "content": 45,
+          "multiplicity_by_radius": [
+            0,
+            0,
+            0,
+            0,
+            16
+          ]
+        }
+      ],
+      "quadratics": {
+        "constant": 1,
+        "double": 2,
+        "empty": 1,
+        "linear": 2,
+        "split": 1,
+        "trivial": 1
+      },
+      "returns_checked": 45,
+      "smith_factors_gram_translates": [
+        [
+          1,
+          7,
+          1
+        ],
+        [
+          3,
+          1,
+          7
+        ],
+        [
+          15,
+          7,
+          1
+        ],
+        [
+          45,
+          1,
+          7
+        ]
+      ],
+      "vertices": 30
+    },
+    "3": {
+      "actual_size": 81,
+      "chambers": 160,
+      "compared_fourier_entries": 243,
+      "opposite": 81,
+      "probes": [
+        {
+          "a_d": [
+            0,
+            0
+          ],
+          "content": 1,
+          "multiplicity_by_radius": [
+            1,
+            6,
+            18,
+            54,
+            81
+          ]
+        },
+        {
+          "a_d": [
+            1,
+            0
+          ],
+          "content": 4,
+          "multiplicity_by_radius": [
+            0,
+            3,
+            9,
+            27,
+            81
+          ]
+        },
+        {
+          "a_d": [
+            0,
+            1
+          ],
+          "content": 4,
+          "multiplicity_by_radius": [
+            0,
+            3,
+            9,
+            27,
+            81
+          ]
+        },
+        {
+          "a_d": [
+            1,
+            1
+          ],
+          "content": 160,
+          "multiplicity_by_radius": [
+            0,
+            0,
+            0,
+            0,
+            81
+          ]
+        }
+      ],
+      "quadratics": {
+        "constant": 2,
+        "double": 6,
+        "empty": 6,
+        "linear": 6,
+        "split": 6,
+        "trivial": 1
+      },
+      "returns_checked": 160,
+      "smith_factors_gram_translates": [
+        [
+          1,
+          52,
+          1
+        ],
+        [
+          4,
+          6,
+          22
+        ],
+        [
+          40,
+          22,
+          6
+        ],
+        [
+          160,
+          1,
+          52
+        ]
+      ],
+      "vertices": 80
+    },
+    "4": {
+      "actual_size": 256,
+      "chambers": 425,
+      "opposite": 256,
+      "probes": [
+        {
+          "a_d": [
+            0,
+            0
+          ],
+          "content": 1,
+          "multiplicity_by_radius": [
+            1,
+            8,
+            32,
+            128,
+            256
+          ]
+        },
+        {
+          "a_d": [
+            1,
+            0
+          ],
+          "content": 5,
+          "multiplicity_by_radius": [
+            0,
+            4,
+            16,
+            64,
+            256
+          ]
+        },
+        {
+          "a_d": [
+            0,
+            1
+          ],
+          "content": 5,
+          "multiplicity_by_radius": [
+            0,
+            4,
+            16,
+            64,
+            256
+          ]
+        },
+        {
+          "a_d": [
+            1,
+            1
+          ],
+          "content": 425,
+          "multiplicity_by_radius": [
+            0,
+            0,
+            0,
+            0,
+            256
+          ]
+        }
+      ],
+      "quadratics": {
+        "constant": 3,
+        "double": 12,
+        "empty": 18,
+        "linear": 12,
+        "split": 18,
+        "trivial": 1
+      },
+      "returns_checked": 15,
+      "smith_factors_gram_translates": [
+        [
+          1,
+          189,
+          1
+        ],
+        [
+          5,
+          18,
+          48
+        ],
+        [
+          85,
+          48,
+          18
+        ],
+        [
+          425,
+          1,
+          189
+        ]
+      ],
+      "vertices": 170
+    },
+    "5": {
+      "chambers": 936,
+      "opposite": 625,
+      "probes": [
+        {
+          "a_d": [
+            0,
+            0
+          ],
+          "content": 1,
+          "multiplicity_by_radius": [
+            1,
+            10,
+            50,
+            250,
+            625
+          ]
+        },
+        {
+          "a_d": [
+            1,
+            0
+          ],
+          "content": 6,
+          "multiplicity_by_radius": [
+            0,
+            5,
+            25,
+            125,
+            625
+          ]
+        },
+        {
+          "a_d": [
+            0,
+            1
+          ],
+          "content": 6,
+          "multiplicity_by_radius": [
+            0,
+            5,
+            25,
+            125,
+            625
+          ]
+        },
+        {
+          "a_d": [
+            1,
+            1
+          ],
+          "content": 936,
+          "multiplicity_by_radius": [
+            0,
+            0,
+            0,
+            0,
+            625
+          ]
+        }
+      ],
+      "quadratics": {
+        "constant": 4,
+        "double": 20,
+        "empty": 40,
+        "linear": 20,
+        "split": 40,
+        "trivial": 1
+      },
+      "returns_checked": 15,
+      "smith_factors_gram_translates": [
+        [
+          1,
+          496,
+          1
+        ],
+        [
+          6,
+          40,
+          88
+        ],
+        [
+          156,
+          88,
+          40
+        ],
+        [
+          936,
+          1,
+          496
+        ]
+      ],
+      "vertices": 312
+    },
+    "7": {
+      "chambers": 3200,
+      "opposite": 2401,
+      "probes": [
+        {
+          "a_d": [
+            0,
+            0
+          ],
+          "content": 1,
+          "multiplicity_by_radius": [
+            1,
+            14,
+            98,
+            686,
+            2401
+          ]
+        },
+        {
+          "a_d": [
+            1,
+            0
+          ],
+          "content": 8,
+          "multiplicity_by_radius": [
+            0,
+            7,
+            49,
+            343,
+            2401
+          ]
+        },
+        {
+          "a_d": [
+            0,
+            1
+          ],
+          "content": 8,
+          "multiplicity_by_radius": [
+            0,
+            7,
+            49,
+            343,
+            2401
+          ]
+        },
+        {
+          "a_d": [
+            1,
+            1
+          ],
+          "content": 3200,
+          "multiplicity_by_radius": [
+            0,
+            0,
+            0,
+            0,
+            2401
+          ]
+        }
+      ],
+      "quadratics": {
+        "constant": 6,
+        "double": 42,
+        "empty": 126,
+        "linear": 42,
+        "split": 126,
+        "trivial": 1
+      },
+      "returns_checked": 15,
+      "smith_factors_gram_translates": [
+        [
+          1,
+          2052,
+          1
+        ],
+        [
+          8,
+          126,
+          222
+        ],
+        [
+          400,
+          222,
+          126
+        ],
+        [
+          3200,
+          1,
+          2052
+        ]
+      ],
+      "vertices": 800
+    }
+  },
+  "legacy": {
+    "theory232-parahoric-shadow.json": "e9178e8dacfb4e88e2d54f3d6c36ad379ab832d8337acf2f8e31f93560469435",
+    "theory233-building-link.json": "c561cc79a2b1d556f77adf6b6191e0ca9e3cf05c1b4874b03adaeeeddb43bc19",
+    "theory235-frontier.json": "7943bec921cd863b9f15ee16e6acb2948e52b00731bb7dec979215e2213ac1a7"
+  },
+  "normalizer": {
+    "fiber": 4,
+    "order": 32,
+    "squares": [
+      [
+        2,
+        1,
+        1,
+        2
+      ],
+      [
+        2,
+        1,
+        1,
+        2
+      ],
+      [
+        2,
+        1,
+        1,
+        2
+      ],
+      [
+        2,
+        1,
+        1,
+        2
+      ]
+    ],
+    "torus_cycle_traces": [
+      9,
+      9,
+      81,
+      81
+    ]
+  }
+}
