@@ -7,7 +7,7 @@ from pathlib import Path
 
 BASE = Path(__file__).resolve().parents[3]
 ARCHIVE = BASE / "artifacts" / "campaign57_pilot"
-PANELS = ("chambers", "crossings", "flags", "excursion", "monodromy")
+PANELS = ("chambers", "crossings", "flags", "excursion", "monodromy", "satake")
 
 
 def main():
@@ -15,7 +15,9 @@ def main():
     parser.add_argument("panels", nargs="*")
     parser.add_argument("--out", type=Path, help="write to a fresh directory")
     parser.add_argument(
-        "--poly-complex", type=Path, help="also read the Theory 199 Fano file"
+        "--poly-complex",
+        type=Path,
+        help="also verify the relevant poly_complex records",
     )
     args = parser.parse_args()
     if not __debug__:
@@ -29,8 +31,8 @@ def main():
             parser.error(f"unknown panel {s}, choose from {PANELS}")
         module = import_module(f".{s}", package=__package__)
         r = module.run()
-        if args.poly_complex and s == "chambers":
-            print("Theory 199", module.old_panel(args.poly_complex))
+        if args.poly_complex and hasattr(module, "old_panel"):
+            print(s, "poly_complex", module.old_panel(args.poly_complex))
         data = (
             json.dumps(r, sort_keys=True, allow_nan=False, indent=2) + "\n"
         ).encode()
