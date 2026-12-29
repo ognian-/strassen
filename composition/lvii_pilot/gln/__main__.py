@@ -21,6 +21,7 @@ PANELS = (
     "angles",
     "square",
     "global_twists",
+    "pascal",
     "triality",
     "twists",
     "calendars",
