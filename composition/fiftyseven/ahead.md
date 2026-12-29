@@ -1,0 +1,7 @@
+# Can we price the first extra byte?
+
+For both line and square under the [original byte rules](../campaign54_lagproof.md), start with one label or literal per byte and look ahead one additional source byte at every commitment. Take known length, true last step, no padding in the score and no restarts. Preserve the immediate period-26 and square controls. Forecast that the line still admits a short eventual period and the slope drops below $3/2$. Try to eliminate redundant rival states by the exact offline continuation functions or by simulating an entire response vector. Any claimed period needs exact lower and upper strategies valid for all bytes.
+
+With prefixes for widths 1, 2 and 4 retain the [LVI](../campaign56_ticking.md) adversarial lower bounds $23/4,9/4$ at preview zero and one. Is either attained? Before any large search try a cycle of four-byte demands allowing the online player the best permitted widths with infinite hindsight. Test 0, predicted, first and last target and alternating two such targets. Compare with a strategy not using rivals' states. Charge boundary crossings and final commitments. Keep true pending fragments and both previous endings in revision tests. Vary tokens linearly as well as sublinearly, including compulsory checkpoints.
+
+Before using the installment transfer, test identical action availability on the actual states, and retain an example where a state may be distinguished by legality alone.
