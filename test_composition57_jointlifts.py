@@ -1,7 +1,7 @@
 """Independent checks for the assignment formula and signed common seeds."""
 
-from itertools import combinations, permutations
 import unittest
+from itertools import combinations, permutations
 
 from composition.fiftyseven import jointlifts as j
 
@@ -11,7 +11,7 @@ class JointAnalysis(unittest.TestCase):
         for p in (2, 3, 4):
             possibilities = list(permutations(range(p)))
             for x, y in combinations(possibilities, 2):
-                graph = [set([a]) for a in range(p)]
+                graph = [{a} for a in range(p)]
                 for a, b in zip(x, y, strict=True):
                     for u in graph[a] | graph[b]:
                         graph[u] = graph[a] | graph[b]
