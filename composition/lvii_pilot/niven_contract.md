@@ -33,3 +33,9 @@ Independently predict all 567,057 target comparisons and all address multiplicit
 ## Generalization of the vertex calculation
 
 Predict an integral copy of the $h-1$ path on the $rh-1$ path by successive signed reflections across the missing multiples of $h$. Compare with the vertex arithmetic for every $2\le h\le 10$, $1\le r\le 12$. Predict minimum commuting projection denominator $r$ for the whole copied block, $2r$ for just its eigenvalue-one mode at $h=3$. For consecutive nesting, check that the signed embeddings actually compose. At every threshold $3r-1$ with $2\le r\le 48$ predict that the ratio of successive common denominators equals $|\Phi_{6r}(\zeta_6)|$. Return those denominators to every Smith multiplicity recorded by Campaign XXVI at fixed Dyck height. The equality of prices is distinct from an intertwining map on the original diagram lattice.
+
+## A shared observation and a wider character control
+
+The three different stabilizers at source 24 suggest a direct link to the digit and Hodge experiments. Fix targets 15, 33 and 55 on one common primitive point. Mark a high value by one. Predict the even parity table with each two-target projection uniform, every one-bit erasure recoverable and a single transported observation on a different coset giving the opposite parity with identical proper projections. Compare additionally to square-free targets built only from the reserved marks.
+
+Extend the character rule using divisor inclusion and exclusion with explicit leading constants at a vanished chord. Predict exact target partitions and address stabilizers on all distinct $1\le m,n\le 50$ and the new sources 145, 150, 154, 168, 180, 210, 216 and 231 with these targets and all pairs of the six reserved marks. Preserve the same observer in every joint comparison.
