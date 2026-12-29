@@ -1,0 +1,103 @@
+{
+  "full_support": [
+    {
+      "multiplicities": [
+        2
+      ],
+      "parities": [
+        8,
+        8
+      ]
+    },
+    {
+      "multiplicities": [
+        1,
+        1
+      ],
+      "parities": [
+        16,
+        16
+      ]
+    },
+    {
+      "multiplicities": [
+        4
+      ],
+      "parities": [
+        128,
+        128
+      ]
+    },
+    {
+      "multiplicities": [
+        3,
+        1
+      ],
+      "parities": [
+        512,
+        512
+      ]
+    },
+    {
+      "multiplicities": [
+        2,
+        2
+      ],
+      "parities": [
+        768,
+        768
+      ]
+    },
+    {
+      "multiplicities": [
+        2,
+        1,
+        1
+      ],
+      "parities": [
+        1536,
+        1536
+      ]
+    },
+    {
+      "multiplicities": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "parities": [
+        3072,
+        3072
+      ]
+    }
+  ],
+  "symbolic": [
+    {
+      "entries": 64,
+      "pairs": 2,
+      "per_degree": [
+        16,
+        32,
+        16,
+        0,
+        0
+      ]
+    },
+    {
+      "entries": 4096,
+      "pairs": 4,
+      "per_degree": [
+        256,
+        1024,
+        1536,
+        1024,
+        256,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}
