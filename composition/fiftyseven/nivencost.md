@@ -1,0 +1,5 @@
+# Putting the calibration on the same ledger
+
+On every 30-clock bank from [the first walk](nivenwalk.md), count the time-zero origin chord as a full reading. Include the option of purchasing it or declining it, with a reported loss at an arbitrary purchased site including the chord. Choose the schedule before the readings. Price a second copy of the chord separately. Forecast that the improvement on the full product under one loss and a supplied calibration disappears once the calibration is paid and vulnerable. Try to beat the uncalibrated singleton at a fixed time with a mask even after paying for all taps and product gates. Count elementary readings separately, give the closed lap the same origins and fixed stride and include a reversed route.
+
+Allow a second lap, first on the full bank and then any bank with a change of price. Check whether a repeated position can strictly reduce the minimum number of products under an erasure. The first-lap frontier alone does not settle this question. Keep the physical subset unchanged across laps.
