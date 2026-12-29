@@ -1,0 +1,5 @@
+# Can the clock detect the missing branch?
+
+The signed trials found that every join in a ring arrives at exactly the same state and every repayment has the original debt. The remaining information is in even-date live pairs. Normalize the first route by taking the direct departure at the initial centre. Compare fixed live inspection dates, chronological adaptive inspections on the same clock, and a preannounced failed reading or one deletion anywhere. Forecast that the fixed schedule can be strictly more expensive than the adaptive one. Test the first separation by replaying the adjacent pairs of detour choices differing in their order. Include per-turn report bits and the full physical state at different prices.
+
+In reverse, keep the same transitions and release either just the detour payments or every intermediate pairing at the common sum. Count single legal completions with the same first direct step. Determine what remains of pairwise independence and whether any one missing turn can still be recovered. Every added local path must restore the exact boundary and include all costs.
