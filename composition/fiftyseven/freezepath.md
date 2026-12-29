@@ -1,0 +1,3 @@
+# Can releasing one exterior centre remove the independent pair?
+
+Keep the same three actual cells at each of the eight maxima selected by the frozen [historical study](../../artifacts/campaign57/turnarchive.json). Change only the subset of other centres whose pairing is free. Compute means, covariance and the third cumulant from the joint moments. Check every possible order of releases. Predict that one release can make the independent pair dependent while leaving the third cumulant nonzero, and that at least one third cumulant changes sign on the way to full freedom. Look for an independent pair returning at a later release. This is a follow-up on selected maxima.
