@@ -1,0 +1,984 @@
+{
+  "component": [
+    0,
+    3,
+    5,
+    6
+  ],
+  "models": {
+    "base": {
+      "observations": [
+        {
+          "all": true,
+          "d": 1,
+          "descending": true,
+          "relative": true,
+          "scalar": 4
+        },
+        {
+          "all": false,
+          "d": 2,
+          "descending": false,
+          "relative": false,
+          "scalar": 4
+        },
+        {
+          "all": true,
+          "d": 3,
+          "descending": true,
+          "relative": true,
+          "scalar": 4
+        },
+        {
+          "all": false,
+          "d": 4,
+          "descending": false,
+          "relative": true,
+          "scalar": 4
+        },
+        {
+          "all": true,
+          "d": 5,
+          "descending": true,
+          "relative": true,
+          "scalar": 4
+        },
+        {
+          "all": false,
+          "d": 6,
+          "descending": false,
+          "relative": false,
+          "scalar": 4
+        },
+        {
+          "all": true,
+          "d": 7,
+          "descending": true,
+          "relative": true,
+          "scalar": 4
+        },
+        {
+          "all": false,
+          "d": 8,
+          "descending": false,
+          "relative": true,
+          "scalar": 4
+        },
+        {
+          "all": true,
+          "d": 9,
+          "descending": true,
+          "relative": true,
+          "scalar": 4
+        },
+        {
+          "all": false,
+          "d": 10,
+          "descending": false,
+          "relative": false,
+          "scalar": 4
+        },
+        {
+          "all": true,
+          "d": 11,
+          "descending": true,
+          "relative": true,
+          "scalar": 4
+        },
+        {
+          "all": false,
+          "d": 12,
+          "descending": false,
+          "relative": true,
+          "scalar": 4
+        }
+      ],
+      "size": 4
+    },
+    "four": {
+      "observations": [
+        {
+          "all": true,
+          "d": 1,
+          "descending": true,
+          "relative": true,
+          "scalar": 4
+        },
+        {
+          "all": false,
+          "d": 2,
+          "descending": true,
+          "relative": true,
+          "scalar": 16
+        },
+        {
+          "all": true,
+          "d": 3,
+          "descending": true,
+          "relative": true,
+          "scalar": 4
+        },
+        {
+          "all": false,
+          "d": 4,
+          "descending": true,
+          "relative": true,
+          "scalar": 16
+        },
+        {
+          "all": true,
+          "d": 5,
+          "descending": true,
+          "relative": true,
+          "scalar": 4
+        },
+        {
+          "all": false,
+          "d": 6,
+          "descending": false,
+          "relative": false,
+          "scalar": 16
+        },
+        {
+          "all": true,
+          "d": 7,
+          "descending": true,
+          "relative": true,
+          "scalar": 4
+        },
+        {
+          "all": false,
+          "d": 8,
+          "descending": false,
+          "relative": true,
+          "scalar": 40
+        },
+        {
+          "all": true,
+          "d": 9,
+          "descending": true,
+          "relative": true,
+          "scalar": 4
+        },
+        {
+          "all": false,
+          "d": 10,
+          "descending": false,
+          "relative": false,
+          "scalar": 136
+        },
+        {
+          "all": true,
+          "d": 11,
+          "descending": true,
+          "relative": true,
+          "scalar": 4
+        },
+        {
+          "all": false,
+          "d": 12,
+          "descending": false,
+          "relative": true,
+          "scalar": 352
+        }
+      ],
+      "size": 12
+    },
+    "regular": {
+      "observations": [
+        {
+          "all": true,
+          "d": 1,
+          "descending": true,
+          "relative": true,
+          "scalar": 4
+        },
+        {
+          "all": true,
+          "d": 2,
+          "descending": true,
+          "relative": true,
+          "scalar": 16
+        },
+        {
+          "all": true,
+          "d": 3,
+          "descending": true,
+          "relative": true,
+          "scalar": 4
+        },
+        {
+          "all": true,
+          "d": 4,
+          "descending": true,
+          "relative": true,
+          "scalar": 16
+        },
+        {
+          "all": true,
+          "d": 5,
+          "descending": true,
+          "relative": true,
+          "scalar": 4
+        },
+        {
+          "all": true,
+          "d": 6,
+          "descending": true,
+          "relative": true,
+          "scalar": 16
+        },
+        {
+          "all": true,
+          "d": 7,
+          "descending": true,
+          "relative": true,
+          "scalar": 4
+        },
+        {
+          "all": true,
+          "d": 8,
+          "descending": true,
+          "relative": true,
+          "scalar": 16
+        },
+        {
+          "all": true,
+          "d": 9,
+          "descending": true,
+          "relative": true,
+          "scalar": 4
+        },
+        {
+          "all": true,
+          "d": 10,
+          "descending": true,
+          "relative": true,
+          "scalar": 16
+        },
+        {
+          "all": true,
+          "d": 11,
+          "descending": true,
+          "relative": true,
+          "scalar": 4
+        },
+        {
+          "all": true,
+          "d": 12,
+          "descending": true,
+          "relative": true,
+          "scalar": 16
+        }
+      ],
+      "size": 16
+    },
+    "relative": {
+      "observations": [
+        {
+          "all": true,
+          "d": 1,
+          "descending": true,
+          "relative": true,
+          "scalar": 4
+        },
+        {
+          "all": false,
+          "d": 2,
+          "descending": false,
+          "relative": true,
+          "scalar": 8
+        },
+        {
+          "all": true,
+          "d": 3,
+          "descending": true,
+          "relative": true,
+          "scalar": 4
+        },
+        {
+          "all": false,
+          "d": 4,
+          "descending": false,
+          "relative": true,
+          "scalar": 12
+        },
+        {
+          "all": true,
+          "d": 5,
+          "descending": true,
+          "relative": true,
+          "scalar": 4
+        },
+        {
+          "all": false,
+          "d": 6,
+          "descending": false,
+          "relative": true,
+          "scalar": 8
+        },
+        {
+          "all": true,
+          "d": 7,
+          "descending": true,
+          "relative": true,
+          "scalar": 4
+        },
+        {
+          "all": false,
+          "d": 8,
+          "descending": false,
+          "relative": true,
+          "scalar": 12
+        },
+        {
+          "all": true,
+          "d": 9,
+          "descending": true,
+          "relative": true,
+          "scalar": 4
+        },
+        {
+          "all": false,
+          "d": 10,
+          "descending": false,
+          "relative": true,
+          "scalar": 8
+        },
+        {
+          "all": true,
+          "d": 11,
+          "descending": true,
+          "relative": true,
+          "scalar": 4
+        },
+        {
+          "all": false,
+          "d": 12,
+          "descending": false,
+          "relative": true,
+          "scalar": 12
+        }
+      ],
+      "size": 12
+    },
+    "two": {
+      "observations": [
+        {
+          "all": true,
+          "d": 1,
+          "descending": true,
+          "relative": true,
+          "scalar": 4
+        },
+        {
+          "all": false,
+          "d": 2,
+          "descending": true,
+          "relative": true,
+          "scalar": 16
+        },
+        {
+          "all": true,
+          "d": 3,
+          "descending": true,
+          "relative": true,
+          "scalar": 4
+        },
+        {
+          "all": false,
+          "d": 4,
+          "descending": false,
+          "relative": true,
+          "scalar": 28
+        },
+        {
+          "all": true,
+          "d": 5,
+          "descending": true,
+          "relative": true,
+          "scalar": 4
+        },
+        {
+          "all": false,
+          "d": 6,
+          "descending": false,
+          "relative": false,
+          "scalar": 52
+        },
+        {
+          "all": true,
+          "d": 7,
+          "descending": true,
+          "relative": true,
+          "scalar": 4
+        },
+        {
+          "all": false,
+          "d": 8,
+          "descending": false,
+          "relative": true,
+          "scalar": 100
+        },
+        {
+          "all": true,
+          "d": 9,
+          "descending": true,
+          "relative": true,
+          "scalar": 4
+        },
+        {
+          "all": false,
+          "d": 10,
+          "descending": false,
+          "relative": false,
+          "scalar": 196
+        },
+        {
+          "all": true,
+          "d": 11,
+          "descending": true,
+          "relative": true,
+          "scalar": 4
+        },
+        {
+          "all": false,
+          "d": 12,
+          "descending": false,
+          "relative": true,
+          "scalar": 388
+        }
+      ],
+      "size": 10
+    }
+  },
+  "pascal": [
+    {
+      "m": 1,
+      "minors": [
+        1,
+        1
+      ],
+      "polynomial": [
+        "1",
+        "-1"
+      ],
+      "s": 1
+    },
+    {
+      "m": 2,
+      "minors": [
+        1,
+        2
+      ],
+      "polynomial": [
+        "1",
+        "-2"
+      ],
+      "s": 1
+    },
+    {
+      "m": 2,
+      "minors": [
+        2,
+        2
+      ],
+      "polynomial": [
+        "1",
+        "-2",
+        "1"
+      ],
+      "s": 2
+    },
+    {
+      "m": 4,
+      "minors": [
+        1,
+        4
+      ],
+      "polynomial": [
+        "1",
+        "-4"
+      ],
+      "s": 1
+    },
+    {
+      "m": 4,
+      "minors": [
+        4,
+        20
+      ],
+      "polynomial": [
+        "1",
+        "-4",
+        "5"
+      ],
+      "s": 2
+    },
+    {
+      "m": 4,
+      "minors": [
+        20,
+        64
+      ],
+      "polynomial": [
+        "1",
+        "-4",
+        "29/5",
+        "-16/5"
+      ],
+      "s": 3
+    },
+    {
+      "m": 4,
+      "minors": [
+        64,
+        64
+      ],
+      "polynomial": [
+        "1",
+        "-4",
+        "6",
+        "-4",
+        "1"
+      ],
+      "s": 4
+    },
+    {
+      "m": 8,
+      "minors": [
+        1,
+        8
+      ],
+      "polynomial": [
+        "1",
+        "-8"
+      ],
+      "s": 1
+    },
+    {
+      "m": 8,
+      "minors": [
+        8,
+        168
+      ],
+      "polynomial": [
+        "1",
+        "-8",
+        "21"
+      ],
+      "s": 2
+    },
+    {
+      "m": 8,
+      "minors": [
+        168,
+        5376
+      ],
+      "polynomial": [
+        "1",
+        "-8",
+        "25",
+        "-32"
+      ],
+      "s": 3
+    },
+    {
+      "m": 8,
+      "minors": [
+        5376,
+        177408
+      ],
+      "polynomial": [
+        "1",
+        "-8",
+        "186/7",
+        "-312/7",
+        "33"
+      ],
+      "s": 4
+    },
+    {
+      "m": 8,
+      "minors": [
+        177408,
+        4325376
+      ],
+      "polynomial": [
+        "1",
+        "-8",
+        "82/3",
+        "-152/3",
+        "1093/21",
+        "-512/21"
+      ],
+      "s": 5
+    },
+    {
+      "m": 8,
+      "minors": [
+        4325376,
+        56229888
+      ],
+      "polynomial": [
+        "1",
+        "-8",
+        "305/11",
+        "-592/11",
+        "2063/33",
+        "-1384/33",
+        "13"
+      ],
+      "s": 6
+    },
+    {
+      "m": 8,
+      "minors": [
+        56229888,
+        268435456
+      ],
+      "polynomial": [
+        "1",
+        "-8",
+        "363/13",
+        "-720/13",
+        "9705/143",
+        "-7416/143",
+        "9949/429",
+        "-2048/429"
+      ],
+      "s": 7
+    },
+    {
+      "m": 8,
+      "minors": [
+        268435456,
+        268435456
+      ],
+      "polynomial": [
+        "1",
+        "-8",
+        "28",
+        "-56",
+        "70",
+        "-56",
+        "28",
+        "-8",
+        "1"
+      ],
+      "s": 8
+    },
+    {
+      "m": 16,
+      "minors": [
+        1,
+        16
+      ],
+      "polynomial": [
+        "1",
+        "-16"
+      ],
+      "s": 1
+    },
+    {
+      "m": 16,
+      "minors": [
+        16,
+        1360
+      ],
+      "polynomial": [
+        "1",
+        "-16",
+        "85"
+      ],
+      "s": 2
+    },
+    {
+      "m": 16,
+      "minors": [
+        1360,
+        365568
+      ],
+      "polynomial": [
+        "1",
+        "-16",
+        "509/5",
+        "-1344/5"
+      ],
+      "s": 3
+    },
+    {
+      "m": 16,
+      "minors": [
+        365568,
+        219288576
+      ],
+      "polynomial": [
+        "1",
+        "-16",
+        "762/7",
+        "-2672/7",
+        "4199/7"
+      ],
+      "s": 4
+    },
+    {
+      "m": 16,
+      "minors": [
+        219288576,
+        224551501824
+      ],
+      "polynomial": [
+        "1",
+        "-16",
+        "338/3",
+        "-1328/3",
+        "2963/3",
+        "-1024"
+      ],
+      "s": 5
+    },
+    {
+      "m": 16,
+      "minors": [
+        224551501824,
+        314297252052992
+      ],
+      "polynomial": [
+        "1",
+        "-16",
+        "115",
+        "-480",
+        "3725/3",
+        "-5744/3",
+        "4199/3"
+      ],
+      "s": 6
+    },
+    {
+      "m": 16,
+      "minors": [
+        314297252052992,
+        495139055541944320
+      ],
+      "polynomial": [
+        "1",
+        "-16",
+        "1515/13",
+        "-6560/13",
+        "1415",
+        "-33744/13",
+        "37949/13",
+        "-20480/13"
+      ],
+      "s": 7
+    },
+    {
+      "m": 16,
+      "minors": [
+        495139055541944320,
+        735677608724220870656
+      ],
+      "polynomial": [
+        "1",
+        "-16",
+        "588/5",
+        "-2608/5",
+        "19982/13",
+        "-40368/13",
+        "55084/13",
+        "-234512/65",
+        "7429/5"
+      ],
+      "s": 8
+    },
+    {
+      "m": 16,
+      "minors": [
+        735677608724220870656,
+        872640140549331022249984
+      ],
+      "polynomial": [
+        "1",
+        "-16",
+        "2012/17",
+        "-9072/17",
+        "27622/17",
+        "-59248/17",
+        "1171884/221",
+        "-1229264/221",
+        "814109/221",
+        "-262144/221"
+      ],
+      "s": 9
+    },
+    {
+      "m": 16,
+      "minors": [
+        872640140549331022249984,
+        702475313142211472911237120
+      ],
+      "polynomial": [
+        "1",
+        "-16",
+        "2259/19",
+        "-10304/19",
+        "545398/323",
+        "-1216992/323",
+        "1981742/323",
+        "-2340032/323",
+        "1931367/323",
+        "-1014512/323",
+        "805"
+      ],
+      "s": 10
+    },
+    {
+      "m": 16,
+      "minors": [
+        702475313142211472911237120,
+        325784499758251896249170001920
+      ],
+      "polynomial": [
+        "1",
+        "-16",
+        "835/7",
+        "-3840/7",
+        "230730/133",
+        "-75552/19",
+        "2186934/323",
+        "-2780160/323",
+        "2601015/323",
+        "-632560/119",
+        "5076541/2261",
+        "-1048576/2261"
+      ],
+      "s": 11
+    },
+    {
+      "m": 16,
+      "minors": [
+        325784499758251896249170001920,
+        73301512445606676656063250432000
+      ],
+      "polynomial": [
+        "1",
+        "-16",
+        "2750/23",
+        "-12720/23",
+        "40665/23",
+        "-4128",
+        "3165036/437",
+        "-4221600/437",
+        "72563115/7429",
+        "-54532880/7429",
+        "29095994/7429",
+        "-9967184/7429",
+        "225"
+      ],
+      "s": 12
+    },
+    {
+      "m": 16,
+      "minors": [
+        73301512445606676656063250432000,
+        6621592717332784844802427579269120
+      ],
+      "polynomial": [
+        "1",
+        "-16",
+        "2994/25",
+        "-13904/25",
+        "205997/115",
+        "-487008/115",
+        "871764/115",
+        "-6000096/575",
+        "121118499/10925",
+        "-856624/95",
+        "203742706/37145",
+        "-88295568/37145",
+        "123012781/185725",
+        "-16777216/185725"
+      ],
+      "s": 13
+    },
+    {
+      "m": 16,
+      "minors": [
+        6621592717332784844802427579269120,
+        192026188802650760499270399798804480
+      ],
+      "polynomial": [
+        "1",
+        "-16",
+        "1079/9",
+        "-5024/9",
+        "81301/45",
+        "-64592/15",
+        "2693911/345",
+        "-3783616/345",
+        "4146851/345",
+        "-3540464/345",
+        "44206871/6555",
+        "-65350048/19665",
+        "390179771/334305",
+        "-88008656/334305",
+        "29"
+      ],
+      "s": 14
+    },
+    {
+      "m": 16,
+      "minors": [
+        192026188802650760499270399798804480,
+        1329227995784915872903807060280344576
+      ],
+      "polynomial": [
+        "1",
+        "-16",
+        "3479/29",
+        "-16224/29",
+        "473941/261",
+        "-1135024/261",
+        "10369139/1305",
+        "-4911808/435",
+        "126070439/10005",
+        "-110673584/10005",
+        "75973189/10005",
+        "-40161376/10005",
+        "301766029/190095",
+        "-254009552/570285",
+        "773201629/9694845",
+        "-67108864/9694845"
+      ],
+      "s": 15
+    },
+    {
+      "m": 16,
+      "minors": [
+        1329227995784915872903807060280344576,
+        1329227995784915872903807060280344576
+      ],
+      "polynomial": [
+        "1",
+        "-16",
+        "120",
+        "-560",
+        "1820",
+        "-4368",
+        "8008",
+        "-11440",
+        "12870",
+        "-11440",
+        "8008",
+        "-4368",
+        "1820",
+        "-560",
+        "120",
+        "-16",
+        "1"
+      ],
+      "s": 16
+    }
+  ]
+}
