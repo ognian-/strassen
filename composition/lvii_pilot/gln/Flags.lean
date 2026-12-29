@@ -18,8 +18,10 @@ abbrev both (x : Ω → α) (y : Ω → β) (w : Ω) := (x w, y w)
 abbrev residue (x : Ω → α) (y : Ω → β) (c : Ω → κ) :=
   d2 (M.flag x + M.flag y) (M.flag c + M.flag (both x y))
 
+omit [Fintype Ω] in
 private theorem first : x.FactorsThrough (both x y) :=
   fun _ _ e => congrArg Prod.fst e
+omit [Fintype Ω] in
 private theorem second : y.FactorsThrough (both x y) :=
   fun _ _ e => congrArg Prod.snd e
 
