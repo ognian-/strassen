@@ -44,3 +44,18 @@ Only the menus modulo $2^{11-i}$ have been used for the last exclusion. Hence th
            k\bmod128\in\{4,20,36,84,100\},\qquad k\ge20 .
 \]
 In each one **both degrees are at least $k-5$**. On the other three residues the twelve-bit test has a shared survivor. This last assertion concerns just the truncated problem. Further trials at bit 13 are stored with their own stop flags, and a stopped prefix does not exclude anything.
+
+
+## Further full-length choices
+
+The [main archive](../artifacts/campaign57/markcarry.json) verifies the actual two-way degrees from literal signed marks at 18, 19, 20. The [longer replay](fiftyseven/twomore.py) adds [21 and 22](../artifacts/campaign57/twomore.json). The search used capped expansions in low-residue order, then shuffled candidate orders for additional upper bounds. The final claims use the saved choices and recompute both full transformations. A failed cap does not raise a lower bound.
+
+| Length | Lower after the face test | Achieved jointly |
+|---:|---:|---:|
+|18|14|14|
+|19|14|15|
+|20|15|16|
+|21|18|18|
+|22|18|18|
+
+Thus failure at 20 does not indicate a permanent change beyond some length. The remaining one-degree gaps here concern the optimum, not the exclusion of the former bound at 20.
