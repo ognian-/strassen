@@ -1,0 +1,22 @@
+{
+  "open": {
+    "purchases": [16862, 639],
+    "pivot": [0, 870],
+    "drops": [0, 4, 870],
+    "four": {"size": [5004, 1429], "rows": 1, "columns": 2, "exchanges": 17855341781, "passed_pairs": 9318375, "pass16": 401504, "pass60": []}
+  },
+  "frozen": {
+    "purchases": [3870, 12903],
+    "pivot": [1, 0],
+    "drops": [2, 0, 339],
+    "four": {"size": [5004, 1429], "rows": 1, "columns": 2, "exchanges": 17855341781, "passed_pairs": 9236983, "pass16": 383469, "pass60": []}
+  },
+  "6": {"purchases": [228], "pivot": [0, 31], "drops": [1, 31], "four": {"size": [103, 131], "rows": 0, "columns": 1, "exchanges": 1482895635, "passed_pairs": 14922837, "pass16": 29684, "pass60": []}},
+  "7": {"purchases": [474], "pivot": [1, 1], "drops": [1, 266], "four": {"size": [62, 428], "rows": 0, "columns": 1, "exchanges": 3439766820, "passed_pairs": 10385016, "pass16": 63978, "pass60": []}},
+  "8": {
+    "purchases": [746, 1750],
+    "pivot": [0, 395],
+    "drops": [0, 395],
+    "four": {"size": [325, 1429], "rows": 1, "columns": 1, "exchanges": 53313810228, "passed_pairs": 55049715, "pass16": 1157016, "pass60": []}
+  }
+}
