@@ -1,0 +1,3 @@
+# Sending the two new square cuts to four concealed banks
+
+Require the [actual hidden worlds](../campaign56_threebanks.md) on the 32 public letters, lengths one through three, every suffix, prefix and disclosure mode. At $k+4$ rows with two writes and one known loss, forecast that lengths two and three admit fixed banks of equal size in the simultaneous forests. On length one test whether packing four labels per bank at full lists is already impossible before trying physical edges. If a valid partition exists, test the corresponding forests, all losses and an actual change of partition. Extend the three-cut postprocessing obstruction to the new lists. Price readback with four writes on a fixed list separately from postprocessing these particular graphs.
