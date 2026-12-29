@@ -1,0 +1,63 @@
+{
+  "odd": [
+    {
+      "arrays": 27,
+      "directions": 0,
+      "maximal": 12,
+      "pairs_by_equal_slots": {
+        "3": 108
+      },
+      "period": 3
+    },
+    {
+      "arrays": 125,
+      "directions": 200,
+      "maximal": 120,
+      "pairs_by_equal_slots": {
+        "3": 500,
+        "5": 1000
+      },
+      "period": 5
+    },
+    {
+      "arrays": 343,
+      "directions": 1176,
+      "maximal": 616,
+      "pairs_by_equal_slots": {
+        "3": 4116,
+        "7": 4116
+      },
+      "period": 7
+    },
+    {
+      "arrays": 729,
+      "directions": 3888,
+      "maximal": 1980,
+      "pairs_by_equal_slots": {
+        "3": 17496,
+        "9": 11664
+      },
+      "period": 9
+    },
+    {
+      "arrays": 1331,
+      "directions": 9680,
+      "maximal": 4884,
+      "pairs_by_equal_slots": {
+        "3": 53240,
+        "11": 26620
+      },
+      "period": 11
+    },
+    {
+      "arrays": 3375,
+      "directions": 37800,
+      "maximal": 18960,
+      "pairs_by_equal_slots": {
+        "3": 283500,
+        "15": 94500
+      },
+      "period": 15
+    }
+  ]
+}
