@@ -1,0 +1,5 @@
+# Paid central and exterior colours
+
+Retain the complete 625-label board, including clipped jumps and the southeast seam. Try to reduce the LV 42-name assignment by deleting a palette class, then changing the others by a taboo search on conflicting vertices or uncoloured vertices. Pilot a stronger weight on previously expensive central cliques across all four windows with actual overlaps. The incumbent may be a tight ceiling. Seek evidence independently in each direction and keep the path target 704 separate. On the whole spiral try to reach 27 and 43 with the same search while allowing a wider change of the four seams. Preserve the extreme translation windows from LVI. Require an objective verification of every edge, including the southeast chronology, for a claimed upper bound.
+
+For the repeated independent letters try 1,437 on the 92 vertices and retain the exact two-letter constraints. Price the first further delay on the weight-26 class, with 1,437 a forecast of the first ordinary rectangular count to improve. Return the resulting classes to every reachable destination, including actual letters on which the old dual weight vanishes.
