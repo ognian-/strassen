@@ -1,0 +1,12 @@
+{
+  "front": [[178, 299], [250, 299], [301, 178], [301, 250], [189, 189], [189, 474], [474, 189], [474, 474], [299, 466], [466, 301]],
+  "late": [[178, 299], [189, 189]],
+  "restricted": {"size": 12, "mass": 26, "widths": [9, 8], "outside": 0},
+  "full": {"size": 714, "mass": 26, "widths": [57, 78], "outside": 704},
+  "backwards": {"size": 367, "mass": 26, "widths": [33, 71], "outside": 357},
+  "pairs": 370881,
+  "product": 1764,
+  "marked": 1765,
+  "ordinary_sizes": [81, 484],
+  "moving": 704
+}

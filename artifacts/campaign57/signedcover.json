@@ -1,0 +1,35 @@
+{
+  "odd": [0, 1, 1, 0, 0],
+  "original": {
+    "available": 77,
+    "used": 75,
+    "scale": 10,
+    "envelope": 16,
+    "dual": [0, 2, 32, 0, 10],
+    "copies": 3,
+    "limiting": [[6, 22, 35, 41], [4, 35, 70], 33, 5, 495],
+    "maximum": 2646,
+    "withdrawals": 1628,
+    "total": 104,
+    "cover": 6048,
+    "tariff": [109734908, 76800],
+    "saving": [1, 19200],
+    "improvement": "175/64"
+  },
+  "all": {
+    "available": 1246,
+    "used": 213,
+    "scale": 250000,
+    "envelope": 4,
+    "dual": [3, 2, 8, 0, 10],
+    "copies": 5,
+    "limiting": [[1, 66, 81], [1, 66, 81], 23680, 23680, 2803712000],
+    "maximum": 356325980520,
+    "withdrawals": 19026,
+    "total": 65000000000,
+    "cover": 37800000,
+    "tariff": [7144197500000000, 5000000000000],
+    "saving": [1, 2000],
+    "improvement": "105/4"
+  }
+}
