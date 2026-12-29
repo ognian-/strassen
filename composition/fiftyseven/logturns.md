@@ -1,0 +1,7 @@
+# Buying a phase jointly with the class
+
+Freeze the 35 classes, 45 pairs, unit-radius and unrotated controls from LVI. The unknown shift runs over the full circle. First charge one real number for each log sum taken at a preselected origin at radius $1/16$, and consider uniform, independent absolute errors bounded by $2^{-b}$. Require exact class and phase error at most $2^{-32}$ turns. Also give a bound depending on $b$.
+
+I expect no fixed pair of origins to be enough. Test whether the two images for $(6,10)$ and $(6,55)$ intersect at every spacing. Seek a fixed triple, using transversality between the first differing frequency and the phase derivative. A full claim needs all 595 comparisons and all continuous phases, with a matching example at the previous bit count for any quoted sharp price. I expect at least 43 bits even with three perfectly spaced projections of the eleventh tone. Compare four or more shifts at 42 bits. Separate adaptive pricing under exact readings.
+
+On the spectral tie, use a positive fibre at a supplied point. Charge one address and one value, then sum over that address. Compare erasing the identity of the address while keeping the value to losing the value itself. Include named and unmarked values for the true point sets and test a second future by inserting an intermediate layer. Recheck the unit tie and all three closest classes. Keep the tests of distributional residuals separate.
