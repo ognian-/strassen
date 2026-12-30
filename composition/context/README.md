@@ -1,6 +1,6 @@
 # Geometry of Context
 
-[Campaign LVII](../campaign57.md) · [Study sheet](atlas/study-sheet.md) · [57 recurring lines](driver/frontier.md) · [Six investigations](../campaignR.md#six-investigations) · [Next tests](../campaign58_plan.md)
+[Campaign LVIII](../campaign58.md) · [Study sheet](atlas/study-sheet.md) · [57 recurring lines](driver/frontier.md) · [Six investigations](../campaignR.md#six-investigations) · [Next tests](../campaign59_plan.md)
 
 **What does a representation leave for its surroundings to supply, and how early is that information needed?** Use this question to choose joint discoveries across the six investigations. Each recurring line retains its own mathematical questions, evidence and standards. One subject may support many contexts. One context may be tested in several subjects. We leave the nature and existence of a single common object open.
 
@@ -12,6 +12,7 @@ Start with [the first note](geometry-of-context.md). Then try any of the local e
 | [Representations](harmonics/index.html) · [proofs](harmonics/README.md) | Fix the scalar products and then ask for rotations, reflections, metrics or a loop measurement. | A symmetry of the final answer can move intermediate products. Test the cost of realizing that movement. |
 | [Nine sites](driver/index.html) · [proofs](driver/pappus.md) | Change which third products are purchased and which groups are joined. | Dual matroids govern the ordinary decision. A triple that groups cheaply can be a disastrous omission. |
 | [Delayed protection](driver/disclosure.html) · [proofs](../campaign57_contextdate.md) · [inverse theorem](../campaign57_flatmenus.md) | Keep the sites, change one phase and hide which sites may lose a reading. | A comparison of counts buys three early decisions. The next decision needs a larger alphabet. |
+| [Two clocks](driver/acquisition.html) · [proofs](../campaign58_acquisition.md) | Change when the sign is revealed. Then change one of two radii. | The same one-time hit probability can demand different disclosure dates. All fixed-radius streams can agree while a mixed pair separates the laws. |
 
 ## How to run a campaign
 
@@ -20,6 +21,12 @@ Start with [the first note](geometry-of-context.md). Then try any of the local e
 3. **Test a transfer and its reverse.** Supply the actual construction and the extra choices it uses. Price both directions in their own units. Return a prediction or a smallest failure to the sending line. Retrospective fits can generate hypotheses.
 4. **Hide the context.** Ask which announcement, measurement or continuation recovers the decision. Include the timing, legality and whole family of possible cases. Two acceptable answers need not have an acceptable common implementation.
 5. **Test the rule itself.** Propose combining contexts only for the specified readings, decisions, operations and resources that survive the [tests](driver/README.md#what-would-justify-combining-contexts). Reserve another family for a prospective prediction. A new counterexample should specify the extra distinction to keep. Preserve unresolved lines and the permanent omissions record.
+
+## Worked transfer at the close of LVIII
+
+On a [projective overlap](../campaign58_acquisition.md) first fix the chart, geometry, two possible inputs and one-time scale distribution. Vary only whether a hidden scale is sampled again. The cost of reaching a hit changes. The [gradient search](../campaign58_encounters.md) makes another use of this distinction. A fresh scale offers several opportunities for a late entrance near the axis. Reusing the same scale can make the entire search harder. To transfer an adaptive lower bound back to the finite chart, feed the observer an uninterrupted sequence of misses. This fixes a list of candidate queries before seeing their answers. Averaging over the hidden scale too soon would lose the effect being tested.
+
+Then hold the information source fixed and vary the allowed overhead in [the rotation installation](../campaign58_rates.md). A small excess in the exponential rate and a small relative excess in the number of histories impose different constraints. State which approximation the implementation permits.
 
 ## Worked transfer at the close of LVII
 

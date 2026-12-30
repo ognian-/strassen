@@ -22,6 +22,14 @@ Every campaign report from LII onward ends with a
   The smallest [menus for successive dates](composition/campaign57_contextdate.md)
   can be incompatible.
 
+- [Campaign LVIII](composition/campaign58.md) separates the [price of learning a context](composition/campaign58_acquisition.md)
+  from the [price of acting on it](composition/campaign58_rates.md).
+  Try the [two hidden clocks](composition/context/driver/acquisition.html) or read how the
+  [Gamma law](composition/campaign58_radial.md) changes the [number of gradient queries](composition/campaign58_encounters.md).
+  See the [studies](composition/campaign58_index.md), [verification](composition/fiftyeight/protocol.md),
+  [omissions](composition/campaign58.md#research-omissions-and-constraints)
+  and [Campaign LIX scope](composition/campaign59_plan.md).
+
 - [Campaign LVII](composition/campaign57.md) finds when a single loss
   changes an optimal choice, extends the [polygon and Niven experiments](composition/campaign57_nivenwalk.md)
   and traces the [GLₙ and Langlands connections](composition/campaign57_gln.md).

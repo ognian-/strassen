@@ -59,3 +59,10 @@ Do any rows refer to different populations? If so, state the alignment and test 
 - Give the strongest alternative rule still compatible with the evidence, and a prediction on which the rules diverge.
 - Compare description, installation, inference, usage and verification costs with a lookup table. Include exceptional cases.
 - State the surviving rule, smallest counterexample, scope of validity and next discriminating move.
+
+## 6. What must be learned, and what must remain possible?
+
+Use these two questions when information is acquired over time.
+
+- **Learning the context.** What is visible before a query? Which hidden variables persist, which are redrawn and who knows them? Compare one fixed measurement with a mixed pair on the same history. Give the first useful date, a precision budget and a success criterion. If later probes depend on earlier responses, explain which draws are still hidden when the next probe is chosen. See the [two clocks](../../campaign58_acquisition.md).
+- **Keeping a continuation.** What has the receiver committed to by the time the information arrives? Price the earliest and latest decisions separately, then require a common implementation. On repeated instances distinguish an exact final alphabet, a relative error in its size and an error in the log size per copy. Check which witness survives. See the [rotation bank](../../campaign58_rates.md).
