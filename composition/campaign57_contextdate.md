@@ -1,6 +1,6 @@
 # One comparison buys three decisions
 
-[Fixed question](fiftyseven/contextdate.md) · [Rotation proof](context/driver/pappus.md) · [Census](../artifacts/campaign57/contextdate.json) · [Early messages](../artifacts/campaign57/notices.json) · [Implementation](fiftyseven/contextdate.py) · [Cover proof by enumeration](fiftyseven/_notices.py)
+[Try the two geometries](context/driver/disclosure.html) · [Inverse theorem](campaign57_flatmenus.md) · [Fixed question](fiftyseven/contextdate.md) · [Rotation proof](context/driver/pappus.md) · [Census](../artifacts/campaign57/contextdate.json) · [Early messages](../artifacts/campaign57/notices.json) · [Implementation](fiftyseven/contextdate.py) · [Cover proof by enumeration](fiftyseven/_notices.py)
 
 The [physical walk](campaign57_crossing.md) asks how long a task can stay hidden. Here we can specify *exactly which part of the task to reveal*. Even when every choice of vulnerable sites is possible, the sign of a single difference of two counts suffices for three optimal purchases. The fourth needs at least three distinguishable messages.
 

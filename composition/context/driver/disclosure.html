@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Which helpers may I buy now? · Geometry of Context</title>
+<style>
+:root{color:#172e36;background:#f7f5ee;font:16px/1.5 system-ui,sans-serif;--teal:#02665c;--orange:#ac431d;--line:#cfd9d4;--blue:#254d89}
+*{box-sizing:border-box}main{width:min(980px,94%);margin:2em auto}
+h1,h2,.num{font:normal clamp(2rem,4vw,3.55rem)/1.08 Georgia,serif;letter-spacing:-.02em;margin:.2em 0}
+h2{font-size:1.55em}a{color:var(--teal);text-underline-offset:.2em}
+.small{color:#456163;font-size:.92em}header{color:var(--teal);text-transform:uppercase;font-size:.78em;letter-spacing:.11em;font-weight:650}
+.panel{padding:1.2em;border-radius:16px;background:#fffefa;border:1px solid var(--line);margin:1em 0;min-width:0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:1em}
+.row{display:flex;align-items:center;gap:.45em;flex-wrap:wrap}
+button,select{cursor:pointer;background:white;font:inherit;border:1px solid #9db1ad;color:#14373c;border-radius:8px;padding:.47em .7em;max-width:100%}
+button:focus-visible,select:focus-visible{outline:3px solid #c2582e;outline-offset:3px}
+button:hover{background:#e8f4ec}
+.cells{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:.7em 0}
+.cells button{font:normal 1.65rem Georgia,serif;position:relative;min-height:60px}
+#risk button[aria-pressed=true]{color:white;background:var(--orange)}
+#prefix button[aria-pressed=true]{color:white;background:var(--blue)}
+.signal{display:block;color:var(--teal);background:#dff0e9;border-radius:10px;padding:.9em}
+.signal.bad{color:var(--orange);background:#ffeade}
+.num{color:var(--teal)}.stat{flex:1;min-width:130px}summary{cursor:pointer}
+footer{margin-top:1.5em}strong{font-weight:650}
+@media(max-width:680px){.grid{grid-template-columns:1fr;gap:0}.panel{margin:.5em 0}main{margin:1em auto}}
+</style></head>
+<body><main>
+<header>Geometry of Context &nbsp; / &nbsp; Campaign LVII</header>
+<h1>Which helpers may I buy now?</h1>
+<p>Choose where a single product could disappear. Then commit purchases before the installer learns your choices. The two banks have the same dimensions. Change the geometry to see where their rules disagree.</p>
+<div class="row"><label for="bank">Bank</label>
+<select id="bank"><option value="rotation">Nine rotation sites</option><option value="curve">Moment curve control</option></select>
+<button id="trap">First-purchase trap</button><button id="order">Order matters</button><button id="clear">Clear both</button>
+</div>
+<div class="grid">
+<section class="panel"><h2>Vulnerable sites</h2><p class="small">The sender knows these addresses. Every selected site needs a helper and must tolerate losing it.</p><div class="cells" id="risk"></div>
+<button id="advice">Try the one-bit rule</button>
+</section>
+<section class="panel"><h2>Committed helpers</h2><p class="small">Purchases persist. Each column represents one radius in the rotation bank. Select any prefix set.</p><div class="cells" id="prefix"></div>
+<button id="swap">Exchange a and e</button></section>
+</div>
+<section class="panel" aria-live="polite">
+<div class="row">
+<div class="stat">Full notice<div class="num" id="early"></div></div>
+<div class="stat">Late notice<div class="num" id="late"></div></div>
+<div class="stat">Extra helpers<div class="num" id="penalty"></div></div>
+</div>
+<p class="signal" id="out"></p>
+<p id="flat"></p>
+<details><summary>Why these prices are exact</summary>
+<p>We count helpers beyond two mandatory products at each of nine sites. Losing any product at a protected site leaves two nonparallel phases. In the rotation bank the third phase is (−3+4i)/5. In the linear control the nine dual vectors are (1,t,t²) for t from 0 to 8. The control need not be a matrix product.</p>
+<p>The calculator tries all 512 possible final purchases. An omitted set must be independent in the dual, and must remain independent on adding any single vulnerable site. In either bank a set of at most two sites is independent. A triple is independent unless it is one of the nine exceptional lines in the rotation bank. Larger sets are dependent.</p>
+<p>The informed price also recovers the geometry. A set of exempt sites is a flat exactly when taking any one of its members off the exemption list raises the price. The example uses these same prices to run the inverse check.</p></details>
+</section>
+<footer><a href="index.html">Explore the ordinary installations</a> · <a href="../../campaign57_contextdate.md">Read the deadline proof</a> · <a href="../../campaign57_flatmenus.md">Recovering the geometry</a></footer>
+</main>
+<script>
+"use strict";
+const ids="abcdefghi", all=511;
+const letters=m=>Array.from(ids).filter((x,i)=>m&(1<<i)).join("");
+const mask=s=>Array.from(s).reduce((a,c)=>a|(1<<ids.indexOf(c)),0);
+const lines=new Set("abc def ghi aei afh bdi bfg cdh ceg".split(" ").map(mask));
+const size=Array.from({length:512},(_,i)=>letters(i).length);
+const sets=Array.from(size.keys()).sort((x,y)=>size[x]-size[y]||x-y);
+function independent(t,mode){return size[t]<3||(size[t]===3&&(mode==="curve"||!lines.has(t)))}
+function result(s,p,mode){
+  for(const h of sets){
+    if(((s|p)&h)!==(s|p))continue;
+    const t=all^h;
+    if(!independent(t,mode))continue;
+    let valid=true;
+    for(let b=s;b;b&=b-1){if(!independent(t|(b&-b),mode)){valid=false;break}}
+    if(valid)return h;
+  }
+  throw Error("No feasible installation")
+}
+function compare(s){return size[s&73]>=size[s&146]?73:146}
+function inspect(s,p,mode){
+ const h=result(s,p,mode),n=size[result(s,0,mode)],m=size[h];
+ let flat=true;
+ for(let r=all^s;r;r&=r-1)if(size[result(s|(r&-r),0,mode)]===n){flat=false;break}
+ return {n,m,h,flat};
+}
+// Interface
+const el=id=>document.getElementById(id);
+let s=mask("bcdhi"),p=1;
+function render(){
+ const mode=el("bank").value, {n,m,h,flat}=inspect(s,p,mode);
+ for(const [key,value] of [["risk",s],["prefix",p]]){
+   Array.from(el(key).children).forEach((node,i)=>node.setAttribute("aria-pressed",Boolean(value&(1<<i))));
+ }
+ el("early").textContent=n;el("late").textContent=m;el("penalty").textContent=m-n;
+ const rest=letters(h&~p),omit=letters(all^h);
+ el("out").className=m>n?"signal bad":"signal";
+ el("out").textContent=(m>n?"The commitment costs extra. ":"The informed price survives. ")+(rest?"Buy "+rest+" next. ":"No further purchase is needed. ")+(omit?"Leave out "+omit+".":"All nine helpers are needed.");
+ el("flat").textContent="The exempt set "+(letters(all^s)||"∅")+(flat?" is a flat. Removing any one exemption would increase the informed price.":" is not a flat. At least one exemption can be withdrawn at no cost.");
+}
+for(const key of ["risk","prefix"]){
+ Array.from(ids).forEach((x,i)=>{
+ const b=document.createElement("button"); b.textContent=x;b.setAttribute("aria-label",(key==="risk"?"Vulnerable ":"Purchased ")+x);
+ b.onclick=()=>{if(key==="risk")s^=1<<i;else p^=1<<i;render()};el(key).append(b);
+ });
+}
+el("bank").onchange=render;
+el("advice").onclick=()=>{p=compare(s);render()};
+el("trap").onclick=()=>{s=mask("bcdhi");p=1;el("bank").value="rotation";render()};
+el("order").onclick=()=>{s=mask("ai");p=mask("abcdg");el("bank").value="rotation";render()};
+el("swap").onclick=()=>{if(Boolean(p&1)!==Boolean(p&16))p^=17;render()};
+el("clear").onclick=()=>{s=p=0;render()};
+render();
+</script></body></html>

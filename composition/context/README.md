@@ -4,14 +4,14 @@
 
 **What does a representation leave for its surroundings to supply, and how early is that information needed?** Use this question to choose joint discoveries across the six investigations. Each recurring line retains its own mathematical questions, evidence and standards. One subject may support many contexts. One context may be tested in several subjects. We leave the nature and existence of a single common object open.
 
-Start with [the first note](geometry-of-context.md). Then try any of the three local experiments, which run without a server.
+Start with [the first note](geometry-of-context.md). Then try any of the local experiments, which run without a server.
 
 | Experiment | Intervention | What it reveals |
 |---|---|---|
 | [Atlas](atlas/atlas.html) · [proofs](atlas/experiments.md) | Change the clock, weight or observed angle on the same small network. | Two observations can agree on the original cases yet disagree after a further change. |
 | [Representations](harmonics/index.html) · [proofs](harmonics/README.md) | Fix the scalar products and then ask for rotations, reflections, metrics or a loop measurement. | A symmetry of the final answer can move intermediate products. Test the cost of realizing that movement. |
 | [Nine sites](driver/index.html) · [proofs](driver/pappus.md) | Change which third products are purchased and which groups are joined. | Dual matroids govern the ordinary decision. A triple that groups cheaply can be a disastrous omission. |
-| [Delayed protection](../campaign57_contextdate.md) | Keep the sites, change one phase and hide which sites may lose a reading. | A comparison of counts buys three early decisions. The next decision needs a larger alphabet. |
+| [Delayed protection](driver/disclosure.html) · [proofs](../campaign57_contextdate.md) · [inverse theorem](../campaign57_flatmenus.md) | Keep the sites, change one phase and hide which sites may lose a reading. | A comparison of counts buys three early decisions. The next decision needs a larger alphabet. |
 
 ## How to run a campaign
 
