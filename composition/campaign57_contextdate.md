@@ -61,3 +61,22 @@ Conversely, a menu of prefixes must leave each of the nine same-radius pairs ent
 For the whole table only **19** obligations are needed. Use $R$ equal to each same-radius pair, each exceptional line, and the whole set. For a line, leave at least two of its sites free in some menu entry. For the whole set require an ordinary completion. These tests are necessary by the price formula. They suffice by the same cases as in the radius proof. In particular leaving a pair free somewhere also lets a specified singleton be omitted somewhere. For $k<6$ every prefix extends to an ordinary basis since the smallest circuit has size six. The checker branches on one uncovered obligation, tries every distinct maximal response containing it, and deletes the covered obligations. This gives both bounds by induction on the remaining size. It tests the resulting menus against **every** set using the independent upward completion calculation. The seven minima are separate. A single progressively disclosed code attaining them all is a further question.
 
 The arithmetic and geometry tests go in both directions. The original signed-board deadline suggested the protection experiment. The rotation result in turn suggests replacing a date alone by a menu of prefix choices on the board. The procurement rule uses labelled radii. No comparison of complex coordinates or factorization of a stored measurement is charged, and no assertion is made for unrestricted bilinear algorithms.
+
+## Successive optimal alphabets are incompatible
+
+The [follow-up](fiftyseven/stagednotice.py) resolves the question above for progressive refinement. A message selects a branch. Later messages can subdivide that branch, with no change to products already purchased. Count distinct histories of messages at each date. The installer learns all of $S$ whenever asked to stop early and complete. The count of active histories is the resource here. It differs from adding the lengths of fixed-width binary codes.
+
+**The one-date optima cannot be realized simultaneously.** In fact if just two histories survive after the third purchase, at least **seven** are needed after six. The independent six-purchase answer was six. The following nested menus attain the new bound while retaining each of the earlier optima.
+
+| Date | Prefix sets, read from left to right with each parent specified by containment |
+|---|---|
+|3|adg · beh|
+|4|abdg · acdg · befh|
+|5|abdeg · acdfg · acdgh · befhi|
+|6|bcefhi · acdfgi · abdegi · abdefg · abcdgh · bdefhi · acdegh|
+
+Choose any displayed parent contained in its child. At the first two dates take ordered prefixes of the two triple choices. A sender knowing $S$ can designate an acceptable final entry, then reveal just its successive ancestors. Containment preserves acceptability at every earlier date. The first message in this construction is determined by the chosen branch. We do not require it to use the particular count-comparison encoder above.
+
+For the converse enumerate the unordered pairs among 84 triples. Exactly **57** pairs meet all 19 obligations. For each pair restrict the six-purchase choices to extensions of one of those two prefixes. The same covering recurrence gives seven for **every** pair, even allowing dates four and five to be unconstrained. This lower bound allows histories with identical purchased sets, since identifying such histories only enlarges the permitted refinements. The [archive](../artifacts/campaign57/stagednotice.json) lists all 57 results. The constructive search for a nested example uses the specific pair $adg,beh$ and finds 432 choices of intermediate menus admitting completion. Its global optimality uses the independent all-pairs bound.
+
+This is a return to the search and fold questions. A smallest sufficient response family can lose the ability to refine optimally, even though its decisions are individually correct. A test of contextual equivalence for a purchasing process has to retain the allowed refinements.

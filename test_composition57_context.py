@@ -61,6 +61,23 @@ class TestContext(unittest.TestCase):
                 self.assertEqual(min(cd.price(s, p) for p in choices), cd.price(s))
         self.assertEqual(len(set(notices.NEEDS)), 19)
 
+    def test_progressive(self):
+        data = past(57, "stagednotice")
+        self.assertEqual(len(data["start_menus"]), 57)
+        self.assertTrue(all(x[2] == 7 for x in data["start_menus"]))
+        self.assertEqual(data["minimum"], 7)
+        self.assertEqual(list(map(len, data["stages"])), [2, 3, 4, 7])
+        for a, b in zip(data["stages"], data["stages"][1:]):
+            self.assertTrue(all(any(set(p) < set(q) for p in a) for q in b))
+        for s in cd.SETS:
+            self.assertEqual(
+                min(
+                    cd.price(s, cd.mask(ord(x) - 97 for x in p))
+                    for p in data["stages"][-1]
+                ),
+                cd.price(s),
+            )
+
     def test_hidden_phase_change(self):
         # q=(-3+4i)/5, represented by 5 times each phase.
         for phases, dets in [
