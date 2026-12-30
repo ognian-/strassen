@@ -1,0 +1,5 @@
+# Can another geometry predict the cost of delayed protection?
+
+After seeing the [rotation result](../campaign57_contextdate.md), predict the criterion for every finite linear nuisance bank, with independently tagged local target planes and a third nonantipodal phase. The committed set must leave a spanning subset of a maximum-rank allowed dual flat. A menu must cover every dual flat at its own rank. Use the actual 512 subsets to test this in both directions. Replace the dual representation by the rational moment curve $[1,t,t^2]$, $t=0,\ldots,8$, preserving the two ranks. This is a linear control. No multiplication realization is assumed.
+
+Expect one bit to fail even at the first positive date for that control, three histories at three purchases, twelve at six, and at least fifteen when three-purchase optimality must be retained. Try the three simultaneous $3$-by-$3$ cross-colour coverings with one repeated cell each. The new control tests an argument suggested by the rotation example. The comparison with rotations is retrospective.
