@@ -1,0 +1,7 @@
+# Freeze the first bit before optimizing later messages
+
+Closing follow-up to the date-three experiment, 30 December 2026. Preserve both the product contract and the ordered comparison of [the first experiment](../campaign57_contextdate.md). Ask what the chosen encoder loses relative to the most favorable two-message code. This was the first follow-up in the draft LVIII scope.
+
+**Prediction from the ties.** Let $A=adg$, $B=beh$, $C=cfi$. Buy $A$ when it has at least as many vulnerable sites as $B$ and buy $B$ otherwise. On the first branch every pair outside $A$ can be forced as a necessary omission, using a tie on a line for the cross pairs. On the second branch only the pairs internal to $A$ or $C$ should matter. Predict branch minima $(3,3,6)$ and $(2,2,2)$ at dates 4, 5 and 6. Keep the two branches separate even when the purchased sets coincide. Try to attain all three sums by a single refinement. Test every vulnerability set against purchases and deletions directly, then reverse the tie. An unsuccessful lower test or a price violation withdraws the prediction.
+
+Vary an encoder allowed to see the three radius counts but no identities. Check whether it can avoid the cost by allocating ties differently. All nine exceptional complements have identical counts. One first branch must preserve all nine opposite cross pairs. Require a proof before claiming a price for all such encoders.
