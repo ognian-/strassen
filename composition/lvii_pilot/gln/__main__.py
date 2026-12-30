@@ -9,12 +9,14 @@ BASE = Path(__file__).resolve().parents[3]
 ARCHIVE = BASE / "artifacts" / "campaign57_pilot"
 PANELS = (
     "alias",
+    "gain",
     "k3lattice",
     "recognition",
     "k3graph",
     "kummer",
     "shift_grid",
     "odd_twists",
+    "resolution",
     "acquisition",
     "real_traces",
     "arity",
@@ -22,6 +24,8 @@ PANELS = (
     "quarters",
     "selectors",
     "clifford",
+    "covariance",
+    "zeta_bands",
     "cup",
     "translation",
     "reducibility",
