@@ -80,3 +80,29 @@ Choose any displayed parent contained in its child. At the first two dates take 
 For the converse enumerate the unordered pairs among 84 triples. Exactly **57** pairs meet all 19 obligations. For each pair restrict the six-purchase choices to extensions of one of those two prefixes. The same covering recurrence gives seven for **every** pair, even allowing dates four and five to be unconstrained. This lower bound allows histories with identical purchased sets, since identifying such histories only enlarges the permitted refinements. The [archive](../artifacts/campaign57/stagednotice.json) lists all 57 results. The constructive search for a nested example uses the specific pair $adg,beh$ and finds 432 choices of intermediate menus admitting completion. Its global optimality uses the independent all-pairs bound.
 
 This is a return to the search and fold questions. A smallest sufficient response family can lose the ability to refine optimally, even though its decisions are individually correct. A test of contextual equivalence for a purchasing process has to retain the allowed refinements.
+
+## The price of fixing the meaning of that bit
+
+[Prediction before the check](fiftyseven/comparison.md) · [Direct deletion test](fiftyseven/comparison.py) · [Every branch and forced pair](../artifacts/campaign57/comparison.json) · [Independent omission test](../test_composition57_comparison.py)
+
+Keep two histories through purchase three. Now impose a restriction on the **first** message only. Later subdivisions can use all identities in $S$. The table gives simultaneous optima subject to that first decision. Count a history twice if it has two different parents.
+
+| First message | Date 3 | Date 4 | Date 5 | Date 6 |
+|---|---:|---:|---:|---:|
+| May inspect individual sites | 2 | 3 | 4 | 7 |
+| May inspect just the three counts | 2 | 4 | 4 | 7 |
+| Must use the stated comparison | 2 | 5 | 5 | 8 |
+
+Write $A=adg$, $B=beh$, $C=cfi$ and $R=S^c$. A free pair means two sites still available to omit. Two sites in different radii lie on exactly one exceptional line. Two in the same radius lie on none.
+
+**Fixed comparison.** Buy $A$ when $|R\cap A|\le |R\cap B|$. The 336 cases taking this branch force all fifteen pairs on $B\cup C$ to remain free, each in some descendant. For a pair within a radius take $R$ equal to the pair. For a cross pair take $R$ equal to its exceptional line. All nine lines tie, and the purchase of $A$ removes precisely the third site. Two fourth purchases cannot serve the fifteen pairs. Take a pair meeting both purchases. At date six a free triple contains at most two of the five pairs at any one vertex. Each of six vertices must occur at least three times, so at least six triples are necessary.
+
+These lower bounds fit together. Split $B\cup C$ into three pairs $P_i$ indexed cyclically. After $A$ buy both elements of $P_{i-1}$ in a fixed order, then either element of $P_{i+1}$. These six paths leave all pairs free somewhere. Each final unpurchased triple lies on two radii at most and is therefore a legal omission when $S$ is empty. If a single omission suffices, the same cover leaves every outside singleton free somewhere. The comparison proof above ensures an optimal omission outside $A$ exists for every case on this branch. Thus the branch has sizes $1,3,3,6$.
+
+For the other 176 cases buy $B$. Each internal pair of $A$ is forced by taking that pair as $R$. Each internal pair of $C$ is forced by taking that pair and one element of $A$ as $R$. A mixed pair would complete a line at a protected site of $B$. No single fourth action avoids all six pairs. Two paths suffice, adding either $A$ or $C$ in full. Indeed when $R$ contains no internal pair, strict inequality means $R$ contains one point of $A$, none of $B$ and at most one of $C$. A single omission from $A$ is optimal. In all other cases an internal pair of $A$ or $C$ is available, since a pair in $B$ implies one in $A$. This gives $1,2,2,2$. Reversing the fixed tie convention exchanges the radii and gives the same totals.
+
+**A better first bit from counts.** Buy $B$ if $R$ contains a pair in $A$ or is a singleton in $A$. Buy $A$ otherwise. On the first alternative complete with $C$ in a single fixed order. The unpurchased $A$ contains an optimal omission, including the three-site omission for $S=\varnothing$. On the other branch keep the six paths above. Any internal pair is outside $A$, any available exceptional line leaves two points outside $A$, and any nonempty $R$ has a point outside $A$. This proves sufficiency, with 259 and 253 cases respectively.
+
+**Why even the best count rule loses at date four.** All nine line cases must send the same first message. To meet every line in at most one point its three purchases must be an entire radius, say $A$. One fourth action on this branch already destroys a necessary cross pair. If there are just two possible fourth actions, they must hit distinct points of the same radius, say $B$, since any two on opposite radii share a line case. The pair of hit points in $B$ therefore requires the other branch. All internal pairs of $B$ have the same counts, so the other branch must serve all of them. It must also serve every internal pair of $A$. Its one proposed four-purchase prefix would have to avoid both $A$ and $B$, leaving only three sites. This rules out three histories in total. The unrestricted bounds above already force four at date five and seven at date six.
+
+The direct checker tested all 512 requests for all three encoders by deleting helpers and minimizing over completions. A second check works with the complements alone. Requiring a given binary answer can be more expensive than limiting a sender to one bit. Even when the final price coincides, an intermediate deadline can distinguish a count from a labelled measurement.

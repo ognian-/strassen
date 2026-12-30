@@ -1,0 +1,41 @@
+{
+  "compare": {
+    "branches": [
+      {
+        "first": "adg",
+        "cases": 336,
+        "forced_omissions": {"bc": "abc", "be": "be", "ce": "ceg", "bf": "bfg", "cf": "cf", "ef": "def", "bh": "bh", "ch": "cdh", "eh": "eh", "fh": "afh", "bi": "bdi", "ci": "ci", "ei": "aei", "fi": "fi", "hi": "ghi"},
+        "paths": ["adghie", "adghif", "adgbch", "adgbci", "adgefb", "adgefc"],
+        "sizes": [1, 3, 3, 6]
+      },
+      {"first": "beh", "cases": 176, "forced_omissions": {"ad": "ad", "cf": "acf", "ag": "ag", "dg": "dg", "ci": "aci", "fi": "afi"}, "paths": ["behadg", "behcfi"], "sizes": [1, 2, 2, 2]}
+    ],
+    "sizes": [2, 5, 5, 8]
+  },
+  "reversed_tie": {
+    "branches": [
+      {
+        "first": "beh",
+        "cases": 336,
+        "forced_omissions": {"ac": "abc", "ad": "ad", "cd": "cdh", "af": "afh", "cf": "cf", "df": "def", "ag": "ag", "cg": "ceg", "dg": "dg", "fg": "bfg", "ai": "aei", "ci": "ci", "di": "bdi", "fi": "fi", "gi": "ghi"},
+        "paths": ["behgid", "behgif", "behacg", "behaci", "behdfa", "behdfc"],
+        "sizes": [1, 3, 3, 6]
+      },
+      {"first": "adg", "cases": 176, "forced_omissions": {"be": "be", "cf": "bcf", "bh": "bh", "eh": "eh", "ci": "bci", "fi": "bfi"}, "paths": ["adgbeh", "adgcfi"], "sizes": [1, 2, 2, 2]}
+    ],
+    "sizes": [2, 5, 5, 8]
+  },
+  "threshold": {
+    "branches": [
+      {
+        "first": "adg",
+        "cases": 253,
+        "forced_omissions": {"bc": "abc", "be": "be", "ce": "ceg", "bf": "bfg", "cf": "cf", "ef": "def", "bh": "bh", "ch": "cdh", "eh": "eh", "fh": "afh", "bi": "bdi", "ci": "ci", "ei": "aei", "fi": "fi", "hi": "ghi"},
+        "paths": ["adghie", "adghif", "adgbch", "adgbci", "adgefb", "adgefc"],
+        "sizes": [1, 3, 3, 6]
+      },
+      {"first": "beh", "cases": 259, "forced_omissions": {"ad": "ad", "ag": "ag", "dg": "dg"}, "paths": ["behcfi"], "sizes": [1, 1, 1, 1]}
+    ],
+    "sizes": [2, 4, 4, 7]
+  }
+}
