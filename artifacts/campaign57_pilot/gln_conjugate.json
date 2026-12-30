@@ -1,0 +1,789 @@
+{
+  "eight_orbits": [
+    {
+      "cycles": 8,
+      "differences": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "orbit": 3,
+      "positive_corrections": [
+        [
+          -1,
+          0,
+          2,
+          1
+        ],
+        [
+          -1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          2,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ]
+      ],
+      "ranks": [
+        1,
+        24
+      ]
+    },
+    {
+      "cycles": 9,
+      "differences": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "orbit": 3,
+      "positive_corrections": [
+        [
+          -1,
+          0,
+          2,
+          1
+        ],
+        [
+          -1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          2,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ]
+      ],
+      "ranks": [
+        1,
+        27
+      ]
+    },
+    {
+      "cycles": 9,
+      "differences": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "orbit": 5,
+      "positive_corrections": [
+        [
+          -1,
+          0,
+          2,
+          1
+        ],
+        [
+          -1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          2,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ]
+      ],
+      "ranks": [
+        1,
+        45
+      ]
+    },
+    {
+      "cycles": 8,
+      "differences": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "orbit": 7,
+      "positive_corrections": [
+        [
+          -1,
+          0,
+          2,
+          1
+        ],
+        [
+          -1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          2,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ]
+      ],
+      "ranks": [
+        1,
+        56
+      ]
+    },
+    {
+      "cycles": 11,
+      "differences": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "orbit": 11,
+      "positive_corrections": [
+        [
+          -1,
+          0,
+          2,
+          1
+        ],
+        [
+          -1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          2,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ]
+      ],
+      "ranks": [
+        1,
+        121
+      ]
+    }
+  ],
+  "exceptional": [
+    [
+      2,
+      36,
+      6
+    ],
+    [
+      3,
+      3136,
+      0
+    ],
+    [
+      4,
+      44100,
+      6
+    ],
+    [
+      5,
+      304704,
+      0
+    ],
+    [
+      6,
+      1416100,
+      6
+    ]
+  ],
+  "independent_conjugation": [
+    {
+      "different_entries": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "model": "orbit",
+      "order": 3,
+      "ranks": [
+        3,
+        3
+      ]
+    },
+    {
+      "different_entries": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "model": "orbit",
+      "order": 4,
+      "ranks": [
+        4,
+        8
+      ]
+    },
+    {
+      "different_entries": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "model": "orbit",
+      "order": 5,
+      "ranks": [
+        10,
+        15
+      ]
+    },
+    {
+      "different_entries": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "model": "blocks",
+      "order": 3,
+      "ranks": [
+        6,
+        6
+      ]
+    },
+    {
+      "different_entries": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "model": "blocks",
+      "order": 3,
+      "ranks": [
+        6,
+        7
+      ]
+    },
+    {
+      "different_entries": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "model": "blocks",
+      "order": 3,
+      "ranks": [
+        7,
+        8
+      ]
+    },
+    {
+      "different_entries": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "model": "blocks",
+      "order": 3,
+      "ranks": [
+        8,
+        11
+      ]
+    },
+    {
+      "different_entries": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "model": "blocks",
+      "order": 3,
+      "ranks": [
+        13,
+        17
+      ]
+    },
+    {
+      "different_entries": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "model": "two",
+      "order": 2,
+      "ranks": [
+        1,
+        12
+      ]
+    },
+    {
+      "different_entries": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "model": "two",
+      "order": 2,
+      "ranks": [
+        1,
+        14
+      ]
+    },
+    {
+      "different_entries": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "model": "two",
+      "order": 2,
+      "ranks": [
+        1,
+        48
+      ]
+    },
+    {
+      "different_entries": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "model": "two",
+      "order": 2,
+      "ranks": [
+        2,
+        13
+      ]
+    },
+    {
+      "different_entries": [
+        24,
+        24,
+        24,
+        24
+      ],
+      "model": "two",
+      "order": 2,
+      "ranks": [
+        4,
+        15
+      ]
+    },
+    {
+      "different_entries": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "model": "odd",
+      "order": 3,
+      "ranks": [
+        1,
+        33
+      ]
+    },
+    {
+      "different_entries": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "model": "odd",
+      "order": 5,
+      "ranks": [
+        1,
+        55
+      ]
+    },
+    {
+      "different_entries": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "model": "odd",
+      "order": 7,
+      "ranks": [
+        1,
+        77
+      ]
+    },
+    {
+      "different_entries": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "model": "signed",
+      "order": 3,
+      "ranks": [
+        3,
+        10
+      ]
+    },
+    {
+      "different_entries": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "model": "signed",
+      "order": 3,
+      "ranks": [
+        3,
+        11
+      ]
+    },
+    {
+      "different_entries": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "model": "signed",
+      "order": 3,
+      "ranks": [
+        3,
+        12
+      ]
+    },
+    {
+      "different_entries": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "model": "signed",
+      "order": 3,
+      "ranks": [
+        3,
+        13
+      ]
+    },
+    {
+      "different_entries": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "model": "signed",
+      "order": 5,
+      "ranks": [
+        5,
+        12
+      ]
+    },
+    {
+      "different_entries": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "model": "signed",
+      "order": 5,
+      "ranks": [
+        5,
+        13
+      ]
+    },
+    {
+      "different_entries": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "model": "signed",
+      "order": 5,
+      "ranks": [
+        5,
+        14
+      ]
+    },
+    {
+      "different_entries": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "model": "signed",
+      "order": 5,
+      "ranks": [
+        5,
+        17
+      ]
+    }
+  ],
+  "split_prime": {
+    "coefficients": [
+      [
+        168,
+        0,
+        "c9434fe9d39e24f7f917dd067cecb702192da5445848d6da290680943e8a5f20"
+      ],
+      [
+        168,
+        0,
+        "bd063fc08fb12b8b44f5ad6dd57a816966abdb8c7bb3a021097433eda6538daf"
+      ],
+      [
+        168,
+        0,
+        "314d6520d71358eab11abd2a9699c15681dbdf948838edd506e1ee68e232ddb6"
+      ],
+      [
+        42,
+        41,
+        "78d46c584d96dca6771c9663014b642ea025ffb2f5949f4d0eba80d67c8e30b9"
+      ],
+      [
+        42,
+        41,
+        "3505d51a6ca694711cbbf630a24b70d2480db74be77df5897b089d1b75417dac"
+      ],
+      [
+        42,
+        41,
+        "631256f0568138b8d53f2638e29c4710e07d65dfcccb1ec9f5ace228dac5e669"
+      ],
+      [
+        42,
+        41,
+        "711feae5482b9f61ae97c6736c56d62a2612e6cca24afc129e51cc2f99cc7455"
+      ]
+    ],
+    "common_denominator_power": 22,
+    "prime": [
+      5,
+      4
+    ]
+  },
+  "unresolved": [
+    [
+      1,
+      [
+        15,
+        21,
+        25,
+        35,
+        49
+      ]
+    ],
+    [
+      2,
+      [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    ],
+    [
+      3,
+      [
+        4,
+        5,
+        7,
+        8
+      ]
+    ],
+    [
+      4,
+      [
+        5,
+        6,
+        7,
+        9,
+        10,
+        11
+      ]
+    ],
+    [
+      5,
+      [
+        6,
+        7,
+        8,
+        9,
+        11
+      ]
+    ]
+  ]
+}
