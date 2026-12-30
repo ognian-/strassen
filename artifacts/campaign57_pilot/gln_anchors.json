@@ -1,0 +1,4191 @@
+{
+  "locations": {
+    "AbelianMotives.Base.exists_placeSystem_scaling_counts": [
+      "Motives/AbelianVarieties/Model/Main.lean",
+      14,
+      "command"
+    ],
+    "AbelianMotives.BaseExistence\u2084.exists_atPrimes": [
+      "Motives/AbelianVarieties/BaseExistence/ExtensionWithZones.lean",
+      19,
+      "command"
+    ],
+    "AbelianMotives.ClassicalResults\u2082.Hodge.abelianVarieties_of": [
+      "Motives/AbelianVarieties/ClassicalResults/Motives/Untwisting/Main.lean",
+      35,
+      "command"
+    ],
+    "AbelianMotives.ClassicalResults\u2082.Hodge.occurs": [
+      "Motives/AbelianVarieties/ClassicalResults/Motives/Untwisting/Main.lean",
+      25,
+      "command"
+    ],
+    "AbelianMotives.ClassicalResults\u2082.MainTheorems\u2084.abelianVarieties": [
+      "Motives/AbelianVarieties/ClassicalResults/Assembly/MainTheorems/Main.lean",
+      9,
+      "command"
+    ],
+    "AbelianMotives.ClassicalResults\u2082.MainTheorems\u2084.abelian_main_theorem_ell_two": [
+      "Motives/AbelianVarieties/ClassicalResults/Assembly/MainTheorems/Main.lean",
+      11,
+      "command"
+    ],
+    "AbelianMotives.ClassicalResults\u2082.WeightOneSystems.Join.corollary5": [
+      "Motives/AbelianVarieties/ClassicalResults/GaloisRepresentations/WeightOneSystems/DualTateModule.lean",
+      161,
+      "command"
+    ],
+    "AbelianMotives.ClassicalResults\u2082.WeightOneSystems.l_local": [
+      "Motives/AbelianVarieties/ClassicalResults/GaloisRepresentations/WeightOneSystems/WeilDeligneParameters.lean",
+      86,
+      "command"
+    ],
+    "AbelianMotives.ClassicalResults\u2082.WeightOneSystems.par_map": [
+      "Motives/AbelianVarieties/ClassicalResults/GaloisRepresentations/WeightOneSystems/WeilDeligneParameters.lean",
+      38,
+      "command"
+    ],
+    "AbelianMotives.ClassicalResults\u2082.WeightOneSystems.result": [
+      "Motives/AbelianVarieties/ClassicalResults/GaloisRepresentations/WeightOneSystems/Main.lean",
+      16,
+      "command"
+    ],
+    "AbelianMotives.ClassicalResults\u2082.abelianVarieties\u2081": [
+      "Motives/AbelianVarieties/ClassicalResults/Assembly/MainTheorems/OfFirstHypotheses.lean",
+      22,
+      "command"
+    ],
+    "AbelianMotives.ClassicalResults\u2082.abelianVarieties\u2082": [
+      "Motives/AbelianVarieties/ClassicalResults/Assembly/MainTheorems/OfSecondHypotheses.lean",
+      15,
+      "command"
+    ],
+    "AbelianMotives.base_exists": [
+      "Motives/AbelianVarieties/BaseExistence/Main.lean",
+      13,
+      "command"
+    ],
+    "AbelianMotives.modelExists": [
+      "Motives/AbelianVarieties/MainTheorems.lean",
+      8,
+      "command"
+    ],
+    "AbelianMotives.shtukas": [
+      "Motives/AbelianVarieties/ClassicalResults/Assembly/MainTheorems/Shtukas.lean",
+      10,
+      "command"
+    ],
+    "AdmissibleClasses.Q.p2": [
+      "Functoriality/AdmissibleClasses/IteratedClass/ClosureProperties.lean",
+      22,
+      "command"
+    ],
+    "AdmissibleClasses.Q.tensorProductAscent_holds": [
+      "Functoriality/AdmissibleClasses/IteratedClass/ClosureProperties.lean",
+      16,
+      "command"
+    ],
+    "AdmissibleClasses.Q.upG": [
+      "Functoriality/AdmissibleClasses/IteratedClass/ClosureProperties.lean",
+      17,
+      "command"
+    ],
+    "AdmissibleClasses.T.step1G": [
+      "Functoriality/AdmissibleClasses/TensorProducts/SplitPlaces.lean",
+      131,
+      "command"
+    ],
+    "AdmissibleClasses.T.step1G_of": [
+      "Functoriality/AdmissibleClasses/TensorProducts/SplitPlaces.lean",
+      83,
+      "command"
+    ],
+    "AdmissibleField.admissibleFieldClauses_hold": [
+      "Functoriality/Statements/Assembly/AdmissibleFields/Clauses.lean",
+      9,
+      "command"
+    ],
+    "AdmissibleField.prerequisites_holds": [
+      "Functoriality/Statements/Assembly/AdmissibleFields/Prerequisites.lean",
+      5,
+      "command"
+    ],
+    "Arakelov.Places.ae_periods": [
+      "GaussianModel/Arakelov/Places/Orbits.lean",
+      107,
+      "command"
+    ],
+    "Arakelov.Places.exists_spot": [
+      "GaussianModel/Arakelov/Places/Classification.lean",
+      129,
+      "command"
+    ],
+    "Arakelov.Places.isFrobenius": [
+      "GaussianModel/Arakelov/Places/Classification.lean",
+      191,
+      "command"
+    ],
+    "Arakelov.Places.tower": [
+      "GaussianModel/Arakelov/Places/Classification.lean",
+      169,
+      "command"
+    ],
+    "ArthurParameters.ArthurRamanujanSplitReductive": [
+      "GaussianModel/ArthurParameters/Statement/Reductive.lean",
+      83,
+      "command"
+    ],
+    "ArthurParameters.Chevalley.Arthur": [
+      "GaussianModel/ArthurParameters/Statement.lean",
+      77,
+      "command"
+    ],
+    "ArthurParameters.Cut.goodAveraging": [
+      "GaussianModel/ArthurParameters/Degeneration/Orbifold/SquareAveraging.lean",
+      7,
+      "command"
+    ],
+    "ArthurParameters.GenericIwahoriTemperedness": [
+      "GaussianModel/ArthurParameters/Statement/Ramified.lean",
+      55,
+      "command"
+    ],
+    "ArthurParameters.HasArthurForm": [
+      "GaussianModel/ArthurParameters/Statement.lean",
+      67,
+      "command"
+    ],
+    "ArthurParameters.Ramified.theoremF_of_decay": [
+      "GaussianModel/ArthurParameters/Ramified/Tempered/Main.lean",
+      189,
+      "command"
+    ],
+    "ArthurParameters.generic_tempered_of_iwahori_fixed": [
+      "GaussianModel/ArthurParameters/Ramified/Main.lean",
+      9,
+      "command"
+    ],
+    "ArthurParameters.ramanujan_conjecture_arthur_form": [
+      "GaussianModel/ArthurParameters/Main.lean",
+      9,
+      "command"
+    ],
+    "ArthurParameters.theoremA_of_higher_rank": [
+      "GaussianModel/ArthurParameters/Spectrum/Main.lean",
+      7,
+      "command"
+    ],
+    "ArtinAllFields.EF.Head": [
+      "ArtinConjecture/AllFields/EveryField/Statement.lean",
+      4,
+      "command"
+    ],
+    "ArtinAllFields.EF.Top.Vary.main": [
+      "ArtinConjecture/AllFields/EveryField/Assembly/VaryingPrime.lean",
+      77,
+      "command"
+    ],
+    "ArtinAllFields.EF.Top.a01": [
+      "ArtinConjecture/AllFields/EveryField/Assembly/ArtinTheorems.lean",
+      19,
+      "command"
+    ],
+    "ArtinAllFields.EF.Top.main": [
+      "ArtinConjecture/AllFields/EveryField/Assembly/Main.lean",
+      6,
+      "command"
+    ],
+    "ArtinAllFields.EF.heads": [
+      "ArtinConjecture/AllFields/EveryField/Main.lean",
+      19,
+      "command"
+    ],
+    "ArtinAllFields.EF.main_theorems_of_automorphyLifting_input": [
+      "ArtinConjecture/AllFields/EveryField/Assembly.lean",
+      5,
+      "command"
+    ],
+    "ArtinGalois.ComparisonReductions.strong_artin_reduction_holds": [
+      "ArtinConjecture/GaloisFields/Assembly/StrongArtin/Main.lean",
+      35,
+      "command"
+    ],
+    "ArtinGalois.E.ParameterEqOfGammaFactorEq": [
+      "ArtinConjecture/GaloisFields/Statements/BaseChange/Steps.lean",
+      24,
+      "command"
+    ],
+    "ArtinGalois.EJ.jLent_holds": [
+      "ArtinConjecture/GaloisFields/Assembly/CyclicBaseChange/Prerequisites.lean",
+      13,
+      "command"
+    ],
+    "ArtinGalois.EL.weilRepThirdReduction_holds": [
+      "ArtinConjecture/GaloisFields/GaloisRepresentations/WeilDeligne/Induction.lean",
+      8,
+      "command"
+    ],
+    "ArtinGalois.EllipticWhittakerLocal.e3IndTw_holds": [
+      "ArtinConjecture/GaloisFields/LocalFields/WeilGroupCharacters/InductionTwist.lean",
+      132,
+      "command"
+    ],
+    "ArtinGalois.Head.Main": [
+      "ArtinConjecture/GaloisFields/Statements/MainTheorems/ArtinDedekind.lean",
+      15,
+      "command"
+    ],
+    "ArtinGaloisProofs.InducingCharacterTwist.main": [
+      "ArtinConjecture/GaloisFields/LocalFields/WeilGroupCharacters/InductionTwist.lean",
+      45,
+      "command"
+    ],
+    "ArtinSoluble.H.Bridge.archimedeanCoordinates_holds": [
+      "Functoriality/ClassesOfFields/TransfersToModels.lean",
+      19,
+      "command"
+    ],
+    "ArtinSoluble.H.Bridge.tr": [
+      "Functoriality/ClassesOfFields/TransfersToModels.lean",
+      80,
+      "command"
+    ],
+    "ArtinSoluble.H.Cls.cuspidalityCriterionFrame_holds": [
+      "Functoriality/ClassesOfFields/ExactTransferClass.lean",
+      72,
+      "command"
+    ],
+    "ArtinSoluble.H.Cls.exactTransferInputs_holds": [
+      "Functoriality/ClassesOfFields/ExactTransferClass.lean",
+      27,
+      "command"
+    ],
+    "ArtinSoluble.H.Cls.tp": [
+      "Functoriality/ClassesOfFields/ExactTransferClass.lean",
+      40,
+      "command"
+    ],
+    "ArtinSoluble.H.mix": [
+      "Functoriality/ClassesOfFields/Main.lean",
+      42,
+      "command"
+    ],
+    "ArtinSoluble.L.heads": [
+      "ArtinConjecture/SolubleLayers/Complements/LinearMethod/MainTheorems.lean",
+      13,
+      "command"
+    ],
+    "ArtinSoluble.Main.Wide.heads": [
+      "ArtinConjecture/SolubleLayers/Main/Layers/Assembly.lean",
+      69,
+      "command"
+    ],
+    "Automorphic.Adjoint.instHasCubicOfHasUnitarityOfHasSavingOfHasQuarticOfHasNoPoles": [
+      "GaussianModel/RankTwo/Automorphic/AdjointSquare/Main.lean",
+      48,
+      "context"
+    ],
+    "Automorphic.Tower.exists_weil": [
+      "GaussianModel/RankTwo/Automorphic/Covers/WeilGroup/OpenSubgroup.lean",
+      65,
+      "command"
+    ],
+    "Automorphic.exists_weil": [
+      "GaussianModel/RankTwo/Automorphic/Covers/WeilGroup/Main.lean",
+      41,
+      "command"
+    ],
+    "AutomorphicRepComparison.FamPar": [
+      "Functoriality/Statements/Statements/AutomorphicRepresentations/Parameters.lean",
+      27,
+      "command"
+    ],
+    "AutomorphicRepComparison.automorphicHypotheses_of_assumption": [
+      "Functoriality/Statements/Assembly/AutomorphicRepresentations/Hypotheses.lean",
+      8,
+      "command"
+    ],
+    "AutomorphicRepComparison.automorphicHypotheses_of_components": [
+      "Functoriality/Statements/AutomorphicForms/ModelComparison/FormalSumsMain.lean",
+      566,
+      "command"
+    ],
+    "AutomorphicRepComparison.checks2G": [
+      "Functoriality/Statements/Assembly/AutomorphicRepresentations/CuspidalTheorems.lean",
+      16,
+      "command"
+    ],
+    "AutomorphicRepComparison.e2": [
+      "Functoriality/Statements/AutomorphicForms/ModelComparison/Transport.lean",
+      336,
+      "command"
+    ],
+    "AutomorphicRepComparison.relUnique": [
+      "Functoriality/Statements/Assembly/AutomorphicRepresentations/CuspidalityCriteria.lean",
+      74,
+      "command"
+    ],
+    "AutomorphicRepMainTheorems.lFunctions2": [
+      "Functoriality/Statements/Assembly/AutomorphicRepresentations/Complements.lean",
+      18,
+      "command"
+    ],
+    "AutomorphicRepMainTheorems.lFunctions2Of": [
+      "Functoriality/Statements/Assembly/AutomorphicRepresentations/Complements.lean",
+      17,
+      "command"
+    ],
+    "AutomorphicRepresentation.Fam.IsTensorFamily": [
+      "Functoriality/Statements/Statements/AutomorphicRepresentations/Functoriality.lean",
+      55,
+      "command"
+    ],
+    "AutomorphicRepresentation.Fam.Iso": [
+      "Functoriality/Statements/Statements/AutomorphicRepresentations/CuspidalTransfers.lean",
+      40,
+      "command"
+    ],
+    "AutomorphicRepresentation.FormLink": [
+      "Functoriality/Statements/Statements/AutomorphicRepresentations/Functoriality.lean",
+      118,
+      "command"
+    ],
+    "AutomorphicRepresentation.Langlands": [
+      "Functoriality/Statements/Statements/AutomorphicRepresentations/Defs.lean",
+      80,
+      "command"
+    ],
+    "AutomorphicRepresentation.MultOne": [
+      "Functoriality/Statements/Statements/AutomorphicRepresentations/Functoriality.lean",
+      122,
+      "command"
+    ],
+    "AutomorphicRepresentation.Rep.HasSatakeFamily": [
+      "Functoriality/Statements/Statements/AutomorphicRepresentations/CuspidalTransfers.lean",
+      9,
+      "command"
+    ],
+    "AutomorphicRepresentation.Rep.HasSatakeParameters": [
+      "Functoriality/Statements/Statements/AutomorphicRepresentations/Defs.lean",
+      55,
+      "command"
+    ],
+    "AutomorphicRepresentation.Rep.Rec": [
+      "Functoriality/Statements/Statements/AutomorphicRepresentations/Functoriality.lean",
+      25,
+      "command"
+    ],
+    "AutomorphicRepresentation.Rep.RecFin": [
+      "Functoriality/Statements/Statements/AutomorphicRepresentations/Functoriality.lean",
+      23,
+      "command"
+    ],
+    "AutomorphicRepresentation.SatLink": [
+      "Functoriality/Statements/Statements/AutomorphicRepresentations/Consistency.lean",
+      9,
+      "command"
+    ],
+    "AutomorphicRepresentation.mainOf": [
+      "Functoriality/Statements/Assembly/AutomorphicRepresentations/Functoriality.lean",
+      27,
+      "command"
+    ],
+    "AutomorphicRepresentationsGL.GaloisRepresentationBasics.N_iff": [
+      "Functoriality/SmallRank/GaloisRepresentations/Basics/WeilDelignePurity.lean",
+      362,
+      "command"
+    ],
+    "AutomorphicRepresentationsGL.GaloisRepresentationBasics.of_unr": [
+      "Functoriality/SmallRank/GaloisRepresentations/Basics/WeilDelignePurity.lean",
+      427,
+      "command"
+    ],
+    "ClosedImplications.SO.M.assembled_auxiliary_statement": [
+      "Functoriality/SmallRank/Assembly/ClosedImplications/Part01.lean",
+      462,
+      "command"
+    ],
+    "Collection.AutomorphicMainTheorems.reciprocity_existence_of_transfers": [
+      "Results/Clauses/SecondPart.lean",
+      12,
+      "command"
+    ],
+    "Collection.Top.abelianVarieties": [
+      "GaussianModel/RankTwo/CombinedTheorems.lean",
+      38,
+      "command"
+    ],
+    "Collection.Top.conjugates": [
+      "GaussianModel/RankTwo/ClozelConjugation.lean",
+      22,
+      "command"
+    ],
+    "Collection.Top.langlandsGroup": [
+      "GaussianModel/RankTwo/CombinedTheorems.lean",
+      31,
+      "command"
+    ],
+    "Collection.Top.localFactors": [
+      "GaussianModel/RankTwo/LocalFactorComparison.lean",
+      13,
+      "command"
+    ],
+    "Collection.Top.reciprocity": [
+      "GaussianModel/RankTwo/CombinedTheorems.lean",
+      24,
+      "command"
+    ],
+    "Collection.Top.transfers": [
+      "GaussianModel/RankTwo/CombinedTheorems.lean",
+      17,
+      "command"
+    ],
+    "CompletedLFunctionResults.Contra": [
+      "Functoriality/Statements/Statements/CompletedLFunctions/Statement.lean",
+      65,
+      "command"
+    ],
+    "CompletedLFunctionResults.HasCompletedEulerProduct": [
+      "Functoriality/Statements/Statements/CompletedLFunctions/Statement.lean",
+      43,
+      "command"
+    ],
+    "CompletedLFunctionResults.HasFrobeniusEigenvalues": [
+      "Functoriality/Statements/Statements/CompletedLFunctions/PolesConductorsRootNumbers.lean",
+      14,
+      "command"
+    ],
+    "CompletedLFunctionResults.InverseLocalLFactor\u2082": [
+      "Functoriality/Statements/Statements/CompletedLFunctions/Statement.lean",
+      37,
+      "command"
+    ],
+    "CompletedLFunctionResults.IsAbs": [
+      "Functoriality/Statements/Statements/CompletedLFunctions/Statement.lean",
+      66,
+      "command"
+    ],
+    "CompletedLFunctionResults.completedLFunctions_lifts_complements_dedekind": [
+      "Functoriality/Statements/AutomorphicForms/AdjointLift/TraceZeroEndomorphisms.lean",
+      550,
+      "command"
+    ],
+    "CompletedLFunctionResults.h3G": [
+      "Functoriality/Statements/AutomorphicForms/AdjointLift/TraceZeroEndomorphisms.lean",
+      526,
+      "command"
+    ],
+    "CompletedLFunctionResults.liftsG": [
+      "Functoriality/Statements/AutomorphicForms/AdjointLift/TraceZeroEndomorphisms.lean",
+      533,
+      "command"
+    ],
+    "CompletedLFunctionTheory.FrobeniusEigenvalues.frob_sat": [
+      "Functoriality/Statements/AutomorphicForms/AdjointLift/FrobeniusEigenvalues.lean",
+      385,
+      "command"
+    ],
+    "CompletedLFunctionTheory.dF": [
+      "Functoriality/Statements/LFunctions/CompletedLFunctions/FiniteFactors.lean",
+      252,
+      "command"
+    ],
+    "CompletedLFunctionTheory.dFc": [
+      "Functoriality/Statements/LFunctions/CompletedLFunctions/Contragredient.lean",
+      655,
+      "command"
+    ],
+    "CompletedLFunctionTheory.hThree": [
+      "Functoriality/Statements/AutomorphicForms/AdjointLift/TraceZeroEndomorphisms.lean",
+      519,
+      "command"
+    ],
+    "CompletedLFunctionTheory.sqX": [
+      "Functoriality/Statements/AutomorphicForms/AdjointLift/SymmetricSquareGL3.lean",
+      358,
+      "command"
+    ],
+    "CompletedLFunctionTheory.symmetricSquareGLThree_holds": [
+      "Functoriality/Statements/AutomorphicForms/AdjointLift/TraceZeroEndomorphisms.lean",
+      518,
+      "command"
+    ],
+    "CyclicBaseChange.A.SymmSquareLocalExactness.sym2": [
+      "Functoriality/SmallRank/LFunctions/Asai/WeilDeligneTensorSquare.lean",
+      283,
+      "command"
+    ],
+    "FiniteCoverTheory.Converse.Boxes.hasCommon": [
+      "GaussianModel/FiniteCovers/Converse/Boxes/Main.lean",
+      100,
+      "command"
+    ],
+    "FiniteCoverTheory.Converse.Coords.Common.blindness": [
+      "GaussianModel/FiniteCovers/Converse/Directions/Main.lean",
+      11,
+      "command"
+    ],
+    "FiniteCoverTheory.Converse.Coords.HasCommon.fewCharacters": [
+      "GaussianModel/FiniteCovers/Converse/Directions/Main.lean",
+      55,
+      "command"
+    ],
+    "FiniteCoverTheory.Converse.Coords.HasCommon.not_hasFrames": [
+      "GaussianModel/FiniteCovers/Converse/Directions/Main.lean",
+      27,
+      "command"
+    ],
+    "FiniteCoverTheory.Converse.Scene.hasTubes": [
+      "GaussianModel/FiniteCovers/Converse/Tubes/Main.lean",
+      8,
+      "command"
+    ],
+    "FiniteCoverTheory.Converse.Tubes.exists_place": [
+      "GaussianModel/FiniteCovers/Converse/Tubes/StripChains.lean",
+      121,
+      "command"
+    ],
+    "FiniteCoverTheory.Converse.Tubes.hasTubes": [
+      "GaussianModel/FiniteCovers/Converse/Tubes/Parameters.lean",
+      32,
+      "command"
+    ],
+    "FiniteCoverTheory.Cost.Marks.d2_removed": [
+      "GaussianModel/FiniteCovers/CostFunction/Markings/CarriesRareEvents.lean",
+      123,
+      "command"
+    ],
+    "FiniteCoverTheory.Cost.Target.marksFit": [
+      "GaussianModel/FiniteCovers/CostFunction/Markings/Main.lean",
+      18,
+      "command"
+    ],
+    "FiniteCoverTheory.Cost.eventually_ht_sub_le": [
+      "GaussianModel/FiniteCovers/CostFunction/Slopes/Main.lean",
+      76,
+      "command"
+    ],
+    "FiniteCoverTheory.Cost.exists_target": [
+      "GaussianModel/FiniteCovers/CostFunction/Slopes/Main.lean",
+      146,
+      "command"
+    ],
+    "FiniteCoverTheory.Cost.legsAreBounded_of_hasRate": [
+      "GaussianModel/FiniteCovers/CostFunction/Main.lean",
+      8,
+      "command"
+    ],
+    "FiniteCoverTheory.Entropy.Model.d2_add_sq_le": [
+      "GaussianModel/FiniteCovers/Entropy/FlagCalculus/Bounds.lean",
+      51,
+      "command"
+    ],
+    "FiniteCoverTheory.Entropy.Model.d2_flag_add_flag": [
+      "GaussianModel/FiniteCovers/Entropy/FlagCalculus/Bounds.lean",
+      70,
+      "command"
+    ],
+    "FiniteCoverTheory.Entropy.Model.d2_neg_add_neg": [
+      "GaussianModel/FiniteCovers/Entropy/FlagCalculus/Bounds.lean",
+      89,
+      "command"
+    ],
+    "FiniteCoverTheory.Entropy.Model.info_le_pair_flag": [
+      "GaussianModel/FiniteCovers/Entropy/FlagCalculus/Bounds.lean",
+      15,
+      "command"
+    ],
+    "FiniteCoverTheory.Entropy.Model.pair_flag_nonneg": [
+      "GaussianModel/FiniteCovers/Entropy/FlagCalculus/Bounds.lean",
+      21,
+      "command"
+    ],
+    "FiniteCoverTheory.Forms.AllPrimesCuspForms.artinAtEveryPrime": [
+      "GaussianModel/FiniteCovers/CuspForms/AllPrimes/Main.lean",
+      66,
+      "command"
+    ],
+    "FiniteCoverTheory.Forms.AllPrimesCuspForms.irreducible": [
+      "GaussianModel/FiniteCovers/CuspForms/AllPrimes/Irreducible.lean",
+      23,
+      "command"
+    ],
+    "FiniteCoverTheory.Forms.AllPrimesCuspForms.isIrreducible": [
+      "GaussianModel/FiniteCovers/CuspForms/AllPrimes/Main.lean",
+      47,
+      "command"
+    ],
+    "FiniteCoverTheory.Infinity.exists_arithmetic": [
+      "GaussianModel/FiniteCovers/InfinitePlace/LocalMap.lean",
+      17,
+      "command"
+    ],
+    "FiniteCoverTheory.Infinity.exists_atInfinity": [
+      "GaussianModel/FiniteCovers/InfinitePlace/Main.lean",
+      27,
+      "command"
+    ],
+    "FiniteCoverTheory.Join.artinRepresentations": [
+      "GaussianModel/FiniteCovers/Assembly/CuspForms.lean",
+      42,
+      "command"
+    ],
+    "FiniteCoverTheory.Join.exists_plane": [
+      "GaussianModel/FiniteCovers/Assembly/Purity/FiniteImage.lean",
+      15,
+      "command"
+    ],
+    "FiniteCoverTheory.Join.exists_spread_ground": [
+      "GaussianModel/FiniteCovers/Assembly/GroundField.lean",
+      9,
+      "command"
+    ],
+    "FiniteCoverTheory.Join.exists_stage": [
+      "GaussianModel/FiniteCovers/Assembly/StageGroups.lean",
+      51,
+      "command"
+    ],
+    "FiniteCoverTheory.Join.instHasInfinite": [
+      "GaussianModel/FiniteCovers/Assembly/Purity/FiniteImage.lean",
+      13,
+      "context"
+    ],
+    "FiniteCoverTheory.Join.instNoLegs": [
+      "GaussianModel/FiniteCovers/Assembly/Purity/FiniteImage.lean",
+      21,
+      "context"
+    ],
+    "FiniteCoverTheory.Join.instPureIntegers": [
+      "GaussianModel/FiniteCovers/Assembly/Purity/WeilNumbers.lean",
+      9,
+      "context"
+    ],
+    "FiniteCoverTheory.Join.of_covers": [
+      "GaussianModel/FiniteCovers/Assembly/CuspForms.lean",
+      25,
+      "command"
+    ],
+    "FiniteCoverTheory.Join.represents_character": [
+      "GaussianModel/FiniteCovers/Assembly/CuspForms.lean",
+      12,
+      "command"
+    ],
+    "FiniteCoverTheory.Join.represents_form": [
+      "GaussianModel/FiniteCovers/Assembly/CuspForms.lean",
+      18,
+      "command"
+    ],
+    "FiniteCoverTheory.Join.setting": [
+      "GaussianModel/FiniteCovers/Assembly/GoodPrimes.lean",
+      106,
+      "command"
+    ],
+    "FiniteCoverTheory.Main.artin_at_every_prime": [
+      "GaussianModel/FiniteCovers/MainTheoremPart03.lean",
+      15,
+      "command"
+    ],
+    "FiniteCoverTheory.Main.artin_representations": [
+      "GaussianModel/FiniteCovers/MainTheoremPart03.lean",
+      13,
+      "command"
+    ],
+    "FiniteCoverTheory.Main.integral": [
+      "GaussianModel/FiniteCovers/Main.lean",
+      13,
+      "command"
+    ],
+    "FiniteCoverTheory.Main.no_legs": [
+      "GaussianModel/FiniteCovers/MainTheoremPart01.lean",
+      29,
+      "command"
+    ],
+    "FiniteCoverTheory.Main.one_prime": [
+      "GaussianModel/FiniteCovers/Main.lean",
+      11,
+      "command"
+    ],
+    "FiniteCoverTheory.Main.reciprocity": [
+      "GaussianModel/FiniteCovers/Main.lean",
+      9,
+      "command"
+    ],
+    "FiniteCoverTheory.Main.setting": [
+      "GaussianModel/FiniteCovers/MainTheoremPart01.lean",
+      13,
+      "command"
+    ],
+    "FiniteCoverTheory.Plane.instArithC": [
+      "GaussianModel/FiniteCovers/Square/Defs.lean",
+      30,
+      "context"
+    ],
+    "FiniteCoverTheory.Plane.instRiemann": [
+      "GaussianModel/FiniteCovers/Square/Defs.lean",
+      29,
+      "context"
+    ],
+    "FiniteCoverTheory.Plane.noDiffusion": [
+      "GaussianModel/FiniteCovers/Diffusion/Main.lean",
+      13,
+      "command"
+    ],
+    "FiniteCoverTheory.Square.Build.exists_copy": [
+      "GaussianModel/FiniteCovers/Square/Construction/LieCoverPlane.lean",
+      74,
+      "command"
+    ],
+    "FiniteCoverTheory.Stage.Realises.hasInfinity": [
+      "GaussianModel/FiniteCovers/InfinitePlace/Main.lean",
+      44,
+      "command"
+    ],
+    "FiniteCoverTheory.Stage.curve": [
+      "GaussianModel/FiniteCovers/Square/PlaneExistence.lean",
+      38,
+      "command"
+    ],
+    "FiniteCoverTheory.Stage.exists_curve": [
+      "GaussianModel/FiniteCovers/Square/PlaneExistence.lean",
+      31,
+      "command"
+    ],
+    "FiniteCoverTheory.Stage.exists_infinite": [
+      "GaussianModel/FiniteCovers/InfinitePlace/Main.lean",
+      40,
+      "command"
+    ],
+    "FiniteCoverTheory.Stage.exists_realises": [
+      "GaussianModel/FiniteCovers/Square/PlaneExistence.lean",
+      21,
+      "command"
+    ],
+    "FiniteCoverTheory.Stage.exists_scene": [
+      "GaussianModel/FiniteCovers/Converse/TowerConstruction/Main.lean",
+      12,
+      "command"
+    ],
+    "FiniteCoverTheory.Stage.fewCharacters": [
+      "GaussianModel/FiniteCovers/Converse/CharactersAtInfinity.lean",
+      10,
+      "command"
+    ],
+    "FiniteCoverTheory.instConverseOfFiniteCovers": [
+      "GaussianModel/FiniteCovers/Converse/Main.lean",
+      7,
+      "context"
+    ],
+    "FontaineMazurTheory.Automorphy.borrowed": [
+      "Reciprocity/FontaineMazur/Conclusions/Automorphy.lean",
+      7,
+      "command"
+    ],
+    "FontaineMazurTheory.hasseWeilTrue": [
+      "Reciprocity/FontaineMazur/Conclusions/Parameters.lean",
+      11,
+      "command"
+    ],
+    "FormsAsCovers.Close.Converse.exists_weil": [
+      "GaussianModel/FormsAsCovers/Correspondence/ConverseTheorem/WeilGroup.lean",
+      47,
+      "command"
+    ],
+    "FormsAsCovers.Cover.exists_crossings": [
+      "GaussianModel/FormsAsCovers/Cover/DivisorEquations/FlowStability.lean",
+      196,
+      "command"
+    ],
+    "FormsAsCovers.Statement.IsCover": [
+      "GaussianModel/FormsAsCovers/Statement.lean",
+      14,
+      "command"
+    ],
+    "FormsAsCovers.Summit.Cover.exists_isGoodFor_of_follows": [
+      "GaussianModel/FormsAsCovers/MainTheorem/Model/CoverTower/SurfaceBands.lean",
+      46,
+      "command"
+    ],
+    "FormsAsCovers.Summit.LieCover.exists_equations_all": [
+      "GaussianModel/FormsAsCovers/MainTheorem/Model/CoverTower/ExhaustedBases.lean",
+      65,
+      "command"
+    ],
+    "FormsAsCovers.Summit.LieCover.exists_rising": [
+      "GaussianModel/FormsAsCovers/MainTheorem/Model/CoverTower/ExhaustedBases.lean",
+      103,
+      "command"
+    ],
+    "FormsAsCovers.Summit.Main.Universe.IsUncorrelated.not_persists": [
+      "GaussianModel/FormsAsCovers/MainTheorem/MainTheorem/FilteredMeans.lean",
+      93,
+      "command"
+    ],
+    "FormsAsCovers.Summit.Main.exists_choices_le": [
+      "GaussianModel/FormsAsCovers/MainTheorem/MainTheorem/ChoicesExist.lean",
+      104,
+      "command"
+    ],
+    "FormsAsCovers.Summit.Main.exists_scene": [
+      "GaussianModel/FormsAsCovers/MainTheorem/MainTheorem/ChoicesExist.lean",
+      39,
+      "command"
+    ],
+    "FormsAsCovers.Summit.Main.geometry": [
+      "GaussianModel/FormsAsCovers/MainTheorem/MainTheorem/Main.lean",
+      11,
+      "command"
+    ],
+    "GaussianFoundations.Code.A": [
+      "GaussianModel/Foundations/Defs/Code.lean",
+      26,
+      "context"
+    ],
+    "GaussianFoundations.Code.Faithful.injective": [
+      "GaussianModel/Foundations/CodesAndCurves/Translation.lean",
+      176,
+      "command"
+    ],
+    "GaussianFoundations.Code.dist_mul": [
+      "GaussianModel/Foundations/CodesAndCurves/Translation.lean",
+      136,
+      "command"
+    ],
+    "GaussianFoundations.Code.le_ht": [
+      "GaussianModel/Foundations/CodesAndCurves/Translation.lean",
+      149,
+      "command"
+    ],
+    "GaussianFoundations.Code.pos_eq": [
+      "GaussianModel/Foundations/CodesAndCurves/Translation.lean",
+      174,
+      "command"
+    ],
+    "GaussianFoundations.Cost.MonotoneAdditiveFunctionalsPrice.swapArrayLowerBound_of_claim": [
+      "GaussianModel/Foundations/CostComplexityMeasures/SupportingFunctionalsPrice/Main.lean",
+      68,
+      "command"
+    ],
+    "GaussianFoundations.Cost.Sizes.complexityMeasureFamilyOfSizes": [
+      "GaussianModel/Foundations/CostComplexityMeasures/Main.lean",
+      10,
+      "command"
+    ],
+    "GaussianFoundations.Cost.nonempty_complexityMeasureFamily": [
+      "GaussianModel/Foundations/CostComplexityMeasures/Main.lean",
+      26,
+      "command"
+    ],
+    "GaussianFoundations.Crossings.Over.kills": [
+      "GaussianModel/Foundations/Motives/Crossings/VanishingOnBands.lean",
+      98,
+      "command"
+    ],
+    "GaussianFoundations.Crossings.ae_kills": [
+      "GaussianModel/Foundations/Motives/Crossings/Uniqueness.lean",
+      157,
+      "command"
+    ],
+    "GaussianFoundations.Crossings.arith": [
+      "GaussianModel/Foundations/Motives/Crossings/PrimeLengths.lean",
+      85,
+      "command"
+    ],
+    "GaussianFoundations.Crossings.crosses_total": [
+      "GaussianModel/Foundations/Motives/Crossings/Measure.lean",
+      239,
+      "command"
+    ],
+    "GaussianFoundations.Crossings.frequently_ord": [
+      "GaussianModel/Foundations/Motives/Crossings/PrimeLengths.lean",
+      224,
+      "command"
+    ],
+    "GaussianFoundations.Crossings.instLocalCrossings": [
+      "GaussianModel/Foundations/Motives/Crossings/LocalBounds.lean",
+      113,
+      "context"
+    ],
+    "GaussianFoundations.Crossings.integral_level": [
+      "GaussianModel/Foundations/Motives/Crossings/PrimeLengths.lean",
+      128,
+      "command"
+    ],
+    "GaussianFoundations.Crossings.integral_ord": [
+      "GaussianModel/Foundations/Motives/Crossings/PrimeLengths.lean",
+      131,
+      "command"
+    ],
+    "GaussianFoundations.Crossings.integral_real": [
+      "GaussianModel/Foundations/Motives/Crossings/PrimeLengths.lean",
+      102,
+      "command"
+    ],
+    "GaussianFoundations.Crossings.integral_total": [
+      "GaussianModel/Foundations/Motives/Crossings/Measure.lean",
+      233,
+      "command"
+    ],
+    "GaussianFoundations.Crossings.regular_within": [
+      "GaussianModel/Foundations/Motives/Crossings/LocalBounds.lean",
+      35,
+      "command"
+    ],
+    "GaussianFoundations.Crossings.total_apply": [
+      "GaussianModel/Foundations/Motives/Crossings/Measure.lean",
+      230,
+      "command"
+    ],
+    "GaussianFoundations.Crossings.\u03ba_spec": [
+      "GaussianModel/Foundations/Motives/Crossings/Measure.lean",
+      228,
+      "command"
+    ],
+    "GaussianFoundations.Cube.initialChargedBitModelsExist_of_seedClaim": [
+      "GaussianModel/Foundations/Cube/Main.lean",
+      8,
+      "command"
+    ],
+    "GaussianFoundations.Curve.Arithmetic.moderate": [
+      "GaussianModel/LanglandsGroup/Profiles/Main.lean",
+      62,
+      "command"
+    ],
+    "GaussianFoundations.Curve.Arithmetic.primeCrossings": [
+      "GaussianModel/Foundations/Motives/Crossings/Main.lean",
+      170,
+      "context"
+    ],
+    "GaussianFoundations.Curve.IsBump.weil": [
+      "GaussianModel/Foundations/Orbits/Theorems.lean",
+      22,
+      "command"
+    ],
+    "GaussianFoundations.Curve.exists_orbit": [
+      "GaussianModel/Foundations/Orbits/Theorems.lean",
+      10,
+      "command"
+    ],
+    "GaussianFoundations.Curve.hasZeros": [
+      "GaussianModel/Foundations/Zeros/Main.lean",
+      126,
+      "context"
+    ],
+    "GaussianFoundations.Curve.weilInequality": [
+      "GaussianModel/Foundations/Orbits/Theorems.lean",
+      35,
+      "command"
+    ],
+    "GaussianFoundations.HeckeCharacters\u2082.riemannHypothesis": [
+      "GaussianModel/Foundations/Hecke/RealZeros.lean",
+      64,
+      "command"
+    ],
+    "GaussianFoundations.HeckeCharacters\u2082.zeta": [
+      "GaussianModel/Foundations/Hecke/Zeta.lean",
+      33,
+      "command"
+    ],
+    "GaussianFoundations.Integers.Theta.cover": [
+      "GaussianModel/Foundations/Integers/ThetaCode.lean",
+      55,
+      "command"
+    ],
+    "GaussianFoundations.Integers.exists_invariant": [
+      "GaussianModel/Foundations/Integers/ThetaCodeExistence.lean",
+      24,
+      "command"
+    ],
+    "GaussianFoundations.Integers.exists_level": [
+      "GaussianModel/Foundations/Integers/ThetaCodeExistence.lean",
+      71,
+      "command"
+    ],
+    "GaussianFoundations.Integers.fieldOfIntegers": [
+      "GaussianModel/Foundations/Integers/Main.lean",
+      40,
+      "command"
+    ],
+    "GaussianFoundations.Integers.instCoversAreCurvesOfLowTwistsOfTheoryOfThetaPeriodsOfCodeSymmetriesOfCodesHaveTestExtension": [
+      "GaussianModel/Foundations/Integers/Curves.lean",
+      51,
+      "context"
+    ],
+    "GaussianFoundations.Integers.instCurveTheory": [
+      "GaussianModel/Foundations/Integers/Main.lean",
+      32,
+      "context"
+    ],
+    "GaussianFoundations.Integers.instPrimeNumbers": [
+      "GaussianModel/Foundations/Integers/ThetaCodeExistence.lean",
+      62,
+      "context"
+    ],
+    "GaussianFoundations.Integers.instThetaIsCurve": [
+      "GaussianModel/Foundations/Integers/Curves.lean",
+      44,
+      "context"
+    ],
+    "GaussianFoundations.Join.weilBound": [
+      "GaussianModel/Foundations/Assembly/RiemannHypothesis.lean",
+      18,
+      "command"
+    ],
+    "GaussianFoundations.Main.hecke": [
+      "GaussianModel/Foundations/RiemannHypothesisAndCodes.lean",
+      11,
+      "command"
+    ],
+    "GaussianFoundations.Main.riemann": [
+      "GaussianModel/Foundations/RiemannHypothesisAndCodes.lean",
+      9,
+      "command"
+    ],
+    "GaussianFoundations.Moduli.exists_specZ": [
+      "GaussianModel/Foundations/Moduli/Integers/Smooth.lean",
+      56,
+      "command"
+    ],
+    "GaussianFoundations.Motives.Conductors.instAllPrimesOfLocalCrossings": [
+      "GaussianModel/Foundations/Motives/Conductors/Main.lean",
+      58,
+      "context"
+    ],
+    "GaussianFoundations.Motives.GaloisCurveConstruction.Spread.energy_eq": [
+      "GaussianModel/Foundations/Motives/GaloisCurves/Energy.lean",
+      67,
+      "command"
+    ],
+    "GaussianFoundations.Motives.GaloisCurveConstruction.exists_spectrum": [
+      "GaussianModel/Foundations/Motives/GaloisCurves/Energy.lean",
+      11,
+      "command"
+    ],
+    "GaussianFoundations.Motives.instAllCrossings": [
+      "GaussianModel/Foundations/Motives/Assembly/GaloisExtensions.lean",
+      11,
+      "context"
+    ],
+    "GaussianFoundations.Points.H1.IsCup": [
+      "GaussianModel/RationalPoints/Statement/Theorems.lean",
+      113,
+      "command"
+    ],
+    "GaussianFoundations.Points.H1.ZerosArePoints\u2082": [
+      "GaussianModel/RationalPoints/Statement/Theorems.lean",
+      142,
+      "command"
+    ],
+    "GaussianFoundations.Points.H1.theoremB_and_D": [
+      "GaussianModel/RationalPoints/Duality/Main.lean",
+      17,
+      "command"
+    ],
+    "GaussianFoundations.Points.Hardness.exists_large_theta_hasChains": [
+      "GaussianModel/Arakelov/Spectrum/Points/HardSubspaces/FlagsAndThetaCode.lean",
+      107,
+      "command"
+    ],
+    "GaussianFoundations.Points.ZerosArePoints": [
+      "GaussianModel/RationalPoints/Statement/Theorems.lean",
+      157,
+      "command"
+    ],
+    "GaussianFoundations.Points.exists_closed_curve": [
+      "GaussianModel/RationalPoints/Curves/Main.lean",
+      13,
+      "command"
+    ],
+    "GaussianFoundations.Points.exists_curve": [
+      "GaussianModel/RationalPoints/Curves/Main.lean",
+      42,
+      "command"
+    ],
+    "GaussianFoundations.Points.exists_hard": [
+      "GaussianModel/Arakelov/Spectrum/Points/HardSubspaces/Main.lean",
+      12,
+      "command"
+    ],
+    "GaussianFoundations.Points.hardExampleExists": [
+      "GaussianModel/Arakelov/Spectrum/Points/HardSubspaces/Main.lean",
+      17,
+      "command"
+    ],
+    "GaussianFoundations.Points.isExample": [
+      "GaussianModel/RationalPoints/Curves/Example.lean",
+      8,
+      "command"
+    ],
+    "GaussianFoundations.Points.main": [
+      "GaussianModel/RationalPoints/Main.lean",
+      10,
+      "command"
+    ],
+    "GaussianFoundations.Points.pointsAreZeros": [
+      "GaussianModel/RationalPoints/Duality/Main.lean",
+      33,
+      "command"
+    ],
+    "GaussianFoundations.Seed.Circ.machineClaim": [
+      "GaussianModel/Foundations/PlanarCrossing/Circuit/Main.lean",
+      97,
+      "command"
+    ],
+    "GaussianFoundations.Seed.Claim": [
+      "GaussianModel/Foundations/PlanarCrossing/Defs.lean",
+      39,
+      "command"
+    ],
+    "GaussianFoundations.Seed.Round.claim_of": [
+      "GaussianModel/Foundations/PlanarCrossing/Compression/Diagonal.lean",
+      58,
+      "command"
+    ],
+    "GaussianFoundations.Seed.claim": [
+      "GaussianModel/Foundations/PlanarCrossing/Main.lean",
+      17,
+      "command"
+    ],
+    "GaussianFoundations.Seed.packClaim": [
+      "GaussianModel/Foundations/PlanarCrossing/Packing/Main.lean",
+      109,
+      "command"
+    ],
+    "GaussianFoundations.Seed.sortClaim": [
+      "GaussianModel/Foundations/PlanarCrossing/SortingNetworks/Main.lean",
+      78,
+      "command"
+    ],
+    "GaussianFoundations.Seed.surfaceClaim": [
+      "GaussianModel/Foundations/PlanarCrossing/Surface/Main.lean",
+      135,
+      "context"
+    ],
+    "GaussianFoundations.SlidingFunctions.Consequences.instRiemann": [
+      "GaussianModel/Foundations/SlidingFunctions/Consequences/ExplicitFormulas.lean",
+      13,
+      "context"
+    ],
+    "GaussianFoundations.SlidingFunctions.Curves.exists_sharp": [
+      "GaussianModel/Foundations/SlidingFunctions/Curves/Covers.lean",
+      21,
+      "command"
+    ],
+    "GaussianFoundations.SlidingFunctions.Curves.exists_tower": [
+      "GaussianModel/Foundations/SlidingFunctions/Curves/Covers.lean",
+      81,
+      "command"
+    ],
+    "GaussianFoundations.SlidingFunctions.exists_ground": [
+      "GaussianModel/Foundations/SlidingFunctions/Curves/Main.lean",
+      15,
+      "command"
+    ],
+    "GaussianFoundations.SlidingFunctions.exists_ground_spectral": [
+      "GaussianModel/Foundations/SlidingFunctions/Curves/Main.lean",
+      7,
+      "command"
+    ],
+    "GaussianFoundations.SlidingFunctions.instCalculus": [
+      "GaussianModel/Foundations/SlidingFunctions/Systems/Calculus.lean",
+      6,
+      "context"
+    ],
+    "GaussianFoundations.Theta.exists_code": [
+      "GaussianModel/Foundations/Theta/Main.lean",
+      16,
+      "command"
+    ],
+    "GaussianFoundations.Theta.exists_code_of_level": [
+      "GaussianModel/Foundations/Theta/Main.lean",
+      33,
+      "command"
+    ],
+    "GaussianFoundations.Theta.exists_code_rat": [
+      "GaussianModel/Foundations/Theta/Main.lean",
+      25,
+      "command"
+    ],
+    "GaussianFoundations.Theta.weilBound": [
+      "GaussianModel/Foundations/Theta/Main.lean",
+      46,
+      "command"
+    ],
+    "GaussianFoundations.Theta.weilBound_of_flows": [
+      "GaussianModel/Foundations/Theta/WeilInequality.lean",
+      9,
+      "command"
+    ],
+    "GaussianFoundations.WeilBound.dirichlet": [
+      "GaussianModel/Foundations/Hecke/Main.lean",
+      16,
+      "command"
+    ],
+    "GaussianFoundations.WeilBound.residue_eq_zero": [
+      "GaussianModel/Foundations/Hecke/WeilInequality.lean",
+      129,
+      "command"
+    ],
+    "GaussianFoundations.WeilBound.riemannHypothesis": [
+      "GaussianModel/Foundations/Hecke/Main.lean",
+      23,
+      "command"
+    ],
+    "GaussianFoundations.WeilBound.zeta": [
+      "GaussianModel/Foundations/Hecke/Main.lean",
+      18,
+      "command"
+    ],
+    "GaussianFoundations.Zeros.riemann": [
+      "GaussianModel/Foundations/Zeros/RiemannZeta/RiemannHypothesisConsequences.lean",
+      6,
+      "command"
+    ],
+    "GaussianFoundations.codesGiveCurves": [
+      "GaussianModel/Foundations/CodesAndCurves/Main.lean",
+      42,
+      "command"
+    ],
+    "GaussianFoundations.codesGiveWeil": [
+      "GaussianModel/Foundations/Orbits/Main.lean",
+      11,
+      "command"
+    ],
+    "GaussianFoundations.instFirstChargedBitModelsExist": [
+      "GaussianModel/Foundations/Assembly/RiemannHypothesis.lean",
+      14,
+      "context"
+    ],
+    "GaussianVarieties.Fibre.perms_eq_zero": [
+      "GaussianModel/Varieties/Fibre/Main.lean",
+      9,
+      "command"
+    ],
+    "GaussianVarieties.Integral.exists_giant_family": [
+      "GaussianModel/Varieties/Contraction/IntegralPlaces/Main.lean",
+      100,
+      "command"
+    ],
+    "GaussianVarieties.Pascal.Tangents.alike_val": [
+      "GaussianModel/Varieties/Pascal/TangentLine.lean",
+      162,
+      "command"
+    ],
+    "GaussianVarieties.Pascal.Tangents.exists_invariant": [
+      "GaussianModel/Varieties/Pascal/TangentLineInvariants.lean",
+      49,
+      "command"
+    ],
+    "GaussianVarieties.Pascal.Tangents.sameType": [
+      "GaussianModel/Varieties/Pascal/TangentLineInvariants.lean",
+      44,
+      "command"
+    ],
+    "GaussianVarieties.Pascal.Tangents.tendsto_meet": [
+      "GaussianModel/Varieties/Pascal/TangentLine.lean",
+      189,
+      "command"
+    ],
+    "GaussianVarieties.Pascal.carry": [
+      "GaussianModel/Varieties/Pascal/GaloisScaleAction.lean",
+      203,
+      "command"
+    ],
+    "GaussianVarieties.Pascal.carry._proof_1": [
+      "GaussianModel/Varieties/Pascal/GaloisScaleAction.lean",
+      203,
+      "parent"
+    ],
+    "GaussianVarieties.Pascal.check_lucas": [
+      "GaussianModel/Varieties/Pascal/Lucas.lean",
+      81,
+      "command"
+    ],
+    "GaussianVarieties.Pascal.congruent_packing": [
+      "GaussianModel/Varieties/Pascal/LineCongruence.lean",
+      74,
+      "command"
+    ],
+    "GaussianVarieties.Pascal.eventually_generic_place": [
+      "GaussianModel/Varieties/Contraction/IntegralPlaces/LargePlaces.lean",
+      46,
+      "command"
+    ],
+    "GaussianVarieties.Pascal.eventually_place": [
+      "GaussianModel/Varieties/Pascal/LargePlaceTypeLimit.lean",
+      182,
+      "command"
+    ],
+    "GaussianVarieties.Pascal.exists_first": [
+      "GaussianModel/Varieties/Pascal/Tripods.lean",
+      106,
+      "command"
+    ],
+    "GaussianVarieties.Pascal.exists_moduli": [
+      "GaussianModel/Varieties/Pascal/LargePlaceTypeLimit.lean",
+      15,
+      "command"
+    ],
+    "GaussianVarieties.Pascal.lucas_mul": [
+      "GaussianModel/Varieties/Pascal/Lucas.lean",
+      71,
+      "command"
+    ],
+    "GaussianVarieties.Pascal.meet_moved": [
+      "GaussianModel/Varieties/Pascal/GaloisScaleAction.lean",
+      119,
+      "command"
+    ],
+    "GaussianVarieties.Pascal.sameType_shifted": [
+      "GaussianModel/Varieties/Pascal/GaloisScaleAction.lean",
+      199,
+      "command"
+    ],
+    "GaussianVarieties.Pascal.tendsto_finiteLine": [
+      "GaussianModel/Varieties/Pascal/LargePlaceTypeLimit.lean",
+      205,
+      "command"
+    ],
+    "GaussianVarieties.Pascal.theta_le": [
+      "GaussianModel/Varieties/Pascal/TangentLineInvariants.lean",
+      82,
+      "command"
+    ],
+    "GaussianVarieties.Pascal.theta_le_invariants": [
+      "GaussianModel/Varieties/Pascal/TangentLineInvariants.lean",
+      73,
+      "command"
+    ],
+    "GaussianVarieties.Pascal.thick_translate": [
+      "GaussianModel/Varieties/Pascal/GaloisScaleAction.lean",
+      253,
+      "command"
+    ],
+    "GaussianVarieties.Pascal.translate": [
+      "GaussianModel/Varieties/Pascal/GaloisScaleAction.lean",
+      205,
+      "command"
+    ],
+    "GaussianVarieties.Weil.acts": [
+      "GaussianModel/Varieties/WeilCohomology/Main.lean",
+      21,
+      "command"
+    ],
+    "GeneralLinearForms.Cuspidal.s_extra": [
+      "AutomorphicForms/GeneralLinear/NumberFields/AutomorphicForms/Cuspidality/ChebotarevFiniteImages.lean",
+      9,
+      "command"
+    ],
+    "GeneralLinearForms.Deligne.ArtinMapAndLocalConstantLaws.model": [
+      "AutomorphicForms/GeneralLinear/NumberFields/LFunctions/DeligneLanglandsConstants/GoodFieldRules.lean",
+      19,
+      "command"
+    ],
+    "GeneralLinearForms.Deligne.s_laws": [
+      "AutomorphicForms/GeneralLinear/NumberFields/ClassFieldTheory/LocalArtinMap/ReciprocityLaws.lean",
+      118,
+      "command"
+    ],
+    "GeneralLinearForms.Descent.s_pre": [
+      "AutomorphicForms/GeneralLinear/NumberFields/AutomorphicForms/PotentialAutomorphy/Preliminaries.lean",
+      11,
+      "command"
+    ],
+    "GeneralLinearForms.Descent.toCore": [
+      "AutomorphicForms/GeneralLinear/NumberFields/AutomorphicForms/PotentialAutomorphy/FromGeometry.lean",
+      17,
+      "command"
+    ],
+    "GeneralLinearForms.EpsilonFactors\u2082.equal": [
+      "AutomorphicForms/GeneralLinear/NumberFields/LFunctions/RootNumber/Theorem.lean",
+      25,
+      "command"
+    ],
+    "GeneralLinearForms.EpsilonFactors\u2082.one": [
+      "AutomorphicForms/GeneralLinear/NumberFields/LFunctions/Conductor/Theorem.lean",
+      19,
+      "command"
+    ],
+    "GeneralLinearForms.EpsilonFactors\u2082.s_cross": [
+      "AutomorphicForms/GeneralLinear/NumberFields/LFunctions/Conductor/MeasureAndSpectrum.lean",
+      13,
+      "command"
+    ],
+    "GeneralLinearForms.Footing.second": [
+      "AutomorphicForms/GeneralLinear/NumberFields/Parts/Footing.lean",
+      13,
+      "command"
+    ],
+    "GeneralLinearForms.GoodFieldModel.Stage.built": [
+      "AutomorphicForms/GeneralLinear/NumberFields/Statements/Complements/ModelExistence.lean",
+      13,
+      "command"
+    ],
+    "GeneralLinearForms.GoodFieldModel.s_hecke": [
+      "AutomorphicForms/GeneralLinear/NumberFields/AutomorphicForms/GoodFieldLocal/HeckeCharacters.lean",
+      55,
+      "command"
+    ],
+    "GeneralLinearForms.Langlands.Cover.oneGroup": [
+      "AutomorphicForms/GeneralLinear/NumberFields/GaloisRepresentations/LanglandsGroupCovers/Main.lean",
+      194,
+      "command"
+    ],
+    "GeneralLinearForms.Langlands.Cover.oneGroup\u2082": [
+      "AutomorphicForms/GeneralLinear/NumberFields/GaloisRepresentations/LanglandsGroupCovers/EmbeddingsTheorem.lean",
+      15,
+      "command"
+    ],
+    "GeneralLinearForms.Langlands.completedLFunctionComparison_of_transfers": [
+      "AutomorphicForms/GeneralLinear/NumberFields/GaloisRepresentations/LanglandsGroupLocalParameters/FromTransfers.lean",
+      4,
+      "command"
+    ],
+    "GeneralLinearForms.Langlands.langlandsGroup": [
+      "AutomorphicForms/GeneralLinear/NumberFields/GaloisRepresentations/LanglandsGroupLocalParameters/Main.lean",
+      26,
+      "command"
+    ],
+    "GeneralLinearForms.Langlands.tied": [
+      "AutomorphicForms/GeneralLinear/NumberFields/GaloisRepresentations/LanglandsGroupLocalParameters/Main.lean",
+      11,
+      "command"
+    ],
+    "GeneralLinearForms.Link.BettiHodgeNumbers.betti": [
+      "AutomorphicForms/GeneralLinear/NumberFields/Motives/BettiHodgeNumbers/Main.lean",
+      37,
+      "command"
+    ],
+    "GeneralLinearForms.Link.BettiHodgeNumbers.s_cls": [
+      "AutomorphicForms/GeneralLinear/NumberFields/Motives/BettiHodgeNumbers/ClassesOfForms.lean",
+      110,
+      "command"
+    ],
+    "GeneralLinearForms.Link.LFunctionPoles\u2082.labelled": [
+      "AutomorphicForms/GeneralLinear/NumberFields/LFunctions/Poles/LabelledModel.lean",
+      25,
+      "command"
+    ],
+    "GeneralLinearForms.Link.ST.Two.exists_hecke": [
+      "AutomorphicForms/GeneralLinear/NumberFields/AutomorphicForms/SatoTate/IrreducibleCovers.lean",
+      21,
+      "command"
+    ],
+    "GeneralLinearForms.Link.ST.joinTwo": [
+      "AutomorphicForms/GeneralLinear/NumberFields/AutomorphicForms/SatoTate/Main.lean",
+      24,
+      "command"
+    ],
+    "GeneralLinearForms.Link.ST.rankTwo_of": [
+      "AutomorphicForms/GeneralLinear/NumberFields/AutomorphicForms/SatoTate/RankTwo.lean",
+      51,
+      "command"
+    ],
+    "GeneralLinearForms.Link.ST.steps": [
+      "AutomorphicForms/GeneralLinear/NumberFields/AutomorphicForms/SatoTate/Main.lean",
+      15,
+      "command"
+    ],
+    "GeneralLinearForms.Link.Standard": [
+      "AutomorphicForms/GeneralLinear/NumberFields/LFunctions/RiemannHypothesis/GrandRiemannHypothesisStatement.lean",
+      30,
+      "command"
+    ],
+    "GeneralLinearForms.Link.joinVarietiesHodge": [
+      "AutomorphicForms/GeneralLinear/NumberFields/Motives/BettiHodgeNumbers/Main.lean",
+      46,
+      "command"
+    ],
+    "GeneralLinearForms.Link.varietiesAreAlgebraic": [
+      "AutomorphicForms/GeneralLinear/NumberFields/Motives/VarietiesAutomorphy/Algebraicity.lean",
+      9,
+      "command"
+    ],
+    "GeneralLinearForms.Link.varietiesParameterHodge": [
+      "AutomorphicForms/GeneralLinear/NumberFields/Motives/BettiHodgeNumbers/Main.lean",
+      42,
+      "command"
+    ],
+    "GeneralLinearForms.Local.s_usual": [
+      "AutomorphicForms/GeneralLinear/NumberFields/AutomorphicForms/LocalParameters/MapsToGaloisGroup.lean",
+      47,
+      "command"
+    ],
+    "GeneralLinearForms.Main.OnSoluble": [
+      "AutomorphicForms/GeneralLinear/EveryPlace/Statement.lean",
+      479,
+      "command"
+    ],
+    "GeneralLinearForms.Main.SelbergClass": [
+      "AutomorphicForms/GeneralLinear/EveryPlace/Statement.lean",
+      466,
+      "command"
+    ],
+    "GeneralLinearForms.MainStatements\u2082.Built": [
+      "AutomorphicForms/GeneralLinear/NumberFields/Statements/Complements/Basic.lean",
+      15,
+      "command"
+    ],
+    "GeneralLinearForms.MainStatements\u2082.CuspidalRep.roots": [
+      "AutomorphicForms/GeneralLinear/NumberFields/Statements/Representations/Statement.lean",
+      90,
+      "command"
+    ],
+    "GeneralLinearForms.MainStatements\u2082.GoodField\u2082.s_variety": [
+      "AutomorphicForms/GeneralLinear/NumberFields/Statements/RepresentationsGoodField/Varieties.lean",
+      65,
+      "command"
+    ],
+    "GeneralLinearForms.MainStatements\u2082.IsLFactor": [
+      "AutomorphicForms/GeneralLinear/NumberFields/Statements/Representations/Statement.lean",
+      68,
+      "command"
+    ],
+    "GeneralLinearForms.MainStatements\u2082.IsQuotient": [
+      "AutomorphicForms/GeneralLinear/NumberFields/Statements/Representations/Statement.lean",
+      66,
+      "command"
+    ],
+    "GeneralLinearForms.MainStatements\u2082.Isobaric.roots": [
+      "AutomorphicForms/GeneralLinear/NumberFields/Statements/Representations/Statement.lean",
+      117,
+      "command"
+    ],
+    "GeneralLinearForms.MainStatements\u2082.LanglandsGroupUniqueness.abelian": [
+      "AutomorphicForms/GeneralLinear/NumberFields/Statements/LanglandsGroup/Uniqueness.lean",
+      104,
+      "command"
+    ],
+    "GeneralLinearForms.MainStatements\u2082.Params.Bridge.sources": [
+      "AutomorphicForms/GeneralLinear/NumberFields/Statements/Parameters/Theorem.lean",
+      94,
+      "command"
+    ],
+    "GeneralLinearForms.MainStatements\u2082.Params.shape": [
+      "AutomorphicForms/GeneralLinear/NumberFields/Statements/Parameters/Theorem.lean",
+      200,
+      "command"
+    ],
+    "GeneralLinearForms.MainStatements\u2082.Scene.parametric": [
+      "AutomorphicForms/GeneralLinear/NumberFields/Statements/Representations/Model.lean",
+      24,
+      "command"
+    ],
+    "GeneralLinearForms.MainStatements\u2082.Shifted.roots": [
+      "AutomorphicForms/GeneralLinear/NumberFields/Statements/Representations/Statement.lean",
+      283,
+      "command"
+    ],
+    "GeneralLinearForms.MainStatements\u2082.Var.core": [
+      "AutomorphicForms/GeneralLinear/NumberFields/Statements/Representations/Varieties.lean",
+      17,
+      "command"
+    ],
+    "GeneralLinearForms.MainStatements\u2082.glue": [
+      "AutomorphicForms/GeneralLinear/NumberFields/Statements/Representations/Steps.lean",
+      143,
+      "command"
+    ],
+    "GeneralLinearForms.MainStatements\u2082.goodOf": [
+      "AutomorphicForms/GeneralLinear/NumberFields/Statements/RepresentationsGoodField/Theorem.lean",
+      12,
+      "command"
+    ],
+    "GeneralLinearForms.MainStatements\u2082.moreShape": [
+      "AutomorphicForms/GeneralLinear/NumberFields/Statements/Complements/Theorem.lean",
+      25,
+      "command"
+    ],
+    "GeneralLinearForms.MainStatements\u2082.representations_theorem_of_transfers": [
+      "AutomorphicForms/GeneralLinear/NumberFields/Statements/Representations/Theorem.lean",
+      21,
+      "command"
+    ],
+    "GeneralLinearForms.MainStatements\u2082.s_riemann": [
+      "AutomorphicForms/GeneralLinear/NumberFields/Statements/Representations/RiemannHypothesis.lean",
+      60,
+      "command"
+    ],
+    "GeneralLinearForms.MainStatements\u2082.s_scene": [
+      "AutomorphicForms/GeneralLinear/NumberFields/Statements/Representations/Model.lean",
+      55,
+      "command"
+    ],
+    "GeneralLinearForms.MainStatements\u2082.s_variety": [
+      "AutomorphicForms/GeneralLinear/NumberFields/Statements/Representations/Varieties.lean",
+      50,
+      "command"
+    ],
+    "GeneralLinearForms.MainStatements\u2082.theorem_and_complements_of_transfers": [
+      "AutomorphicForms/GeneralLinear/NumberFields/Statements/Complements/Theorem.lean",
+      31,
+      "command"
+    ],
+    "GeneralLinearForms.MainStatements\u2082.world": [
+      "AutomorphicForms/GeneralLinear/NumberFields/Statements/Complements/ModelExistence.lean",
+      96,
+      "command"
+    ],
+    "GeneralLinearForms.MainTheorems\u2083.all_number_fields_of_transfers": [
+      "AutomorphicForms/GeneralLinear/NumberFields/Statements/AllNumberFields/FromTransfers.lean",
+      4,
+      "command"
+    ],
+    "GeneralLinearForms.MainTheorems\u2083.core": [
+      "AutomorphicForms/GeneralLinear/NumberFields/Statements/AllNumberFields/Composition.lean",
+      15,
+      "command"
+    ],
+    "GeneralLinearForms.MainTheorems\u2083.model": [
+      "AutomorphicForms/GeneralLinear/NumberFields/Statements/AllNumberFields/Composition.lean",
+      36,
+      "command"
+    ],
+    "GeneralLinearForms.MainTheorems\u2083.parametric": [
+      "AutomorphicForms/GeneralLinear/NumberFields/Statements/AllNumberFields/FromLocalConstants.lean",
+      20,
+      "command"
+    ],
+    "GeneralLinearForms.MainTheorems\u2083.partial_all_number_fields_of_transfers": [
+      "AutomorphicForms/GeneralLinear/NumberFields/Statements/AllNumberFields/PartialFromTransfers.lean",
+      6,
+      "command"
+    ],
+    "GeneralLinearForms.MainTheorems\u2083.result": [
+      "AutomorphicForms/GeneralLinear/NumberFields/Statements/AllNumberFields/FromPotentialAutomorphy.lean",
+      4,
+      "command"
+    ],
+    "GeneralLinearForms.MainTheorems\u2083.result_of": [
+      "AutomorphicForms/GeneralLinear/NumberFields/Statements/AllNumberFields/FromLocalConstants.lean",
+      52,
+      "command"
+    ],
+    "GeneralLinearForms.MainTheorems\u2083.result\u2080": [
+      "AutomorphicForms/GeneralLinear/NumberFields/Statements/AllNumberFields/FromLocalConstants.lean",
+      50,
+      "command"
+    ],
+    "GeneralLinearForms.Reciprocity.existence": [
+      "Reciprocity/AllWeights/GaloisRepresentations/AutomorphicToGalois/Existence.lean",
+      14,
+      "command"
+    ],
+    "GeneralLinearForms.Reciprocity.infinitesimalCharacterClaim_of_transfers": [
+      "AutomorphicForms/GeneralLinear/NumberFields/GaloisRepresentations/Reciprocity/Existence.lean",
+      4,
+      "command"
+    ],
+    "GeneralLinearForms.Reciprocity.weak": [
+      "AutomorphicForms/GeneralLinear/NumberFields/GaloisRepresentations/Reciprocity/AlmostAllPlaces.lean",
+      30,
+      "command"
+    ],
+    "GeneralLinearForms.Reciprocity.weak_of_result": [
+      "AutomorphicForms/GeneralLinear/NumberFields/GaloisRepresentations/Reciprocity/AlmostAllPlaces.lean",
+      10,
+      "command"
+    ],
+    "GeneralLinearForms.SatakeSystemBackground.eulerFactorPolynomial": [
+      "AutomorphicForms/GeneralLinear/EveryPlace/Statement.lean",
+      184,
+      "command"
+    ],
+    "GeneralLinearForms.main": [
+      "AutomorphicForms/GeneralLinear/EveryPlace/Theorem.lean",
+      6,
+      "command"
+    ],
+    "GrothendieckKatz.grothendieck": [
+      "PCurvature/GrothendieckKatz/Final.lean",
+      6,
+      "command"
+    ],
+    "GrothendieckKatz.grothendieck_of_line": [
+      "PCurvature/GrothendieckKatz/Top.lean",
+      17,
+      "command"
+    ],
+    "LanglandsGroupTheory.AnyScale.eventually_isTheta": [
+      "GaussianModel/LanglandsGroup/Models/Scale/Theta/Rescaling.lean",
+      14,
+      "command"
+    ],
+    "LanglandsGroupTheory.AnyScale.exists_ground": [
+      "GaussianModel/LanglandsGroup/Models/Scale/CodesOfRescaling.lean",
+      39,
+      "command"
+    ],
+    "LanglandsGroupTheory.AnyScale.exists_rate": [
+      "GaussianModel/LanglandsGroup/Models/Scale/CodesOfRescaling.lean",
+      27,
+      "command"
+    ],
+    "LanglandsGroupTheory.Countable.countable_covers": [
+      "GaussianModel/LanglandsGroup/CountableCovers/Main.lean",
+      140,
+      "command"
+    ],
+    "LanglandsGroupTheory.Countable.instCountablyMany": [
+      "GaussianModel/LanglandsGroup/CountableCovers/Main.lean",
+      163,
+      "context"
+    ],
+    "LanglandsGroupTheory.Countable.instNonemptyCrossings": [
+      "GaussianModel/LanglandsGroup/CountableCovers/PullbackEnergy.lean",
+      27,
+      "context"
+    ],
+    "LanglandsGroupTheory.Equipped.exists_origin": [
+      "GaussianModel/LanglandsGroup/Models/MatrixModel.lean",
+      32,
+      "command"
+    ],
+    "LanglandsGroupTheory.Equipped.reaches_traces": [
+      "GaussianModel/LanglandsGroup/Models/GL2.lean",
+      38,
+      "command"
+    ],
+    "LanglandsGroupTheory.Low.Twists.exists_low": [
+      "GaussianModel/LanglandsGroup/LowPoint/Existence.lean",
+      14,
+      "command"
+    ],
+    "LanglandsGroupTheory.Main.theorem4": [
+      "GaussianModel/LanglandsGroup/TransferCountabilityGerms.lean",
+      19,
+      "command"
+    ],
+    "LanglandsGroupTheory.Primes.IsPrime.exists_frobenius": [
+      "GaussianModel/LanglandsGroup/PrimeDivisors/Main.lean",
+      37,
+      "command"
+    ],
+    "LanglandsGroupTheory.Primes.instKeepsPrimes": [
+      "GaussianModel/LanglandsGroup/PrimeDivisors/Main.lean",
+      52,
+      "context"
+    ],
+    "LanglandsGroupTheory.Split.instHasSteadyGenerators": [
+      "GaussianModel/LanglandsGroup/SplitPrimes/Main.lean",
+      37,
+      "context"
+    ],
+    "LanglandsGroupTheory.Worlds.datum_induction": [
+      "GaussianModel/LanglandsGroup/Models/NumberFieldDatum.lean",
+      70,
+      "command"
+    ],
+    "LanglandsGroupTheory.constantsDecide": [
+      "GaussianModel/LanglandsGroup/Tangent/Main.lean",
+      32,
+      "command"
+    ],
+    "LanglandsGroupTheory.exists_equipped": [
+      "GaussianModel/LanglandsGroup/Models/MatrixModel.lean",
+      22,
+      "command"
+    ],
+    "LanglandsGroupTheory.exists_frobenius": [
+      "GaussianModel/LanglandsGroup/Group/FrobeniusExistence.lean",
+      115,
+      "command"
+    ],
+    "LanglandsGroupTheory.exists_keepsFlow": [
+      "GaussianModel/LanglandsGroup/Tangent/Embedding.lean",
+      21,
+      "command"
+    ],
+    "LanglandsGroupTheory.exists_low": [
+      "GaussianModel/LanglandsGroup/LowPoint/Existence.lean",
+      75,
+      "command"
+    ],
+    "LanglandsGroupTheory.frob": [
+      "GaussianModel/LanglandsGroup/Group/FrobeniusExistence.lean",
+      120,
+      "command"
+    ],
+    "LanglandsGroupTheory.represents_cuspForm": [
+      "GaussianModel/LanglandsGroup/AutomorphicForms/GL2.lean",
+      13,
+      "command"
+    ],
+    "LocalCoefficients.Loc.WeilGroupRankOne.psi": [
+      "Functoriality/SmallRank/PadicGroups/LocalLanglandsRankOne/GaloisSide.lean",
+      16,
+      "command"
+    ],
+    "LocalCoefficients.Loc.tate11": [
+      "Functoriality/SmallRank/PadicGroups/LocalLanglandsRankOne/TateZetaIntegrals.lean",
+      184,
+      "command"
+    ],
+    "LocalCoefficients.ps_all": [
+      "Functoriality/SmallRank/PadicGroups/LocalLanglandsRankOne/OneDimensionalAlgebra.lean",
+      1055,
+      "command"
+    ],
+    "LocalCoefficients.tate11": [
+      "Functoriality/SmallRank/PadicGroups/LocalLanglandsRankOne/OneDimensionalAlgebra.lean",
+      791,
+      "command"
+    ],
+    "LocalCorrespondence.Fin1.MOD_of_RR": [
+      "Reciprocity/RegularWeight/GaloisRepresentations/LocalGlobal/WeilDeligneTwists.lean",
+      1168,
+      "command"
+    ],
+    "LocalCorrespondence.Fin1.auxiliary_local_property\u2082": [
+      "Reciprocity/RegularWeight/GaloisRepresentations/LocalGlobal/WeilDeligneTwists.lean",
+      1165,
+      "command"
+    ],
+    "LocalCorrespondence.HenniartUniqueness": [
+      "Reciprocity/RegularWeight/PadicGroups/LocalLanglands/Statement.lean",
+      201,
+      "command"
+    ],
+    "LocalCorrespondence.LLC": [
+      "Reciprocity/RegularWeight/PadicGroups/LocalLanglands/Statement.lean",
+      213,
+      "command"
+    ],
+    "LocalCorrespondence.LocalFieldModel.fl": [
+      "Reciprocity/RegularWeight/PadicGroups/LocalLanglands/Models.lean",
+      32,
+      "command"
+    ],
+    "LocalCorrespondence.LocalFieldModel.fl._proof_4": [
+      "Reciprocity/RegularWeight/PadicGroups/LocalLanglands/Models.lean",
+      32,
+      "parent"
+    ],
+    "LocalCorrespondence.LocalFieldModel.par": [
+      "Reciprocity/RegularWeight/PadicGroups/LocalLanglands/Models.lean",
+      43,
+      "command"
+    ],
+    "LocalCorrespondence.MOD_of_supercuspidalCorrespondenceExists": [
+      "Reciprocity/RegularWeight/GaloisRepresentations/LocalGlobal/WeilDeligneTwists.lean",
+      1179,
+      "command"
+    ],
+    "LocalCorrespondence.ParameterLFactorCompat": [
+      "Reciprocity/RegularWeight/PadicGroups/LocalLanglands/Models.lean",
+      72,
+      "command"
+    ],
+    "LocalCorrespondence.Rec": [
+      "Reciprocity/RegularWeight/PadicGroups/LocalLanglands/Statement.lean",
+      175,
+      "command"
+    ],
+    "LocalCorrespondence.WD": [
+      "Reciprocity/RegularWeight/PadicGroups/LocalLanglands/Statement.lean",
+      40,
+      "command"
+    ],
+    "LocalCorrespondence.WD.IsTensorProductWD": [
+      "Reciprocity/RegularWeight/PadicGroups/LocalLanglands/Statement.lean",
+      54,
+      "command"
+    ],
+    "LocalCorrespondence.WD.Iso": [
+      "Reciprocity/RegularWeight/PadicGroups/LocalLanglands/Statement.lean",
+      53,
+      "command"
+    ],
+    "LocalCorrespondence.WD.Unr": [
+      "Reciprocity/RegularWeight/PadicGroups/LocalLanglands/Statement.lean",
+      76,
+      "command"
+    ],
+    "LocalCorrespondence.WD.WeilDeligneLFactorInv": [
+      "Reciprocity/RegularWeight/PadicGroups/LocalLanglands/Statement.lean",
+      80,
+      "command"
+    ],
+    "LocalCorrespondence.WD.rel": [
+      "Reciprocity/RegularWeight/PadicGroups/LocalLanglands/Statement.lean",
+      45,
+      "context"
+    ],
+    "LocalCorrespondence.dic": [
+      "Reciprocity/RegularWeight/GaloisRepresentations/LocalGlobal/WeilDeligneTwists.lean",
+      1176,
+      "command"
+    ],
+    "LocalCorrespondence.henniart": [
+      "Reciprocity/RegularWeight/PadicGroups/LocalLanglands/HenniartEpsilonFactors.lean",
+      691,
+      "command"
+    ],
+    "LocalCorrespondence.henniart_second_aux_statement_of_compat": [
+      "Reciprocity/RegularWeight/PadicGroups/LocalLanglands/HenniartEpsilonFactors.lean",
+      505,
+      "command"
+    ],
+    "LocalCorrespondence.llc_of_GA1": [
+      "Functoriality/Statements/Assembly/LocalLanglands/Main.lean",
+      5,
+      "command"
+    ],
+    "LocalCorrespondence.local_langlands_of_supercuspidal_correspondence": [
+      "Reciprocity/RegularWeight/GaloisRepresentations/LocalGlobal/WeilDeligneTwists.lean",
+      1185,
+      "command"
+    ],
+    "LocalLanglandsTheory.ConjugatesUnderAutComplex.newVector": [
+      "Reciprocity/LocalLanglands/Conjugates/NewVector.lean",
+      9,
+      "command"
+    ],
+    "LocalLanglandsTheory.ConjugatesUnderAutComplex.parameters": [
+      "Reciprocity/LocalLanglands/Conjugates/Parameters.lean",
+      52,
+      "command"
+    ],
+    "LocalLanglandsTheory.LocalFactorsConductors.result_of": [
+      "Reciprocity/LocalLanglands/LocalFactors/Main.lean",
+      11,
+      "command"
+    ],
+    "LocalLanglandsTheory.LocalFactorsConductors.s_conductors": [
+      "Reciprocity/LocalLanglands/LocalFactors/Conductors.lean",
+      20,
+      "command"
+    ],
+    "Maass.HardSubspace\u2082.MatrixWeightRulesCost.instHasCostBitMergeColengthBound": [
+      "GaussianModel/MaassForms/HardSubspace/Cost/Main.lean",
+      92,
+      "context"
+    ],
+    "Maass.Legs.Frozen.exists_place": [
+      "GaussianModel/MaassForms/TwoLegs/FixedLeg/ConstantOnOrbits.lean",
+      100,
+      "command"
+    ],
+    "Maass.Legs.Frozen.instRiemann_gaussianModel": [
+      "GaussianModel/MaassForms/TwoLegs/FixedLeg/ConstantOnOrbits.lean",
+      98,
+      "command"
+    ],
+    "MainClauses.AbelianCuspForms.numberFieldArithmeticProperties_holds": [
+      "Results/Clauses/AbelianVarieties/Assembly/Chebotarev.lean",
+      18,
+      "command"
+    ],
+    "MainClauses.AbelianCuspForms.theorem1_of_faltings": [
+      "Results/Clauses/AbelianVarieties/Assembly/MainFromFaltings.lean",
+      8,
+      "command"
+    ],
+    "MainClauses.AbelianCuspForms.theorem1_of_premises": [
+      "Results/Clauses/AbelianVarieties/Assembly/Main.lean",
+      12,
+      "command"
+    ],
+    "MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw.DeRham.Fontaine.exists_deRhamRing": [
+      "AnabelianGeometry/ReciprocityLaw/DeRham/RingFontaine.lean",
+      61,
+      "command"
+    ],
+    "MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw.DeRham.deRhamRing_holds": [
+      "AnabelianGeometry/ReciprocityLaw/DeRham/HypothesesProved.lean",
+      11,
+      "command"
+    ],
+    "MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw.DeRham.exists_deRhamRing": [
+      "AnabelianGeometry/ReciprocityLaw/DeRham/RingExistence.lean",
+      16,
+      "command"
+    ],
+    "MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw.bothCasesOccur": [
+      "AnabelianGeometry/ReciprocityLaw/Main.lean",
+      34,
+      "command"
+    ],
+    "MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw.entirenessCriterion": [
+      "AnabelianGeometry/ReciprocityLaw/EntirenessMain.lean",
+      9,
+      "command"
+    ],
+    "MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw.galoisSteps": [
+      "AnabelianGeometry/ReciprocityLaw/GaloisRepresentations/Unconditional.lean",
+      8,
+      "command"
+    ],
+    "MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw.lawWithoutRamification": [
+      "AnabelianGeometry/ReciprocityLaw/StrongMain.lean",
+      16,
+      "command"
+    ],
+    "MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw.localToGlobal": [
+      "AnabelianGeometry/ReciprocityLaw/LocalToGlobalMain.lean",
+      17,
+      "command"
+    ],
+    "MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw.onePlaceCriterion": [
+      "AnabelianGeometry/ReciprocityLaw/StrongMain.lean",
+      19,
+      "command"
+    ],
+    "MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw.purity_and_riemann_hypothesis": [
+      "AnabelianGeometry/ReciprocityLaw/GaloisRepresentations/ModularityHypotheses.lean",
+      11,
+      "command"
+    ],
+    "MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw.weights_zero_one_iff_abelian_varieties": [
+      "AnabelianGeometry/ReciprocityLaw/GaloisRepresentations/ModularityHypotheses.lean",
+      13,
+      "command"
+    ],
+    "MainClauses.AnabelianReciprocity.Forms.HyperbolicCurveLGroup.Ihara.surjectiveForSomeMarking": [
+      "AnabelianGeometry/TeichmullerForms/Ihara/Action.lean",
+      81,
+      "command"
+    ],
+    "MainClauses.AnabelianReciprocity.Forms.HyperbolicCurveLGroup.IharaIsomorphism": [
+      "AnabelianGeometry/TeichmullerForms/Ihara/Statement.lean",
+      7,
+      "command"
+    ],
+    "MainClauses.AnabelianReciprocity.Forms.HyperbolicCurveLGroup.iharaIsomorphism": [
+      "AnabelianGeometry/TeichmullerForms/Ihara/IharaIsomorphism.lean",
+      9,
+      "command"
+    ],
+    "MainClauses.AnabelianReciprocity.Tower.Forms.satisfiesTate": [
+      "AnabelianGeometry/CoveringTowers/Forms/Tate.lean",
+      8,
+      "command"
+    ],
+    "MainClauses.AnabelianReciprocity.Tower.Lifting.exists_lift": [
+      "AnabelianGeometry/CoveringTowers/LiftingMain.lean",
+      32,
+      "command"
+    ],
+    "MainClauses.AnabelianReciprocity.Tower.Lifting.isomorphic": [
+      "AnabelianGeometry/CoveringTowers/LiftingMain.lean",
+      55,
+      "command"
+    ],
+    "MainClauses.AnabelianReciprocity.Tower.deRhamCriterion": [
+      "AnabelianGeometry/CoveringTowers/Forms/Conclusion.lean",
+      29,
+      "command"
+    ],
+    "MainClauses.AnabelianReciprocity.Tower.deRhamCriterion_of": [
+      "AnabelianGeometry/CoveringTowers/Forms/DeRham.lean",
+      8,
+      "command"
+    ],
+    "MainClauses.AnabelianReciprocity.Tower.eigenformTheorem": [
+      "AnabelianGeometry/CoveringTowers/Forms/Conclusion.lean",
+      13,
+      "command"
+    ],
+    "MainClauses.AnabelianReciprocity.Tower.liftingTheorem": [
+      "AnabelianGeometry/CoveringTowers/LiftingMain.lean",
+      63,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.AbelGeometry.Clauses": [
+      "Results/AllFields/AbelianVarieties/Statement.lean",
+      70,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.AbelGeometry.Local.monodromy": [
+      "Results/AllFields/AbelianVarieties/InertiaAndWeights.lean",
+      45,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.AbelGeometry.Pairs": [
+      "Results/AllFields/AbelianVarieties/Statement.lean",
+      53,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.AbelGeometry.Reduction": [
+      "Results/AllFields/AbelianVarieties/Statement.lean",
+      25,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.AbelGeometry.result": [
+      "Results/AllFields/AbelianVarieties/Main.lean",
+      18,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.AbelGeometry.st_local": [
+      "Results/AllFields/AbelianVarieties/InertiaAndWeights.lean",
+      56,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.AbelianModularity.norm_sat": [
+      "Results/Clauses/AbelianVarieties/Modularity/CuspForms.lean",
+      42,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.AbelianModularity.result": [
+      "Results/Clauses/AbelianVarieties/Modularity/Main.lean",
+      15,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.AbelianModularity.st_system": [
+      "Results/Clauses/AbelianVarieties/Modularity/WeilPolynomialFamily.lean",
+      110,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.AbelianModularity.st_weil": [
+      "Results/Clauses/AbelianVarieties/Modularity/CuspForms.lean",
+      176,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.AllSums.BorelJacquetCompatibility": [
+      "Results/AllFields/Covers/BorelJacquetStatement.lean",
+      9,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.AllSums.Cover.cuspForms": [
+      "Results/AllFields/Covers/CuspForms.lean",
+      34,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.AllSums.Cover.forms": [
+      "Results/AllFields/Covers/CuspForms.lean",
+      29,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.AllSums.Covers": [
+      "Results/AllFields/Covers/Statement.lean",
+      126,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.AllSums.CuspForms": [
+      "Results/AllFields/Covers/Statement.lean",
+      114,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.AllSums.Groups": [
+      "Results/AllFields/Covers/Statement.lean",
+      120,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.AllSums.Matches": [
+      "Results/AllFields/Covers/Statement.lean",
+      112,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.AllSums.borelJacquetCompatibility_holds": [
+      "Results/AllFields/Covers/BorelJacquetMain.lean",
+      9,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.AllSums.covers": [
+      "Results/AllFields/Covers/Main.lean",
+      25,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.AllSums.given": [
+      "Results/AllFields/Covers/Main.lean",
+      14,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.AllSums.groups": [
+      "Results/AllFields/Covers/Main.lean",
+      17,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.AllSums.s_core": [
+      "Results/AllFields/Covers/CharacterOfSum.lean",
+      112,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.AllSums.s_covers": [
+      "Results/AllFields/Covers/CuspForms.lean",
+      69,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Complete.GoodReduction": [
+      "Results/AllFields/ProperMotives/Statement.lean",
+      101,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Complete.Result": [
+      "Results/AllFields/ProperMotives/Statement.lean",
+      113,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Complete.twists": [
+      "Results/AllFields/ProperMotives/TwistsAndSubquotients.lean",
+      115,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Congruence.VectorsAux.exists_inf": [
+      "Results/AllFields/ClassicalForms/CuspidalVectors.lean",
+      49,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Congruence.result": [
+      "Results/AllFields/ClassicalForms/Main.lean",
+      25,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Congruence.s_galois": [
+      "Results/AllFields/EigenvalueQuarter/GaloisArtinRepresentations.lean",
+      189,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Congruence.s_hecke": [
+      "Results/AllFields/AdelicFamilies/HeckeDictionary.lean",
+      130,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Congruence.s_vectors": [
+      "Results/AllFields/ClassicalForms/CuspidalVectors.lean",
+      73,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.CoverRepresentations.CoverEveryPlace.result": [
+      "Results/Clauses/GaloisRepresentations/Covers/EveryPlaceMain.lean",
+      133,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.DescentOverNumberFields.FontaineMazur": [
+      "Results/AllFields/Descent/Statement.lean",
+      124,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.DescentOverNumberFields.geometric_iff_arithmetic": [
+      "Results/AllFields/Descent/FontaineMazur.lean",
+      43,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.DescentOverNumberFields.result": [
+      "Results/AllFields/Descent/Main.lean",
+      15,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.DescentOverNumberFields.st_above": [
+      "Results/AllFields/Descent/PlacesAboveEll.lean",
+      35,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.DescentOverNumberFields.st_along": [
+      "Results/AllFields/Descent/CuspFormsAlongModels.lean",
+      16,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.DescentOverNumberFields.st_artin": [
+      "Results/AllFields/Descent/ArtinType.lean",
+      42,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.DescentOverNumberFields.st_descent": [
+      "Results/AllFields/Descent/Descent.lean",
+      14,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.DescentOverNumberFields.st_fontaineMazur": [
+      "Results/AllFields/Descent/FontaineMazur.lean",
+      61,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.DescentOverNumberFields.st_gal": [
+      "Results/AllFields/Descent/GaloisArtinRepresentations.lean",
+      15,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.DescentOverNumberFields.st_weight": [
+      "Results/AllFields/Descent/WeightMonodromy.lean",
+      27,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Dict.AdicRepresentations": [
+      "Results/Clauses/AutomorphicForms/CuspFormCorrespondence/GaloisStatement.lean",
+      33,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Dict.Same": [
+      "Results/Clauses/AutomorphicForms/CuspFormCorrespondence/Statement.lean",
+      19,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Dict.SameSatakeAsShifted": [
+      "Results/Clauses/AutomorphicForms/CuspFormCorrespondence/GaloisStatement.lean",
+      18,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Dict.Shifts": [
+      "Results/Clauses/AutomorphicForms/CuspFormCorrespondence/GaloisStatement.lean",
+      25,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Dict.s_zeta": [
+      "Results/Clauses/AutomorphicForms/CuspFormCorrespondence/GodementJacquetFactors.lean",
+      127,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Eigen.everyRank": [
+      "Results/Clauses/AutomorphicForms/Eigenforms/Comparison.lean",
+      33,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Eigen.glue": [
+      "Results/Clauses/AutomorphicForms/Eigenforms/Assembly.lean",
+      9,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Eigen.result": [
+      "Results/Clauses/AutomorphicForms/Eigenforms/Main.lean",
+      10,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Eigen.tempered": [
+      "Results/Clauses/AutomorphicForms/Eigenforms/TemperedBounds.lean",
+      54,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Elliptic.result": [
+      "Results/Clauses/EllipticCurves/Modularity/Main.lean",
+      15,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Elliptic.st_hodge": [
+      "Results/Clauses/EllipticCurves/Modularity/HodgeTateWeights.lean",
+      104,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Elliptic.st_rational": [
+      "Results/Clauses/EllipticCurves/Modularity/OverRationals.lean",
+      6,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Factor.deligne": [
+      "Results/Clauses/LFunctions/SerreFactors/InvolutionsAndEmbeddings.lean",
+      86,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Field.AbelianVarieties": [
+      "Results/Clauses/AbelianVarieties/AbstractNumberField/Statement.lean",
+      59,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Field.GeometricRepresentations": [
+      "Results/Clauses/NumberFields/HasseWeilTransport/Statement.lean",
+      66,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Field.Pairs": [
+      "Results/Clauses/AbelianVarieties/AbstractNumberField/Statement.lean",
+      47,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Field.Result": [
+      "Results/Clauses/NumberFields/HasseWeilTransport/Statement.lean",
+      85,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Field.SatoTate": [
+      "Results/Clauses/NumberFields/HasseWeilTransport/Statement.lean",
+      76,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Field.abelianVarieties": [
+      "Results/Clauses/AbelianVarieties/AbstractNumberField/Main.lean",
+      10,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Field.abelian_of": [
+      "Results/Clauses/AbelianVarieties/AbstractNumberField/FromModel.lean",
+      230,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Field.core": [
+      "Results/Clauses/NumberFields/HasseWeilTransport/Assembly.lean",
+      73,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Field.exists_model": [
+      "Results/Clauses/NumberFields/HasseWeilTransport/Assembly.lean",
+      44,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Field.geometric": [
+      "Results/Clauses/NumberFields/HasseWeilTransport/Assembly.lean",
+      143,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Field.glue": [
+      "Results/Clauses/NumberFields/HasseWeilTransport/VarietiesSatoTate.lean",
+      132,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Field.hasseWeilSerre": [
+      "Results/Clauses/NumberFields/HasseWeilTransport/VarietiesSatoTate.lean",
+      37,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Field.inputs": [
+      "Results/Clauses/NumberFields/HasseWeilTransport/Main.lean",
+      13,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Field.result": [
+      "Results/Clauses/NumberFields/HasseWeilTransport/Main.lean",
+      15,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.FlathDecomposition.inputs": [
+      "Results/AllFields/RestrictedTensorProducts/Hypotheses.lean",
+      13,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.FlathDecomposition.result": [
+      "Results/AllFields/RestrictedTensorProducts/Main.lean",
+      31,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.FlathDecomposition.steps": [
+      "Results/AllFields/RestrictedTensorProducts/Main.lean",
+      22,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Formal.result": [
+      "Results/Clauses/GaloisRepresentations/ArtinFormalism/Main.lean",
+      17,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.FunctorialOperations.Eigenvalues": [
+      "Results/Clauses/AutomorphicForms/Functoriality/PropertiesStatement.lean",
+      21,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.FunctorialOperations.Examples": [
+      "Results/Clauses/AutomorphicForms/Functoriality/AlgebraicRepresentations.lean",
+      25,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.FunctorialOperations.IsSymmetricPower": [
+      "Results/Clauses/AutomorphicForms/Functoriality/AlgebraicRepresentations.lean",
+      13,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.FunctorialOperations.OperationsAndLiftsProperties": [
+      "Results/Clauses/AutomorphicForms/Functoriality/PropertiesStatement.lean",
+      47,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.FunctorialOperations.examples": [
+      "Results/Clauses/AutomorphicForms/Functoriality/SymmetricExteriorAdjoint.lean",
+      175,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Hodge.result_of": [
+      "Results/Clauses/PadicHodgeTheory/HodgeNumbers/Assembly.lean",
+      12,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Infinity.result": [
+      "Results/AllFields/ArchimedeanComponents/Main.lean",
+      18,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.IsobaricReciprocityDirectSums.form_unique": [
+      "Results/Clauses/AutomorphicForms/IsobaricReciprocity/AlmostEverywhereMatching.lean",
+      47,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.IsobaricReciprocityDirectSums.glue": [
+      "Results/Clauses/AutomorphicForms/IsobaricReciprocity/Assembly.lean",
+      84,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Joint.result": [
+      "Results/Clauses/AutomorphicForms/JointSatoTate/Main.lean",
+      21,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.LGroupGaloisRepresentations.IsSquare": [
+      "Results/Clauses/GaloisRepresentations/LGroup/Statement.lean",
+      120,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.LGroupGaloisRepresentations.LGroupGaloisRepresentationsTheorem": [
+      "Results/Clauses/GaloisRepresentations/LGroup/Statement.lean",
+      132,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.LGroupGaloisRepresentations.serre": [
+      "Results/Clauses/GaloisRepresentations/LGroup/SerreFactors.lean",
+      19,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.LanglandsGroupDefinitionsAgree": [
+      "Results/Clauses/AutomorphicForms/LanglandsParameters/ComparisonStatement.lean",
+      39,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.MaassFormsAdelic.Integral.isIntegral": [
+      "Results/Clauses/AutomorphicForms/MaassForms/IntegralStructure.lean",
+      54,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.MaassFormsAdelic.algebraic": [
+      "Results/Clauses/AutomorphicForms/MaassForms/Corollaries.lean",
+      7,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.MaassFormsAdelic.more": [
+      "Results/Clauses/AutomorphicForms/MaassForms/ComplementsMain.lean",
+      14,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.MaassFormsAdelic.result": [
+      "Results/Clauses/AutomorphicForms/MaassForms/Main.lean",
+      17,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.MaassFormsAdelic.s_integral": [
+      "Results/Clauses/AutomorphicForms/MaassForms/IntegralStructure.lean",
+      156,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Model.CompatibleAlong": [
+      "Results/Clauses/NumberFields/ReciprocityModels/AdicStatement.lean",
+      21,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Model.Extensions": [
+      "Results/Clauses/AutomorphicForms/AbstractNumberField/Statement.lean",
+      70,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Model.GrandRiemann": [
+      "Results/Clauses/AutomorphicForms/AbstractNumberField/Statement.lean",
+      85,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Model.Has": [
+      "Results/Clauses/AutomorphicForms/AbstractNumberField/Statement.lean",
+      27,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Model.Isobaric": [
+      "Results/Clauses/AutomorphicForms/AbstractNumberField/Statement.lean",
+      28,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Model.Matching": [
+      "Results/Clauses/NumberFields/ReciprocityModels/AdicStatement.lean",
+      18,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Model.OneRepresentation.mk": [
+      "Results/Clauses/AutomorphicForms/AbstractNumberField/Statement.lean",
+      30,
+      "context"
+    ],
+    "MainClauses.ArithmeticGeometry.Model.OverEveryField": [
+      "Results/Clauses/AutomorphicForms/AbstractNumberField/Statement.lean",
+      104,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Model.Ramanujan": [
+      "Results/Clauses/AutomorphicForms/AbstractNumberField/Statement.lean",
+      81,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Model.Riemann": [
+      "Results/Clauses/AutomorphicForms/AbstractNumberField/Statement.lean",
+      78,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Model.StrongArtin": [
+      "Results/Clauses/AutomorphicForms/AbstractNumberField/Statement.lean",
+      94,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Model.Transfers": [
+      "Results/Clauses/AutomorphicForms/AbstractNumberField/Statement.lean",
+      90,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Model.adic": [
+      "Results/Clauses/NumberFields/ReciprocityModels/AdicReciprocity.lean",
+      59,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Model.glue": [
+      "Results/Clauses/NumberFields/ReciprocityModels/Steps.lean",
+      43,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Model.ind_of": [
+      "Results/Clauses/AutomorphicForms/AbstractNumberField/BaseChangeInduction.lean",
+      62,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Model.inputs": [
+      "Results/Clauses/NumberFields/ReciprocityModels/Hypotheses.lean",
+      12,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Model.matching_iff": [
+      "Results/Clauses/NumberFields/ReciprocityModels/AdicReciprocity.lean",
+      49,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Model.s_forms": [
+      "Results/Clauses/NumberFields/ReciprocityModels/CuspForms.lean",
+      147,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Model.s_grand": [
+      "Results/Clauses/NumberFields/ReciprocityModels/RamanujanGrandRiemann.lean",
+      25,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Model.s_local": [
+      "Results/Clauses/NumberFields/ReciprocityModels/LocalFactors.lean",
+      60,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Models": [
+      "Results/Clauses/AutomorphicForms/AbstractNumberField/Statement.lean",
+      110,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.ModelsAdic": [
+      "Results/Clauses/NumberFields/ReciprocityModels/AdicStatement.lean",
+      39,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Name.CompactLanglandsGroup.abelian": [
+      "Results/Clauses/GaloisRepresentations/SatoTateConjugacy/CompactLanglandsGroup.lean",
+      78,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Name.exists_compact_langlands_group": [
+      "Results/Clauses/GaloisRepresentations/SatoTateConjugacy/CompactLanglandsGroup.lean",
+      84,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Name.heads": [
+      "Results/Clauses/GaloisRepresentations/SatoTateGroups/Main.lean",
+      40,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Newform.exists_par": [
+      "Results/Clauses/AutomorphicForms/Newforms/LevelArtinConductor.lean",
+      18,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Newform.glue": [
+      "Results/Clauses/AutomorphicForms/Newforms/Assembly.lean",
+      58,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Newform.s_level": [
+      "Results/Clauses/AutomorphicForms/Newforms/LevelArtinConductor.lean",
+      31,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Param.Comparison": [
+      "Results/Clauses/AutomorphicForms/LanglandsParameters/ComparisonStatement.lean",
+      30,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Param.Meets": [
+      "Results/Clauses/AutomorphicForms/LanglandsParameters/ComparisonStatement.lean",
+      24,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Param.laws": [
+      "Results/Clauses/AutomorphicForms/LanglandsParameters/ComparisonLaws.lean",
+      49,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Place.Compatibility": [
+      "Results/AllFields/WeilDeligne/Statement.lean",
+      117,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Place.Join.compatibility": [
+      "Results/AllFields/WeilDeligne/LocalGlobalCompatibility.lean",
+      64,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Place.Result": [
+      "Results/AllFields/WeilDeligne/Statement.lean",
+      125,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Place.result": [
+      "Results/AllFields/WeilDeligne/Main.lean",
+      14,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Place.st_fontaine": [
+      "Results/AllFields/WeilDeligne/Fontaine.lean",
+      60,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Place.st_words": [
+      "Results/AllFields/WeilDeligne/DefinitionsAgree.lean",
+      155,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Projector.Endomorphisms": [
+      "Results/Clauses/Motives/Projectors/Statement.lean",
+      63,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Projector.Result": [
+      "Results/Clauses/Motives/Projectors/Statement.lean",
+      79,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Projector.Separate.exists_value": [
+      "Results/Clauses/Motives/Projectors/WeightSeparation.lean",
+      14,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Projector.result": [
+      "Results/Clauses/Motives/Projectors/Main.lean",
+      14,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Projector.st_separate": [
+      "Results/Clauses/Motives/Projectors/WeightSeparation.lean",
+      74,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.ProperChow.result": [
+      "Results/AllFields/ProperCorrespondences/Main.lean",
+      25,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Purity.result": [
+      "Results/AllFields/Purity/Main.lean",
+      8,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Purity.st_piece": [
+      "Results/AllFields/Purity/Constituents.lean",
+      78,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Purity.st_pure": [
+      "Results/AllFields/Purity/Companions.lean",
+      55,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Rest.TensorInduction\u2082.character": [
+      "Results/AllFields/TensorInduction/Character.lean",
+      43,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Rest.TensorInduction\u2082.result": [
+      "Results/AllFields/TensorInduction/Main.lean",
+      8,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Rest.ZerosAndPoles.result": [
+      "Results/AllFields/ZerosAndPoles/Main.lean",
+      76,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Ring.fieldsAgree": [
+      "Results/Clauses/PadicHodgeTheory/PeriodRingComparison/Applications.lean",
+      14,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Ring.periodRingsComparison_holds": [
+      "Results/Clauses/PadicHodgeTheory/PeriodRingComparison/Main.lean",
+      11,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Ring.wordsAgree": [
+      "Results/Clauses/PadicHodgeTheory/PeriodRingComparison/Main.lean",
+      15,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Twist.tate": [
+      "Results/Clauses/AutomorphicForms/TwistedDescent/TateTheorem.lean",
+      14,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Variety.result": [
+      "Results/Clauses/LFunctions/Varieties/Main.lean",
+      11,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.WeightMonodromyEveryPrime.fontaineMazur": [
+      "Results/Clauses/GaloisRepresentations/WeightMonodromy/FontaineMazurEquivalences.lean",
+      242,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.WeightMonodromyEveryPrime.geometric_of": [
+      "Results/Clauses/GaloisRepresentations/WeightMonodromy/FontaineMazurEquivalences.lean",
+      197,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.WeightMonodromyEveryPrime.result": [
+      "Results/Clauses/GaloisRepresentations/WeightMonodromy/Main.lean",
+      8,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.Words.localFields": [
+      "Results/Clauses/Statements/Definitions/ChosenObjects.lean",
+      63,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.artin_correspondence_holds": [
+      "Results/Clauses/GaloisRepresentations/Artin/Main.lean",
+      11,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.compatibleSystems": [
+      "Results/Clauses/GaloisRepresentations/CompatibleSystems/Main.lean",
+      6,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.cusp_form_definitions_comparison_holds": [
+      "Results/Clauses/AutomorphicForms/CuspFormCorrespondence/Main.lean",
+      17,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.descents": [
+      "Results/Clauses/GaloisRepresentations/LGroup/DescentMain.lean",
+      9,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.exactLifts": [
+      "Results/Clauses/AutomorphicForms/Functoriality/Main.lean",
+      30,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.exactOperations": [
+      "Results/Clauses/AutomorphicForms/Functoriality/Main.lean",
+      23,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.existence": [
+      "Results/AllFields/Existence/Objects.lean",
+      31,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.functionalEquation": [
+      "Results/Clauses/LFunctions/DualFunctionalEquation/Main.lean",
+      9,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.galois_rep_definitions_comparison_holds": [
+      "Results/Clauses/AutomorphicForms/CuspFormCorrespondence/GaloisMain.lean",
+      10,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.globalCorrespondence": [
+      "Results/Clauses/AutomorphicForms/LanglandsParameters/Main.lean",
+      15,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.grand_riemann_hypothesis_holds": [
+      "Results/Clauses/LFunctions/GrandRiemannHypothesis/Main.lean",
+      12,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.grand_riemann_langlands_lFunctions_holds": [
+      "Results/Clauses/LFunctions/LanglandsLifts/Main.lean",
+      7,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.hodgeTate": [
+      "Results/Clauses/PadicHodgeTheory/HodgeNumbers/Main.lean",
+      6,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.isobaricReciprocity": [
+      "Results/Clauses/AutomorphicForms/IsobaricReciprocity/Main.lean",
+      14,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.lGroups": [
+      "Results/Clauses/GaloisRepresentations/LGroup/Main.lean",
+      16,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.langlandsGroupDefinitionsAgree_holds": [
+      "Results/Clauses/AutomorphicForms/LanglandsParameters/Main.lean",
+      27,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.models": [
+      "Results/Clauses/NumberFields/ReciprocityModels/Main.lean",
+      14,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.modelsAdic": [
+      "Results/Clauses/NumberFields/ReciprocityModels/Main.lean",
+      16,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.newforms": [
+      "Results/Clauses/AutomorphicForms/Newforms/Main.lean",
+      9,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.pairs": [
+      "Results/Clauses/LFunctions/RankinSelberg/Main.lean",
+      6,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.pureMotives": [
+      "Results/Clauses/GaloisRepresentations/PureRepresentations/Main.lean",
+      7,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.serreFactors": [
+      "Results/Clauses/LFunctions/SerreFactors/Main.lean",
+      17,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.transfers_holds": [
+      "Results/Clauses/AutomorphicForms/Transfer/Main.lean",
+      12,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.twistedDescent": [
+      "Results/Clauses/AutomorphicForms/TwistedDescent/Main.lean",
+      15,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.weilDeligneParameters": [
+      "Results/Clauses/AutomorphicForms/LanglandsParameters/WeilDeligneParameters.lean",
+      6,
+      "command"
+    ],
+    "MainClauses.ArithmeticGeometry.words": [
+      "Results/Clauses/Statements/Definitions/ChosenObjects.lean",
+      155,
+      "command"
+    ],
+    "MainClauses.IntegralRep.AdmissibleSystemComparison.chebotarev_ofSub": [
+      "Results/Clauses/IntegralRepresentations/AdmissibleSystems.lean",
+      77,
+      "command"
+    ],
+    "MainClauses.IntegralRep.adicFamilyCompletion_holds": [
+      "Results/Clauses/IntegralRepresentations/CompletionExistence.lean",
+      74,
+      "command"
+    ],
+    "MainClauses.IntegralRep.main": [
+      "Results/Clauses/IntegralRepresentations/Main.lean",
+      10,
+      "command"
+    ],
+    "MainClauses.IntegralRep.raw": [
+      "Results/Clauses/IntegralRepresentations/AdmissibleSystems.lean",
+      93,
+      "command"
+    ],
+    "PCurvatureTheory.Den.pow_dvd_higher": [
+      "PCurvature/Basic/Denominators/DividedDerivatives.lean",
+      27,
+      "command"
+    ],
+    "PCurvatureTheory.Grothendieck": [
+      "PCurvature/Statement.lean",
+      10,
+      "command"
+    ],
+    "PCurvatureTheory.Hull.Infinity.Graded.deep": [
+      "PCurvature/Hull/Infinity/Core.lean",
+      90,
+      "command"
+    ],
+    "PCurvatureTheory.Hull.Infinity.Graded.near": [
+      "PCurvature/Hull/Infinity/Main.lean",
+      36,
+      "command"
+    ],
+    "PCurvatureTheory.Hull.Infinity.Graded.of_descends": [
+      "PCurvature/Hull/Infinity/Transport.lean",
+      85,
+      "command"
+    ],
+    "PCurvatureTheory.Hull.Infinity.exists_typical": [
+      "PCurvature/Hull/Infinity/Atoms.lean",
+      42,
+      "command"
+    ],
+    "PCurvatureTheory.Hull.Lucas.thick_descends": [
+      "PCurvature/Hull/Lucas/Covariant.lean",
+      76,
+      "command"
+    ],
+    "PCurvatureTheory.Hull.Lucas.thick_expr": [
+      "PCurvature/Hull/Lucas/Thick.lean",
+      109,
+      "command"
+    ],
+    "PCurvatureTheory.Hull.Thin.exists_arith": [
+      "PCurvature/Hull/Unit/Code/Theta.lean",
+      32,
+      "command"
+    ],
+    "PCurvatureTheory.Hull.Thin.exists_theta": [
+      "PCurvature/Hull/Unit/Code/Theta.lean",
+      14,
+      "command"
+    ],
+    "PCurvatureTheory.Hull.exists_ground": [
+      "PCurvature/Hull/Unit/Main.lean",
+      32,
+      "command"
+    ],
+    "PCurvatureTheory.Hull.exists_ground_of_arith": [
+      "PCurvature/Hull/Unit/Main.lean",
+      10,
+      "command"
+    ],
+    "PCurvatureTheory.Hull.theoremK": [
+      "PCurvature/Hull/Main.lean",
+      8,
+      "command"
+    ],
+    "PCurvatureTheory.Hull.wordsOne": [
+      "PCurvature/Hull/Infinity/Main.lean",
+      69,
+      "command"
+    ],
+    "PCurvatureTheory.Hull.wordsThree": [
+      "PCurvature/Hull/Lucas/Main.lean",
+      48,
+      "command"
+    ],
+    "PCurvatureTheory.Monodromy.algebraic": [
+      "PCurvature/Monodromy/Main.lean",
+      79,
+      "command"
+    ],
+    "PCurvatureTheory.Monodromy.algebraic_map": [
+      "PCurvature/Monodromy/Main.lean",
+      21,
+      "command"
+    ],
+    "PCurvatureTheory.Sys.Flat": [
+      "PCurvature/Defs.lean",
+      39,
+      "command"
+    ],
+    "PCurvatureTheory.Units.grothendieck": [
+      "PCurvature/Conditional.lean",
+      13,
+      "command"
+    ],
+    "PCurvatureTheory.Zero.Effective": [
+      "PCurvature/ZeroEstimate/Defs.lean",
+      14,
+      "command"
+    ],
+    "PCurvatureTheory.Zero.Large.higher_mem": [
+      "PCurvature/ZeroEstimate/Order/Integrality.lean",
+      29,
+      "command"
+    ],
+    "PCurvatureTheory.Zero.estimate": [
+      "PCurvature/ZeroEstimate/Main.lean",
+      11,
+      "command"
+    ],
+    "PCurvatureTheory.Zero.exact_estimate": [
+      "PCurvature/ZeroEstimate/FrobeniusAntecedent/Main.lean",
+      24,
+      "command"
+    ],
+    "PCurvatureTheory.Zero.isOrder": [
+      "PCurvature/ZeroEstimate/Order/Main.lean",
+      27,
+      "command"
+    ],
+    "PCurvatureTheory.ZeroCurvature": [
+      "PCurvature/Statement/Curvature.lean",
+      12,
+      "command"
+    ],
+    "PCurvatureTheory.algebraicMonodromy": [
+      "PCurvature/Conditional.lean",
+      10,
+      "command"
+    ],
+    "PCurvatureTheory.grothendieck": [
+      "PCurvature/Main.lean",
+      6,
+      "command"
+    ],
+    "PCurvatureTheory.higher": [
+      "PCurvature/Statement/Curvature.lean",
+      8,
+      "command"
+    ],
+    "QuaternionForms.Cone.riemann": [
+      "GaussianModel/QuaternionForms/Cone/ExplicitFormula/Formula.lean",
+      12,
+      "command"
+    ],
+    "QuaternionForms.OpsIn.PresentsCover.arithmetic": [
+      "GaussianModel/QuaternionForms/LocalFactors/ThetaCodeField.lean",
+      42,
+      "command"
+    ],
+    "QuaternionForms.OpsIn.PresentsCover.exists_rules": [
+      "GaussianModel/QuaternionForms/GlobalCurve/Cover/Main.lean",
+      24,
+      "command"
+    ],
+    "QuaternionForms.OpsIn.PresentsCover.globalCurve": [
+      "GaussianModel/QuaternionForms/GlobalCurve/GaloisCovers/Theorems.lean",
+      12,
+      "command"
+    ],
+    "QuaternionForms.Weil.IsTower.conjugates_eq": [
+      "GaussianModel/QuaternionForms/WeilGroup/NumberFields/WeilGroupExistence.lean",
+      45,
+      "command"
+    ],
+    "RamanujanBound.HardFields.Seed.diagonal": [
+      "GaussianModel/Ramanujan/HardFields/WireCrossingDiagonalArgument/Main.lean",
+      50,
+      "command"
+    ],
+    "RamanujanBound.HardFields.Seed.narrow": [
+      "GaussianModel/Ramanujan/HardFields/WireCrossingDiagonalArgument/UniversalSystem.lean",
+      80,
+      "command"
+    ],
+    "RamanujanBound.HardFields.not_crossingBuilt": [
+      "GaussianModel/Ramanujan/HardFields/WireCrossingDiagonalArgument/Main.lean",
+      79,
+      "context"
+    ],
+    "RamanujanBound.HardFields.witnesses": [
+      "GaussianModel/Ramanujan/HardFields/Main.lean",
+      8,
+      "command"
+    ],
+    "RamanujanBound.Main.ramanujan": [
+      "GaussianModel/Ramanujan/Main.lean",
+      11,
+      "command"
+    ],
+    "RamanujanBound.exists_isHard": [
+      "GaussianModel/Ramanujan/HardFields/Main.lean",
+      14,
+      "command"
+    ],
+    "RamanujanSelberg.UnramifiedSymmetricPower.N_zero": [
+      "Functoriality/SmallRank/Assembly/CuspForms/Main.lean",
+      65,
+      "command"
+    ],
+    "RamanujanSelberg.UnramifiedSymmetricPower.symmetricPower_unramified_satake": [
+      "Functoriality/SmallRank/Assembly/CuspForms/Main.lean",
+      76,
+      "command"
+    ],
+    "RamanujanSelberg.b4": [
+      "Functoriality/SmallRank/Assembly/CuspForms/Main.lean",
+      180,
+      "command"
+    ],
+    "RamanujanSelberg.main": [
+      "Functoriality/SmallRank/Assembly/CuspForms/Main.lean",
+      279,
+      "command"
+    ],
+    "RamanujanSelberg.representation_clauses_hold": [
+      "Functoriality/SmallRank/Assembly/CuspForms/Main.lean",
+      256,
+      "command"
+    ],
+    "RankTwoForms.Datum.induction": [
+      "GaussianModel/RankTwo/BaseField/Existence/Datum.lean",
+      78,
+      "command"
+    ],
+    "RankTwoForms.Lift.Near.HasModules.hasStages": [
+      "GaussianModel/RankTwo/Lift/NearModule/Series/Main.lean",
+      57,
+      "command"
+    ],
+    "RankTwoForms.Lift.Near.HasReference.hasSeries": [
+      "GaussianModel/RankTwo/Lift/NearModule/Limit/Main.lean",
+      90,
+      "command"
+    ],
+    "RankTwoForms.Lift.Near.Moderate.const": [
+      "GaussianModel/RankTwo/Lift/NearModule/Series/ModerateSequences.lean",
+      84,
+      "command"
+    ],
+    "RankTwoForms.Main.riemann_hypothesis_gl2_cusp_forms": [
+      "GaussianModel/RankTwo/Main.lean",
+      8,
+      "command"
+    ],
+    "RankTwoForms.Square.instExactFieldField": [
+      "GaussianModel/RankTwo/Square/Interpolation/HeightBoundsCost/TiltedHeights.lean",
+      184,
+      "context"
+    ],
+    "RankTwoForms.Stage.hasSeries": [
+      "GaussianModel/RankTwo/Lift/Main.lean",
+      14,
+      "command"
+    ],
+    "RankTwoForms.Stage.near": [
+      "GaussianModel/RankTwo/Lift/Main.lean",
+      22,
+      "command"
+    ],
+    "RankTwoForms.datum": [
+      "GaussianModel/RankTwo/Lattices/CounterexampleDatum.lean",
+      22,
+      "command"
+    ],
+    "RankTwoForms.exists_saturated_realisation": [
+      "Motives/AbelianVarieties/BaseExistence/SaturatedRealisation.lean",
+      12,
+      "command"
+    ],
+    "RankTwoForms.geometry": [
+      "GaussianModel/RankTwo/Geometry.lean",
+      12,
+      "command"
+    ],
+    "RankTwoForms.nonempty_datum": [
+      "GaussianModel/RankTwo/Lattices/CounterexampleDatum.lean",
+      7,
+      "command"
+    ],
+    "RankTwoForms.settles": [
+      "GaussianModel/RankTwo/Automorphic/GeometricDatum.lean",
+      12,
+      "command"
+    ],
+    "RankinSelbergTheory.Core1.isobaricStrongMultiplicityOne_holds": [
+      "Functoriality/SmallRank/LFunctions/RankinSelberg/DensityTheorem.lean",
+      456,
+      "command"
+    ],
+    "RankinSelbergTheory.Core1.part": [
+      "Functoriality/SmallRank/LFunctions/RankinSelberg/DensityTheorem.lean",
+      453,
+      "command"
+    ],
+    "RankinSelbergTheory.HeckeEigenvalueBound.localFactor_eq_eulerPolynomial_of_unramified": [
+      "Functoriality/SmallRank/LFunctions/EulerProducts/FinitePart.lean",
+      71,
+      "command"
+    ],
+    "RankinSelbergTheory.HeckeEigenvalueBound.part": [
+      "Functoriality/SmallRank/LFunctions/RankinSelberg/DensityTheorem.lean",
+      90,
+      "command"
+    ],
+    "RankinSelbergTheory.Main.isobaric_strong_multiplicity_one": [
+      "Functoriality/SmallRank/LFunctions/RankinSelberg/DensityTheorem.lean",
+      477,
+      "command"
+    ],
+    "RankinSelbergTheory.PrimeSeriesDivergence.part": [
+      "Functoriality/SmallRank/LFunctions/RankinSelberg/DensityTheorem.lean",
+      147,
+      "command"
+    ],
+    "RankinSelbergTheory.key_pt": [
+      "Functoriality/SmallRank/LFunctions/RankinSelbergLocal/UnramifiedFactors.lean",
+      188,
+      "command"
+    ],
+    "RankinSelbergTheory.le_unr": [
+      "Functoriality/SmallRank/LFunctions/RankinSelbergLocal/UnramifiedFactors.lean",
+      227,
+      "command"
+    ],
+    "RayClassTheory.eventually_isTheta": [
+      "GaussianModel/RankTwo/BaseField/Existence/IdeleClassCodeMembership.lean",
+      11,
+      "command"
+    ],
+    "RayClassTheory.exists_rate": [
+      "GaussianModel/RankTwo/BaseField/Existence/IdeleClassCodeMembership.lean",
+      67,
+      "command"
+    ],
+    "ReciprocityAllWeights.MainTheorems\u2085.reciprocity": [
+      "Reciprocity/AllWeights/Assembly/MainTheorems/Reciprocity.lean",
+      5,
+      "command"
+    ],
+    "ReciprocityAllWeights.MainTheorems\u2085.rings": [
+      "Reciprocity/AllWeights/Assembly/MainTheorems/PeriodRingsAndGalois.lean",
+      5,
+      "command"
+    ],
+    "ReciprocityAllWeights.base": [
+      "Reciprocity/AllWeights/Assembly/MainTheorems/BaseHypothesesProof.lean",
+      7,
+      "command"
+    ],
+    "ReciprocityAllWeights.cls_of_head": [
+      "Reciprocity/AllWeights/AutomorphicForms/Transfers/InductionBaseChangeTensor.lean",
+      12,
+      "command"
+    ],
+    "ReciprocityAllWeights.exact": [
+      "Reciprocity/AllWeights/AutomorphicForms/Transfers/Exact.lean",
+      4,
+      "command"
+    ],
+    "ReciprocityAllWeights.exactInductionAndTransfers_holds": [
+      "Reciprocity/AllWeights/AutomorphicForms/Transfers/EveryField.lean",
+      4,
+      "command"
+    ],
+    "ReciprocityAllWeights.exact_of_head": [
+      "Reciprocity/AllWeights/AutomorphicForms/Transfers/ExactConditional.lean",
+      16,
+      "command"
+    ],
+    "ReciprocityAllWeights.products_of_cls": [
+      "Reciprocity/AllWeights/AutomorphicForms/Transfers/ExactConditional.lean",
+      7,
+      "command"
+    ],
+    "ReciprocityAllWeights.transfers": [
+      "Reciprocity/AllWeights/AutomorphicForms/Transfers/Main.lean",
+      4,
+      "command"
+    ],
+    "Results.arithmetic_representations_de_rham": [
+      "Results/Main.lean",
+      198,
+      "command"
+    ],
+    "Results.arthurForm": [
+      "Results/Beyond.lean",
+      9,
+      "command"
+    ],
+    "Results.artin_type_implies_artin": [
+      "Results/Main.lean",
+      208,
+      "command"
+    ],
+    "Results.automorphic_to_galois": [
+      "Results/Main.lean",
+      190,
+      "command"
+    ],
+    "Results.automorphyOfMotives": [
+      "Results/Main.lean",
+      290,
+      "command"
+    ],
+    "Results.base_change_induction_strong_artin": [
+      "Results/Main.lean",
+      139,
+      "command"
+    ],
+    "Results.cusp_forms_are_covers": [
+      "Results/Main.lean",
+      122,
+      "command"
+    ],
+    "Results.cusp_forms_equiv_irreducible_representations": [
+      "Results/Main.lean",
+      157,
+      "command"
+    ],
+    "Results.eigenvalueOneQuarter": [
+      "Results/Main.lean",
+      292,
+      "command"
+    ],
+    "Results.eigenvalue_one_quarter_implies_artin": [
+      "Results/Main.lean",
+      152,
+      "command"
+    ],
+    "Results.functoriality_all_representations": [
+      "Results/Main.lean",
+      170,
+      "command"
+    ],
+    "Results.galois_to_automorphic": [
+      "Results/Main.lean",
+      174,
+      "command"
+    ],
+    "Results.genericTempered": [
+      "Results/Beyond.lean",
+      15,
+      "command"
+    ],
+    "Results.grandRiemann": [
+      "Results/Main.lean",
+      291,
+      "command"
+    ],
+    "Results.hasse_weil_smooth_proper": [
+      "Results/Main.lean",
+      223,
+      "command"
+    ],
+    "Results.p_curvature_theorem": [
+      "Results/Main.lean",
+      280,
+      "command"
+    ],
+    "Results.periodRings": [
+      "Results/Definitions.lean",
+      65,
+      "command"
+    ],
+    "Results.points_are_zeros_definition": [
+      "Results/Definitions.lean",
+      59,
+      "command"
+    ],
+    "Results.purity_and_riemann_hypothesis": [
+      "Results/Main.lean",
+      146,
+      "command"
+    ],
+    "Results.ramanujan": [
+      "Results/Main.lean",
+      288,
+      "command"
+    ],
+    "Results.ramanujan_selberg": [
+      "Results/Main.lean",
+      127,
+      "command"
+    ],
+    "Results.riemannForMotives": [
+      "Results/Main.lean",
+      289,
+      "command"
+    ],
+    "Results.riemann_hypothesis_automorphic_and_sato_tate": [
+      "Results/Main.lean",
+      178,
+      "command"
+    ],
+    "Results.riemann_hypothesis_standard_and_pairs": [
+      "Results/Main.lean",
+      132,
+      "command"
+    ],
+    "Results.section_conjecture_theorem": [
+      "Results/Main.lean",
+      234,
+      "command"
+    ],
+    "Results.shtukas_definition": [
+      "Results/Definitions.lean",
+      62,
+      "command"
+    ],
+    "Results.weight_monodromy_theorem": [
+      "Results/Main.lean",
+      203,
+      "command"
+    ],
+    "Results.weights_zero_one_iff_abelian_varieties": [
+      "Results/Main.lean",
+      211,
+      "command"
+    ],
+    "Results.words": [
+      "Results/Main.lean",
+      111,
+      "command"
+    ],
+    "RiemannHypothesis": [
+      "Mathlib/NumberTheory/LSeries/RiemannZeta.lean",
+      185,
+      "mathlib"
+    ],
+    "SectionsAndComplements.Close.FunctorialLifts.A_lifts": [
+      "Results/AllFields/Lifts/Reduction.lean",
+      51,
+      "command"
+    ],
+    "SectionsAndComplements.Close.FunctorialLifts.Corresponds": [
+      "Results/AllFields/Lifts/Defs.lean",
+      36,
+      "command"
+    ],
+    "SectionsAndComplements.Close.FunctorialLifts.HasPoles": [
+      "Results/AllFields/Lifts/Defs.lean",
+      35,
+      "command"
+    ],
+    "SectionsAndComplements.Close.FunctorialLifts.IsAttached": [
+      "Results/AllFields/Lifts/Defs.lean",
+      108,
+      "command"
+    ],
+    "SectionsAndComplements.Close.FunctorialLifts.IsFunctorialLift": [
+      "Results/AllFields/Lifts/Defs.lean",
+      99,
+      "command"
+    ],
+    "SectionsAndComplements.Close.FunctorialLifts.IsLiftAt": [
+      "Results/AllFields/Lifts/Defs.lean",
+      96,
+      "command"
+    ],
+    "SectionsAndComplements.Close.FunctorialLifts.IsWeakLift": [
+      "Results/AllFields/Lifts/Defs.lean",
+      33,
+      "command"
+    ],
+    "SectionsAndComplements.Close.FunctorialLifts.Lifting.finite": [
+      "Results/AllFields/Lifts/LiftComparison.lean",
+      29,
+      "command"
+    ],
+    "SectionsAndComplements.Close.FunctorialLifts.Lifting.lift": [
+      "Results/AllFields/Lifts/LiftComparison.lean",
+      80,
+      "command"
+    ],
+    "SectionsAndComplements.Close.FunctorialLifts.Lifts": [
+      "Results/AllFields/Lifts/Statement.lean",
+      34,
+      "command"
+    ],
+    "SectionsAndComplements.Close.FunctorialLifts.LiftsAlongModels.frob_iff": [
+      "Results/AllFields/Lifts/AlongModels.lean",
+      59,
+      "command"
+    ],
+    "SectionsAndComplements.Close.FunctorialLifts.One": [
+      "Results/AllFields/Lifts/Defs.lean",
+      23,
+      "command"
+    ],
+    "SectionsAndComplements.Close.FunctorialLifts.OverField": [
+      "Results/AllFields/Lifts/Statement.lean",
+      146,
+      "command"
+    ],
+    "SectionsAndComplements.Close.FunctorialLifts.Result": [
+      "Results/AllFields/Lifts/Statement.lean",
+      149,
+      "command"
+    ],
+    "SectionsAndComplements.Close.FunctorialLifts.Squares": [
+      "Results/AllFields/Lifts/Statement.lean",
+      44,
+      "command"
+    ],
+    "SectionsAndComplements.Close.FunctorialLifts.St_fin": [
+      "Results/AllFields/Lifts/Reduction.lean",
+      32,
+      "command"
+    ],
+    "SectionsAndComplements.Close.FunctorialLifts.TensorInductionAsaiLifts": [
+      "Results/AllFields/Lifts/Statement.lean",
+      133,
+      "command"
+    ],
+    "SectionsAndComplements.Close.FunctorialLifts.a_asai": [
+      "Results/AllFields/Lifts/Asai.lean",
+      128,
+      "command"
+    ],
+    "SectionsAndComplements.Close.FunctorialLifts.a_lifts": [
+      "Results/AllFields/Lifts/AlgebraicRepresentations.lean",
+      47,
+      "command"
+    ],
+    "SectionsAndComplements.Close.FunctorialLifts.a_liftsL": [
+      "Results/AllFields/Lifts/FromLGroup.lean",
+      89,
+      "command"
+    ],
+    "SectionsAndComplements.Close.FunctorialLifts.a_models": [
+      "Results/AllFields/Lifts/AlongModels.lean",
+      97,
+      "command"
+    ],
+    "SectionsAndComplements.Close.FunctorialLifts.a_squares": [
+      "Results/AllFields/Lifts/Squares.lean",
+      60,
+      "command"
+    ],
+    "SectionsAndComplements.Close.FunctorialLifts.result": [
+      "Results/AllFields/Lifts/Main.lean",
+      19,
+      "command"
+    ],
+    "SectionsAndComplements.Close.FunctorialLifts.st_fin": [
+      "Results/AllFields/Lifts/FinitePlaces.lean",
+      94,
+      "command"
+    ],
+    "SectionsAndComplements.Close.FunctorialLifts.st_lift": [
+      "Results/AllFields/Lifts/Lift.lean",
+      9,
+      "command"
+    ],
+    "SectionsAndComplements.Close.Gb.Algebraic": [
+      "Results/AllFields/SatoTate/Statement.lean",
+      117,
+      "command"
+    ],
+    "SectionsAndComplements.Close.Gb.GrandRiemann": [
+      "Results/AllFields/SatoTate/GrandRiemannStatement.lean",
+      32,
+      "command"
+    ],
+    "SectionsAndComplements.Close.Gb.IsParameter": [
+      "Results/AllFields/SatoTate/Statement.lean",
+      41,
+      "command"
+    ],
+    "SectionsAndComplements.Close.Gb.SatoTate": [
+      "Results/AllFields/SatoTate/Statement.lean",
+      137,
+      "command"
+    ],
+    "SectionsAndComplements.Close.Gb.base": [
+      "Results/AllFields/SatoTate/Models.lean",
+      65,
+      "command"
+    ],
+    "SectionsAndComplements.Close.Gb.glue": [
+      "Results/AllFields/SatoTate/Reduction.lean",
+      63,
+      "command"
+    ],
+    "SectionsAndComplements.Close.Gb.grandRiemann": [
+      "Results/AllFields/SatoTate/GrandRiemannTheorem.lean",
+      8,
+      "command"
+    ],
+    "SectionsAndComplements.Close.Gb.s_groups": [
+      "Results/AllFields/SatoTate/Groups.lean",
+      89,
+      "command"
+    ],
+    "SectionsAndComplements.Close.Gb.s_sums": [
+      "Results/AllFields/SatoTate/Sums.lean",
+      36,
+      "command"
+    ],
+    "SectionsAndComplements.Close.Gb.s_twists": [
+      "Results/AllFields/SatoTate/NormalisedFamilies.lean",
+      24,
+      "command"
+    ],
+    "SectionsAndComplements.Close.Gb.satoTate": [
+      "Results/AllFields/SatoTate/Main.lean",
+      13,
+      "command"
+    ],
+    "SectionsAndComplements.Close.Gq.A_charts": [
+      "Results/AllFields/Transfers/Steps.lean",
+      131,
+      "command"
+    ],
+    "SectionsAndComplements.Close.Gq.A_lawsB": [
+      "Results/AllFields/Transfers/Steps.lean",
+      143,
+      "command"
+    ],
+    "SectionsAndComplements.Close.Gq.Charts": [
+      "Results/AllFields/Transfers/Statement.lean",
+      161,
+      "command"
+    ],
+    "SectionsAndComplements.Close.Gq.ForAll": [
+      "Results/AllFields/Transfers/Steps.lean",
+      100,
+      "command"
+    ],
+    "SectionsAndComplements.Close.Gq.LGroups": [
+      "Results/AllFields/Transfers/Statement.lean",
+      172,
+      "command"
+    ],
+    "SectionsAndComplements.Close.Gq.Models": [
+      "Results/AllFields/Transfers/Statement.lean",
+      97,
+      "command"
+    ],
+    "SectionsAndComplements.Close.Gq.Result": [
+      "Results/AllFields/Transfers/Statement.lean",
+      176,
+      "command"
+    ],
+    "SectionsAndComplements.Close.Gq.SatakeElements.iso": [
+      "Results/AllFields/Transfers/SatakeElements.lean",
+      156,
+      "command"
+    ],
+    "SectionsAndComplements.Close.Gq.TensorLifts": [
+      "Results/AllFields/Transfers/Statement.lean",
+      39,
+      "command"
+    ],
+    "SectionsAndComplements.Close.Gq.a_attachedA": [
+      "Results/AllFields/LGroups/AttachedRepresentations.lean",
+      79,
+      "command"
+    ],
+    "SectionsAndComplements.Close.Gq.a_lawsB": [
+      "Results/AllFields/Transfers/SatakeElements.lean",
+      166,
+      "command"
+    ],
+    "SectionsAndComplements.Close.Gq.laws": [
+      "Results/AllFields/Transfers/LawsOfLifts.lean",
+      22,
+      "command"
+    ],
+    "SectionsAndComplements.Close.Gq.result": [
+      "Results/AllFields/Transfers/Main.lean",
+      9,
+      "command"
+    ],
+    "SectionsAndComplements.Close.Gr.OverField": [
+      "Results/AllFields/WeilFormLifts/Statement.lean",
+      83,
+      "command"
+    ],
+    "SectionsAndComplements.Close.Gr.Poles": [
+      "Results/AllFields/WeilFormLifts/Statement.lean",
+      35,
+      "command"
+    ],
+    "SectionsAndComplements.Close.Gr.Result": [
+      "Results/AllFields/WeilFormLifts/Statement.lean",
+      89,
+      "command"
+    ],
+    "SectionsAndComplements.Close.Gr.Two.Tied.isTied_of_frobenius_traces_eq": [
+      "Results/AllFields/LanglandsGroupUniqueness/FrobeniusClassesCriterion.lean",
+      141,
+      "command"
+    ],
+    "SectionsAndComplements.Close.Gr.Two.at_infinity": [
+      "Results/AllFields/LanglandsGroupUniqueness/OverRationals.lean",
+      82,
+      "command"
+    ],
+    "SectionsAndComplements.Close.Gr.Two.frobeniusClasses_criterion": [
+      "Results/AllFields/LanglandsGroupUniqueness/FrobeniusClassesCriterion.lean",
+      153,
+      "command"
+    ],
+    "SectionsAndComplements.Close.Gr.Two.pos_infinity": [
+      "Results/AllFields/LanglandsGroupUniqueness/Splittings.lean",
+      43,
+      "command"
+    ],
+    "SectionsAndComplements.Close.Gr.Two.s_split": [
+      "Results/AllFields/LanglandsGroupUniqueness/Splittings.lean",
+      49,
+      "command"
+    ],
+    "SectionsAndComplements.Close.Gr.TwoGroups": [
+      "Results/AllFields/SatoTateIndependence/Statement.lean",
+      49,
+      "command"
+    ],
+    "SectionsAndComplements.Close.Gr.a_lifts": [
+      "Results/AllFields/WeilFormLifts/LiftsFromChartsKey.lean",
+      97,
+      "command"
+    ],
+    "SectionsAndComplements.Close.Gr.a_poles": [
+      "Results/AllFields/WeilFormLifts/Poles.lean",
+      106,
+      "command"
+    ],
+    "SectionsAndComplements.Close.Gr.result": [
+      "Results/AllFields/WeilFormLifts/Main.lean",
+      21,
+      "command"
+    ],
+    "SectionsAndComplements.Close.Gr.s_galois": [
+      "Results/AllFields/WeilFormLifts/GaloisSide.lean",
+      107,
+      "command"
+    ],
+    "SectionsAndComplements.Close.Gr.uniqueness": [
+      "Results/AllFields/LanglandsGroupUniqueness/Main.lean",
+      12,
+      "command"
+    ],
+    "SectionsAndComplements.Close.Gs.automorphy": [
+      "Results/AllFields/NonSemisimple/Main.lean",
+      16,
+      "command"
+    ],
+    "SectionsAndComplements.Close.Gs.isAutomorphic": [
+      "Results/AllFields/NonSemisimple/AutomorphicClauses.lean",
+      89,
+      "command"
+    ],
+    "SectionsAndComplements.Close.Gs.rec_loc": [
+      "Results/AllFields/NonSemisimple/IwahoriFixedVectors.lean",
+      84,
+      "command"
+    ],
+    "SectionsAndComplements.Close.Gs.result": [
+      "Results/AllFields/NonSemisimple/Main.lean",
+      19,
+      "command"
+    ],
+    "SectionsAndComplements.Close.Gs.st_rational": [
+      "Results/AllFields/NonSemisimple/FieldOfRationality.lean",
+      73,
+      "command"
+    ],
+    "SectionsAndComplements.Close.Gs.st_realise": [
+      "Results/AllFields/Constituents/AutomorphicRealisation.lean",
+      20,
+      "command"
+    ],
+    "SectionsAndComplements.Close.Gs.unr_ae": [
+      "Results/AllFields/NonSemisimple/IwahoriFixedVectors.lean",
+      88,
+      "command"
+    ],
+    "SectionsAndComplements.Close.Gu.result": [
+      "Results/AllFields/MackeyObstruction/Main.lean",
+      16,
+      "command"
+    ],
+    "SectionsAndComplements.Close.Gu.st_field": [
+      "Results/AllFields/MackeyObstruction/FunctorialProductLaws.lean",
+      30,
+      "command"
+    ],
+    "SectionsAndComplements.Close.LawsOfLifts.Powers": [
+      "Results/AllFields/LawsOfLifts/Statement.lean",
+      94,
+      "command"
+    ],
+    "SectionsAndComplements.Close.LawsOfLifts.result": [
+      "Results/AllFields/LawsOfLifts/Main.lean",
+      17,
+      "command"
+    ],
+    "SectionsAndComplements.Close.NonUnitaryPairs.AutomorphicFormDictionary": [
+      "Results/AllFields/NonUnitaryPairs/Statement.lean",
+      60,
+      "command"
+    ],
+    "SectionsAndComplements.Close.NonUnitaryPairs.GrandRiemann": [
+      "Results/AllFields/NonUnitaryPairs/Statement.lean",
+      46,
+      "command"
+    ],
+    "SectionsAndComplements.Close.NonUnitaryPairs.contra_iff": [
+      "Results/AllFields/NonUnitaryPairs/SatakeTwistedContragredients.lean",
+      36,
+      "command"
+    ],
+    "SectionsAndComplements.Close.NonUnitaryPairs.grandRiemann": [
+      "Results/AllFields/NonUnitaryPairs/GrandRiemannHypothesis.lean",
+      62,
+      "command"
+    ],
+    "SectionsAndComplements.Close.NonUnitaryPairs.main": [
+      "Results/AllFields/NonUnitaryPairs/GrandRiemannHypothesis.lean",
+      112,
+      "command"
+    ],
+    "SectionsAndComplements.Close.NonUnitaryPairs.top": [
+      "Results/AllFields/NonUnitaryPairs/Main.lean",
+      8,
+      "command"
+    ],
+    "SectionsAndComplements.Close.RationalityOfParameters.more": [
+      "Results/AllFields/Rationality/UniqueModelsMain.lean",
+      12,
+      "command"
+    ],
+    "SectionsAndComplements.Close.RationalityOfParameters.result": [
+      "Results/AllFields/Rationality/Main.lean",
+      19,
+      "command"
+    ],
+    "SectionsAndComplements.Close.SenTheory.everyField": [
+      "Results/AllFields/SenTheory/Main.lean",
+      94,
+      "command"
+    ],
+    "SectionsAndComplements.Close.SenTheory.result": [
+      "Results/AllFields/SenTheory/Main.lean",
+      146,
+      "command"
+    ],
+    "SectionsAndComplements.Close.WeilForm.inputs": [
+      "Results/AllFields/WeilForm/Main.lean",
+      25,
+      "command"
+    ],
+    "SectionsAndComplements.Close.WeilForm.result": [
+      "Results/AllFields/WeilForm/Main.lean",
+      29,
+      "command"
+    ],
+    "SectionsAndComplements.sectionConjecture": [
+      "AnabelianGeometry/SectionConjecture/Statement/Main.lean",
+      10,
+      "command"
+    ],
+    "SectionsAndComplements.witness_exists_smooth_proper_curve_two_le_genus": [
+      "AnabelianGeometry/SectionConjecture/Examples/HyperellipticCurve.lean",
+      271,
+      "command"
+    ],
+    "ShtukaTheory.ModelOverPrimes.Tied.arith": [
+      "Motives/AbelianVarieties/Model/Tables/Basic.lean",
+      45,
+      "command"
+    ],
+    "ShtukaTheory.ModelOverPrimes.Tied.hasTables": [
+      "Motives/AbelianVarieties/Model/Tables.lean",
+      11,
+      "command"
+    ],
+    "SolubleTowers.M.assembled_auxiliary_statement": [
+      "Functoriality/SmallRank/Assembly/SolubleTransfers/ArtinAndTensorProducts.lean",
+      48,
+      "command"
+    ],
+    "SolubleTowers.M.s1": [
+      "Functoriality/SmallRank/Assembly/SolubleTransfers/Main.lean",
+      7,
+      "command"
+    ],
+    "SolubleTowers.M.tpt": [
+      "Functoriality/SmallRank/Assembly/SolubleTransfers/ArtinAndTensorProducts.lean",
+      50,
+      "command"
+    ],
+    "SolubleTowers.S1.exists_heckePair_ratio_orderOf_gt": [
+      "Functoriality/SmallRank/AutomorphicForms/SolubleTransfers/HeckeCharacterAction.lean",
+      335,
+      "command"
+    ],
+    "SolubleTowers.algebraicTwistSeparation_holds": [
+      "Functoriality/SmallRank/AutomorphicForms/SolubleTransfers/GroupRingCancellation.lean",
+      1564,
+      "command"
+    ],
+    "SolubleTowers.all": [
+      "Functoriality/SmallRank/Assembly/SolubleTransfers/Main.lean",
+      10,
+      "command"
+    ],
+    "SolubleTowers.mixedTransfers'": [
+      "Functoriality/SmallRank/Assembly/SolubleTransfers/Main.lean",
+      8,
+      "command"
+    ],
+    "SolubleTowers.step1": [
+      "Functoriality/SmallRank/AutomorphicForms/SolubleTransfers/HeckeCharacterAction.lean",
+      360,
+      "command"
+    ],
+    "SolubleTowers.towers": [
+      "Functoriality/SmallRank/Assembly/SolubleTransfers/SolubleRadical.lean",
+      13,
+      "command"
+    ],
+    "SteinbergRankThree.Full.Carries.exists_terms": [
+      "GaussianModel/SteinbergRankThree/Automorphic/GL3/Motives/Main.lean",
+      60,
+      "command"
+    ],
+    "SteinbergRankThree.Full.exists_spread_keeps": [
+      "GaussianModel/SteinbergRankThree/Automorphic/GL3/Motives/BaseField.lean",
+      8,
+      "command"
+    ],
+    "SteinbergRankThree.Origin.exists_ground": [
+      "GaussianModel/SteinbergRankThree/Labels/AmbientField/Origin.lean",
+      12,
+      "command"
+    ],
+    "SteinbergRankThree.Origin.instNonempty": [
+      "GaussianModel/SteinbergRankThree/Labels/AmbientField/Origin.lean",
+      35,
+      "command"
+    ],
+    "TotallyRealAndCMFunctoriality.normal": [
+      "Functoriality/SmallRank/Statements/Functoriality/ArtinAutomorphy.lean",
+      545,
+      "command"
+    ],
+    "TransferCuspidality.R.LocalFrobeniusEigenvalues.eigAt": [
+      "Functoriality/Statements/AutomorphicForms/CuspidalRepresentations/LocalEigenvalues.lean",
+      26,
+      "command"
+    ],
+    "WeilDeligneDictionary.AdjointLRegularAtOne": [
+      "Functoriality/Statements/Statements/LocalLanglands/GenericAndRegular.lean",
+      6,
+      "command"
+    ],
+    "WeilDeligneDictionary.Fin1.pLE": [
+      "Reciprocity/RegularWeight/PadicGroups/LocalLanglands/InductionAndRestriction.lean",
+      1824,
+      "command"
+    ],
+    "WeilDeligneDictionary.Fin1.parameterSpecialCompat_holds": [
+      "Reciprocity/RegularWeight/PadicGroups/LocalLanglands/InductionAndRestriction.lean",
+      1820,
+      "command"
+    ],
+    "WeilDeligneDictionary.FinPar": [
+      "Reciprocity/RegularWeight/PadicGroups/LocalLanglands/WeilDeligneComparison.lean",
+      59,
+      "command"
+    ],
+    "WeilDeligneDictionary.GenericIffAdjointLRegular": [
+      "Functoriality/Statements/Statements/LocalLanglands/GenericAndRegular.lean",
+      8,
+      "command"
+    ],
+    "WeilDeligneDictionary.Operations": [
+      "Functoriality/Statements/Statements/LocalLanglands/WeilDeligneOperations.lean",
+      6,
+      "command"
+    ],
+    "WeilDeligneDictionary.WeilDeligneLFactor.rho_agree": [
+      "Reciprocity/RegularWeight/PadicGroups/LocalLanglands/WeilDeligneComparison.lean",
+      1301,
+      "command"
+    ],
+    "WeilDeligneDictionary.WeilDeligneSpecial.specialRep_par": [
+      "Reciprocity/RegularWeight/PadicGroups/LocalLanglands/WeilDeligneComparison.lean",
+      728,
+      "command"
+    ],
+    "WeilDeligneDictionary.adjointLRegularAtOne_iff_regular": [
+      "Functoriality/Statements/Assembly/LocalGlobal/RegularParameters.lean",
+      445,
+      "command"
+    ],
+    "WeilDeligneDictionary.checksS": [
+      "Functoriality/Statements/Assembly/LocalGlobal/RegularParameters.lean",
+      483,
+      "command"
+    ],
+    "WeilDeligneDictionary.dictionary_of_supercuspidal_correspondence": [
+      "Functoriality/Statements/Assembly/LocalGlobal/SymmetricPowerTwists.lean",
+      155,
+      "command"
+    ],
+    "WeilDeligneDictionary.flat": [
+      "Reciprocity/RegularWeight/PadicGroups/LocalLanglands/WeilDeligneComparison.lean",
+      221,
+      "command"
+    ],
+    "WeilDeligneDictionary.indUnique": [
+      "Functoriality/Statements/Assembly/LocalGlobal/InductionUniqueness.lean",
+      44,
+      "command"
+    ],
+    "WeilDeligneDictionary.mainOf": [
+      "Functoriality/Statements/Assembly/LocalGlobal/RegularParameters.lean",
+      473,
+      "command"
+    ],
+    "WeilDeligneDictionary.main_of_supercuspidalCorrespondence": [
+      "Functoriality/Statements/Assembly/LocalGlobal/RegularParameters.lean",
+      482,
+      "command"
+    ],
+    "WeilDeligneDictionary.ops": [
+      "Functoriality/Statements/Assembly/LocalGlobal/WeilDeligneOperations.lean",
+      348,
+      "command"
+    ],
+    "WeilDeligneDictionary.pLE": [
+      "Reciprocity/RegularWeight/PadicGroups/LocalLanglands/WeilDeligneComparison.lean",
+      1326,
+      "command"
+    ],
+    "WeilDeligneDictionary.parameterSpecialCompat_of_tensorCompat": [
+      "Reciprocity/RegularWeight/PadicGroups/LocalLanglands/WeilDeligneComparison.lean",
+      988,
+      "command"
+    ],
+    "WeilDeligneTheory.P.isSp_iff_par_eq_singleton": [
+      "Functoriality/SmallRank/GaloisRepresentations/WeilDeligne/LFactorSpecial.lean",
+      85,
+      "command"
+    ],
+    "WeilDeligneTheory.P.parFacts": [
+      "Functoriality/SmallRank/GaloisRepresentations/WeilDeligne/LFactorSpecial.lean",
+      533,
+      "command"
+    ],
+    "WeilDeligneTheory.P.par_ext": [
+      "Functoriality/SmallRank/GaloisRepresentations/WeilDeligne/PrimitiveTraces.lean",
+      1121,
+      "command"
+    ],
+    "WeilDeligneTheory.P.par_surj": [
+      "Functoriality/SmallRank/GaloisRepresentations/WeilDeligne/LFactorSpecial.lean",
+      298,
+      "command"
+    ],
+    "WeilDeligneTheory.P.prim_of_par": [
+      "Functoriality/SmallRank/GaloisRepresentations/WeilDeligne/PrimitiveTraces.lean",
+      1124,
+      "command"
+    ],
+    "WeilDeligneTheory.gal_iso": [
+      "Functoriality/SmallRank/GaloisRepresentations/WeilDeligne/GaloisCompatibility.lean",
+      61,
+      "command"
+    ],
+    "WeilDeligneTheory.galoisWeilDeligneProperties_of_chebotarev": [
+      "Functoriality/SmallRank/GaloisRepresentations/WeilDeligne/GaloisCompatibility.lean",
+      383,
+      "command"
+    ],
+    "WeilDeligneTheory.galoisWeilDeligneProperties_of_weil_of_monodromy": [
+      "Functoriality/SmallRank/GaloisRepresentations/WeilDeligne/GaloisCompatibility.lean",
+      332,
+      "command"
+    ],
+    "WeilDeligneTheory.localFacts_localShape_weilDeligne": [
+      "Functoriality/SmallRank/GaloisRepresentations/WeilDeligne/Main.lean",
+      151,
+      "command"
+    ],
+    "WeilDeligneTheory.monodromy_and_kummer_and_steinberg": [
+      "Functoriality/SmallRank/GaloisRepresentations/WeilDeligne/Main.lean",
+      117,
+      "command"
+    ]
+  },
+  "missing_or_ambiguous": {},
+  "revision": "9924a353b78b2920c20fdf585ae0e302d6206451"
+}
