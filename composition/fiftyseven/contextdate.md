@@ -1,0 +1,7 @@
+# Freeze before the protected-site census
+
+Hold the [nine rotation sites](../context/driver/pappus.md) fixed. Buy two mandatory local phases $1,i$ at each site. A helper adds a third phase. After installation, one stored product at any site in a set $S$ can be erased, with its address disclosed for readout. First vary the third phase. Predict that changing $-1$ to $(-3+4i)/5$ will restore feasibility without changing ordinary incidence.
+
+Keep the new phase, one helper per site at most. Only $s=|S|$ is initially known. The installers learn $S$ after a committed prefix of distinct helper purchases. Price the clairvoyant installation for every $S$, the longest prefix preserving *each* clairvoyant price and the worst unavoidable premium as the announcement moves later. Predict a six-helper deadline for a singleton, five for a pair. Test whether a common prefix is characterized just by the slack between helper count and protected count. Return the resulting test to the **original** helper nestohedron. Does a common terminal basis suffice to know the price of delaying disclosure? Look for an adjacent priority change if it fails. Compare the labelled incidence calculation with independently expanded real products specialized modulo 349 and a control changing the phase back.
+
+This extends the [campaign lead](../campaign57_plan.md). The earlier pilot calculations were known at this point. The new predictions are prospective within this closeout.
