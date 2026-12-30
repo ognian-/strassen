@@ -2,7 +2,7 @@
 
 [Automorphic measurement](automorphic.md) · [Complex two-axis case](global_twists.md) · [Explicit tests](real_traces.py) · [Data](../../../artifacts/campaign57_pilot/gln_real_traces.json)
 
-There is an exact answer in **every arity** for rank-one inputs. The comparison extends the split-place operation behind [the GLₙ tensor product argument](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Functoriality/AllFields/TensorProducts.lean#L31-L79). The allowed data here are local. This does not require the inputs at distinct places to be parts of a common global form.
+There is an exact answer in **every arity** for rank-one inputs. The comparison extends the split-place operation behind [the GLₙ tensor product argument](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Functoriality/SmallRank/AutomorphicForms/SolubleTransfers/HeckeCharacterAction.lean#L360-L404). The allowed data here are local. This does not require the inputs at distinct places to be parts of a common global form.
 
 ## Contract and price
 

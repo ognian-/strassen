@@ -1,6 +1,6 @@
 # Three paired twists recover four labels
 
-[Lean use of two Hecke characters](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Functoriality/AllFields/TensorProducts.lean#L31-L79) · [Test program](twists.py) · [Exact data](../../../artifacts/campaign57_pilot/gln_twists.json) · [Overview](langlands.md)
+[Lean use of two Hecke characters](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Functoriality/SmallRank/AutomorphicForms/SolubleTransfers/HeckeCharacterAction.lean#L360-L404) · [Test program](twists.py) · [Exact data](../../../artifacts/campaign57_pilot/gln_twists.json) · [Overview](langlands.md)
 
 The number-field argument indexes conjugates by two group elements, varies two Hecke characters, and extracts an addressed tensor product. Its proof uses induction, base change, multiplicity one at split places, control of ramification and twists of unbounded order. We can isolate the measurement at a fixed split place and solve a different question about it. How many character choices are needed when one knows there is a tensor product?
 

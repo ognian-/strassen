@@ -2,7 +2,7 @@
 
 [Langlands review](langlands.md) · [One-place arithmetic panel](twists.md) · [All ranks paired with rank one](thin.md) · [Return angles and the Hecke spectrum](angles.md) · [Program](global_twists.py) · [Checks](../../../artifacts/campaign57_pilot/gln_global_twists.json)
 
-There is an exact change at rank three. The measurement below is the part of [the tensor product argument](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Functoriality/AllFields/TensorProducts.lean#L31-L79) that assembles conjugate labels with two Hecke twists. Here the extension is $\mathbb Q(i)/\mathbb Q$ and there are two labels on each side.
+There is an exact change at rank three. The measurement below is the part of [the tensor product argument](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Functoriality/SmallRank/AutomorphicForms/SolubleTransfers/HeckeCharacterAction.lean#L360-L404) that assembles conjugate labels with two Hecke twists. Here the extension is $\mathbb Q(i)/\mathbb Q$ and there are two labels on each side.
 
 **Theorem.** Suppose each input at each of its two conjugate labels has $d$ nonzero complex entries, with multiplicity. A reading gives the entire local inverse Euler polynomial after twisting both inputs. We require recovery of all four labelled products at the place. The same choices of Hecke twists must work at every split place. There is no bound on their infinity type.
 
@@ -101,7 +101,7 @@ Take any two triples of distinct integral powers of $\chi^{-1}$ for the tests. R
 
 Multiply both $A$ labels and both primed labels by $c=\prod_i\xi_i$. Since $c^\sigma/c=S$ and $s_i^\sigma=s_i^{-1}$, the new first label conjugates to the second. Use $\prod_i\eta_i$ for the other input. All sums are now sums of genuine unitary Hecke characters with the required label relation. The proof of (1) still holds on these global multisets. The two constructions have identical twisted assemblies as sums of characters for each of the three tests, even before specializing to places. At the split primes where $\theta$ takes a primitive value, the two phase triples are separately distinct by the infinite order of $T$, and the nonproportionality proof applies. This happens at infinitely many places by the same congruence argument. Consequently a finite high-rank reconstruction from those three twists would fail even on this global family.
 
-The obstruction is compatible with the quantifiers in [the source proof](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Functoriality/AllFields/TensorProducts.lean#L47-L78). That proof uses a system of twists with ramification control and arbitrarily large orders, and also supplies existence. Our four observations only read already assembled data.
+The obstruction is compatible with the quantifiers in [the source proof](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Functoriality/SmallRank/AutomorphicForms/SolubleTransfers/HeckeCharacterAction.lean#L360-L404). That proof uses a system of twists with ramification control and arbitrarily large orders, and also supplies existence. Our four observations only read already assembled data.
 
 ## Adaptive measurements and the price of an installed family
 
