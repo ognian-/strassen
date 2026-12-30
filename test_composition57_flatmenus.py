@@ -55,12 +55,14 @@ el("order").onclick(); const c=inspect(s,p,"rotation");
 el("swap").onclick(); const d=inspect(s,p,"rotation");
 let totals=[];
 for(let mode of ["rotation","curve"]){
- let flats=0,fails=0;
+ let flats=0,fails=0,thresholdFails=0;
  for(let x=0;x<=all;x++){
   const t=inspect(x,compare(x),mode);
   flats+=Number(t.flat);fails+=Number(t.n!==t.m);
+  s=x;el("threshold").onclick();
+  thresholdFails+=Number(inspect(x,p,mode).m!==t.n);
  }
- totals.push([flats,fails]);
+ totals.push([flats,fails,thresholdFails]);
 }
 console.log(JSON.stringify([[a.m,b.m,c.m,d.m],totals]));
 """
@@ -71,6 +73,8 @@ console.log(JSON.stringify([[a.m,b.m,c.m,d.m],totals]));
         self.assertEqual([x[0] for x in totals], [29, 47])
         self.assertEqual(totals[0][1], 0)
         self.assertGreater(totals[1][1], 0)
+        self.assertEqual(totals[0][2], 0)
+        self.assertGreater(totals[1][2], 0)
 
 
 if __name__ == "__main__":

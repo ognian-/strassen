@@ -35,7 +35,8 @@ footer{margin-top:1.5em}strong{font-weight:650}
 </div>
 <div class="grid">
 <section class="panel"><h2>Vulnerable sites</h2><p class="small">The sender knows these addresses. Every selected site needs a helper and must tolerate losing it.</p><div class="cells" id="risk"></div>
-<button id="advice">Try the one-bit rule</button>
+<button id="advice">Compare two counts</button>
+<button id="threshold">Try the threshold</button>
 </section>
 <section class="panel"><h2>Committed helpers</h2><p class="small">Purchases persist. Each column represents one radius in the rotation bank. Select any prefix set.</p><div class="cells" id="prefix"></div>
 <button id="swap">Exchange a and e</button></section>
@@ -48,6 +49,12 @@ footer{margin-top:1.5em}strong{font-weight:650}
 </div>
 <p class="signal" id="out"></p>
 <p id="flat"></p>
+<p id="bit"></p>
+<details><summary>How can the meaning of one bit change the cost?</summary>
+<p>In the rotation bank, both buttons spend one bit to choose three helpers. Compare two counts buys the first column if it has at least as many vulnerable sites as the second. The threshold buys the second column if at least two sites in the first are exempt, or the only exempt site is in the first column. Otherwise it buys the first.</p>
+<p>Try leaving just a, b and c exempt. The sender sees a tie even though the three exempt sites describe a particular line. With full site identities the first bit can distinguish such lines. Later disclosures can always use the identities.</p>
+<p>Across all requests, the minimum numbers of separate histories at purchases four, five and six are 5, 5, 8 with the comparison, 4, 4, 7 with the threshold and 3, 4, 7 with the best first bit using site identities. These are counts of possible histories across the whole bank, separate from the price of the selected request. The moment curve tests whether either rule transfers.</p>
+</details>
 <details><summary>Why these prices are exact</summary>
 <p>We count helpers beyond two mandatory products at each of nine sites. Losing any product at a protected site leaves two nonparallel phases. In the rotation bank the third phase is (−3+4i)/5. In the linear control the nine dual vectors are (1,t,t²) for t from 0 to 8. The control need not be a matrix product.</p>
 <p>The calculator tries all 512 possible final purchases. An omitted set must be independent in the dual, and must remain independent on adding any single vulnerable site. In either bank a set of at most two sites is independent. A triple is independent unless it is one of the nine exceptional lines in the rotation bank. Larger sets are dependent.</p>
@@ -76,6 +83,10 @@ function result(s,p,mode){
   throw Error("No feasible installation")
 }
 function compare(s){return size[s&73]>=size[s&146]?73:146}
+function threshold(s){
+ const remaining=all^s, x=size[remaining&73];
+ return x>=2||(x===1&&size[remaining]===1)?146:73;
+}
 function inspect(s,p,mode){
  const h=result(s,p,mode),n=size[result(s,0,mode)],m=size[h];
  let flat=true;
@@ -91,6 +102,10 @@ function render(){
    Array.from(el(key).children).forEach((node,i)=>node.setAttribute("aria-pressed",Boolean(value&(1<<i))));
  }
  el("early").textContent=n;el("late").textContent=m;el("penalty").textContent=m-n;
+ el("bit").textContent="The comparison buys "+letters(compare(s))+
+   ". The threshold buys "+letters(threshold(s))+". "+
+   (mode==="rotation"?"Both preserve the informed price for three purchases.":
+    "Test each button against the control. A rule can fail here.");
  const rest=letters(h&~p),omit=letters(all^h);
  el("out").className=m>n?"signal bad":"signal";
  el("out").textContent=(m>n?"The commitment costs extra. ":"The informed price survives. ")+(rest?"Buy "+rest+" next. ":"No further purchase is needed. ")+(omit?"Leave out "+omit+".":"All nine helpers are needed.");
@@ -104,6 +119,7 @@ for(const key of ["risk","prefix"]){
 }
 el("bank").onchange=render;
 el("advice").onclick=()=>{p=compare(s);render()};
+el("threshold").onclick=()=>{p=threshold(s);render()};
 el("trap").onclick=()=>{s=mask("bcdhi");p=1;el("bank").value="rotation";render()};
 el("order").onclick=()=>{s=mask("ai");p=mask("abcdg");el("bank").value="rotation";render()};
 el("swap").onclick=()=>{if(Boolean(p&1)!==Boolean(p&16))p^=17;render()};
