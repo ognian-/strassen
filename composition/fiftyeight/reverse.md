@@ -1,0 +1,3 @@
+# Can we buy back the missing history?
+
+The [end 3 pilot](../campaign58_repairs.md) proves a loss factor $(8/7)^n$ at the minimum two-swap alphabet. Invert this. Require exactly seven terminal histories per board, identify the two-action prefixes extendible under that discipline, then charge the earliest alphabet under a terminal constraint. I predict at least three parents per board, and possibly a private set that forces the entire power. Compare the six-point triangle, end 1 and the Pappus installation. Do not silently interchange physical words or drop elapsed labels. Test the reverse on an actual conditional packing, using all 31 effective losses. If there is a gap under independent copies, distinguish proven bounds from a one-copy answer.

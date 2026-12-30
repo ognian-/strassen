@@ -1,0 +1,3 @@
+# Two triangles with one controller
+
+The first triangular failure has separate alphabet sizes two and three, with a choice between $(2,4)$ and $(3,3)$. Fix two independent requests and allow one joint sender, a joint early message and then a joint refinement. Keep two purchases per triangle before the second message and three before stopping. I predict at least four joint parents and exactly sixteen histories below four parents, fifteen or fewer below five, and at least nine parents if only nine terminal histories are allowed. Test the first two claims by a direct cover on the actual exemptions and give a proof for arbitrary copies of the last. Compare a spoked triangle to the two physical boards under the reverse question.
