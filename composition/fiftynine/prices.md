@@ -17,3 +17,7 @@ On 539 price the compulsory DC visit with the visiting address erased. Predict t
 ## Stop after a legal round
 
 In the second implementation of the physical rules, allowing a receiver to leave the last legal merge undone in case 1 produced three live answers in place of two. Restore the original rule in the independent check. As a separate intervention give that freedom to all 28. I expect the repeated slot to stay compulsory on 24 and 27 since occurrence demands still need distinct continuations. Test if easier assignments at a live deadline can increase the actual number of early messages, while keeping the two scratch choices and the first batch compulsory.
+
+## Simultaneous observers on 539
+
+For fixed endpoints `AaBbDCcd` and `BbAaDCcd`, the four-date optimum appears to cross the date-two corridor in its middle. Predict a common optimum on these endpoints. Keep both three-failure limits and both peaks. Then remove a common zero address if one exists, a single success at either date and all the jointly cheapest visits. Compare the minimum number of routes needed when up to $k$ **intermediate success addresses** are forbidden, with the success date specified first or not specified. Distinguish knowing the blockage before selecting a route from learning it after the first move.
