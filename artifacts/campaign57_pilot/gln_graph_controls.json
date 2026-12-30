@@ -1,0 +1,30 @@
+{
+  "cyclic": {
+    "constants": 8,
+    "sha256": null,
+    "shortest_paths": 13,
+    "total": {
+      "declarations": 8,
+      "later_refs": 2,
+      "passes": 3,
+      "probe_passes": 1,
+      "self_refs": 2,
+      "type_refs": 6,
+      "value_refs": 7
+    }
+  },
+  "local": {
+    "constants": 11413,
+    "sha256": "6dfdb5bc3980297ffdc2519bc06887baf3bf61ef598c72130b59d4462774505d",
+    "shortest_paths": 63,
+    "total": {
+      "declarations": 11413,
+      "later_refs": 2,
+      "passes": 1,
+      "probe_passes": 2,
+      "self_refs": 28,
+      "type_refs": 92315,
+      "value_refs": 147862
+    }
+  }
+}

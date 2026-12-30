@@ -1,0 +1,39 @@
+{
+  "invalid_order_rejected": true,
+  "sample": {
+    "admitted": 0,
+    "bodies": 10071,
+    "sha256": "6dfdb5bc3980297ffdc2519bc06887baf3bf61ef598c72130b59d4462774505d",
+    "types": 11413
+  },
+  "variants": {
+    "equal": [
+      "rename"
+    ],
+    "missing": [
+      "number"
+    ],
+    "params": [
+      "parameters"
+    ],
+    "tag": [
+      "tag"
+    ],
+    "type": [
+      "level",
+      "field",
+      "projection",
+      "deBruijn",
+      "quantifier",
+      "binder"
+    ],
+    "value": [
+      "constant",
+      "levels",
+      "kind",
+      "literal",
+      "text",
+      "nondep"
+    ]
+  }
+}

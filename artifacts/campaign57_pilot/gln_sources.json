@@ -1,0 +1,653 @@
+{
+  "closure_intersections": {
+    "AnabelianGeometry.SectionConjecture.Statement.Main": {
+      "AnabelianGeometry.SectionConjecture.Statement.Main": 114523,
+      "GaussianModel.FiniteCovers.Entropy.FlagCalculus.Bounds": 119,
+      "GaussianModel.Foundations.CostComplexityMeasures.Main": 36,
+      "GaussianModel.Foundations.PlanarCrossing.Main": 78,
+      "GaussianModel.Foundations.RiemannHypothesisAndCodes": 649,
+      "PCurvature.Main": 3477,
+      "Results.All": 114523,
+      "Results.Beyond": 2010,
+      "Results.Definitions": 68525,
+      "Results.Main": 114523
+    },
+    "GaussianModel.FiniteCovers.Entropy.FlagCalculus.Bounds": {
+      "AnabelianGeometry.SectionConjecture.Statement.Main": 119,
+      "GaussianModel.FiniteCovers.Entropy.FlagCalculus.Bounds": 119,
+      "GaussianModel.Foundations.CostComplexityMeasures.Main": 0,
+      "GaussianModel.Foundations.PlanarCrossing.Main": 0,
+      "GaussianModel.Foundations.RiemannHypothesisAndCodes": 79,
+      "PCurvature.Main": 109,
+      "Results.All": 119,
+      "Results.Beyond": 109,
+      "Results.Definitions": 119,
+      "Results.Main": 119
+    },
+    "GaussianModel.Foundations.CostComplexityMeasures.Main": {
+      "AnabelianGeometry.SectionConjecture.Statement.Main": 36,
+      "GaussianModel.FiniteCovers.Entropy.FlagCalculus.Bounds": 0,
+      "GaussianModel.Foundations.CostComplexityMeasures.Main": 36,
+      "GaussianModel.Foundations.PlanarCrossing.Main": 2,
+      "GaussianModel.Foundations.RiemannHypothesisAndCodes": 36,
+      "PCurvature.Main": 36,
+      "Results.All": 36,
+      "Results.Beyond": 36,
+      "Results.Definitions": 36,
+      "Results.Main": 36
+    },
+    "GaussianModel.Foundations.PlanarCrossing.Main": {
+      "AnabelianGeometry.SectionConjecture.Statement.Main": 78,
+      "GaussianModel.FiniteCovers.Entropy.FlagCalculus.Bounds": 0,
+      "GaussianModel.Foundations.CostComplexityMeasures.Main": 2,
+      "GaussianModel.Foundations.PlanarCrossing.Main": 78,
+      "GaussianModel.Foundations.RiemannHypothesisAndCodes": 78,
+      "PCurvature.Main": 78,
+      "Results.All": 78,
+      "Results.Beyond": 78,
+      "Results.Definitions": 78,
+      "Results.Main": 78
+    },
+    "GaussianModel.Foundations.RiemannHypothesisAndCodes": {
+      "AnabelianGeometry.SectionConjecture.Statement.Main": 649,
+      "GaussianModel.FiniteCovers.Entropy.FlagCalculus.Bounds": 79,
+      "GaussianModel.Foundations.CostComplexityMeasures.Main": 36,
+      "GaussianModel.Foundations.PlanarCrossing.Main": 78,
+      "GaussianModel.Foundations.RiemannHypothesisAndCodes": 649,
+      "PCurvature.Main": 649,
+      "Results.All": 649,
+      "Results.Beyond": 588,
+      "Results.Definitions": 649,
+      "Results.Main": 649
+    },
+    "PCurvature.Main": {
+      "AnabelianGeometry.SectionConjecture.Statement.Main": 3477,
+      "GaussianModel.FiniteCovers.Entropy.FlagCalculus.Bounds": 109,
+      "GaussianModel.Foundations.CostComplexityMeasures.Main": 36,
+      "GaussianModel.Foundations.PlanarCrossing.Main": 78,
+      "GaussianModel.Foundations.RiemannHypothesisAndCodes": 649,
+      "PCurvature.Main": 4072,
+      "Results.All": 4072,
+      "Results.Beyond": 1194,
+      "Results.Definitions": 3513,
+      "Results.Main": 4072
+    },
+    "Results.All": {
+      "AnabelianGeometry.SectionConjecture.Statement.Main": 114523,
+      "GaussianModel.FiniteCovers.Entropy.FlagCalculus.Bounds": 119,
+      "GaussianModel.Foundations.CostComplexityMeasures.Main": 36,
+      "GaussianModel.Foundations.PlanarCrossing.Main": 78,
+      "GaussianModel.Foundations.RiemannHypothesisAndCodes": 649,
+      "PCurvature.Main": 4072,
+      "Results.All": 129496,
+      "Results.Beyond": 2753,
+      "Results.Definitions": 69382,
+      "Results.Main": 128001
+    },
+    "Results.Beyond": {
+      "AnabelianGeometry.SectionConjecture.Statement.Main": 2010,
+      "GaussianModel.FiniteCovers.Entropy.FlagCalculus.Bounds": 109,
+      "GaussianModel.Foundations.CostComplexityMeasures.Main": 36,
+      "GaussianModel.Foundations.PlanarCrossing.Main": 78,
+      "GaussianModel.Foundations.RiemannHypothesisAndCodes": 588,
+      "PCurvature.Main": 1194,
+      "Results.All": 2753,
+      "Results.Beyond": 2753,
+      "Results.Definitions": 2010,
+      "Results.Main": 2011
+    },
+    "Results.Definitions": {
+      "AnabelianGeometry.SectionConjecture.Statement.Main": 68525,
+      "GaussianModel.FiniteCovers.Entropy.FlagCalculus.Bounds": 119,
+      "GaussianModel.Foundations.CostComplexityMeasures.Main": 36,
+      "GaussianModel.Foundations.PlanarCrossing.Main": 78,
+      "GaussianModel.Foundations.RiemannHypothesisAndCodes": 649,
+      "PCurvature.Main": 3513,
+      "Results.All": 69382,
+      "Results.Beyond": 2010,
+      "Results.Definitions": 69382,
+      "Results.Main": 68633
+    },
+    "Results.Main": {
+      "AnabelianGeometry.SectionConjecture.Statement.Main": 114523,
+      "GaussianModel.FiniteCovers.Entropy.FlagCalculus.Bounds": 119,
+      "GaussianModel.Foundations.CostComplexityMeasures.Main": 36,
+      "GaussianModel.Foundations.PlanarCrossing.Main": 78,
+      "GaussianModel.Foundations.RiemannHypothesisAndCodes": 649,
+      "PCurvature.Main": 4072,
+      "Results.All": 128001,
+      "Results.Beyond": 2011,
+      "Results.Definitions": 68633,
+      "Results.Main": 128001
+    }
+  },
+  "comparison_names": 3858,
+  "config": {
+    "challenge_module": "Challenge",
+    "enable_nanoda": false,
+    "permitted_axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "solution_module": "Results.All"
+  },
+  "files": {
+    "Challenge.lean": "7192667d9446d5714487fb3907e57df3184e74b949f0810ab0477fc7f0b54e1d",
+    "Results/All.lean": "5e06307a29007d5d3f038dfef0f72e837328d366117ba50e7fd69474e2d4022d",
+    "Results/Beyond.lean": "3123248fccb7d39abd9b45f56c510debce686fa55212b295001c4a68e28dc6d0",
+    "Results/Definitions.lean": "ad876bfd99454992b0796607c7d9cbe0b6a5a7845fb533d580872ce585e5178e",
+    "Results/Main.lean": "599bf0ba865b92d95304347f4a60b05341647eb760510a9b2c9b4d1a0bef1cca",
+    "comparator.json": "ed38cb3f4b485b1110c11b77529d609d00f75b31283bc1e75ced2452e8e7b18e",
+    "lake-manifest.json": "204a869a4f504fc120c8a0a5d3634062f7e1f058826c0095786987bf63ad762e",
+    "lakefile.toml": "e9a33c946218844c0e298d9003b24b16bc49a1dce4712fbdc1ddfb83f10ebb62",
+    "lean-toolchain": "d5edba4e4b8faad9c1baeadb265716d20d03be4d1a2647dc5e35b0c0325bea7b"
+  },
+  "first_path": {
+    "Partial": "AnabelianGeometry/ReciprocityLaw/LFunctions/Partial.lean",
+    "partial": "GaussianModel/FormsAsCovers/Boundary/FinitePlaceVanishing/SumOverCharts.lean"
+  },
+  "generated_proof_names": 3337,
+  "import_closure": {
+    "AnabelianGeometry.SectionConjecture.Statement.Main": {
+      "by_tree": {
+        "AbcConjecture": 4745,
+        "AbelianVarieties": 120,
+        "AlgebraicGeometry": 2182,
+        "AnabelianGeometry": 35959,
+        "ArtinConjecture": 24666,
+        "AutomorphicForms": 7502,
+        "ForMathlib": 767,
+        "Functoriality": 6318,
+        "GaussianModel": 25429,
+        "Motives": 1206,
+        "PadicHodgeTheory": 160,
+        "Reciprocity": 4951,
+        "Results": 440,
+        "ZilberPink": 78
+      },
+      "external_imports": {
+        "Lean": 2,
+        "Mathlib": 1798
+      },
+      "lines": 16132438,
+      "max_import_distance": 52,
+      "modules": 114523
+    },
+    "GaussianModel.FiniteCovers.Entropy.FlagCalculus.Bounds": {
+      "by_tree": {
+        "GaussianModel": 119
+      },
+      "external_imports": {
+        "Mathlib": 6
+      },
+      "lines": 17447,
+      "max_import_distance": 12,
+      "modules": 119
+    },
+    "GaussianModel.Foundations.CostComplexityMeasures.Main": {
+      "by_tree": {
+        "GaussianModel": 36
+      },
+      "external_imports": {
+        "Mathlib": 1
+      },
+      "lines": 5839,
+      "max_import_distance": 10,
+      "modules": 36
+    },
+    "GaussianModel.Foundations.PlanarCrossing.Main": {
+      "by_tree": {
+        "GaussianModel": 78
+      },
+      "external_imports": {
+        "Mathlib": 1
+      },
+      "lines": 12551,
+      "max_import_distance": 6,
+      "modules": 78
+    },
+    "GaussianModel.Foundations.RiemannHypothesisAndCodes": {
+      "by_tree": {
+        "GaussianModel": 649
+      },
+      "external_imports": {
+        "Mathlib": 1
+      },
+      "lines": 89110,
+      "max_import_distance": 13,
+      "modules": 649
+    },
+    "PCurvature.Main": {
+      "by_tree": {
+        "GaussianModel": 3482,
+        "PCurvature": 590
+      },
+      "external_imports": {
+        "Mathlib": 358
+      },
+      "lines": 494809,
+      "max_import_distance": 34,
+      "modules": 4072
+    },
+    "Results.All": {
+      "by_tree": {
+        "AbcConjecture": 5183,
+        "AbelianVarieties": 2470,
+        "AlgebraicGeometry": 2747,
+        "AnabelianGeometry": 42847,
+        "ArtinConjecture": 24666,
+        "AutomorphicForms": 7839,
+        "ForMathlib": 767,
+        "Functoriality": 6318,
+        "GaussianModel": 26908,
+        "Motives": 1235,
+        "PCurvature": 659,
+        "PadicHodgeTheory": 160,
+        "Reciprocity": 5016,
+        "Results": 1742,
+        "ZilberPink": 939
+      },
+      "external_imports": {
+        "Lean": 2,
+        "Mathlib": 1953
+      },
+      "lines": 18164368,
+      "max_import_distance": 47,
+      "modules": 129496
+    },
+    "Results.Beyond": {
+      "by_tree": {
+        "GaussianModel": 2738,
+        "Results": 15
+      },
+      "external_imports": {
+        "Mathlib": 319
+      },
+      "lines": 361455,
+      "max_import_distance": 24,
+      "modules": 2753
+    },
+    "Results.Definitions": {
+      "by_tree": {
+        "AbcConjecture": 2,
+        "AbelianVarieties": 27,
+        "AlgebraicGeometry": 2182,
+        "AnabelianGeometry": 43,
+        "ArtinConjecture": 24666,
+        "AutomorphicForms": 6488,
+        "ForMathlib": 764,
+        "Functoriality": 6318,
+        "GaussianModel": 22834,
+        "Motives": 672,
+        "PCurvature": 37,
+        "PadicHodgeTheory": 160,
+        "Reciprocity": 4928,
+        "Results": 261
+      },
+      "external_imports": {
+        "Lean": 2,
+        "Mathlib": 1656
+      },
+      "lines": 11552052,
+      "max_import_distance": 51,
+      "modules": 69382
+    },
+    "Results.Main": {
+      "by_tree": {
+        "AbcConjecture": 5183,
+        "AbelianVarieties": 2470,
+        "AlgebraicGeometry": 2747,
+        "AnabelianGeometry": 42847,
+        "ArtinConjecture": 24666,
+        "AutomorphicForms": 7839,
+        "ForMathlib": 767,
+        "Functoriality": 6318,
+        "GaussianModel": 25439,
+        "Motives": 1234,
+        "PCurvature": 659,
+        "PadicHodgeTheory": 160,
+        "Reciprocity": 5016,
+        "Results": 1717,
+        "ZilberPink": 939
+      },
+      "external_imports": {
+        "Lean": 2,
+        "Mathlib": 1924
+      },
+      "lines": 17966890,
+      "max_import_distance": 46,
+      "modules": 128001
+    }
+  },
+  "other_auxiliary": 492,
+  "packages": {
+    "Cli": [
+      "https://github.com/leanprover/lean4-cli",
+      "e92c9f15fdfacc8536f31cfb3b7ad26c3c8cd204"
+    ],
+    "LeanSearchClient": [
+      "https://github.com/leanprover-community/LeanSearchClient",
+      "ddf04cf3949fa556442341e87d47f9f6e6074707"
+    ],
+    "Qq": [
+      "https://github.com/leanprover-community/quote4",
+      "6a489d9af5d0c47e5b259e2e8bcdfc1811b5a259"
+    ],
+    "aesop": [
+      "https://github.com/leanprover-community/aesop",
+      "355695d523e41d0554926416cba2a2b3544fbbc9"
+    ],
+    "batteries": [
+      "https://github.com/leanprover-community/batteries",
+      "f2effa3d803fda822b1f97b806c47cf2adfbcbc2"
+    ],
+    "importGraph": [
+      "https://github.com/leanprover-community/import-graph",
+      "e928b72544873815af278d38681b31c0293588e3"
+    ],
+    "mathlib": [
+      "https://github.com/leanprover-community/mathlib4",
+      "d13f23b723b8a846827a245b89c10fc7d3f11612"
+    ],
+    "plausible": [
+      "https://github.com/leanprover-community/plausible",
+      "118aa17ee84656b8bd727fef7c458ee8c833385c"
+    ],
+    "proofwidgets": [
+      "https://github.com/leanprover-community/ProofWidgets4",
+      "106ff4fafc74ef4ac99d81dbf3ab399118f497a5"
+    ]
+  },
+  "public": {
+    "Results.arithmetic_representations_de_rham": {
+      "line": 198,
+      "reuses_public_types": [],
+      "solution": "Results/Main.lean",
+      "target": 37677,
+      "type_sha256_collapsed_space": "921fd4fd1600e0fa5263622dd9542a9d84692eaccb9bf90bbbd61ffd2cb73cf4"
+    },
+    "Results.arthurForm": {
+      "line": 9,
+      "reuses_public_types": [],
+      "solution": "Results/Beyond.lean",
+      "target": 37770,
+      "type_sha256_collapsed_space": "46d073c7e4e9d9b4aadf1377f3954a9e7d61543a7be9e69edb3aaf370e959aa2"
+    },
+    "Results.artin_type_implies_artin": {
+      "line": 208,
+      "reuses_public_types": [],
+      "solution": "Results/Main.lean",
+      "target": 37684,
+      "type_sha256_collapsed_space": "02e976d5cb00168e6e0816b312b7c77eb17dce89c056a41eeafa9761a51e0c1a"
+    },
+    "Results.automorphic_to_galois": {
+      "line": 190,
+      "reuses_public_types": [],
+      "solution": "Results/Main.lean",
+      "target": 37672,
+      "type_sha256_collapsed_space": "64ce271c2aaf3acfabd29b85b10e95110e5300e30d73de353414ba2e84727337"
+    },
+    "Results.automorphyOfMotives": {
+      "line": 290,
+      "reuses_public_types": [
+        "galois_to_automorphic",
+        "hasse_weil_smooth_proper"
+      ],
+      "solution": "Results/Main.lean",
+      "target": 37734,
+      "type_sha256_collapsed_space": "ff57f2b32e80cffe708f977b83cff722fd617165d2c4d294a19455d3fbcdc9e1"
+    },
+    "Results.base_change_induction_strong_artin": {
+      "line": 139,
+      "reuses_public_types": [],
+      "solution": "Results/Main.lean",
+      "target": 37639,
+      "type_sha256_collapsed_space": "cd84cc098ac6354e59c9fde0eabb15d70c3ac4997bb5ade80cb041db03d54976"
+    },
+    "Results.cusp_forms_are_covers": {
+      "line": 122,
+      "reuses_public_types": [],
+      "solution": "Results/Main.lean",
+      "target": 37627,
+      "type_sha256_collapsed_space": "ff23f6ade713937bb40943f37bbd9595629b78c12af9757ec28820199590b934"
+    },
+    "Results.cusp_forms_equiv_irreducible_representations": {
+      "line": 157,
+      "reuses_public_types": [],
+      "solution": "Results/Main.lean",
+      "target": 37650,
+      "type_sha256_collapsed_space": "8de3ec4383f87ae79c8f4e14f4d3c7a1b79fc81dad38a83bbc30556ff6e10431"
+    },
+    "Results.eigenvalueOneQuarter": {
+      "line": 292,
+      "reuses_public_types": [
+        "eigenvalue_one_quarter_implies_artin",
+        "artin_type_implies_artin"
+      ],
+      "solution": "Results/Main.lean",
+      "target": 37738,
+      "type_sha256_collapsed_space": "4b02e722d1673c40233bafafafa7adae726a4cab48848985dd63afdcefc670a4"
+    },
+    "Results.eigenvalue_one_quarter_implies_artin": {
+      "line": 152,
+      "reuses_public_types": [],
+      "solution": "Results/Main.lean",
+      "target": 37647,
+      "type_sha256_collapsed_space": "eb89e49045e4d7d01ff1b8807e149fc311a90af2021699eb6d9ac7545ea4b8df"
+    },
+    "Results.functoriality_all_representations": {
+      "line": 170,
+      "reuses_public_types": [],
+      "solution": "Results/Main.lean",
+      "target": 37658,
+      "type_sha256_collapsed_space": "ab6be2c4aa3a1d49b691842725ab44151300b151c63c5df43275cbdf0f84b427"
+    },
+    "Results.galois_to_automorphic": {
+      "line": 174,
+      "reuses_public_types": [],
+      "solution": "Results/Main.lean",
+      "target": 37661,
+      "type_sha256_collapsed_space": "e6af8c10d5c1e4ccf7e6b00add3505e02b43276ef83c4ce40666aef34da62269"
+    },
+    "Results.genericTempered": {
+      "line": 15,
+      "reuses_public_types": [],
+      "solution": "Results/Beyond.lean",
+      "target": 37775,
+      "type_sha256_collapsed_space": "91e7720843b0c744e4a7c6e7c9f7fa3a7ca7531951168bf3da485c5d524722f3"
+    },
+    "Results.grandRiemann": {
+      "line": 291,
+      "reuses_public_types": [
+        "riemann_hypothesis_standard_and_pairs",
+        "riemann_hypothesis_automorphic_and_sato_tate"
+      ],
+      "solution": "Results/Main.lean",
+      "target": 37736,
+      "type_sha256_collapsed_space": "ec4b8a1276d19676147e3257e5d3ad72bf35f78e116f0f71aa67a3c4cd8048b8"
+    },
+    "Results.hasse_weil_smooth_proper": {
+      "line": 223,
+      "reuses_public_types": [],
+      "solution": "Results/Main.lean",
+      "target": 37692,
+      "type_sha256_collapsed_space": "7863e96f694753f9d44e5b89a74998571308ee5a6a2f1eea92a7dc1439fde8b3"
+    },
+    "Results.p_curvature_theorem": {
+      "line": 280,
+      "reuses_public_types": [],
+      "solution": "Results/Main.lean",
+      "target": 37725,
+      "type_sha256_collapsed_space": "2502b2527b80e8bdc2fc9cbd6bfc3efcdc52e824663e408f9d7675755105759f"
+    },
+    "Results.periodRings": {
+      "line": 65,
+      "reuses_public_types": [],
+      "solution": "Results/Definitions.lean",
+      "target": 37757,
+      "type_sha256_collapsed_space": "d83746bd8f981ee09582e2c1218fb35a2694a903d66905616ecc3a1147929794"
+    },
+    "Results.points_are_zeros_definition": {
+      "line": 59,
+      "reuses_public_types": [],
+      "solution": "Results/Definitions.lean",
+      "target": 37753,
+      "type_sha256_collapsed_space": "b7df42798ebdd369b9de57feb4b3d9500cf8a5496818c5543642bfc8ae997ad8"
+    },
+    "Results.purity_and_riemann_hypothesis": {
+      "line": 146,
+      "reuses_public_types": [],
+      "solution": "Results/Main.lean",
+      "target": 37643,
+      "type_sha256_collapsed_space": "4349937a831a8b26c7c21f71bd822e3db6a49d27030ea44b18e92d9b1e0f34d0"
+    },
+    "Results.ramanujan": {
+      "line": 288,
+      "reuses_public_types": [
+        "ramanujan_selberg"
+      ],
+      "solution": "Results/Main.lean",
+      "target": 37730,
+      "type_sha256_collapsed_space": "39c4adbd1f5114f4f39e1f2737146c85ef2898b1177bef0e58ad30bba9d97e80"
+    },
+    "Results.ramanujan_selberg": {
+      "line": 127,
+      "reuses_public_types": [],
+      "solution": "Results/Main.lean",
+      "target": 37630,
+      "type_sha256_collapsed_space": "511b434bda34b03cb6b3e52a42613d73186c96c66a740146e698922be7109ca6"
+    },
+    "Results.riemannForMotives": {
+      "line": 289,
+      "reuses_public_types": [
+        "purity_and_riemann_hypothesis",
+        "galois_to_automorphic",
+        "hasse_weil_smooth_proper"
+      ],
+      "solution": "Results/Main.lean",
+      "target": 37732,
+      "type_sha256_collapsed_space": "85229f8e19ecf6128d89527fe8f3ba3b3fe3408f3149a3313300680de1dc6769"
+    },
+    "Results.riemann_hypothesis_automorphic_and_sato_tate": {
+      "line": 178,
+      "reuses_public_types": [],
+      "solution": "Results/Main.lean",
+      "target": 37664,
+      "type_sha256_collapsed_space": "1cc12ddbadd123d8a80452f78bd4d475707b8f53a941ab088cb669f15ecb8a11"
+    },
+    "Results.riemann_hypothesis_standard_and_pairs": {
+      "line": 132,
+      "reuses_public_types": [],
+      "solution": "Results/Main.lean",
+      "target": 37634,
+      "type_sha256_collapsed_space": "22a7c55672e161a2ec7ff6fc60e5f85abdb93281cb114d1b7811af0c46da1e56"
+    },
+    "Results.section_conjecture_theorem": {
+      "line": 234,
+      "reuses_public_types": [],
+      "solution": "Results/Main.lean",
+      "target": 37699,
+      "type_sha256_collapsed_space": "9d73d0be4c59d2fb3e06429bf71c4599025b485ffa4019b0036292a301d9c530"
+    },
+    "Results.shtukas_definition": {
+      "line": 62,
+      "reuses_public_types": [],
+      "solution": "Results/Definitions.lean",
+      "target": 37755,
+      "type_sha256_collapsed_space": "97baf3a2e392eafa0dd1be4b6c6371d7c3700f799ea3c32cf8925a3fc5bf0109"
+    },
+    "Results.weight_monodromy_theorem": {
+      "line": 203,
+      "reuses_public_types": [],
+      "solution": "Results/Main.lean",
+      "target": 37681,
+      "type_sha256_collapsed_space": "eba5e60b6e02520a2ce2366dfbea83b5aa0e8a67768c1f1a41851bdb1bfad49d"
+    },
+    "Results.weights_zero_one_iff_abelian_varieties": {
+      "line": 211,
+      "reuses_public_types": [],
+      "solution": "Results/Main.lean",
+      "target": 37686,
+      "type_sha256_collapsed_space": "fe009ee335bb3068d75a4fe7bc9a8ed211db7c33607226fbb802be02596887a6"
+    },
+    "Results.words": {
+      "line": 111,
+      "reuses_public_types": [],
+      "solution": "Results/Main.lean",
+      "target": 37621,
+      "type_sha256_collapsed_space": "c82a91f51dbca380601d7eb3bc8dedf8387b272301295cd1a80d853973d711b3"
+    }
+  },
+  "record": {
+    "compare_log_sha256": "1fed9414297de8397ece71ae60e18891793f441078638f2a0d7b9f8eedc6cf72",
+    "justified": 516,
+    "matched_after_deletion": [
+      [
+        "AlgebraicGeometry/CurvesAndAbelianSchemes/Definitions/Algebra/SemialgebraHom.lean",
+        11,
+        "add_decl_doc SemialgHom.toRingHom"
+      ],
+      [
+        "ArtinConjecture/SolubleLayers/AutomorphicForms/RankinSelberg/DefiniteUnitaryGroup.lean",
+        115,
+        "#guard_msgs in #print axioms compactUnitaryTraceFormulaClaim_holds"
+      ],
+      [
+        "GaussianModel/RationalPoints/Theorems.lean",
+        15,
+        "#guard_msgs in #print axioms GaussianFoundations.Points.first"
+      ],
+      [
+        "GaussianModel/RationalPoints/Main.lean",
+        14,
+        "#guard_msgs in #print axioms GaussianFoundations.Points.main"
+      ],
+      [
+        "ArtinConjecture/SolubleLayers/AutomorphicForms/AutomorphicFamilies/WhittakerMeasureStatement.lean",
+        9,
+        "#guard_msgs in #print axioms firstSpectralMeasureComparison_holds"
+      ]
+    ],
+    "nongenerated_not_listed_as_justified": [
+      "PeriodRingTheory.instIsCAlgClosureIntegersCompletedAlgebraicClosure",
+      "TotallyRealModularity.FontaineLaffaille.h.instNeZeroNat_functoriality",
+      "MainClauses.AnabelianReciprocity.Forms.HyperbolicCurveLGroup.instCompactSpaceCompletion",
+      "MainClauses.AnabelianReciprocity.Forms.HyperbolicCurveLGroup.instIsTopologicalGroupCompletion",
+      "MainClauses.AnabelianReciprocity.Forms.HyperbolicCurveLGroup.instTotallyDisconnectedSpaceCompletion"
+    ],
+    "patch_sha256": "4138d1873468988411e2552de8611be188ee36fc1279856037753cd3b4934312"
+  },
+  "revision": "9924a353b78b2920c20fdf585ae0e302d6206451",
+  "solution_files_with_token": {
+    "Partial": 28,
+    "partial": 1
+  },
+  "solution_lines_by_tree": {
+    "AbcConjecture": 689004,
+    "AbelianVarieties": 380710,
+    "AlgebraicGeometry": 1018298,
+    "AnabelianGeometry": 4203762,
+    "ArtinConjecture": 2794446,
+    "AutomorphicForms": 666753,
+    "ForMathlib": 104878,
+    "Functoriality": 2548482,
+    "GaussianModel": 3434429,
+    "Motives": 175871,
+    "PCurvature": 71056,
+    "PadicHodgeTheory": 35241,
+    "Reciprocity": 1675239,
+    "Results": 194511,
+    "ZilberPink": 171688
+  },
+  "token_counts": {
+    "challenge": {
+      "sorry": 516
+    },
+    "solution": {
+      "Partial": 123,
+      "partial": 2
+    }
+  },
+  "toolchain": "leanprover/lean4:v4.34.1"
+}

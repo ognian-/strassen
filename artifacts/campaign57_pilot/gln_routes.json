@@ -1,0 +1,1823 @@
+{
+  "corridor_sha256": "ebaff1429d07544269ff5af75c0126e317fd40096adf08306c5f7328f0405d90",
+  "distances": 1093,
+  "edges": 377931,
+  "names": {
+    "10367570": "RankTwoForms.Datum.induction",
+    "10403500": "GaussianFoundations.Cost.nonempty_complexityMeasureFamily",
+    "10413587": "GaussianFoundations.Cube.initialChargedBitModelsExist_of_seedClaim",
+    "10415725": "GaussianFoundations.Seed.claim",
+    "10415726": "GaussianFoundations.instFirstChargedBitModelsExist",
+    "10427684": "Maass.HardSubspace₂.MatrixWeightRulesCost.instHasCostBitMergeColengthBound",
+    "10453100": "GaussianFoundations.Code.Faithful.injective",
+    "10453106": "RayClassTheory.eventually_isTheta",
+    "10453184": "RayClassTheory.exists_rate",
+    "10487607": "GaussianFoundations.Integers.instThetaIsCurve",
+    "10551129": "GaussianFoundations.codesGiveWeil",
+    "10551454": "GaussianFoundations.Join.weilBound",
+    "10569857": "GaussianFoundations.Main.riemann",
+    "10572514": "GaussianFoundations.Crossings.κ_spec",
+    "10572544": "GaussianFoundations.Crossings.integral_total",
+    "10572554": "GaussianFoundations.Crossings.total_apply",
+    "10572564": "GaussianFoundations.Crossings.crosses_total",
+    "10572722": "GaussianFoundations.Crossings.regular_within",
+    "10572864": "GaussianFoundations.Crossings.instLocalCrossings",
+    "10575510": "GaussianFoundations.Crossings.integral_real",
+    "10575554": "GaussianFoundations.Crossings.integral_level",
+    "10575565": "GaussianFoundations.Crossings.integral_ord",
+    "10576175": "Automorphic.Tower.exists_weil",
+    "10576257": "Automorphic.exists_weil",
+    "10615403": "RankTwoForms.nonempty_datum",
+    "10615775": "RankTwoForms.datum",
+    "10753656": "GaussianFoundations.Crossings.Over.kills",
+    "10755796": "GaussianFoundations.Crossings.frequently_ord",
+    "10755819": "GaussianFoundations.Crossings.ae_kills",
+    "10758192": "GaussianFoundations.Curve.Arithmetic.primeCrossings",
+    "10853889": "GaussianFoundations.Moduli.exists_specZ",
+    "10878814": "RankTwoForms.Square.instExactFieldField",
+    "11056021": "RankTwoForms.Lift.Near.HasModules.hasStages",
+    "11057486": "RankTwoForms.Lift.Near.Moderate.const",
+    "11060333": "RankTwoForms.Lift.Near.HasReference.hasSeries",
+    "11147817": "RankTwoForms.Stage.hasSeries",
+    "11147837": "RankTwoForms.Stage.near",
+    "11466411": "RankTwoForms.geometry",
+    "11466523": "RankTwoForms.settles",
+    "11466582": "RankTwoForms.Main.riemann_hypothesis_gl2_cusp_forms",
+    "11466584": "RamanujanBound.Main.ramanujan",
+    "11466585": "GeneralLinearForms.main",
+    "11468949": "LanglandsGroupTheory.exists_equipped",
+    "11468964": "SteinbergRankThree.Origin.exists_ground",
+    "11469018": "SteinbergRankThree.Origin.instNonempty",
+    "11469147": "GaussianFoundations.Motives.GaloisCurveConstruction.exists_spectrum",
+    "11469231": "LanglandsGroupTheory.Countable.instNonemptyCrossings",
+    "11469444": "Maass.Legs.Frozen.instRiemann_gaussianModel",
+    "11469539": "Maass.Legs.Frozen.exists_place",
+    "11473589": "LanglandsGroupTheory.exists_frobenius",
+    "11474726": "LanglandsGroupTheory.Countable.countable_covers",
+    "11474808": "LanglandsGroupTheory.Countable.instCountablyMany",
+    "11482728": "LanglandsGroupTheory.AnyScale.eventually_isTheta",
+    "11482763": "LanglandsGroupTheory.AnyScale.exists_rate",
+    "11482777": "LanglandsGroupTheory.AnyScale.exists_ground",
+    "11483187": "LanglandsGroupTheory.Equipped.exists_origin",
+    "11483269": "GaussianFoundations.Motives.instAllCrossings",
+    "11483319": "SteinbergRankThree.Full.exists_spread_keeps",
+    "11486943": "LanglandsGroupTheory.Primes.IsPrime.exists_frobenius",
+    "11487013": "LanglandsGroupTheory.Primes.instKeepsPrimes",
+    "11492340": "LanglandsGroupTheory.Low.Twists.exists_low",
+    "11493153": "GaussianFoundations.Curve.Arithmetic.moderate",
+    "11493327": "LanglandsGroupTheory.exists_low",
+    "11497136": "LanglandsGroupTheory.Split.instHasSteadyGenerators",
+    "11510616": "LanglandsGroupTheory.exists_keepsFlow",
+    "11511073": "LanglandsGroupTheory.constantsDecide",
+    "11518817": "FiniteCoverTheory.Join.exists_spread_ground",
+    "11518939": "GaussianFoundations.Motives.GaloisCurveConstruction.Spread.energy_eq",
+    "11520007": "GaussianFoundations.Motives.Conductors.instAllPrimesOfLocalCrossings",
+    "11527514": "GaussianFoundations.SlidingFunctions.Curves.exists_sharp",
+    "11527987": "GaussianFoundations.SlidingFunctions.Curves.exists_tower",
+    "11531461": "FiniteCoverTheory.Join.exists_stage",
+    "11531769": "FiniteCoverTheory.Join.setting",
+    "11532679": "LanglandsGroupTheory.Worlds.datum_induction",
+    "11533040": "LanglandsGroupTheory.Equipped.reaches_traces",
+    "11533309": "LanglandsGroupTheory.represents_cuspForm",
+    "11533359": "FiniteCoverTheory.Join.represents_form",
+    "11535654": "FiniteCoverTheory.Join.represents_character",
+    "11536264": "GaussianFoundations.SlidingFunctions.exists_ground",
+    "11538091": "GaussianFoundations.SlidingFunctions.exists_ground_spectral",
+    "11544894": "GaussianFoundations.SlidingFunctions.instCalculus",
+    "11544913": "FiniteCoverTheory.Join.of_covers",
+    "11545003": "FiniteCoverTheory.Join.artinRepresentations",
+    "11613610": "QuaternionForms.Cone.riemann",
+    "11782083": "FiniteCoverTheory.Infinity.exists_arithmetic",
+    "11783621": "GaussianFoundations.SlidingFunctions.Consequences.instRiemann",
+    "11783656": "QuaternionForms.Weil.IsTower.conjugates_eq",
+    "11809604": "FiniteCoverTheory.Square.Build.exists_copy",
+    "11809649": "FiniteCoverTheory.Plane.instRiemann",
+    "11809924": "FiniteCoverTheory.Stage.exists_realises",
+    "11809958": "FiniteCoverTheory.Stage.exists_curve",
+    "11809986": "FiniteCoverTheory.Stage.curve",
+    "11811757": "FiniteCoverTheory.Stage.Realises.hasInfinity",
+    "11812001": "FiniteCoverTheory.Join.exists_plane",
+    "11868306": "FiniteCoverTheory.Join.instNoLegs",
+    "11868399": "FiniteCoverTheory.Main.no_legs",
+    "11939872": "FiniteCoverTheory.Main.artin_representations",
+    "11939873": "FiniteCoverTheory.Main.artin_at_every_prime",
+    "11944349": "FiniteCoverTheory.Main.setting",
+    "11948363": "SteinbergRankThree.Full.Carries.exists_terms",
+    "11948588": "FormsAsCovers.Close.Converse.exists_weil",
+    "11948911": "GeneralLinearForms.Link.ST.Two.exists_hecke",
+    "11949148": "GeneralLinearForms.Link.ST.rankTwo_of",
+    "11961832": "GeneralLinearForms.Link.ST.steps",
+    "11961869": "GeneralLinearForms.Link.ST.joinTwo",
+    "12335031": "LanglandsGroupTheory.Main.theorem4",
+    "12341686": "GeneralLinearForms.Local.s_usual",
+    "12379144": "GeneralLinearForms.Descent.s_pre",
+    "12379207": "GeneralLinearForms.Descent.toCore",
+    "12380726": "FormsAsCovers.Cover.exists_crossings",
+    "12550260": "FormsAsCovers.Summit.Cover.exists_isGoodFor_of_follows",
+    "12568724": "FormsAsCovers.Summit.LieCover.exists_equations_all",
+    "12568927": "FormsAsCovers.Summit.LieCover.exists_rising",
+    "12595922": "FormsAsCovers.Summit.Main.exists_scene",
+    "12680483": "FormsAsCovers.Summit.Main.exists_choices_le",
+    "13841990": "FormsAsCovers.Summit.Main.Universe.IsUncorrelated.not_persists",
+    "13842016": "FormsAsCovers.Summit.Main.geometry",
+    "13842072": "GeneralLinearForms.MainTheorems₃.core",
+    "13848245": "GeneralLinearForms.EpsilonFactors₂.s_cross",
+    "13851194": "GeneralLinearForms.EpsilonFactors₂.one",
+    "13855078": "GeneralLinearForms.MainTheorems₃.result₀",
+    "14002810": "GeneralLinearForms.MainTheorems₃.partial_all_number_fields_of_transfers",
+    "14015841": "FiniteCoverTheory.Stage.exists_scene",
+    "14022299": "FiniteCoverTheory.Converse.Boxes.hasCommon",
+    "14022362": "FiniteCoverTheory.Entropy.Model.info_le_pair_flag",
+    "14022368": "FiniteCoverTheory.Entropy.Model.pair_flag_nonneg",
+    "14030503": "FiniteCoverTheory.Converse.Tubes.hasTubes",
+    "14031800": "FiniteCoverTheory.Converse.Tubes.exists_place",
+    "14032056": "FiniteCoverTheory.Converse.Scene.hasTubes",
+    "14032064": "FiniteCoverTheory.Stage.fewCharacters",
+    "14032100": "FiniteCoverTheory.instConverseOfFiniteCovers",
+    "14032181": "FiniteCoverTheory.Cost.legsAreBounded_of_hasRate",
+    "14065956": "FiniteCoverTheory.Join.instPureIntegers",
+    "14066437": "FiniteCoverTheory.Main.reciprocity",
+    "14066438": "FiniteCoverTheory.Main.one_prime",
+    "14066555": "GeneralLinearForms.Reciprocity.weak_of_result",
+    "14066622": "GeneralLinearForms.Reciprocity.weak",
+    "14066657": "GeneralLinearForms.Reciprocity.existence",
+    "14066721": "GeneralLinearForms.Reciprocity.infinitesimalCharacterClaim_of_transfers",
+    "14066724": "Collection.AutomorphicMainTheorems.reciprocity_existence_of_transfers",
+    "14066726": "Collection.Top.transfers",
+    "14066727": "Collection.Top.reciprocity",
+    "14070661": "MainClauses.ArithmeticGeometry.isobaricReciprocity",
+    "14081680": "GeneralLinearForms.Langlands.tied",
+    "14081715": "GeneralLinearForms.Langlands.langlandsGroup",
+    "14081720": "GeneralLinearForms.Langlands.completedLFunctionComparison_of_transfers",
+    "14081721": "Collection.Top.langlandsGroup",
+    "14087143": "MainClauses.ArithmeticGeometry.transfers_holds",
+    "14087794": "MainClauses.ArithmeticGeometry.artin_correspondence_holds",
+    "14087810": "MainClauses.ArithmeticGeometry.Model.inputs",
+    "14087811": "MainClauses.ArithmeticGeometry.Model.s_forms",
+    "14088383": "MainClauses.ArithmeticGeometry.Model.s_local",
+    "14089309": "MainClauses.ArithmeticGeometry.Model.s_grand",
+    "14089418": "MainClauses.ArithmeticGeometry.models",
+    "14089950": "MainClauses.ArithmeticGeometry.ModelsAdic",
+    "14095558": "GeneralLinearForms.MainStatements₂.glue",
+    "14104662": "GeneralLinearForms.EpsilonFactors₂.equal",
+    "14104663": "GeneralLinearForms.MainTheorems₃.result",
+    "14104664": "GeneralLinearForms.MainTheorems₃.all_number_fields_of_transfers",
+    "14117386": "GeneralLinearForms.Link.LFunctionPoles₂.labelled",
+    "14117535": "GeneralLinearForms.Cuspidal.s_extra",
+    "14117585": "GeneralLinearForms.MainStatements₂.Scene.parametric",
+    "14118913": "GeneralLinearForms.MainStatements₂.s_scene",
+    "14351406": "GaussianVarieties.Pascal.exists_moduli",
+    "14351447": "GaussianVarieties.Pascal.congruent_packing",
+    "14351926": "GaussianVarieties.Pascal.check_lucas",
+    "14355912": "GaussianVarieties.Pascal.Tangents.alike_val",
+    "14355914": "GaussianVarieties.Pascal.exists_first",
+    "14356121": "GaussianVarieties.Pascal.Tangents.tendsto_meet",
+    "14356149": "GaussianVarieties.Pascal.Tangents.sameType",
+    "14356349": "GaussianVarieties.Pascal.Tangents.exists_invariant",
+    "14357045": "GaussianVarieties.Pascal.theta_le_invariants",
+    "14357067": "GaussianVarieties.Pascal.theta_le",
+    "14425688": "GaussianVarieties.Integral.exists_giant_family",
+    "14427223": "GaussianVarieties.Pascal.eventually_generic_place",
+    "14489677": "GaussianVarieties.Fibre.perms_eq_zero",
+    "14489716": "GaussianVarieties.Weil.acts",
+    "14511957": "GeneralLinearForms.Link.BettiHodgeNumbers.s_cls",
+    "14521461": "Arakelov.Places.ae_periods",
+    "14522118": "Arakelov.Places.tower",
+    "14522213": "Arakelov.Places.isFrobenius",
+    "14626514": "GeneralLinearForms.Link.BettiHodgeNumbers.betti",
+    "14626631": "GeneralLinearForms.Link.joinVarietiesHodge",
+    "14626632": "GeneralLinearForms.MainStatements₂.s_variety",
+    "14626638": "GeneralLinearForms.MainStatements₂.representations_theorem_of_transfers",
+    "14626692": "MainClauses.ArithmeticGeometry.Field.hasseWeilSerre",
+    "14636210": "MainClauses.ArithmeticGeometry.Field.glue",
+    "14636283": "MainClauses.ArithmeticGeometry.modelsAdic",
+    "14687456": "GeneralLinearForms.Footing.second",
+    "14687988": "GeneralLinearForms.GoodFieldModel.s_hecke",
+    "14688391": "GeneralLinearForms.GoodFieldModel.Stage.built",
+    "14698708": "GeneralLinearForms.MainStatements₂.world",
+    "14824240": "GeneralLinearForms.MainStatements₂.Params.Bridge.sources",
+    "14824687": "GeneralLinearForms.MainStatements₂.Params.shape",
+    "14824723": "GeneralLinearForms.MainStatements₂.moreShape",
+    "14827407": "GeneralLinearForms.MainStatements₂.theorem_and_complements_of_transfers",
+    "14828306": "MainClauses.ArithmeticGeometry.Elliptic.result",
+    "14829088": "MainClauses.ArithmeticGeometry.Field.inputs",
+    "14830336": "MainClauses.ArithmeticGeometry.Field.result",
+    "14849555": "MainClauses.ArithmeticGeometry.FlathDecomposition.inputs",
+    "14852424": "MainClauses.ArithmeticGeometry.FlathDecomposition.steps",
+    "14852527": "MainClauses.ArithmeticGeometry.FlathDecomposition.result",
+    "14854865": "MainClauses.ArithmeticGeometry.Dict.s_zeta",
+    "14855349": "MainClauses.ArithmeticGeometry.cusp_form_definitions_comparison_holds",
+    "14855350": "MainClauses.ArithmeticGeometry.Ring.periodRingsComparison_holds",
+    "14863742": "MainClauses.ArithmeticGeometry.Ring.wordsAgree",
+    "14864241": "MainClauses.ArithmeticGeometry.Ring.fieldsAgree",
+    "14878201": "ReciprocityAllWeights.MainTheorems₅.rings",
+    "14880657": "MainClauses.ArithmeticGeometry.Place.st_words",
+    "14882111": "MainClauses.ArithmeticGeometry.Place.result",
+    "14957216": "Results.words",
+    "14957957": "GeneralLinearForms.Langlands.Cover.oneGroup",
+    "14958012": "GeneralLinearForms.Langlands.Cover.oneGroup₂",
+    "14962292": "MainClauses.ArithmeticGeometry.CoverRepresentations.CoverEveryPlace.result",
+    "14962483": "MainClauses.ArithmeticGeometry.AllSums.Cover.cuspForms",
+    "14963041": "MainClauses.ArithmeticGeometry.AllSums.s_covers",
+    "14963693": "MainClauses.ArithmeticGeometry.AllSums.s_core",
+    "14964461": "MainClauses.ArithmeticGeometry.AllSums.given",
+    "14964462": "MainClauses.ArithmeticGeometry.AllSums.covers",
+    "14964463": "Results.cusp_forms_are_covers",
+    "14967871": "MainClauses.ArithmeticGeometry.Infinity.result",
+    "14971698": "MainClauses.ArithmeticGeometry.Congruence.s_vectors",
+    "14971834": "MainClauses.ArithmeticGeometry.Congruence.VectorsAux.exists_inf",
+    "14989389": "MainClauses.ArithmeticGeometry.descents",
+    "14989763": "MainClauses.ArithmeticGeometry.FunctorialOperations.IsSymmetricPower",
+    "14989766": "MainClauses.ArithmeticGeometry.FunctorialOperations.Examples",
+    "14991777": "MainClauses.ArithmeticGeometry.FunctorialOperations.examples",
+    "14992290": "MainClauses.ArithmeticGeometry.exactLifts",
+    "14992685": "MainClauses.ArithmeticGeometry.Formal.result",
+    "14994880": "MainClauses.ArithmeticGeometry.Name.CompactLanglandsGroup.abelian",
+    "14995028": "MainClauses.ArithmeticGeometry.Name.exists_compact_langlands_group",
+    "14997128": "MainClauses.ArithmeticGeometry.Twist.tate",
+    "14998008": "MainClauses.ArithmeticGeometry.twistedDescent",
+    "14998109": "MainClauses.ArithmeticGeometry.DescentOverNumberFields.st_artin",
+    "14999034": "MainClauses.ArithmeticGeometry.DescentOverNumberFields.st_above",
+    "15003312": "MainClauses.ArithmeticGeometry.DescentOverNumberFields.result",
+    "15006911": "MainClauses.ArithmeticGeometry.Congruence.result",
+    "15006922": "Results.ramanujan_selberg",
+    "15007604": "SectionsAndComplements.Close.NonUnitaryPairs.contra_iff",
+    "15007727": "SectionsAndComplements.Close.NonUnitaryPairs.grandRiemann",
+    "15007873": "SectionsAndComplements.Close.NonUnitaryPairs.main",
+    "15008392": "SectionsAndComplements.Close.NonUnitaryPairs.top",
+    "15009683": "SectionsAndComplements.Close.Gu.st_field",
+    "15012730": "SectionsAndComplements.Close.Gu.result",
+    "15012731": "Results.riemann_hypothesis_standard_and_pairs",
+    "15012742": "Results.base_change_induction_strong_artin",
+    "15021601": "MainClauses.IntegralRep.AdmissibleSystemComparison.chebotarev_ofSub",
+    "15021651": "MainClauses.IntegralRep.raw",
+    "15022314": "MainClauses.IntegralRep.adicFamilyCompletion_holds",
+    "15022362": "MainClauses.IntegralRep.main",
+    "15023326": "FontaineMazurTheory.Automorphy.borrowed",
+    "15023336": "FontaineMazurTheory.hasseWeilTrue",
+    "15025150": "Results.purity_and_riemann_hypothesis",
+    "15032491": "Results.eigenvalue_one_quarter_implies_artin",
+    "15032565": "MainClauses.ArithmeticGeometry.AllSums.borelJacquetCompatibility_holds",
+    "15041052": "MainClauses.ArithmeticGeometry.Joint.result",
+    "15041356": "SectionsAndComplements.Close.Gb.s_sums",
+    "15048765": "SectionsAndComplements.Close.Gb.satoTate",
+    "15053167": "Results.cusp_forms_equiv_irreducible_representations",
+    "15053393": "SectionsAndComplements.Close.LawsOfLifts.Powers",
+    "15053961": "MainClauses.ArithmeticGeometry.LGroupGaloisRepresentations.IsSquare",
+    "15054716": "SectionsAndComplements.Close.FunctorialLifts.Squares",
+    "15057773": "MainClauses.ArithmeticGeometry.LGroupGaloisRepresentations.serre",
+    "15059054": "MainClauses.ArithmeticGeometry.lGroups",
+    "15067895": "SectionsAndComplements.Close.LawsOfLifts.result",
+    "15071315": "SectionsAndComplements.Close.FunctorialLifts.a_squares",
+    "15073092": "SectionsAndComplements.Close.FunctorialLifts.result",
+    "15085652": "Results.functoriality_all_representations",
+    "15085747": "SectionsAndComplements.Close.Gs.isAutomorphic",
+    "15086103": "SectionsAndComplements.Close.Gs.rec_loc",
+    "15086136": "SectionsAndComplements.Close.Gs.unr_ae",
+    "15087569": "SectionsAndComplements.Close.Gs.st_realise",
+    "15089966": "SectionsAndComplements.Close.Gs.automorphy",
+    "15089983": "Results.galois_to_automorphic",
+    "15090323": "SectionsAndComplements.Close.Gb.grandRiemann",
+    "15092120": "Results.riemann_hypothesis_automorphic_and_sato_tate",
+    "15093648": "LocalLanglandsTheory.ConjugatesUnderAutComplex.parameters",
+    "15094865": "GeneralLinearForms.Deligne.ArtinMapAndLocalConstantLaws.model",
+    "15095207": "GeneralLinearForms.Deligne.s_laws",
+    "15148433": "LocalLanglandsTheory.LocalFactorsConductors.result_of",
+    "15148937": "Collection.Top.localFactors",
+    "15149000": "LocalLanglandsTheory.ConjugatesUnderAutComplex.newVector",
+    "15149809": "Collection.Top.conjugates",
+    "15151914": "SectionsAndComplements.Close.Gs.st_rational",
+    "15152476": "SectionsAndComplements.Close.Gs.result",
+    "15152683": "Results.automorphic_to_galois",
+    "15152709": "Results.arithmetic_representations_de_rham",
+    "15152720": "Results.weight_monodromy_theorem",
+    "15153060": "SectionsAndComplements.Close.SenTheory.everyField",
+    "15155520": "SectionsAndComplements.Close.SenTheory.result",
+    "15155521": "Results.artin_type_implies_artin",
+    "15177268": "MainClauses.AbelianCuspForms.numberFieldArithmeticProperties_holds",
+    "15181465": "MainClauses.AbelianCuspForms.theorem1_of_premises",
+    "15181466": "MainClauses.AbelianCuspForms.theorem1_of_faltings",
+    "15181467": "Collection.Top.abelianVarieties",
+    "15181468": "MainClauses.ArithmeticGeometry.AbelianModularity.result",
+    "15181496": "MainClauses.ArithmeticGeometry.Field.abelianVarieties",
+    "15249171": "ShtukaTheory.ModelOverPrimes.Tied.arith",
+    "15251526": "ShtukaTheory.ModelOverPrimes.Tied.hasTables",
+    "15263634": "AbelianMotives.Base.exists_placeSystem_scaling_counts",
+    "15275773": "AbelianMotives.BaseExistence₄.exists_atPrimes",
+    "15276031": "AbelianMotives.base_exists",
+    "15276077": "AbelianMotives.modelExists",
+    "15324509": "AbelianMotives.ClassicalResults₂.Hodge.occurs",
+    "15327843": "AbelianMotives.ClassicalResults₂.Hodge.abelianVarieties_of",
+    "15335436": "AbelianMotives.ClassicalResults₂.abelianVarieties₁",
+    "15374479": "AbelianMotives.ClassicalResults₂.abelianVarieties₂",
+    "16006531": "AbelianMotives.ClassicalResults₂.MainTheorems₄.abelianVarieties",
+    "16006532": "AbelianMotives.ClassicalResults₂.MainTheorems₄.abelian_main_theorem_ell_two",
+    "16013813": "Results.weights_zero_one_iff_abelian_varieties",
+    "16022786": "MainClauses.ArithmeticGeometry.Projector.result",
+    "16073929": "Results.hasse_weil_smooth_proper",
+    "1826326": "WeilDeligneTheory.P.par_ext",
+    "1827179": "WeilDeligneTheory.P.isSp_iff_par_eq_singleton",
+    "1828800": "WeilDeligneTheory.P.par_surj",
+    "1828846": "WeilDeligneTheory.P.parFacts",
+    "1830879": "WeilDeligneTheory.monodromy_and_kummer_and_steinberg",
+    "18530585": "MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw.DeRham.Fontaine.exists_deRhamRing",
+    "18531198": "MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw.DeRham.exists_deRhamRing",
+    "18531229": "MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw.DeRham.deRhamRing_holds",
+    "18628381": "MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw.entirenessCriterion",
+    "19518440": "MainClauses.AnabelianReciprocity.Tower.deRhamCriterion",
+    "19877382": "Results.section_conjecture_theorem",
+    "19935670": "PCurvatureTheory.Hull.theoremK",
+    "19952277": "PCurvatureTheory.Hull.Infinity.exists_typical",
+    "19952763": "PCurvatureTheory.Hull.Infinity.Graded.deep",
+    "19952817": "PCurvatureTheory.Hull.Infinity.Graded.of_descends",
+    "19954103": "PCurvatureTheory.Hull.Infinity.Graded.near",
+    "19954190": "PCurvatureTheory.Hull.wordsOne",
+    "19958294": "PCurvatureTheory.Monodromy.algebraic_map",
+    "19977476": "PCurvatureTheory.Zero.estimate",
+    "19978288": "PCurvatureTheory.Monodromy.algebraic",
+    "19978311": "PCurvatureTheory.algebraicMonodromy",
+    "19978318": "PCurvatureTheory.Units.grothendieck",
+    "19989335": "PCurvatureTheory.grothendieck",
+    "19993319": "Results.p_curvature_theorem",
+    "19995533": "GaussianFoundations.Points.exists_curve",
+    "19997775": "GaussianFoundations.Points.exists_closed_curve",
+    "19997907": "GaussianFoundations.Points.pointsAreZeros",
+    "20240555": "GaussianFoundations.Points.hardExampleExists",
+    "20240601": "GaussianFoundations.Points.exists_hard",
+    "20242769": "GaussianFoundations.Points.main",
+    "20242792": "Results.points_are_zeros_definition",
+    "20243535": "AbelianMotives.shtukas",
+    "20243556": "Results.shtukas_definition",
+    "20243557": "Results.periodRings",
+    "20489671": "Results.arthurForm",
+    "20514147": "Results.genericTempered",
+    "2595135": "WeilDeligneTheory.gal_iso",
+    "2595766": "WeilDeligneTheory.galoisWeilDeligneProperties_of_weil_of_monodromy",
+    "2595803": "WeilDeligneTheory.galoisWeilDeligneProperties_of_chebotarev",
+    "2595804": "WeilDeligneTheory.localFacts_localShape_weilDeligne",
+    "2635010": "AutomorphicRepComparison.e2",
+    "2644341": "AutomorphicRepComparison.automorphicHypotheses_of_components",
+    "2654292": "WeilDeligneDictionary.WeilDeligneSpecial.specialRep_par",
+    "2654313": "WeilDeligneDictionary.parameterSpecialCompat_of_tensorCompat",
+    "2654460": "WeilDeligneDictionary.Fin1.parameterSpecialCompat_holds",
+    "2656214": "LocalCorrespondence.ParameterLFactorCompat",
+    "2658839": "LocalCorrespondence.henniart_second_aux_statement_of_compat",
+    "2658945": "LocalCorrespondence.Fin1.auxiliary_local_property₂",
+    "2658946": "LocalCorrespondence.Fin1.MOD_of_RR",
+    "2659197": "WeilDeligneDictionary.pLE",
+    "2659202": "WeilDeligneDictionary.Fin1.pLE",
+    "2659257": "LocalCorrespondence.dic",
+    "2659267": "LocalCorrespondence.MOD_of_supercuspidalCorrespondenceExists",
+    "2659268": "WeilDeligneDictionary.dictionary_of_supercuspidal_correspondence",
+    "2665152": "AutomorphicRepComparison.automorphicHypotheses_of_assumption",
+    "2702975": "TotallyRealAndCMFunctoriality.normal",
+    "2744668": "SolubleTowers.algebraicTwistSeparation_holds",
+    "2797148": "SolubleTowers.S1.exists_heckePair_ratio_orderOf_gt",
+    "2797260": "SolubleTowers.step1",
+    "2798139": "ClosedImplications.SO.M.assembled_auxiliary_statement",
+    "2846758": "AdmissibleField.prerequisites_holds",
+    "2861076": "AdmissibleField.admissibleFieldClauses_hold",
+    "2862476": "LocalCorrespondence.henniart",
+    "2862551": "LocalCorrespondence.local_langlands_of_supercuspidal_correspondence",
+    "2862552": "LocalCorrespondence.llc_of_GA1",
+    "2891794": "AutomorphicRepresentation.mainOf",
+    "2893387": "WeilDeligneDictionary.ops",
+    "2893388": "WeilDeligneDictionary.indUnique",
+    "2893400": "AutomorphicRepComparison.relUnique",
+    "2896801": "CompletedLFunctionTheory.dF",
+    "2896971": "CompletedLFunctionTheory.dFc",
+    "2905585": "RamanujanSelberg.UnramifiedSymmetricPower.N_zero",
+    "2905604": "RamanujanSelberg.UnramifiedSymmetricPower.symmetricPower_unramified_satake",
+    "2922302": "WeilDeligneDictionary.AdjointLRegularAtOne",
+    "2922303": "WeilDeligneDictionary.GenericIffAdjointLRegular",
+    "2923052": "WeilDeligneDictionary.adjointLRegularAtOne_iff_regular",
+    "2923053": "WeilDeligneDictionary.mainOf",
+    "2923054": "WeilDeligneDictionary.main_of_supercuspidalCorrespondence",
+    "2923055": "WeilDeligneDictionary.checksS",
+    "2931484": "TransferCuspidality.R.LocalFrobeniusEigenvalues.eigAt",
+    "3426600": "MainClauses.ArithmeticGeometry.IsobaricReciprocityDirectSums.glue",
+    "3448427": "AdmissibleClasses.T.step1G_of",
+    "3448682": "AdmissibleClasses.T.step1G",
+    "3448784": "AdmissibleClasses.Q.tensorProductAscent_holds",
+    "3448785": "AdmissibleClasses.Q.upG",
+    "3451057": "SolubleTowers.M.assembled_auxiliary_statement",
+    "3451058": "SolubleTowers.M.tpt",
+    "3451136": "AdmissibleClasses.Q.p2",
+    "3452187": "ArtinSoluble.H.Cls.tp",
+    "3452999": "ArtinSoluble.H.Cls.cuspidalityCriterionFrame_holds",
+    "3453187": "ReciprocityAllWeights.products_of_cls",
+    "3453249": "ArtinSoluble.H.Bridge.archimedeanCoordinates_holds",
+    "3453373": "ArtinSoluble.H.Bridge.tr",
+    "3453414": "ArtinSoluble.H.mix",
+    "3453433": "ReciprocityAllWeights.cls_of_head",
+    "3453789": "ReciprocityAllWeights.exact_of_head",
+    "3495983": "AutomorphicRepComparison.checks2G",
+    "3500068": "CompletedLFunctionTheory.sqX",
+    "3501955": "CyclicBaseChange.A.SymmSquareLocalExactness.sym2",
+    "3504134": "CompletedLFunctionTheory.symmetricSquareGLThree_holds",
+    "3508870": "CompletedLFunctionTheory.hThree",
+    "3508876": "CompletedLFunctionResults.h3G",
+    "3509026": "CompletedLFunctionResults.liftsG",
+    "3509894": "CompletedLFunctionResults.completedLFunctions_lifts_complements_dedekind",
+    "3509895": "AutomorphicRepMainTheorems.lFunctions2Of",
+    "3509896": "AutomorphicRepMainTheorems.lFunctions2",
+    "3514721": "SolubleTowers.towers",
+    "3545271": "SolubleTowers.M.s1",
+    "3545272": "SolubleTowers.mixedTransfers'",
+    "3545654": "SolubleTowers.all",
+    "3550402": "ArtinGalois.EJ.jLent_holds",
+    "3551553": "ArtinGalois.E.ParameterEqOfGammaFactorEq",
+    "3593138": "ArtinGalois.ComparisonReductions.strong_artin_reduction_holds",
+    "3620963": "ArtinSoluble.Main.Wide.heads",
+    "3955831": "RamanujanSelberg.b4",
+    "477413": "LocalCorrespondence.WD.WeilDeligneLFactorInv",
+    "477465": "LocalCorrespondence.HenniartUniqueness",
+    "477469": "LocalCorrespondence.LLC",
+    "481416": "AutomorphicRepresentation.Rep.HasSatakeParameters",
+    "481885": "CompletedLFunctionResults.InverseLocalLFactor₂",
+    "5362795": "RamanujanSelberg.representation_clauses_hold",
+    "5362917": "RamanujanSelberg.main",
+    "695174": "MainClauses.ArithmeticGeometry.Model.Ramanujan",
+    "695188": "AutomorphicRepresentation.Rep.HasSatakeFamily",
+    "695200": "CompletedLFunctionResults.IsAbs",
+    "695250": "MainClauses.ArithmeticGeometry.Model.OverEveryField",
+    "695256": "MainClauses.ArithmeticGeometry.Models",
+    "696431": "AutomorphicRepresentation.Langlands",
+    "696720": "AutomorphicRepresentation.FormLink",
+    "696726": "AutomorphicRepresentation.MultOne",
+    "7565851": "ArtinSoluble.L.heads",
+    "7700713": "ArtinAllFields.EF.main_theorems_of_automorphyLifting_input",
+    "9294198": "ArtinAllFields.EF.heads",
+    "9294199": "ReciprocityAllWeights.exact",
+    "9294200": "ReciprocityAllWeights.transfers",
+    "9518397": "ReciprocityAllWeights.base",
+    "9519796": "ReciprocityAllWeights.exactInductionAndTransfers_holds",
+    "9519798": "ReciprocityAllWeights.MainTheorems₅.reciprocity"
+  },
+  "nodes": 53886,
+  "packing": {
+    "assembly": {
+      "early": [
+        14070661
+      ],
+      "late": [
+        14070661
+      ],
+      "paths": [
+        [
+          15152683,
+          14070661,
+          3426600
+        ]
+      ],
+      "size": 1
+    },
+    "charged": {
+      "early": [
+        10415726
+      ],
+      "late": [
+        10415726
+      ],
+      "paths": [
+        [
+          15012731,
+          10569857,
+          10551454,
+          10415726,
+          10413587
+        ]
+      ],
+      "size": 1
+    },
+    "classical": {
+      "early": [
+        11939873,
+        14066727,
+        14081721,
+        14626638,
+        14827407,
+        14964463,
+        14994880,
+        15012731,
+        15025150,
+        15053167,
+        15152683,
+        16013813,
+        19877382,
+        19993319,
+        20243556
+      ],
+      "late": [
+        11939873,
+        14066657,
+        14081680,
+        14626638,
+        14827407,
+        14964463,
+        14994880,
+        15012731,
+        15022362,
+        15053167,
+        15148433,
+        15181465,
+        16006531,
+        19952277,
+        20243535
+      ],
+      "paths": [
+        [
+          15012731,
+          10569857
+        ],
+        [
+          20243556,
+          20243535,
+          15263634,
+          15251526,
+          15249171,
+          10569857
+        ],
+        [
+          14964463,
+          14962292,
+          14958012,
+          14957957,
+          11944349,
+          11531769,
+          11473589,
+          11469539,
+          11469444,
+          10569857
+        ],
+        [
+          15053167,
+          14104664,
+          14104663,
+          14104662,
+          13851194,
+          13848245,
+          11809649,
+          10569857
+        ],
+        [
+          15025150,
+          15022362,
+          15022314,
+          14066438,
+          14032100,
+          14032064,
+          14015841,
+          11613610,
+          10569857
+        ],
+        [
+          14957216,
+          14855349,
+          14626638,
+          14118913,
+          14117585,
+          12335031,
+          11474808,
+          11474726,
+          11469231,
+          10569857
+        ],
+        [
+          15032491,
+          11939873,
+          11939872,
+          11545003,
+          11544913,
+          11533359,
+          11533309,
+          10576257,
+          10576175,
+          10569857
+        ],
+        [
+          15092120,
+          15041052,
+          14827407,
+          14698708,
+          14688391,
+          11531461,
+          11483319,
+          11483269,
+          10758192,
+          10569857
+        ],
+        [
+          15152683,
+          15149809,
+          15149000,
+          15148937,
+          15148433,
+          15095207,
+          15094865,
+          14687988,
+          11948911,
+          11948588,
+          11948363,
+          10569857
+        ],
+        [
+          16013813,
+          16006532,
+          16006531,
+          15374479,
+          15335436,
+          15327843,
+          15324509,
+          15276077,
+          15276031,
+          11518817,
+          11518939,
+          10569857
+        ],
+        [
+          15012742,
+          14998008,
+          14997128,
+          14995028,
+          14994880,
+          14687456,
+          13842072,
+          12379207,
+          12379144,
+          11497136,
+          11493327,
+          11492340,
+          11493153,
+          10569857
+        ],
+        [
+          19993319,
+          19989335,
+          19978318,
+          19935670,
+          19954190,
+          19954103,
+          19952817,
+          19952763,
+          19952277,
+          14521461,
+          14522213,
+          11783656,
+          11783621,
+          10569857
+        ],
+        [
+          15085652,
+          14989389,
+          14087143,
+          14081721,
+          14081720,
+          14081715,
+          14081680,
+          12341686,
+          11782083,
+          11469147,
+          10569857
+        ],
+        [
+          19877382,
+          19518440,
+          15181496,
+          15181468,
+          15181467,
+          15181466,
+          15181465,
+          15177268,
+          15021651,
+          15021601,
+          11544894,
+          11536264,
+          11538091,
+          11527987,
+          11520007,
+          10569857
+        ],
+        [
+          16073929,
+          16022786,
+          14066727,
+          14066724,
+          14066721,
+          14066657,
+          14066622,
+          14066555,
+          14066437,
+          11868306,
+          11812001,
+          11809986,
+          11809958,
+          11809924,
+          11809604,
+          11527514,
+          10569857
+        ]
+      ],
+      "size": 15
+    },
+    "cost": {
+      "early": [
+        10415726
+      ],
+      "late": [
+        10413587
+      ],
+      "paths": [
+        [
+          15012731,
+          10569857,
+          10551454,
+          10415726,
+          10413587,
+          10403500
+        ]
+      ],
+      "size": 1
+    },
+    "covers": {
+      "early": [
+        14065956
+      ],
+      "late": [
+        14065956
+      ],
+      "paths": [
+        [
+          15053167,
+          14827407,
+          14824723,
+          14824687,
+          14824240,
+          14066437,
+          14065956,
+          14032181
+        ]
+      ],
+      "size": 1
+    },
+    "crossing": {
+      "early": [
+        10572544,
+        10572554,
+        10572564,
+        10572722,
+        10572864,
+        20243556
+      ],
+      "late": [
+        10572544,
+        10572554,
+        10572564,
+        10572722,
+        10572864,
+        20243556
+      ],
+      "paths": [
+        [
+          20243556,
+          10572514
+        ],
+        [
+          15032491,
+          11939873,
+          11939872,
+          11868399,
+          11868306,
+          11812001,
+          11811757,
+          10572864,
+          10572514
+        ],
+        [
+          14964463,
+          14962292,
+          14958012,
+          11944349,
+          11531769,
+          11473589,
+          11469539,
+          10755819,
+          10753656,
+          10572722,
+          10572514
+        ],
+        [
+          15025150,
+          15022362,
+          15022314,
+          14066438,
+          14032100,
+          14032064,
+          14032056,
+          14030503,
+          14031800,
+          10572554,
+          10572514
+        ],
+        [
+          15053167,
+          14827407,
+          14687456,
+          13842072,
+          13842016,
+          13841990,
+          12680483,
+          12595922,
+          12568927,
+          12568724,
+          12550260,
+          12380726,
+          10572564,
+          10572514
+        ],
+        [
+          14957216,
+          14855349,
+          14626638,
+          14118913,
+          14117535,
+          14117386,
+          11531461,
+          11487013,
+          11486943,
+          10755796,
+          10575565,
+          10575554,
+          10575510,
+          10572544,
+          10572514
+        ]
+      ],
+      "size": 6
+    },
+    "entropy": {
+      "early": [
+        14032100
+      ],
+      "late": [
+        14022368
+      ],
+      "paths": [
+        [
+          15025150,
+          15022362,
+          15022314,
+          14066438,
+          14032100,
+          14032064,
+          14022299,
+          14022368,
+          14022362
+        ]
+      ],
+      "size": 1
+    },
+    "hecke_action": {
+      "early": [
+        695250,
+        9294200,
+        9519796,
+        14636283,
+        14957216,
+        14964463,
+        15003312,
+        15006922,
+        15012731,
+        15012742,
+        15032491,
+        15053167,
+        15085652,
+        15089983,
+        15092120,
+        15152683
+      ],
+      "late": [
+        695250,
+        3453373,
+        9294198,
+        14636283,
+        14957216,
+        14964463,
+        15003312,
+        15006911,
+        15006922,
+        15012731,
+        15012742,
+        15053167,
+        15085652,
+        15086136,
+        15089966,
+        15092120
+      ],
+      "paths": [
+        [
+          14957216,
+          14852527,
+          14852424,
+          14849555,
+          696720,
+          481416
+        ],
+        [
+          15006922,
+          14967871,
+          481416
+        ],
+        [
+          15053167,
+          15032565,
+          481416
+        ],
+        [
+          15012731,
+          15008392,
+          15007873,
+          15007727,
+          15007604,
+          481416
+        ],
+        [
+          15012742,
+          14089418,
+          14089309,
+          481416
+        ],
+        [
+          15032491,
+          15006911,
+          14971698,
+          481416
+        ],
+        [
+          15089983,
+          15089966,
+          15087569,
+          481416
+        ],
+        [
+          15092120,
+          15048765,
+          15041356,
+          481416
+        ],
+        [
+          14964463,
+          14964462,
+          14963041,
+          14962483,
+          481416
+        ],
+        [
+          15152683,
+          15152476,
+          15151914,
+          15086136,
+          15086103,
+          696726,
+          481416
+        ],
+        [
+          15085652,
+          15073092,
+          15071315,
+          695200,
+          695188,
+          481416
+        ],
+        [
+          15152709,
+          15003312,
+          14998109,
+          481416
+        ],
+        [
+          15025150,
+          14830336,
+          14829088,
+          14636283,
+          14087811,
+          696431,
+          481416
+        ],
+        [
+          16073929,
+          14089950,
+          695256,
+          695250,
+          695174,
+          481416
+        ],
+        [
+          15155521,
+          14087794,
+          14081721,
+          14066726,
+          9294200,
+          9294199,
+          3453789,
+          3453433,
+          3453414,
+          3453373,
+          3453249,
+          2665152,
+          2644341,
+          2635010,
+          481416
+        ],
+        [
+          16013813,
+          15181468,
+          14828306,
+          14066727,
+          9519798,
+          9519796,
+          9294198,
+          7700713,
+          7565851,
+          3620963,
+          3593138,
+          481416
+        ]
+      ],
+      "size": 16
+    },
+    "jets": {
+      "early": [
+        19993319
+      ],
+      "late": [
+        19958294
+      ],
+      "paths": [
+        [
+          19993319,
+          19989335,
+          19978318,
+          19978311,
+          19978288,
+          19958294,
+          19977476
+        ]
+      ],
+      "size": 1
+    },
+    "pair_order": {
+      "early": [
+        2797260,
+        3452187
+      ],
+      "late": [
+        2797260,
+        3448427
+      ],
+      "paths": [
+        [
+          14957216,
+          14878201,
+          9518397,
+          3514721,
+          3451058,
+          3451057,
+          2797260,
+          2797148
+        ],
+        [
+          14964463,
+          14066726,
+          9294200,
+          9294199,
+          3453789,
+          3453187,
+          3452999,
+          3452187,
+          3451136,
+          3448785,
+          3448784,
+          3448682,
+          3448427,
+          2797148
+        ]
+      ],
+      "size": 2
+    },
+    "pascal": {
+      "early": [
+        14351406
+      ],
+      "late": [
+        14351447
+      ],
+      "paths": [
+        [
+          14957216,
+          14855349,
+          14626638,
+          14626632,
+          14626631,
+          14626514,
+          14511957,
+          14489716,
+          14489677,
+          14425688,
+          14427223,
+          14351406,
+          14351447,
+          14351926
+        ]
+      ],
+      "size": 1
+    },
+    "periods": {
+      "early": [
+        14863742,
+        14882111,
+        14957216,
+        15155521,
+        19877382
+      ],
+      "late": [
+        14863742,
+        14864241,
+        14880657,
+        14957216,
+        18530585
+      ],
+      "paths": [
+        [
+          14957216,
+          14855350
+        ],
+        [
+          15089983,
+          14882111,
+          14880657,
+          14855350
+        ],
+        [
+          15012742,
+          15003312,
+          14999034,
+          14863742,
+          14855350
+        ],
+        [
+          15155521,
+          15155520,
+          15153060,
+          14864241,
+          14855350
+        ],
+        [
+          19877382,
+          18628381,
+          18531229,
+          18531198,
+          18530585,
+          14855350
+        ]
+      ],
+      "size": 5
+    },
+    "realization": {
+      "early": [
+        14964461
+      ],
+      "late": [
+        14964461
+      ],
+      "paths": [
+        [
+          14964463,
+          14964462,
+          14964461,
+          14963693
+        ]
+      ],
+      "size": 1
+    },
+    "seed": {
+      "early": [
+        10415726,
+        10427684
+      ],
+      "late": [
+        10415726,
+        10427684
+      ],
+      "paths": [
+        [
+          15012731,
+          10569857,
+          10551454,
+          10415726,
+          10415725
+        ],
+        [
+          20242792,
+          20242769,
+          20240555,
+          20240601,
+          10427684,
+          10415725
+        ]
+      ],
+      "size": 2
+    },
+    "separation": {
+      "early": [
+        2846758,
+        3514721,
+        9294200,
+        9519796
+      ],
+      "late": [
+        2846758,
+        3448682,
+        3451057,
+        9294198
+      ],
+      "paths": [
+        [
+          14957216,
+          14878201,
+          9518397,
+          3514721,
+          3451058,
+          3451057,
+          2744668
+        ],
+        [
+          15006922,
+          14089418,
+          14087810,
+          2891794,
+          2861076,
+          2846758,
+          2798139,
+          2744668
+        ],
+        [
+          14964463,
+          14066726,
+          9294200,
+          9294199,
+          3453789,
+          3453187,
+          3452999,
+          3452187,
+          3451136,
+          3448785,
+          3448784,
+          3448682,
+          2744668
+        ],
+        [
+          15152683,
+          14066727,
+          9519798,
+          9519796,
+          9294198,
+          7700713,
+          7565851,
+          3620963,
+          3550402,
+          3545654,
+          3545272,
+          3545271,
+          2744668
+        ]
+      ],
+      "size": 4
+    },
+    "symmetric_power": {
+      "early": [
+        14989766,
+        14992290,
+        15085652,
+        15092120
+      ],
+      "late": [
+        14989766,
+        14991777,
+        15085652,
+        15092120
+      ],
+      "paths": [
+        [
+          15155521,
+          14989766,
+          14989763
+        ],
+        [
+          15085652,
+          15067895,
+          15053393,
+          14989763
+        ],
+        [
+          15092120,
+          15090323,
+          15054716,
+          15053961,
+          14989763
+        ],
+        [
+          15012731,
+          15012730,
+          15009683,
+          14992685,
+          14992290,
+          14991777,
+          14989763
+        ]
+      ],
+      "size": 4
+    },
+    "translation": {
+      "early": [
+        10487607,
+        10551454,
+        10853889,
+        11466582,
+        11468964,
+        11483187,
+        11533040,
+        14356149
+      ],
+      "late": [
+        10367570,
+        10453106,
+        10487607,
+        10551129,
+        10853889,
+        11466411,
+        11482728,
+        11532679
+      ],
+      "paths": [
+        [
+          15012731,
+          10569857,
+          10551454,
+          10551129,
+          10453100
+        ],
+        [
+          20243556,
+          20243535,
+          15276031,
+          15275773,
+          14522118,
+          14357067,
+          14357045,
+          14356349,
+          14356149,
+          14356121,
+          14355912,
+          14355914,
+          10615775,
+          10615403,
+          10367570,
+          10453100
+        ],
+        [
+          15032491,
+          11939873,
+          11939872,
+          11545003,
+          11544913,
+          11533359,
+          11533040,
+          11532679,
+          10453100
+        ],
+        [
+          15053167,
+          14827407,
+          14698708,
+          14688391,
+          11531461,
+          11511073,
+          11510616,
+          10853889,
+          10453100
+        ],
+        [
+          14964463,
+          14002810,
+          13855078,
+          11961869,
+          11961832,
+          11949148,
+          11535654,
+          11483187,
+          11482777,
+          11482763,
+          11482728,
+          10453100
+        ],
+        [
+          15025150,
+          15022362,
+          15022314,
+          11944349,
+          11531769,
+          11468949,
+          11469018,
+          11468964,
+          10453184,
+          10453106,
+          10453100
+        ],
+        [
+          14957216,
+          14855349,
+          14626638,
+          14095558,
+          11466585,
+          11466584,
+          11466582,
+          11466523,
+          11466411,
+          11147837,
+          11147817,
+          11060333,
+          11056021,
+          11057486,
+          10878814,
+          10453100
+        ],
+        [
+          20242792,
+          20242769,
+          19997907,
+          19995533,
+          19997775,
+          10487607,
+          10453100
+        ]
+      ],
+      "size": 8
+    },
+    "wd_complete": {
+      "early": [
+        1828846,
+        2595804,
+        2654460,
+        2702975,
+        9294198,
+        15152683
+      ],
+      "late": [
+        1827179,
+        1828846,
+        2595766,
+        2702975,
+        9294198,
+        15093648
+      ],
+      "paths": [
+        [
+          15152683,
+          15149809,
+          15093648,
+          1826326
+        ],
+        [
+          14957216,
+          14855349,
+          14854865,
+          1830879,
+          1828846,
+          1826326
+        ],
+        [
+          15085652,
+          15059054,
+          15057773,
+          2595804,
+          2595803,
+          2595766,
+          2595135,
+          1826326
+        ],
+        [
+          15025150,
+          15023336,
+          15023326,
+          5362917,
+          5362795,
+          3955831,
+          2905604,
+          2905585,
+          2702975,
+          1826326
+        ],
+        [
+          15006922,
+          14089418,
+          14087810,
+          2893400,
+          2893388,
+          2893387,
+          2654460,
+          2654313,
+          2654292,
+          1827179,
+          1826326
+        ],
+        [
+          14964463,
+          14066726,
+          9294200,
+          9294199,
+          9294198,
+          7700713,
+          7565851,
+          3620963,
+          3550402,
+          3509896,
+          3509895,
+          3509894,
+          3509026,
+          3508876,
+          3508870,
+          3504134,
+          3500068,
+          3501955,
+          1828800,
+          1826326
+        ]
+      ],
+      "size": 6
+    },
+    "wd_factors": {
+      "early": [
+        477465,
+        481885,
+        2659257,
+        2659267,
+        2862551,
+        2896971,
+        2922303,
+        2923054,
+        9294198
+      ],
+      "late": [
+        477465,
+        481885,
+        2658946,
+        2659197,
+        2862551,
+        2896801,
+        2922302,
+        2923052,
+        9294198
+      ],
+      "paths": [
+        [
+          14957216,
+          14852527,
+          14852424,
+          14849555,
+          2665152,
+          2659268,
+          2659267,
+          2658946,
+          2658945,
+          2658839,
+          2656214,
+          477413
+        ],
+        [
+          15006922,
+          14089418,
+          14088383,
+          2896971,
+          2896801,
+          477413
+        ],
+        [
+          15089983,
+          15089966,
+          15085747,
+          2922303,
+          2922302,
+          477413
+        ],
+        [
+          15012742,
+          15003312,
+          14998109,
+          481885,
+          477413
+        ],
+        [
+          15152683,
+          14636283,
+          14087810,
+          2891794,
+          2862552,
+          2862551,
+          2862476,
+          477413
+        ],
+        [
+          15025150,
+          14830336,
+          14636210,
+          14626692,
+          2931484,
+          2659257,
+          2659202,
+          2659197,
+          477413
+        ],
+        [
+          14964463,
+          14066726,
+          9294200,
+          9294199,
+          9294198,
+          7700713,
+          7565851,
+          3620963,
+          3551553,
+          477413
+        ],
+        [
+          15032491,
+          15006911,
+          14971698,
+          14971834,
+          3495983,
+          2923055,
+          2923054,
+          2923053,
+          2923052,
+          477413
+        ],
+        [
+          15012731,
+          477469,
+          477465,
+          477413
+        ]
+      ],
+      "size": 9
+    }
+  },
+  "removed_clients": {
+    "charged": {
+      "classical": [],
+      "points": [
+        25
+      ],
+      "seed": []
+    },
+    "classical": {
+      "assembly": [],
+      "covers": [],
+      "entropy": [],
+      "pascal": [],
+      "points": []
+    },
+    "cost": {
+      "charged": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        25,
+        26
+      ],
+      "classical": [],
+      "points": [
+        25
+      ],
+      "seed": [],
+      "translation": []
+    },
+    "entropy": {
+      "assembly": [],
+      "classical": [],
+      "covers": []
+    },
+    "jets": {
+      "classical": [],
+      "pascal": [],
+      "seed": []
+    },
+    "pair_order": {
+      "assembly": [],
+      "classical": [],
+      "separation": []
+    },
+    "pascal": {
+      "assembly": [],
+      "classical": [],
+      "entropy": [],
+      "seed": []
+    },
+    "seed": {
+      "charged": [],
+      "classical": [],
+      "cost": [],
+      "points": [
+        25
+      ],
+      "translation": []
+    },
+    "separation": {
+      "assembly": [],
+      "classical": [],
+      "pair_order": []
+    },
+    "translation": {
+      "charged": [],
+      "classical": [],
+      "seed": []
+    },
+    "wd_complete": {
+      "assembly": [],
+      "classical": [],
+      "periods": []
+    }
+  },
+  "requests": [
+    "classical",
+    "cost",
+    "charged",
+    "seed",
+    "entropy",
+    "pascal",
+    "jets",
+    "covers",
+    "points",
+    "section",
+    "assembly",
+    "realization",
+    "induction",
+    "satake",
+    "periods",
+    "full_projector",
+    "every_place",
+    "sato_tate",
+    "iwahori",
+    "arthur",
+    "translation",
+    "round",
+    "small_test",
+    "maass_coefficient",
+    "maass_algebraic",
+    "wd_primitive",
+    "zeta",
+    "theta",
+    "graph",
+    "flow",
+    "separation",
+    "pair_order",
+    "weil",
+    "prices",
+    "crossing",
+    "circuit",
+    "sort",
+    "surface",
+    "packing",
+    "tower_lift",
+    "ihara",
+    "holomorphic",
+    "entropy_split",
+    "wd_complete",
+    "wd_orientation",
+    "cofinite",
+    "motive_law",
+    "wd_factors",
+    "hecke_action",
+    "symmetric_power",
+    "cup_law",
+    "zeta_orders",
+    "support",
+    "shtukas"
+  ]
+}

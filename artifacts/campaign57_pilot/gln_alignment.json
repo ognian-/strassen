@@ -1,0 +1,1311 @@
+{
+  "automatic": [
+    "MainClauses.AnabelianReciprocity.Forms.HyperbolicCurveLGroup.instCompactSpaceCompletion",
+    "MainClauses.AnabelianReciprocity.Forms.HyperbolicCurveLGroup.instIsTopologicalGroupCompletion",
+    "MainClauses.AnabelianReciprocity.Forms.HyperbolicCurveLGroup.instTotallyDisconnectedSpaceCompletion",
+    "PeriodRingTheory.instIsCAlgClosureIntegersCompletedAlgebraicClosure",
+    "TotallyRealModularity.FontaineLaffaille.h.instNeZeroNat_functoriality"
+  ],
+  "challenge_sha256": "8877c7ea795aab5af1b892d4075718b2ac6d5c36be3914a2c45814faa4363803",
+  "con_leche_names_checked": true,
+  "control": {
+    "hole_in_body": 516,
+    "present": 119657,
+    "same_body": 111843,
+    "same_statement": 119657,
+    "total": 119657,
+    "without_body": 7814
+  },
+  "groups": {
+    "all_reference": {
+      "absent": 9,
+      "different_body": 635,
+      "different_parameters": 1,
+      "different_type": 108,
+      "hole_in_body": 516,
+      "present": 119648,
+      "same_body": 111200,
+      "same_statement": 119540,
+      "total": 119657,
+      "without_body": 7813
+    },
+    "automatic": {
+      "present": 5,
+      "same_body": 5,
+      "same_statement": 5,
+      "total": 5
+    },
+    "extra_roots": {
+      "present": 33,
+      "same_body": 22,
+      "same_statement": 33,
+      "total": 33,
+      "without_body": 11
+    },
+    "from_all_roots": {
+      "absent": 9,
+      "different_body": 625,
+      "different_parameters": 1,
+      "different_type": 92,
+      "hole_in_body": 516,
+      "present": 111852,
+      "same_body": 106455,
+      "same_statement": 111760,
+      "total": 111861,
+      "without_body": 4772
+    },
+    "generated": {
+      "different_body": 45,
+      "different_type": 30,
+      "present": 3337,
+      "same_body": 3292,
+      "same_statement": 3307,
+      "total": 3337
+    },
+    "hole_support": {
+      "different_body": 562,
+      "different_type": 41,
+      "hole_in_body": 516,
+      "present": 26594,
+      "same_body": 23975,
+      "same_statement": 26553,
+      "total": 26594,
+      "without_body": 2057
+    },
+    "holes": {
+      "different_body": 516,
+      "different_type": 4,
+      "hole_in_body": 516,
+      "present": 516,
+      "same_statement": 512,
+      "total": 516
+    },
+    "other_auxiliary": {
+      "different_body": 487,
+      "different_type": 1,
+      "hole_in_body": 487,
+      "present": 492,
+      "same_body": 5,
+      "same_statement": 491,
+      "total": 492
+    },
+    "outside_requests": {
+      "absent": 9,
+      "different_body": 74,
+      "different_parameters": 1,
+      "different_type": 74,
+      "present": 115757,
+      "same_body": 107881,
+      "same_statement": 115683,
+      "total": 115766,
+      "without_body": 7802
+    },
+    "primary": {
+      "different_body": 24,
+      "different_type": 1,
+      "hole_in_body": 24,
+      "present": 24,
+      "same_statement": 23,
+      "total": 24
+    },
+    "public": {
+      "different_body": 29,
+      "different_type": 3,
+      "hole_in_body": 29,
+      "present": 29,
+      "same_statement": 26,
+      "total": 29
+    },
+    "public_support": {
+      "different_body": 191,
+      "different_type": 40,
+      "hole_in_body": 145,
+      "present": 25674,
+      "same_body": 23487,
+      "same_statement": 25634,
+      "total": 25674,
+      "without_body": 1996
+    },
+    "requested": {
+      "different_body": 561,
+      "different_type": 34,
+      "hole_in_body": 516,
+      "present": 3858,
+      "same_body": 3297,
+      "same_statement": 3824,
+      "total": 3858
+    }
+  },
+  "hole_exceptions": {
+    "EtaleCohomologyTheory.cmp_symm_smul_toZModPow": [
+      "type",
+      "body"
+    ],
+    "Results.automorphyOfMotives": [
+      "type",
+      "body"
+    ],
+    "Results.hasse_weil_smooth_proper": [
+      "type",
+      "body"
+    ],
+    "Results.riemannForMotives": [
+      "type",
+      "body"
+    ]
+  },
+  "hole_name_sha256": "db15e76afdecd1defed4cb6cf5994d62c980be47ad3f24b092710bca500f5ab7",
+  "kind": {
+    "axiom": {
+      "absent": 1,
+      "present": 3,
+      "same_statement": 3,
+      "total": 4,
+      "without_body": 3
+    },
+    "ctors": {
+      "different_type": 1,
+      "present": 2750,
+      "same_statement": 2749,
+      "total": 2750,
+      "without_body": 2750
+    },
+    "def": {
+      "absent": 1,
+      "different_body": 8,
+      "different_type": 13,
+      "present": 26426,
+      "same_body": 26418,
+      "same_statement": 26413,
+      "total": 26427
+    },
+    "opaque": {
+      "present": 67,
+      "same_body": 67,
+      "same_statement": 67,
+      "total": 67
+    },
+    "quot": {
+      "present": 4,
+      "same_statement": 4,
+      "total": 4,
+      "without_body": 4
+    },
+    "recs": {
+      "different_type": 1,
+      "present": 2529,
+      "same_statement": 2528,
+      "total": 2529,
+      "without_body": 2529
+    },
+    "thm": {
+      "absent": 7,
+      "different_body": 627,
+      "different_parameters": 1,
+      "different_type": 93,
+      "hole_in_body": 516,
+      "present": 85342,
+      "same_body": 84715,
+      "same_statement": 85249,
+      "total": 85349
+    },
+    "types": {
+      "present": 2527,
+      "same_statement": 2527,
+      "total": 2527,
+      "without_body": 2527
+    }
+  },
+  "other_discrepancies": {
+    "AddSubgroup.mem_bot._simp_1": [
+      "body"
+    ],
+    "AddSubsemigroup.add_mem": [
+      "body"
+    ],
+    "AdicCompletion._proof_1": [
+      "type"
+    ],
+    "AdicCompletion.kerProj._proof_5": [
+      "type"
+    ],
+    "Algebra.FormallyUnramified.sec._proof_1": [
+      "type"
+    ],
+    "Algebra.FormallyUnramified.sec._proof_8": [
+      "body"
+    ],
+    "AlgebraicGeometry.exists_eq_pow_mul_of_is_compact_of_quasi_separated_space_aux_aux._proof_2": [
+      "body"
+    ],
+    "AlgebraicGeometry.exists_eq_pow_mul_of_is_compact_of_quasi_separated_space_aux_aux._proof_5": [
+      "body"
+    ],
+    "Cardinal.mk_lt_aleph0": [
+      "type"
+    ],
+    "CategoryTheory.ComposableArrows.exact_iff_δ₀._proof_4": [
+      "type"
+    ],
+    "CategoryTheory.Functor.CoconeTypes.IsColimitCore.precompose._proof_2": [
+      "type",
+      "body"
+    ],
+    "CategoryTheory.Functor.CoconeTypes.IsColimitCore.precompose._proof_3": [
+      "body"
+    ],
+    "CategoryTheory.Limits.IsColimit.ι_smul": [
+      "type",
+      "body"
+    ],
+    "CategoryTheory.Limits.Types.instPreservesLimitsOfSizeUliftFunctor": [
+      "body"
+    ],
+    "CategoryTheory.Limits.filteredColimitsModule._proof_1": [
+      "body"
+    ],
+    "CategoryTheory.Limits.filteredColimitsModule._proof_10": [
+      "body"
+    ],
+    "CategoryTheory.Limits.filteredColimitsModule._proof_11": [
+      "body"
+    ],
+    "CategoryTheory.Limits.filteredColimitsModule._proof_12": [
+      "body"
+    ],
+    "CategoryTheory.Limits.filteredColimitsModule._proof_2": [
+      "body"
+    ],
+    "CategoryTheory.Limits.filteredColimitsModule._proof_3": [
+      "body"
+    ],
+    "CategoryTheory.Limits.filteredColimitsModule._proof_4": [
+      "body"
+    ],
+    "CategoryTheory.Limits.filteredColimitsModule._proof_5": [
+      "body"
+    ],
+    "CategoryTheory.Limits.filteredColimitsModule._proof_6": [
+      "body"
+    ],
+    "CategoryTheory.Limits.filteredColimitsModule._proof_7": [
+      "body"
+    ],
+    "CategoryTheory.Limits.filteredColimitsModule._proof_8": [
+      "body"
+    ],
+    "CategoryTheory.Limits.filteredColimitsModule._proof_9": [
+      "body"
+    ],
+    "CategoryTheory.MonoidalCategory.ofTensorHom._proof_15": [
+      "body"
+    ],
+    "CategoryTheory.Pairwise.Hom.casesOn": [
+      "body"
+    ],
+    "CharacterModule.curry._proof_4": [
+      "type"
+    ],
+    "CliffordAlgebra.foldr._proof_2": [
+      "type"
+    ],
+    "ContinuousAlternatingMap.alternatizeUncurryFinCLM._proof_6": [
+      "type",
+      "body"
+    ],
+    "ContinuousLinearMap.uncurryLeft._proof_5": [
+      "type",
+      "body"
+    ],
+    "DFinsupp.mem_support_toFun._simp_1": [
+      "type"
+    ],
+    "EtaleCohomologyTheory.bcE._proof_14": [
+      "body"
+    ],
+    "EtaleCohomologyTheory.levelCohomologyEquiv._proof_2": [
+      "type",
+      "body"
+    ],
+    "EtaleCohomologyTheory.mulN._proof_2": [
+      "type",
+      "body"
+    ],
+    "ExteriorAlgebra.liftAlternating._proof_9": [
+      "type"
+    ],
+    "Fin.castSucc_castLE._proof_2": [
+      "type"
+    ],
+    "FiniteCoverTheory.Statement.IsDihedral._proof_1": [
+      "type",
+      "body"
+    ],
+    "FormalMultilinearSeries.changeOriginSeriesTerm._proof_5": [
+      "type",
+      "body"
+    ],
+    "FormalMultilinearSeries.unshift._proof_1": [
+      "type",
+      "body"
+    ],
+    "FractionalIdeal.num._proof_1": [
+      "type",
+      "body"
+    ],
+    "Function.Injective.completeLattice": [
+      "body"
+    ],
+    "Function.Injective.semilatticeInf._proof_1": [
+      "type",
+      "body"
+    ],
+    "Function.Injective.semilatticeInf._proof_2": [
+      "type",
+      "body"
+    ],
+    "GaussianFoundations.Ranked.instRankLatticeSub._proof_1": [
+      "body"
+    ],
+    "GaussianFoundations.Ranked.instRankLatticeSub._simp_5": [
+      "absent"
+    ],
+    "GaussianFoundations.SameRanks._proof_2": [
+      "type",
+      "body"
+    ],
+    "GaussianFoundations.Sections.copy._proof_16": [
+      "body"
+    ],
+    "GaussianFoundations.Sections.copy._simp_4": [
+      "type",
+      "body"
+    ],
+    "GaussianFoundations.Sections.copy._simp_5": [
+      "absent"
+    ],
+    "GaussianFoundations.Sections.copy._simp_6": [
+      "absent"
+    ],
+    "GaussianFoundations.Sheaf.images._proof_2": [
+      "body"
+    ],
+    "GaussianFoundations.Sheaf.images._simp_10": [
+      "absent"
+    ],
+    "GaussianFoundations.Sheaf.images._simp_5": [
+      "type",
+      "body"
+    ],
+    "GaussianFoundations.Sheaf.images._simp_6": [
+      "type",
+      "body"
+    ],
+    "GaussianFoundations.Sheaf.images._simp_7": [
+      "type",
+      "body"
+    ],
+    "GaussianFoundations.Sheaf.images._simp_8": [
+      "parameters",
+      "type",
+      "body"
+    ],
+    "GaussianFoundations.Sheaf.images._simp_9": [
+      "absent"
+    ],
+    "GaussianFoundations.Sheaf.images.match_11": [
+      "type",
+      "body"
+    ],
+    "GaussianFoundations.Sheaf.images.match_13": [
+      "absent"
+    ],
+    "GaussianFoundations.SlidingFunctions.normOf._proof_1": [
+      "type",
+      "body"
+    ],
+    "GeneralLinearForms.LanglandsGroupStatements.primeDegreeK": [
+      "type"
+    ],
+    "GeneralLinearForms.MainStatements₂.Classical2.nm": [
+      "type"
+    ],
+    "GeneralLinearForms.MainStatements₂.Classical2.ramification._proof_1": [
+      "type",
+      "body"
+    ],
+    "GeneralLinearForms.MainStatements₂.Fields2.Automorphic": [
+      "type"
+    ],
+    "GeneralLinearForms.MainStatements₂.Least2.lower._proof_1": [
+      "type",
+      "body"
+    ],
+    "GeneralLinearForms.MainStatements₂.Sato2.IsArtin": [
+      "type"
+    ],
+    "GeneralLinearForms.MainStatements₂.Sato2.Lacunary": [
+      "type"
+    ],
+    "GeneralLinearForms.MainStatements₂.Spectrum.borelG": [
+      "type",
+      "body"
+    ],
+    "GeneralLinearForms.MainStatements₂.Variety.CountsAt._proof_2": [
+      "type",
+      "body"
+    ],
+    "GeneralLinearForms.MainStatements₂.Weil._proof_1": [
+      "body"
+    ],
+    "GeneralLinearForms.MainStatements₂.Weil._proof_3": [
+      "body"
+    ],
+    "GrothendieckKatz.Horizontal._proof_3": [
+      "type",
+      "body"
+    ],
+    "HahnSeries.embDomainRingHom": [
+      "body"
+    ],
+    "HahnSeries.embDomainRingHom._proof_2": [
+      "body"
+    ],
+    "Ideal.trivialFiltration._proof_2": [
+      "type"
+    ],
+    "KaehlerDifferential.linearMapEquivDerivation._proof_1": [
+      "type"
+    ],
+    "KaehlerDifferential.linearMapEquivDerivation._proof_8": [
+      "type",
+      "body"
+    ],
+    "KaehlerDifferential.map._proof_5": [
+      "type",
+      "body"
+    ],
+    "LinearEquiv.ofIsUnitDet._proof_5": [
+      "type"
+    ],
+    "LinearMap.BilinMap.tensorDistrib._proof_1": [
+      "type",
+      "body"
+    ],
+    "LinearMap.BilinMap.tensorDistrib._proof_12": [
+      "body"
+    ],
+    "LinearMap.BilinMap.tensorDistrib._proof_18": [
+      "type",
+      "body"
+    ],
+    "LinearMap.BilinMap.tensorDistrib._proof_22": [
+      "body"
+    ],
+    "LinearMap.lTensor_id": [
+      "body"
+    ],
+    "LinearMap.reduceModIdeal._proof_5": [
+      "type",
+      "body"
+    ],
+    "LinearMap.reduceModIdeal._proof_7": [
+      "type",
+      "body"
+    ],
+    "LinearMap.reduceModIdeal._proof_8": [
+      "type"
+    ],
+    "LocalLanglandsTheory.ConjugatesUnderAutComplex.recTateNormalised": [
+      "type"
+    ],
+    "Maass.Wide.restrict._proof_13": [
+      "absent"
+    ],
+    "Maass.Wide.restrict._proof_3": [
+      "body"
+    ],
+    "Maass.Wide.restrict._proof_4": [
+      "body"
+    ],
+    "Maass.Wide.restrict._simp_2": [
+      "absent"
+    ],
+    "MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw.cochainDifferential": [
+      "type"
+    ],
+    "MainClauses.ArithmeticGeometry.AbelianModularity.conjugate._proof_1": [
+      "type",
+      "body"
+    ],
+    "MainClauses.ArithmeticGeometry.Chow.Duality._proof_3": [
+      "body"
+    ],
+    "MainClauses.ArithmeticGeometry.Chow.Variety.galois._proof_2": [
+      "body"
+    ],
+    "MainClauses.ArithmeticGeometry.Chow.cupInt._proof_2": [
+      "body"
+    ],
+    "MainClauses.ArithmeticGeometry.Complete.Duality._proof_3": [
+      "type",
+      "body"
+    ],
+    "MainClauses.ArithmeticGeometry.Congruence.Attached._proof_1": [
+      "type",
+      "body"
+    ],
+    "MainClauses.ArithmeticGeometry.Eigen.Local._proof_2": [
+      "type",
+      "body"
+    ],
+    "MainClauses.ArithmeticGeometry.Newform.LocalGlobal": [
+      "body"
+    ],
+    "MainClauses.ArithmeticGeometry.Projector.galois._proof_2": [
+      "body"
+    ],
+    "MainClauses.ArithmeticGeometry.Proper.JannsenWeightMonodromyPadic._proof_2": [
+      "type",
+      "body"
+    ],
+    "MainClauses.ArithmeticGeometry.ProperChow.Examples._proof_2": [
+      "body"
+    ],
+    "MainClauses.ArithmeticGeometry.ProperChow.Variety.galois._proof_2": [
+      "body"
+    ],
+    "MainClauses.ArithmeticGeometry.Ring.crisToSt": [
+      "type"
+    ],
+    "MainClauses.ArithmeticGeometry.Ring.thetaCris": [
+      "type"
+    ],
+    "MainClauses.ArithmeticGeometry.Selberg.mk": [
+      "type"
+    ],
+    "MainClauses.ArithmeticGeometry.Selberg.rec": [
+      "type"
+    ],
+    "MainClauses.ArithmeticGeometry.inverseTranspose": [
+      "type"
+    ],
+    "MainClauses.ArithmeticGeometry.inverseTranspose._proof_1": [
+      "type",
+      "body"
+    ],
+    "MainClauses.ArithmeticGeometry.inverseTranspose._proof_2": [
+      "type",
+      "body"
+    ],
+    "MainClauses.ArithmeticGeometry.inverseTranspose._proof_3": [
+      "type",
+      "body"
+    ],
+    "MainClauses.ArithmeticGeometry.inverseTranspose._proof_4": [
+      "type",
+      "body"
+    ],
+    "MainClauses.ArithmeticGeometry.inverseTranspose._proof_6": [
+      "type",
+      "body"
+    ],
+    "MainClauses.ArithmeticGeometry.inverseTranspose._proof_7": [
+      "type",
+      "body"
+    ],
+    "MaximalSpectrum.toPrimeSpectrum._proof_1": [
+      "type"
+    ],
+    "MeasureTheory.Measure.dirac.instIsFiniteMeasure": [
+      "type"
+    ],
+    "MeasureTheory.isFiniteMeasure_dirac": [
+      "type"
+    ],
+    "MeasureTheory.tendsto_integral_of_dominated_convergence": [
+      "type",
+      "body"
+    ],
+    "Module.Baer.ExtensionOfMaxAdjoin.ideal._proof_1": [
+      "type",
+      "body"
+    ],
+    "Module.End.IsSemisimple._proof_2": [
+      "type"
+    ],
+    "Module.basisOfFiniteTypeTorsionFree._proof_8": [
+      "type"
+    ],
+    "NumberField.RingOfIntegers.equiv._proof_2": [
+      "type",
+      "body"
+    ],
+    "PCurvatureTheory.FieldForm._proof_2": [
+      "type",
+      "body"
+    ],
+    "PadicHodge.coeffTensorMap._proof_1": [
+      "type",
+      "body"
+    ],
+    "ProbabilityTheory.Kernel.trajContent_tendsto_zero": [
+      "body"
+    ],
+    "ProfiniteGrp.ContinuousMulEquiv.toProfiniteGrpIso._proof_2": [
+      "type",
+      "body"
+    ],
+    "ProfiniteGrp.toLimit._proof_2": [
+      "type",
+      "body"
+    ],
+    "QuadraticMap.map_add_add_add_map": [
+      "body"
+    ],
+    "QuadraticMap.polar_smul_left": [
+      "body"
+    ],
+    "SectionsAndComplements.Close.Gr.TwoGroups._proof_2": [
+      "type",
+      "body"
+    ],
+    "SectionsAndComplements.Close.Gr.TwoGroups._proof_4": [
+      "body"
+    ],
+    "SectionsAndComplements.Close.LawsOfLifts.IsExponential": [
+      "body"
+    ],
+    "SectionsAndComplements.RatPoint.point._proof_1": [
+      "type",
+      "body"
+    ],
+    "ShtukaTheory.Fibre.Closed._proof_1": [
+      "type",
+      "body"
+    ],
+    "ShtukaTheory.GalRep.conj._proof_1": [
+      "type",
+      "body"
+    ],
+    "ShtukaTheory.instAdicPadicInt._proof_1": [
+      "body"
+    ],
+    "ShtukaTheory.instAdicPadicInt._proof_3": [
+      "type",
+      "body"
+    ],
+    "ShtukaTheory.instAdicPadicInt._proof_4": [
+      "type"
+    ],
+    "ShtukaTheory.mults._proof_1": [
+      "type",
+      "body"
+    ],
+    "ShtukaTheory.mults._proof_2": [
+      "type",
+      "body"
+    ],
+    "Submodule.factorPow._proof_1": [
+      "type",
+      "body"
+    ],
+    "Submodule.piQuotientLift._proof_2": [
+      "type"
+    ],
+    "TensorProduct.map_one": [
+      "body"
+    ],
+    "TensorProduct.quotTensorEquivQuotSMul._proof_2": [
+      "type"
+    ],
+    "TopCat.Sheaf.interUnionPullbackCone._proof_4": [
+      "body"
+    ],
+    "TopCat.Sheaf.interUnionPullbackCone._proof_5": [
+      "body"
+    ],
+    "Topology.IsInducing.continuousConstSMul": [
+      "body"
+    ],
+    "VectorFourier.fourierIntegral._proof_1": [
+      "body"
+    ],
+    "_private.Init.Data.Fin.Lemmas.#0.Fin.castSucc_castLE._proof_1": [
+      "type",
+      "body"
+    ],
+    "_private.Mathlib.Algebra.Group.Monoid.#0.nsmulBinRec.go_spec._proof_1_1": [
+      "type",
+      "body"
+    ],
+    "_private.Mathlib.AlgebraicGeometry.Morphisms.AffineAnd.#0.AlgebraicGeometry.affineAnd_isLocal.match_1_1": [
+      "type",
+      "body"
+    ],
+    "_private.Mathlib.Analysis.Normed.Module.Alternating.Uncurry.Fin.#0.ContinuousAlternatingMap.alternatizeUncurryFinCLM.aux._proof_4": [
+      "type",
+      "body"
+    ],
+    "_private.Mathlib.Data.Finsupp.ToDFinsupp.#0.DFinsupp.toFinsupp._simp_1": [
+      "type"
+    ],
+    "_private.Mathlib.NumberTheory.NumberField.DirichletDensity.#0.NumberField.Set.primeIdealZetaSum._proof_1": [
+      "type",
+      "body"
+    ],
+    "_private.Mathlib.Probability.Kernel.IonescuTulcea.PartialTraj.#0.ProbabilityTheory.Kernel.partialTraj_succ_of_le._proof_1_3": [
+      "type"
+    ],
+    "_private.Mathlib.RingTheory.MvPolynomial.WeightedHomogeneous.#0.MvPolynomial.weightedDecomposition._simp_1": [
+      "type"
+    ],
+    "extDeriv._proof_4": [
+      "type",
+      "body"
+    ],
+    "exteriorPower.alternatingMapLinearEquiv._proof_1": [
+      "type",
+      "body"
+    ],
+    "lTensor.inverse_of_rightInverse._proof_7": [
+      "type"
+    ],
+    "sigmaFinsuppEquivDFinsupp._simp_2": [
+      "type"
+    ],
+    "sorryAx": [
+      "absent"
+    ],
+    "summable_sum": [
+      "body"
+    ],
+    "tensorKaehlerQuotKerSqEquiv._proof_21": [
+      "type",
+      "body"
+    ]
+  },
+  "public": {
+    "Results.arithmetic_representations_de_rham": {
+      "differences": [
+        "body"
+      ],
+      "other_admitted_names_in_support": 23,
+      "primary": true,
+      "statement_support": {
+        "different_body": 31,
+        "different_type": 9,
+        "hole_in_body": 24,
+        "present": 12592,
+        "same_body": 11570,
+        "same_statement": 12583,
+        "total": 12592,
+        "without_body": 991
+      },
+      "tag": "thm"
+    },
+    "Results.arthurForm": {
+      "differences": [
+        "body"
+      ],
+      "other_admitted_names_in_support": 0,
+      "primary": true,
+      "statement_support": {
+        "different_body": 1,
+        "hole_in_body": 1,
+        "present": 6093,
+        "same_body": 5351,
+        "same_statement": 6093,
+        "total": 6093,
+        "without_body": 741
+      },
+      "tag": "thm"
+    },
+    "Results.artin_type_implies_artin": {
+      "differences": [
+        "body"
+      ],
+      "other_admitted_names_in_support": 13,
+      "primary": true,
+      "statement_support": {
+        "different_body": 15,
+        "different_type": 2,
+        "hole_in_body": 14,
+        "present": 11733,
+        "same_body": 10778,
+        "same_statement": 11731,
+        "total": 11733,
+        "without_body": 940
+      },
+      "tag": "thm"
+    },
+    "Results.automorphic_to_galois": {
+      "differences": [
+        "body"
+      ],
+      "other_admitted_names_in_support": 35,
+      "primary": true,
+      "statement_support": {
+        "different_body": 37,
+        "different_type": 2,
+        "hole_in_body": 36,
+        "present": 12990,
+        "same_body": 11952,
+        "same_statement": 12988,
+        "total": 12990,
+        "without_body": 1001
+      },
+      "tag": "thm"
+    },
+    "Results.automorphyOfMotives": {
+      "differences": [
+        "type",
+        "body"
+      ],
+      "other_admitted_names_in_support": 22,
+      "primary": false,
+      "statement_support": {
+        "different_body": 39,
+        "different_type": 11,
+        "hole_in_body": 23,
+        "present": 15535,
+        "same_body": 14126,
+        "same_statement": 15524,
+        "total": 15535,
+        "without_body": 1370
+      },
+      "tag": "thm"
+    },
+    "Results.base_change_induction_strong_artin": {
+      "differences": [
+        "body"
+      ],
+      "other_admitted_names_in_support": 5,
+      "primary": true,
+      "statement_support": {
+        "different_body": 6,
+        "different_type": 1,
+        "hole_in_body": 6,
+        "present": 11116,
+        "same_body": 10133,
+        "same_statement": 11115,
+        "total": 11116,
+        "without_body": 977
+      },
+      "tag": "thm"
+    },
+    "Results.cusp_forms_are_covers": {
+      "differences": [
+        "body"
+      ],
+      "other_admitted_names_in_support": 8,
+      "primary": true,
+      "statement_support": {
+        "different_body": 10,
+        "different_type": 1,
+        "hole_in_body": 9,
+        "present": 10500,
+        "same_body": 9500,
+        "same_statement": 10499,
+        "total": 10500,
+        "without_body": 990
+      },
+      "tag": "thm"
+    },
+    "Results.cusp_forms_equiv_irreducible_representations": {
+      "differences": [
+        "body"
+      ],
+      "other_admitted_names_in_support": 3,
+      "primary": true,
+      "statement_support": {
+        "different_body": 6,
+        "different_type": 1,
+        "hole_in_body": 4,
+        "present": 10421,
+        "same_body": 9426,
+        "same_statement": 10420,
+        "total": 10421,
+        "without_body": 989
+      },
+      "tag": "thm"
+    },
+    "Results.eigenvalueOneQuarter": {
+      "differences": [
+        "body"
+      ],
+      "other_admitted_names_in_support": 13,
+      "primary": false,
+      "statement_support": {
+        "different_body": 18,
+        "different_type": 5,
+        "hole_in_body": 14,
+        "present": 12343,
+        "same_body": 11348,
+        "same_statement": 12338,
+        "total": 12343,
+        "without_body": 977
+      },
+      "tag": "thm"
+    },
+    "Results.eigenvalue_one_quarter_implies_artin": {
+      "differences": [
+        "body"
+      ],
+      "other_admitted_names_in_support": 0,
+      "primary": true,
+      "statement_support": {
+        "different_body": 4,
+        "different_type": 3,
+        "hole_in_body": 1,
+        "present": 8525,
+        "same_body": 7663,
+        "same_statement": 8522,
+        "total": 8525,
+        "without_body": 858
+      },
+      "tag": "thm"
+    },
+    "Results.functoriality_all_representations": {
+      "differences": [
+        "body"
+      ],
+      "other_admitted_names_in_support": 30,
+      "primary": true,
+      "statement_support": {
+        "different_body": 40,
+        "different_type": 11,
+        "hole_in_body": 31,
+        "present": 14828,
+        "same_body": 13656,
+        "same_statement": 14817,
+        "total": 14828,
+        "without_body": 1132
+      },
+      "tag": "thm"
+    },
+    "Results.galois_to_automorphic": {
+      "differences": [
+        "body"
+      ],
+      "other_admitted_names_in_support": 10,
+      "primary": true,
+      "statement_support": {
+        "different_body": 18,
+        "different_type": 7,
+        "hole_in_body": 11,
+        "present": 13368,
+        "same_body": 12120,
+        "same_statement": 13361,
+        "total": 13368,
+        "without_body": 1230
+      },
+      "tag": "thm"
+    },
+    "Results.genericTempered": {
+      "differences": [
+        "body"
+      ],
+      "other_admitted_names_in_support": 0,
+      "primary": true,
+      "statement_support": {
+        "different_body": 1,
+        "hole_in_body": 1,
+        "present": 6138,
+        "same_body": 5424,
+        "same_statement": 6138,
+        "total": 6138,
+        "without_body": 713
+      },
+      "tag": "thm"
+    },
+    "Results.grandRiemann": {
+      "differences": [
+        "body"
+      ],
+      "other_admitted_names_in_support": 16,
+      "primary": false,
+      "statement_support": {
+        "different_body": 26,
+        "different_type": 9,
+        "hole_in_body": 17,
+        "present": 15330,
+        "same_body": 13972,
+        "same_statement": 15321,
+        "total": 15330,
+        "without_body": 1332
+      },
+      "tag": "thm"
+    },
+    "Results.hasse_weil_smooth_proper": {
+      "differences": [
+        "type",
+        "body"
+      ],
+      "other_admitted_names_in_support": 22,
+      "primary": true,
+      "statement_support": {
+        "different_body": 33,
+        "different_type": 4,
+        "hole_in_body": 23,
+        "present": 14604,
+        "same_body": 13227,
+        "same_statement": 14600,
+        "total": 14604,
+        "without_body": 1344
+      },
+      "tag": "thm"
+    },
+    "Results.p_curvature_theorem": {
+      "differences": [
+        "body"
+      ],
+      "other_admitted_names_in_support": 0,
+      "primary": true,
+      "statement_support": {
+        "different_body": 3,
+        "different_type": 2,
+        "hole_in_body": 1,
+        "present": 5910,
+        "same_body": 5211,
+        "same_statement": 5908,
+        "total": 5910,
+        "without_body": 696
+      },
+      "tag": "thm"
+    },
+    "Results.periodRings": {
+      "differences": [
+        "body"
+      ],
+      "other_admitted_names_in_support": 18,
+      "primary": true,
+      "statement_support": {
+        "different_body": 20,
+        "different_type": 3,
+        "hole_in_body": 19,
+        "present": 8539,
+        "same_body": 7778,
+        "same_statement": 8536,
+        "total": 8539,
+        "without_body": 741
+      },
+      "tag": "thm"
+    },
+    "Results.points_are_zeros_definition": {
+      "differences": [
+        "body"
+      ],
+      "other_admitted_names_in_support": 1,
+      "primary": true,
+      "statement_support": {
+        "different_body": 3,
+        "hole_in_body": 2,
+        "present": 3336,
+        "same_body": 2758,
+        "same_statement": 3336,
+        "total": 3336,
+        "without_body": 575
+      },
+      "tag": "thm"
+    },
+    "Results.purity_and_riemann_hypothesis": {
+      "differences": [
+        "body"
+      ],
+      "other_admitted_names_in_support": 24,
+      "primary": true,
+      "statement_support": {
+        "different_body": 32,
+        "different_type": 9,
+        "hole_in_body": 25,
+        "present": 12018,
+        "same_body": 11015,
+        "same_statement": 12009,
+        "total": 12018,
+        "without_body": 971
+      },
+      "tag": "thm"
+    },
+    "Results.ramanujan": {
+      "differences": [
+        "body"
+      ],
+      "other_admitted_names_in_support": 0,
+      "primary": false,
+      "statement_support": {
+        "different_body": 1,
+        "hole_in_body": 1,
+        "present": 8937,
+        "same_body": 8052,
+        "same_statement": 8937,
+        "total": 8937,
+        "without_body": 884
+      },
+      "tag": "thm"
+    },
+    "Results.ramanujan_selberg": {
+      "differences": [
+        "body"
+      ],
+      "other_admitted_names_in_support": 0,
+      "primary": true,
+      "statement_support": {
+        "different_body": 1,
+        "hole_in_body": 1,
+        "present": 8937,
+        "same_body": 8052,
+        "same_statement": 8937,
+        "total": 8937,
+        "without_body": 884
+      },
+      "tag": "thm"
+    },
+    "Results.riemannForMotives": {
+      "differences": [
+        "type",
+        "body"
+      ],
+      "other_admitted_names_in_support": 42,
+      "primary": false,
+      "statement_support": {
+        "different_body": 60,
+        "different_type": 13,
+        "hole_in_body": 43,
+        "present": 17272,
+        "same_body": 15805,
+        "same_statement": 17259,
+        "total": 17272,
+        "without_body": 1407
+      },
+      "tag": "thm"
+    },
+    "Results.riemann_hypothesis_automorphic_and_sato_tate": {
+      "differences": [
+        "body"
+      ],
+      "other_admitted_names_in_support": 16,
+      "primary": true,
+      "statement_support": {
+        "different_body": 26,
+        "different_type": 8,
+        "hole_in_body": 17,
+        "present": 14949,
+        "same_body": 13601,
+        "same_statement": 14941,
+        "total": 14949,
+        "without_body": 1322
+      },
+      "tag": "thm"
+    },
+    "Results.riemann_hypothesis_standard_and_pairs": {
+      "differences": [
+        "body"
+      ],
+      "other_admitted_names_in_support": 4,
+      "primary": true,
+      "statement_support": {
+        "different_body": 5,
+        "different_type": 1,
+        "hole_in_body": 5,
+        "present": 10759,
+        "same_body": 9791,
+        "same_statement": 10758,
+        "total": 10759,
+        "without_body": 963
+      },
+      "tag": "thm"
+    },
+    "Results.section_conjecture_theorem": {
+      "differences": [
+        "body"
+      ],
+      "other_admitted_names_in_support": 1,
+      "primary": true,
+      "statement_support": {
+        "different_body": 3,
+        "different_type": 2,
+        "hole_in_body": 2,
+        "present": 10021,
+        "same_body": 9062,
+        "same_statement": 10019,
+        "total": 10021,
+        "without_body": 956
+      },
+      "tag": "thm"
+    },
+    "Results.shtukas_definition": {
+      "differences": [
+        "body"
+      ],
+      "other_admitted_names_in_support": 32,
+      "primary": true,
+      "statement_support": {
+        "different_body": 43,
+        "different_type": 8,
+        "hole_in_body": 33,
+        "present": 8200,
+        "same_body": 7219,
+        "same_statement": 8192,
+        "total": 8200,
+        "without_body": 938
+      },
+      "tag": "thm"
+    },
+    "Results.weight_monodromy_theorem": {
+      "differences": [
+        "body"
+      ],
+      "other_admitted_names_in_support": 41,
+      "primary": true,
+      "statement_support": {
+        "different_body": 45,
+        "different_type": 4,
+        "hole_in_body": 42,
+        "present": 13070,
+        "same_body": 11892,
+        "same_statement": 13066,
+        "total": 13070,
+        "without_body": 1133
+      },
+      "tag": "thm"
+    },
+    "Results.weights_zero_one_iff_abelian_varieties": {
+      "differences": [
+        "body"
+      ],
+      "other_admitted_names_in_support": 35,
+      "primary": true,
+      "statement_support": {
+        "different_body": 46,
+        "different_type": 10,
+        "hole_in_body": 36,
+        "present": 15601,
+        "same_body": 14262,
+        "same_statement": 15591,
+        "total": 15601,
+        "without_body": 1293
+      },
+      "tag": "thm"
+    },
+    "Results.words": {
+      "differences": [
+        "body"
+      ],
+      "other_admitted_names_in_support": 64,
+      "primary": true,
+      "statement_support": {
+        "different_body": 71,
+        "different_type": 7,
+        "hole_in_body": 65,
+        "present": 17940,
+        "same_body": 16526,
+        "same_statement": 17933,
+        "total": 17940,
+        "without_body": 1343
+      },
+      "tag": "thm"
+    }
+  },
+  "revision": "9924a353b78b2920c20fdf585ae0e302d6206451"
+}
