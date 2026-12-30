@@ -1,0 +1,45 @@
+[
+  {
+    "leaves": 10,
+    "parents": 8,
+    "first_projections": 332,
+    "eligible": 16,
+    "visits": 5536,
+    "minimal": 422,
+    "prices": [[0, 13], [8, 3]],
+    "paths": [
+      [["ad", "ad"], ["acd", "abd"]],
+      [["cd", "cd"], ["acd", "bcd"]],
+      [["ac", "ae"], ["acd", "aef"]],
+      [["cd", "cd"], ["bcd", "acd"]],
+      [["ab", "ac"], ["abe", "acd"]],
+      [["bd", "bd"], ["bde", "bde"]],
+      [["bd", "ab"], ["bde", "abf"]],
+      [["ab", "bd"], ["abf", "bde"]],
+      [["ab", "ab"], ["abf", "abf"]],
+      [["ad", "ad"], ["adf", "acd"]]
+    ]
+  },
+  {
+    "leaves": 11,
+    "parents": 7,
+    "first_projections": 9333,
+    "eligible": 294,
+    "visits": 1078778,
+    "minimal": 60078,
+    "prices": [[0, 131], [7, 60], [8, 97], [9, 6]],
+    "paths": [
+      [["ab", "ac"], ["abd", "acd"]],
+      [["ad", "ab"], ["acd", "abd"]],
+      [["cd", "cd"], ["acd", "cde"]],
+      [["cd", "cd"], ["bcd", "acd"]],
+      [["cd", "ab"], ["bcd", "abf"]],
+      [["ab", "ac"], ["abe", "acd"]],
+      [["ab", "ab"], ["abe", "abf"]],
+      [["bd", "bd"], ["bde", "bde"]],
+      [["ab", "bd"], ["abf", "bde"]],
+      [["ad", "ab"], ["adf", "abf"]],
+      [["cd", "cd"], ["cdf", "acd"]]
+    ]
+  }
+]
