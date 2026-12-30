@@ -21,3 +21,7 @@ In the second implementation of the physical rules, allowing a receiver to leave
 ## Simultaneous observers on 539
 
 For fixed endpoints `AaBbDCcd` and `BbAaDCcd`, the four-date optimum appears to cross the date-two corridor in its middle. Predict a common optimum on these endpoints. Keep both three-failure limits and both peaks. Then remove a common zero address if one exists, a single success at either date and all the jointly cheapest visits. Compare the minimum number of routes needed when up to $k$ **intermediate success addresses** are forbidden, with the success date specified first or not specified. Distinguish knowing the blockage before selecting a route from learning it after the first move.
+
+## Beyond the first five swaps
+
+Both simultaneous controllers give one extra state at each costly date. Each lower family of mutually incompatible demands contains exactly one demand for the exceptional first move at that first branch. Test whether this is true for every feasible realization of those demands. I expect the counts of that rare action to force different typical frequencies in products, even where an address can use multiple routes. This would give an additive Kraft bound over **several dates** and a strict separation between one final spare bit and paying at every date. Check an integral finite inequality by counting all frequency classes. Compare a balanced tree with the same terminal budget and the single-board binary deadlines.
