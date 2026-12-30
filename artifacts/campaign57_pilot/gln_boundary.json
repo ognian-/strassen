@@ -1,0 +1,367 @@
+{
+  "binary_mod_four": [
+    [
+      4,
+      8
+    ],
+    [
+      8,
+      128
+    ],
+    [
+      16,
+      32768
+    ]
+  ],
+  "families": [
+    {
+      "dimension": 1,
+      "grouped_ranks_1_1": false,
+      "histogram": [
+        2,
+        1,
+        1
+      ],
+      "prime": 3,
+      "proper_checks": 6,
+      "tests": 3
+    },
+    {
+      "dimension": 2,
+      "grouped_ranks_1_1": true,
+      "histogram": [
+        5,
+        4
+      ],
+      "prime": 2,
+      "proper_checks": 12,
+      "tests": 4
+    },
+    {
+      "dimension": 1,
+      "grouped_ranks_1_1": false,
+      "histogram": [
+        4,
+        3,
+        3,
+        3,
+        3
+      ],
+      "prime": 5,
+      "proper_checks": 20,
+      "tests": 5
+    },
+    {
+      "dimension": 1,
+      "grouped_ranks_1_1": false,
+      "histogram": [
+        6,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "prime": 7,
+      "proper_checks": 42,
+      "tests": 7
+    },
+    {
+      "dimension": 3,
+      "grouped_ranks_1_1": true,
+      "histogram": [
+        25,
+        24
+      ],
+      "prime": 2,
+      "proper_checks": 56,
+      "tests": 8
+    },
+    {
+      "dimension": 2,
+      "grouped_ranks_1_1": false,
+      "histogram": [
+        22,
+        21,
+        21
+      ],
+      "prime": 3,
+      "proper_checks": 72,
+      "tests": 9
+    },
+    {
+      "dimension": 1,
+      "grouped_ranks_1_1": false,
+      "histogram": [
+        10,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "prime": 11,
+      "proper_checks": 110,
+      "tests": 11
+    },
+    {
+      "dimension": 4,
+      "grouped_ranks_1_1": true,
+      "histogram": [
+        113,
+        112
+      ],
+      "prime": 2,
+      "proper_checks": 240,
+      "tests": 16
+    },
+    {
+      "dimension": 2,
+      "grouped_ranks_1_1": false,
+      "histogram": [
+        116,
+        115,
+        115,
+        115,
+        115
+      ],
+      "prime": 5,
+      "proper_checks": 600,
+      "tests": 25
+    },
+    {
+      "dimension": 3,
+      "grouped_ranks_1_1": false,
+      "histogram": [
+        226,
+        225,
+        225
+      ],
+      "prime": 3,
+      "proper_checks": 702,
+      "tests": 27
+    },
+    {
+      "dimension": 5,
+      "grouped_ranks_1_1": true,
+      "histogram": [
+        481,
+        480
+      ],
+      "prime": 2,
+      "proper_checks": 992,
+      "tests": 32
+    },
+    {
+      "dimension": 2,
+      "grouped_ranks_1_1": false,
+      "histogram": [
+        330,
+        329,
+        329,
+        329,
+        329,
+        329,
+        329
+      ],
+      "prime": 7,
+      "proper_checks": 2352,
+      "tests": 49
+    },
+    {
+      "dimension": 6,
+      "grouped_ranks_1_1": true,
+      "histogram": [
+        1985,
+        1984
+      ],
+      "prime": 2,
+      "proper_checks": 4032,
+      "tests": 64
+    },
+    {
+      "dimension": 4,
+      "grouped_ranks_1_1": false,
+      "histogram": [
+        2134,
+        2133,
+        2133
+      ],
+      "prime": 3,
+      "proper_checks": 6480,
+      "tests": 81
+    },
+    {
+      "dimension": 2,
+      "grouped_ranks_1_1": false,
+      "histogram": [
+        1310,
+        1309,
+        1309,
+        1309,
+        1309,
+        1309,
+        1309,
+        1309,
+        1309,
+        1309,
+        1309
+      ],
+      "prime": 11,
+      "proper_checks": 14520,
+      "tests": 121
+    }
+  ],
+  "independent": [
+    {
+      "assignments": 27,
+      "miss_counts": [
+        0,
+        3,
+        6,
+        18
+      ],
+      "miss_one": [
+        1,
+        1,
+        1
+      ],
+      "prime": 3,
+      "tests": 3
+    },
+    {
+      "assignments": 32,
+      "miss_counts": [
+        0,
+        4,
+        12,
+        0,
+        16
+      ],
+      "miss_one": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "prime": 2,
+      "tests": 4
+    },
+    {
+      "assignments": 78125,
+      "miss_counts": [
+        0,
+        5,
+        40,
+        320,
+        3540,
+        74220
+      ],
+      "miss_one": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "prime": 5,
+      "tests": 5
+    },
+    {
+      "assignments": 8192,
+      "miss_counts": [
+        0,
+        8,
+        56,
+        0,
+        672,
+        448,
+        2688,
+        0,
+        4320
+      ],
+      "miss_one": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "prime": 2,
+      "tests": 8
+    }
+  ],
+  "prime_degree": [
+    {
+      "common": [
+        2,
+        1,
+        1
+      ],
+      "degree": 2,
+      "dimension": 1,
+      "multiplicity": 1,
+      "prime": 3,
+      "tests": 3
+    },
+    {
+      "common": [
+        41,
+        40,
+        40
+      ],
+      "degree": 11,
+      "dimension": 1,
+      "multiplicity": 4,
+      "prime": 3,
+      "tests": 3
+    },
+    {
+      "common": [
+        2641,
+        2640,
+        2640
+      ],
+      "degree": 89,
+      "dimension": 2,
+      "multiplicity": 10,
+      "prime": 3,
+      "tests": 9
+    },
+    {
+      "common": [
+        3817,
+        3816,
+        3816
+      ],
+      "degree": 107,
+      "dimension": 3,
+      "multiplicity": 4,
+      "prime": 3,
+      "tests": 27
+    },
+    {
+      "common": [
+        169,
+        168,
+        168,
+        168,
+        168
+      ],
+      "degree": 29,
+      "dimension": 1,
+      "multiplicity": 6,
+      "prime": 5,
+      "tests": 5
+    }
+  ]
+}
