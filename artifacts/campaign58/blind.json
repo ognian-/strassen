@@ -1,0 +1,22 @@
+{
+  "lines": [["ace", "bde", "bcf", "adf"], ["bce", "ade", "acf", "bdf"]],
+  "unknown_until_stop": {
+    "single": [2, 2, 3],
+    "pairs": [
+      [1, 2, [[2, 2, ["a", "c"], ["cd", "ab"]], [3, 2, ["a", "b", "c"], ["cd", "ab"]]]],
+      [1, 3, [[2, 3, ["a", "c"], ["cde", "abf", "abc"]], [3, 3, ["a", "b", "c"], ["cde", "abf", "abc"]]]],
+      [2, 3, [[2, 3, ["ab", "cd"], ["cde", "abf", "abc"]], [3, 3, ["ab", "ac", "cd"], ["cde", "abf", "abc"]]]]
+    ],
+    "nested": [["a", "c"], ["ab", "cd"], ["cde", "abf", "abc"]]
+  },
+  "final_common_at_best_worst_premium": {
+    "single": [2, 2, 3],
+    "pairs": [
+      [1, 2, [[2, 2, ["a", "c"], ["cd", "ab"]], [3, 2, ["a", "b", "c"], ["cd", "ab"]]]],
+      [1, 3, [[2, 3, ["a", "c"], ["cde", "abe", "abc"]], [3, 3, ["a", "b", "c"], ["cde", "abe", "abc"]]]],
+      [2, 3, [[2, 3, ["ab", "cd"], ["cde", "abe", "abc"]], [3, 3, ["ab", "ac", "cd"], ["cde", "abe", "abc"]]]]
+    ],
+    "nested": [["a", "c"], ["ab", "cd"], ["cde", "abe", "abc"]]
+  },
+  "differing": ["ace", "bce", "ade", "bde", "acf", "bcf", "adf", "bdf"]
+}

@@ -1,0 +1,61 @@
+{
+  "classes": 337,
+  "population": 352,
+  "ambiguity": [
+    [["ab", "cd", "ef"], [["ace", "bde", "bcf", "adf"], ["bce", "ade", "acf", "bdf"]]],
+    [["ab", "ce", "df"], [["acd", "bde", "bcf", "aef"], ["bcd", "ade", "acf", "bef"]]],
+    [["ab", "cf", "de"], [["acd", "bce", "bdf", "aef"], ["bcd", "ace", "adf", "bef"]]],
+    [["ac", "bd", "ef"], [["abe", "cde", "bcf", "adf"], ["bce", "ade", "abf", "cdf"]]],
+    [["ac", "be", "df"], [["abd", "cde", "bcf", "aef"], ["bcd", "ade", "abf", "cef"]]],
+    [["ac", "bf", "de"], [["abd", "bce", "cdf", "aef"], ["bcd", "abe", "adf", "cef"]]],
+    [["ad", "bc", "ef"], [["abe", "cde", "acf", "bdf"], ["ace", "bde", "abf", "cdf"]]],
+    [["ad", "be", "cf"], [["abc", "cde", "bdf", "aef"], ["bcd", "ace", "abf", "def"]]],
+    [["ad", "bf", "ce"], [["abc", "bde", "cdf", "aef"], ["bcd", "abe", "acf", "def"]]],
+    [["ae", "bc", "df"], [["abd", "cde", "acf", "bef"], ["acd", "bde", "abf", "cef"]]],
+    [["ae", "bd", "cf"], [["abc", "cde", "adf", "bef"], ["acd", "bce", "abf", "def"]]],
+    [["ae", "bf", "cd"], [["abc", "bde", "adf", "cef"], ["abd", "bce", "acf", "def"]]],
+    [["af", "bc", "de"], [["abd", "ace", "cdf", "bef"], ["acd", "abe", "bdf", "cef"]]],
+    [["af", "bd", "ce"], [["abc", "ade", "cdf", "bef"], ["acd", "abe", "bcf", "def"]]],
+    [["af", "be", "cd"], [["abc", "ade", "bdf", "cef"], ["abd", "ace", "bcf", "def"]]]
+  ],
+  "quadrilaterals": {
+    "adaptive": [
+      7,
+      [
+        "ab",
+        [
+          "ac",
+          [
+            "bc",
+            ["abc", ["ad", ["bd", ["ae", 28, 22], ["ae", 26, 20]], ["be", 16, 14]], ["ad", ["bd", ["ae", 29, 23], ["ae", 27, 21]], ["be", 17, 15]]],
+            ["ad", ["abd", ["ae", 24, 18], ["ae", 25, 19]], ["abe", 12, 13]]
+          ],
+          ["bd", ["abd", ["be", 10, 8], ["be", 11, 9]], ["abe", 6, 7]]
+        ],
+        ["cd", ["acd", ["ce", 4, 2], ["ce", 5, 3]], ["ace", 0, 1]]
+      ],
+      100
+    ],
+    "fixed": [10, ["abd", "abe", "acd", "ace", "ab", "ac", "bd", "be", "cd", "ce"], [[9, 3, 0], [9, 4, 3], [9, 5, 17], [9, 6, 55], [9, 7, 131], [9, 8, 224], [9, 9, 301], [10, 3, 0]], 1]
+  },
+  "control": {
+    "adaptive": [
+      7,
+      [
+        "ab",
+        [
+          "ac",
+          [
+            "bc",
+            ["abc", ["ad", ["bd", ["ae", 28, 22], ["ae", 26, 20]], ["be", 16, 14]], ["ad", ["bd", ["ae", 29, 23], ["ae", 27, 21]], ["be", 17, 15]]],
+            ["ad", ["abd", ["ae", 24, 18], ["ae", 25, 19]], ["abe", 12, 13]]
+          ],
+          ["bd", ["abd", ["be", 10, 8], ["be", 11, 9]], ["abe", 6, 7]]
+        ],
+        ["cd", ["acd", ["ce", 4, 2], ["ce", 5, 3]], ["ac", ["ace", 0, 1], 30]]
+      ],
+      102
+    ],
+    "fixed": [10, ["abd", "abe", "acd", "ace", "ab", "ac", "bd", "be", "cd", "ce"], [[8, 3, 0], [8, 4, 3], [9, 3, 0], [9, 4, 3], [9, 5, 17], [9, 6, 55], [9, 7, 131], [9, 8, 224], [9, 9, 301], [10, 3, 0]], 1]
+  }
+}
