@@ -1,0 +1,306 @@
+{
+  "finite_fixed": [
+    {
+      "changed_cells": 3,
+      "d": 3,
+      "failed_rows": 1,
+      "field": 29,
+      "phase_order": 7,
+      "ranks": [
+        2
+      ],
+      "recovered": [
+        2,
+        4
+      ],
+      "rows": 2,
+      "target": [
+        1
+      ]
+    },
+    {
+      "changed_cells": 4,
+      "d": 2,
+      "failed_rows": 2,
+      "field": 103,
+      "phase_order": 17,
+      "ranks": [
+        2,
+        2
+      ],
+      "recovered": [
+        6,
+        8,
+        11,
+        13
+      ],
+      "rows": 3,
+      "target": [
+        1,
+        0
+      ]
+    },
+    {
+      "changed_cells": 27,
+      "d": 3,
+      "failed_rows": 3,
+      "field": 709,
+      "phase_order": 59,
+      "ranks": [
+        1,
+        2,
+        1
+      ],
+      "recovered": [
+        27,
+        37
+      ],
+      "rows": 4,
+      "target": [
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "changed_cells": 16,
+      "d": 2,
+      "failed_rows": 4,
+      "field": 149,
+      "phase_order": 37,
+      "ranks": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "recovered": [
+        16,
+        20
+      ],
+      "rows": 5,
+      "target": [
+        1,
+        0,
+        1,
+        0
+      ]
+    }
+  ],
+  "finite_options": [
+    {
+      "base": 61,
+      "d": 2,
+      "failures": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "fibres": 1,
+      "options": 7,
+      "order_bits": 42,
+      "ranks": [
+        2,
+        2
+      ],
+      "recovered_cells": 4
+    },
+    {
+      "base": 19657,
+      "d": 3,
+      "failures": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        [
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ]
+      ],
+      "fibres": 2,
+      "options": 19,
+      "order_bits": 271,
+      "ranks": [
+        1,
+        2,
+        1
+      ],
+      "recovered_cells": 54
+    },
+    {
+      "base": 1801,
+      "d": 2,
+      "failures": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        [
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ]
+      ],
+      "fibres": 3,
+      "options": 19,
+      "order_bits": 206,
+      "ranks": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "recovered_cells": 48
+    },
+    {
+      "base": 3,
+      "d": 3,
+      "failures": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      ],
+      "fibres": 2,
+      "options": 11,
+      "order_bits": 18,
+      "ranks": [
+        2
+      ],
+      "recovered_cells": 6
+    }
+  ],
+  "regular_tags": [
+    {
+      "failures": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "global_options": 5,
+      "group": 2,
+      "local_options": 7,
+      "order": 2,
+      "ranks": [
+        2,
+        2
+      ],
+      "recovered_cells": 4,
+      "total_entries": 16
+    },
+    {
+      "failures": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "global_options": 5,
+      "group": 3,
+      "local_options": 10,
+      "order": 3,
+      "ranks": [
+        1,
+        2,
+        1
+      ],
+      "recovered_cells": 27,
+      "total_entries": 54
+    },
+    {
+      "failures": [
+        0,
+        1
+      ],
+      "global_options": 3,
+      "group": 3,
+      "local_options": 6,
+      "order": 3,
+      "ranks": [
+        2
+      ],
+      "recovered_cells": 3,
+      "total_entries": 6
+    },
+    {
+      "failures": [
+        0,
+        1,
+        2
+      ],
+      "global_options": 4,
+      "group": "D8",
+      "local_options": 23,
+      "order": 8,
+      "ranks": [
+        1,
+        2
+      ],
+      "recovered_cells": 64,
+      "total_entries": 128
+    },
+    {
+      "failures": [
+        0,
+        1,
+        2
+      ],
+      "global_options": 4,
+      "group": "Q8",
+      "local_options": 23,
+      "order": 8,
+      "ranks": [
+        2,
+        1
+      ],
+      "recovered_cells": 64,
+      "total_entries": 128
+    }
+  ]
+}

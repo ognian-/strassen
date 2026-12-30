@@ -1,0 +1,82 @@
+{
+  "D8_missing_dimensions_on_reflection": [
+    1,
+    0
+  ],
+  "D8_truncations": [
+    2,
+    3
+  ],
+  "Heisenberg_scalar_field": "F9 acting in dimension two over F3",
+  "cases": [
+    {
+      "characteristic": 5,
+      "depths": {
+        "0": 7
+      },
+      "dimension": 2,
+      "full_socle_differences": 7,
+      "group": "Q8",
+      "leading_ranks": {
+        "2": 7
+      },
+      "length": 1,
+      "order": 8,
+      "products": 64,
+      "zero_differences_mod_t": 0
+    },
+    {
+      "characteristic": 2,
+      "depths": {
+        "1": 6,
+        "2": 1
+      },
+      "dimension": 2,
+      "full_socle_differences": 7,
+      "group": "D8",
+      "leading_ranks": {
+        "1": 4,
+        "2": 3
+      },
+      "length": 3,
+      "order": 8,
+      "products": 64,
+      "zero_differences_mod_t": 7
+    },
+    {
+      "characteristic": 3,
+      "depths": {
+        "1": 24,
+        "2": 2
+      },
+      "dimension": 6,
+      "full_socle_differences": 26,
+      "group": "Heisenberg(3)",
+      "leading_ranks": {
+        "6": 26
+      },
+      "length": 3,
+      "order": 27,
+      "products": 729,
+      "zero_differences_mod_t": 26
+    },
+    {
+      "characteristic": 3,
+      "depths": {
+        "12": 18,
+        "15": 6,
+        "36": 2
+      },
+      "dimension": 3,
+      "full_socle_differences": 26,
+      "group": "C9 semidirect C3",
+      "leading_ranks": {
+        "3": 26
+      },
+      "length": 37,
+      "order": 27,
+      "products": 729,
+      "zero_differences_mod_t": 26
+    }
+  ]
+}

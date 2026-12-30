@@ -1,0 +1,478 @@
+{
+  "balanced": [
+    {
+      "at_100": 700,
+      "primes": [
+        2,
+        3
+      ]
+    },
+    {
+      "at_100": 650,
+      "primes": [
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "at_100": 900,
+      "primes": [
+        2,
+        5,
+        11,
+        13
+      ]
+    },
+    {
+      "at_100": 900,
+      "primes": [
+        3,
+        5,
+        7,
+        11,
+        13
+      ]
+    },
+    {
+      "at_100": 1700,
+      "primes": [
+        7,
+        11,
+        13,
+        17,
+        19,
+        23,
+        29
+      ]
+    }
+  ],
+  "incidence": [
+    {
+      "absolute_two": 0,
+      "primes": [
+        2,
+        3
+      ],
+      "rows": 7,
+      "slots": [
+        3,
+        3
+      ],
+      "unit_minors": 19
+    },
+    {
+      "absolute_two": 0,
+      "primes": [
+        2,
+        3,
+        5
+      ],
+      "rows": 13,
+      "slots": [
+        5,
+        6
+      ],
+      "unit_minors": 126
+    },
+    {
+      "absolute_two": 0,
+      "primes": [
+        2,
+        3
+      ],
+      "rows": 14,
+      "slots": [
+        5,
+        7
+      ],
+      "unit_minors": 19
+    },
+    {
+      "absolute_two": 0,
+      "primes": [
+        2,
+        3,
+        5
+      ],
+      "rows": 20,
+      "slots": [
+        7,
+        10
+      ],
+      "unit_minors": 126
+    },
+    {
+      "absolute_two": 0,
+      "primes": [
+        2,
+        3,
+        5
+      ],
+      "rows": 26,
+      "slots": [
+        9,
+        13
+      ],
+      "unit_minors": 126
+    },
+    {
+      "absolute_two": 10,
+      "primes": [
+        3,
+        5
+      ],
+      "rows": 10,
+      "slots": [
+        4,
+        5
+      ],
+      "unit_minors": 24
+    },
+    {
+      "absolute_two": 104,
+      "primes": [
+        3,
+        5,
+        7
+      ],
+      "rows": 18,
+      "slots": [
+        7,
+        9
+      ],
+      "unit_minors": 192
+    }
+  ],
+  "path": {
+    "checked_coefficients": 1764,
+    "defeated": 7,
+    "generators": [
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "input_entries": 6,
+    "legal_slots": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      1
+    ],
+    "max_abs": 3,
+    "order": 36
+  },
+  "plane_prices": [
+    {
+      "options": 7,
+      "primes": [
+        2,
+        3
+      ],
+      "ranks": [
+        6
+      ]
+    },
+    {
+      "options": 7,
+      "primes": [
+        2,
+        3
+      ],
+      "ranks": [
+        1,
+        5
+      ]
+    },
+    {
+      "options": 7,
+      "primes": [
+        2,
+        3
+      ],
+      "ranks": [
+        2,
+        4
+      ]
+    },
+    {
+      "options": 8,
+      "primes": [
+        2,
+        3
+      ],
+      "ranks": [
+        3,
+        3
+      ]
+    },
+    {
+      "options": 15,
+      "primes": [
+        2,
+        3
+      ],
+      "ranks": [
+        5,
+        7
+      ]
+    },
+    {
+      "options": 13,
+      "primes": [
+        2,
+        3
+      ],
+      "ranks": [
+        5,
+        6
+      ]
+    },
+    {
+      "options": 13,
+      "primes": [
+        2,
+        3
+      ],
+      "ranks": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "options": 7,
+      "primes": [
+        2,
+        3,
+        5
+      ],
+      "ranks": [
+        6
+      ]
+    },
+    {
+      "options": 7,
+      "primes": [
+        2,
+        3,
+        5
+      ],
+      "ranks": [
+        1,
+        5
+      ]
+    },
+    {
+      "options": 7,
+      "primes": [
+        2,
+        3,
+        5
+      ],
+      "ranks": [
+        2,
+        4
+      ]
+    },
+    {
+      "options": 8,
+      "primes": [
+        2,
+        3,
+        5
+      ],
+      "ranks": [
+        3,
+        3
+      ]
+    },
+    {
+      "options": 15,
+      "primes": [
+        2,
+        3,
+        5
+      ],
+      "ranks": [
+        5,
+        7
+      ]
+    },
+    {
+      "options": 14,
+      "primes": [
+        2,
+        3,
+        5
+      ],
+      "ranks": [
+        5,
+        6
+      ]
+    },
+    {
+      "options": 14,
+      "primes": [
+        2,
+        3,
+        5
+      ],
+      "ranks": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "options": 7,
+      "primes": [
+        3,
+        5,
+        7
+      ],
+      "ranks": [
+        6
+      ]
+    },
+    {
+      "options": 7,
+      "primes": [
+        3,
+        5,
+        7
+      ],
+      "ranks": [
+        1,
+        5
+      ]
+    },
+    {
+      "options": 7,
+      "primes": [
+        3,
+        5,
+        7
+      ],
+      "ranks": [
+        2,
+        4
+      ]
+    },
+    {
+      "options": 7,
+      "primes": [
+        3,
+        5,
+        7
+      ],
+      "ranks": [
+        3,
+        3
+      ]
+    },
+    {
+      "options": 14,
+      "primes": [
+        3,
+        5,
+        7
+      ],
+      "ranks": [
+        5,
+        7
+      ]
+    },
+    {
+      "options": 13,
+      "primes": [
+        3,
+        5,
+        7
+      ],
+      "ranks": [
+        5,
+        6
+      ]
+    },
+    {
+      "options": 13,
+      "primes": [
+        3,
+        5,
+        7
+      ],
+      "ranks": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "unsigned_control": 0
+}

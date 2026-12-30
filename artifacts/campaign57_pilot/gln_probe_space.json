@@ -1,0 +1,99 @@
+{
+  "one_row_failures": {
+    "difference": 288,
+    "first": 1456,
+    "second": 672,
+    "sum": 288
+  },
+  "probes": 2704,
+  "ratio_square": [
+    -4,
+    2,
+    2
+  ],
+  "rho_ratio": [
+    -2,
+    1,
+    1
+  ],
+  "tests": [
+    {
+      "alphabet_sectors": [
+        0,
+        2
+      ],
+      "multiplicities": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "output_lengths": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "ranks": [
+        1,
+        1
+      ],
+      "row_supports": [
+        4,
+        4
+      ]
+    },
+    {
+      "alphabet_sectors": [
+        0,
+        2
+      ],
+      "multiplicities": [
+        16,
+        10,
+        10,
+        16
+      ],
+      "output_lengths": [
+        162,
+        162,
+        162,
+        162
+      ],
+      "ranks": [
+        18,
+        9
+      ],
+      "row_supports": [
+        92,
+        112
+      ]
+    },
+    {
+      "alphabet_sectors": [
+        0,
+        2
+      ],
+      "multiplicities": [
+        8,
+        6,
+        6,
+        8
+      ],
+      "output_lengths": [
+        30,
+        30,
+        30,
+        30
+      ],
+      "ranks": [
+        5,
+        6
+      ],
+      "row_supports": [
+        38,
+        38
+      ]
+    }
+  ]
+}
