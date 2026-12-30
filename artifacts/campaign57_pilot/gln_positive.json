@@ -1,0 +1,136 @@
+{
+  "exhaustive": [
+    {
+      "arrays": 8,
+      "denom_1": 4,
+      "mass": 1,
+      "p": 2,
+      "positive": 4,
+      "r": 2
+    },
+    {
+      "arrays": 27,
+      "denom_1": 10,
+      "denom_2": 1,
+      "mass": 2,
+      "p": 2,
+      "positive": 11,
+      "r": 2
+    },
+    {
+      "arrays": 128,
+      "denom_1": 8,
+      "mass": 1,
+      "p": 2,
+      "positive": 8,
+      "r": 3
+    },
+    {
+      "arrays": 2187,
+      "denom_1": 36,
+      "denom_2": 14,
+      "denom_4": 1,
+      "mass": 2,
+      "p": 2,
+      "positive": 51,
+      "r": 3
+    },
+    {
+      "arrays": 81,
+      "denom_1": 9,
+      "mass": 1,
+      "p": 3,
+      "positive": 9,
+      "r": 2
+    },
+    {
+      "arrays": 1296,
+      "denom_1": 45,
+      "mass": 2,
+      "p": 3,
+      "positive": 45,
+      "r": 2
+    },
+    {
+      "arrays": 10000,
+      "denom_1": 165,
+      "denom_3": 25,
+      "mass": 3,
+      "p": 3,
+      "positive": 190,
+      "r": 2
+    }
+  ],
+  "plane_obstructions": [
+    {
+      "denominator": 4,
+      "negative_numerator": -2,
+      "omission_mass": 1,
+      "p": 2,
+      "planes": 7,
+      "r": 3
+    },
+    {
+      "denominator": 9,
+      "negative_numerator": -3,
+      "omission_mass": 2,
+      "p": 3,
+      "planes": 13,
+      "r": 3
+    },
+    {
+      "denominator": 25,
+      "negative_numerator": -5,
+      "omission_mass": 4,
+      "p": 5,
+      "planes": 31,
+      "r": 3
+    },
+    {
+      "denominator": 49,
+      "negative_numerator": -7,
+      "omission_mass": 6,
+      "p": 7,
+      "planes": 57,
+      "r": 3
+    }
+  ],
+  "three_zero_lines": [
+    {
+      "numerator_histogram": {
+        "0": 12,
+        "1": 4,
+        "2": 6,
+        "3": 3
+      },
+      "p": 5
+    },
+    {
+      "numerator_histogram": {
+        "0": 18,
+        "1": 16,
+        "2": 12,
+        "3": 3
+      },
+      "p": 7
+    },
+    {
+      "numerator_histogram": {
+        "0": 30,
+        "1": 64,
+        "2": 24,
+        "3": 3
+      },
+      "p": 11
+    },
+    {
+      "numerator_histogram": {
+        "0": 36,
+        "1": 100,
+        "2": 30,
+        "3": 3
+      },
+      "p": 13
+    }
+  ]
+}

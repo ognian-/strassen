@@ -1,0 +1,299 @@
+{
+  "affine": [
+    {
+      "d": 1,
+      "exponents": {
+        "0": 5,
+        "1": 6,
+        "2": 4,
+        "3": 1
+      },
+      "fibres": 30,
+      "index_exp": 17,
+      "normalized_rank": 16,
+      "p": 2,
+      "r": 4,
+      "rows_mod_p": 5
+    },
+    {
+      "d": 2,
+      "exponents": {
+        "0": 11,
+        "1": 4,
+        "2": 1
+      },
+      "fibres": 140,
+      "index_exp": 6,
+      "normalized_rank": 16,
+      "p": 2,
+      "r": 4,
+      "rows_mod_p": 11
+    },
+    {
+      "d": 3,
+      "exponents": {
+        "0": 15,
+        "1": 1
+      },
+      "fibres": 120,
+      "index_exp": 1,
+      "normalized_rank": 16,
+      "p": 2,
+      "r": 4,
+      "rows_mod_p": 15
+    },
+    {
+      "d": 4,
+      "exponents": {
+        "0": 16
+      },
+      "fibres": 16,
+      "index_exp": 0,
+      "normalized_rank": 16,
+      "p": 2,
+      "r": 4,
+      "rows_mod_p": 16
+    },
+    {
+      "d": 1,
+      "exponents": {
+        "0": 6,
+        "1": 10,
+        "2": 10,
+        "3": 5,
+        "4": 1
+      },
+      "fibres": 62,
+      "index_exp": 49,
+      "normalized_rank": 32,
+      "p": 2,
+      "r": 5,
+      "rows_mod_p": 6
+    },
+    {
+      "d": 2,
+      "exponents": {
+        "0": 16,
+        "1": 10,
+        "2": 5,
+        "3": 1
+      },
+      "fibres": 620,
+      "index_exp": 23,
+      "normalized_rank": 32,
+      "p": 2,
+      "r": 5,
+      "rows_mod_p": 16
+    },
+    {
+      "d": 3,
+      "exponents": {
+        "0": 26,
+        "1": 5,
+        "2": 1
+      },
+      "fibres": 1240,
+      "index_exp": 7,
+      "normalized_rank": 32,
+      "p": 2,
+      "r": 5,
+      "rows_mod_p": 26
+    },
+    {
+      "d": 4,
+      "exponents": {
+        "0": 31,
+        "1": 1
+      },
+      "fibres": 496,
+      "index_exp": 1,
+      "normalized_rank": 32,
+      "p": 2,
+      "r": 5,
+      "rows_mod_p": 31
+    },
+    {
+      "d": 5,
+      "exponents": {
+        "0": 32
+      },
+      "fibres": 32,
+      "index_exp": 0,
+      "normalized_rank": 32,
+      "p": 2,
+      "r": 5,
+      "rows_mod_p": 32
+    },
+    {
+      "d": 1,
+      "exponents": {
+        "0": 10,
+        "1": 13,
+        "2": 4
+      },
+      "fibres": 39,
+      "index_exp": 21,
+      "normalized_rank": 27,
+      "p": 3,
+      "r": 3,
+      "rows_mod_p": 10
+    },
+    {
+      "d": 2,
+      "exponents": {
+        "0": 23,
+        "1": 4
+      },
+      "fibres": 117,
+      "index_exp": 4,
+      "normalized_rank": 27,
+      "p": 3,
+      "r": 3,
+      "rows_mod_p": 23
+    },
+    {
+      "d": 3,
+      "exponents": {
+        "0": 27
+      },
+      "fibres": 27,
+      "index_exp": 0,
+      "normalized_rank": 27,
+      "p": 3,
+      "r": 3,
+      "rows_mod_p": 27
+    },
+    {
+      "d": 1,
+      "exponents": {
+        "0": 15,
+        "1": 35,
+        "2": 26,
+        "3": 5
+      },
+      "fibres": 120,
+      "index_exp": 102,
+      "normalized_rank": 81,
+      "p": 3,
+      "r": 4,
+      "rows_mod_p": 15
+    },
+    {
+      "d": 2,
+      "exponents": {
+        "0": 50,
+        "1": 26,
+        "2": 5
+      },
+      "fibres": 1170,
+      "index_exp": 36,
+      "normalized_rank": 81,
+      "p": 3,
+      "r": 4,
+      "rows_mod_p": 50
+    },
+    {
+      "d": 3,
+      "exponents": {
+        "0": 76,
+        "1": 5
+      },
+      "fibres": 1080,
+      "index_exp": 5,
+      "normalized_rank": 81,
+      "p": 3,
+      "r": 4,
+      "rows_mod_p": 76
+    },
+    {
+      "d": 4,
+      "exponents": {
+        "0": 81
+      },
+      "fibres": 81,
+      "index_exp": 0,
+      "normalized_rank": 81,
+      "p": 3,
+      "r": 4,
+      "rows_mod_p": 81
+    },
+    {
+      "d": 1,
+      "exponents": {
+        "0": 35,
+        "1": 70,
+        "2": 20
+      },
+      "fibres": 155,
+      "index_exp": 110,
+      "normalized_rank": 125,
+      "p": 5,
+      "r": 3,
+      "rows_mod_p": 35
+    },
+    {
+      "d": 2,
+      "exponents": {
+        "0": 105,
+        "1": 20
+      },
+      "fibres": 775,
+      "index_exp": 20,
+      "normalized_rank": 125,
+      "p": 5,
+      "r": 3,
+      "rows_mod_p": 105
+    },
+    {
+      "d": 3,
+      "exponents": {
+        "0": 125
+      },
+      "fibres": 125,
+      "index_exp": 0,
+      "normalized_rank": 125,
+      "p": 5,
+      "r": 3,
+      "rows_mod_p": 125
+    },
+    {
+      "d": 1,
+      "exponents": {
+        "0": 84,
+        "1": 203,
+        "2": 56
+      },
+      "fibres": 399,
+      "index_exp": 315,
+      "normalized_rank": 343,
+      "p": 7,
+      "r": 3,
+      "rows_mod_p": 84
+    },
+    {
+      "d": 2,
+      "exponents": {
+        "0": 287,
+        "1": 56
+      },
+      "fibres": 2793,
+      "index_exp": 56,
+      "normalized_rank": 343,
+      "p": 7,
+      "r": 3,
+      "rows_mod_p": 287
+    },
+    {
+      "d": 3,
+      "exponents": {
+        "0": 343
+      },
+      "fibres": 343,
+      "index_exp": 0,
+      "normalized_rank": 343,
+      "p": 7,
+      "r": 3,
+      "rows_mod_p": 343
+    }
+  ]
+}
