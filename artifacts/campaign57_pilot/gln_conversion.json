@@ -1,0 +1,3612 @@
+{
+  "declarations": 189,
+  "deltas": {
+    "AddSubgroup.mem_bot._simp_1": {
+      "value": [
+        {
+          "context": "",
+          "left": "lam implicit",
+          "path": "bb",
+          "right": "lam default"
+        }
+      ]
+    },
+    "AddSubsemigroup.add_mem": {
+      "value": [
+        {
+          "context": "",
+          "left": "lam default",
+          "path": "bb",
+          "right": "lam implicit"
+        }
+      ]
+    },
+    "AdicCompletion._proof_1": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE default",
+          "path": "bb",
+          "right": "forallE implicit"
+        }
+      ]
+    },
+    "AdicCompletion.kerProj._proof_5": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE default",
+          "path": "",
+          "right": "forallE implicit"
+        }
+      ]
+    },
+    "Algebra.FormallyUnramified.sec._proof_1": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE implicit",
+          "path": "bb",
+          "right": "forallE default"
+        }
+      ]
+    },
+    "Algebra.FormallyUnramified.sec._proof_8": {
+      "value": [
+        {
+          "context": "",
+          "left": "lam implicit",
+          "path": "",
+          "right": "lam default"
+        }
+      ]
+    },
+    "AlgebraicGeometry.exists_eq_pow_mul_of_is_compact_of_quasi_separated_space_aux_aux._proof_2": {
+      "value": [
+        {
+          "context": "",
+          "left": "lam default",
+          "path": "b",
+          "right": "lam implicit"
+        }
+      ]
+    },
+    "AlgebraicGeometry.exists_eq_pow_mul_of_is_compact_of_quasi_separated_space_aux_aux._proof_5": {
+      "value": [
+        {
+          "context": "",
+          "left": "lam default",
+          "path": "b",
+          "right": "lam implicit"
+        }
+      ]
+    },
+    "Cardinal.mk_lt_aleph0": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE implicit",
+          "path": "",
+          "right": "forallE default"
+        }
+      ]
+    },
+    "CategoryTheory.ComposableArrows.exact_iff_δ₀._proof_4": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE implicit",
+          "path": "",
+          "right": "forallE default"
+        }
+      ]
+    },
+    "CategoryTheory.Functor.CoconeTypes.IsColimitCore.precompose._proof_2": {
+      "type": [
+        {
+          "context": "CategoryTheory.Functor.CoconeTypes.precompose /7",
+          "left": "lam implicit",
+          "path": "bbbbbbbbbttaab",
+          "right": "lam default"
+        }
+      ],
+      "value": [
+        {
+          "context": "CategoryTheory.Functor.CoconeTypes.precompose /7",
+          "left": "lam implicit",
+          "path": "bbbbbbbbbttaab",
+          "right": "lam default"
+        }
+      ]
+    },
+    "CategoryTheory.Functor.CoconeTypes.IsColimitCore.precompose._proof_3": {
+      "value": [
+        {
+          "context": "CategoryTheory.FunctorToTypes.naturality_symm /6",
+          "left": "lam implicit",
+          "path": "bbbbbbbbffa",
+          "right": "lam default"
+        }
+      ]
+    },
+    "CategoryTheory.Limits.IsColimit.ι_smul": {
+      "type": [
+        {
+          "context": "CategoryTheory.Limits.IsColimit.module /7",
+          "left": "lam implicit",
+          "path": "bbbbbbbbbbbbbbaffaaaaaaffffa",
+          "right": "lam default"
+        }
+      ],
+      "value": [
+        {
+          "context": "CategoryTheory.Limits.filteredColimitsModule /7",
+          "left": "lam implicit",
+          "path": "bbbbbbbbbbbbbbva",
+          "right": "lam default"
+        }
+      ]
+    },
+    "CategoryTheory.Limits.Types.instPreservesLimitsOfSizeUliftFunctor": {
+      "value": [
+        {
+          "context": "Subtype.mk /4",
+          "left": "lam implicit",
+          "path": "abbababbabbfaabbffaaab",
+          "right": "lam default"
+        },
+        {
+          "context": "Subtype.mk /4",
+          "left": "lam implicit",
+          "path": "abbababbabbabbabtbtfbbafaaa",
+          "right": "lam default"
+        },
+        {
+          "context": "Subtype.mk /4",
+          "left": "lam implicit",
+          "path": "abbababbabbabbabbaabbaabfaaafsaa",
+          "right": "lam default"
+        }
+      ]
+    },
+    "CategoryTheory.Limits.filteredColimitsModule._proof_1": {
+      "value": [
+        {
+          "context": "CategoryTheory.Limits.colimit.smul /7",
+          "left": "lam implicit",
+          "path": "bbbbbbbbbbffffabbbaffaaaa",
+          "right": "lam default"
+        }
+      ]
+    },
+    "CategoryTheory.Limits.filteredColimitsModule._proof_10": {
+      "value": [
+        {
+          "context": "CategoryTheory.Limits.colimit.smul /7",
+          "left": "lam implicit",
+          "path": "bbbbbbbbbbffffabbbfaffaaaa",
+          "right": "lam default"
+        }
+      ]
+    },
+    "CategoryTheory.Limits.filteredColimitsModule._proof_11": {
+      "value": [
+        {
+          "context": "CategoryTheory.Limits.colimit.smul /7",
+          "left": "lam implicit",
+          "path": "bbbbbbbbbbffffabbbfaffaaaa",
+          "right": "lam default"
+        }
+      ]
+    },
+    "CategoryTheory.Limits.filteredColimitsModule._proof_12": {
+      "value": [
+        {
+          "context": "CategoryTheory.Limits.colimit.smul /7",
+          "left": "lam implicit",
+          "path": "bbbbbbbbffabfaffaaaab",
+          "right": "lam default"
+        }
+      ]
+    },
+    "CategoryTheory.Limits.filteredColimitsModule._proof_2": {
+      "value": [
+        {
+          "context": "CategoryTheory.Limits.colimit.smul /7",
+          "left": "lam implicit",
+          "path": "bbbbbbbbffabfaffaaaab",
+          "right": "lam default"
+        }
+      ]
+    },
+    "CategoryTheory.Limits.filteredColimitsModule._proof_3": {
+      "value": [
+        {
+          "context": "CategoryTheory.Limits.colimit.smul /7",
+          "left": "lam implicit",
+          "path": "bbbbbbbbabbbffabbaffaaaa",
+          "right": "lam default"
+        }
+      ]
+    },
+    "CategoryTheory.Limits.filteredColimitsModule._proof_4": {
+      "value": [
+        {
+          "context": "CategoryTheory.Limits.colimit.smul /7",
+          "left": "lam implicit",
+          "path": "bbbbbbbbffabfaffaaaab",
+          "right": "lam default"
+        }
+      ]
+    },
+    "CategoryTheory.Limits.filteredColimitsModule._proof_5": {
+      "value": [
+        {
+          "context": "CategoryTheory.Limits.colimit.smul /7",
+          "left": "lam implicit",
+          "path": "bbbbbbbbffabfaffaaaab",
+          "right": "lam default"
+        }
+      ]
+    },
+    "CategoryTheory.Limits.filteredColimitsModule._proof_6": {
+      "value": [
+        {
+          "context": "CategoryTheory.Limits.colimit.smul /7",
+          "left": "lam implicit",
+          "path": "bbbbbbbbabbbffabbfaffaaaa",
+          "right": "lam default"
+        }
+      ]
+    },
+    "CategoryTheory.Limits.filteredColimitsModule._proof_7": {
+      "value": [
+        {
+          "context": "CategoryTheory.Limits.colimit.smul /7",
+          "left": "lam implicit",
+          "path": "bbbbbbbbabbbffabbfaffaaaa",
+          "right": "lam default"
+        }
+      ]
+    },
+    "CategoryTheory.Limits.filteredColimitsModule._proof_8": {
+      "value": [
+        {
+          "context": "CategoryTheory.Limits.colimit.smul /7",
+          "left": "lam implicit",
+          "path": "bbbbbbbbffabfaffaaaab",
+          "right": "lam default"
+        }
+      ]
+    },
+    "CategoryTheory.Limits.filteredColimitsModule._proof_9": {
+      "value": [
+        {
+          "context": "CategoryTheory.Limits.colimit.smul /7",
+          "left": "lam implicit",
+          "path": "bbbbbbbbffabfaffaaaab",
+          "right": "lam default"
+        }
+      ]
+    },
+    "CategoryTheory.MonoidalCategory.ofTensorHom._proof_15": {
+      "value": [
+        {
+          "context": "lam implicit /1",
+          "left": "lam implicit",
+          "path": "bbbbbbbbafafaaaff",
+          "right": "lam default"
+        }
+      ]
+    },
+    "CategoryTheory.Pairwise.Hom.casesOn": {
+      "value": [
+        {
+          "context": "CategoryTheory.Pairwise.Hom.rec /4",
+          "left": "lam implicit",
+          "path": "bbbbbbbbbfffffab",
+          "right": "lam default"
+        }
+      ]
+    },
+    "CharacterModule.curry._proof_4": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE implicit",
+          "path": "bb",
+          "right": "forallE default"
+        }
+      ]
+    },
+    "CliffordAlgebra.foldr._proof_2": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE implicit",
+          "path": "b",
+          "right": "forallE default"
+        }
+      ]
+    },
+    "ContinuousAlternatingMap.alternatizeUncurryFinCLM._proof_6": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE default",
+          "path": "",
+          "right": "forallE implicit"
+        }
+      ],
+      "value": [
+        {
+          "context": "",
+          "left": "lam default",
+          "path": "",
+          "right": "lam implicit"
+        }
+      ]
+    },
+    "ContinuousLinearMap.uncurryLeft._proof_5": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE default",
+          "path": "",
+          "right": "forallE implicit"
+        }
+      ],
+      "value": [
+        {
+          "context": "",
+          "left": "lam default",
+          "path": "",
+          "right": "lam implicit"
+        }
+      ]
+    },
+    "DFinsupp.mem_support_toFun._simp_1": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE default",
+          "path": "bbbbb",
+          "right": "forallE implicit"
+        }
+      ]
+    },
+    "EtaleCohomologyTheory.bcE._proof_14": {
+      "value": [
+        {
+          "context": "EtaleCohomologyTheory.eh /2",
+          "left": "bvar 4",
+          "path": "bbbbbbbbaaafaafaa",
+          "right": "CategoryTheory.Category.assoc /9"
+        },
+        {
+          "context": "EtaleCohomologyTheory.e_w /3",
+          "left": "bvar 2",
+          "path": "bbbbbbbbaaafaaafa",
+          "right": "EtaleCohomologyTheory.eh /2"
+        },
+        {
+          "context": "CategoryTheory.CategoryStruct.comp /7",
+          "left": "bvar 0",
+          "path": "bbbbbbbbaaafaaaaa",
+          "right": "CategoryTheory.CategoryStruct.comp /7"
+        },
+        {
+          "context": "Eq.symm /1",
+          "left": "Eq.symm",
+          "path": "bbbbbbbbaaafaaffff",
+          "right": "Eq.mp"
+        },
+        {
+          "context": "EtaleCohomologyTheory.eh /1",
+          "left": "EtaleCohomologyTheory.eh",
+          "path": "bbbbbbbbaaafaafaff",
+          "right": "congrArg /4"
+        },
+        {
+          "context": "EtaleCohomologyTheory.eh /1",
+          "left": "bvar 6",
+          "path": "bbbbbbbbaaafaafafa",
+          "right": "Eq /2"
+        },
+        {
+          "context": "EtaleCohomologyTheory.e_w /2",
+          "left": "bvar 4",
+          "path": "bbbbbbbbaaafaaaffa",
+          "right": "CategoryTheory.CategoryStruct.comp /7"
+        },
+        {
+          "context": "CategoryTheory.CategoryStruct.comp /6",
+          "left": "bvar 1",
+          "path": "bbbbbbbbaaafaaaafa",
+          "right": "bvar 2"
+        },
+        {
+          "context": "EtaleCohomologyTheory.eh /2",
+          "left": "bvar 2",
+          "path": "bbbbbbbbaaafaffaaaa",
+          "right": "EtaleCohomologyTheory.eh /2"
+        },
+        {
+          "context": "Quiver.Hom /4",
+          "left": "bvar 6",
+          "path": "bbbbbbbbaaafaafffaa",
+          "right": "CategoryTheory.CategoryStruct.comp /7"
+        },
+        {
+          "context": "EtaleCohomologyTheory.eh /2",
+          "left": "bvar 2",
+          "path": "bbbbbbbbaaafaaffaaa",
+          "right": "CategoryTheory.CategoryStruct.comp /7"
+        },
+        {
+          "context": "EtaleCohomologyTheory.e_w /1",
+          "left": "EtaleCohomologyTheory.e_w",
+          "path": "bbbbbbbbaaafaaaffff",
+          "right": "Eq.symm"
+        },
+        {
+          "context": "EtaleCohomologyTheory.e_w /1",
+          "left": "bvar 6",
+          "path": "bbbbbbbbaaafaaafffa",
+          "right": "Quiver.Hom /4"
+        },
+        {
+          "context": "CategoryTheory.CategoryStruct.comp /5",
+          "left": "bvar 2",
+          "path": "bbbbbbbbaaafaaaaffa",
+          "right": "bvar 4"
+        },
+        {
+          "context": "EtaleCohomologyTheory.eh /1",
+          "left": "EtaleCohomologyTheory.eh",
+          "path": "bbbbbbbbaaafaffaaaff",
+          "right": "CategoryTheory.CategoryStruct.comp /5"
+        },
+        {
+          "context": "EtaleCohomologyTheory.eh /1",
+          "left": "bvar 6",
+          "path": "bbbbbbbbaaafaffaaafa",
+          "right": "CategoryTheory.CommaMorphism.left /11"
+        },
+        {
+          "context": "CategoryTheory.CategoryStruct.comp /5",
+          "left": "bvar 6",
+          "path": "bbbbbbbbaaafafaaaffa",
+          "right": "CategoryTheory.CommaMorphism.left /11"
+        },
+        {
+          "context": "CategoryTheory.CategoryStruct.comp /5",
+          "left": "CategoryTheory.CategoryStruct.comp /4",
+          "path": "bbbbbbbbaaafaaffafff",
+          "right": "Eq"
+        },
+        {
+          "context": "CategoryTheory.CommaMorphism.left /11",
+          "left": "CategoryTheory.MorphismProperty.Comma.Hom.toCommaMorphism /14",
+          "path": "bbbbbbbbaaafaaffafaa",
+          "right": "bvar 4"
+        },
+        {
+          "context": "EtaleCohomologyTheory.eh /1",
+          "left": "EtaleCohomologyTheory.eh",
+          "path": "bbbbbbbbaaafaaffaaff",
+          "right": "CategoryTheory.CategoryStruct.comp /5"
+        },
+        {
+          "context": "CategoryTheory.CategoryStruct.comp /4",
+          "left": "CategoryTheory.CategoryStruct.comp /3",
+          "path": "bbbbbbbbaaafaaaaffff",
+          "right": "EtaleCohomologyTheory.e_w"
+        },
+        {
+          "context": "CategoryTheory.CategoryStruct.comp /4",
+          "left": "bvar 3",
+          "path": "bbbbbbbbaaafaaaafffa",
+          "right": "bvar 6"
+        },
+        {
+          "context": "CategoryTheory.MorphismProperty.Comma.Hom.toCommaMorphism /14",
+          "left": "CategoryTheory.CategoryStruct.comp /7",
+          "path": "bbbbbbbbaaafaffaafaaa",
+          "right": "bvar 1"
+        },
+        {
+          "context": "congrFun' /2",
+          "left": "('sort', ('zero',))",
+          "path": "bbbbbbbbaaafafaaffffa",
+          "right": "Eq /2"
+        },
+        {
+          "context": "Eq /1",
+          "left": "Eq",
+          "path": "bbbbbbbbaaafafaaffaff",
+          "right": "CategoryTheory.CategoryStruct.comp /5"
+        },
+        {
+          "context": "EtaleCohomologyTheory.eh /2",
+          "left": "bvar 4",
+          "path": "bbbbbbbbaaafafaaffaaa",
+          "right": "EtaleCohomologyTheory.eh /2"
+        },
+        {
+          "context": "CategoryTheory.CategoryStruct.comp /4",
+          "left": "CategoryTheory.Comma.left /9",
+          "path": "bbbbbbbbaaafafaaafffa",
+          "right": "bvar 6"
+        },
+        {
+          "context": "CategoryTheory.MorphismProperty.Comma.Hom.toCommaMorphism /14",
+          "left": "CategoryTheory.CategoryStruct.comp /7",
+          "path": "bbbbbbbbaaafafaaafaaa",
+          "right": "bvar 0"
+        },
+        {
+          "context": "Quiver.Hom /2",
+          "left": "Quiver.Hom /1",
+          "path": "bbbbbbbbaaafaafffafff",
+          "right": "Eq"
+        },
+        {
+          "context": "CategoryTheory.Comma.left /9",
+          "left": "CategoryTheory.MorphismProperty.Comma.toComma /12",
+          "path": "bbbbbbbbaaafaafffafaa",
+          "right": "bvar 4"
+        },
+        {
+          "context": "CategoryTheory.CommaMorphism.left /10",
+          "left": "CategoryTheory.CommaMorphism.left /9",
+          "path": "bbbbbbbbaaafaaffafaff",
+          "right": "EtaleCohomologyTheory.eh"
+        },
+        {
+          "context": "CategoryTheory.CommaMorphism.left /10",
+          "left": "CategoryTheory.MorphismProperty.Comma.toComma /12",
+          "path": "bbbbbbbbaaafaaffafafa",
+          "right": "bvar 6"
+        },
+        {
+          "context": "CategoryTheory.MorphismProperty.Comma.toComma /12",
+          "left": "bvar 2",
+          "path": "bbbbbbbbaaafaffaafafaa",
+          "right": "bvar 3"
+        },
+        {
+          "context": "congrFun' /1",
+          "left": "congrFun'",
+          "path": "bbbbbbbbaaafafaaffffff",
+          "right": "congr /2"
+        },
+        {
+          "context": "Eq /1",
+          "left": "Eq",
+          "path": "bbbbbbbbaaafafaafffaff",
+          "right": "CategoryTheory.CategoryStruct.comp /5"
+        },
+        {
+          "context": "CategoryTheory.CategoryStruct.comp /7",
+          "left": "CategoryTheory.CategoryStruct.id /3",
+          "path": "bbbbbbbbaaafafaafffaaa",
+          "right": "bvar 2"
+        },
+        {
+          "context": "Quiver.Hom /4",
+          "left": "bvar 6",
+          "path": "bbbbbbbbaaafafaaffafaa",
+          "right": "CategoryTheory.MorphismProperty.Comma.Hom.toCommaMorphism /14"
+        },
+        {
+          "context": "CategoryTheory.CategoryStruct.toQuiver /2",
+          "left": "CategoryTheory.Category.toCategoryStruct /2",
+          "path": "bbbbbbbbaaafaafffaffaa",
+          "right": "bvar 6"
+        },
+        {
+          "context": "CategoryTheory.Comma.left /8",
+          "left": "CategoryTheory.Comma.left /7",
+          "path": "bbbbbbbbaaafaafffafaff",
+          "right": "EtaleCohomologyTheory.eh"
+        },
+        {
+          "context": "CategoryTheory.Comma.left /8",
+          "left": "CategoryTheory.Functor.fromPUnit /3",
+          "path": "bbbbbbbbaaafaafffafafa",
+          "right": "bvar 6"
+        },
+        {
+          "context": "Quiver.Hom /4",
+          "left": "bvar 6",
+          "path": "bbbbbbbbaaafafaafffffaa",
+          "right": "CategoryTheory.CategoryStruct.comp /7"
+        },
+        {
+          "context": "Quiver.Hom /4",
+          "left": "bvar 6",
+          "path": "bbbbbbbbaaafafaafffafaa",
+          "right": "CategoryTheory.MorphismProperty.Comma.Hom.toCommaMorphism /14"
+        },
+        {
+          "context": "CategoryTheory.CategoryStruct.comp /6",
+          "left": "CategoryTheory.CategoryStruct.comp /5",
+          "path": "bbbbbbbbaaafafaafffaaff",
+          "right": "EtaleCohomologyTheory.eh"
+        },
+        {
+          "context": "CategoryTheory.CategoryStruct.comp /6",
+          "left": "EtaleCohomologyTheory.eh /2",
+          "path": "bbbbbbbbaaafafaafffaafa",
+          "right": "bvar 6"
+        },
+        {
+          "context": "CategoryTheory.MorphismProperty.Comma.toComma /12",
+          "left": "bvar 4",
+          "path": "bbbbbbbbaaafafaaafaffaa",
+          "right": "bvar 3"
+        },
+        {
+          "context": "CategoryTheory.CategoryStruct.toQuiver /1",
+          "left": "CategoryTheory.CategoryStruct.toQuiver",
+          "path": "bbbbbbbbaaafaafffaffaff",
+          "right": "Quiver.Hom /2"
+        },
+        {
+          "context": "CategoryTheory.CategoryStruct.toQuiver /1",
+          "left": "AlgebraicGeometry.Scheme",
+          "path": "bbbbbbbbaaafaafffaffafa",
+          "right": "CategoryTheory.Comma.left /9"
+        },
+        {
+          "context": "EtaleCohomologyTheory.eh /2",
+          "left": "bvar 5",
+          "path": "bbbbbbbbaafaafabfafaafaa",
+          "right": "CategoryTheory.Category.assoc /9"
+        },
+        {
+          "context": "EtaleCohomologyTheory.e_w /3",
+          "left": "bvar 3",
+          "path": "bbbbbbbbaafaafabfafaaafa",
+          "right": "EtaleCohomologyTheory.eh /2"
+        },
+        {
+          "context": "CategoryTheory.CategoryStruct.comp /7",
+          "left": "bvar 1",
+          "path": "bbbbbbbbaafaafabfafaaaaa",
+          "right": "CategoryTheory.CategoryStruct.comp /7"
+        },
+        {
+          "context": "Quiver.Hom /3",
+          "left": "Quiver.Hom /2",
+          "path": "bbbbbbbbaaafafaafffffaff",
+          "right": "Eq"
+        },
+        {
+          "context": "CategoryTheory.Comma.left /9",
+          "left": "CategoryTheory.MorphismProperty.Comma.toComma /12",
+          "path": "bbbbbbbbaaafafaaffafafaa",
+          "right": "bvar 3"
+        },
+        {
+          "context": "CategoryTheory.CategoryStruct.comp /1",
+          "left": "CategoryTheory.CategoryStruct.comp",
+          "path": "bbbbbbbbaaafafaaafffffff",
+          "right": "CategoryTheory.Category.assoc /2"
+        },
+        {
+          "context": "CategoryTheory.Category.toCategoryStruct /2",
+          "left": "AlgebraicGeometry.Scheme.instCategory",
+          "path": "bbbbbbbbaaafafaaafffffaa",
+          "right": "CategoryTheory.MorphismProperty.Comma.toComma /12"
+        },
+        {
+          "context": "CategoryTheory.MorphismProperty.Comma.toComma /12",
+          "left": "bvar 4",
+          "path": "bbbbbbbbaaafafaaaffffaaa",
+          "right": "bvar 2"
+        },
+        {
+          "context": "EtaleCohomologyTheory.eh /1",
+          "left": "EtaleCohomologyTheory.eh",
+          "path": "bbbbbbbbaafaafabfafaafaff",
+          "right": "congrArg /4"
+        },
+        {
+          "context": "EtaleCohomologyTheory.eh /1",
+          "left": "bvar 7",
+          "path": "bbbbbbbbaafaafabfafaafafa",
+          "right": "Eq /2"
+        },
+        {
+          "context": "EtaleCohomologyTheory.e_w /2",
+          "left": "bvar 5",
+          "path": "bbbbbbbbaafaafabfafaaaffa",
+          "right": "CategoryTheory.CategoryStruct.comp /7"
+        },
+        {
+          "context": "CategoryTheory.Comma.left /9",
+          "left": "CategoryTheory.MorphismProperty.Comma.toComma /12",
+          "path": "bbbbbbbbaaafafaafffffafaa",
+          "right": "bvar 6"
+        },
+        {
+          "context": "CategoryTheory.Comma.left /9",
+          "left": "CategoryTheory.MorphismProperty.Comma.toComma /12",
+          "path": "bbbbbbbbaaafafaafffafafaa",
+          "right": "bvar 2"
+        },
+        {
+          "context": "Quiver.Hom /1",
+          "left": "Quiver.Hom",
+          "path": "bbbbbbbbaaafafaaffafaffff",
+          "right": "CategoryTheory.CommaMorphism.left /7"
+        },
+        {
+          "context": "Quiver.Hom /1",
+          "left": "AlgebraicGeometry.Scheme",
+          "path": "bbbbbbbbaaafafaaffafafffa",
+          "right": "CategoryTheory.Functor.fromPUnit /3"
+        },
+        {
+          "context": "CategoryTheory.CategoryStruct.toQuiver /2",
+          "left": "CategoryTheory.Category.toCategoryStruct /2",
+          "path": "bbbbbbbbaaafafaaffafaffaa",
+          "right": "bvar 4"
+        },
+        {
+          "context": "CategoryTheory.Category.toCategoryStruct /1",
+          "left": "CategoryTheory.Category.toCategoryStruct",
+          "path": "bbbbbbbbaaafafaaafffffaff",
+          "right": "CategoryTheory.Comma.left /7"
+        },
+        {
+          "context": "EtaleCohomologyTheory.eh /2",
+          "left": "bvar 3",
+          "path": "bbbbbbbbaafaafabfafaffaaaa",
+          "right": "EtaleCohomologyTheory.eh /2"
+        },
+        {
+          "context": "Quiver.Hom /4",
+          "left": "bvar 7",
+          "path": "bbbbbbbbaafaafabfafaafffaa",
+          "right": "CategoryTheory.CategoryStruct.comp /7"
+        },
+        {
+          "context": "EtaleCohomologyTheory.eh /2",
+          "left": "bvar 3",
+          "path": "bbbbbbbbaafaafabfafaaffaaa",
+          "right": "CategoryTheory.CategoryStruct.comp /7"
+        },
+        {
+          "context": "EtaleCohomologyTheory.e_w /1",
+          "left": "bvar 7",
+          "path": "bbbbbbbbaafaafabfafaaafffa",
+          "right": "Quiver.Hom /4"
+        },
+        {
+          "context": "CategoryTheory.CategoryStruct.comp /5",
+          "left": "bvar 3",
+          "path": "bbbbbbbbaafaafabfafaaaaffa",
+          "right": "bvar 5"
+        },
+        {
+          "context": "CategoryTheory.CategoryStruct.toQuiver /1",
+          "left": "CategoryTheory.CategoryStruct.toQuiver",
+          "path": "bbbbbbbbaaafafaaffafaffaff",
+          "right": "CategoryTheory.MorphismProperty.Comma.toComma /10"
+        },
+        {
+          "context": "CategoryTheory.CategoryStruct.toQuiver /1",
+          "left": "AlgebraicGeometry.Scheme",
+          "path": "bbbbbbbbaaafafaaffafaffafa",
+          "right": "Top.top /2"
+        },
+        {
+          "context": "CategoryTheory.Functor.fromPUnit /3",
+          "left": "bvar 6",
+          "path": "bbbbbbbbaaafafaaffafafafaa",
+          "right": "BooleanAlgebra.toTop /2"
+        },
+        {
+          "context": "EtaleCohomologyTheory.eh /1",
+          "left": "EtaleCohomologyTheory.eh",
+          "path": "bbbbbbbbaafaafabfafaffaaaff",
+          "right": "CategoryTheory.CategoryStruct.comp /5"
+        },
+        {
+          "context": "EtaleCohomologyTheory.eh /1",
+          "left": "bvar 7",
+          "path": "bbbbbbbbaafaafabfafaffaaafa",
+          "right": "CategoryTheory.CommaMorphism.left /11"
+        },
+        {
+          "context": "CategoryTheory.CategoryStruct.comp /5",
+          "left": "bvar 7",
+          "path": "bbbbbbbbaafaafabfafafaaaffa",
+          "right": "CategoryTheory.CommaMorphism.left /11"
+        },
+        {
+          "context": "CategoryTheory.CategoryStruct.comp /5",
+          "left": "CategoryTheory.CategoryStruct.comp /4",
+          "path": "bbbbbbbbaafaafabfafaaffafff",
+          "right": "Eq"
+        },
+        {
+          "context": "CategoryTheory.CommaMorphism.left /11",
+          "left": "CategoryTheory.MorphismProperty.Comma.Hom.toCommaMorphism /14",
+          "path": "bbbbbbbbaafaafabfafaaffafaa",
+          "right": "bvar 5"
+        },
+        {
+          "context": "EtaleCohomologyTheory.eh /1",
+          "left": "EtaleCohomologyTheory.eh",
+          "path": "bbbbbbbbaafaafabfafaaffaaff",
+          "right": "CategoryTheory.CategoryStruct.comp /5"
+        },
+        {
+          "context": "CategoryTheory.CategoryStruct.comp /4",
+          "left": "CategoryTheory.CategoryStruct.comp /3",
+          "path": "bbbbbbbbaafaafabfafaaaaffff",
+          "right": "EtaleCohomologyTheory.e_w"
+        },
+        {
+          "context": "CategoryTheory.CategoryStruct.comp /4",
+          "left": "bvar 4",
+          "path": "bbbbbbbbaafaafabfafaaaafffa",
+          "right": "bvar 7"
+        },
+        {
+          "context": "CategoryTheory.Functor.fromPUnit /3",
+          "left": "bvar 6",
+          "path": "bbbbbbbbaaafafaafffffafafaa",
+          "right": "CategoryTheory.MorphismProperty.Comma.toComma /12"
+        },
+        {
+          "context": "CategoryTheory.Comma.left /6",
+          "left": "AlgebraicGeometry.Scheme.instCategory",
+          "path": "bbbbbbbbaaafafaaffafafafffa",
+          "right": "AlgebraicGeometry.Etale"
+        },
+        {
+          "context": "CategoryTheory.Functor.id /2",
+          "left": "AlgebraicGeometry.Scheme.instCategory",
+          "path": "bbbbbbbbaaafafaaffafafaffaa",
+          "right": "BooleanAlgebra.toTop /2"
+        },
+        {
+          "context": "CategoryTheory.Functor.fromPUnit /2",
+          "left": "CategoryTheory.Functor.fromPUnit /1",
+          "path": "bbbbbbbbaaafafaaffafafafaff",
+          "right": "Top.top"
+        },
+        {
+          "context": "CategoryTheory.Functor.fromPUnit /2",
+          "left": "AlgebraicGeometry.Scheme.instCategory",
+          "path": "bbbbbbbbaaafafaaffafafafafa",
+          "right": "CategoryTheory.MorphismProperty /2"
+        },
+        {
+          "context": "CategoryTheory.MorphismProperty.Comma.Hom.toCommaMorphism /14",
+          "left": "CategoryTheory.CategoryStruct.comp /7",
+          "path": "bbbbbbbbaafaafabfafaffaafaaa",
+          "right": "bvar 2"
+        },
+        {
+          "context": "congrFun' /2",
+          "left": "('sort', ('zero',))",
+          "path": "bbbbbbbbaafaafabfafafaaffffa",
+          "right": "Eq /2"
+        },
+        {
+          "context": "Eq /1",
+          "left": "Eq",
+          "path": "bbbbbbbbaafaafabfafafaaffaff",
+          "right": "CategoryTheory.CategoryStruct.comp /5"
+        },
+        {
+          "context": "EtaleCohomologyTheory.eh /2",
+          "left": "bvar 5",
+          "path": "bbbbbbbbaafaafabfafafaaffaaa",
+          "right": "EtaleCohomologyTheory.eh /2"
+        },
+        {
+          "context": "CategoryTheory.CategoryStruct.comp /4",
+          "left": "CategoryTheory.Comma.left /9",
+          "path": "bbbbbbbbaafaafabfafafaaafffa",
+          "right": "bvar 7"
+        },
+        {
+          "context": "CategoryTheory.MorphismProperty.Comma.Hom.toCommaMorphism /14",
+          "left": "CategoryTheory.CategoryStruct.comp /7",
+          "path": "bbbbbbbbaafaafabfafafaaafaaa",
+          "right": "bvar 1"
+        },
+        {
+          "context": "CategoryTheory.Comma.left /9",
+          "left": "CategoryTheory.MorphismProperty.Comma.toComma /12",
+          "path": "bbbbbbbbaafaafabfafaafffafaa",
+          "right": "bvar 5"
+        },
+        {
+          "context": "CategoryTheory.CommaMorphism.left /10",
+          "left": "CategoryTheory.CommaMorphism.left /9",
+          "path": "bbbbbbbbaafaafabfafaaffafaff",
+          "right": "EtaleCohomologyTheory.eh"
+        },
+        {
+          "context": "CategoryTheory.CommaMorphism.left /10",
+          "left": "CategoryTheory.MorphismProperty.Comma.toComma /12",
+          "path": "bbbbbbbbaafaafabfafaaffafafa",
+          "right": "bvar 7"
+        },
+        {
+          "context": "CategoryTheory.Comma.left /6",
+          "left": "CategoryTheory.Comma.left /5",
+          "path": "bbbbbbbbaaafafaafffffafaffff",
+          "right": "Quiver.Hom"
+        },
+        {
+          "context": "CategoryTheory.Comma.left /6",
+          "left": "AlgebraicGeometry.Scheme.instCategory",
+          "path": "bbbbbbbbaaafafaafffffafafffa",
+          "right": "AlgebraicGeometry.Scheme"
+        },
+        {
+          "context": "CategoryTheory.Functor.id /2",
+          "left": "AlgebraicGeometry.Scheme.instCategory",
+          "path": "bbbbbbbbaaafafaafffffafaffaa",
+          "right": "CategoryTheory.Category.toCategoryStruct /2"
+        },
+        {
+          "context": "CategoryTheory.Functor.fromPUnit /2",
+          "left": "AlgebraicGeometry.Scheme.instCategory",
+          "path": "bbbbbbbbaaafafaafffffafafafa",
+          "right": "CategoryTheory.Functor.fromPUnit /3"
+        },
+        {
+          "context": "CategoryTheory.Functor.id /1",
+          "left": "CategoryTheory.Functor.id",
+          "path": "bbbbbbbbaaafafaaffafafaffaff",
+          "right": "Top.top"
+        },
+        {
+          "context": "CategoryTheory.Functor.id /1",
+          "left": "AlgebraicGeometry.Scheme",
+          "path": "bbbbbbbbaaafafaaffafafaffafa",
+          "right": "CategoryTheory.MorphismProperty /2"
+        },
+        {
+          "context": "CategoryTheory.MorphismProperty.Comma.toComma /12",
+          "left": "bvar 3",
+          "path": "bbbbbbbbaafaafabfafaffaafafaa",
+          "right": "bvar 4"
+        },
+        {
+          "context": "congrFun' /1",
+          "left": "congrFun'",
+          "path": "bbbbbbbbaafaafabfafafaaffffff",
+          "right": "congr /2"
+        },
+        {
+          "context": "Eq /1",
+          "left": "Eq",
+          "path": "bbbbbbbbaafaafabfafafaafffaff",
+          "right": "CategoryTheory.CategoryStruct.comp /5"
+        },
+        {
+          "context": "CategoryTheory.CategoryStruct.comp /7",
+          "left": "CategoryTheory.CategoryStruct.id /3",
+          "path": "bbbbbbbbaafaafabfafafaafffaaa",
+          "right": "bvar 3"
+        },
+        {
+          "context": "Quiver.Hom /4",
+          "left": "bvar 7",
+          "path": "bbbbbbbbaafaafabfafafaaffafaa",
+          "right": "CategoryTheory.MorphismProperty.Comma.Hom.toCommaMorphism /14"
+        },
+        {
+          "context": "CategoryTheory.CategoryStruct.toQuiver /2",
+          "left": "CategoryTheory.Category.toCategoryStruct /2",
+          "path": "bbbbbbbbaafaafabfafaafffaffaa",
+          "right": "bvar 7"
+        },
+        {
+          "context": "CategoryTheory.Comma.left /8",
+          "left": "CategoryTheory.Functor.fromPUnit /3",
+          "path": "bbbbbbbbaafaafabfafaafffafafa",
+          "right": "bvar 7"
+        },
+        {
+          "context": "CategoryTheory.Functor.id /1",
+          "left": "CategoryTheory.Functor.id",
+          "path": "bbbbbbbbaaafafaafffffafaffaff",
+          "right": "CategoryTheory.CategoryStruct.toQuiver"
+        },
+        {
+          "context": "CategoryTheory.Functor.fromPUnit /1",
+          "left": "CategoryTheory.Functor.fromPUnit",
+          "path": "bbbbbbbbaaafafaafffffafafafff",
+          "right": "CategoryTheory.Comma.left /6"
+        },
+        {
+          "context": "CategoryTheory.Functor.fromPUnit /1",
+          "left": "AlgebraicGeometry.Scheme",
+          "path": "bbbbbbbbaaafafaafffffafafaffa",
+          "right": "CategoryTheory.Functor.id /2"
+        },
+        {
+          "context": "Quiver.Hom /4",
+          "left": "bvar 7",
+          "path": "bbbbbbbbaafaafabfafafaafffffaa",
+          "right": "CategoryTheory.CategoryStruct.comp /7"
+        },
+        {
+          "context": "Quiver.Hom /4",
+          "left": "bvar 7",
+          "path": "bbbbbbbbaafaafabfafafaafffafaa",
+          "right": "CategoryTheory.MorphismProperty.Comma.Hom.toCommaMorphism /14"
+        },
+        {
+          "context": "CategoryTheory.CategoryStruct.comp /6",
+          "left": "CategoryTheory.CategoryStruct.comp /5",
+          "path": "bbbbbbbbaafaafabfafafaafffaaff",
+          "right": "EtaleCohomologyTheory.eh"
+        },
+        {
+          "context": "CategoryTheory.CategoryStruct.comp /6",
+          "left": "EtaleCohomologyTheory.eh /2",
+          "path": "bbbbbbbbaafaafabfafafaafffaafa",
+          "right": "bvar 7"
+        },
+        {
+          "context": "CategoryTheory.MorphismProperty.Comma.toComma /12",
+          "left": "bvar 5",
+          "path": "bbbbbbbbaafaafabfafafaaafaffaa",
+          "right": "bvar 4"
+        },
+        {
+          "context": "CategoryTheory.CategoryStruct.toQuiver /1",
+          "left": "AlgebraicGeometry.Scheme",
+          "path": "bbbbbbbbaafaafabfafaafffaffafa",
+          "right": "CategoryTheory.Comma.left /9"
+        },
+        {
+          "context": "CategoryTheory.Comma.left /3",
+          "left": "CategoryTheory.Discrete /1",
+          "path": "bbbbbbbbaaafafaaffafafaffffffa",
+          "right": "AlgebraicGeometry.Scheme.instCategory"
+        },
+        {
+          "context": "CategoryTheory.discreteCategory /1",
+          "left": "CategoryTheory.discreteCategory",
+          "path": "bbbbbbbbaaafafaaffafafafffffaf",
+          "right": "CategoryTheory.Functor.id /1"
+        },
+        {
+          "context": "CategoryTheory.discreteCategory /1",
+          "left": "PUnit",
+          "path": "bbbbbbbbaaafafaaffafafafffffaa",
+          "right": "AlgebraicGeometry.Scheme.instCategory"
+        },
+        {
+          "context": "CategoryTheory.Comma.left /9",
+          "left": "CategoryTheory.MorphismProperty.Comma.toComma /12",
+          "path": "bbbbbbbbaafaafabfafafaaffafafaa",
+          "right": "bvar 4"
+        },
+        {
+          "context": "CategoryTheory.Category.toCategoryStruct /2",
+          "left": "AlgebraicGeometry.Scheme.instCategory",
+          "path": "bbbbbbbbaafaafabfafafaaafffffaa",
+          "right": "CategoryTheory.MorphismProperty.Comma.toComma /12"
+        },
+        {
+          "context": "CategoryTheory.MorphismProperty.Comma.toComma /12",
+          "left": "bvar 5",
+          "path": "bbbbbbbbaafaafabfafafaaaffffaaa",
+          "right": "bvar 3"
+        },
+        {
+          "context": "CategoryTheory.Comma.left /9",
+          "left": "CategoryTheory.MorphismProperty.Comma.toComma /12",
+          "path": "bbbbbbbbaafaafabfafafaafffffafaa",
+          "right": "bvar 7"
+        },
+        {
+          "context": "CategoryTheory.Comma.left /9",
+          "left": "CategoryTheory.MorphismProperty.Comma.toComma /12",
+          "path": "bbbbbbbbaafaafabfafafaafffafafaa",
+          "right": "bvar 3"
+        },
+        {
+          "context": "Quiver.Hom /1",
+          "left": "AlgebraicGeometry.Scheme",
+          "path": "bbbbbbbbaafaafabfafafaaffafafffa",
+          "right": "CategoryTheory.Functor.fromPUnit /3"
+        },
+        {
+          "context": "CategoryTheory.CategoryStruct.toQuiver /2",
+          "left": "CategoryTheory.Category.toCategoryStruct /2",
+          "path": "bbbbbbbbaafaafabfafafaaffafaffaa",
+          "right": "bvar 5"
+        },
+        {
+          "context": "CategoryTheory.Comma.left /1",
+          "left": "CategoryTheory.Comma.left",
+          "path": "bbbbbbbbaaafafaaffafafafffffffff",
+          "right": "CategoryTheory.MorphismProperty.Comma.toComma /3"
+        },
+        {
+          "context": "CategoryTheory.Comma.left /1",
+          "left": "AlgebraicGeometry.Scheme",
+          "path": "bbbbbbbbaaafafaaffafafaffffffffa",
+          "right": "CategoryTheory.discreteCategory /1"
+        },
+        {
+          "context": "CategoryTheory.CategoryStruct.toQuiver /1",
+          "left": "CategoryTheory.CategoryStruct.toQuiver",
+          "path": "bbbbbbbbaafaafabfafafaaffafaffaff",
+          "right": "CategoryTheory.MorphismProperty.Comma.toComma /10"
+        },
+        {
+          "context": "CategoryTheory.Functor.fromPUnit /3",
+          "left": "bvar 7",
+          "path": "bbbbbbbbaafaafabfafafaaffafafafaa",
+          "right": "BooleanAlgebra.toTop /2"
+        },
+        {
+          "context": "CategoryTheory.Functor.fromPUnit /3",
+          "left": "bvar 7",
+          "path": "bbbbbbbbaafaafabfafafaafffffafafaa",
+          "right": "CategoryTheory.MorphismProperty.Comma.toComma /12"
+        },
+        {
+          "context": "CategoryTheory.Functor.fromPUnit /2",
+          "left": "AlgebraicGeometry.Scheme.instCategory",
+          "path": "bbbbbbbbaafaafabfafafaafffffafafafa",
+          "right": "CategoryTheory.Functor.fromPUnit /3"
+        }
+      ]
+    },
+    "EtaleCohomologyTheory.cmp_symm_smul_toZModPow": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE default",
+          "path": "bb",
+          "right": "forallE implicit"
+        }
+      ]
+    },
+    "EtaleCohomologyTheory.levelCohomologyEquiv._proof_2": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE implicit",
+          "path": "b",
+          "right": "forallE default"
+        }
+      ],
+      "value": [
+        {
+          "context": "",
+          "left": "lam implicit",
+          "path": "b",
+          "right": "lam default"
+        }
+      ]
+    },
+    "EtaleCohomologyTheory.mulN._proof_2": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE implicit",
+          "path": "b",
+          "right": "forallE default"
+        }
+      ],
+      "value": [
+        {
+          "context": "",
+          "left": "lam implicit",
+          "path": "b",
+          "right": "lam default"
+        }
+      ]
+    },
+    "ExteriorAlgebra.liftAlternating._proof_9": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE implicit",
+          "path": "b",
+          "right": "forallE default"
+        }
+      ]
+    },
+    "Fin.castSucc_castLE._proof_2": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE implicit",
+          "path": "",
+          "right": "forallE default"
+        }
+      ]
+    },
+    "FiniteCoverTheory.Statement.IsDihedral._proof_1": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE implicit",
+          "path": "",
+          "right": "forallE default"
+        }
+      ],
+      "value": [
+        {
+          "context": "",
+          "left": "lam implicit",
+          "path": "",
+          "right": "lam default"
+        }
+      ]
+    },
+    "FormalMultilinearSeries.changeOriginSeriesTerm._proof_5": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE default",
+          "path": "",
+          "right": "forallE implicit"
+        }
+      ],
+      "value": [
+        {
+          "context": "",
+          "left": "lam default",
+          "path": "",
+          "right": "lam implicit"
+        }
+      ]
+    },
+    "FormalMultilinearSeries.unshift._proof_1": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE default",
+          "path": "",
+          "right": "forallE implicit"
+        }
+      ],
+      "value": [
+        {
+          "context": "",
+          "left": "lam default",
+          "path": "",
+          "right": "lam implicit"
+        }
+      ]
+    },
+    "FractionalIdeal.num._proof_1": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE default",
+          "path": "",
+          "right": "forallE implicit"
+        }
+      ],
+      "value": [
+        {
+          "context": "",
+          "left": "lam default",
+          "path": "",
+          "right": "lam implicit"
+        }
+      ]
+    },
+    "Function.Injective.completeLattice": {
+      "value": [
+        {
+          "context": "Function.Injective.lattice /11",
+          "left": "lam implicit",
+          "path": "bbbbbbbbbbbbbbbbbbbbbvffab",
+          "right": "lam default"
+        }
+      ]
+    },
+    "Function.Injective.semilatticeInf._proof_1": {
+      "type": [
+        {
+          "context": "Function.Injective.partialOrder /9",
+          "left": "lam implicit",
+          "path": "bbbbbbbbbbbbbffaaaab",
+          "right": "lam default"
+        }
+      ],
+      "value": [
+        {
+          "context": "Function.Injective.partialOrder /9",
+          "left": "lam implicit",
+          "path": "bbbbbbbbbbbbbfffaffaaaab",
+          "right": "lam default"
+        }
+      ]
+    },
+    "Function.Injective.semilatticeInf._proof_2": {
+      "type": [
+        {
+          "context": "Function.Injective.partialOrder /9",
+          "left": "lam implicit",
+          "path": "bbbbbbbbbbbbbffaaaab",
+          "right": "lam default"
+        }
+      ],
+      "value": [
+        {
+          "context": "Function.Injective.partialOrder /9",
+          "left": "lam implicit",
+          "path": "bbbbbbbbbbbbbfffaffaaaab",
+          "right": "lam default"
+        }
+      ]
+    },
+    "GaussianFoundations.Ranked.instRankLatticeSub._proof_1": {
+      "value": [
+        {
+          "context": "GaussianFoundations.Ranked.instRankLatticeSub._simp_5 /1",
+          "left": "GaussianFoundations.Ranked.instRankLatticeSub._simp_5",
+          "path": "bbbbbbaaaafffaaaabbvbafaffff",
+          "right": "GaussianFoundations.Ranked.instRankLatticeSub._simp_3"
+        }
+      ]
+    },
+    "GaussianFoundations.SameRanks._proof_2": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE strictImplicit",
+          "path": "bbb",
+          "right": "forallE default"
+        }
+      ],
+      "value": [
+        {
+          "context": "",
+          "left": "lam strictImplicit",
+          "path": "bbb",
+          "right": "lam default"
+        }
+      ]
+    },
+    "GaussianFoundations.Sections.copy._proof_16": {
+      "value": [
+        {
+          "context": "GaussianFoundations.Sections.copy._simp_4 /1",
+          "left": "GaussianFoundations.Sections.copy._simp_4",
+          "path": "bbbbbbbbbbbbbbbbbbbbbbbfaaafaaffffffff",
+          "right": "GaussianFoundations.Sections.copy._simp_2"
+        },
+        {
+          "context": "GaussianFoundations.Sections.copy._simp_6 /1",
+          "left": "GaussianFoundations.Sections.copy._simp_6",
+          "path": "bbbbbbbbbbbbbbbbbbbbbbbfaaafafaaafffffffff",
+          "right": "GaussianFoundations.Sections.copy._simp_4"
+        },
+        {
+          "context": "GaussianFoundations.Sections.copy._simp_5 /1",
+          "left": "GaussianFoundations.Sections.copy._simp_5",
+          "path": "bbbbbbbbbbbbbbbbbbbbbbbfaaafafaafaaafffffff",
+          "right": "GaussianFoundations.Sections.copy._simp_3"
+        }
+      ]
+    },
+    "GaussianFoundations.Sections.copy._simp_4": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE implicit",
+          "path": "bb",
+          "right": "forallE default"
+        }
+      ],
+      "value": [
+        {
+          "context": "",
+          "left": "lam implicit",
+          "path": "bb",
+          "right": "lam default"
+        }
+      ]
+    },
+    "GaussianFoundations.Sheaf.images._proof_2": {
+      "value": [
+        {
+          "context": "GaussianFoundations.Sheaf.images._simp_6 /1",
+          "left": "GaussianFoundations.Sheaf.images._simp_6",
+          "path": "bbbbbbbbbbbbabbabbabbabbabbabbffababbabbabbabbabbabbffaaaaaaaaaaabfaaafaffffff",
+          "right": "GaussianFoundations.Sheaf.images._simp_4"
+        },
+        {
+          "context": "GaussianFoundations.Sheaf.images._simp_5 /1",
+          "left": "GaussianFoundations.Sheaf.images._simp_5",
+          "path": "bbbbbbbbbbbbabbabbabbabbabbabbffababbabbabbabbabbabbffaaaaaaaaaaabfaaaaaaffffffff",
+          "right": "GaussianFoundations.Sheaf.images._simp_3"
+        },
+        {
+          "context": "GaussianFoundations.Sheaf.images._simp_8 /1",
+          "left": "GaussianFoundations.Sheaf.images._simp_8",
+          "path": "bbbbbbbbbbbbabbabbabbabbabbabbffababbabbabbabbabbabbffaaaaaaaaaaabfaaaaafaffffffff",
+          "right": "GaussianFoundations.Sheaf.images._simp_6"
+        },
+        {
+          "context": "GaussianFoundations.Sheaf.images._simp_10 /1",
+          "left": "GaussianFoundations.Sheaf.images._simp_10",
+          "path": "bbbbbbbbbbbbabbabbabbabbabbabbffababbabbabbabbabbabbffaaaaaaaaaaabfaafaaaaabfaaaaaaffff",
+          "right": "GaussianFoundations.Sheaf.images._simp_8"
+        },
+        {
+          "context": "GaussianFoundations.Sheaf.images.match_13 /1",
+          "left": "GaussianFoundations.Sheaf.images.match_13",
+          "path": "bbbbbbbbbbbbabbabbabbabbabbabbffababbabbabbabbabbabbffaaaaaaaaaaabaabffffffffffffffffff",
+          "right": "GaussianFoundations.Sheaf.images.match_11"
+        },
+        {
+          "context": "GaussianFoundations.Sheaf.images.match_11 /1",
+          "left": "GaussianFoundations.Sheaf.images.match_11",
+          "path": "bbbbbbbbbbbbabbabbabbabbabbabbffababbabbabbabbabbabbffaaaaaaaaaaabafabffffffffffffffffff",
+          "right": "GaussianFoundations.Sheaf.images.match_9"
+        },
+        {
+          "context": "GaussianFoundations.Sheaf.images._simp_9 /1",
+          "left": "GaussianFoundations.Sheaf.images._simp_9",
+          "path": "bbbbbbbbbbbbabbabbabbabbabbabbffababbabbabbabbabbabbffaaaaaaaaaaabfaafaaaaabfaaaaafaaffff",
+          "right": "GaussianFoundations.Sheaf.images._simp_7"
+        },
+        {
+          "context": "GaussianFoundations.Sheaf.images._simp_7 /1",
+          "left": "GaussianFoundations.Sheaf.images._simp_7",
+          "path": "bbbbbbbbbbbbabbabbabbabbabbabbffababbabbabbabbabbabbffaaaaaaaaaaabfaafaaaaabfaaafaaffffffff",
+          "right": "GaussianFoundations.Sheaf.images._simp_5"
+        }
+      ]
+    },
+    "GaussianFoundations.Sheaf.images._simp_5": {
+      "type": [
+        {
+          "context": "GaussianFoundations.Mat /2",
+          "left": "bvar 3",
+          "path": "bbbbbta",
+          "right": "bvar 4"
+        },
+        {
+          "context": "GaussianFoundations.Mat /1",
+          "left": "GaussianFoundations.Mat",
+          "path": "bbbbbtff",
+          "right": "GaussianFoundations.Lin.Sub"
+        },
+        {
+          "context": "GaussianFoundations.Mat /1",
+          "left": "bvar 4",
+          "path": "bbbbbtfa",
+          "right": "bvar 2"
+        },
+        {
+          "context": "GaussianFoundations.Lin.Sub /2",
+          "left": "bvar 5",
+          "path": "bbbbbbta",
+          "right": "bvar 4"
+        },
+        {
+          "context": "",
+          "left": "bvar 5",
+          "path": "bbbbbbbtt",
+          "right": "Sum /2"
+        },
+        {
+          "context": "Exists /2",
+          "left": "lam default",
+          "path": "bbbbbbbbaa",
+          "right": "Membership.mem /5"
+        },
+        {
+          "context": "Exists /1",
+          "left": "Exists",
+          "path": "bbbbbbbbaff",
+          "right": "And"
+        },
+        {
+          "context": "Exists /1",
+          "left": "forallE default",
+          "path": "bbbbbbbbafa",
+          "right": "Membership.mem /5"
+        },
+        {
+          "context": "GaussianFoundations.Lin.Sub /2",
+          "left": "bvar 6",
+          "path": "bbbbbbbbfafffaa",
+          "right": "Sum /2"
+        },
+        {
+          "context": "GaussianFoundations.Lin.Sub.map /1",
+          "left": "GaussianFoundations.Lin.Sub.map",
+          "path": "bbbbbbbbfafafffffff",
+          "right": "GaussianFoundations.Lin.Sub.prod"
+        }
+      ],
+      "value": [
+        {
+          "context": "GaussianFoundations.Mat /2",
+          "left": "bvar 3",
+          "path": "bbbbbta",
+          "right": "bvar 4"
+        },
+        {
+          "context": "GaussianFoundations.Mat /1",
+          "left": "GaussianFoundations.Mat",
+          "path": "bbbbbtff",
+          "right": "GaussianFoundations.Lin.Sub"
+        },
+        {
+          "context": "GaussianFoundations.Mat /1",
+          "left": "bvar 4",
+          "path": "bbbbbtfa",
+          "right": "bvar 2"
+        },
+        {
+          "context": "GaussianFoundations.Lin.Sub /2",
+          "left": "bvar 5",
+          "path": "bbbbbbta",
+          "right": "bvar 4"
+        },
+        {
+          "context": "",
+          "left": "bvar 5",
+          "path": "bbbbbbbtt",
+          "right": "Sum /2"
+        },
+        {
+          "context": "Exists /2",
+          "left": "lam default",
+          "path": "bbbbbbbbfaa",
+          "right": "Membership.mem /5"
+        },
+        {
+          "context": "Exists /1",
+          "left": "Exists",
+          "path": "bbbbbbbbfaff",
+          "right": "And"
+        },
+        {
+          "context": "Exists /1",
+          "left": "forallE default",
+          "path": "bbbbbbbbfafa",
+          "right": "Membership.mem /5"
+        },
+        {
+          "context": "GaussianFoundations.Lin.Sub /2",
+          "left": "bvar 6",
+          "path": "bbbbbbbbffafffaa",
+          "right": "Sum /2"
+        },
+        {
+          "context": "GaussianFoundations.Lin.Sub.mem_map /1",
+          "left": "GaussianFoundations.Lin.Sub.mem_map",
+          "path": "bbbbbbbbaffffffff",
+          "right": "GaussianFoundations.Lin.Sub.mem_prod"
+        },
+        {
+          "context": "GaussianFoundations.Lin.Sub.map /1",
+          "left": "GaussianFoundations.Lin.Sub.map",
+          "path": "bbbbbbbbffafafffffff",
+          "right": "GaussianFoundations.Lin.Sub.prod"
+        }
+      ]
+    },
+    "GaussianFoundations.Sheaf.images._simp_6": {
+      "type": [
+        {
+          "context": "",
+          "left": "GaussianFoundations.Lin",
+          "path": "bt",
+          "right": "('sort', ('succ', ('zero',)))"
+        },
+        {
+          "context": "",
+          "left": "forallE instImplicit",
+          "path": "bb",
+          "right": "forallE implicit"
+        }
+      ],
+      "value": [
+        {
+          "context": "",
+          "left": "GaussianFoundations.Lin",
+          "path": "bt",
+          "right": "('sort', ('succ', ('zero',)))"
+        },
+        {
+          "context": "",
+          "left": "lam instImplicit",
+          "path": "bb",
+          "right": "lam implicit"
+        }
+      ]
+    },
+    "GaussianFoundations.Sheaf.images._simp_7": {
+      "type": [
+        {
+          "context": "",
+          "left": "('sort', ('succ', ('zero',)))",
+          "path": "bt",
+          "right": "GaussianFoundations.Lin"
+        },
+        {
+          "context": "",
+          "left": "forallE implicit",
+          "path": "bb",
+          "right": "forallE instImplicit"
+        }
+      ],
+      "value": [
+        {
+          "context": "",
+          "left": "('sort', ('succ', ('zero',)))",
+          "path": "bt",
+          "right": "GaussianFoundations.Lin"
+        },
+        {
+          "context": "",
+          "left": "lam implicit",
+          "path": "bb",
+          "right": "lam instImplicit"
+        }
+      ]
+    },
+    "GaussianFoundations.Sheaf.images._simp_8": {
+      "type": [
+        {
+          "context": "",
+          "left": "('sort', ('succ', ('zero',)))",
+          "path": "t",
+          "right": "('sort', ('succ', ('param', ('u_3',))))"
+        },
+        {
+          "context": "",
+          "left": "forallE implicit",
+          "path": "b",
+          "right": "forallE instImplicit"
+        }
+      ],
+      "universes": [
+        [],
+        [
+          [
+            "u_3"
+          ]
+        ]
+      ],
+      "value": [
+        {
+          "context": "",
+          "left": "('sort', ('succ', ('zero',)))",
+          "path": "t",
+          "right": "('sort', ('succ', ('param', ('u_3',))))"
+        },
+        {
+          "context": "",
+          "left": "lam implicit",
+          "path": "b",
+          "right": "lam instImplicit"
+        }
+      ]
+    },
+    "GaussianFoundations.Sheaf.images.match_11": {
+      "type": [
+        {
+          "context": "Exists /2",
+          "left": "lam default",
+          "path": "bbbbbbbbbbbbbbbtta",
+          "right": "Exists /2"
+        },
+        {
+          "context": "Exists /2",
+          "left": "lam default",
+          "path": "bbbbbbbbbbbbbbbbta",
+          "right": "Exists /2"
+        },
+        {
+          "context": "Exists /1",
+          "left": "Exists",
+          "path": "bbbbbbbbbbbbbbbttff",
+          "right": "And"
+        },
+        {
+          "context": "Exists /1",
+          "left": "forallE default",
+          "path": "bbbbbbbbbbbbbbbttfa",
+          "right": "Exists /2"
+        },
+        {
+          "context": "Exists /1",
+          "left": "forallE default",
+          "path": "bbbbbbbbbbbbbbbbtfa",
+          "right": "Exists /2"
+        },
+        {
+          "context": "",
+          "left": "Sum /2",
+          "path": "bbbbbbbbbbbbbbbbbttt",
+          "right": "bvar 10"
+        },
+        {
+          "context": "And /2",
+          "left": "Eq /3",
+          "path": "bbbbbbbbbbbbbbbbbtbta",
+          "right": "bvar 0"
+        },
+        {
+          "context": "",
+          "left": "bvar 4 /1",
+          "path": "bbbbbbbbbbbbbbbbbtbbb",
+          "right": "forallE default"
+        },
+        {
+          "context": "And /1",
+          "left": "And",
+          "path": "bbbbbbbbbbbbbbbbbtbtff",
+          "right": "Membership.mem /3"
+        },
+        {
+          "context": "And /2",
+          "left": "Membership.mem /5",
+          "path": "bbbbbbbbbbbbbbbbbtbtfaa",
+          "right": "bvar 9"
+        },
+        {
+          "context": "And /1",
+          "left": "And",
+          "path": "bbbbbbbbbbbbbbbbbtbtfaff",
+          "right": "GaussianFoundations.Sheaf.Core.sheaf /4"
+        },
+        {
+          "context": "And /1",
+          "left": "Membership.mem /5",
+          "path": "bbbbbbbbbbbbbbbbbtbtfafa",
+          "right": "bvar 10"
+        },
+        {
+          "context": "DFunLike.coe /6",
+          "left": "lam default",
+          "path": "bbbbbbbbbbbbbbbbbtbbtfaa",
+          "right": "bvar 1"
+        }
+      ],
+      "value": [
+        {
+          "context": "Exists /2",
+          "left": "lam default",
+          "path": "bbbbbbbbbbbbbbbtta",
+          "right": "Exists /2"
+        },
+        {
+          "context": "Exists /2",
+          "left": "lam default",
+          "path": "bbbbbbbbbbbbbbbbta",
+          "right": "Exists /2"
+        },
+        {
+          "context": "Exists /1",
+          "left": "Exists",
+          "path": "bbbbbbbbbbbbbbbttff",
+          "right": "And"
+        },
+        {
+          "context": "Exists /1",
+          "left": "forallE default",
+          "path": "bbbbbbbbbbbbbbbttfa",
+          "right": "Exists /2"
+        },
+        {
+          "context": "Exists /1",
+          "left": "forallE default",
+          "path": "bbbbbbbbbbbbbbbbtfa",
+          "right": "Exists /2"
+        },
+        {
+          "context": "",
+          "left": "Sum /2",
+          "path": "bbbbbbbbbbbbbbbbbttt",
+          "right": "bvar 10"
+        },
+        {
+          "context": "Exists.casesOn /5",
+          "left": "forallE default",
+          "path": "bbbbbbbbbbbbbbbbbbat",
+          "right": "Exists /2"
+        },
+        {
+          "context": "And /2",
+          "left": "Eq /3",
+          "path": "bbbbbbbbbbbbbbbbbtbta",
+          "right": "bvar 0"
+        },
+        {
+          "context": "",
+          "left": "bvar 4 /1",
+          "path": "bbbbbbbbbbbbbbbbbtbbb",
+          "right": "forallE default"
+        },
+        {
+          "context": "And /1",
+          "left": "And",
+          "path": "bbbbbbbbbbbbbbbbbtbtff",
+          "right": "Membership.mem /3"
+        },
+        {
+          "context": "Exists.casesOn /2",
+          "left": "lam default",
+          "path": "bbbbbbbbbbbbbbbbbbfffa",
+          "right": "Exists /2"
+        },
+        {
+          "context": "And /2",
+          "left": "Eq /3",
+          "path": "bbbbbbbbbbbbbbbbbbabta",
+          "right": "lam default"
+        },
+        {
+          "context": "And /2",
+          "left": "Membership.mem /5",
+          "path": "bbbbbbbbbbbbbbbbbtbtfaa",
+          "right": "bvar 9"
+        },
+        {
+          "context": "Exists.casesOn /1",
+          "left": "Exists.casesOn",
+          "path": "bbbbbbbbbbbbbbbbbbfffff",
+          "right": "And.casesOn"
+        },
+        {
+          "context": "And /1",
+          "left": "And",
+          "path": "bbbbbbbbbbbbbbbbbbabtff",
+          "right": "Exists"
+        },
+        {
+          "context": "And /1",
+          "left": "And /2",
+          "path": "bbbbbbbbbbbbbbbbbbabtfa",
+          "right": "forallE default"
+        },
+        {
+          "context": "And.casesOn /4",
+          "left": "bvar 0",
+          "path": "bbbbbbbbbbbbbbbbbbabbfa",
+          "right": "bvar 1"
+        },
+        {
+          "context": "And.casesOn /5",
+          "left": "And /2",
+          "path": "bbbbbbbbbbbbbbbbbbabbat",
+          "right": "forallE default"
+        },
+        {
+          "context": "And /1",
+          "left": "And",
+          "path": "bbbbbbbbbbbbbbbbbtbtfaff",
+          "right": "GaussianFoundations.Sheaf.Core.sheaf /4"
+        },
+        {
+          "context": "And /1",
+          "left": "Membership.mem /5",
+          "path": "bbbbbbbbbbbbbbbbbtbtfafa",
+          "right": "bvar 10"
+        },
+        {
+          "context": "DFunLike.coe /6",
+          "left": "lam default",
+          "path": "bbbbbbbbbbbbbbbbbtbbtfaa",
+          "right": "bvar 1"
+        },
+        {
+          "context": "And.casesOn /2",
+          "left": "Eq /3",
+          "path": "bbbbbbbbbbbbbbbbbbabbfffa",
+          "right": "lam default"
+        },
+        {
+          "context": "Eq /3",
+          "left": "bvar 6",
+          "path": "bbbbbbbbbbbbbbbbbbabbabta",
+          "right": "Eq /3"
+        },
+        {
+          "context": "bvar 4 /3",
+          "left": "bvar 0",
+          "path": "bbbbbbbbbbbbbbbbbbabbabba",
+          "right": "lam default"
+        },
+        {
+          "context": "And.casesOn /1",
+          "left": "And.casesOn",
+          "path": "bbbbbbbbbbbbbbbbbbabbfffff",
+          "right": "Exists.casesOn"
+        },
+        {
+          "context": "Eq /2",
+          "left": "Eq /1",
+          "path": "bbbbbbbbbbbbbbbbbbabbabtff",
+          "right": "And"
+        },
+        {
+          "context": "bvar 4 /2",
+          "left": "bvar 1",
+          "path": "bbbbbbbbbbbbbbbbbbabbabbfa",
+          "right": "bvar 0"
+        },
+        {
+          "context": "DFunLike.coe /6",
+          "left": "lam default",
+          "path": "bbbbbbbbbbbbbbbbbbabbabtfaa",
+          "right": "bvar 0"
+        },
+        {
+          "context": "bvar 4 /1",
+          "left": "bvar 4",
+          "path": "bbbbbbbbbbbbbbbbbbabbabbfff",
+          "right": "And.casesOn /2"
+        },
+        {
+          "context": "bvar 4 /1",
+          "left": "bvar 3",
+          "path": "bbbbbbbbbbbbbbbbbbabbabbffa",
+          "right": "lam default"
+        },
+        {
+          "context": "Exists.intro /3",
+          "left": "bvar 2",
+          "path": "bbbbbbbbbbbbbbbbbbabbffabafa",
+          "right": "bvar 0"
+        },
+        {
+          "context": "Exists.intro /2",
+          "left": "lam default",
+          "path": "bbbbbbbbbbbbbbbbbbabbffabaffa",
+          "right": "Exists /2"
+        },
+        {
+          "context": "GaussianFoundations.Mat.app /5",
+          "left": "bvar 11",
+          "path": "bbbbbbbbbbbbbbbbbbabbabtfafaa",
+          "right": "bvar 12"
+        },
+        {
+          "context": "Exists.intro /1",
+          "left": "Exists.intro",
+          "path": "bbbbbbbbbbbbbbbbbbabbffabaffff",
+          "right": "And.intro"
+        },
+        {
+          "context": "Exists.intro /1",
+          "left": "forallE default",
+          "path": "bbbbbbbbbbbbbbbbbbabbffabafffa",
+          "right": "Exists /2"
+        },
+        {
+          "context": "DFunLike.coe /3",
+          "left": "lam default",
+          "path": "bbbbbbbbbbbbbbbbbbabbabtfafffa",
+          "right": "GaussianFoundations.Lin.Sub /2"
+        },
+        {
+          "context": "GaussianFoundations.Mat.app /4",
+          "left": "GaussianFoundations.Lin.group /1",
+          "path": "bbbbbbbbbbbbbbbbbbabbabtfafafa",
+          "right": "bvar 13"
+        },
+        {
+          "context": "DFunLike.coe /2",
+          "left": "DFunLike.coe /1",
+          "path": "bbbbbbbbbbbbbbbbbbabbabtfafffff",
+          "right": "Membership.mem"
+        },
+        {
+          "context": "AddMonoidHom.instFunLike /3",
+          "left": "AddZeroClass.toAddZero /2",
+          "path": "bbbbbbbbbbbbbbbbbbabbabtfaffafa",
+          "right": "forallE default"
+        },
+        {
+          "context": "GaussianFoundations.Mat.app /3",
+          "left": "GaussianFoundations.Lin.M /1",
+          "path": "bbbbbbbbbbbbbbbbbbabbabtfafaffa",
+          "right": "bvar 14"
+        },
+        {
+          "context": "AddMonoidHom.instFunLike /2",
+          "left": "AddMonoidHom.instFunLike /1",
+          "path": "bbbbbbbbbbbbbbbbbbabbabtfaffafff",
+          "right": "SetLike.instMembership"
+        },
+        {
+          "context": "AddMonoidHom.instFunLike /2",
+          "left": "forallE default",
+          "path": "bbbbbbbbbbbbbbbbbbabbabtfaffaffa",
+          "right": "GaussianFoundations.Lin.Sub /2"
+        },
+        {
+          "context": "AddZeroClass.toAddZero /1",
+          "left": "AddZeroClass.toAddZero",
+          "path": "bbbbbbbbbbbbbbbbbbabbabtfaffaaff",
+          "right": "GaussianFoundations.Lin.Sub.instSetLikeForallM"
+        },
+        {
+          "context": "AddZeroClass.toAddZero /1",
+          "left": "forallE default",
+          "path": "bbbbbbbbbbbbbbbbbbabbabtfaffaafa",
+          "right": "bvar 14"
+        },
+        {
+          "context": "Pi.addZeroClass /3",
+          "left": "lam default",
+          "path": "bbbbbbbbbbbbbbbbbbabbabtfaffaaaa",
+          "right": "bvar 18"
+        },
+        {
+          "context": "GaussianFoundations.Mat.app /2",
+          "left": "bvar 17",
+          "path": "bbbbbbbbbbbbbbbbbbabbabtfafafffa",
+          "right": "bvar 18"
+        },
+        {
+          "context": "Pi.addZeroClass /2",
+          "left": "lam default",
+          "path": "bbbbbbbbbbbbbbbbbbabbabtfaffaaafa",
+          "right": "bvar 19"
+        },
+        {
+          "context": "GaussianFoundations.Mat.app /1",
+          "left": "GaussianFoundations.Mat.app",
+          "path": "bbbbbbbbbbbbbbbbbbabbabtfafafffff",
+          "right": "GaussianFoundations.Sheaf.Core.sheaf /1"
+        },
+        {
+          "context": "GaussianFoundations.Mat.app /1",
+          "left": "bvar 14",
+          "path": "bbbbbbbbbbbbbbbbbbabbabtfafaffffa",
+          "right": "bvar 19"
+        },
+        {
+          "context": "Pi.addZeroClass /1",
+          "left": "Pi.addZeroClass",
+          "path": "bbbbbbbbbbbbbbbbbbabbabtfaffaaafff",
+          "right": "GaussianFoundations.Sheaf.Core.lin"
+        },
+        {
+          "context": "Pi.addZeroClass /1",
+          "left": "bvar 17",
+          "path": "bbbbbbbbbbbbbbbbbbabbabtfaffaaaffa",
+          "right": "bvar 20"
+        }
+      ]
+    },
+    "GaussianFoundations.SlidingFunctions.normOf._proof_1": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE implicit",
+          "path": "",
+          "right": "forallE default"
+        }
+      ],
+      "value": [
+        {
+          "context": "",
+          "left": "lam implicit",
+          "path": "",
+          "right": "lam default"
+        }
+      ]
+    },
+    "GeneralLinearForms.LanglandsGroupStatements.primeDegreeK": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE implicit",
+          "path": "",
+          "right": "forallE default"
+        }
+      ]
+    },
+    "GeneralLinearForms.MainStatements₂.Classical2.nm": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE implicit",
+          "path": "",
+          "right": "forallE default"
+        }
+      ]
+    },
+    "GeneralLinearForms.MainStatements₂.Classical2.ramification._proof_1": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE implicit",
+          "path": "",
+          "right": "forallE default"
+        }
+      ],
+      "value": [
+        {
+          "context": "",
+          "left": "lam implicit",
+          "path": "",
+          "right": "lam default"
+        }
+      ]
+    },
+    "GeneralLinearForms.MainStatements₂.Fields2.Automorphic": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE implicit",
+          "path": "",
+          "right": "forallE default"
+        }
+      ]
+    },
+    "GeneralLinearForms.MainStatements₂.Least2.lower._proof_1": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE implicit",
+          "path": "",
+          "right": "forallE default"
+        }
+      ],
+      "value": [
+        {
+          "context": "",
+          "left": "lam implicit",
+          "path": "",
+          "right": "lam default"
+        }
+      ]
+    },
+    "GeneralLinearForms.MainStatements₂.Sato2.IsArtin": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE implicit",
+          "path": "bbb",
+          "right": "forallE default"
+        }
+      ]
+    },
+    "GeneralLinearForms.MainStatements₂.Sato2.Lacunary": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE implicit",
+          "path": "",
+          "right": "forallE default"
+        }
+      ]
+    },
+    "GeneralLinearForms.MainStatements₂.Spectrum.borelG": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE implicit",
+          "path": "",
+          "right": "forallE default"
+        }
+      ],
+      "value": [
+        {
+          "context": "",
+          "left": "lam implicit",
+          "path": "",
+          "right": "lam default"
+        }
+      ]
+    },
+    "GeneralLinearForms.MainStatements₂.Variety.CountsAt._proof_2": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE implicit",
+          "path": "",
+          "right": "forallE default"
+        }
+      ],
+      "value": [
+        {
+          "context": "",
+          "left": "lam implicit",
+          "path": "",
+          "right": "lam default"
+        }
+      ]
+    },
+    "GeneralLinearForms.MainStatements₂.Weil._proof_1": {
+      "value": [
+        {
+          "context": "QuaternionForms.PadicAbsoluteGaloisGroup.norm_apply /1",
+          "left": "QuaternionForms.PadicAbsoluteGaloisGroup.norm_apply",
+          "path": "bbbbbbabbbbabbbbaaabbaaaaaafaaafaafaaffff",
+          "right": "GeneralLinearForms.MainStatements₂.norm_gal"
+        },
+        {
+          "context": "QuaternionForms.PadicAbsoluteGaloisGroup /1",
+          "left": "QuaternionForms.PadicAbsoluteGaloisGroup",
+          "path": "bbbbbbabbbbabbbbaaabbaaaaaafafaffafaafaaafaaffffaafffffaff",
+          "right": "GeneralLinearForms.MainStatements₂.PadicGaloisGroup"
+        }
+      ]
+    },
+    "GeneralLinearForms.MainStatements₂.Weil._proof_3": {
+      "value": [
+        {
+          "context": "QuaternionForms.PadicAbsoluteGaloisGroup.norm_apply /1",
+          "left": "QuaternionForms.PadicAbsoluteGaloisGroup.norm_apply",
+          "path": "bbbbabbbbaaabbaaafaafaaffff",
+          "right": "GeneralLinearForms.MainStatements₂.norm_gal"
+        }
+      ]
+    },
+    "GrothendieckKatz.Horizontal._proof_3": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE default",
+          "path": "",
+          "right": "forallE implicit"
+        }
+      ],
+      "value": [
+        {
+          "context": "",
+          "left": "lam default",
+          "path": "",
+          "right": "lam implicit"
+        }
+      ]
+    },
+    "HahnSeries.embDomainRingHom": {
+      "value": [
+        {
+          "context": "RelEmbedding.mk /6",
+          "left": "lam default",
+          "path": "bbbbbbbbbbbbbffafafaaa",
+          "right": "lam implicit"
+        }
+      ]
+    },
+    "HahnSeries.embDomainRingHom._proof_2": {
+      "value": [
+        {
+          "context": "RelEmbedding.mk /6",
+          "left": "lam default",
+          "path": "bbbbbbbbbbbbbfaa",
+          "right": "lam implicit"
+        }
+      ]
+    },
+    "Ideal.trivialFiltration._proof_2": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE implicit",
+          "path": "b",
+          "right": "forallE default"
+        }
+      ]
+    },
+    "KaehlerDifferential.linearMapEquivDerivation._proof_1": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE implicit",
+          "path": "bb",
+          "right": "forallE default"
+        }
+      ]
+    },
+    "KaehlerDifferential.linearMapEquivDerivation._proof_8": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE default",
+          "path": "",
+          "right": "forallE implicit"
+        }
+      ],
+      "value": [
+        {
+          "context": "",
+          "left": "lam default",
+          "path": "",
+          "right": "lam implicit"
+        }
+      ]
+    },
+    "KaehlerDifferential.map._proof_5": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE default",
+          "path": "",
+          "right": "forallE implicit"
+        }
+      ],
+      "value": [
+        {
+          "context": "",
+          "left": "lam default",
+          "path": "",
+          "right": "lam implicit"
+        }
+      ]
+    },
+    "LinearEquiv.ofIsUnitDet._proof_5": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE implicit",
+          "path": "bb",
+          "right": "forallE default"
+        }
+      ]
+    },
+    "LinearMap.BilinMap.tensorDistrib._proof_1": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE default",
+          "path": "",
+          "right": "forallE implicit"
+        }
+      ],
+      "value": [
+        {
+          "context": "",
+          "left": "lam default",
+          "path": "",
+          "right": "lam implicit"
+        }
+      ]
+    },
+    "LinearMap.BilinMap.tensorDistrib._proof_12": {
+      "value": [
+        {
+          "context": "",
+          "left": "lam implicit",
+          "path": "b",
+          "right": "lam default"
+        }
+      ]
+    },
+    "LinearMap.BilinMap.tensorDistrib._proof_18": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE default",
+          "path": "",
+          "right": "forallE implicit"
+        }
+      ],
+      "value": [
+        {
+          "context": "",
+          "left": "lam default",
+          "path": "",
+          "right": "lam implicit"
+        }
+      ]
+    },
+    "LinearMap.BilinMap.tensorDistrib._proof_22": {
+      "value": [
+        {
+          "context": "",
+          "left": "lam default",
+          "path": "",
+          "right": "lam implicit"
+        }
+      ]
+    },
+    "LinearMap.lTensor_id": {
+      "value": [
+        {
+          "context": "",
+          "left": "lam implicit",
+          "path": "bb",
+          "right": "lam default"
+        }
+      ]
+    },
+    "LinearMap.reduceModIdeal._proof_5": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE default",
+          "path": "",
+          "right": "forallE implicit"
+        }
+      ],
+      "value": [
+        {
+          "context": "",
+          "left": "lam default",
+          "path": "",
+          "right": "lam implicit"
+        }
+      ]
+    },
+    "LinearMap.reduceModIdeal._proof_7": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE default",
+          "path": "",
+          "right": "forallE implicit"
+        }
+      ],
+      "value": [
+        {
+          "context": "",
+          "left": "lam default",
+          "path": "",
+          "right": "lam implicit"
+        }
+      ]
+    },
+    "LinearMap.reduceModIdeal._proof_8": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE default",
+          "path": "bb",
+          "right": "forallE implicit"
+        }
+      ]
+    },
+    "LocalLanglandsTheory.ConjugatesUnderAutComplex.recTateNormalised": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE implicit",
+          "path": "b",
+          "right": "forallE default"
+        }
+      ]
+    },
+    "Maass.Wide.restrict._proof_3": {
+      "value": [
+        {
+          "context": "Maass.Wide.restrict._simp_2 /1",
+          "left": "Maass.Wide.restrict._simp_2",
+          "path": "bbbbbbbbbbbbbfaafaaaaafaaffffff",
+          "right": "Maass.Wide.restrict._simp_1"
+        }
+      ]
+    },
+    "Maass.Wide.restrict._proof_4": {
+      "value": [
+        {
+          "context": "Maass.Wide.restrict._proof_13 /1",
+          "left": "Maass.Wide.restrict._proof_13",
+          "path": "bbbbbbbbbbbbbbaaaaaabbaafffffffff",
+          "right": "Maass.Wide.restrict._proof_9"
+        }
+      ]
+    },
+    "MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw.cochainDifferential": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE implicit",
+          "path": "bbb",
+          "right": "forallE default"
+        }
+      ]
+    },
+    "MainClauses.ArithmeticGeometry.AbelianModularity.conjugate._proof_1": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE implicit",
+          "path": "",
+          "right": "forallE default"
+        }
+      ],
+      "value": [
+        {
+          "context": "",
+          "left": "lam implicit",
+          "path": "",
+          "right": "lam default"
+        }
+      ]
+    },
+    "MainClauses.ArithmeticGeometry.Chow.Duality._proof_3": {
+      "value": [
+        {
+          "context": "",
+          "left": "lam default",
+          "path": "",
+          "right": "lam implicit"
+        }
+      ]
+    },
+    "MainClauses.ArithmeticGeometry.Chow.Variety.galois._proof_2": {
+      "value": [
+        {
+          "context": "",
+          "left": "lam implicit",
+          "path": "",
+          "right": "lam default"
+        }
+      ]
+    },
+    "MainClauses.ArithmeticGeometry.Chow.cupInt._proof_2": {
+      "value": [
+        {
+          "context": "",
+          "left": "lam default",
+          "path": "bbb",
+          "right": "lam implicit"
+        }
+      ]
+    },
+    "MainClauses.ArithmeticGeometry.Complete.Duality._proof_3": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE default",
+          "path": "bb",
+          "right": "forallE implicit"
+        }
+      ],
+      "value": [
+        {
+          "context": "",
+          "left": "lam default",
+          "path": "bb",
+          "right": "lam implicit"
+        }
+      ]
+    },
+    "MainClauses.ArithmeticGeometry.Congruence.Attached._proof_1": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE implicit",
+          "path": "",
+          "right": "forallE default"
+        }
+      ],
+      "value": [
+        {
+          "context": "",
+          "left": "lam implicit",
+          "path": "",
+          "right": "lam default"
+        }
+      ]
+    },
+    "MainClauses.ArithmeticGeometry.Eigen.Local._proof_2": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE default",
+          "path": "",
+          "right": "forallE implicit"
+        }
+      ],
+      "value": [
+        {
+          "context": "",
+          "left": "lam default",
+          "path": "",
+          "right": "lam implicit"
+        }
+      ]
+    },
+    "MainClauses.ArithmeticGeometry.Newform.LocalGlobal": {
+      "value": [
+        {
+          "context": "And /1",
+          "left": "forallE default",
+          "path": "afa",
+          "right": "forallE implicit"
+        }
+      ]
+    },
+    "MainClauses.ArithmeticGeometry.Projector.galois._proof_2": {
+      "value": [
+        {
+          "context": "",
+          "left": "lam implicit",
+          "path": "",
+          "right": "lam default"
+        }
+      ]
+    },
+    "MainClauses.ArithmeticGeometry.Proper.JannsenWeightMonodromyPadic._proof_2": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE default",
+          "path": "",
+          "right": "forallE implicit"
+        }
+      ],
+      "value": [
+        {
+          "context": "",
+          "left": "lam default",
+          "path": "",
+          "right": "lam implicit"
+        }
+      ]
+    },
+    "MainClauses.ArithmeticGeometry.ProperChow.Examples._proof_2": {
+      "value": [
+        {
+          "context": "",
+          "left": "lam default",
+          "path": "",
+          "right": "lam implicit"
+        }
+      ]
+    },
+    "MainClauses.ArithmeticGeometry.ProperChow.Variety.galois._proof_2": {
+      "value": [
+        {
+          "context": "",
+          "left": "lam implicit",
+          "path": "",
+          "right": "lam default"
+        }
+      ]
+    },
+    "MainClauses.ArithmeticGeometry.Ring.crisToSt": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE default",
+          "path": "",
+          "right": "forallE implicit"
+        }
+      ]
+    },
+    "MainClauses.ArithmeticGeometry.Ring.thetaCris": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE default",
+          "path": "",
+          "right": "forallE implicit"
+        }
+      ]
+    },
+    "MainClauses.ArithmeticGeometry.Selberg.mk": {
+      "type": [
+        {
+          "context": "And /1",
+          "left": "forallE default",
+          "path": "bbbbbbbbbbbbtababafa",
+          "right": "forallE implicit"
+        }
+      ]
+    },
+    "MainClauses.ArithmeticGeometry.Selberg.rec": {
+      "type": [
+        {
+          "context": "And /1",
+          "left": "forallE default",
+          "path": "btbbbbbbbbbbbbtababafa",
+          "right": "forallE implicit"
+        }
+      ]
+    },
+    "MainClauses.ArithmeticGeometry.inverseTranspose": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE default",
+          "path": "",
+          "right": "forallE implicit"
+        }
+      ]
+    },
+    "MainClauses.ArithmeticGeometry.inverseTranspose._proof_1": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE default",
+          "path": "",
+          "right": "forallE implicit"
+        }
+      ],
+      "value": [
+        {
+          "context": "",
+          "left": "lam default",
+          "path": "",
+          "right": "lam implicit"
+        }
+      ]
+    },
+    "MainClauses.ArithmeticGeometry.inverseTranspose._proof_2": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE default",
+          "path": "",
+          "right": "forallE implicit"
+        }
+      ],
+      "value": [
+        {
+          "context": "",
+          "left": "lam default",
+          "path": "",
+          "right": "lam implicit"
+        }
+      ]
+    },
+    "MainClauses.ArithmeticGeometry.inverseTranspose._proof_3": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE default",
+          "path": "",
+          "right": "forallE implicit"
+        }
+      ],
+      "value": [
+        {
+          "context": "",
+          "left": "lam default",
+          "path": "",
+          "right": "lam implicit"
+        }
+      ]
+    },
+    "MainClauses.ArithmeticGeometry.inverseTranspose._proof_4": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE default",
+          "path": "",
+          "right": "forallE implicit"
+        }
+      ],
+      "value": [
+        {
+          "context": "",
+          "left": "lam default",
+          "path": "",
+          "right": "lam implicit"
+        }
+      ]
+    },
+    "MainClauses.ArithmeticGeometry.inverseTranspose._proof_6": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE default",
+          "path": "",
+          "right": "forallE implicit"
+        }
+      ],
+      "value": [
+        {
+          "context": "",
+          "left": "lam default",
+          "path": "",
+          "right": "lam implicit"
+        }
+      ]
+    },
+    "MainClauses.ArithmeticGeometry.inverseTranspose._proof_7": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE default",
+          "path": "",
+          "right": "forallE implicit"
+        }
+      ],
+      "value": [
+        {
+          "context": "",
+          "left": "lam default",
+          "path": "",
+          "right": "lam implicit"
+        }
+      ]
+    },
+    "MaximalSpectrum.toPrimeSpectrum._proof_1": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE implicit",
+          "path": "",
+          "right": "forallE default"
+        }
+      ]
+    },
+    "MeasureTheory.Measure.dirac.instIsFiniteMeasure": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE instImplicit",
+          "path": "b",
+          "right": "forallE implicit"
+        }
+      ]
+    },
+    "MeasureTheory.isFiniteMeasure_dirac": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE instImplicit",
+          "path": "b",
+          "right": "forallE implicit"
+        }
+      ]
+    },
+    "MeasureTheory.tendsto_integral_of_dominated_convergence": {
+      "type": [
+        {
+          "context": "MeasureTheory.integral /7",
+          "left": "lam implicit",
+          "path": "bbbbbbbbbbbbbffaba",
+          "right": "lam default"
+        }
+      ],
+      "value": [
+        {
+          "context": "MeasureTheory.integral /7",
+          "left": "lam implicit",
+          "path": "bbbbbbbbbbbbbfffaffaba",
+          "right": "lam default"
+        }
+      ]
+    },
+    "Module.Baer.ExtensionOfMaxAdjoin.ideal._proof_1": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE default",
+          "path": "bb",
+          "right": "forallE implicit"
+        }
+      ],
+      "value": [
+        {
+          "context": "",
+          "left": "lam default",
+          "path": "bb",
+          "right": "lam implicit"
+        }
+      ]
+    },
+    "Module.End.IsSemisimple._proof_2": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE implicit",
+          "path": "b",
+          "right": "forallE default"
+        }
+      ]
+    },
+    "Module.basisOfFiniteTypeTorsionFree._proof_8": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE implicit",
+          "path": "bb",
+          "right": "forallE default"
+        }
+      ]
+    },
+    "NumberField.RingOfIntegers.equiv._proof_2": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE implicit",
+          "path": "",
+          "right": "forallE default"
+        }
+      ],
+      "value": [
+        {
+          "context": "",
+          "left": "lam implicit",
+          "path": "",
+          "right": "lam default"
+        }
+      ]
+    },
+    "PCurvatureTheory.FieldForm._proof_2": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE default",
+          "path": "",
+          "right": "forallE implicit"
+        }
+      ],
+      "value": [
+        {
+          "context": "",
+          "left": "lam default",
+          "path": "",
+          "right": "lam implicit"
+        }
+      ]
+    },
+    "PadicHodge.coeffTensorMap._proof_1": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE default",
+          "path": "bb",
+          "right": "forallE implicit"
+        }
+      ],
+      "value": [
+        {
+          "context": "",
+          "left": "lam default",
+          "path": "bb",
+          "right": "lam implicit"
+        }
+      ]
+    },
+    "ProbabilityTheory.Kernel.trajContent_tendsto_zero": {
+      "value": [
+        {
+          "context": "Set.iInter /3",
+          "left": "lam default",
+          "path": "bbbbbbbbbbbbffbbffbbbbbbbbbbffbbbabbbbffbbbbbafaaaaaaabbaffffaa",
+          "right": "lam implicit"
+        },
+        {
+          "context": "Set.iInter /3",
+          "left": "lam default",
+          "path": "bbbbbbbbbbbbffbbffbbbbbbbbbbffbbbabbbbffbbbbbafaaaaaaabbafffabtfaa",
+          "right": "lam implicit"
+        }
+      ]
+    },
+    "ProfiniteGrp.ContinuousMulEquiv.toProfiniteGrpIso._proof_2": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE default",
+          "path": "",
+          "right": "forallE implicit"
+        }
+      ],
+      "value": [
+        {
+          "context": "",
+          "left": "lam default",
+          "path": "",
+          "right": "lam implicit"
+        }
+      ]
+    },
+    "ProfiniteGrp.toLimit._proof_2": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE default",
+          "path": "",
+          "right": "forallE implicit"
+        }
+      ],
+      "value": [
+        {
+          "context": "",
+          "left": "lam default",
+          "path": "",
+          "right": "lam implicit"
+        }
+      ]
+    },
+    "QuadraticMap.map_add_add_add_map": {
+      "value": [
+        {
+          "context": "lam default /1",
+          "left": "lam default",
+          "path": "bbbbbbbbbbbbabbafaaaaff",
+          "right": "lam implicit"
+        }
+      ]
+    },
+    "QuadraticMap.polar_smul_left": {
+      "value": [
+        {
+          "context": "lam default /1",
+          "left": "lam default",
+          "path": "bbbbbbbbbbbbabbafaaaafaafaaff",
+          "right": "lam implicit"
+        }
+      ]
+    },
+    "Results.automorphyOfMotives": {
+      "type": [
+        {
+          "context": "And /1",
+          "left": "forallE default",
+          "path": "afa",
+          "right": "forallE implicit"
+        }
+      ]
+    },
+    "Results.hasse_weil_smooth_proper": {
+      "type": [
+        {
+          "context": "And /1",
+          "left": "forallE default",
+          "path": "fa",
+          "right": "forallE implicit"
+        }
+      ]
+    },
+    "Results.riemannForMotives": {
+      "type": [
+        {
+          "context": "And /1",
+          "left": "forallE default",
+          "path": "aafa",
+          "right": "forallE implicit"
+        }
+      ]
+    },
+    "SectionsAndComplements.Close.Gr.TwoGroups._proof_2": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE instImplicit",
+          "path": "b",
+          "right": "forallE default"
+        }
+      ],
+      "value": [
+        {
+          "context": "",
+          "left": "lam instImplicit",
+          "path": "b",
+          "right": "lam default"
+        }
+      ]
+    },
+    "SectionsAndComplements.Close.Gr.TwoGroups._proof_4": {
+      "value": [
+        {
+          "context": "",
+          "left": "lam instImplicit",
+          "path": "b",
+          "right": "lam default"
+        }
+      ]
+    },
+    "SectionsAndComplements.Close.LawsOfLifts.IsExponential": {
+      "value": [
+        {
+          "context": "SectionsAndComplements.Close.LawsOfLifts.IsLiftAlongRepWith /1",
+          "left": "lam implicit",
+          "path": "bbbbbfaabffffab",
+          "right": "lam default"
+        },
+        {
+          "context": "SectionsAndComplements.Close.LawsOfLifts.IsLiftAlongRepWith /1",
+          "left": "lam implicit",
+          "path": "bbbbbabbbbtbfaffffa",
+          "right": "lam default"
+        }
+      ]
+    },
+    "SectionsAndComplements.RatPoint.point._proof_1": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE implicit",
+          "path": "",
+          "right": "forallE default"
+        }
+      ],
+      "value": [
+        {
+          "context": "",
+          "left": "lam implicit",
+          "path": "",
+          "right": "lam default"
+        }
+      ]
+    },
+    "ShtukaTheory.Fibre.Closed._proof_1": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE default",
+          "path": "",
+          "right": "forallE implicit"
+        }
+      ],
+      "value": [
+        {
+          "context": "",
+          "left": "lam default",
+          "path": "",
+          "right": "lam implicit"
+        }
+      ]
+    },
+    "ShtukaTheory.GalRep.conj._proof_1": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE implicit",
+          "path": "",
+          "right": "forallE default"
+        }
+      ],
+      "value": [
+        {
+          "context": "",
+          "left": "lam implicit",
+          "path": "",
+          "right": "lam default"
+        }
+      ]
+    },
+    "ShtukaTheory.instAdicPadicInt._proof_1": {
+      "value": [
+        {
+          "context": "",
+          "left": "lam instImplicit",
+          "path": "b",
+          "right": "lam default"
+        }
+      ]
+    },
+    "ShtukaTheory.instAdicPadicInt._proof_3": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE default",
+          "path": "",
+          "right": "forallE implicit"
+        }
+      ],
+      "value": [
+        {
+          "context": "",
+          "left": "lam default",
+          "path": "",
+          "right": "lam implicit"
+        }
+      ]
+    },
+    "ShtukaTheory.instAdicPadicInt._proof_4": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE default",
+          "path": "",
+          "right": "forallE implicit"
+        }
+      ]
+    },
+    "ShtukaTheory.mults._proof_1": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE default",
+          "path": "",
+          "right": "forallE implicit"
+        }
+      ],
+      "value": [
+        {
+          "context": "",
+          "left": "lam default",
+          "path": "",
+          "right": "lam implicit"
+        }
+      ]
+    },
+    "ShtukaTheory.mults._proof_2": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE default",
+          "path": "",
+          "right": "forallE implicit"
+        }
+      ],
+      "value": [
+        {
+          "context": "",
+          "left": "lam default",
+          "path": "",
+          "right": "lam implicit"
+        }
+      ]
+    },
+    "Submodule.factorPow._proof_1": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE default",
+          "path": "bb",
+          "right": "forallE implicit"
+        }
+      ],
+      "value": [
+        {
+          "context": "",
+          "left": "lam default",
+          "path": "bb",
+          "right": "lam implicit"
+        }
+      ]
+    },
+    "Submodule.piQuotientLift._proof_2": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE default",
+          "path": "bb",
+          "right": "forallE implicit"
+        }
+      ]
+    },
+    "TensorProduct.map_one": {
+      "value": [
+        {
+          "context": "",
+          "left": "lam implicit",
+          "path": "bb",
+          "right": "lam default"
+        }
+      ]
+    },
+    "TensorProduct.quotTensorEquivQuotSMul._proof_2": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE implicit",
+          "path": "b",
+          "right": "forallE default"
+        }
+      ]
+    },
+    "TopCat.Sheaf.interUnionPullbackCone._proof_4": {
+      "value": [
+        {
+          "context": "",
+          "left": "lam default",
+          "path": "b",
+          "right": "lam implicit"
+        }
+      ]
+    },
+    "TopCat.Sheaf.interUnionPullbackCone._proof_5": {
+      "value": [
+        {
+          "context": "",
+          "left": "lam default",
+          "path": "b",
+          "right": "lam implicit"
+        }
+      ]
+    },
+    "Topology.IsInducing.continuousConstSMul": {
+      "value": [
+        {
+          "context": "lam implicit /1",
+          "left": "lam implicit",
+          "path": "bbbbbbbbbbbbbabfaaaaabffb",
+          "right": "lam default"
+        }
+      ]
+    },
+    "VectorFourier.fourierIntegral._proof_1": {
+      "value": [
+        {
+          "context": "",
+          "left": "lam implicit",
+          "path": "",
+          "right": "lam default"
+        }
+      ]
+    },
+    "_private.Init.Data.Fin.Lemmas.#0.Fin.castSucc_castLE._proof_1": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE implicit",
+          "path": "",
+          "right": "forallE default"
+        }
+      ],
+      "value": [
+        {
+          "context": "",
+          "left": "lam implicit",
+          "path": "",
+          "right": "lam default"
+        }
+      ]
+    },
+    "_private.Mathlib.Algebra.Group.Monoid.#0.nsmulBinRec.go_spec._proof_1_1": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE default",
+          "path": "",
+          "right": "forallE implicit"
+        }
+      ],
+      "value": [
+        {
+          "context": "",
+          "left": "lam default",
+          "path": "",
+          "right": "lam implicit"
+        }
+      ]
+    },
+    "_private.Mathlib.AlgebraicGeometry.Morphisms.AffineAnd.#0.AlgebraicGeometry.affineAnd_isLocal.match_1_1": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE implicit",
+          "path": "b",
+          "right": "forallE strictImplicit"
+        }
+      ],
+      "value": [
+        {
+          "context": "",
+          "left": "lam implicit",
+          "path": "b",
+          "right": "lam strictImplicit"
+        }
+      ]
+    },
+    "_private.Mathlib.Analysis.Normed.Module.Alternating.Uncurry.Fin.#0.ContinuousAlternatingMap.alternatizeUncurryFinCLM.aux._proof_4": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE default",
+          "path": "",
+          "right": "forallE implicit"
+        }
+      ],
+      "value": [
+        {
+          "context": "",
+          "left": "lam default",
+          "path": "",
+          "right": "lam implicit"
+        }
+      ]
+    },
+    "_private.Mathlib.Data.Finsupp.ToDFinsupp.#0.DFinsupp.toFinsupp._simp_1": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE default",
+          "path": "bbbbb",
+          "right": "forallE implicit"
+        }
+      ]
+    },
+    "_private.Mathlib.NumberTheory.NumberField.DirichletDensity.#0.NumberField.Set.primeIdealZetaSum._proof_1": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE implicit",
+          "path": "",
+          "right": "forallE default"
+        }
+      ],
+      "value": [
+        {
+          "context": "",
+          "left": "lam implicit",
+          "path": "",
+          "right": "lam default"
+        }
+      ]
+    },
+    "_private.Mathlib.Probability.Kernel.IonescuTulcea.PartialTraj.#0.ProbabilityTheory.Kernel.partialTraj_succ_of_le._proof_1_3": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE implicit",
+          "path": "",
+          "right": "forallE default"
+        }
+      ]
+    },
+    "_private.Mathlib.RingTheory.MvPolynomial.WeightedHomogeneous.#0.MvPolynomial.weightedDecomposition._simp_1": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE default",
+          "path": "bbbbb",
+          "right": "forallE implicit"
+        }
+      ]
+    },
+    "extDeriv._proof_4": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE default",
+          "path": "",
+          "right": "forallE implicit"
+        }
+      ],
+      "value": [
+        {
+          "context": "",
+          "left": "lam default",
+          "path": "",
+          "right": "lam implicit"
+        }
+      ]
+    },
+    "exteriorPower.alternatingMapLinearEquiv._proof_1": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE default",
+          "path": "",
+          "right": "forallE implicit"
+        }
+      ],
+      "value": [
+        {
+          "context": "",
+          "left": "lam default",
+          "path": "",
+          "right": "lam implicit"
+        }
+      ]
+    },
+    "lTensor.inverse_of_rightInverse._proof_7": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE implicit",
+          "path": "bb",
+          "right": "forallE default"
+        }
+      ]
+    },
+    "sigmaFinsuppEquivDFinsupp._simp_2": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE default",
+          "path": "bbbbb",
+          "right": "forallE implicit"
+        }
+      ]
+    },
+    "summable_sum": {
+      "value": [
+        {
+          "context": "tsum /5",
+          "left": "lam implicit",
+          "path": "bbbbbbbbbbfaabfa",
+          "right": "lam default"
+        }
+      ]
+    },
+    "tensorKaehlerQuotKerSqEquiv._proof_21": {
+      "type": [
+        {
+          "context": "",
+          "left": "forallE default",
+          "path": "",
+          "right": "forallE implicit"
+        }
+      ],
+      "value": [
+        {
+          "context": "",
+          "left": "lam default",
+          "path": "",
+          "right": "lam implicit"
+        }
+      ]
+    }
+  },
+  "generated": {
+    "both.bridge": {
+      "checks": 58,
+      "direct_constant_names": 467,
+      "external_names": 467,
+      "new_max": [
+        20514208,
+        23560,
+        167666528
+      ],
+      "previous_max": [
+        20514150,
+        23558,
+        167663938
+      ],
+      "readback": 58,
+      "sha256": "c542ca75c0440fb8ad1ed11c97c19d0c92552db5254dc36d5c27f7cb5c920ef6"
+    },
+    "panel.bridge": {
+      "checks": 58,
+      "direct_constant_names": 467,
+      "external_names": 467,
+      "new_max": [
+        711409,
+        8908,
+        19011911
+      ],
+      "previous_max": [
+        711351,
+        8906,
+        19009321
+      ],
+      "readback": 58,
+      "sha256": "bb125436e70a1d23d5d4d5a5c1280de8640eeec6c3fe196b8f31d99ee85ad66c"
+    }
+  },
+  "public": [
+    "Results.words",
+    "Results.cusp_forms_are_covers",
+    "Results.ramanujan_selberg",
+    "Results.riemann_hypothesis_standard_and_pairs",
+    "Results.base_change_induction_strong_artin",
+    "Results.purity_and_riemann_hypothesis",
+    "Results.eigenvalue_one_quarter_implies_artin",
+    "Results.cusp_forms_equiv_irreducible_representations",
+    "Results.functoriality_all_representations",
+    "Results.galois_to_automorphic",
+    "Results.riemann_hypothesis_automorphic_and_sato_tate",
+    "Results.automorphic_to_galois",
+    "Results.arithmetic_representations_de_rham",
+    "Results.weight_monodromy_theorem",
+    "Results.artin_type_implies_artin",
+    "Results.weights_zero_one_iff_abelian_varieties",
+    "Results.hasse_weil_smooth_proper",
+    "Results.section_conjecture_theorem",
+    "Results.p_curvature_theorem",
+    "Results.ramanujan",
+    "Results.riemannForMotives",
+    "Results.automorphyOfMotives",
+    "Results.grandRiemann",
+    "Results.eigenvalueOneQuarter",
+    "Results.points_are_zeros_definition",
+    "Results.shtukas_definition",
+    "Results.periodRings",
+    "Results.arthurForm",
+    "Results.genericTempered"
+  ]
+}

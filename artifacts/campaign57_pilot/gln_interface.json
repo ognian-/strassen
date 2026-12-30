@@ -1,0 +1,464 @@
+{
+  "all_deltas": {
+    "type-flags": 102,
+    "type-other": 6,
+    "universes": 1,
+    "value-flags": 105,
+    "value-other": 14
+  },
+  "beyond_flags": {
+    "EtaleCohomologyTheory.bcE._proof_14": [
+      "value-other"
+    ],
+    "GaussianFoundations.Ranked.instRankLatticeSub._proof_1": [
+      "value-other"
+    ],
+    "GaussianFoundations.Sections.copy._proof_16": [
+      "value-other"
+    ],
+    "GaussianFoundations.Sections.copy._simp_4": [
+      "type-other",
+      "value-other"
+    ],
+    "GaussianFoundations.Sheaf.images._proof_2": [
+      "value-other"
+    ],
+    "GaussianFoundations.Sheaf.images._simp_5": [
+      "type-other",
+      "value-other"
+    ],
+    "GaussianFoundations.Sheaf.images._simp_6": [
+      "type-other",
+      "value-other"
+    ],
+    "GaussianFoundations.Sheaf.images._simp_7": [
+      "type-other",
+      "value-other"
+    ],
+    "GaussianFoundations.Sheaf.images._simp_8": [
+      "universes",
+      "type-other",
+      "value-other"
+    ],
+    "GaussianFoundations.Sheaf.images.match_11": [
+      "type-other",
+      "value-other"
+    ],
+    "GeneralLinearForms.MainStatements₂.Weil._proof_1": [
+      "value-other"
+    ],
+    "GeneralLinearForms.MainStatements₂.Weil._proof_3": [
+      "value-other"
+    ],
+    "Maass.Wide.restrict._proof_3": [
+      "value-other"
+    ],
+    "Maass.Wide.restrict._proof_4": [
+      "value-other"
+    ]
+  },
+  "direct": {
+    "body_edges": 236144,
+    "counts": {
+      "type": 40,
+      "value": 2
+    },
+    "direct_admissions": 145,
+    "flags_changed": {
+      "AdicCompletion._proof_1": [
+        "type"
+      ],
+      "ContinuousAlternatingMap.alternatizeUncurryFinCLM._proof_6": [
+        "type"
+      ],
+      "EtaleCohomologyTheory.levelCohomologyEquiv._proof_2": [
+        "type"
+      ],
+      "EtaleCohomologyTheory.mulN._proof_2": [
+        "type"
+      ],
+      "FiniteCoverTheory.Statement.IsDihedral._proof_1": [
+        "type"
+      ],
+      "Function.Injective.semilatticeInf._proof_1": [
+        "type"
+      ],
+      "Function.Injective.semilatticeInf._proof_2": [
+        "type"
+      ],
+      "GaussianFoundations.SameRanks._proof_2": [
+        "type"
+      ],
+      "GeneralLinearForms.MainStatements₂.Classical2.nm": [
+        "type"
+      ],
+      "GeneralLinearForms.MainStatements₂.Least2.lower._proof_1": [
+        "type"
+      ],
+      "GrothendieckKatz.Horizontal._proof_3": [
+        "type"
+      ],
+      "KaehlerDifferential.map._proof_5": [
+        "type"
+      ],
+      "MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw.cochainDifferential": [
+        "type"
+      ],
+      "MainClauses.ArithmeticGeometry.AbelianModularity.conjugate._proof_1": [
+        "type"
+      ],
+      "MainClauses.ArithmeticGeometry.Complete.Duality._proof_3": [
+        "type"
+      ],
+      "MainClauses.ArithmeticGeometry.Newform.LocalGlobal": [
+        "value"
+      ],
+      "MainClauses.ArithmeticGeometry.Proper.JannsenWeightMonodromyPadic._proof_2": [
+        "type"
+      ],
+      "MainClauses.ArithmeticGeometry.Ring.thetaCris": [
+        "type"
+      ],
+      "MainClauses.ArithmeticGeometry.inverseTranspose": [
+        "type"
+      ],
+      "MainClauses.ArithmeticGeometry.inverseTranspose._proof_1": [
+        "type"
+      ],
+      "MainClauses.ArithmeticGeometry.inverseTranspose._proof_2": [
+        "type"
+      ],
+      "MainClauses.ArithmeticGeometry.inverseTranspose._proof_3": [
+        "type"
+      ],
+      "MainClauses.ArithmeticGeometry.inverseTranspose._proof_4": [
+        "type"
+      ],
+      "MainClauses.ArithmeticGeometry.inverseTranspose._proof_6": [
+        "type"
+      ],
+      "MainClauses.ArithmeticGeometry.inverseTranspose._proof_7": [
+        "type"
+      ],
+      "Module.End.IsSemisimple._proof_2": [
+        "type"
+      ],
+      "PCurvatureTheory.FieldForm._proof_2": [
+        "type"
+      ],
+      "PadicHodge.coeffTensorMap._proof_1": [
+        "type"
+      ],
+      "Results.automorphyOfMotives": [
+        "type"
+      ],
+      "Results.hasse_weil_smooth_proper": [
+        "type"
+      ],
+      "Results.riemannForMotives": [
+        "type"
+      ],
+      "SectionsAndComplements.Close.Gr.TwoGroups._proof_2": [
+        "type"
+      ],
+      "SectionsAndComplements.Close.LawsOfLifts.IsExponential": [
+        "value"
+      ],
+      "ShtukaTheory.Fibre.Closed._proof_1": [
+        "type"
+      ],
+      "ShtukaTheory.instAdicPadicInt._proof_3": [
+        "type"
+      ],
+      "ShtukaTheory.instAdicPadicInt._proof_4": [
+        "type"
+      ],
+      "ShtukaTheory.mults._proof_1": [
+        "type"
+      ],
+      "ShtukaTheory.mults._proof_2": [
+        "type"
+      ],
+      "Submodule.factorPow._proof_1": [
+        "type"
+      ],
+      "_private.Mathlib.Analysis.Normed.Module.Alternating.Uncurry.Fin.#0.ContinuousAlternatingMap.alternatizeUncurryFinCLM.aux._proof_4": [
+        "type"
+      ],
+      "extDeriv._proof_4": [
+        "type"
+      ],
+      "exteriorPower.alternatingMapLinearEquiv._proof_1": [
+        "type"
+      ]
+    },
+    "graph_sha256": "f158a4b6111e22074d21c66ae17ed9444891ba3e0b64bbe64787725878287c92",
+    "kinds": {
+      "axiom": 2,
+      "ctors": 631,
+      "def": 10571,
+      "opaque": 45,
+      "quot": 3,
+      "recs": 41,
+      "thm": 13062,
+      "types": 1319
+    },
+    "names": 25674,
+    "other_differing_proof_bodies_ignored": 44,
+    "type_edges": 396661
+  },
+  "packages": {
+    "body_edges": 379810,
+    "counts": {
+      "type": 63,
+      "value": 4
+    },
+    "direct_admissions": 170,
+    "flags_changed": {
+      "AdicCompletion._proof_1": [
+        "type"
+      ],
+      "ContinuousAlternatingMap.alternatizeUncurryFinCLM._proof_6": [
+        "type"
+      ],
+      "EtaleCohomologyTheory.levelCohomologyEquiv._proof_2": [
+        "type"
+      ],
+      "EtaleCohomologyTheory.mulN._proof_2": [
+        "type"
+      ],
+      "FiniteCoverTheory.Statement.IsDihedral._proof_1": [
+        "type"
+      ],
+      "FractionalIdeal.num._proof_1": [
+        "type"
+      ],
+      "Function.Injective.semilatticeInf._proof_1": [
+        "type"
+      ],
+      "Function.Injective.semilatticeInf._proof_2": [
+        "type"
+      ],
+      "GaussianFoundations.SameRanks._proof_2": [
+        "type"
+      ],
+      "GaussianFoundations.SlidingFunctions.normOf._proof_1": [
+        "type"
+      ],
+      "GeneralLinearForms.LanglandsGroupStatements.primeDegreeK": [
+        "type"
+      ],
+      "GeneralLinearForms.MainStatements₂.Classical2.nm": [
+        "type"
+      ],
+      "GeneralLinearForms.MainStatements₂.Classical2.ramification._proof_1": [
+        "type"
+      ],
+      "GeneralLinearForms.MainStatements₂.Fields2.Automorphic": [
+        "type"
+      ],
+      "GeneralLinearForms.MainStatements₂.Least2.lower._proof_1": [
+        "type"
+      ],
+      "GeneralLinearForms.MainStatements₂.Sato2.IsArtin": [
+        "type"
+      ],
+      "GeneralLinearForms.MainStatements₂.Sato2.Lacunary": [
+        "type"
+      ],
+      "GeneralLinearForms.MainStatements₂.Spectrum.borelG": [
+        "type",
+        "value"
+      ],
+      "GeneralLinearForms.MainStatements₂.Variety.CountsAt._proof_2": [
+        "type"
+      ],
+      "GrothendieckKatz.Horizontal._proof_3": [
+        "type"
+      ],
+      "HahnSeries.embDomainRingHom": [
+        "value"
+      ],
+      "KaehlerDifferential.map._proof_5": [
+        "type"
+      ],
+      "LinearMap.BilinMap.tensorDistrib._proof_1": [
+        "type"
+      ],
+      "LinearMap.BilinMap.tensorDistrib._proof_18": [
+        "type"
+      ],
+      "LocalLanglandsTheory.ConjugatesUnderAutComplex.recTateNormalised": [
+        "type"
+      ],
+      "MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw.cochainDifferential": [
+        "type"
+      ],
+      "MainClauses.ArithmeticGeometry.AbelianModularity.conjugate._proof_1": [
+        "type"
+      ],
+      "MainClauses.ArithmeticGeometry.Complete.Duality._proof_3": [
+        "type"
+      ],
+      "MainClauses.ArithmeticGeometry.Congruence.Attached._proof_1": [
+        "type"
+      ],
+      "MainClauses.ArithmeticGeometry.Eigen.Local._proof_2": [
+        "type"
+      ],
+      "MainClauses.ArithmeticGeometry.Newform.LocalGlobal": [
+        "value"
+      ],
+      "MainClauses.ArithmeticGeometry.Proper.JannsenWeightMonodromyPadic._proof_2": [
+        "type"
+      ],
+      "MainClauses.ArithmeticGeometry.Ring.crisToSt": [
+        "type"
+      ],
+      "MainClauses.ArithmeticGeometry.Ring.thetaCris": [
+        "type"
+      ],
+      "MainClauses.ArithmeticGeometry.Selberg.mk": [
+        "type"
+      ],
+      "MainClauses.ArithmeticGeometry.Selberg.rec": [
+        "type"
+      ],
+      "MainClauses.ArithmeticGeometry.inverseTranspose": [
+        "type"
+      ],
+      "MainClauses.ArithmeticGeometry.inverseTranspose._proof_1": [
+        "type"
+      ],
+      "MainClauses.ArithmeticGeometry.inverseTranspose._proof_2": [
+        "type"
+      ],
+      "MainClauses.ArithmeticGeometry.inverseTranspose._proof_3": [
+        "type"
+      ],
+      "MainClauses.ArithmeticGeometry.inverseTranspose._proof_4": [
+        "type"
+      ],
+      "MainClauses.ArithmeticGeometry.inverseTranspose._proof_6": [
+        "type"
+      ],
+      "MainClauses.ArithmeticGeometry.inverseTranspose._proof_7": [
+        "type"
+      ],
+      "Module.End.IsSemisimple._proof_2": [
+        "type"
+      ],
+      "NumberField.RingOfIntegers.equiv._proof_2": [
+        "type"
+      ],
+      "PCurvatureTheory.FieldForm._proof_2": [
+        "type"
+      ],
+      "PadicHodge.coeffTensorMap._proof_1": [
+        "type"
+      ],
+      "ProfiniteGrp.ContinuousMulEquiv.toProfiniteGrpIso._proof_2": [
+        "type"
+      ],
+      "ProfiniteGrp.toLimit._proof_2": [
+        "type"
+      ],
+      "Results.automorphyOfMotives": [
+        "type"
+      ],
+      "Results.hasse_weil_smooth_proper": [
+        "type"
+      ],
+      "Results.riemannForMotives": [
+        "type"
+      ],
+      "SectionsAndComplements.Close.Gr.TwoGroups._proof_2": [
+        "type"
+      ],
+      "SectionsAndComplements.Close.LawsOfLifts.IsExponential": [
+        "value"
+      ],
+      "SectionsAndComplements.RatPoint.point._proof_1": [
+        "type"
+      ],
+      "ShtukaTheory.Fibre.Closed._proof_1": [
+        "type"
+      ],
+      "ShtukaTheory.GalRep.conj._proof_1": [
+        "type"
+      ],
+      "ShtukaTheory.instAdicPadicInt._proof_3": [
+        "type"
+      ],
+      "ShtukaTheory.instAdicPadicInt._proof_4": [
+        "type"
+      ],
+      "ShtukaTheory.mults._proof_1": [
+        "type"
+      ],
+      "ShtukaTheory.mults._proof_2": [
+        "type"
+      ],
+      "Submodule.factorPow._proof_1": [
+        "type"
+      ],
+      "_private.Mathlib.Analysis.Normed.Module.Alternating.Uncurry.Fin.#0.ContinuousAlternatingMap.alternatizeUncurryFinCLM.aux._proof_4": [
+        "type"
+      ],
+      "_private.Mathlib.NumberTheory.NumberField.DirichletDensity.#0.NumberField.Set.primeIdealZetaSum._proof_1": [
+        "type"
+      ],
+      "extDeriv._proof_4": [
+        "type"
+      ],
+      "exteriorPower.alternatingMapLinearEquiv._proof_1": [
+        "type"
+      ]
+    },
+    "graph_sha256": "c192db6c5d4ba92388b6e819d8d6b07e836d8338075e59640f120368265a6364",
+    "kinds": {
+      "axiom": 2,
+      "ctors": 1864,
+      "def": 13322,
+      "opaque": 49,
+      "quot": 4,
+      "recs": 1746,
+      "thm": 15524,
+      "types": 1744
+    },
+    "names": 34255,
+    "other_differing_proof_bodies_ignored": 64,
+    "type_edges": 620242
+  },
+  "public": [
+    "Results.words",
+    "Results.cusp_forms_are_covers",
+    "Results.ramanujan_selberg",
+    "Results.riemann_hypothesis_standard_and_pairs",
+    "Results.base_change_induction_strong_artin",
+    "Results.purity_and_riemann_hypothesis",
+    "Results.eigenvalue_one_quarter_implies_artin",
+    "Results.cusp_forms_equiv_irreducible_representations",
+    "Results.functoriality_all_representations",
+    "Results.galois_to_automorphic",
+    "Results.riemann_hypothesis_automorphic_and_sato_tate",
+    "Results.automorphic_to_galois",
+    "Results.arithmetic_representations_de_rham",
+    "Results.weight_monodromy_theorem",
+    "Results.artin_type_implies_artin",
+    "Results.weights_zero_one_iff_abelian_varieties",
+    "Results.hasse_weil_smooth_proper",
+    "Results.section_conjecture_theorem",
+    "Results.p_curvature_theorem",
+    "Results.ramanujan",
+    "Results.riemannForMotives",
+    "Results.automorphyOfMotives",
+    "Results.grandRiemann",
+    "Results.eigenvalueOneQuarter",
+    "Results.points_are_zeros_definition",
+    "Results.shtukas_definition",
+    "Results.periodRings",
+    "Results.arthurForm",
+    "Results.genericTempered"
+  ]
+}

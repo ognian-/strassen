@@ -2,6 +2,7 @@
 // proof checking or equality up to definitional unfolding is performed here.
 // Compile with c++ -std=c++20 -O3 compare.cpp -lsimdjson -o compare
 // Run: compare challenge.ndjson < solution.ndjson > comparison.tsv
+// Optional diagnostic flag after the reference path: --ignore-binder-info
 #include <algorithm>
 #include <array>
 #include <cstdint>
@@ -91,6 +92,7 @@ struct Table {
         U previous;
         bool admitted;
     };
+    bool eraseBinderInfo = false;
     std::vector<Link> pool = std::vector<Link>(2);
     std::vector<U> heads = std::vector<U>(1 << 16);
     std::unordered_map<std::string, U> ids;
@@ -259,10 +261,11 @@ struct Pass {
                 U a = child("type"), b = child("body");
                 if (!a || !b)
                     return 0;
-                // Ignore only the annotation giving the bound variable its printable name.
+                // Default: ignore only the display name. Optionally also erase the
+                // visibility annotation on lambdas and products for a second comparison.
                 return table.key(
                     k == "lam" ? Table::Lam : Table::Forall, a, b,
-                    table.intern(std::string(d["binderInfo"].get_string().value())));
+                    table.eraseBinderInfo ? 1 : table.intern(std::string(d["binderInfo"].get_string().value())));
             }
             if (k == "letE")
                 return table.key(d["nondep"].get_bool().value() ? Table::SimpleLet
@@ -356,10 +359,12 @@ int main(int argc, char **argv) {
     try {
         std::ios::sync_with_stdio(false);
         std::cin.tie(nullptr);
-        check(argc == 2, "supply a reference file as argv[1] and a candidate on stdin");
+        const bool erase = argc == 3 && View(argv[2]) == "--ignore-binder-info";
+        check(argc == 2 || erase, "use compare REF [--ignore-binder-info] < CANDIDATE");
         std::ifstream in(argv[1]);
         check(in.good(), "cannot read reference");
         Table t;
+        t.eraseBinderInfo = erase;
         std::vector<U> order;
         Pass(t, order).read(in);
         t.build = false;
