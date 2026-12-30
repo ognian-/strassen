@@ -1,0 +1,467 @@
+{
+  "denominators": [
+    [
+      3,
+      3
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      5,
+      5
+    ],
+    [
+      6,
+      3
+    ],
+    [
+      7,
+      7
+    ],
+    [
+      8,
+      4
+    ],
+    [
+      9,
+      9
+    ],
+    [
+      10,
+      5
+    ],
+    [
+      11,
+      11
+    ],
+    [
+      12,
+      6
+    ],
+    [
+      13,
+      13
+    ],
+    [
+      14,
+      7
+    ],
+    [
+      15,
+      15
+    ],
+    [
+      16,
+      8
+    ],
+    [
+      17,
+      17
+    ],
+    [
+      18,
+      9
+    ],
+    [
+      19,
+      19
+    ],
+    [
+      20,
+      10
+    ],
+    [
+      21,
+      21
+    ],
+    [
+      22,
+      11
+    ],
+    [
+      23,
+      23
+    ],
+    [
+      24,
+      12
+    ],
+    [
+      25,
+      25
+    ],
+    [
+      26,
+      13
+    ],
+    [
+      27,
+      27
+    ],
+    [
+      28,
+      14
+    ],
+    [
+      29,
+      29
+    ],
+    [
+      30,
+      15
+    ],
+    [
+      31,
+      31
+    ],
+    [
+      32,
+      16
+    ]
+  ],
+  "direct_comparisons": 144,
+  "profiles": [
+    {
+      "kernel": 2,
+      "nonunits": [
+        [
+          3,
+          1
+        ]
+      ],
+      "ones": 6,
+      "period": 3,
+      "slots": 2,
+      "with_ranks": false
+    },
+    {
+      "kernel": 0,
+      "nonunits": [
+        [
+          3,
+          3
+        ]
+      ],
+      "ones": 6,
+      "period": 3,
+      "slots": 2,
+      "with_ranks": true
+    },
+    {
+      "kernel": 3,
+      "nonunits": [
+        [
+          2,
+          1
+        ]
+      ],
+      "ones": 8,
+      "period": 4,
+      "slots": 2,
+      "with_ranks": false
+    },
+    {
+      "kernel": 1,
+      "nonunits": [
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "ones": 8,
+      "period": 4,
+      "slots": 2,
+      "with_ranks": true
+    },
+    {
+      "kernel": 2,
+      "nonunits": [
+        [
+          9,
+          1
+        ]
+      ],
+      "ones": 24,
+      "period": 9,
+      "slots": 2,
+      "with_ranks": false
+    },
+    {
+      "kernel": 0,
+      "nonunits": [
+        [
+          9,
+          3
+        ]
+      ],
+      "ones": 24,
+      "period": 9,
+      "slots": 2,
+      "with_ranks": true
+    },
+    {
+      "kernel": 7,
+      "nonunits": [
+        [
+          2,
+          2
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "ones": 38,
+      "period": 12,
+      "slots": 3,
+      "with_ranks": false
+    },
+    {
+      "kernel": 4,
+      "nonunits": [
+        [
+          2,
+          2
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          12,
+          2
+        ]
+      ],
+      "ones": 39,
+      "period": 12,
+      "slots": 3,
+      "with_ranks": true
+    },
+    {
+      "kernel": 11,
+      "nonunits": [
+        [
+          3,
+          2
+        ]
+      ],
+      "ones": 17,
+      "period": 6,
+      "slots": 4,
+      "with_ranks": false
+    },
+    {
+      "kernel": 7,
+      "nonunits": [
+        [
+          3,
+          3
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "ones": 19,
+      "period": 6,
+      "slots": 4,
+      "with_ranks": true
+    },
+    {
+      "kernel": 13,
+      "nonunits": [
+        [
+          2,
+          7
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "ones": 24,
+      "period": 8,
+      "slots": 5,
+      "with_ranks": false
+    },
+    {
+      "kernel": 8,
+      "nonunits": [
+        [
+          2,
+          6
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          8,
+          2
+        ]
+      ],
+      "ones": 26,
+      "period": 8,
+      "slots": 5,
+      "with_ranks": true
+    },
+    {
+      "kernel": 14,
+      "nonunits": [
+        [
+          7,
+          16
+        ],
+        [
+          21,
+          1
+        ]
+      ],
+      "ones": 116,
+      "period": 21,
+      "slots": 6,
+      "with_ranks": false
+    },
+    {
+      "kernel": 8,
+      "nonunits": [
+        [
+          7,
+          20
+        ],
+        [
+          21,
+          3
+        ]
+      ],
+      "ones": 116,
+      "period": 21,
+      "slots": 6,
+      "with_ranks": true
+    },
+    {
+      "kernel": 47,
+      "nonunits": [
+        [
+          5,
+          9
+        ],
+        [
+          10,
+          4
+        ],
+        [
+          30,
+          3
+        ]
+      ],
+      "ones": 417,
+      "period": 60,
+      "slots": 7,
+      "with_ranks": false
+    },
+    {
+      "kernel": 40,
+      "nonunits": [
+        [
+          5,
+          11
+        ],
+        [
+          10,
+          4
+        ],
+        [
+          30,
+          3
+        ],
+        [
+          60,
+          2
+        ]
+      ],
+      "ones": 420,
+      "period": 60,
+      "slots": 7,
+      "with_ranks": true
+    },
+    {
+      "kernel": 61,
+      "nonunits": [
+        [
+          7,
+          9
+        ],
+        [
+          35,
+          18
+        ],
+        [
+          105,
+          3
+        ]
+      ],
+      "ones": 1799,
+      "period": 210,
+      "slots": 8,
+      "with_ranks": false
+    },
+    {
+      "kernel": 53,
+      "nonunits": [
+        [
+          7,
+          11
+        ],
+        [
+          35,
+          20
+        ],
+        [
+          105,
+          4
+        ],
+        [
+          210,
+          1
+        ]
+      ],
+      "ones": 1801,
+      "period": 210,
+      "slots": 8,
+      "with_ranks": true
+    },
+    {
+      "kernel": 7,
+      "nonunits": [
+        [
+          1113509674956668989037907205610844481,
+          21
+        ]
+      ],
+      "ones": 8908077399653351912303257644886755820,
+      "period": 1113509674956668989037907205610844481,
+      "slots": 7,
+      "with_ranks": false
+    },
+    {
+      "kernel": 0,
+      "nonunits": [
+        [
+          1113509674956668989037907205610844481,
+          28
+        ]
+      ],
+      "ones": 8908077399653351912303257644886755820,
+      "period": 1113509674956668989037907205610844481,
+      "slots": 7,
+      "with_ranks": true
+    }
+  ]
+}

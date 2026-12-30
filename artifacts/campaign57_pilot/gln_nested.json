@@ -1,0 +1,315 @@
+{
+  "controls": [
+    {
+      "infeasible_free": 0,
+      "infeasible_ranked": 1442,
+      "inputs": 2077,
+      "mass_limit": 3,
+      "orbits": 2,
+      "period": 1,
+      "repairs_by_omitting_nonnegative_ranks": 0,
+      "slots": 3
+    },
+    {
+      "infeasible_free": 0,
+      "infeasible_ranked": 274,
+      "inputs": 535,
+      "mass_limit": 4,
+      "orbits": 2,
+      "period": 2,
+      "repairs_by_omitting_nonnegative_ranks": 152,
+      "slots": 1
+    },
+    {
+      "infeasible_free": 0,
+      "infeasible_ranked": 113,
+      "inputs": 216,
+      "mass_limit": 5,
+      "orbits": 1,
+      "period": 2,
+      "repairs_by_omitting_nonnegative_ranks": 26,
+      "slots": 2
+    },
+    {
+      "infeasible_free": 0,
+      "infeasible_ranked": 1142,
+      "inputs": 1677,
+      "mass_limit": 4,
+      "orbits": 1,
+      "period": 2,
+      "repairs_by_omitting_nonnegative_ranks": 140,
+      "slots": 3
+    },
+    {
+      "infeasible_free": 432,
+      "infeasible_ranked": 1026,
+      "inputs": 1282,
+      "mass_limit": 4,
+      "orbits": 1,
+      "period": 3,
+      "repairs_by_omitting_nonnegative_ranks": 162,
+      "slots": 2
+    },
+    {
+      "infeasible_free": 264,
+      "infeasible_ranked": 386,
+      "inputs": 605,
+      "mass_limit": 5,
+      "orbits": 1,
+      "period": 4,
+      "repairs_by_omitting_nonnegative_ranks": 60,
+      "slots": 1
+    }
+  ],
+  "obstructions": [
+    {
+      "exhaustive_witnesses": 0,
+      "multiplier": 2,
+      "nodes": 298,
+      "period": 6,
+      "primes": [
+        2,
+        3
+      ],
+      "ranks": [
+        3,
+        6,
+        6,
+        5
+      ],
+      "readings": [
+        2,
+        4,
+        4,
+        2,
+        4,
+        4,
+        1,
+        4,
+        4,
+        3,
+        4,
+        4,
+        2,
+        4,
+        4,
+        2,
+        4,
+        4,
+        1,
+        4,
+        4,
+        3,
+        4,
+        4,
+        2,
+        4,
+        4,
+        2,
+        4,
+        4,
+        1,
+        4,
+        4,
+        3,
+        4,
+        4
+      ],
+      "scaled": [
+        [
+          0,
+          0,
+          3,
+          0,
+          2,
+          1
+        ],
+        [
+          3,
+          1,
+          3,
+          1,
+          3,
+          1
+        ],
+        [
+          1,
+          3,
+          1,
+          3,
+          1,
+          3
+        ],
+        [
+          0,
+          4,
+          1,
+          0,
+          2,
+          3
+        ]
+      ],
+      "signed": [
+        [
+          -1,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          1,
+          1
+        ]
+      ],
+      "slots": 3
+    },
+    {
+      "multiplier": 2,
+      "period": 12,
+      "primes": [
+        2,
+        3
+      ],
+      "ranks": [
+        6,
+        12,
+        12,
+        10,
+        0
+      ],
+      "slots": 4
+    },
+    {
+      "multiplier": 2,
+      "period": 18,
+      "primes": [
+        2,
+        3
+      ],
+      "ranks": [
+        9,
+        18,
+        18,
+        15
+      ],
+      "slots": 3
+    },
+    {
+      "multiplier": 2,
+      "period": 30,
+      "primes": [
+        2,
+        3
+      ],
+      "ranks": [
+        15,
+        30,
+        30,
+        25,
+        0,
+        0
+      ],
+      "slots": 5
+    },
+    {
+      "multiplier": 3,
+      "period": 15,
+      "primes": [
+        3,
+        5
+      ],
+      "ranks": [
+        11,
+        0,
+        15,
+        15,
+        0,
+        13
+      ],
+      "slots": 5
+    },
+    {
+      "multiplier": 3,
+      "period": 21,
+      "primes": [
+        3,
+        7
+      ],
+      "ranks": [
+        17,
+        0,
+        0,
+        21,
+        21,
+        0,
+        0,
+        19,
+        0
+      ],
+      "slots": 8
+    },
+    {
+      "multiplier": 5,
+      "period": 35,
+      "primes": [
+        5,
+        7
+      ],
+      "ranks": [
+        29,
+        0,
+        35,
+        0,
+        0,
+        35,
+        0,
+        31
+      ],
+      "slots": 7
+    },
+    {
+      "multiplier": 2,
+      "period": 70,
+      "primes": [
+        2,
+        5
+      ],
+      "ranks": [
+        49,
+        0,
+        70,
+        70,
+        0,
+        63,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "slots": 10
+    }
+  ]
+}
