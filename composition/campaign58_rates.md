@@ -81,3 +81,26 @@ Here $h_2$ is binary entropy. The channel characterization proves the required l
 Buy one uniformly chosen radius of three sites. Of the six free sites, omit a uniform entire radius with total probability $1/4$. Otherwise omit a uniform triple meeting both free radii. All such triples are noncollinear. A same-radius pair is available under two parents out of three. When available it is omitted with probability $1/8+(3/4)(3/18)=1/4$. An exceptional line always retains one cross pair. This pair is omitted with probability $(3/4)(4/18)=1/6$. Singletons follow from the same-radius cases and the whole-plane request is automatic.
 
 Therefore $g_x$ is $(2/3)(1/4)^\theta$ or $(1/6)^\theta$. Both are at least $(2/3)^{1-\theta}(1/6)^\theta$. This attains both individual count bounds in exponential rate. In both installations the operations and protection rules are fixed. The difference is which optimal completions can coexist under a common prefix when the sender is allowed a small overhead at the last date.
+
+## A small relative overhead still costs exponentially more
+
+The rate construction permits $6^n$ times a polynomial. Suppose instead $L_n\le(1+\eta)6^n$ on the Pappus installation. Even as $\eta\to0$, the early base must be at least $3^{2/3}>2$.
+
+Take independent uniform requests among the 18 lines. Fix all except coordinate $i$ and count leaves serving those fixed requests. At least six must remain, with expectation at most $L_n/6^{n-1}$ since each leaf covers at most three lines per coordinate. With probability at least $1-6\eta$ exactly six remain. On such a good slice the R and T partition of [the exact proof](campaign58_reverse.md#the-nine-site-comparison) is compulsory. The posterior request given a particular leaf on this slice is uniform over its three lines.
+
+Set $w=3^{2/3}$. For each coordinate parent assign the following weights on its possible good requests, zero elsewhere.
+
+* Give each pair on an intact radius weight $w$.
+* For occupancy $2,2,2$ give each exceptional line weight one.
+* For occupancy $3,2,1$ let $c$ be the singleton. A T triple uses two lines through $c$ and one other. Give the first kind weight $\alpha=2/3^{1/3}$ and the second kind $\beta=w/4$ whenever viable. There are at most three and four such lines respectively. Indeed among the six pairs across the first two radii, two already lie on lines through $c$.
+
+Total weight is at most $6w$, since $3\alpha+4\beta=3w$. On every good slice half the requests are served by R triples, and every T triple has weight product one since $\alpha^2\beta=1$. Thus conditional on a good slice the average log weight, using the assigned parent for each request, is $\tfrac12\log_2 w$. Nonnegativity of relative entropy against the normalized weights yields
+\[
+           H(X_i\mid P_i,\mathrm{good})\le\log_2(6\sqrt w).
+\]
+Here the weights depend on the parent, so averaging over slices needs no knowledge of the other requests at the receiver. Budget a binary indicator and the full $\log_2 18$ on the remaining slices. For $6\eta\le1/2$ the independent-coordinate bound gives
+\[
+ \frac{\log_2 E_n}n\ \ge\
+ (1-6\eta)\frac23\log_2 3-h_2(6\eta).
+\]
+The sharp price with vanishing relative overhead remains open. In particular exponential rates alone cannot answer whether a few extra late histories suffice.
