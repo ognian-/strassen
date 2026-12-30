@@ -10,11 +10,24 @@ from time import perf_counter
 from .fiftysix._output import render, report_json
 
 ARCHIVE = Path(__file__).resolve().parents[1] / "artifacts" / "campaign57"
+# These families split the proofs for a single receipt across several modules.
+HELPERS = frozenset(
+    {
+        "common",
+        "choicesbase",
+        "horizons_advice",
+        "horizons_geometry",
+        "horizons_levels",
+        "horizons_purchases",
+        "horizons_rank",
+    }
+)
 PANELS = tuple(
     sorted(
         f.stem
         for f in Path(__file__).with_name("fiftyseven").glob("*.py")
-        if not f.stem.startswith("_") and f.stem != "common"
+        if not f.stem.startswith(("_", "observations_", "rightsets_"))
+        and f.stem not in HELPERS
     )
 )
 

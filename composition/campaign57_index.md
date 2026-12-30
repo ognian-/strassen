@@ -1,0 +1,160 @@
+# Campaign LVII · Study index
+
+[Report](campaign57.md) · [Plan](campaign57_plan.md) · [Protocol](fiftyseven/protocol.md) · [Next scope](campaign58_plan.md)
+
+The discovery question runs across these studies. Use the [register](campaign57.md#recurring-results) for individual assignments, the [context index](context/driver/frontier.md) to vary an observation, and the [interactive atlas](context/README.md) to try the interventions. Each study is listed once by one possible point of entry. The original chapters retain their own dates, notation and open questions. Later improvements appear in the report.
+
+## Discovery and proof connections
+
+- [One comparison buys three decisions](campaign57_contextdate.md)
+- [Recovering geometry from the price of protection](campaign57_flatmenus.md)
+- [What the GLₙ formalization shares with our mathematics](campaign57_gln.md)
+
+## The 57 recurring assignments
+
+- [Campaign LVII · Which measurements can be shared?](campaign57_observations.md)
+- [LVII · Which observations still suffice after a change of customer?](campaign57_calibrations.md)
+- [Campaign LVII · Which later decisions does a stored observation support?](campaign57_choices.md)
+- [LVII · Which later action is the customer buying?](campaign57_rightsets.md)
+- [Movements, service and calibration under a late change](campaign57_movement.md)
+- [LVII · Which observation can still change a decision?](campaign57_horizons.md)
+
+## Decisions on a physical path
+
+- [Adding a third client changes 28 to four](campaign57_crossing.md)
+- [One lost reading moves the disclosure deadline](campaign57_erased.md)
+- [One lost reading moves the disclosure deadline](campaign57_warning.md)
+- [What an endpoint measurement buys instead of a suffix](campaign57_bankline.md)
+- [Correcting a loss without a date](campaign57_insured.md)
+- [A delay cost growing with the number of independent boards](campaign57_interleave.md)
+- [Two ends determine the cost of going home](campaign57_closing.md)
+- [Two usable origins cost exactly two moves](campaign57_origins.md)
+- [Three starts in the same 42 moves](campaign57_allreturns.md)
+- [A single starting point at twelve and two adjacent starts at fourteen](campaign57_earlycaps.md)
+- [Price a repair at the place it is needed](campaign57_redate.md)
+- [Can we remember two good bases and forget the route?](campaign57_ticket.md)
+- [Paying early saves exactly one edit on 31,881,600 starts](campaign57_allstart.md)
+- [Three order classes on one shortest compiler repair](campaign57_groups.md)
+- [Can it hurt to keep a position?](campaign57_stopped.md)
+- [A single missing parity on an unbounded family of directions](campaign57_wallpairs.md)
+- [Choosing the first order for a later replacement](campaign57_jointorders.md)
+
+## Matrix products, signed stock and integral pivots
+
+- [The first exterior signs of word 538](campaign57_exits.md)
+- [One exterior term never improves word 538](campaign57_onechoice.md)
+- [Exactly one date requires a third request](campaign57_outwalk.md)
+- [Reordering purchases a cheaper signed calendar on 506](campaign57_scans.md)
+- [Four copies with a singleton on each side](campaign57_scalarcells.md)
+- [Finishing the marked cases at dimension sum sixteen](campaign57_jointside.md)
+- [One mark, two scalar pairs and the exceptional circles](campaign57_freecells.md)
+- [Why an unmarked rectangle needs four invertible sign cells](campaign57_voidcells.md)
+- [The wire menu from three spares to six](campaign57_wirebills.md)
+- [Four spare coordinates with the geometry hidden](campaign57_fourbanks.md)
+- [Why even moving banks fail at five writes on the first alphabet](campaign57_readprivate.md)
+- [Exact capacity of one list after losing a row](campaign57_readbanks.md)
+- [Can a single physical edit realize the requested reading?](campaign57_northface.md)
+- [Buying two readings while retiring one](campaign57_puncture.md)
+- [How many phases must move to improve precision?](campaign57_ordermove.md)
+- [Repricing a 1,430-dimensional integral inverse after an exchange](campaign57_rebuilt.md)
+- [Can a square of physical readings recover the whole lattice?](campaign57_binthree.md)
+- [Escaping a local minimum of integral observations](campaign57_descent.md)
+- [A different checkpoint moves the obstruction](campaign57_basisstop.md)
+
+## What can a menu retain?
+
+- [What can one advance reading buy?](campaign57_display.md)
+- [What must a schedule retain about its partner?](campaign57_response.md)
+- [Who knows which cell will disappear?](campaign57_driftrescue.md)
+- [Reusing a marked suffix on three dates](campaign57_jointbank.md)
+- [One order maximizes cardinality at every quadratic rank](campaign57_cliquethree.md)
+- [Two cuts, three names and a movable observation](campaign57_readings.md)
+- [Intrinsic checks at equality and an integral loop](campaign57_readloop.md)
+- [When an extra lower marginal buys less than a mixed count](campaign57_moreaddresses.md)
+- [A delayed observation and a lost line](campaign57_postponed.md)
+- [Two central excursions and the price of reading their order](campaign57_sharedmotion.md)
+- [A different representative advances the first attainable date](campaign57_supply.md)
+- [Can an unnamed scalar be as useful as a dated one?](campaign57_sourcenames.md)
+- [Two ways an average can erase the eighth coefficient](campaign57_mixtures.md)
+- [Arbitrarily many lost dates, with an eventual exact travel price](campaign57_jointloss.md)
+- [When one high coefficient bound cannot be attained](campaign57_markcarry.md)
+- [Buying one log bit and choosing the entire mark schedule](campaign57_marktails.md)
+
+## First returns, operation links and Niven
+
+- [Can anonymous returns recover a calendar?](campaign57_calendar.md)
+- [A calendar with multiplication and no addition table](campaign57_names.md)
+- [Two forward cursors suffice for multiplication](campaign57_twolaps.md)
+- [The movement cost of naming the operation](campaign57_freecut.md)
+- [Closure using just the edge layers](campaign57_carried.md)
+- [Arbitrarily long addition diagrams through eight cycles](campaign57_skeleton.md)
+- [A gap near the largest prime visible with a bounded number of cycles](campaign57_gap.md)
+- [Correcting and extending the first even exception test](campaign57_omissions.md)
+- [Decide closure now, or install comparisons before seeing the support?](campaign57_fixedstars.md)
+- [Gluing paths, carrying the generator and finding the right observation](campaign57_interchange.md)
+- [The shortest directed cycle gives the first interaction](campaign57_turngirth.md)
+- [Releasing one exterior centre changes a prediction](campaign57_turnarchive.md)
+- [One lost return and a choice of two operations](campaign57_missed.md)
+- [Losing the origin removes 174 pairs and saves no sites](campaign57_freeprice.md)
+- [When all pairs can be told apart but a population cannot](campaign57_pintrees.md)
+- [Which observer agreement should the campaign try to preserve?](campaign57_niven.md)
+- [A knot comparison on a translated 30-clock](campaign57_nivenclock.md)
+- [An exact three-client deadline on the Niven walk](campaign57_nivenwalk.md)
+- [Buying both a displacement class and its rotation](campaign57_logturns.md)
+
+## Integer geometry and angular clocks
+
+- [Twenty-four narrow annuli survive any one loss](campaign57_slopebasis.md)
+- [Two marks, eight cycles and the first gap between simultaneous and forward addition](campaign57_slopepairs.md)
+- [The two clocks need different precisions](campaign57_contact.md)
+- [A million longer assignments challenge the exact moment test](campaign57_rayextension.md)
+- [The scaled wave loses on both new bands](campaign57_waveinside.md)
+- [Fourteen frequencies for two placements](campaign57_commonlist.md)
+- [When an angular clock can replace three faces](campaign57_scaledlag.md)
+- [How many pasts matter on the all-odd ray?](campaign57_rights.md)
+- [The site with a free interpolation coordinate can be skipped](campaign57_north.md)
+- [An exact dictionary for the five-ray polynomial question](campaign57_requesttypes.md)
+- [Travelling through every address of a signed incidence table](campaign57_pairpath.md)
+- [An odd trace can choose a sign and still charge the wrong map](campaign57_raykeys.md)
+- [The price of not knowing which elliptic leg moved](campaign57_jointlifts.md)
+- [A one-site change of seam distinguishes equal integer jets](campaign57_displaced.md)
+- [Two erased coefficients can expose the delayed lift](campaign57_twoholes.md)
+- [Two clocks exchange the hard phases](campaign57_jetrays.md)
+- [When a carry changes a whole evaluation lattice](campaign57_gainbox.md)
+- [The first power that sees the delay of a four-input carry](campaign57_gainprojection.md)
+
+## Moving centres, traces and periodic data
+
+- [Three phases suffice to attain the closed window bound](campaign57_thirdphase.md)
+- [Exactly how much of a closed polygon determines the whole lap](campaign57_windowbound.md)
+- [Identical sign and change powers, different compass means](campaign57_tenth.md)
+- [A uniform obstruction to cancellation at degree eight](campaign57_nocancel.md)
+- [Sending the compass words through the interlaced clock](campaign57_ringcompass.md)
+- [A sharp threefold improvement in both ring metrics](campaign57_armlimits.md)
+- [One reactive winding, 79 fixed at length 157](campaign57_reflected.md)
+- [Two changes to the optimal ellipse and an expansion to arbitrary fixed order](campaign57_profilegain.md)
+- [The smallest paid return can depend on two dates together](campaign57_sixturns.md)
+- [Three trace reversals on a single guarded cycle](campaign57_strideturns.md)
+- [Correcting a Gray bit can destroy the inverse](campaign57_grayjoint.md)
+- [An arbitrary second mark buys exactly one loop](campaign57_pinned.md)
+- [Paying for a turn cycle with the same signed sum](campaign57_stallring.md)
+- [Five missing dates can hide six positive paths to the same endpoint](campaign57_fivecuts.md)
+- [A displacement can first hide a different gap after ten known losses](campaign57_offsetloss.md)
+- [Four dates, a change of sign and a priced route](campaign57_fourmarks.md)
+- [An exclusion among the nine three-path palettes at 572](campaign57_bothends.md)
+
+## Physical placement and preview
+
+- [LVII · Seven names saved when the second centre arrives](campaign57_aheadsplit.md)
+- [LVII · An exact price for five simultaneous signed lifts](campaign57_signedcover.md)
+- [LVII · The equality that comes back to the wrong class](campaign57_turnglue.md)
+- [The first partial square and a minimum repair](campaign57_shellstep.md)
+- [Two spare rows on the ordered spiral](campaign57_shelltwo.md)
+- [Seventy-four sites per menu at eighteen steps](campaign57_threefold.md)
+- [Three menus cost 110 sites each at the first new failure](campaign57_coreprice.md)
+- [Four menus suffice at 21 steps](campaign57_sevenbank.md)
+- [Nine choices from the second threshold crossing](campaign57_ninecuts.md)
+- [Seven menus for every translate of a half-size hexagon](campaign57_hexrange.md)
+- [When one more byte is visible](campaign57_preview.md)
+- [When an editable suffix can keep paying for itself](campaign57_pending.md)
+- [Mixed-width preview and the cost of isolated nonzero bytes](campaign57_zerofour.md)

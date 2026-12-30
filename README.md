@@ -14,6 +14,21 @@ Every campaign report from LII onward ends with a
 
 ## Read first
 
+- [Geometry of Context](composition/context/README.md) drives the six investigations.
+  Try the [atlas](composition/context/atlas/atlas.html),
+  [representation experiments](composition/context/harmonics/index.html)
+  and [helper purchases under delayed disclosure](composition/context/driver/disclosure.html).
+  A [price table recovers the labelled geometry](composition/campaign57_flatmenus.md).
+  The smallest [menus for successive dates](composition/campaign57_contextdate.md)
+  can be incompatible.
+
+- [Campaign LVII](composition/campaign57.md) finds when a single loss
+  changes an optimal choice, extends the [polygon and Niven experiments](composition/campaign57_nivenwalk.md)
+  and traces the [GLₙ and Langlands connections](composition/campaign57_gln.md).
+  See the [verification protocol](composition/fiftyseven/protocol.md),
+  [research omissions](composition/campaign57.md#research-omissions-and-constraints)
+  and [Campaign LVIII scope](composition/campaign58_plan.md).
+
 - [Campaign LVI](composition/campaign56.md) identifies 2,688 shortest walks
   with the same missing parity. [All of them](composition/campaign56_highroute.md)
   can still switch to an optimal integral route after 28 swaps. None can
