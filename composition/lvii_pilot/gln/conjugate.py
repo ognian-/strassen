@@ -3,7 +3,7 @@
 from collections import Counter
 from hashlib import sha256
 from itertools import product
-from math import gcd
+from math import isqrt
 
 from .global_twists import AXES, gm, gp
 from .thin import cofactors
@@ -283,26 +283,35 @@ def exceptional(n):
 
 
 def price(a, b):
-    if b < a:
-        return price(b, a)
+    """Minimum fixed panel under the cofinite Gaussian contract."""
+    if min(a, b) < 1:
+        raise ValueError("the ranks must be positive")
+    a, b = sorted((a, b))
     if a == 1:
-        d = next((k for k in range(2, b) if b % k == 0), 0)
-        if b <= 11 or not d:
+        if b <= 11 or b in (15, 21, 25, 35, 49):
             return 3
-        if b % 2 == 0 or b >= 8 * d:
-            return 4
-        return None
-    if a == b == 2:
-        return 3
-    if a >= 6 or gcd(a, b) >= 3 or b >= 12 or (a == 3 and b >= 10):
-        return 4
-    return None
+        return 4 if any(b % k == 0 for k in range(2, isqrt(b) + 1)) else 3
+    if a == 2:
+        return 3 if b <= 7 or b in (9, 11) else 4
+    if a in (3, 4):
+        return 3 if (a, b) == (3, 4) or b in (5, 7) else 4
+    return 4
 
 
-def unresolved():
-    # For rank one, any still undecided composite b has smallest factor d
-    # satisfying d*d <= b < 8*d. Hence d <= 7 and b < 56.
-    return [[a, [b for b in range(a, 56) if price(a, b) is None]] for a in range(1, 6)]
+def resolved():
+    # The 29 residual cases after the uniform bounds, before using
+    # the conjugation-preserving lift and positive list constructions.
+    ranks = {
+        1: (15, 21, 25, 35, 49),
+        2: range(3, 12),
+        3: (4, 5, 7, 8),
+        4: (5, 6, 7, 9, 10, 11),
+        5: (6, 7, 8, 9, 11),
+    }
+    out = [[a, b, price(a, b)] for a, v in ranks.items() for b in v]
+    assert len(out) == 29 and all(price(b, a) == p in {3, 4} for a, b, p in out)
+    assert sum(p == 3 for _, _, p in out) == 17
+    return out
 
 
 def mult(c, h):
@@ -401,5 +410,5 @@ def run():
             eight(d, m) for d, m in [(3, 8), (3, 9), (5, 9), (7, 8), (11, 11)]
         ],
         "split_prime": evaluation(),
-        "unresolved": unresolved(),
+        "resolved": resolved(),
     }

@@ -36,8 +36,28 @@ class ConjugateTest(unittest.TestCase):
         self.assertEqual(c.price(1, 33), 4)
         self.assertEqual(c.price(1, 27), 4)
         self.assertEqual(c.eight(3, 9)["ranks"], [1, 27])
-        self.assertEqual(c.price(1, 15), None)
-        self.assertEqual(sum(len(b) for _, b in c.unresolved()), 29)
+        self.assertEqual(c.price(1, 15), 3)
+        self.assertEqual(len(c.resolved()), 29)
+        self.assertEqual(
+            [b for b in range(2, 18) if c.price(b, 2) == 3], [2, 3, 4, 5, 6, 7, 9, 11]
+        )
+        self.assertEqual([b for b in range(3, 18) if c.price(b, 3) == 3], [4, 5, 7])
+        self.assertEqual([b for b in range(4, 18) if c.price(b, 4) == 3], [5, 7])
+        self.assertTrue(
+            all(c.price(a, b) == 4 for a in range(5, 14) for b in range(5, 14))
+        )
+        with self.assertRaises(ValueError):
+            c.price(0, 5)
+
+    def test_thin_gaps(self):
+        # Independent check of the exceptions left by the two orbit bounds.
+        gaps = []
+        for b in range(12, 56):
+            d = next((k for k in range(2, b) if b % k == 0), 0)
+            if d > 2 and b < 8 * d:
+                gaps.append(b)
+        self.assertEqual(gaps, [15, 21, 25, 35, 49])
+        self.assertTrue(all(c.price(1, b) == 3 for b in gaps))
 
     def test_eisenstein(self):
         ii = (0, 1, 0, 0)

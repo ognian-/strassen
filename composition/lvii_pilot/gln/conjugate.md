@@ -23,28 +23,24 @@ The problem is motivated by [the two-character argument](https://github.com/cons
 
 **Results.** Two adaptive measurements are necessary and sufficient for all ranks. For a fixed panel the following table gives **minima**. Interchange the inputs so $a\le b$.
 
-| Ranks | Number fixed |
-|---|---:|
-| $a=1$ and either $b\le11$ or $b$ prime | 3 |
-| $a=b=2$ | 3 |
-| $a=1$ and $b$ even, $b\ge12$ | 4 |
-| $a=1$, $b$ odd with a divisor $d\ge3$ and $b/d\ge8$ | 4 |
-| $\gcd(a,b)\ge3$ | 4 |
-| $a,b\ge6$ | 4 |
-| $a\ge2,\ b\ge12$ | 4 |
-| $a=3,\ b\ge10$ | 4 |
+| Smaller rank $a$ | Larger ranks $b$ requiring exactly three fixed tests | All other $b\ge a$ |
+|---:|---|---:|
+| 1 | $b\le11$, every prime, and $15,21,25,35,49$ | 4 |
+| 2 | $2,3,4,5,6,7,9,11$ | 4 |
+| 3 | $4,5,7$ | 4 |
+| 4 | $5,7$ | 4 |
+| $\ge5$ | None | 4 |
 
-All these upper bounds can be achieved with finite-order testing characters. The remaining cases have bounds three and four. They form a finite list.
+Every upper bound permits finite-order probes. The group allowed for the *unknowns and the tests* matters. [Allow a fourth root of a particular angular ratio only to the observer](probe_space.md) and two fixed tests suffice. Give the same freedom to the inputs and the two-test obstruction returns.
 
-| $a$ | $b$ still undecided here |
-|---:|---|
-| 1 | 15, 21, 25, 35, 49 |
-| 2 | 3, 4, 5, 6, 7, 8, 9, 10, 11 |
-| 3 | 4, 5, 7, 8 |
-| 4 | 5, 6, 7, 9, 10, 11 |
-| 5 | 6, 7, 8, 9, 11 |
+### Proof map
 
-Indeed for $a=1$ a remaining composite must have smallest prime divisor $d$ with $d^2\le b<8d$. In these five cases [local measurements with unrelated labels](thin.md) already require four. The open question concerns the global conjugation constraint. In particular this is a distinction one can test without changing the rank.
+* [The uniform upper bounds](#finite-order-tests-suffice-for-this-global-contract) give two with feedback, four fixed, and the original three-test cases $(2,2)$ and $(1,b)$ for $b\le11$ or prime via [local results](thin.md). Two fixed tests always fail by the [argument below](#reading-characters-and-choosing-the-probes).
+* At rank one, the positive constructions below cost four when $b$ is even and at least twelve, or has an odd divisor $d\ge3$ with $b/d\ge8$. Any remaining composite above eleven has smallest prime divisor $d$ with $d^2\le b<8d$. The [cyclic layer proof](probe_thin.md) gives three at exactly the five additional ranks displayed. Each of the five needs four under [unrelated local labels](thin.md).
+* For the other three-test cases use [the lift preserving the involution](probe_lift.md). The [geometry of two projected minors](probe_geometry.md) covers $(2,b)$ through $b=7$, including the shared-factor case $b=6$. [Six projections and one derivative](probe_primary.md) give primary agreement at $(2,9),(2,11),(3,4),(3,5),(3,7),(4,5),(4,7)$. [The joint argument](probe_mixed.md) resolves how the different primes pair up. This proves equality of full labelled lists.
+* For four-test lower bounds with $a\ge2$ the uniform constructions below cover $\gcd(a,b)\ge3$, $a,b\ge6$, $b\ge12$ and $a=3,b\ge10$. [Five positive list constructions](positive_probes.md) complete the table by padding with pairs. The seeds $(2,8),(3,6),(4,4),(4,9),(5,5)$ cover respectively the remaining even second ranks at two, the odd first ranks against even ranks from six, even-even ranks from four, rank four against nine and eleven, and the odd-odd ranks from five.
+
+In the 29 pairs left after the uniform bounds, 17 require three and 12 require four. These are mathematical proofs with finite checks. No global query complexity claim for arbitrary cuspidal representations follows.
 
 ## Reading characters and choosing the probes
 
@@ -199,3 +195,5 @@ The [program](conjugate.py) takes the two **base** lists, generates the other la
 At the split prime $\pi=5+4i$ of norm 41 take the angular twists with powers $(0,0),(-1,-2),(-3,-1)$ of $\chi$. For the six-by-seven construction take a character of the norm modulo 13 sending $2$ to a primitive sixth root. Its cube gives $e$ and its square gives $u$. This works since $41\equiv2\bmod13$ and $2$ has order twelve. Here the two auxiliary characters are already independent because their orders are coprime. The [archive](../../../artifacts/campaign57_pilot/gln_conjugate.json) records the full polynomial comparison after clearing a common power of 41 on the roots. Arithmetic uses the integral basis $1,i,\omega,i\omega$, $\omega^2+\omega+1=0$. All three measured degree-168 polynomials agree. On **each** degree-42 labelled factor, 41 coefficients differ. The coefficient digests are for replay, with equality checked directly before recording them.
 
 The operational lesson for [search and acquisition](acquisition.md) is that requiring one global object changes the certificate for a lower bound. Four independent rows of local numbers would miss that obligation. The involution, the equality of multisets of entire characters and the common split-prime test are all checkable. In the opposite direction the earlier question of when to select a measurement gives an exact saving for these global examples. A single second twist chosen after the first observation suffices even where three fixed tests fail. Finding analogues for genuinely cuspidal data would require new information about their compatible twists and a substitute for the character-multiset decoder.
+
+Additional checks for the completed table are [positive inputs with their actual involutions](../../../artifacts/campaign57_pilot/gln_positive_probes.json), [the cofactor projections, triangle matchings, box and grids](../../../artifacts/campaign57_pilot/gln_probe_checks.json) and [the odd cycles](../../../artifacts/campaign57_pilot/gln_probe_cycles.json). [The cycle program](probe_cycles.py) tests 1,065 support and offset combinations by rational elimination and 1,050 nonconstant binary words with their clock offsets. It minimizes the coefficient mass needed for a common signed baseline, trying all overlapping relative translations and the disjoint case. This checks the small bounds independently of the case arguments.
