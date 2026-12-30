@@ -1,0 +1,17 @@
+# Tests of rights that remain usable · forecasts before calculation
+
+Use the LVII archived populations and movement costs below. Test an early action with its legal later actions, then forget a parent, date, label or position. The prediction concerns that specific forgetting, not universal simulation. Hold loading and immutable stock fixed unless the test varies them.
+
+* Two read-only points. Predict the two signed orders insufficient at mixed sum/product boundaries, even when both positions can be restarted. Keep 300/350 and the 35 populations. Price one movable position plus a paid reset separately on the anonymous grid. Predict a strict failure on a coupled observation.
+* Two coefficient erasures. Predict the full-information repair alphabet does not by itself guarantee one translation choice works on the first lossy quotient. Test the ordinary four-point exception and two successive zero writes including repeats with hidden and disclosed positions. Compare defect detection and full reconstruction.
+* Marks. Expect at least one of the opposing fifth reads 596/636 to lose its compulsory prefix on replanning at height 18. Compare unrestricted menus against both forced endings at zero and one receipt, charging replacements even at unused children.
+* Matrix. Expect peak 39 still obstructed at 20,23. Track reachability and actual right labels on the crossing, against the saved peak 40. Freeze client correlations before testing staged disclosure on 000. Test a genuine disclosed bit followed by complete disclosure against the two endpoint prices.
+* Rank nine. Predict 45 when no outgoing bit can be cancelled on 26, with 51 as control. Keep the two physical live positions. Test independent ten-column extensions by simultaneous linear readings before any lift and include a failed extension.
+* Steering. Predict a joint rule can buy a lock with four component attempts, still requiring a fallback at a lower reserve on actual advice tapes. Test missed single components and no free date counter.
+* Witness. Predict access to client and loss jointly after the first command reduces the active-game early alphabet. Charge dialogues and distinct commands as well as prefixes. Replay the six clients using the physical two-question menus.
+* Execution. Test duplicate service on eleven scheduled cuts at eight reads and three advice bits. Expect the 11/18 ambiguity has a measurable price despite free use of clean code distance. Contrast one permanent cut corruption.
+* Boolean windows only. Predict four reads fail under an unannounced lost reply even on the full support menu. Distinguish silence, wrong replies and repeated physical addresses. Test the old eight-stock tree.
+* EML. Predict the one-arm self-return barrier survives two replacements on the late narrow boards. Expect at least one cheaper relaxed alias than the old 14,051 on the unseeded board. Check complete transition compatibility or label the price a relaxation only.
+* Fold. Predict three mutable entries first support mixed three-member partial banks. Test the 25 histories including both same-letter extensions. Use the ordered deficit obstruction against four members.
+
+Return tests to the main two-date question must keep separate physical histories when a later choice cannot change the earlier action. Charges on marked retrieval, codewords, transition writes and live product steps have separate units. Claims are limited to stated finite populations and theorems with explicit hypotheses.

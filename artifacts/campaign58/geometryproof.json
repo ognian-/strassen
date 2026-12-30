@@ -1,0 +1,249 @@
+{
+  "names": ["ClosedImplications.SO.M.assembled_auxiliary_statement", "AdmissibleField.Cut.SO.M.s1", "AdmissibleClasses.T.step1G", "SolubleTowers.M.assembled_auxiliary_statement", "SolubleTowers.M.s1"],
+  "tables": {
+    "five": {
+      "values": {
+        "outcomes": [
+          {"edit": 0, "union": 377904, "separate": [243040, 249159, 121554, 371700, 377804], "shared_all": 121530, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 1, "union": 378017, "separate": [243054, 249263, 121554, 371700, 377804], "shared_all": 121432, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 2, "union": 378009, "separate": [243040, 249254, 121554, 371700, 377804], "shared_all": 121530, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 3, "union": 378032, "separate": [243054, 249180, 121554, 371700, 377804], "shared_all": 121432, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 4, "union": 378015, "separate": [243040, 249159, 121593, 371700, 377804], "shared_all": 121458, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 5, "union": 378017, "separate": [243054, 249263, 121593, 371700, 377804], "shared_all": 121458, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 6, "union": 378030, "separate": [243040, 249254, 121593, 371700, 377804], "shared_all": 121458, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 7, "union": 378032, "separate": [243054, 249180, 121593, 371700, 377804], "shared_all": 121458, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 8, "union": 378017, "separate": [243040, 249159, 121554, 371715, 377908], "shared_all": 121433, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 9, "union": 378016, "separate": [243054, 249263, 121554, 371715, 377908], "shared_all": 121432, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 10, "union": 378032, "separate": [243040, 249254, 121554, 371715, 377908], "shared_all": 121433, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 11, "union": 378031, "separate": [243054, 249180, 121554, 371715, 377908], "shared_all": 121432, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 12, "union": 378017, "separate": [243040, 249159, 121593, 371715, 377908], "shared_all": 121458, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 13, "union": 378008, "separate": [243054, 249263, 121593, 371715, 377908], "shared_all": 121569, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 14, "union": 378032, "separate": [243040, 249254, 121593, 371715, 377908], "shared_all": 121458, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 15, "union": 378023, "separate": [243054, 249180, 121593, 371715, 377908], "shared_all": 121569, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 16, "union": 378009, "separate": [243040, 249159, 121554, 371700, 377899], "shared_all": 121530, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 17, "union": 378032, "separate": [243054, 249263, 121554, 371700, 377899], "shared_all": 121432, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 18, "union": 377999, "separate": [243040, 249254, 121554, 371700, 377899], "shared_all": 121530, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 19, "union": 378022, "separate": [243054, 249180, 121554, 371700, 377899], "shared_all": 121432, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 20, "union": 378030, "separate": [243040, 249159, 121593, 371700, 377899], "shared_all": 121458, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 21, "union": 378032, "separate": [243054, 249263, 121593, 371700, 377899], "shared_all": 121458, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 22, "union": 378020, "separate": [243040, 249254, 121593, 371700, 377899], "shared_all": 121458, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 23, "union": 378022, "separate": [243054, 249180, 121593, 371700, 377899], "shared_all": 121458, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 24, "union": 378032, "separate": [243040, 249159, 121554, 371715, 377826], "shared_all": 121433, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 25, "union": 378031, "separate": [243054, 249263, 121554, 371715, 377826], "shared_all": 121432, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 26, "union": 378022, "separate": [243040, 249254, 121554, 371715, 377826], "shared_all": 121433, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 27, "union": 378021, "separate": [243054, 249180, 121554, 371715, 377826], "shared_all": 121432, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 28, "union": 378032, "separate": [243040, 249159, 121593, 371715, 377826], "shared_all": 121458, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 29, "union": 378023, "separate": [243054, 249263, 121593, 371715, 377826], "shared_all": 121569, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 30, "union": 378022, "separate": [243040, 249254, 121593, 371715, 377826], "shared_all": 121458, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 31, "union": 377926, "separate": [243054, 249180, 121593, 371715, 377826], "shared_all": 121569, "origins": [3, 2, 4, 24, 16]}
+        ],
+        "transitions": {
+          "changes": [[4, 2, 2], [9, 1, 2], [13, 8, 21], [18, 10, 15], [31, 87, 90]],
+          "paths": [
+            {"simultaneous": 1, "peak": 118, "path": [0, 2, 18, 19, 23, 31], "below": [0, 1, 2, 4, 5, 8, 9, 12, 13, 16, 18, 22]},
+            {"simultaneous": 2, "peak": 111, "path": [0, 4, 13, 31], "below": [0, 2, 16, 18]},
+            {"simultaneous": 3, "peak": 95, "path": [0, 18, 31], "below": [0]},
+            {"simultaneous": 4, "peak": 95, "path": [0, 18, 31], "below": [0]},
+            {"simultaneous": 5, "peak": 22, "path": [0, 31], "below": [0]}
+          ]
+        },
+        "mobius": [377904, 113, 105, -90, 111, -111, -90, 90, 113, -114, -90, 90, -111, 103, 90, -90, 105, -90, -115, 90, -90, 90, 90, -90, -90, 90, 90, -90, 90, -90, -90, 3],
+        "conditioned_pair_differences": [[0, 1, -90, 0], [0, 2, -111, -8], [0, 3, -114, -11], [0, 4, -90, 0], [1, 2, -90, 0], [1, 3, -90, 0], [1, 4, -115, -25], [2, 3, -111, -8], [2, 4, -90, 0], [3, 4, -90, 0]],
+        "least": [0]
+      },
+      "terms": {
+        "outcomes": [
+          {"edit": 0, "union": 383429, "separate": [246040, 252183, 122925, 377199, 383327], "shared_all": 122899, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 1, "union": 383542, "separate": [246054, 252287, 122925, 377199, 383327], "shared_all": 122801, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 2, "union": 383534, "separate": [246040, 252278, 122925, 377199, 383327], "shared_all": 122899, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 3, "union": 383557, "separate": [246054, 252204, 122925, 377199, 383327], "shared_all": 122801, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 4, "union": 383540, "separate": [246040, 252183, 122964, 377199, 383327], "shared_all": 122827, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 5, "union": 383542, "separate": [246054, 252287, 122964, 377199, 383327], "shared_all": 122827, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 6, "union": 383555, "separate": [246040, 252278, 122964, 377199, 383327], "shared_all": 122827, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 7, "union": 383557, "separate": [246054, 252204, 122964, 377199, 383327], "shared_all": 122827, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 8, "union": 383542, "separate": [246040, 252183, 122925, 377214, 383431], "shared_all": 122802, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 9, "union": 383541, "separate": [246054, 252287, 122925, 377214, 383431], "shared_all": 122801, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 10, "union": 383557, "separate": [246040, 252278, 122925, 377214, 383431], "shared_all": 122802, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 11, "union": 383556, "separate": [246054, 252204, 122925, 377214, 383431], "shared_all": 122801, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 12, "union": 383542, "separate": [246040, 252183, 122964, 377214, 383431], "shared_all": 122827, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 13, "union": 383533, "separate": [246054, 252287, 122964, 377214, 383431], "shared_all": 122938, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 14, "union": 383557, "separate": [246040, 252278, 122964, 377214, 383431], "shared_all": 122827, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 15, "union": 383548, "separate": [246054, 252204, 122964, 377214, 383431], "shared_all": 122938, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 16, "union": 383534, "separate": [246040, 252183, 122925, 377199, 383422], "shared_all": 122899, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 17, "union": 383557, "separate": [246054, 252287, 122925, 377199, 383422], "shared_all": 122801, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 18, "union": 383524, "separate": [246040, 252278, 122925, 377199, 383422], "shared_all": 122899, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 19, "union": 383547, "separate": [246054, 252204, 122925, 377199, 383422], "shared_all": 122801, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 20, "union": 383555, "separate": [246040, 252183, 122964, 377199, 383422], "shared_all": 122827, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 21, "union": 383557, "separate": [246054, 252287, 122964, 377199, 383422], "shared_all": 122827, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 22, "union": 383545, "separate": [246040, 252278, 122964, 377199, 383422], "shared_all": 122827, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 23, "union": 383547, "separate": [246054, 252204, 122964, 377199, 383422], "shared_all": 122827, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 24, "union": 383557, "separate": [246040, 252183, 122925, 377214, 383349], "shared_all": 122802, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 25, "union": 383556, "separate": [246054, 252287, 122925, 377214, 383349], "shared_all": 122801, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 26, "union": 383547, "separate": [246040, 252278, 122925, 377214, 383349], "shared_all": 122802, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 27, "union": 383546, "separate": [246054, 252204, 122925, 377214, 383349], "shared_all": 122801, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 28, "union": 383557, "separate": [246040, 252183, 122964, 377214, 383349], "shared_all": 122827, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 29, "union": 383548, "separate": [246054, 252287, 122964, 377214, 383349], "shared_all": 122938, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 30, "union": 383547, "separate": [246040, 252278, 122964, 377214, 383349], "shared_all": 122827, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 31, "union": 383451, "separate": [246054, 252204, 122964, 377214, 383349], "shared_all": 122938, "origins": [3, 2, 4, 24, 16]}
+        ],
+        "transitions": {
+          "changes": [[4, 2, 2], [9, 1, 2], [13, 8, 21], [18, 10, 15], [31, 87, 90]],
+          "paths": [
+            {"simultaneous": 1, "peak": 118, "path": [0, 2, 18, 19, 23, 31], "below": [0, 1, 2, 4, 5, 8, 9, 12, 13, 16, 18, 22]},
+            {"simultaneous": 2, "peak": 111, "path": [0, 4, 13, 31], "below": [0, 2, 16, 18]},
+            {"simultaneous": 3, "peak": 95, "path": [0, 18, 31], "below": [0]},
+            {"simultaneous": 4, "peak": 95, "path": [0, 18, 31], "below": [0]},
+            {"simultaneous": 5, "peak": 22, "path": [0, 31], "below": [0]}
+          ]
+        },
+        "mobius": [383429, 113, 105, -90, 111, -111, -90, 90, 113, -114, -90, 90, -111, 103, 90, -90, 105, -90, -115, 90, -90, 90, 90, -90, -90, 90, 90, -90, 90, -90, -90, 3],
+        "conditioned_pair_differences": [[0, 1, -90, 0], [0, 2, -111, -8], [0, 3, -114, -11], [0, 4, -90, 0], [1, 2, -90, 0], [1, 3, -90, 0], [1, 4, -115, -25], [2, 3, -111, -8], [2, 4, -90, 0], [3, 4, -90, 0]],
+        "least": [0]
+      },
+      "packages": {
+        "outcomes": [
+          {"edit": 0, "union": 386190, "separate": [247948, 254128, 124197, 379923, 386088], "shared_all": 124171, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 1, "union": 386304, "separate": [247962, 254233, 124197, 379923, 386088], "shared_all": 124072, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 2, "union": 386296, "separate": [247948, 254224, 124197, 379923, 386088], "shared_all": 124171, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 3, "union": 386319, "separate": [247962, 254149, 124197, 379923, 386088], "shared_all": 124072, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 4, "union": 386302, "separate": [247948, 254128, 124236, 379923, 386088], "shared_all": 124098, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 5, "union": 386304, "separate": [247962, 254233, 124236, 379923, 386088], "shared_all": 124098, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 6, "union": 386317, "separate": [247948, 254224, 124236, 379923, 386088], "shared_all": 124098, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 7, "union": 386319, "separate": [247962, 254149, 124236, 379923, 386088], "shared_all": 124098, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 8, "union": 386304, "separate": [247948, 254128, 124197, 379938, 386193], "shared_all": 124073, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 9, "union": 386303, "separate": [247962, 254233, 124197, 379938, 386193], "shared_all": 124072, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 10, "union": 386319, "separate": [247948, 254224, 124197, 379938, 386193], "shared_all": 124073, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 11, "union": 386318, "separate": [247962, 254149, 124197, 379938, 386193], "shared_all": 124072, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 12, "union": 386304, "separate": [247948, 254128, 124236, 379938, 386193], "shared_all": 124098, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 13, "union": 386295, "separate": [247962, 254233, 124236, 379938, 386193], "shared_all": 124210, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 14, "union": 386319, "separate": [247948, 254224, 124236, 379938, 386193], "shared_all": 124098, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 15, "union": 386310, "separate": [247962, 254149, 124236, 379938, 386193], "shared_all": 124210, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 16, "union": 386296, "separate": [247948, 254128, 124197, 379923, 386184], "shared_all": 124171, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 17, "union": 386319, "separate": [247962, 254233, 124197, 379923, 386184], "shared_all": 124072, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 18, "union": 386286, "separate": [247948, 254224, 124197, 379923, 386184], "shared_all": 124171, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 19, "union": 386309, "separate": [247962, 254149, 124197, 379923, 386184], "shared_all": 124072, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 20, "union": 386317, "separate": [247948, 254128, 124236, 379923, 386184], "shared_all": 124098, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 21, "union": 386319, "separate": [247962, 254233, 124236, 379923, 386184], "shared_all": 124098, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 22, "union": 386307, "separate": [247948, 254224, 124236, 379923, 386184], "shared_all": 124098, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 23, "union": 386309, "separate": [247962, 254149, 124236, 379923, 386184], "shared_all": 124098, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 24, "union": 386319, "separate": [247948, 254128, 124197, 379938, 386110], "shared_all": 124073, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 25, "union": 386318, "separate": [247962, 254233, 124197, 379938, 386110], "shared_all": 124072, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 26, "union": 386309, "separate": [247948, 254224, 124197, 379938, 386110], "shared_all": 124073, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 27, "union": 386308, "separate": [247962, 254149, 124197, 379938, 386110], "shared_all": 124072, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 28, "union": 386319, "separate": [247948, 254128, 124236, 379938, 386110], "shared_all": 124098, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 29, "union": 386310, "separate": [247962, 254233, 124236, 379938, 386110], "shared_all": 124210, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 30, "union": 386309, "separate": [247948, 254224, 124236, 379938, 386110], "shared_all": 124098, "origins": [3, 2, 4, 24, 16]},
+          {"edit": 31, "union": 386212, "separate": [247962, 254149, 124236, 379938, 386110], "shared_all": 124210, "origins": [3, 2, 4, 24, 16]}
+        ],
+        "transitions": {
+          "changes": [[4, 2, 2], [9, 1, 2], [13, 8, 21], [18, 10, 15], [31, 88, 91]],
+          "paths": [
+            {"simultaneous": 1, "peak": 119, "path": [0, 2, 18, 19, 23, 31], "below": [0, 1, 2, 4, 5, 8, 9, 12, 13, 16, 18, 22]},
+            {"simultaneous": 2, "peak": 112, "path": [0, 4, 13, 31], "below": [0, 2, 16, 18]},
+            {"simultaneous": 3, "peak": 96, "path": [0, 18, 31], "below": [0]},
+            {"simultaneous": 4, "peak": 96, "path": [0, 18, 31], "below": [0]},
+            {"simultaneous": 5, "peak": 22, "path": [0, 31], "below": [0]}
+          ]
+        },
+        "mobius": [386190, 114, 106, -91, 112, -112, -91, 91, 114, -115, -91, 91, -112, 104, 91, -91, 106, -91, -116, 91, -91, 91, 91, -91, -91, 91, 91, -91, 91, -91, -91, 3],
+        "conditioned_pair_differences": [[0, 1, -91, 0], [0, 2, -112, -8], [0, 3, -115, -11], [0, 4, -91, 0], [1, 2, -91, 0], [1, 3, -91, 0], [1, 4, -116, -25], [2, 3, -112, -8], [2, 4, -91, 0], [3, 4, -91, 0]],
+        "least": [0]
+      }
+    },
+    "g1": {
+      "values": {
+        "outcomes": [{"edit": 0, "union": 121311, "separate": [121311], "shared_all": 121311, "origins": [1]}, {"edit": 1, "union": 121501, "separate": [121501], "shared_all": 121501, "origins": [1]}],
+        "transitions": {"changes": [[1, 11, 201]], "paths": [{"simultaneous": 1, "peak": 190, "path": [0, 1], "below": [0]}]},
+        "mobius": [121311, 190],
+        "conditioned_pair_differences": [],
+        "least": [0]
+      },
+      "terms": {
+        "outcomes": [{"edit": 0, "union": 122680, "separate": [122680], "shared_all": 122680, "origins": [1]}, {"edit": 1, "union": 122870, "separate": [122870], "shared_all": 122870, "origins": [1]}],
+        "transitions": {"changes": [[1, 11, 201]], "paths": [{"simultaneous": 1, "peak": 190, "path": [0, 1], "below": [0]}]},
+        "mobius": [122680, 190],
+        "conditioned_pair_differences": [],
+        "least": [0]
+      },
+      "packages": {
+        "outcomes": [{"edit": 0, "union": 123951, "separate": [123951], "shared_all": 123951, "origins": [1]}, {"edit": 1, "union": 124142, "separate": [124142], "shared_all": 124142, "origins": [1]}],
+        "transitions": {"changes": [[1, 11, 202]], "paths": [{"simultaneous": 1, "peak": 191, "path": [0, 1], "below": [0]}]},
+        "mobius": [123951, 191],
+        "conditioned_pair_differences": [],
+        "least": [0]
+      }
+    },
+    "qb": {
+      "values": {
+        "outcomes": [{"edit": 0, "union": 127437, "separate": [127437], "shared_all": 127437, "origins": [1]}, {"edit": 1, "union": 127664, "separate": [127664], "shared_all": 127664, "origins": [1]}],
+        "transitions": {"changes": [[1, 9, 236]], "paths": [{"simultaneous": 1, "peak": 227, "path": [0, 1], "below": [0]}]},
+        "mobius": [127437, 227],
+        "conditioned_pair_differences": [],
+        "least": [0]
+      },
+      "terms": {
+        "outcomes": [{"edit": 0, "union": 128761, "separate": [128761], "shared_all": 128761, "origins": [1]}, {"edit": 1, "union": 128988, "separate": [128988], "shared_all": 128988, "origins": [1]}],
+        "transitions": {"changes": [[1, 9, 236]], "paths": [{"simultaneous": 1, "peak": 227, "path": [0, 1], "below": [0]}]},
+        "mobius": [128761, 227],
+        "conditioned_pair_differences": [],
+        "least": [0]
+      },
+      "packages": {
+        "outcomes": [{"edit": 0, "union": 130212, "separate": [130212], "shared_all": 130212, "origins": [1]}, {"edit": 1, "union": 130440, "separate": [130440], "shared_all": 130440, "origins": [1]}],
+        "transitions": {"changes": [[1, 9, 237]], "paths": [{"simultaneous": 1, "peak": 228, "path": [0, 1], "below": [0]}]},
+        "mobius": [130212, 228],
+        "conditioned_pair_differences": [],
+        "least": [0]
+      }
+    },
+    "s1": {
+      "values": {
+        "outcomes": [{"edit": 0, "union": 128703, "separate": [128703], "shared_all": 128703, "origins": [1]}, {"edit": 1, "union": 128886, "separate": [128886], "shared_all": 128886, "origins": [1]}],
+        "transitions": {"changes": [[1, 10, 193]], "paths": [{"simultaneous": 1, "peak": 183, "path": [0, 1], "below": [0]}]},
+        "mobius": [128703, 183],
+        "conditioned_pair_differences": [],
+        "least": [0]
+      },
+      "terms": {
+        "outcomes": [{"edit": 0, "union": 130148, "separate": [130148], "shared_all": 130148, "origins": [1]}, {"edit": 1, "union": 130331, "separate": [130331], "shared_all": 130331, "origins": [1]}],
+        "transitions": {"changes": [[1, 10, 193]], "paths": [{"simultaneous": 1, "peak": 183, "path": [0, 1], "below": [0]}]},
+        "mobius": [130148, 183],
+        "conditioned_pair_differences": [],
+        "least": [0]
+      },
+      "packages": {
+        "outcomes": [{"edit": 0, "union": 131681, "separate": [131681], "shared_all": 131681, "origins": [1]}, {"edit": 1, "union": 131865, "separate": [131865], "shared_all": 131865, "origins": [1]}],
+        "transitions": {"changes": [[1, 10, 194]], "paths": [{"simultaneous": 1, "peak": 184, "path": [0, 1], "below": [0]}]},
+        "mobius": [131681, 184],
+        "conditioned_pair_differences": [],
+        "least": [0]
+      }
+    },
+    "tpu": {
+      "values": {
+        "outcomes": [{"edit": 0, "union": 371730, "separate": [371730], "shared_all": 371730, "origins": [1]}, {"edit": 1, "union": 371745, "separate": [371745], "shared_all": 371745, "origins": [1]}],
+        "transitions": {"changes": [[1, 98, 113]], "paths": [{"simultaneous": 1, "peak": 15, "path": [0, 1], "below": [0]}]},
+        "mobius": [371730, 15],
+        "conditioned_pair_differences": [],
+        "least": [0]
+      },
+      "terms": {
+        "outcomes": [{"edit": 0, "union": 377230, "separate": [377230], "shared_all": 377230, "origins": [1]}, {"edit": 1, "union": 377245, "separate": [377245], "shared_all": 377245, "origins": [1]}],
+        "transitions": {"changes": [[1, 98, 113]], "paths": [{"simultaneous": 1, "peak": 15, "path": [0, 1], "below": [0]}]},
+        "mobius": [377230, 15],
+        "conditioned_pair_differences": [],
+        "least": [0]
+      },
+      "packages": {
+        "outcomes": [{"edit": 0, "union": 379954, "separate": [379954], "shared_all": 379954, "origins": [1]}, {"edit": 1, "union": 379969, "separate": [379969], "shared_all": 379969, "origins": [1]}],
+        "transitions": {"changes": [[1, 99, 114]], "paths": [{"simultaneous": 1, "peak": 15, "path": [0, 1], "below": [0]}]},
+        "mobius": [379954, 15],
+        "conditioned_pair_differences": [],
+        "least": [0]
+      }
+    }
+  },
+  "interrupted": {"both": 350000, "five": 120000, "g1": 100000, "qb": 120000, "realperiod": 50000, "tpu": 160000, "tpualt": 60000},
+  "selection_names": ["qbalt", "joint", "intersection"],
+  "intersection": [89053, 140228]
+}

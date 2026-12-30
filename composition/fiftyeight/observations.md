@@ -1,0 +1,19 @@
+# Campaign LVIII · Forecasts for paid observations
+
+[Lead](../campaign58_plan.md) · [Stable contexts](../context/README.md) · [Last controls](../campaign57_observations.md)
+
+Set before opening the new outcomes. Preserve the earlier legal observations and compare separately with each stated change. The lead asks when a first message can still be refined optimally. I expect the largest surprises when a seemingly cheap merger leaves no common future act.
+
+* **faces**. On the two-return Busy winner at $f=14/13$, a third return should remove the middle two-start region at unit return cap. Try variable $f,D$ against both original and revised outside quotes. Reverse the comparison with First at the identical legality caps.
+* **harmonics**. The remaining two seven-bit prices should exceed 968 by the parity gap. Seek a common-map obstruction stronger than residue XOR for the 42 shifts, checking all eight labels, the two tight B spectra and increments of the 440-case map. Keep any bounded class explicit.
+* **paths**. An open region of the six-bit mixed law should follow from the crossed balls at changed protection prices. Compare geometric capacity and actual split placement and return a second transverse test to the equality family.
+* **digits**. I expect the omitted-26 branch survives the existing linear tests longer than both individual counts. Check integer lifts and support, the one-bit inverse extension boundary, dense versus compressed controller storage and whether persistent ceiling eight allows improving the clean average on the 20 B inputs. Keep the 225–623 bracket gated by full replay.
+* **rdic**. A four-edge star swap should survive some pair menus but fail once enough four-sets are retained. Try a general bound using the exact positivity constraints. Use actual five-edit addresses and local menus to compare a retained controller bit with a controller writing at the read.
+* **union**. Marginal slopes do not suffice for hidden simultaneous penalties. Compare alternate release timings, 37 earlier cases and literal coalitions on AB boards. Test the first common receiver prefixes with both movement and name prices.
+* **incidence**. Two noisy group tests should change linear depth into a bounded-depth decision. Try the urgent family with honest, spent and final altered replies. Keep independent and physical prices distinct.
+* **exchange**. Many of the 28 previously omitted labels may lack any certificate even at a useful depth for training. Fit without each held graph, preserve actual distinct path, label, half, residue, order, fees and one replacement. Seek evidence for an impossible decision versus mere failure of the first menu.
+* **transport**. At a positive poll fee I expect a threshold in the ratio of rare requests. Compare positive-only billing, dense and sparse quotas with actual tariffs and lock dates. Return any crossover to the repeated receiver.
+* **lifts**. The second-best exchange rectangle should yield a stronger obstruction than degree by itself. Test stars and the clique or small cycle, retaining private deletions, and return a constrained loss to the three-root physical gate.
+* **integer questions 4–5**. Compare the four residue ray at unchanged and changed seam and guard, then at changed clipping tolerance, using strict endpoints. I expect a legal successor change earlier than a rounding change on some cylinder. On the 25 cuts at radii 5 and 6 I expect an early mean-optimal message to need a split before the final disclosure. Retain the actual north erasure, precision, degree, physical edits and whole receiver. Return a checked filter to a four-input digit board.
+
+Each is a forecast, with lower and upper evidence to be distinguished explicitly. Thermal pacing makes prior full native timings controls and restricts fresh expensive search. Analytical reductions and literal small cross-checks take precedence.
