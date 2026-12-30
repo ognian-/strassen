@@ -1,0 +1,3 @@
+# Priority comparisons after an ordinary installation
+
+Use one of the 450 vertices, fix a leading accepted basis, and vary its order. Record every delayed price for a stated family of vulnerabilities. I expect the full schedule through commitment six needs 15 installed comparisons within a basis or ten adaptive ones. Test if any building set retaining the original compatibility of singleton faces can support that readout. Relax this to vulnerable sets of exactly two. I predict at least one of the 75 bases still needs all 15 installed comparisons. Charge a separately timed maximum request on the chosen basis as one higher-arity observation and compare the answers. Keep the two marked orders from LVII and compare two paths around a four-block pentagon.

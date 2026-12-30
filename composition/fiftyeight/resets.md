@@ -1,0 +1,3 @@
+# Can a braid relation change an origin?
+
+Freeze the two achieved low-cap tours (12 and 13) and the two-start tour with peak 14. For each, allow commuting disjoint and nonopposite swaps as in LVII, then try a **single** braid move anywhere it can be exposed in that order. Charge the actual new rows. I predict at least one such flip retains the identity endpoint and loses full rational rank. Check both directions by allowing either side of the relation, then enumerate every possible origin for the changed traces that retain full service, even when a particular written representative fails the height bound. Require a real cut, nonadjacent calendar dates and a changed physical starting order. This finite hypothesis deliberately leaves unrelated event orders open.

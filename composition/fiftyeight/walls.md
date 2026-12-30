@@ -1,0 +1,3 @@
+# Reachability trials
+
+Resume the open cap-eleven length-35 rational test, closed cap-eleven length-42 rational test and the six-step common prefix at one excess. The earlier attempts left no negative conclusion. Retain the original native algorithms on these three for a common initial budget of 40 million visits each. Log the full answer or stopped count, and use any observed behaviour for designing stronger bounds. This is a feasibility pilot and cannot exclude a price unless the traversal finishes. Seek a unit improvement on at least one early cap by using new ways of rearranging an existing witness. Keep physical cuts and check every intermediate height.
