@@ -72,8 +72,8 @@ Use **one common rotation** on all legs. In any row below let $d_n$ be the ambie
 | Operation | $d_n$ | $s_n$ |
 |---|---:|---|
 | Tensor power | $22^n$ | $f^n$ |
-| Exterior power | $\binom{22}n$ | $[z^n](1+z)^f(1+z^3)^a$ |
-| Symmetric power | $\binom{21+n}n$ | $[z^n](1-z)^{-f}(1-z^3)^{-a}$ |
+| Exterior power | $\binom{22}n$ | $[z^n]\,(1+z)^f(1+z^3)^a$ |
+| Symmetric power | $\binom{21+n}n$ | $[z^n]\,(1-z)^{-f}(1-z^3)^{-a}$ |
 
 The basis words, subsets and multisets have orbits of size one or three. Fixed exterior subsets contain complete triples and each such permutation is even. For any exterior orbit of length three the signs have product one and can be removed by basis signs. This recovers the [signed subset observation](cycles.md) in a different problem. Since the integral norm again has Smith factors dividing three, the local basis is sufficient.
 

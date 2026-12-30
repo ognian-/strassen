@@ -46,7 +46,7 @@ Here is why one $a$ meets all these requirements. Grow a product one rival at a 
 
 Consequently
 \[
- X_i(x) = \big[\lambda_i(a)^{-1}P_J(X)(a)\big](x).              \tag{3}
+ X_i(x) = \big[\lambda_i(a)^{-1}P_J(X)(a)\big]\!(x).              \tag{3}
 \]
 This choice of $a$ may depend on the table and on $x$. It proves uniqueness even with all twists restricted to be good on $T$, by applying it to the difference of two candidates. It proves positivity if all packets are positive. If the packet is spherical at $w$ for every twist good at $w$, compare $X$ and $(F_w X_i)_i$ on those twists. The projections commute with good shifts, so uniqueness proves $F_w X_i=X_i$. These are [separate Lean lemmas](group_ring/Separate.lean).
 

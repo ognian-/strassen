@@ -125,7 +125,7 @@ for points $(i,x),(j,y)$. If one point is the centre send the other point's line
    \]
    No slice can be constant. If $M$ is invertible this forces $a=b=0$. If $\operatorname{rank}M=r<3$, then $a,b$ lie outside the respective column and row spaces, since every vector in those images has a nonzero preimage. Independent invertible changes of the two bases preserve incidence with the inverse-transpose changes on points. Choose the first $r$ basis vectors in the coefficient spaces to give a rank decomposition of $M$, then take $a,b$ themselves as the next vectors. Swapping the two encoders removes $c$. The four representatives are
    \[
-     \sum_{i=1}^{r}u_i v_i+[r<3](u_{r+1}+v_{r+1})
+     \sum_{i=1}^{r}u_i v_i+[r<3]\,(u_{r+1}+v_{r+1})
    \]
    with the extra term omitted at full rank.
 3. For each representative, connect two point pairs if some line pair allocated to the same encoder contains both. The [four explicit ten-cliques](../../../artifacts/campaign57_pilot/gln_flags.json) use the zero class at ranks $0,1,2$ and the one class at rank $3$. Each of the 45 edges in each list has a directly checkable incidence witness. Ten distinct colours would be necessary. This argument allows arbitrary mixing inside the two encoders.

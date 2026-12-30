@@ -113,8 +113,8 @@ def requests(a):
     )
 
 
-def parse(path, a):
-    """Retain the complete induced value graph from the named roots to the tests."""
+def parsed_rows(path, a):
+    """Read and validate a graph from reach --routes, preserving request order."""
     names, graph, primary, probes = {}, {}, [], []
     with path.open() as f:
         for row in f:
@@ -135,14 +135,20 @@ def parse(path, a):
                 assert i == a["counts"]["declarations"]
             else:
                 raise ValueError(k)
-    roots = a["public"] + [i for i in a["controls"] if i in a["roots"]]
-    assert [a["roots"][k]["id"] for k in roots] == primary
-    assert [a["clients"][k]["id"] for k in TESTS] == probes
     for i in primary + probes:
         graph.setdefault(i, ())
     assert graph.keys() == names.keys() and all(
         v in names for row in graph.values() for v in row
     )
+    return graph, names, primary, probes
+
+
+def parse(path, a):
+    """Retain the complete induced value graph from the named roots to the tests."""
+    graph, names, primary, probes = parsed_rows(path, a)
+    roots = a["public"] + [i for i in a["controls"] if i in a["roots"]]
+    assert [a["roots"][k]["id"] for k in roots] == primary
+    assert [a["clients"][k]["id"] for k in TESTS] == probes
     return (
         graph,
         names,

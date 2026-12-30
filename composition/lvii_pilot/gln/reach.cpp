@@ -3,6 +3,7 @@
 // P marks a probe for which shortest paths are also requested.
 // Use --pick for the separate operation of choosing whole declaration
 // records for the independent checker. This is not a term-reach statistic.
+// Use --contexts to stop paths at up to six named theorem applications.
 // c++ -std=c++20 -O2 reach.cpp -o reach
 #include <algorithm>
 #include <array>
@@ -343,22 +344,11 @@ class Graph {
     // zero or more ctors, and one or more recs. Keep each such record and
     // all quotient primitives whole. prune.cpp verifies indivisibility
     // directly against the JSON, including the precise record boundaries.
-    void pick(const char *file) {
-        request(file);
-        check(probe_names.empty(), "probes in selection");
-        load();
-        for (auto &[n, i] : need)
-            check(i, "missing selection");
-        std::vector<U> queue, group(rows.size());
+    std::vector<U> packages() const {
+        std::vector<U> group(rows.size());
         U first = 0, q = 0;
         auto classify = [&](U i) -> const string & { return tags[rows[i].tag]; };
         auto join = [&](U a, U b) { std::swap(group[a], group[b]); };
-        auto include = [&](U i) {
-            if (!saved[i]) {
-                saved[i] = 1;
-                queue.push_back(i);
-            }
-        };
         bool rec = false;
         for (U i = 1; i < rows.size(); ++i) {
             auto &k = classify(i);
@@ -381,10 +371,102 @@ class Graph {
                     join(q, i);
                 q = i;
             }
-            if (vis[i].value || vis[i].type)
-                include(i);
         }
         check(!first || rec, "truncated inductive");
+        return group;
+    }
+
+    // Freeze a small set of call sites. Bits 56..61 describe reachability
+    // starting at a frozen site and stopping at the next one. Lower bits
+    // start at requested roots. Bits 62,63 still denote the two batches.
+    // The three columns follow values, arbitrary term edges and whole
+    // declaration packages, respectively. All edges have unit capacity here
+    // in the sense that their multiplicities are immaterial.
+    void contexts(const char *file) {
+        request(file);
+        check(root_names.size() <= 56 && !probe_names.empty() &&
+              probe_names.size() <= 6, "context mask overflow");
+        load();
+        for (auto &[n, i] : need)
+            check(i, "missing context");
+        auto group = packages();
+        constexpr Mask internal = (bit(62) - 1) ^ (bit(56) - 1);
+        using Reach = std::array<Mask, 3>;
+        std::vector<Reach> masks(rows.size());
+        for (U i = 1; i < rows.size(); ++i)
+            masks[i].fill(vis[i].value);
+        for (U k = 0; k < probe_names.size(); ++k) {
+            U i = need.at(probe_names[k]);
+            check(tags[rows[i].tag] == "thm", "only cut at theorems");
+            check(!(masks[i][0] & internal), "duplicate context");
+            saved[i] = k + 1;
+            for (auto &a : masks[i])
+                a |= bit(56 + k);
+        }
+        bool again;
+        do {
+            again = false;
+            for (U i = small(rows.size()) - 1; i; --i) {
+                auto src = masks[i];
+                if (!src[2])
+                    continue;
+                if (saved[i])
+                    src.fill(bit(55 + saved[i]));
+                auto &r = rows[i];
+                for (U j = r.begin; j < r.end; ++j) {
+                    U y = edges[j];
+                    auto &dst = masks[y];
+                    auto was = dst;
+                    if (j >= r.middle)
+                        dst[0] |= src[0];
+                    dst[1] |= src[1];
+                    dst[2] |= src[2];
+                    if (y > i && dst != was)
+                        again = true;
+                }
+                U y = group[i];
+                if (y != i) {
+                    auto &dst = masks[y][2];
+                    if (y > i && (src[2] & ~dst))
+                        again = true;
+                    dst |= src[2];
+                }
+            }
+        } while (again);
+        std::array<std::unordered_map<Mask, U>, 3> other;
+        for (U i = 1; i < rows.size(); ++i) {
+            auto &r = rows[i];
+            auto &a = masks[i];
+            check(!(a[0] & ~a[1]) && !(a[1] & ~a[2]), "reach nesting");
+            if (a[2] & internal)
+                std::cout << "W\t" << r.name << '\t' << tags[r.tag] << '\t'
+                          << a[0] << '\t' << a[1] << '\t' << a[2] << '\n';
+            else
+                for (U j = 0; j < 3; ++j)
+                    ++other[j][a[j]];
+        }
+        for (U j = 0; j < 3; ++j)
+            for (auto &[u, n] : std::map<Mask, U>(other[j].begin(), other[j].end()))
+                std::cout << "H\t" << j << '\t' << u << '\t' << n << '\n';
+    }
+
+    void pick(const char *file) {
+        request(file);
+        check(probe_names.empty(), "probes in selection");
+        load();
+        for (auto &[n, i] : need)
+            check(i, "missing selection");
+        auto group = packages();
+        std::vector<U> queue;
+        auto include = [&](U i) {
+            if (!saved[i]) {
+                saved[i] = 1;
+                queue.push_back(i);
+            }
+        };
+        for (U i = 1; i < rows.size(); ++i)
+            if (vis[i].value || vis[i].type)
+                include(i);
         for (size_t z = 0; z < queue.size(); ++z) {
             auto i = queue[z];
             include(group[i]);
@@ -444,10 +526,12 @@ int main(int argc, char **argv) {
     try {
         if (argc == 3 && View(argv[1]) == "--pick")
             Graph{}.pick(argv[2]);
+        else if (argc == 3 && View(argv[1]) == "--contexts")
+            Graph{}.contexts(argv[2]);
         else if (argc == 3 && View(argv[1]) == "--routes")
             Graph{}.routes(argv[2]);
         else {
-            check(argc == 2, "usage: reach [--pick|--routes] requests.tsv < terms.tsv");
+            check(argc == 2, "usage: reach [--pick|--routes|--contexts] requests.tsv < terms.tsv");
             Graph{}.run(argv[1]);
         }
     } catch (const std::exception &e) {

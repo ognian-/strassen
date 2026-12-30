@@ -46,7 +46,7 @@ Work over $\mathbb F_q$ with $p>3$ and $a$ still admissible. Use $A,B_b,B_-$ for
 \]
 On the Kummer quotient an orbit is fixed if Frobenius acts by $+1$ or $-1$ on a representative. Average the orders of the two kernels and add $q$ per fixed exceptional label. The degree-three isogeny preserves the two kernel counts, by matching the rational Tate modules, or by cancelling the kernel and cokernel on rational points for each twist. This gives
 \[
- \tfrac12\big[(q+1-A)(q+1-B_-)+(q+1+A)(q+1+B_-)\big]+q\,\# A^-[2](\mathbb F_q).
+ \tfrac12\big[(q+1-A)(q+1-B_-)+(q+1+A)(q+1+B_-)\big]+q\,\# A^-[2]\!(\mathbb F_q).
 \]
 
 For $Y_b$, count the projective cubics first. A singular cubic is cuspidal with $q+1$ points. Its cusp is replaced by a tree contributing $q$ extra per fixed exceptional component. To see the correction directly, a fixed subtree with $s$ vertices has $s(q+1)-(s-1)$ points, and conjugate branches add none away from the fixed locus. When the only fixed point is the middle of an interchanged edge the tree contributes one point. This accounts for the diagram traces.

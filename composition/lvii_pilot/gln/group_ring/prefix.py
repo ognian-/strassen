@@ -12,6 +12,10 @@ from pathlib import Path
 TARGETS = {
     b"SolubleTowers.algebraicTwistSeparation_holds": 2744668,
     b"SolubleTowers.step1": 2797260,
+    b"SolubleTowers.M.tpu": 3451059,
+    b"SolubleTowers.N.sep1": 2743389,
+    b"SolubleTowers.M.s1": 3545271,
+    b"AdmissibleClasses.T.step1G_of": 3448427,
 }
 
 

@@ -1,0 +1,27 @@
+  let eta := fun a => cjP (t a)
+  have shape : D.ProductAction eta := fun _ _ => rfl
+  have fresh : D.AxisFresh eta := by
+    intro a T
+@@FRESH@@
+    obtain ⟨ψ,_,_,_,good,offsite,y,hy,ord⟩ :=
+      mkR hM h2 (h3 w sp).1 (T.image Subtype.val) (fun x m e => by
+        obtain ⟨v,mv,rfl⟩ := Finset.mem_image.1 m
+        exact n (Finset.mem_coe.2 (Finset.mem_image.2 ⟨v,mv,e.symm⟩))) a 1
+    refine ⟨⟨w,sp,g⟩,fun m => n (Finset.mem_coe.2 (Finset.mem_image.2 ⟨_,m,rfl⟩)),
+      ψ,?_,?_,?_,?_⟩
+    · exact fun v mv x e => ⟨good x ⟨v.1,Finset.mem_image_of_mem _ mv,e⟩,one_mem _⟩
+    · exact fun v mv x e => ⟨one_mem _,good x ⟨v.1,Finset.mem_image_of_mem _ mv,e⟩⟩
+    · intro u
+      have eq := mem_unramified_iff_trivial_on_units.1
+        (show cjP (t a) ψ ∈ UnramifiedUnitaryHeckeCharacters w from u) y hy
+      rw [eq,orderOf_one] at ord
+      exact lt_irrefl _ ord
+    · exact fun b hba => mem_unramified_iff_trivial_on_units.2
+        fun z _ => offsite b hba z
+  have high : D.AxisOrder eta g₁ := by
+    intro w
+    obtain ⟨ψ,_,_,_,good,offsite,ord⟩ :=
+      mkU hM h2 (h3 w.1 w.2.1).1 w.1 g₁ (2 * ∑ j, (D.Y j w).card)
+    exact ⟨ψ,fun x e => ⟨good x (.inl e),good x (.inl e)⟩,
+      ord, fun b ne => offsite b ne _⟩
+  obtain ⟨B,b1,b2⟩ := D.axis_target eta shape fresh g₁ high

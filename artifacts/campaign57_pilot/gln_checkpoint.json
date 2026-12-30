@@ -1,0 +1,486 @@
+{
+  "checker_logs": {
+    "audit": {
+      "log": "conaudit.log",
+      "log_sha256": "2f0090c23317b3fff07dbafc5efd50d1681c2fe7d27f43eb960a78b35d9c0778",
+      "outcome": "accepted",
+      "records": 112619
+    },
+    "bad": {
+      "log": "conbad.log",
+      "log_sha256": "5d282f352b43e2339dbadff38e53d332f60766908d19b44a0894c51557c8f9ee",
+      "outcome": "rejected control",
+      "reason": "type mismatch in theorem LVIITypeCheck17Forward"
+    },
+    "both": {
+      "last_report": 350000,
+      "log": "conboth.log",
+      "log_sha256": "ada70fe5bffe110e3d57020ea9b31156b1c628126c45797d3b21f1fd87c2f8a5",
+      "outcome": "interrupted"
+    },
+    "five": {
+      "last_report": 120000,
+      "log": "confive.log",
+      "log_sha256": "34b7eefd7c98fe29f9f2cd371d8fe14901969debdb45365fa68604a462b6c2b8",
+      "outcome": "interrupted"
+    },
+    "g1": {
+      "last_report": 100000,
+      "log": "cong1.log",
+      "log_sha256": "c44bee577881e55cdef540b3ea93b07f5314152556f339c9a9e94d313f10b229",
+      "outcome": "interrupted"
+    },
+    "g1alt": {
+      "log": "cong1alt.log",
+      "log_sha256": "2c92b2f320b88fc9a15aac6c06ce5ecf6317ceb8fc10692fe7c67dc2769b0c8e",
+      "outcome": "accepted",
+      "records": 120771
+    },
+    "one": {
+      "log": "conone.log",
+      "log_sha256": "630832db663986ab0521396b1d43d0bd96c26cb25160a0a321515dee94c36548",
+      "outcome": "accepted",
+      "records": 10394
+    },
+    "pro": {
+      "justified": 94,
+      "log": "conpro.log",
+      "log_sha256": "71d15f8062f572638ef59a26b7a2b437e70831536cfc89dbea3ee5bbb9746390",
+      "outcome": "accepted",
+      "records": 75777,
+      "solution_records": 75414
+    },
+    "qb": {
+      "last_report": 120000,
+      "log": "conqb.log",
+      "log_sha256": "7a272099d7d1f10a4afdc10747b09f6ce57c689f63575209768de9e478f8d273",
+      "outcome": "interrupted"
+    },
+    "realperiod": {
+      "last_report": 50000,
+      "log": "conrealperiod.log",
+      "log_sha256": "921830b84eeb540eea40289924b43076457e841530360f05c753ac90d61bc9f7",
+      "outcome": "interrupted"
+    },
+    "rebuilt": {
+      "log": "conrebuilt.log",
+      "log_sha256": "a004544f855a5114a910c5bcb01d5d1b8c0bc533eeb52090dc381355b185e065",
+      "outcome": "accepted",
+      "records": 128079
+    },
+    "riem_public": {
+      "log": "conriem_public.log",
+      "log_sha256": "83193f074572f3fb8dc0e7411494a616e445d0adf6f980fe18a82a98275506c9",
+      "outcome": "accepted",
+      "records": 109505
+    },
+    "s1": {
+      "log": "cons1.log",
+      "log_sha256": "0d3a746ef0c83526c9ec1e767ef06c0210bbf0d8dcd0767983a71174903f8637",
+      "outcome": "accepted",
+      "records": 128079
+    },
+    "s1alt": {
+      "log": "cons1alt.log",
+      "log_sha256": "a4da596139846048174c679b9d0fcd15115079c04fa814e5b839d29bd4fd9ee2",
+      "outcome": "accepted",
+      "records": 128261
+    },
+    "sample": {
+      "log": "consample.log",
+      "log_sha256": "a2e222f084b27a28c7056176ba8079d0d4689a3df2a94c15ddab66fd1e56a832",
+      "outcome": "accepted",
+      "records": 10500
+    },
+    "tpu": {
+      "last_report": 160000,
+      "log": "contpu.log",
+      "log_sha256": "cb41cba4d7466b8525ee249a7214471cc9f016a58f376b84d4251bc54f1a0dce",
+      "outcome": "interrupted"
+    },
+    "tpualt": {
+      "last_report": 60000,
+      "log": "contpualt.log",
+      "log_sha256": "93d46ae4d131d19e163be0d80e3be8873f3e4efececd5ed7bbba5f12f9635f54",
+      "outcome": "interrupted"
+    }
+  },
+  "checkpoint": "2026-12-30 09:31 UTC",
+  "client_sources": {
+    "GRebuilt.lean": "12cd9abf9e2c8de82a65ebd310ddbeb364c39a8c045d4d109380e70ee71d5554",
+    "MarkOne.lean": "f2dd8d9cd38354d9cbf9cd6f29839f8fdf028dcf7d913a05488220b0566cfb35",
+    "Probe.lean": "94197e2ff75cbec5de6c7166d921ae98d038fa769b6c3bc40065de065cf0c602",
+    "QRebuilt.lean": "7eda3bfdc0b972e9c5b9c9d8053a32182c926ec0d1c30f067ff8558967e950cb",
+    "Rebuilt.lean": "d8633ba075678de937e6d6d92500fbe3d09fbb426735641d41baa624a8976d88",
+    "Replay.lean": "f7848baae1e295272a899677e4fd2ff9dca196cb15799dc99ef1dcd3ec303f5d",
+    "SingleTarget.lean": "4dcd038174b16e63a1727e4e7703d7e11032471f46c398137c891b8775d13602",
+    "Wheel.lean": "18e4ced0be24e44b7d9d99916ac8f9ba8a39bcc492b1ff87b918b235b7224c6e"
+  },
+  "edited": {
+    "g1": {
+      "common": 123940,
+      "diff_sha256": "5ea0a4fc16c1ed9d39d654d73a08afb40cac1cced801da9b1548540de2c84d24",
+      "different": [
+        "AdmissibleClasses.T.step1G_of"
+      ],
+      "dropped": 11,
+      "new": 202,
+      "new_names": 124142,
+      "old_names": 123951,
+      "removed_separation_steps": [
+        "SolubleTowers.S1.exists_heckePair_ratio_orderOf_gt",
+        "SolubleTowers.S1.exists_heckePair_ratio_prod_ramified"
+      ],
+      "reused_type": 25973568
+    },
+    "s1": {
+      "common": 131671,
+      "diff_sha256": "26e420c7640c963ceeba43b6501fe5e106ceb461801ee1181140000c67bf0d49",
+      "different": [
+        "SolubleTowers.step1"
+      ],
+      "dropped": 10,
+      "new": 194,
+      "new_names": 131865,
+      "old_names": 131681,
+      "removed_separation_steps": [
+        "SolubleTowers.S1.exists_heckePair_ratio_orderOf_gt",
+        "SolubleTowers.S1.exists_heckePair_ratio_prod_ramified"
+      ],
+      "reused_type": 29438869
+    }
+  },
+  "elaboration": {
+    "Consequences": {
+      "dependencies": {
+        "LVII.Jacobian.from_pairs": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LVII.Jacobian.one_choice": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext",
+          "sorryAx"
+        ],
+        "LVII.Jacobian.via_transfer": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext",
+          "sorryAx"
+        ],
+        "LVII.Third.from_result": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext",
+          "sorryAx"
+        ]
+      },
+      "log": "consequences2.log",
+      "log_sha256": "77b75da03ba3f664f1e7cc47d12965ebb4119cb524867af7404a9166495ddf49",
+      "source_sha256": "c9a9a020f63825352ddb5726e84646ddca92ba764420491faeececff9e1b71d3"
+    },
+    "Direct": {
+      "dependencies": {
+        "SolubleTowers.step1_diagonal": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SolubleTowers.step1_reduced": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SolubleTowers.step1_replacement": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "log": "direct7.log",
+      "log_sha256": "c8da8bdc83083d4b1c4295f4a5e439b402d6358cdbd773e31d958dad94dc409b",
+      "source_sha256": "d9ddda0e17a7d44999226232df4425cf42818e6aff6451674f281c29d8e72ef6"
+    },
+    "Hull": {
+      "dependencies": {
+        "LVII.Union.Panel.agree": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LVII.Union.Panel.hull_union": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "log": "hull2.log",
+      "log_sha256": "ce9844c28221433b7e128e40779aebd965fa2eb02a46c29916d4675320bd9b03",
+      "source_sha256": "cbbdff44766a804fd51d324a6d8761d6708ab1588109150e5099644a076b9f49"
+    },
+    "IntegralActions": {
+      "dependencies": {
+        "LVII.IntegralActions.same_order": [
+          "Quot.sound",
+          "propext"
+        ],
+        "LVII.IntegralActions.saturated": [
+          "Quot.sound",
+          "propext"
+        ],
+        "LVII.IntegralActions.two_tests": [
+          "propext"
+        ]
+      },
+      "log": "integralactions2.log",
+      "log_sha256": "cf41c1589d071f6bccf4cf6ef4b06f11aa5f5137cb3e9d19f12c8af9590f35e3",
+      "source_sha256": "53c3b9aa48665ccb13b6736aa557ba2ec2f165556ef271d6a2686db232369491"
+    },
+    "Jacobian": {
+      "dependencies": {
+        "LVII.Jacobian.enlarge": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext",
+          "sorryAx"
+        ],
+        "LVII.Jacobian.examples": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext",
+          "sorryAx"
+        ],
+        "LVII.Jacobian.exterior": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext",
+          "sorryAx"
+        ],
+        "LVII.Jacobian.one_choice": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext",
+          "sorryAx"
+        ]
+      },
+      "log": "jacobian2.log",
+      "log_sha256": "87d14fdca55a552bbc3da19f68d75dbad32cf17433afc1748008224ca86acd5a",
+      "source_sha256": "c340850803923f43876ca48ea6c130f46d496d6b579f932c8a8d9cd140e5698d"
+    },
+    "Other": {
+      "dependencies": {
+        "AdmissibleClasses.T.step1G_reduced": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "AdmissibleClasses.T.step1G_replacement": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "log": "other1.log",
+      "log_sha256": "66d3227c50dbb925669b04c4bcc05e9afaab163400d2699b65f3c7833ab35732",
+      "source_sha256": "09e7d45cfff2d73fddaf33c927d80a72133d281430ded17cf157e082b76e0eb9"
+    },
+    "PeriodSlope": {
+      "dependencies": {
+        "LVII.PeriodReading.additive": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext",
+          "sorryAx"
+        ],
+        "LVII.PeriodReading.geometric": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext",
+          "sorryAx"
+        ],
+        "LVII.PeriodReading.supplied": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext",
+          "sorryAx"
+        ]
+      },
+      "log": "periodslope2.log",
+      "log_sha256": "a155a6305277b45bf8c31a33ead3e46e62245465d0320bf0b2fdaf4dc8de8a30",
+      "source_sha256": "0a659f661cb0ef19e0cb64a57df978399fb8d464aada388001ce8596f32cd114"
+    },
+    "PeriodUse": {
+      "dependencies": {
+        "LVII.PeriodReading.crystalline": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext",
+          "sorryAx"
+        ],
+        "LVII.PeriodReading.reading": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext",
+          "sorryAx"
+        ]
+      },
+      "log": "perioduse2.log",
+      "log_sha256": "e6e0c64c79fe59b5f2b37e9998d6d7e18d21e08c55d7fc2c3ab851cbca7d9d07",
+      "source_sha256": "0a976193cd7a1d1038aa7118232c40a4d2e5254d05a8f4d3e3eb7c49fa96da78"
+    },
+    "PolarCounts": {
+      "dependencies": {
+        "LVII.Polar.exterior_factor": [
+          "Quot.sound",
+          "propext"
+        ],
+        "LVII.Polar.one_mark": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LVII.Polar.quotient": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LVII.Polar.square_trace": [
+          "Quot.sound",
+          "propext"
+        ],
+        "LVII.Polar.two_marks": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "log": "polarcounts2.log",
+      "log_sha256": "71d1915853069d69f8c549c64acd3674aa43952642a2568114f41a4933f7f44f",
+      "source_sha256": "57b52a5803f5033a5cc64f82b68e77ec13db8152ede2ecd37d13448b2a32501d"
+    },
+    "Roots": {
+      "dependencies": {
+        "LVII.Jacobian.from_pairs": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LVII.Jacobian.on_basis": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LVII.Jacobian.via_transfer": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext",
+          "sorryAx"
+        ]
+      },
+      "log": "roots4.log",
+      "log_sha256": "6ab51f158ca1d12ecfe9c0057ad347e7664cc65e1b2b765bf940febe9fc5ce59",
+      "source_sha256": "60495f04f44e9e7b24828659c4fc5ca883dd19028a4c3a74470f1064ae6f530b"
+    },
+    "Single": {
+      "dependencies": {
+        "SolubleTowers.N.sep1_reduced": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SolubleTowers.N.sep1_replacement": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SolubleTowers.Qb.core_single": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SolubleTowers.Qb.exists_char_pair_ramified": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SolubleTowers.Qb.exists_char_single_order": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "log": "single6.log",
+      "log_sha256": "4255bced7a2caaef7ed53228837e1a6f25ba87804ca9440c2dc5f6fe93e3a85a",
+      "source_sha256": "31f3741767f9d9aa1648d8325b7401ffb0bc89ebc0a39d61456cc77692be520c"
+    },
+    "Support": {
+      "dependencies": {
+        "LVII.Support.cut": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LVII.Support.extract": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LVII.Support.incidence": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "log": "support2.log",
+      "log_sha256": "e85c09cd82a3bb5aefb23b4481cc14a1520ccdbe7356c660f737d2ec651fc643",
+      "source_sha256": "39210f64b03e92eca3fffe01eca4ff5a7c9f78e1601c7bbb95161f31927cbfbd"
+    },
+    "Union": {
+      "dependencies": {
+        "LVII.Union.Panel.price": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LVII.Union.apart": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LVII.Union.square": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "log": "union2.log",
+      "log_sha256": "33f4f67ca08f237b4f7d9a72b02bbf8e314ac5f6d4d22988fc66d1fd38dfcf11",
+      "source_sha256": "5250f4c71db17ac5b4b4398a044856aa56543f2a97891333461947acecddf57c"
+    }
+  },
+  "generators": {
+    "Direct": {
+      "generated_sha256": "d9ddda0e17a7d44999226232df4425cf42818e6aff6451674f281c29d8e72ef6",
+      "input_sha256": "2818e0f4c5b3d8ce51fc64588cb074831f1f8b47a403cb5d7196260f3538f367",
+      "source": "Functoriality/SmallRank/AutomorphicForms/SolubleTransfers/HeckeCharacterAction.lean"
+    },
+    "Other": {
+      "generated_sha256": "09e7d45cfff2d73fddaf33c927d80a72133d281430ded17cf157e082b76e0eb9",
+      "input_sha256": "0dbf98e140694633546f5c9d19c20cd701b1be2cd03e0d4bacc7f2278c98df45",
+      "source": "Functoriality/AdmissibleClasses/TensorProducts/SplitPlaces.lean"
+    },
+    "Single": {
+      "generated_sha256": "31f3741767f9d9aa1648d8325b7401ffb0bc89ebc0a39d61456cc77692be520c",
+      "input_sha256": "680e6f0373594022034d93abd127447af835a7e5b4bb01999e7a2c2ab00e2609",
+      "source": "Functoriality/SmallRank/AutomorphicForms/SystemsOfForms/ConjugateSystems.lean"
+    }
+  },
+  "interrupted_pruning": [
+    "qbalt",
+    "joint",
+    "intersection"
+  ],
+  "revision": "9924a353b78b2920c20fdf585ae0e302d6206451"
+}

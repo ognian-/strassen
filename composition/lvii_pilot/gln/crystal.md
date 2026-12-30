@@ -1,6 +1,6 @@
 # Two local Galois representations on the twenty historical coordinates
 
-[Langlands comparison](langlands.md) · [Which observation distinguishes them?](crystal_arity.md) · [Deciding weak admissibility](slopes.md) · [Prior laws](../../campaign54_bridge.md#the-smallest-decision-experiment-here)
+[Langlands comparison](langlands.md) · [Which observation distinguishes them?](crystal_arity.md) · [Deciding weak admissibility](slopes.md) · [Lifts](groups.md) · [Integral prices](strong.md) · [Six labels](segre.md) · [Prior laws](../../campaign54_bridge.md#the-smallest-decision-experiment-here)
 
 **The same two populations that hide a decision in Campaign LIV can supply the Newton slopes of two nonisomorphic, absolutely irreducible crystalline representations of $G_{\mathbb Q_p}$.** Each has dimension 20 over a finite coefficient field. They have the same Frobenius spectrum, the same monodromy (zero), the same Hodge numbers and the same determinants at every proper face of a triple. Their difference lies in which Frobenius eigenspaces meet the filtration.
 

@@ -8,6 +8,17 @@ from pathlib import Path
 BASE = Path(__file__).resolve().parents[3]
 ARCHIVE = BASE / "artifacts" / "campaign57_pilot"
 PANELS = (
+    "monomials",
+    "density",
+    "place_fan",
+    "stable",
+    "modtwo",
+    "polar_graph",
+    "gluing",
+    "segre",
+    "polar",
+    "unit_torus",
+    "strong",
     "crystal",
     "slopes",
     "operators",

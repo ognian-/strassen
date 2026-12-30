@@ -33,7 +33,7 @@ If there are $s<h$ occupied pairs, use the product of the vector exterior traces
 
 Use the [Clifford operators](clifford.md#2-from-a-linear-operator-to-a-covariant-on-the-group) with $n=2h$ and put
 \[
-          E_j(A)=[t^j](1-t^2)^{-h/2}\sum_{d=0}^{2h}F_d(A)t^d .
+          E_j(A)=[t^j]\,(1-t^2)^{-h/2}\sum_{d=0}^{2h}F_d(A)t^d .
 \]
 These are integral covariants of scalar parity $j$. For any toral $g$ we claim
 \[

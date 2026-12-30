@@ -8,7 +8,7 @@ A useful common object is the **actual matrix** in [`check_lucas`](https://githu
 
 Take $q\ge p\ge1$, $m=nq$. Write $R_{b,k}$ for the remainder on division by $(X-b)^k$. Coefficients throughout can be in a commutative ring with unit. With a finite mark $b$, the `spread`, `lucas`, `check` product, applied from right to left, has column $(r,s)$ with $0\le r<n,\ 0\le s<q$
 \[
-        R_{b,K}\left(X^s\left[(1-R_{b,k})X^r\right](X^p)\right).
+        R_{b,K}\left(X^s\left[(1-R_{b,k})X^r\right]\!(X^p)\right).
 \]
 There are $m$ output rows in the ordinary monomial basis. No coefficient needed here is lost. Before division the degree is at most $p(n-1)+q-1<m$, and remainder cannot raise the degree.
 

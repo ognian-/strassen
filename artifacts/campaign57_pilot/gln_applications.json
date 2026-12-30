@@ -1,0 +1,1125 @@
+{
+  "constants": 2375809,
+  "corridor_sha256": "5d0c4306060ac190a6df47f546fb71237e4ed743d1de1073f40c2aa6fc379045",
+  "edges": 5130,
+  "records": {
+    "closed": {
+      "from_primary": {
+        "1": 6,
+        "10": 7,
+        "11": 7,
+        "12": 6,
+        "13": 7,
+        "14": 7,
+        "15": 7,
+        "16": 8,
+        "17": 8,
+        "18": 9,
+        "2": 8,
+        "3": 6,
+        "4": 6,
+        "5": 6,
+        "6": 8,
+        "7": 7,
+        "8": 7,
+        "9": 7
+      },
+      "id": 2798139,
+      "last_edge_only": {
+        "AdmissibleField.Cut.SO.M.second_assembled_auxiliary_statement": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "AdmissibleField.prerequisites_holds": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "ClosedImplications.SO.M.tpt": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "ClosedImplications.SO.M.tpu": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ]
+      },
+      "minimal_deletions": [
+        [
+          "ClosedImplications.SO.M.tpt",
+          "ClosedImplications.SO.M.tpu",
+          "AdmissibleField.Cut.SO.M.second_assembled_auxiliary_statement",
+          "AdmissibleField.prerequisites_holds"
+        ]
+      ],
+      "name": "ClosedImplications.SO.M.assembled_auxiliary_statement",
+      "subset_count": 16,
+      "type_users": [],
+      "value_users": [
+        "ClosedImplications.SO.M.tpt",
+        "ClosedImplications.SO.M.tpu",
+        "AdmissibleField.Cut.SO.M.second_assembled_auxiliary_statement",
+        "AdmissibleField.prerequisites_holds"
+      ]
+    },
+    "core": {
+      "from_primary": {
+        "1": 8,
+        "10": 9,
+        "11": 9,
+        "12": 8,
+        "13": 9,
+        "14": 9,
+        "15": 9,
+        "16": 10,
+        "17": 10,
+        "18": 11,
+        "2": 10,
+        "3": 8,
+        "4": 8,
+        "5": 8,
+        "6": 10,
+        "7": 9,
+        "8": 9,
+        "9": 9
+      },
+      "id": 2743187,
+      "last_edge_only": {
+        "SolubleTowers.N.sep1": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ]
+      },
+      "minimal_deletions": [
+        [
+          "SolubleTowers.N.sep1"
+        ]
+      ],
+      "name": "SolubleTowers.Qb.core",
+      "subset_count": 2,
+      "type_users": [],
+      "value_users": [
+        "SolubleTowers.N.sep1"
+      ]
+    },
+    "cut": {
+      "from_primary": {
+        "1": 6,
+        "10": 7,
+        "11": 7,
+        "12": 6,
+        "13": 7,
+        "14": 7,
+        "15": 7,
+        "16": 8,
+        "17": 8,
+        "18": 9,
+        "2": 8,
+        "3": 6,
+        "4": 6,
+        "5": 6,
+        "6": 8,
+        "7": 7,
+        "8": 7,
+        "9": 7
+      },
+      "id": 2815943,
+      "last_edge_only": {
+        "AdmissibleField.prerequisites_holds": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ]
+      },
+      "minimal_deletions": [
+        [
+          "AdmissibleField.prerequisites_holds"
+        ]
+      ],
+      "name": "AdmissibleField.Cut.SO.M.s1",
+      "subset_count": 2,
+      "type_users": [],
+      "value_users": [
+        "AdmissibleField.prerequisites_holds"
+      ]
+    },
+    "general": {
+      "from_primary": {
+        "1": 6,
+        "10": 8,
+        "11": 8,
+        "12": 7,
+        "13": 7,
+        "14": 8,
+        "15": 8,
+        "16": 9,
+        "17": 8,
+        "18": 10,
+        "2": 9,
+        "3": 7,
+        "4": 7,
+        "5": 7,
+        "6": 6,
+        "7": 8,
+        "8": 8,
+        "9": 8
+      },
+      "id": 2744668,
+      "last_edge_only": {
+        "AdmissibleClasses.T.step1G": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "AdmissibleField.Cut.SO.M.s1": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "ClosedImplications.SO.M.assembled_auxiliary_statement": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "SolubleTowers.M.assembled_auxiliary_statement": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "SolubleTowers.M.s1": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ]
+      },
+      "minimal_deletions": [
+        [
+          "ClosedImplications.SO.M.assembled_auxiliary_statement",
+          "AdmissibleField.Cut.SO.M.s1",
+          "AdmissibleClasses.T.step1G",
+          "SolubleTowers.M.assembled_auxiliary_statement",
+          "SolubleTowers.M.s1"
+        ]
+      ],
+      "name": "SolubleTowers.algebraicTwistSeparation_holds",
+      "subset_count": 32,
+      "type_users": [],
+      "value_users": [
+        "ClosedImplications.SO.M.assembled_auxiliary_statement",
+        "AdmissibleField.Cut.SO.M.s1",
+        "AdmissibleClasses.T.step1G",
+        "SolubleTowers.M.assembled_auxiliary_statement",
+        "SolubleTowers.M.s1"
+      ]
+    },
+    "one_order": {
+      "from_primary": {
+        "1": 9,
+        "10": 10,
+        "11": 10,
+        "12": 9,
+        "13": 10,
+        "14": 10,
+        "15": 10,
+        "16": 11,
+        "17": 11,
+        "18": 12,
+        "2": 11,
+        "3": 9,
+        "4": 9,
+        "5": 9,
+        "6": 11,
+        "7": 10,
+        "8": 10,
+        "9": 10
+      },
+      "id": 2743140,
+      "last_edge_only": {
+        "SolubleTowers.Qb.core": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ]
+      },
+      "minimal_deletions": [
+        [
+          "SolubleTowers.Qb.core"
+        ]
+      ],
+      "name": "SolubleTowers.Qb.exists_char_conj_ratio_orderOf_gt",
+      "subset_count": 2,
+      "type_users": [],
+      "value_users": [
+        "SolubleTowers.Qb.core"
+      ]
+    },
+    "one_ram": {
+      "from_primary": {
+        "1": 9,
+        "10": 10,
+        "11": 10,
+        "12": 9,
+        "13": 10,
+        "14": 10,
+        "15": 10,
+        "16": 11,
+        "17": 11,
+        "18": 12,
+        "2": 11,
+        "3": 9,
+        "4": 9,
+        "5": 9,
+        "6": 11,
+        "7": 10,
+        "8": 10,
+        "9": 10
+      },
+      "id": 2743069,
+      "last_edge_only": {
+        "SolubleTowers.Qb.core": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ]
+      },
+      "minimal_deletions": [
+        [
+          "SolubleTowers.Qb.core"
+        ]
+      ],
+      "name": "SolubleTowers.Qb.exists_char_conj_ratio_prod_ramified",
+      "subset_count": 2,
+      "type_users": [],
+      "value_users": [
+        "SolubleTowers.Qb.core"
+      ]
+    },
+    "pair_order": {
+      "from_primary": {
+        "1": 7,
+        "10": 9,
+        "11": 9,
+        "12": 8,
+        "13": 8,
+        "14": 9,
+        "15": 9,
+        "16": 10,
+        "17": 9,
+        "18": 11,
+        "2": 10,
+        "3": 8,
+        "4": 8,
+        "5": 8,
+        "6": 7,
+        "7": 9,
+        "8": 9,
+        "9": 9
+      },
+      "id": 2797148,
+      "last_edge_only": {
+        "AdmissibleClasses.T.step1G_of": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "SolubleTowers.step1": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ]
+      },
+      "minimal_deletions": [
+        [
+          "SolubleTowers.step1",
+          "AdmissibleClasses.T.step1G_of"
+        ]
+      ],
+      "name": "SolubleTowers.S1.exists_heckePair_ratio_orderOf_gt",
+      "subset_count": 4,
+      "type_users": [],
+      "value_users": [
+        "SolubleTowers.step1",
+        "AdmissibleClasses.T.step1G_of"
+      ]
+    },
+    "pair_ram": {
+      "from_primary": {
+        "1": 7,
+        "10": 9,
+        "11": 9,
+        "12": 8,
+        "13": 8,
+        "14": 9,
+        "15": 9,
+        "16": 10,
+        "17": 9,
+        "18": 11,
+        "2": 10,
+        "3": 8,
+        "4": 8,
+        "5": 8,
+        "6": 7,
+        "7": 9,
+        "8": 9,
+        "9": 9
+      },
+      "id": 2797028,
+      "last_edge_only": {
+        "AdmissibleClasses.T.step1G_of": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "SolubleTowers.step1": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ]
+      },
+      "minimal_deletions": [
+        [
+          "SolubleTowers.step1",
+          "AdmissibleClasses.T.step1G_of"
+        ]
+      ],
+      "name": "SolubleTowers.S1.exists_heckePair_ratio_prod_ramified",
+      "subset_count": 4,
+      "type_users": [],
+      "value_users": [
+        "SolubleTowers.step1",
+        "AdmissibleClasses.T.step1G_of"
+      ]
+    },
+    "sep": {
+      "from_primary": {
+        "1": 7,
+        "10": 8,
+        "11": 8,
+        "12": 7,
+        "13": 8,
+        "14": 8,
+        "15": 8,
+        "16": 9,
+        "17": 9,
+        "18": 10,
+        "2": 9,
+        "3": 7,
+        "4": 7,
+        "5": 7,
+        "6": 9,
+        "7": 8,
+        "8": 8,
+        "9": 8
+      },
+      "id": 2743389,
+      "last_edge_only": {
+        "AdmissibleField.Cut.SO.M.s1": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "SolubleTowers.M.s1": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ]
+      },
+      "minimal_deletions": [
+        [
+          "AdmissibleField.Cut.SO.M.s1",
+          "SolubleTowers.M.s1"
+        ]
+      ],
+      "name": "SolubleTowers.N.sep1",
+      "subset_count": 4,
+      "type_users": [],
+      "value_users": [
+        "AdmissibleField.Cut.SO.M.s1",
+        "SolubleTowers.M.s1"
+      ]
+    },
+    "single": {
+      "from_primary": {
+        "1": 12,
+        "10": 14,
+        "11": 12,
+        "12": 11,
+        "13": 13,
+        "14": 14,
+        "15": 13,
+        "16": 13,
+        "17": 12,
+        "18": 15,
+        "2": 11,
+        "3": 13,
+        "4": 13,
+        "5": 13,
+        "6": 12,
+        "7": 12,
+        "8": 11,
+        "9": 13
+      },
+      "id": 3545271,
+      "last_edge_only": {
+        "SolubleTowers.mixedTransfers'": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "SolubleTowers.strongInside'": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ]
+      },
+      "minimal_deletions": [
+        [
+          "SolubleTowers.mixedTransfers'",
+          "SolubleTowers.strongInside'"
+        ]
+      ],
+      "name": "SolubleTowers.M.s1",
+      "subset_count": 4,
+      "type_users": [],
+      "value_users": [
+        "SolubleTowers.mixedTransfers'",
+        "SolubleTowers.strongInside'"
+      ]
+    },
+    "step": {
+      "from_primary": {
+        "1": 6,
+        "10": 8,
+        "11": 8,
+        "12": 7,
+        "13": 7,
+        "14": 8,
+        "15": 8,
+        "16": 9,
+        "17": 8,
+        "18": 10,
+        "2": 9,
+        "3": 7,
+        "4": 7,
+        "5": 7,
+        "6": 6,
+        "7": 8,
+        "8": 8,
+        "9": 8
+      },
+      "id": 2797260,
+      "last_edge_only": {
+        "ClosedImplications.SO.M.assembled_auxiliary_statement": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "SolubleTowers.M.assembled_auxiliary_statement": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ]
+      },
+      "minimal_deletions": [
+        [
+          "ClosedImplications.SO.M.assembled_auxiliary_statement",
+          "SolubleTowers.M.assembled_auxiliary_statement"
+        ]
+      ],
+      "name": "SolubleTowers.step1",
+      "subset_count": 4,
+      "type_users": [],
+      "value_users": [
+        "ClosedImplications.SO.M.assembled_auxiliary_statement",
+        "SolubleTowers.M.assembled_auxiliary_statement"
+      ]
+    },
+    "stepG": {
+      "from_primary": {
+        "1": 13,
+        "10": 16,
+        "11": 13,
+        "12": 13,
+        "13": 14,
+        "14": 15,
+        "15": 14,
+        "16": 14,
+        "17": 14,
+        "18": 16,
+        "2": 12,
+        "3": 14,
+        "4": 14,
+        "5": 14,
+        "6": 13,
+        "7": 13,
+        "8": 12,
+        "9": 14
+      },
+      "id": 3448427,
+      "last_edge_only": {
+        "AdmissibleClasses.T.step1G": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ]
+      },
+      "minimal_deletions": [
+        [
+          "AdmissibleClasses.T.step1G"
+        ]
+      ],
+      "name": "AdmissibleClasses.T.step1G_of",
+      "subset_count": 2,
+      "type_users": [],
+      "value_users": [
+        "AdmissibleClasses.T.step1G"
+      ]
+    },
+    "use": {
+      "from_primary": {
+        "1": 5,
+        "10": 9,
+        "11": 8,
+        "12": 6,
+        "13": 6,
+        "14": 7,
+        "15": 8,
+        "16": 8,
+        "17": 7,
+        "18": 10,
+        "2": 10,
+        "3": 9,
+        "4": 8,
+        "5": 8,
+        "6": 5,
+        "7": 7,
+        "8": 10,
+        "9": 8
+      },
+      "id": 3451057,
+      "last_edge_only": {
+        "AdmissibleClasses.T.hy": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "SolubleTowers.M.second_assembled_auxiliary_statement": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "SolubleTowers.M.tpt": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "SolubleTowers.M.tpu": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ]
+      },
+      "minimal_deletions": [
+        [
+          "SolubleTowers.M.tpt",
+          "SolubleTowers.M.tpu",
+          "SolubleTowers.M.second_assembled_auxiliary_statement",
+          "AdmissibleClasses.T.hy"
+        ]
+      ],
+      "name": "SolubleTowers.M.assembled_auxiliary_statement",
+      "subset_count": 16,
+      "type_users": [],
+      "value_users": [
+        "SolubleTowers.M.tpt",
+        "SolubleTowers.M.tpu",
+        "SolubleTowers.M.second_assembled_auxiliary_statement",
+        "AdmissibleClasses.T.hy"
+      ]
+    },
+    "useG": {
+      "from_primary": {
+        "1": 12,
+        "10": 15,
+        "11": 12,
+        "12": 12,
+        "13": 13,
+        "14": 14,
+        "15": 13,
+        "16": 13,
+        "17": 13,
+        "18": 15,
+        "2": 11,
+        "3": 13,
+        "4": 13,
+        "5": 13,
+        "6": 12,
+        "7": 12,
+        "8": 11,
+        "9": 13
+      },
+      "id": 3448682,
+      "last_edge_only": {
+        "AdmissibleClasses.Q.tensorProductAscent_holds": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ]
+      },
+      "minimal_deletions": [
+        [
+          "AdmissibleClasses.Q.tensorProductAscent_holds"
+        ]
+      ],
+      "name": "AdmissibleClasses.T.step1G",
+      "subset_count": 2,
+      "type_users": [],
+      "value_users": [
+        "AdmissibleClasses.Q.tensorProductAscent_holds"
+      ]
+    }
+  },
+  "revision": "9924a353b78b2920c20fdf585ae0e302d6206451",
+  "solution_sha256": "c3072ccce91fe4e6e9cd4019a5508ec39d721cca6058f24f0f20f2fb586dc5c7",
+  "terms_sha256": "7c1b815347b004bc98b4aa4946b5af3ce6f0587103c1a1bc40f028cd3da3bd5f",
+  "vertices": 2125
+}

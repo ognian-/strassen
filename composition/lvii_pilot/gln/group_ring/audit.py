@@ -162,7 +162,16 @@ def evidence(j, h):
             "discrepancies": issue,
             "sha256": digest(j / (k + ".tsv")),
         }
-    source = {f.name: digest(f) for f in Path(__file__).parent.glob("*.lean")}
+    # This record describes the first separation proof and its checks.
+    # The later one-variable developments are audited with their clients.
+    modules = (
+        "Axis Check Cocycle Identify LocalOrder Moments PowerPanel Separate "
+        "Split Substitute Target Three"
+    )
+    source = {
+        f.name: digest(f)
+        for f in (Path(__file__).with_name(k + ".lean") for k in modules.split())
+    }
     for file, sha in source.items():
         assert sha == digest(j / "lab" / file)
     cut = {
