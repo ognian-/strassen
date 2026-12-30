@@ -1,0 +1,56 @@
+{
+  "by_size": {
+    "0": {
+      "clairvoyant": [[6, 1]],
+      "last_free": 6,
+      "premium_count_example": [[0, 1, ""], [0, 9, "a"], [0, 36, "ab"], [0, 84, "abc"], [0, 126, "abcd"], [0, 126, "abcde"], [0, 75, "abcdeg"], [1, 36, "abcdefg"], [2, 9, "abcdefgh"], [3, 1, "abcdefghi"]]
+    },
+    "1": {
+      "clairvoyant": [[7, 9]],
+      "last_free": 6,
+      "premium_count_example": [[0, 1, ""], [0, 9, "a"], [0, 36, "ab"], [0, 84, "abc"], [0, 126, "abcd"], [0, 126, "abcde"], [0, 75, "abcdeg"], [1, 36, "abcdefg"], [2, 9, "abcdefgh"], [2, 1, "abcdefghi"]]
+    },
+    "2": {
+      "clairvoyant": [[7, 36]],
+      "last_free": 5,
+      "premium_count_example": [[0, 1, ""], [0, 9, "a"], [0, 36, "ab"], [0, 84, "abc"], [0, 126, "abcd"], [0, 72, "abcdg"], [1, 84, "abcdef"], [2, 36, "abcdefg"], [2, 9, "abcdefgh"], [2, 1, "abcdefghi"]]
+    },
+    "3": {
+      "clairvoyant": [[7, 84]],
+      "last_free": 4,
+      "premium_count_example": [[0, 1, ""], [0, 9, "a"], [0, 36, "ab"], [0, 66, "abc"], [0, 18, "abdg"], [1, 126, "abcde"], [2, 84, "abcdef"], [2, 36, "abcdefg"], [2, 9, "abcdefgh"], [2, 1, "abcdefghi"]]
+    },
+    "4": {
+      "clairvoyant": [[7, 126]],
+      "last_free": 3,
+      "premium_count_example": [[0, 1, ""], [0, 9, "a"], [0, 9, "ad"], [0, 3, "adg"], [1, 126, "abcd"], [2, 126, "abcde"], [2, 84, "abcdef"], [2, 36, "abcdefg"], [2, 9, "abcdefgh"], [2, 1, "abcdefghi"]]
+    },
+    "5": {
+      "clairvoyant": [[7, 126]],
+      "last_free": 0,
+      "premium_count_example": [[0, 1, ""], [1, 9, "a"], [1, 36, "ab"], [1, 84, "abc"], [2, 126, "abcd"], [2, 126, "abcde"], [2, 84, "abcdef"], [2, 36, "abcdefg"], [2, 9, "abcdefgh"], [2, 1, "abcdefghi"]]
+    },
+    "6": {
+      "clairvoyant": [[7, 66], [8, 18]],
+      "last_free": 0,
+      "premium_count_example": [[0, 1, ""], [1, 9, "a"], [1, 36, "ab"], [1, 18, "abf"], [2, 126, "abcd"], [2, 126, "abcde"], [2, 84, "abcdef"], [2, 36, "abcdefg"], [2, 9, "abcdefgh"], [2, 1, "abcdefghi"]]
+    },
+    "7": {
+      "clairvoyant": [[7, 9], [8, 27]],
+      "last_free": 0,
+      "premium_count_example": [[0, 1, ""], [1, 9, "a"], [1, 27, "ab"], [1, 27, "abc"], [2, 126, "abcd"], [2, 126, "abcde"], [2, 84, "abcdef"], [2, 36, "abcdefg"], [2, 9, "abcdefgh"], [2, 1, "abcdefghi"]]
+    },
+    "8": {
+      "clairvoyant": [[8, 9]],
+      "last_free": 0,
+      "premium_count_example": [[0, 1, ""], [1, 9, "a"], [1, 36, "ab"], [1, 84, "abc"], [1, 126, "abcd"], [1, 126, "abcde"], [1, 84, "abcdef"], [1, 36, "abcdefg"], [1, 9, "abcdefgh"], [1, 1, "abcdefghi"]]
+    },
+    "9": {
+      "clairvoyant": [[9, 1]],
+      "last_free": 9,
+      "premium_count_example": [[0, 1, ""], [0, 9, "a"], [0, 36, "ab"], [0, 84, "abc"], [0, 126, "abcd"], [0, 126, "abcde"], [0, 84, "abcdef"], [0, 36, "abcdefg"], [0, 9, "abcdefgh"], [0, 1, "abcdefghi"]]
+    }
+  },
+  "adjacent": [[2, "abcdeg", "abcdg", "bcdeg", "ai", 7, 8]],
+  "products": {"antipodal": [[23, 450], [24, 450]], "oblique": [[23, 225], [24, 675]]}
+}

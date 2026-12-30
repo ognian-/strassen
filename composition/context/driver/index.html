@@ -1,0 +1,105 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Geometry of Context · Nine choices</title>
+<style>
+:root{--ink:#172e36;--paper:#f7f5ee;--bg:#fffefa;--thread:#d5dbd4;--jade:#00695d;--pale:#dff0e9;--orange:#ab4828;--blue:#284e8c;--muted:#4b6064;--mono:ui-monospace,Consolas,monospace}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.48 system-ui,sans-serif}
+main{width:min(1120px,94%);margin:2rem auto}header,.row,.pair{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+h1,h2,h3,p{margin:0}h1,h2{font-family:Georgia,'Times New Roman',serif;font-weight:400;line-height:1.15;letter-spacing:-.025em}
+h1{font-size:clamp(2rem,4vw,3.55rem)}h2{font-size:clamp(1.55rem,2.7vw,2.15rem);margin-bottom:8px}h3{font-size:1.01rem;margin-bottom:.3rem}
+a{color:var(--jade);text-underline-offset:.2em}
+.head{font-size:.77rem;letter-spacing:.13em;color:var(--jade);font-weight:bold;text-transform:uppercase;margin-bottom:8px}
+.cols{display:grid;grid-template-columns:1.12fr 1fr;gap:14px;align-items:stretch;margin:1em 0}
+.card{background:var(--bg);border:1px solid var(--thread);border-radius:16px;padding:clamp(14px,2.1vw,25px);min-width:0}
+p{margin:.5em 0 .85em}p:last-child{margin-bottom:0}
+button,select{color:var(--ink);background:white;font:inherit;border:1px solid #9caaa8;padding:.36em .74em;border-radius:8px;cursor:pointer;max-width:100%}
+button[aria-pressed=true],button:hover{color:white;background:var(--jade)}button:focus-visible,select:focus-visible{outline:3px solid #c2582e}
+.row{justify-content:flex-start;gap:7px}.pair{justify-content:space-around;gap:5px;margin:1em 0;text-align:center}
+.sub{color:var(--muted);font-size:.9em}
+.signal{color:var(--jade);font-weight:600;background:var(--pale);padding:.7em 1em;border-radius:10px}
+.bad{background:#ffeadf;color:var(--orange)}
+input[type=range]{width:100%;accent-color:var(--jade)}output{font-family:var(--mono)}
+table{width:100%;text-align:right;font-variant-numeric:tabular-nums;border-collapse:collapse;font-size:.95rem}th,td{padding:7px 3px;border-bottom:1px solid var(--thread)}th:first-child,td:first-child{text-align:left}
+th{font-weight:500;color:var(--muted)}svg{display:block;width:100%;max-width:470px;margin:auto}footer{margin:15px 0}
+.big{font:2.5rem Georgia;color:var(--jade)}
+@media(max-width:850px){.cols{grid-template-columns:1fr}main{margin:1em auto}}
+@media(max-width:490px){.card{padding:12px}body{font-size:15px}table{font-size:.88rem}}
+</style></head>
+<body><main>
+<header><div><div class="head">Geometry of Context &nbsp; / &nbsp; Composition</div><h1>Nine sites, two opposite choices</h1></div><a href="README.md">Study notes ↗</a></header>
+<p>Choose three sites. Test whether to omit a product at each, then ask what happens if the same three sites work together.</p>
+<div class="cols"><section class="card">
+<div class="head">01 &nbsp; Pappus configuration</div><h2>Which three sites?</h2>
+<div class="row"><label for="triple">Selection</label><select id="triple"></select><button id="next">Next triple</button></div>
+<svg id="figure" viewBox="0 0 450 346" role="img" aria-label="Nine labelled points with nine lines, drawn in the dual representation of the cancellation equations"></svg>
+<div class="row"><button id="line">One line</button><button id="radius">One radius</button><button id="mixed">Three radii</button></div>
+<p class="sub">Orange marks the selection. These coordinates draw the relations between products. A vertical line represents one direction through the origin in the original construction. The points a, d and g come from a single radius.</p>
+</section>
+<section class="card"><div class="head">02 &nbsp; Two readings of the same selection</div><h2 id="answer"></h2>
+<p>For a 3 × 2 by 2 × 3 product with a later rotation, buy two scalar products at each site and a third at six sites. The selected three go without that third product.</p>
+<div class="pair"><div><div class="big" id="rank"></div>rank out of 24</div><div><div class="big" id="cut"></div>shared directions</div></div>
+<p class="signal" id="signal" aria-live="polite"></p>
+<p id="read"></p>
+<p class="sub">The cut counts how many independent unwanted directions can cancel between the three sites and the other six. A smaller cut is preferable for grouping. Readout size counts stored scalar values used to recover one pure direction.</p>
+<table><thead><tr><th>Priority decision</th><th>Vertices</th><th>Designs</th></tr></thead><tbody><tr><td>Keep six</td><td>450</td><td>75</td></tr><tr><td>Omit three</td><td>54,000</td><td>75</td></tr></tbody></table>
+<p class="sub">One basis connects the two histories. Even knowing both vertices leaves two possible orders in 38,880 cases.</p>
+<a href="pappus.md">Why this reversal occurs</a>
+</section></div>
+<div class="cols"><section class="card"><div class="head">03 &nbsp; Continuous deformation</div><h2>Same lines, changing precision</h2>
+<p>Fix the omissions a, b and d. Request the first direction at d. The same 11 stored products remain necessary. Move two negative roots toward each other.</p>
+<label for="near">Proximity to collision</label><input id="near" type="range" min="1" max="9" value="2" step=".1">
+<div class="pair"><div><div id="gap" class="big"></div>relative gap</div><div><div id="weight" class="big"></div>largest coefficient</div></div>
+<p class="sub">The relative gap is 1 − δ/δ<sub>critical</sub>. The coefficient is the maximum absolute weight applied to any single stored reading. Values are rounded. The diagram above uses a fixed δ of 1/4 for legibility.</p></section>
+<section class="card"><div class="head">04 &nbsp; Historical control</div><h2>Same pentagon, different time</h2>
+<p>Two archived cases have three merge requests. In each, the middle request conflicts with both ends. The two ends together attain the minimum of two terms.</p>
+<div class="row"><button id="c1">Witness 1</button><button id="c28">Witness 28</button></div>
+<svg id="motion" viewBox="0 0 380 96" role="img" aria-label="Conflict graph of the three requests"></svg>
+<p id="schedule" class="signal" aria-live="polite"></p>
+<p class="sub">The line segments show conflicts. Their path graph generates the same pentagonal nestohedron in both cases. The deadlines live on the actual histories.</p>
+<a href="hierarchies.md">The test for compatible histories</a>
+</section></div>
+<footer class="sub">Offline experiment · <a href="frontier.md">57 lines</a> · <a href="pilot.py">Exact checker</a> · <a href="checks.txt">Results</a></footer>
+</main><script>
+'use strict';
+const by=id=>document.getElementById(id);
+const letters='abcdefghi',lines=['abc','def','ghi','aei','afh','bdi','bfg','cdh','ceg'],sel=by('triple');
+const roots=q=>[0,1,2].map(j=>2/Math.sqrt(3)*Math.cos((Math.acos(q)+2*Math.PI*j)/3));
+const ts=roots(3*Math.sqrt(3)/8);
+const point=x=>{const n=letters.indexOf(x),k=Math.floor(n/3);return [44+181*k,173-67*(k===1?-1:2)*ts[n%3]]};
+for(let i=0;i<7;i++)for(let j=i+1;j<8;j++)for(let k=j+1;k<9;k++){
+ const t=letters[i]+letters[j]+letters[k];sel.add(new Option(t,t));
+}
+function draw(t){
+ sel.value=t;
+ const bad=lines.includes(t),selected=[...t],radii=selected.map(x=>letters.indexOf(x)%3);
+ let s=lines.map(l=>{
+  let pts=[...l].map(point).sort(([x,y],[a,b])=>x-a||y-b);
+  return '<line x1="'+pts[0][0]+'" x2="'+pts[2][0]+'" y1="'+pts[0][1]+'" y2="'+pts[2][1]+'" stroke="'+(l===t?'#ab4828':'#a2bab9')+'" stroke-width="'+(l===t?4:1.5)+'"/>';
+ }).join('');
+ for(const x of letters){
+ const [a,b]=point(x);
+ s+='<g transform="translate('+a+' '+b+')"><circle r="15" stroke="#fffefa" stroke-width="2" fill="'+(t.includes(x)?'#ab4828':'#00695d')+'"/><text x="0" y="5" text-anchor="middle" fill="white" font-weight="bold">'+x+'</text></g>';
+ }
+ by('figure').innerHTML=s;
+ by('answer').textContent=bad?'Grouping wins, omission fails':'Omission works, grouping costs more';
+ by('rank').textContent=bad?23:24;by('cut').textContent=bad?2:3;
+ by('signal').className='signal'+(bad?' bad':'');
+ by('signal').textContent=bad?'The selected points form a line. Omitting these three products loses one direction.':'All 24 products are independent. The requested rotations remain available.';
+ const cost=radii.map((x,j)=>radii[(j+1)%3]===radii[(j+2)%3]?13:11);
+ by('read').textContent=bad?'These nine exceptional triples are precisely the cheapest groups to separate from their complements.':'Individual readout sizes are '+selected.map((x,j)=>x+' = '+cost[j]).join(', ')+'.';
+ return [bad, cost];
+}
+sel.onchange=()=>draw(sel.value);
+by('next').onclick=()=>draw(sel.options[(sel.selectedIndex+1)%84].value);
+by('line').onclick=()=>draw('aei');by('radius').onclick=()=>draw('adg');by('mixed').onclick=()=>draw('abf');
+function precision(){
+ const d=10**(-Number(by('near').value)),f=roots(1-d).map(t=>Math.abs(3*t*t-1));
+ by('gap').textContent=d.toExponential(1);const c=Math.max(1,f[0]/(2*Math.min(...f)));by('weight').textContent=c.toLocaleString('en-US',{maximumFractionDigits:2});return c;
+}
+function schedule(early){
+ by('c1').setAttribute('aria-pressed',String(early));by('c28').setAttribute('aria-pressed',String(!early));
+ const names=early?['bd','ab','bcd']:['ac','bc','bd'];
+ by('motion').innerHTML='<path d="M56 48H324" stroke="#a2bab9" stroke-width="3"/>'+names.map((n,j)=>'<g transform="translate('+(56+134*j)+' 48)"><circle r="26" fill="'+(j===1?'#ab4828':'#00695d')+'"/><text y="6" text-anchor="middle" fill="white">'+n+'</text></g>').join('');
+ by('schedule').textContent=early?'Two rounds. Make bd first. Only then can it merge with c to form bcd.':'One round. The merges ac and bd use disjoint inputs and can run together.';
+}
+by('near').oninput=precision;by('c1').onclick=()=>schedule(true);by('c28').onclick=()=>schedule(false);draw('aei');schedule(true);precision();
+</script></body></html>

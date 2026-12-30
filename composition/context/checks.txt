@@ -1,0 +1,12 @@
+Seven restricted scalar products in order ac, ad, bc, bd {1: (4, 0, 0, 0), 2: (1, 0, 1, 0), 3: (-1, -1, 0, 0), 4: (-1, 1, 0, 0), 5: (1, 0, -1, 0), 6: (-1, 1, 1, -1), 7: (-1, -1, -1, -1)}
+All 35 triples checked. Only one works for + (3, [(1, 6, 7)])
+Minimum for - and for both, over the rationals 4 4
+Integer readout for both from 2,4,5,7 verified.
+U e4 + output span dimension 2
+U e4+e6 + output span dimension 2
+V e4 - output span dimension 2
+V e4+e6 mixed output span dimension 4
+V twice e4 + output span dimension 2
+V twice e4+e6 + output span dimension 2
+Checks passed. The lower bound of 3 in dimension 2 is proved in the note.
+All seven coordinate reflections leave the other basis probes unchanged and cost four.

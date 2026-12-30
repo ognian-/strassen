@@ -1,0 +1,11 @@
+{
+  "minimum_prefix_menus": [
+    [1, [""], 2],
+    [2, ["g", "b"], 14],
+    [2, ["eh", "dg"], 77],
+    [2, ["beh", "adg"], 205],
+    [3, ["bceg", "befh", "adgi"], 843],
+    [4, ["bcefg", "bcfhi", "acdfg", "adegh"], 1412],
+    [6, ["bcefhi", "acdfgi", "abdegh", "cdefgh", "abfghi", "abcdei"], 2175]
+  ]
+}

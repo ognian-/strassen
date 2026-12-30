@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Geometry of Context · Turning a matrix product</title>
+<style>
+:root{--ink:#172e36;--paper:#f7f5ee;--bg:#fffefa;--thread:#d5dbd4;--jade:#00695d;--pale:#dff0e9;--orange:#ab4828;--blue:#284e8c;--muted:#4b6064;--mono:ui-monospace,Consolas,monospace}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.48 system-ui,sans-serif}
+main{width:min(1120px,94%);margin:2rem auto}header,.row,.tiles,.pair{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+h1,h2,h3,p{margin:0}h1,h2{font-family:Georgia,'Times New Roman',serif;font-weight:400;line-height:1.15;letter-spacing:-.025em}
+h1{font-size:clamp(2rem,4vw,3.55rem)}h2{font-size:clamp(1.55rem,2.7vw,2.15rem);margin-bottom:8px}h3{font-size:1.01rem;margin-bottom:.3rem}
+a{color:var(--jade);text-underline-offset:.2em}
+.head{font-size:.77rem;letter-spacing:.13em;color:var(--jade);font-weight:bold;text-transform:uppercase;margin-bottom:8px}
+.cols{display:grid;grid-template-columns:1fr 1.06fr;gap:14px;align-items:stretch;margin:1em 0}
+.card{background:var(--bg);border:1px solid var(--thread);border-radius:16px;padding:clamp(14px,2.1vw,25px);min-width:0}
+p{margin:.5em 0 .85em}p:last-child{margin-bottom:0}
+button,select{color:var(--ink);background:white;font:inherit;border:1px solid #9caaa8;padding:.36em .74em;border-radius:8px;cursor:pointer;max-width:100%}
+button[aria-pressed=true],button:hover{color:white;background:var(--jade)}
+.row{justify-content:flex-start;gap:7px}.pair{justify-content:space-around;gap:5px;margin:1em 0}
+.sub{color:var(--muted);font-size:.9em}
+.signal{color:var(--jade);font-weight:600;background:var(--pale);padding:.7em 1em;border-radius:10px}
+.mat{display:grid;grid-template-columns:1fr 1fr;gap:5px;text-align:right;font:1rem/1.4 var(--mono);padding:.4em .5em;border-inline:2px solid var(--ink);border-radius:5px}
+.mat input{border:1px solid var(--thread);width:3.4em;background:#faf9f2;font:inherit;text-align:center;padding:3px}
+.mat span{min-width:4.7em}input[type=range]{width:100%;accent-color:var(--jade)}.code,output{font-family:var(--mono)}
+.tiles{gap:4px;justify-content:flex-start;margin:12px 0}
+.tile{border-bottom:3px solid var(--jade);background:var(--pale);min-width:3.6em;flex:1;padding:.4em;text-align:center;font:.91em/1.4 var(--mono);border-radius:5px}
+.tile b{display:block;font:600 .85em/1.5 system-ui}.rot{border-color:var(--orange);background:#fbe6d6}
+table{width:100%;text-align:right;font-variant-numeric:tabular-nums;border-collapse:collapse;font-size:.95rem}th,td{padding:7px 3px;border-bottom:1px solid var(--thread)}th:first-child,td:first-child{text-align:left}
+th{font-weight:500;color:var(--muted)}tr.chosen{background:var(--pale)}svg{display:block;width:100%;max-width:340px;margin:auto}footer{margin:15px 0}
+.big{font:2.5rem Georgia;color:var(--jade)}
+@media(max-width:850px){.cols{grid-template-columns:1fr}main{margin:1em auto}}
+@media(max-width:490px){.card{padding:12px}body{font-size:15px}.mat{font-size:14px}.mat span{min-width:4.3em}table{font-size:.88rem}}
+</style></head>
+<body><main>
+<header><div><div class="head">Geometry of Context &nbsp; / &nbsp; Representation theory</div><h1>Turning a matrix product</h1></div><a href="README.md">Study notes ↗</a></header>
+<p>Choose how to multiply. Then ask a question the original answer could not resolve.</p>
+<div class="cols"><section class="card">
+<div class="head">01 &nbsp; Input</div><h2>Same answer, different histories</h2>
+<p>Try both presets at 0°, then at 90°. The two reflections cancel in an ordinary product. A turn between them reveals the order.</p>
+<div class="row"><button id="ident">Two identities</button><button id="flip">Two reflections</button><button id="mix">Mixed</button></div>
+<div class="pair"><b>A</b><div class="mat" id="a"></div><b>B</b><div class="mat" id="b"></div></div>
+<div class="row"><label for="angle">Inserted turn</label> <output id="deg"></output><button id="zero">0°</button><button id="quarter">90°</button></div>
+<input type="range" id="angle" min="-180" max="180" value="90" step="1" aria-label="Angle in degrees">
+<div class="pair"><div><h3>AB</h3><div id="ab" class="mat"></div></div><div><h3>A R(θ) B</h3><div id="arb" class="mat"></div></div></div>
+<div class="signal" id="check" aria-live="polite"></div>
+<p class="sub">All matrices here are real. Quarter-turns are literal elements of the square group. The chosen frequency gives a continuous interpolation between them.</p>
+</section>
+<section class="card"><div class="head">02 &nbsp; Products kept before the question</div><h2>What did the gadget retain?</h2>
+<label for="install">Configuration &nbsp;</label><select id="install"><option value="Strassen">Strassen</option><option value="twisted">Strassen with a basis turn</option><option value="direct">Naïve</option></select>
+<div class="tiles" id="products"></div>
+<p class="sub" id="slottext"></p>
+<table><thead><tr><th>Products in total</th><th>AB</th><th>Also ABᵀ</th><th>All turns</th></tr></thead><tbody id="prices"></tbody></table>
+<p class="sub">Each extra column starts again from AB. The counts apply to all inputs. Coincidental zeros in this example do not lower them.</p>
+<p id="turnExplain"></p>
+<details><summary>Inspect the readout for the derivative AJB</summary><p class="sub">Rows in order 11, 12, 21, 22. Each acts on all displayed products in sequence. Coefficients are exact.</p><div id="readout" style="font:13px/1.7 var(--mono);overflow-wrap:anywhere"></div></details>
+</section></div>
+<div class="cols"><section class="card">
+<div class="head">03 &nbsp; A second context</div><h2>Which metric will arrive?</h2>
+<p>Keep the eleven products for rotations. A customer now requests the adjoint product A G⁻¹ Bᵀ G. Each dot is a metric up to scale.</p>
+<svg viewBox="0 0 345 194" aria-label="Five points in the lower half plane representing metrics" role="img">
+<path d="M22 18H335 M75 9V188" stroke="#90a5a3"/><g fill="#4b6064" font-size="12"><text x="311" y="12">Re</text><text x="30" y="178">−Im</text><text x="56" y="14">0</text></g><g id="dots"></g></svg>
+<div id="choices" class="row" style="justify-content:center"></div>
+<div class="pair"><b>G</b><div class="mat" id="gram"></div><div><small>Point</small><br><span id="point" class="code"></span></div></div>
+</section>
+<section class="card"><div class="head">04 &nbsp; Choosing a design</div><h2>One early decision, two prices</h2>
+<p>Both designs solve all rotations in eleven products. Which can also serve the selected metric cheaply?</p>
+<table><thead><tr><th>Design</th><th>7-product start</th><th>Extra now</th></tr></thead><tbody id="metricTable"></tbody></table>
+<p id="message" class="signal"></p>
+<p>One design retains the seven ordinary products. The other favors four future metrics. No seven products in the second span can compute AB together.</p>
+<p class="sub">For G with rows (a,b), (b,c), plot (a−ib)/(−b+ic). Four selected points can share the cheaper extension precisely when they avoid lying on one circle or straight line. The four selected here are A through D.</p>
+<a href="metrics.md">Why four directions?</a> · <a href="prefix.md">Why seven can fail</a>
+</section></div>
+<div class="cols" id="loops"><section class="card">
+<div class="head">05 &nbsp; Parallel transport</div><h2>Same curvature, different loops</h2>
+<p>Keep torsion zero and curvature 2J at every point. Vary how the connection produces this curvature. Each test travels around a rectangle of side log 2, with a choice of two signs.</p>
+<div class="row"><label for="q">Deformation q</label><output id="qout"></output><button id="q0">Zero</button><button id="q1">One</button></div>
+<input id="q" type="range" min="0" max="1" step=".001" value="0">
+<div class="pair"><div><div class="big" id="cost"></div>exact products</div><div><div class="big" id="dims"></div>matrix directions</div></div>
+<p class="sub">The cost includes AB and all four loop insertions for arbitrary 2 × 2 inputs. The frame and q are known. Change q slowly near zero.</p>
+</section>
+<section class="card"><div class="head">06 &nbsp; Fourier averages</div><h2>Read the signs separately</h2>
+<p>The four signed averages isolate these matrix directions. Bar lengths give absolute coefficients on one common scale.</p>
+<div id="coeff" style="line-height:2;font:15px/2.2 var(--mono)"></div>
+<p class="signal" id="horizon" aria-live="polite"></p>
+<p class="sub">S exchanges coordinates. F reflects one axis. The first new terms involve three powers of the side lengths. The displayed values are rounded.</p>
+<a href="loops.md">Derivation and exact finite test ↗</a>
+</section></div>
+<footer class="sub">Offline experiment · <a href="certificates.json">Coefficients</a> · <a href="local.md">Rectangular family</a> · <a href="recursive.md">The 49-product composition</a> · <a href="checks.txt">Checks</a></footer>
+</main><script>
+"use strict";
+const data={"direct": {"rotate_one_based": [1, 3, 5, 7], "slots": [[[1, 0, 0, 0], [1, 0, 0, 0]], [[0, 1, 0, 0], [0, 1, 0, 0]], [[1, 0, 0, 0], [0, 0, 1, 0]], [[0, 1, 0, 0], [0, 0, 0, 1]], [[0, 0, 1, 0], [1, 0, 0, 0]], [[0, 0, 0, 1], [0, 1, 0, 0]], [[0, 0, 1, 0], [0, 0, 1, 0]], [[0, 0, 0, 1], [0, 0, 0, 1]], [[1, -1, 0, 0], [1, 1, 0, 0]], [[1, -1, 0, 0], [0, 0, 1, 1]], [[0, 0, 1, -1], [1, 1, 0, 0]], [[0, 0, 1, -1], [0, 0, 1, 1]]], "AB": [[1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0]], "AJB": [[1, -1, 0, 0, 0, 0, 0, 0, -1, 0, 0, 0], [0, 0, 1, -1, 0, 0, 0, 0, 0, -1, 0, 0], [0, 0, 0, 0, 1, -1, 0, 0, 0, 0, -1, 0], [0, 0, 0, 0, 0, 0, 1, -1, 0, 0, 0, -1]]}, "Strassen": {"rotate_one_based": [1, 2, 3, 6], "slots": [[[1, 0, 0, 1], [1, 0, 0, 1]], [[0, 0, 1, 1], [1, 0, 0, 0]], [[1, 0, 0, 0], [0, 0, 1, -1]], [[0, 0, 0, 1], [-1, 1, 0, 0]], [[1, 1, 0, 0], [0, 0, 0, 1]], [[-1, 0, 1, 0], [1, 0, 1, 0]], [[0, 1, 0, -1], [0, 1, 0, 1]], [[1, -1, 1, 1], [1, 1, -1, 1]], [[0, 0, 2, 0], [1, 1, 0, 0]], [[1, -1, 0, 0], [0, 0, 2, 0]], [[-1, 1, 1, -1], [1, 1, 1, 1]]], "AB": [[1, 0, 0, 1, -1, 0, 1, 0, 0, 0, 0], [0, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0], [0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0], [1, -1, 1, 0, 0, 1, 0, 0, 0, 0, 0]], "AJB": [[0, 1, -1, 0, 0, -1, -1, "-1/2", 0, 0, "1/2"], [0, 0, 1, 0, 0, 0, 0, 0, 0, "-1/2", 0], [0, 1, 0, 0, 0, 0, 0, 0, "-1/2", 0, 0], [0, 0, 0, 0, 0, 0, 0, "-1/2", "1/2", "-1/2", "-1/2"]]}, "twisted": {"rotate_one_based": [1, 2, 3, 6], "slots": [[[0, -1, 1, 0], [0, -1, 1, 0]], [[0, 0, 1, -1], [0, -1, 0, 0]], [[0, -1, 0, 0], [0, 0, -1, -1]], [[0, 0, 1, 0], [1, 1, 0, 0]], [[1, -1, 0, 0], [0, 0, 1, 0]], [[0, 1, 0, -1], [0, -1, 0, -1]], [[1, 0, -1, 0], [1, 0, 1, 0]], [[-1, -1, 1, -1], [1, -1, 1, 1]], [[0, 0, 0, -2], [1, -1, 0, 0]], [[-1, -1, 0, 0], [0, 0, 0, -2]], [[1, 1, -1, -1], [1, -1, 1, -1]]], "AB": [[1, 0, 0, 1, -1, 0, 1, 0, 0, 0, 0], [0, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0], [0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0], [1, -1, 1, 0, 0, 1, 0, 0, 0, 0, 0]], "AJB": [[0, 1, -1, 0, 0, -1, -1, "-1/2", 0, 0, "1/2"], [0, 0, 1, 0, 0, 0, 0, 0, 0, "-1/2", 0], [0, 1, 0, 0, 0, 0, 0, 0, "-1/2", 0, 0], [0, 0, 0, 0, 0, 0, 0, "-1/2", "1/2", "-1/2", "-1/2"]], "joint_slots": [[[0, -1, 1, 0], [0, -1, 1, 0]], [[0, 0, 1, -1], [0, -1, 0, 0]], [[0, -1, 0, 0], [0, 0, -1, -1]], [[0, 0, 1, 0], [1, 1, 0, 0]], [[1, -1, 0, 0], [0, 0, 1, 0]], [[0, 1, 0, -1], [0, -1, 0, -1]], [[1, 0, -1, 0], [1, 0, 1, 0]], [[-1, -1, 1, -1], [1, -1, 1, 1]], [[0, 0, 0, -2], [1, -1, 0, 0]], [[-1, -1, 0, 0], [0, 0, 0, -2]], [[1, 1, -1, -1], [1, -1, 1, -1]], [[1, 0, 0, 0], [0, -1, 1, 0]], [[0, 1, 0, 0], [0, -1, 1, 0]], [[0, 0, 0, 1], [0, -1, 1, 0]]], "joint_outputs_AB_AJB_ABt": [[1, 0, 0, 1, -1, 0, 1, 0, 0, 0, 0, 0, 0, 0], [0, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [1, -1, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0], [0, 1, -1, 0, 0, -1, -1, "-1/2", 0, 0, "1/2", 0, 0, 0], [0, 0, 1, 0, 0, 0, 0, 0, 0, "-1/2", 0, 0, 0, 0], [0, 1, 0, 0, 0, 0, 0, 0, "-1/2", 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, "-1/2", "1/2", "-1/2", "-1/2", 0, 0, 0], [1, 0, 0, 1, -1, 0, 1, 0, 0, 0, 0, 0, 1, 0], [0, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0, -1, 0, 0], [0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1], [0, -1, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, -1, 0]]}};
+const el=id=>document.getElementById(id);
+const rat=x=>{if(typeof x==='number')return x;const [p,q]=x.split('/');return Number(p)/Number(q)};
+const dot=(x,y)=>x.reduce((s,a,j)=>s+rat(a)*y[j],0);
+const trans=([a,b,c,d])=>[a,c,b,d];
+const mm=([a,b,c,d],[e,f,g,h])=>[a*e+b*g,a*f+b*h,c*e+d*g,c*f+d*h];
+const fmt=x=>Number(x.toFixed(2)).toString().replace('-','−');
+const show=(id,x)=>el(id).innerHTML=x.map(a=>'<span>'+fmt(a)+'</span>').join('');
+const input=id=>Array.from(el(id).children,x=>Number(x.value)||0);
+const cases=[['direct','Naïve',8,12,12],['Strassen','Strassen',7,11,11],['twisted','Basis turn',7,10,11]];
+function draw(){
+ const a=input('a'),b=input('b'),k=el('install').value,bank=data[k],n=bank.slots.length-4;
+ const slots=bank.slots.map(([u,w])=>dot(u,a)*dot(w,trans(b)));
+ const ab=bank.AB.map(r=>dot(r,slots)),ajb=bank.AJB.map(r=>dot(r,slots));
+ const degrees=Number(el('angle').value),t=degrees*Math.PI/180,c=Math.cos(t),s=Math.sin(t);
+ const result=ab.map((x,j)=>c*x+s*ajb[j]),direct=mm(mm(a,[c,-s,s,c]),b);
+ el('deg').textContent=degrees+'°';show('ab',ab);show('arb',result);
+ const error=Math.max(...direct.map((r,j)=>Math.abs(r-result[j])));
+ el('check').textContent=error<1e-7?'The stored products reproduce the direct calculation.':'Numerical mismatch. Try smaller entries.';
+ el('products').innerHTML=slots.map((val,i)=>'<div class="tile '+(i<n?'':'rot')+'"><b>'+(i<n?'M'+(i+1):'R'+bank.rotate_one_based[i-n])+'</b>'+fmt(val)+'</div>').join('');
+ el('slottext').textContent='Green gives the original '+n+' values. Orange repeats slots '+bank.rotate_one_based.join(', ')+' with coefficients turned through 45° and scaled. Moving the slider changes only the readout.';
+ el('prices').innerHTML=cases.map(([key,title,...rest])=>'<tr class="'+(key===k?'chosen':'')+'"><td>'+title+'</td>'+rest.map(r=>'<td>'+r+'</td>').join('')+'</tr>').join('');
+ el('turnExplain').textContent=({direct:'Each entry of A sees just one row of B. Four new products are required for transposition.',Strassen:'The first slot uses the trace of B. A change of basis can replace that trace by the missing difference.',twisted:'Here A′ = −AJ and B′ = JB. Their product is still AB. The first slot now contains B₁₂ − B₂₁, saving one product for reversal.'})[k];
+ el('readout').innerHTML=bank.AJB.map(row=>row.join(' &nbsp; ')).join('<br>');
+ return error;
+}
+for(const id of ['a','b'])for(let j=0;j<4;j++){
+ const box=document.createElement('input');box.type='number';box.setAttribute('aria-label',id.toUpperCase()+' '+(1+(j>>1))+' '+(j%2+1));box.oninput=draw;el(id).appendChild(box);
+}
+function set(a,b){for(const [id,v] of [['a',a],['b',b]])[...el(id).children].forEach((e,j)=>e.value=v[j]);draw()}
+el('ident').onclick=()=>set([1,0,0,1],[1,0,0,1]);el('flip').onclick=()=>set([1,0,0,-1],[1,0,0,-1]);el('mix').onclick=()=>set([2,-1,1,3],[1,2,-2,1]);
+el('zero').onclick=()=>{el('angle').value=0;draw()};el('quarter').onclick=()=>{el('angle').value=90;draw()};
+el('angle').oninput=draw;el('install').onchange=draw;el('flip').click();
+const pts=[[0,1,[1,0,0,1],'−i'],[0,2,[2,0,0,1],'−2i'],[1,1,[3,-1,-1,2],'1−i'],[2,1,[3,-1,-1,1],'2−i'],[0,3,[3,0,0,1],'−3i']];
+function selectMetric(m){
+ el('dots').innerHTML=pts.map(([x,y],j)=>'<g transform="translate('+(75+x*108)+' '+(18+y*50)+')"><circle r="'+(m===j?11:7)+'" fill="'+(m===j?'#ab4828':'#00695d')+'"/><text dx="15" dy="5" fill="#172e36">'+('ABCDE'[j])+'</text></g>').join('');
+ [...el('choices').children].forEach((b,j)=>b.setAttribute('aria-pressed',String(m===j)));
+ show('gram',pts[m][2]);el('point').textContent=pts[m][3];
+ el('metricTable').innerHTML='<tr><td>Strassen start</td><td>Yes</td><td>+'+(m===0?3:4)+'</td></tr><tr><td>Four metrics</td><td>No</td><td>+'+(m<4?3:4)+'</td></tr>';
+ el('message').textContent=m===0?'Both designs give the Euclidean adjoint in 14 products overall.':m<4?'The four-metric design saves one product here.':'Both need four more products for this control metric.';
+}
+pts.forEach((v,j)=>{const b=document.createElement('button');b.textContent='ABCDE'[j];b.onclick=()=>selectMetric(j);el('choices').appendChild(b)});selectMetric(2)
+function signedLoops(q){
+ const h=Math.log(2);
+ if(q===0)return [Math.cos(2*h*h),Math.sin(2*h*h),0,0];
+ const a=Math.sinh(q*h),b=Math.cosh(q*h),u=q+2*a*a/q,v=2*a*b/q,d=u*u-v*v,r=Math.sqrt(Math.abs(d)),l=h*r;
+ const C=d>=0?Math.cosh(l):Math.cos(l),R=r===0?h:(d>=0?Math.sinh(l):Math.sin(l))/r;
+ return [C*b-u*R*a,v*R*b,u*R*b-C*a,v*R*a];
+}
+function loopView(){
+ const q=Number(el('q').value),v=signedLoops(q);
+ el('qout').textContent=q.toFixed(3);
+ el('cost').textContent=q===0?11:16;el('dims').textContent=q===0?2:4;
+ el('coeff').innerHTML=v.map((x,j)=>'<div style="display:grid;grid-template-columns:30px 1fr 90px;align-items:center">'+'IJSF'[j]+'<div style="background:#edf1ed;height:14px"><div style="height:100%;width:'+(Math.abs(x)*50)+'%;background:'+(j<2?'#00695d':'#ab4828')+'"></div></div><div style="text-align:right">'+x.toFixed(6)+'</div></div>').join('');
+ el('horizon').textContent=q===0?'Only the signed area matters. The S and F averages vanish.':'All four directions are present. Near zero, noise can hide the two smaller signals.';
+}
+el('q').oninput=loopView;el('q0').onclick=()=>{el('q').value=0;loopView()};el('q1').onclick=()=>{el('q').value=1;loopView()};loopView()
+</script></body></html>

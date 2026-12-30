@@ -1,0 +1,27 @@
+direct r,k = 8 4 rotate [1, 3, 5, 7] add for adjoint 4
+Strassen r,k = 7 3 rotate [1, 2, 3, 6] add for adjoint 4
+twisted r,k = 7 3 rotate [1, 2, 3, 6] add for adjoint 3
+two metrics: extra at four fixed presentations [5, 6, 7, 8]
+one, two, three independent metrics: tested example costs 10, 12, 16
+square group: 512 inserted products, 64 correlations, costs [4, 4, 3, 4, 4, 4, 3, 4]
+XLIX (0,) fixed 2 opposite 1 rotations 3 deletions 1
+XLIX (0, 1) fixed 7 opposite 3 rotations 11 deletions 2
+XLIX (0, 1, -1) fixed 15 opposite 6 rotations 24 deletions 3
+XLIX (0, 1, 2, -1) fixed 26 opposite 10 rotations 42 deletions 4
+XLIX (-1, 0, 1, 2, 3) fixed 40 opposite 15 rotations 65 deletions 5
+XLIX (0, 1, 2, 3, 4, 5) fixed 57 opposite 21 rotations 93 deletions 6
+All checks passed.
+four signed rectangles: I,J,S,F coefficients 47/128 225/128 135/128 135/128 rank 16
+six sites: number of samples, D and stacked E minor sizes, products 55 36 19 91
+selected z (integers or k/l as line indices) 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 1/1, 1/2, 1/3, 1/4, 1/5, 1/6, 1/7, 1/8, 1/9, 2/1, 2/2, 2/3, 2/4, 2/5, 2/6, 2/7, 3/1, 3/2, 3/3, 3/4, 3/6, 4/1, 4/2, 4/3, 5/1
+give three phases to 1-based positions [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19] and two phases to the rest
+four exceptional metrics: extra 3,3,3,3 and 4 for control. All 330 seven-element subsets fail.
+after rotation completion: standard, quarter-turn, reflected extra 3,3,4
+recursive: 49 independent, quotient dimension 16, explicit 77-product completion
+first case ((4, 5, 34), (11, 5, 33), (15, 5, 32)) -> ((4, 5, 2), (11, 5, 1))
+ABC equal, strict inclusion, fail: [0, 0, 28]
+A equal, strict inclusion, fail: [1, 12, 15]
+B equal, strict inclusion, fail: [19, 3, 6]
+C equal, strict inclusion, fail: [5, 19, 4]
+failed cases by output {'A': [2, 7, 8, 9, 10, 11, 12, 13, 16, 17, 18, 19, 20, 21, 28], 'B': [1, 3, 4, 5, 6, 24], 'C': [22, 23, 25, 26]}
+all three orientations pass: 3

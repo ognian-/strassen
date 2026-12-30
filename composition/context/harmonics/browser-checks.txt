@@ -1,0 +1,9 @@
+Isolated offline Firefox, 1350 and 390 CSS pixels wide, single CPU affinity.
+Passed 72 readout comparisons at each width (3 installations × 3 inputs × 8 angles).
+The tests also check that the products stay unchanged when moving the angle.
+All five metric choices give the predicted displayed costs.
+At 1,001 equally spaced deformations from 0 to 1, checked finite coefficient
+values and nonzero positive J,S,F readings for every positive sample.
+At q=1 the floating readout agrees with (47,225,135,135)/128 to 1e-12.
+Checked the initial cost, absence of horizontal page overflow and the
+small-screen layout. The proof for the continuum is in loops.md.

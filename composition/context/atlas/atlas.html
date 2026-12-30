@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Geometry of Context · Two experiments</title>
+<style>
+:root{--ink:#172e36;--paper:#f7f5ee;--bg:#fffefa;--thread:#d5dbd4;--jade:#00695d;--pale:#dff0e9;--orange:#ab4828;--blue:#284e8c;--muted:#4b6064;--mono:ui-monospace,Consolas,monospace}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.48 system-ui,sans-serif}
+main{width:min(1150px,94%);margin:0 auto}header{display:flex;align-items:center;justify-content:space-between;margin:1.55rem 0 1.15rem;gap:12px;flex-wrap:wrap}
+h1,h2,h3,p{margin:0}h1,h2{font-family:Georgia,'Times New Roman',serif;font-weight:400;line-height:1.15;letter-spacing:-.025em}
+h1{font-size:clamp(2rem,4vw,3.55rem)}h2{font-size:clamp(1.55rem,2.7vw,2.15rem);margin-bottom:8px}h3{font-size:1.01rem;margin-bottom:.3rem}
+sup,sub{line-height:.2}a{color:var(--jade);text-underline-offset:.2em}
+.eyebrow{letter-spacing:.14em;text-transform:uppercase;font:700 11px/1.6 system-ui;color:var(--jade);letter-spacing:.14em}
+nav{display:flex;flex-wrap:wrap;border-bottom:1px solid var(--thread);gap:.6rem}button,select,input{font:inherit;color:inherit;cursor:pointer;accent-color:var(--jade)}
+button,select{border:1px solid #adbdbb;border-radius:6px;padding:.4rem .8rem;background:var(--bg);font-size:.92rem}button:hover,select:hover{border-color:var(--jade);background:#f1f8f6}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #d78032;outline-offset:3px}
+nav button{font-weight:600;background:none;border:0;border-bottom:4px solid transparent;border-radius:0;padding:11px 15px}
+nav button[aria-pressed=true]{color:var(--jade);border-color:var(--jade)}[hidden]{display:none!important}
+.intro{margin:20px 0 16px;max-width:935px}.intro p{font-size:1rem;color:var(--muted)}
+.layout{display:grid;grid-template-columns: minmax(265px, .87fr) minmax(0,1.8fr); gap:18px;align-items:start}
+.panel,.box{background:var(--bg);border:1px solid var(--thread);border-radius:11px;overflow:hidden}.panel{padding:18px}.box{padding:18px 22px}
+.row{display:flex;align-items:center;justify-content:space-between;gap:9px;flex-wrap:wrap}.row b,.smallb{font-size:.95rem}
+.faint,.tip,small{font-size:.875rem;line-height:1.5;color:var(--muted)}small{display:block}
+.div{padding:13px 0;border-bottom:1px solid #e3e7df}.div:first-child{padding-top:0}.div:last-child{padding-bottom:0;border:0}
+.div p,.div small{margin-top:.34rem}input[type=range]{width:100%;margin:12px 0 4px;display:block}
+.check{display:flex;align-items:start;gap:6px;font-size:.95rem;margin-top:12px}input[type=checkbox]{width:18px;height:18px;flex-shrink:0;margin:3px 1px 0}
+output,.digits{font:600 .94rem var(--mono);letter-spacing:-.02em;color:var(--jade)}.bad{color:var(--orange)}
+.sims{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:6px 0 14px}.graph{min-width:0;text-align:center;border-radius:9px;background:#f6f7f3;padding:10px 0 7px}
+svg{display:block;width:100%;height:auto}.graph strong{font:600 .9rem var(--mono)}.series-a{color:var(--blue)}.series-b{color:var(--orange)}
+.result{background:#e2eee8;border-left:4px solid var(--jade);border-radius:3px;padding:13px 16px;margin-top:15px}.result h3{font-size:1.18rem;line-height:1.25;color:#075b50}.result p{font-size:.94rem}
+.readings{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0}
+.readings div{border-top:1px solid var(--thread);padding-top:8px}.readings span{display:block;font:600 clamp(.91rem,1.5vw,1.08rem)/1.5 var(--mono);margin-top:5px}
+.trials{display:flex;flex-wrap:wrap;gap:6px;margin-top:7px}.trials button{font-size:.845rem;padding:6px 9px}
+.note{font-size:.91rem;line-height:1.5;color:var(--muted);max-width:920px;margin:17px 0}
+.eq{font:1.07rem/1.4 Georgia,serif;color:#254e55;letter-spacing:.01em}.nowrap{white-space:nowrap}strong{font-weight:650}
+.matrix{display:grid;grid-template-columns:2.25rem repeat(13,minmax(0,1fr));gap:3px;text-align:center;margin:10px 0 6px}
+.cell,.tick{font:600 clamp(.72rem,1.1vw,.94rem) var(--mono);text-align:center;display:flex;align-items:center;justify-content:center;min-height:26px}
+.cell{border:0;border-radius:3px;padding:2px 0;line-height:1.4}
+.c2{background:#f3be74;color:#54320b}.c3{background:#b9e2d4;color:#154439}.c4{background:#e6eced;color:#36535e}.cx{background:#f5dcdb;color:#842d31}
+.tick{color:var(--muted);font-weight:500;line-height:1.4}.tick.hit{color:#102d36;background:#f8e6ab;font-weight:700;border-radius:4px}
+.cell:hover{outline:1px solid #223c44}.cell.picked{background:#172e36;color:white;box-shadow:0 0 0 1.5px #172e36}
+.legend{display:flex;gap:.45rem;flex-wrap:wrap;margin:8px 0 0;font-size:.8rem}
+.legend span{padding:2px 6px;border-radius:3px}.controls{display:flex;gap:10px}.controls label{flex:1}
+.controls select,.full{width:100%;margin-top:5px}.counts{display:grid;gap:8px;grid-template-columns:1fr 1fr}
+.counts div{padding:12px 8px;text-align:center;background:#f3f5ef;border-radius:7px}
+.counts output{display:block;font:2rem Georgia;color:#064f4e}.steps{display:grid;grid-template-columns:repeat(2,1fr);gap:15px}
+.steps article{padding:19px;min-width:0}.steps p{color:var(--muted);font-size:.95rem;margin-top:.4rem}
+footer{padding:14px 0 2rem;border-top:1px solid var(--thread);display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;gap:.8rem;color:var(--muted);font-size:.85rem}
+.links{display:flex;gap:16px;flex-wrap:wrap}details{font-size:.89rem;margin:14px 0}summary{font-weight:650;color:var(--jade);cursor:pointer}details p{max-width:890px;margin:.4em 0}
+@media(max-width:850px){.layout{grid-template-columns:1fr}.panel{display:grid;grid-template-columns:1fr 1fr;gap:14px}.div,.div:first-child,.div:last-child{border:0;padding:0}.cell,.tick{min-height:25px}header{margin:1rem 0}.box,.panel{padding:15px}nav{gap:0}nav button{padding:9px 13px}}
+@media(max-width:560px){body{font-size:15px}main{width:94%}header{margin-bottom:6px}.links{gap:10px}nav{justify-content:space-between}nav button{font-size:.84rem;padding:9px 5px}h1{font-size:2rem}.intro{margin:14px 0}.intro p{font-size:.92rem}
+.layout,.steps{gap:12px}.panel,.steps{grid-template-columns:1fr}.panel,.box{padding:12px}.panel{gap:9px}.div{padding-bottom:10px;border-bottom:1px solid var(--thread)}.div small,.faint,small{font-size:.805rem}.sims{gap:6px}.graph strong{font-size:.73rem}
+.matrix{grid-template-columns:1.6rem repeat(13,minmax(0,1fr));gap:2px}.cell,.tick{min-height:22px;font-size:.7rem}.tick{font-size:.575rem;letter-spacing:-.055em}
+.readings{grid-template-columns:1fr;gap:5px}.readings div{display:flex;align-items:center;gap:8px;justify-content:space-between;padding-top:5px}.readings span{margin:0}.result{padding:10px 11px}.result h3{font-size:1.02rem}.result p{font-size:.9rem}.graph{padding:5px 0}.trials button{font-size:.8rem}}
+
+table{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.94rem}td,th{padding:.68rem .25rem;border-bottom:1px solid var(--thread);text-align:center}
+th:first-child{text-align:left}.fits{color:var(--jade)}.out{color:#777;background:#f2f2ef}.out th{text-decoration:line-through}
+.asked{background:#e2eee8;font-weight:650}.out .asked{background:#e5e6e3}
+button:disabled{opacity:.52;cursor:default}#pairs button{min-width:28%}
+@media(max-width:610px){nav{display:grid;grid-template-columns:1fr 1fr}nav button{white-space:nowrap}table{font-size:.77rem}td,th{padding:.6rem .17rem}}
+</style></head>
+<body><main>
+<header><div><div class="eyebrow">Research atlas &nbsp; / &nbsp; 01</div><h1>The Geometry of Context</h1></div>
+<div class="links"><a href="README.md">Protocol</a><a href="experiments.md">Proofs</a><a href="study-sheet.md">Study sheet</a></div></header>
+<nav aria-label="Studies"><button data-page="heat" aria-pressed="true">01 &nbsp; Paths &amp; angles</button><button data-page="slots" aria-pressed="false">02 &nbsp; Gadgets</button><button data-page="contexts" aria-pressed="false">03 &nbsp; Contexts</button><button data-page="study" aria-pressed="false">04 &nbsp; Protocol</button></nav>
+<section id="heat"><div class="intro">
+<h2>Can two different networks give the same reading?</h2>
+<p>Keep four paths between P and Q. Two networks assign different phases to the paths. Change one pair of weights, or change which angles and time derivatives the observer can see.</p></div>
+<div class="layout"><aside class="panel">
+<div class="div"><span class="eyebrow">Change the subject</span>
+<div class="row"><label for="ratio"><b>Path 2 weights</b></label><output id="rat"></output></div>
+<input type="range" min="-100" max="100" step="1" value="0" id="ratio" aria-label="Path 2 weight exponent">
+<small>Weights are r and 1/r. Their product stays one. Every other edge has weight one.</small>
+<div class="row" style="margin-top:12px"><label for="wind"><b>Windings on paths 1 &amp; 2</b></label><select id="wind"><option>2</option><option>6</option></select></div></div>
+<div class="div"><span class="eyebrow">Change the observer</span>
+<div class="row"><label for="m"><b>Clock samples</b></label><select id="m"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>8</option></select></div>
+<small>Angles start at zero and divide one turn equally. Paths 1 and 2 rotate with the chosen winding. Paths 3 and 4 stay fixed.</small>
+<label class="check"><input type="checkbox" id="dh"><span>Also observe the first angular derivative at each sample</span></label></div>
+<div class="div">
+<div class="row"><label for="time"><b>Time evidence</b></label><select id="time"><option value="1">Through order 1</option><option value="2">Through order 2</option><option value="3">Through order 3</option><option value="9" selected>All times</option></select></div>
+<small>Read the complex terminal heat response with a shared phase reference. Derivatives are taken at time zero.</small></div>
+<div class="div"><span class="eyebrow">Try a change</span><div class="trials"><button data-demo="base">Baseline</button><button data-demo="angle">Refine clock</button><button data-demo="jet">Add a derivative</button><button data-demo="weight">Change weights</button><button data-demo="miss">Stop too early</button></div></div>
+</aside>
+<div class="box">
+<div class="row"><b id="angle"></b><button id="next">Next sample →</button></div>
+<div class="sims"><div class="graph"><strong class="series-a">A &nbsp; 1, −1, 1, −1</strong><div id="netA"></div></div><div class="graph"><strong class="series-b">B &nbsp; 1, i, −1, −i</strong><div id="netB"></div></div></div>
+<p class="faint">The coloured hands show path phase at this sample. Compare the readings below across the full clock. The arrows at the four midpoints are shown for explanation, outside the terminal observer’s data.</p>
+<div aria-live="polite" class="result"><h3 id="signal"></h3><p id="detail"></p></div>
+<div class="readings"><div><small>Distinct weight sums</small><span id="rates"></span></div><div><small>Gap at order 2 here</small><span id="g2"></span></div><div><small>Gap at order 3 here</small><span id="g3"></span></div></div>
+<p class="faint" id="footH"></p>
+</div></div>
+<details><summary>How the calculation works</summary>
+<p>Gap means B minus A in the complex P,Q entry. With winding k and E = exp(kiθ), the second derivative gap is (1 + i)(E − 1). The third equals −(6 + r + 1/r + 2) times the second, minus (1 + i)(r + 1/r − 2)E. At θ = 0 the angular derivative of the second gap is −2 + 2i. These formulas follow by multiplying the weighted generator. Values are rounded for display.</p>
+<p>The full time series merges paths by the sum of their two weights and by the winding tag modulo the sample count. With a first angular derivative, the two distinct winding tags in this experiment can always be separated. Paths 3 and 4 still share a tag and a rate. Even when A and B are distinguishable, arbitrary path phases are not uniformly recoverable.</p></details>
+<p class="note"><strong>Try it.</strong> From the baseline, change only the weights. Then stop at order two. Next reset and add a single angular derivative. Then use four clock samples and compare winding 2 with 6. Every sampled value stays fixed while the slope triples.</p></section>
+<section id="slots" hidden><div class="intro">
+<h2>Which multiplication does an installed gadget support?</h2>
+<p>Choose the algebra with <em>t</em> and the input encoding with <em>s</em>. The requested product is <span class="eq">(ac + tbd, ad + bc)</span>. The seven original Strassen slots instead receive matrix inputs encoded with <em>s</em>. Only the linear output map may change freely.</p></div>
+<div class="layout"><aside class="panel">
+<div class="div"><span class="eyebrow">Move independently</span><div class="controls"><label><b>Encoding s</b><select id="s"></select></label><label><b>Subject t</b><select id="t"></select></label></div>
+<small id="law"></small></div>
+<div class="div"><label for="request" class="smallb"><b>Required output</b></label><select class="full" id="request"><option value="one">One value of t</option><option value="der">Value and derivative in t</option><option value="all">Any t, announced afterwards</option></select>
+<small id="askHelp"></small></div>
+<div class="div"><div class="counts" aria-live="polite"><div><output id="opt"></output><small>Free design</small></div><div><output id="fixed"></output><small>Fixed library</small></div></div>
+<p class="faint" id="library"></p></div>
+<div class="div"><span class="eyebrow">Try a change</span><div class="trials"><button data-pair="rot">Complex</button><button data-pair="split">Split</button><button data-pair="shared">One triple for all</button><button data-pair="drop">Lose bd</button></div></div>
+</aside>
+<div class="box">
+<div class="row"><b>Minimum number of installed slots used</b><span class="eyebrow">Select a cell</span></div>
+<p class="faint">Across → encoding s &nbsp; · &nbsp; Down ↓ target t</p>
+<div id="cells" class="matrix" aria-label="Products needed by target and encoding"></div>
+<div class="legend"><span class="c2">2 slots</span><span class="c3">3 slots</span><span class="c4">4 slots</span><span class="cx">× unavailable</span><span>Dark cell = selection</span></div>
+<div class="result"><h3 id="takeaway"></h3><p id="switch"></p></div>
+</div></div>
+<details><summary>Inputs, costs and the arithmetic control</summary>
+<p>The two inputs have rows (a, sb), (b, a) and (c, sd), (d, c). The display counts scalar products of linear forms, allowing arbitrary real coefficients in the output. It tests a fixed list of seven input products or a freely designed list. The early choice of s is held constant when t is varied or differentiated.</p>
+<p>For s = −1 the products M₁, M₆, M₇ recover ac = M₁/4, bd = −(M₆ + M₇)/2 − ac, ad + bc = (M₆ − M₇)/2. An integral readout instead needs a common multiplier of four with those three slots. With four slots a multiplier of two suffices. The unrestricted three-product formula uses no division for integral t.</p></details>
+<p class="note"><strong>Try it.</strong> Fix the encoding at −1 and change t. Next ask for a derivative at a single point. Compare with asking for every t after multiplication. Their maps agree because the target law is affine in t.</p>
+</section>
+<section id="contexts" hidden>
+<div class="intro"><h2>Can we identify the observer?</h2>
+<p>A device compares two networks. It answers only whether its readings tell them apart. Discover what the device can measure. You can also use the controls to see which questions are worth asking before you know the answer.</p></div>
+<div class="layout"><aside class="panel">
+<div class="div"><span class="eyebrow">01 &nbsp; Hidden setting</span><p>The device keeps the baseline. It may also retain an angle reading, a weight experiment, both, or neither.</p>
+<div class="trials"><button id="restart">New device</button><button id="clear">Same device, retry</button></div></div>
+<div class="div"><span class="eyebrow">02 &nbsp; Ask for a distinction</span>
+<div class="trials" id="pairs"></div><small>Pairs A and B started the investigation. C and D test the proposed merger of two contexts.</small></div>
+<div class="div"><span class="eyebrow">03 &nbsp; Query record</span><div id="trace"></div></div>
+<div class="div"><label class="check"><input type="checkbox" id="key"><span>Show what each network supplies</span></label></div>
+</aside><div class="box">
+<div class="row"><b>Remaining explanations</b><output id="remain"></output></div>
+<p class="faint">A check means that a device in this row could distinguish the selected pair. A dash means it would report equality. Each new answer rules out inconsistent rows.</p>
+<div id="cases"></div>
+<div aria-live="polite" class="result"><h3 id="discovery"></h3><p id="guide"></p></div>
+<p class="note"><strong>Try A vs B first.</strong> When it succeeds, three different devices still fit. Try A vs C and A vs D instead. Together they identify every device in exactly two questions.</p>
+<div id="keys" hidden></div></div></div>
+<details><summary>What is the common rule?</summary>
+<p>For the four paths, let S be the sum of all initial phases, X the sum of the first two, and Y the second phase. The baseline supplies S. Turning the dial by a quarter turn gives S − 2X. Changing the second pair of weights to 2 and 1/2 gives a third time derivative of −10.5 S − 0.5 Y. Each device knows its calibration.</p>
+<p>The same three numbers predict the entire time response at every angle and every reciprocal weight setting on path 2. Changing path 3 independently breaks this rule. <a href="synthesis.md">See the transfer, mixed prediction and counterexample.</a></p></details>
+<p class="note">This experiment identifies one of four possible information sets. A device obtaining the same information by taking an angular derivative would make exactly the same decisions. Distinguishing its physical implementation would require another test.</p>
+</section>
+<section id="study" hidden><div class="intro"><h2>Start with a subject, then move one thing.</h2><p>Use a fresh sheet for each subject. Compare what changes before proposing a common explanation. The three studies give exact tests for the method.</p></div>
+<div class="steps">
+<article class="box"><div class="eyebrow">01 &nbsp; Inventory</div><h3>What is already present?</h3><p>Describe the topology, distances, angles, samples, smooth laws, arithmetic and operations. Separate the actual structure from what an observer can access. Mark unknown choices explicitly.</p></article>
+<article class="box"><div class="eyebrow">02 &nbsp; Ambiguity</div><h3>What can agree for different reasons?</h3><p>Keep two cases with the same current reading. Ask which future decision may separate them. In the path example the entire time response agrees on the original two angles.</p></article>
+<article class="box"><div class="eyebrow">03 &nbsp; Move</div><h3>What will change first?</h3><p>Before looking, predict the first difference. Alter the subject, the observer or the assumed law separately. Try two lifts of the same sampled data. Vary two directions together only after testing each alone.</p></article>
+<article class="box"><div class="eyebrow">04 &nbsp; Transfer</div><h3>What did the crossing require?</h3><p>Write down the extra choices, any lost distinctions, error, cost and timing. Reverse the crossing. An affine target makes two values equivalent to a value and a slope. Arbitrary smooth functions break this shortcut.</p></article>
+<article class="box"><div class="eyebrow">05 &nbsp; Compare contexts</div><h3>What if the observer is the subject?</h3><p>Compare a new clock, a derivative instrument and a changed physical network by the cases they distinguish. Search for a case on which two proposed replacements disagree.</p></article>
+<article class="box"><div class="eyebrow">06 &nbsp; Generalize</div><h3>What would disprove the common rule?</h3><p>State which earlier cases can be reconstructed, predict an unseen case and keep the simplest competing model. An earlier distinction must remain available if a later intervention can expose it.</p></article>
+</div><p class="note"><a href="study-sheet.md">Open the reusable study sheet</a> · <a href="README.md">Read the protocol</a></p></section>
+<footer><span>Two exact models &nbsp; · &nbsp; Local, offline experiments</span><div class="links"><a href="experiments.md">Derivations</a><a href="verify.py">Verifier</a><a href="checks.txt">Run record</a></div></footer>
+</main><script>
+"use strict";
+const $=id=>document.getElementById(id),put=(id,val)=>{$(id).textContent=val};
+const nodes=selector=>Array.from(document.querySelectorAll(selector));
+function page(id){
+  document.querySelectorAll('main>section').forEach(section=>{section.hidden=section.id!==id});
+  nodes("nav button").forEach(button=>button.setAttribute("aria-pressed",String(button.dataset.page===id)));
+}
+nodes("nav button").forEach(b=>b.onclick=()=>page(b.dataset.page));
+let sample=0;
+function network(phase,angle,r,paint,k){
+ const hands=phase.map((f,i)=>{
+   const a=f*Math.PI/2+(i<2?k*angle:0), y=29+51*i, u=144+14*Math.cos(a),v=y-14*Math.sin(a);
+   const widths=i===1?[2.1*Math.sqrt(r),2.1/Math.sqrt(r)]:[2.1,2.1];
+   return '<path d="M25 105 L144 '+y+'" stroke-width="'+widths[0]+'" stroke="#8ba2a3"/>'+
+     '<path d="M144 '+y+' L263 105" stroke-width="'+widths[1]+'" stroke="#8ba2a3"/>'+
+     '<circle cx="144" cy="'+y+'" r="20" fill="#fffffe" stroke="'+paint+'" stroke-width="1.5"/>'+
+     '<path d="M129 '+y+'h30 M144 '+(y-15)+'v30" stroke="#dbe0de"/>'+
+     '<path d="M144 '+y+' L'+u+' '+v+'" stroke="'+paint+'" stroke-width="3"/>'+
+     '<circle cx="'+u+'" cy="'+v+'" r="3.7" fill="'+paint+'"/>'+
+     '<text x="114" y="'+(y+(i<2?-6:14))+'" fill="#324c56" font-size="12">'+(i+1)+'</text>';
+ }).join("");
+ return '<svg viewBox="0 0 288 212" role="img" aria-label="Four two-edge paths with direction hands">'+hands+
+     '<g fill="#203d46"><circle cx="25" cy="105" r="15"/><circle cx="263" cy="105" r="15"/></g><g fill="white" text-anchor="middle" font-size="15"><text x="25" y="110">P</text><text x="263" y="110">Q</text></g></svg>';
+}
+function num(x){return (Math.abs(x)<.00000001?"0":Number(x.toPrecision(4)).toString()).replace("-","−")}
+function fmt(a,b){
+ if(Math.abs(b)<1e-8)return num(a);
+ return (Math.abs(a)<1e-8?"":num(a))+(b<0?" − ":Math.abs(a)<1e-8?"":" + ")+(Math.abs(Math.abs(b)-1)<1e-8?"":num(Math.abs(b)))+"i"
+}
+function heat(){
+ const m=+$("m").value,r=2**(+$("ratio").value/50),j=$("dh").checked,n=+$("time").value;
+ sample%=m;
+ const k=+$("wind").value, unfolded=k%m!==0, theta=2*Math.PI*sample/m, re=Math.cos(k*theta),im=Math.sin(k*theta),delta=r+1/r-2;
+ const x=re-im-1,y=re+im-1, K=8+r+1/r;
+ const stage=unfolded||j?2:r!==1?3:Infinity;
+ put("rat",num(r)+"  /  "+num(1/r));
+ put("angle","Sample "+(sample+1)+" of "+m+"   ·   "+num(360*sample/m)+"°");
+ $("next").disabled=m<2;
+ $("netA").innerHTML=network([0,2,0,2],theta,r,"#284e8c",k);
+ $("netB").innerHTML=network([0,1,2,3],theta,r,"#ab4828",k);
+ put("signal",n>=stage?"The observations separate A and B":stage===Infinity?"The responses agree at every time":"The selected readings agree");
+ let why=stage===Infinity?"The sampled angles give the same rotation on every path. At the common rate, the four phases sum to zero in both cases.":
+   stage===3?"The weights preserve the product on every path. Their different sums first enter at time derivative 3.":
+   unfolded?"Time derivative 2 separates at sample 2. Changing the angle distinguishes two paths from the other two.":
+   "The first angular derivative of time derivative 2 differs by −2 + 2i at zero. The clock values alone miss this.";
+ if(n<stage&&stage!==Infinity) why="Increase the time order to "+stage+". "+why;
+ put("detail",why);
+ put("rates",r===1?1:2);
+ put("g2",n<2?"unobserved":fmt(x,y));
+ put("g3",n<3?"unobserved":fmt(-K*x-delta*(re-im),-K*y-delta*(re+im)));
+ const groups=(j||unfolded?2:1)+(r===1?0:1);
+ put("footH","The displayed gaps use values at this angle. "+(j&&n>=2?"Here the angular derivative of the order-2 gap is "+fmt(-k*(im+re),k*(re-im))+". ":"")+"With all times, this observer distinguishes "+groups+" groups among the four paths. Paths 3 and 4 always remain together.");
+}
+for(const id of ["ratio","wind","m","dh","time"])$(id).oninput=()=>{if(id==="m")sample=0;heat()};
+$("next").onclick=()=>{sample++;heat()};
+nodes("[data-demo]").forEach(b=>b.onclick=()=>{
+ const demo=b.dataset.demo;
+ $("wind").value=2;
+ $("m").value=demo==="angle"?4:2;
+ $("dh").checked=demo==="jet";
+ $("ratio").value=["weight","miss"].includes(demo)?50:0;
+ $("time").value=demo==="miss"?2:9;
+ sample=demo==="angle"?1:0;heat();
+});
+const values=[[-4,1],[-3,1],[-2,1],[-1,1],[-1,2],[-1,3],[0,1],[1,3],[1,2],[1,1],[2,1],[3,1],[4,1]];
+const tag=([p,q])=>(p+(q===1?"":"/"+q)).replace("-","−");
+function answer([a,b],[p,q],many){
+ if(!a&&(p||many))return ["×","","All products lose the bd term."];
+ if(many)return a===-b?[3,"1, 6, 7","The only common triple in this family."]:[4,"1, 2, 4, 6","These products recover all four elementary terms."];
+ if(a===-b&&p===q)return [2,"6, 7","The two split factors occur in the installed library."];
+ if(!p)return [3,"1, 2, 4","A zero square drops the bd term."];
+ if(a===-b)return [3,"1, 6, 7","The complex encoding supplies all three symmetric coordinates."];
+ if((a+2*b)*p+a*q===0)return [3,"2, 4, 6","The second relation (s + 2)t + s vanishes."];
+ if((2*a+b)*b*p+a*a*q===0)return [3,"3, 5, 6","The third relation (2s + 1)t + s² vanishes."];
+ return [4,"1, 2, 4, 6","No triple in this library spans the requested output."];
+}
+for(const id of ["s","t"]){
+ values.forEach((v,i)=>$(id).add(new Option(tag(v),i)));
+ $(id).value="3";$(id).oninput=board
+}
+let gridButtons=[],topLabels=[],sideLabels=[];
+function tick(t){const e=document.createElement("span");e.className="tick";e.textContent=t;$("cells").appendChild(e);return e}
+tick("t \\ s");
+values.forEach(v=>topLabels.push(tick(tag(v))));
+values.forEach((t,y)=>{
+ sideLabels.push(tick(tag(t)));
+ values.forEach((s,x)=>{
+   const b=document.createElement("button");$("cells").appendChild(b);gridButtons.push({b,x,y});
+   b.onclick=()=>{$("s").value=x;$("t").value=y;board()};
+   b.onkeydown=e=>{
+     const dx={ArrowLeft:-1,ArrowRight:1,ArrowUp:0,ArrowDown:0}[e.key];
+     if(dx===undefined)return;e.preventDefault();
+     const dy=e.key==="ArrowUp"?-1:e.key==="ArrowDown"?1:0;
+     if(!values[x+dx]||!values[y+dy])return;
+     const c=gridButtons[(y+dy)*values.length+x+dx].b;c.click();c.focus();
+   }
+ });
+});
+function board(){
+ const a=+$("s").value, b=+$("t").value, s=values[a],t=values[b];
+ const ask=$("request").value,many=ask!=="one";
+ put("law",t[0]<0?"Negative square · the norm-one set is an ellipse.":t[0]>0?"Positive square · the norm-one set is a hyperbola.":"Zero square · the norm-one set is two parallel lines.");
+ const [cost,ix,why]=answer(s,t,many);
+ put("fixed",cost);
+ put("opt",!many&&t[0]>0?2:3);
+ put("askHelp",ask==="one"?"The requested coefficient is available before evaluating the slots.":ask==="der"?"Differentiate the requested answer while keeping the input encoding fixed.":"Only the final readout can depend on t. The input forms and products stay fixed.");
+ put("library",ix?"One minimum uses slots "+ix+".":"Impossible with this encoding.");
+ put("takeaway","s = "+tag(s)+"   ·   t = "+tag(t));
+ put("switch",why+(many?" The slope supplies bd, so serving one value and its derivative is equivalent to serving every t.":""));
+ gridButtons.forEach(({b:cell,x,y})=>{
+   const [c]=answer(values[x],values[y],many), chosen=x===a&&y===b;
+   cell.textContent=c;cell.className="cell c"+(c==="×"?"x":c)+(chosen?" picked":"");
+   cell.title="s = "+tag(values[x])+", t = "+tag(values[y])+", "+(c==="×"?"impossible":c+" products");
+   cell.setAttribute("aria-label",cell.title);cell.setAttribute("aria-pressed",String(chosen));cell.tabIndex=chosen?0:-1;
+ });
+ topLabels.forEach((n,x)=>n.classList.toggle("hit",x===a));
+ sideLabels.forEach((n,y)=>n.classList.toggle("hit",y===b));
+}
+$("request").oninput=board;
+nodes("[data-pair]").forEach(b=>b.onclick=()=>{
+ const [s,t,ask]={rot:[3,3,"one"],split:[9,9,"one"],shared:[3,9,"all"],drop:[6,9,"one"]}[b.dataset.pair];
+ $("s").value=s;$("t").value=t;$("request").value=ask;board();
+});
+heat();board();
+const cases=["Baseline only","Plus angle","Plus weight","Both additions"];
+const net=["A","B","C","D"], phaseLabels=["1, −1, 1, −1","1, i, −1, −i","−1, 1, 1, −1","−1, −1, 1, 1"];
+const X=["0","1 + i","0","−2"],Y=["−1","i","1","−1"];
+const pairs=[[0,1],[0,2],[0,3],[1,2],[1,3],[2,3]];
+function splits(device,pair){
+ const [a,b]=pairs[pair];
+ return Boolean(((device&1)&&X[a]!==X[b])||((device&2)&&Y[a]!==Y[b]));
+}
+const label=i=>pairs[i].map(j=>net[j]).join(" vs ");
+let device=Math.floor(Math.random()*4),questions=[];
+function context(){
+ const fits=cases.map((c,j)=>questions.every(i=>splits(j,i)===splits(device,i)));
+ const left=fits.filter(Boolean).length;
+ put("remain",left+" of 4");
+ $("cases").innerHTML='<table><thead><tr><th>Device</th>'+pairs.map(([x,y],i)=>'<th class="'+(questions.includes(i)?'asked':'')+'">'+net[x]+net[y]+'</th>').join("")+'</tr></thead><tbody>'+
+ cases.map((name,j)=>'<tr class="'+(fits[j]?'fits':'out')+'"><th>'+name+'</th>'+pairs.map((_,i)=>'<td class="'+(questions.includes(i)?'asked':'')+'">'+(splits(j,i)?'✓':'−')+'</td>').join('')+'</tr>').join('')+'</tbody></table>';
+ $("trace").innerHTML=questions.map((i,j)=>'<div class="row"><b>'+(j+1)+'. '+label(i)+'</b><span class="digits">'+(splits(device,i)?'Different':'Equal')+'</span></div>').join("")||'<p class="faint">No questions asked yet.</p>';
+ nodes("#pairs button").forEach((el,i)=>el.disabled=questions.includes(i)||left===1);
+ const n=questions.length;
+ put("discovery",left===1?cases[device]+" · identified in "+n+(n===1?" query":" queries"):left+" devices fit the answers");
+ put("guide",left===1?"Four possibilities need two binary answers in the worst case. A particular device may be recognized sooner.":"A useful next pair has both a check and a dash among the remaining rows. Try dividing those rows as evenly as possible.");
+ $("keys").hidden=!$("key").checked;
+}
+$("keys").innerHTML='<table><thead><tr><th>Network</th><th>Phases</th><th>S</th><th>X</th><th>Y</th></tr></thead><tbody>'+net.map((c,i)=>'<tr><th>'+c+'</th><td>'+phaseLabels[i]+'</td><td>0</td><td>'+X[i]+'</td><td>'+Y[i]+'</td></tr>').join("")+'</tbody></table><small>S sums all phases. X sums the first two. Y is the second phase. The extra observations supply X and Y respectively.</small>';
+pairs.forEach((v,i)=>{const b=document.createElement("button");b.textContent=label(i);b.onclick=()=>{questions.push(i);context()};$("pairs").appendChild(b)});
+$("clear").onclick=()=>{questions=[];context()};
+$("restart").onclick=()=>{device=Math.floor(Math.random()*4);questions=[];context()};
+$("key").oninput=context;
+context();
+if(["heat","slots","contexts","study"].includes(location.hash.slice(1)))page(location.hash.slice(1));
+</script></body></html>

@@ -1,0 +1,32 @@
+third products kept minimal obstructions by size {6: 9, 7: 9}
+  building members 37 vertices 450 leaf sets 75 fiber size -> count {6: 75}
+third products omitted minimal obstructions by size {3: 9, 4: 72}
+  building members 346 vertices 54000 leaf sets 75 fiber size -> count {720: 75}
+  pairs over matching bases 324000
+  pairs by number of representing orders {1: 285120, 2: 38880}
+  primal circuits ['abcdef', 'abcdegh', 'abcdfgi', 'abcefhi', 'abcghi', 'abdefgh', 'abdeghi', 'abdfhi', 'abefgi', 'acdefgi', 'acdehi', 'acdfghi', 'acefgh', 'bcdefhi', 'bcdegi', 'bcdfgh', 'bcefghi', 'defghi']
+  forbidden triples ['abc', 'aei', 'afh', 'bdi', 'bfg', 'cdh', 'ceg', 'def', 'ghi']
+  max radius multiplicity, bank rank, individual readout costs -> count {(1, 23, ()): 9, (2, 24, (11, 11, 13)): 54, (1, 24, (11, 11, 11)): 18, (3, 24, (13, 13, 13)): 3}
+  minimum binary tree cut width 2
+  triple cut distribution {2: 9, 3: 75}
+six candidate metrics minimal obstructions by size {4: 2, 5: 2}
+  building members 11 vertices 26 leaf sets 13 fiber size -> count {2: 13}
+  metric conflicts ['abcdf', 'abef', 'acdef', 'bcde']
+  terminal histories 1 ['ab', 'bd.bcd']
+case 1 initial ['ab', 'bd'] minimal conflicts [('ab', 'bd')] plan (2, True, 2, (2, 3))
+case 1 all events ['ab', 'bd', 'bcd'] minimal conflicts [('ab', 'bd'), ('ab', 'bcd')] plan (3, False, 5, (2, 3))
+case 24 initial ['ab', 'ac', 'bc', 'de'] minimal conflicts [('ab', 'ac'), ('ab', 'bc'), ('ac', 'bc')] plan (4, True, 6, (2,))
+case 24 all events ['ab', 'ac', 'bc', 'abc', 'ace', 'de'] minimal conflicts [('ab', 'ac'), ('ab', 'bc'), ('ac', 'bc'), ('ab', 'ace'), ('bc', 'ace'), ('abc', 'ace'), ('ace', 'de')] plan (6, False, 326, (2, 3))
+case 27 initial ['ab', 'cd', 'ae', 'be'] minimal conflicts [('ab', 'ae'), ('ab', 'be'), ('ae', 'be')] plan (4, True, 6, (2,))
+case 27 all events ['ab', 'cd', 'ae', 'be', 'abe', 'bce'] minimal conflicts [('ab', 'ae'), ('ab', 'be'), ('ae', 'be'), ('ab', 'bce'), ('cd', 'bce'), ('ae', 'bce'), ('abe', 'bce')] plan (6, False, 326, (2, 3))
+  terminal histories 28 ['ac.bd', 'bc', 'bd.ac']
+case 28 initial ['ac', 'bc', 'bd'] minimal conflicts [('ac', 'bc'), ('bc', 'bd')] plan (3, False, 5, (2, 3))
+case 28 all events ['ac', 'bc', 'bd'] minimal conflicts [('ac', 'bc'), ('bc', 'bd')] plan (3, False, 5, (2, 3))
+minimum synchronous rounds for two terms {2: 27, 1: 1}
+28 witnesses: false unions, (events, matroid, vertices, terminal prices) at initial and full
+(2, (2, True, 2, (2, 3)), (3, False, 5, (2, 3))) -> 25
+(3, (4, True, 6, (2,)), (6, False, 326, (2, 3))) -> 2
+(3, (3, False, 5, (2, 3)), (3, False, 5, (2, 3))) -> 1
+one block of the reference 28 minimal obstructions by size {2: 3, 4: 8}
+  building members 37 vertices 392 leaf sets 20 fiber size -> count {16: 8, 22: 12}
+  reference 28: four blocks, projected rank 12 combined vertices 23612624896

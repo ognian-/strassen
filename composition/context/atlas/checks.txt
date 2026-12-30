@@ -1,0 +1,7 @@
+Strassen checked 1566 exact pairs, including all 169 displayed cells.
+Shared products checked at 39 encodings. Original slot comparison: True
+Heat checked 24 weight/angle pairs by direct Hermitian matrix powers and angle jets.
+Late first differences checked for one to five rates and one to five folded frequencies.
+All 4 context signatures, four new joint predictions and the path 3 counterexample passed.
+Gadget corner control passed. Slot 2 restores the missing antisymmetric row.
+Changing the winding from 2 to 6 kept both samples and tripled the angular derivative.

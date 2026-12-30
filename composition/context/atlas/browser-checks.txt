@@ -1,0 +1,3 @@
+Firefox in isolated headless mode, widths 1350 and 390 CSS pixels.
+Compared all 169 displayed parameter pairs under both single and shared requests with exact row-span enumeration, including the displayed witness slots.
+Checked 224 combinations of heat settings against the sampled rotation test. Verified winding change, sample navigation, hidden context identification for all four devices, tabs, visibility of controls, and width. Displayed complex values are rounded.
