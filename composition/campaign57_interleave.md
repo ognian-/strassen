@@ -25,6 +25,8 @@ The endpoints are [the first deadline](campaign57_crossing.md) and [the seven-st
 
 The suffix traversal uses the [cap-aware rule](campaign57_crossing.md) and the binary relation test. At a binary success it also checks the span after each deletion modulo small odd primes. For a full-rank matrix there is a spanning list after deletion of row $i$ just when some relation has nonzero coefficient at $i$. Testing the union of supports of a basis of the relations suffices. Failure at a prime eliminates that **current** success, leaving longer suffixes in the search. At 22 moves and allowance 38, six binary completions fail at three. The surviving word passes every integer deletion test. For each lower witness at 18, 22 and 32 we verify a Q word, a Z completion by 34 and all deleted Hermite forms for H. A cheap Z continuation for each is needed for simultaneous attainment.
 
+**Update at close.** The [five-move certificate](campaign57_earlycaps.md#five-early-choices-at-one-extra-move) raises the lower endpoint in the second column of excesses to five. The proof below applies to the whole earlier interval.
+
 ## A general allocation identity
 
 Let $E\le n$ be the allowed excess on **each aggregate price**. The longest common prefix, capped at the shortest advertised price when asking the disclosure question, is given before capping by

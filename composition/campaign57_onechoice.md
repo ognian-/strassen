@@ -23,3 +23,9 @@ Give each auxiliary opening on pair $i$ sign $+1$ and its payment sign $-1$. Exa
 The searches retained 42,139,371 records in total. The largest two lists combined had 3,283,617 records for 99897. The initial limits on 99897 and 3897 were inadequate. A larger run on 99897 and repricing on 3897 closed both. All quoted empty intersections use completed traversals.
 
 The old insertion bounds 44–102, reordering bounds 118–157 and deletion-only price 206 have different admissible instructions and remain separate.
+
+## Control at the close of LVII
+
+On a trimmed graph with **nonzero signed labels** and certified exact distances in both directions, a stronger necessary test is available. For each sign start just beyond every occurrence at its minimum accumulated cost. Propagate the best distances through the remaining graph, discarding a candidate only when even the best unconditioned suffix would go over budget. Mark the occurrences of the opposite sign that can then be paid. Run the same procedure with the path reversed and trim to stability. Every balanced path under budget survives, because each occurrence has its opposite somewhere earlier or later on that very path. This uses exact feasible distance potentials. It does not apply the unrestricted distance search to a graph with a negative cycle.
+
+The [same-path test](fiftyseven/_opposite.hpp) distinguishes two disjoint branches $++$ and $--$ from a path with both signs. The occurrence inventory alone keeps both branches. A lone path $+++-$ survives the new test despite its imbalance, while the control $+-+- $ is balanced. These [native controls](../test_composition57_recovered.py) give a rule for a future two-term search. They do not strengthen the numerical bound on 538.

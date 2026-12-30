@@ -15,6 +15,8 @@ Start here or one swap before here, immediately before the final 12.
 
 Both physical words have peak 14, return to identity and have a unit minor of order 30. The largest entry of each exhibited inverse is five in absolute value. Thus the price is sharp at every cap from 14 on. I found this word by testing the binary rank from an adjacent starting date over the saved part of the 42-move search, permitting the first or last event of each order to move past independent events. I then minimized the joint peak over compatible interleavings. The [integer check](fiftyseven/coexist.py) uses the displayed word directly.
 
+**Update at close.** The [two-origin enumeration](campaign57_earlycaps.md) rules out a peak of thirteen for adjacent starts. This settles the peak in the displayed construction.
+
 ## Which sets of starts can coexist?
 
 Use the [event orders](campaign57_origins.md#accounting-for-every-alternative-start). A second starting order is specified by an ideal $I$ of the events, with order $p_I$. The required prefixes of **one** linear extension are nested. Conversely for a chain of ideals, take a topological ordering of each successive difference. Their concatenation realizes all the requested prefixes. In particular two distinct candidates at the same date can never be combined.

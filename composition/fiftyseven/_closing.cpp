@@ -16,28 +16,30 @@ static Row table[65536], basis[32];
 static W adjacent[16];
 static int n, m, d, cap, target, path[2][80], answer[80];
 static I nodes, bound;
-static W modrow[65536], binary[32];
-static bool mod2, plain, one, physical, census;
-static inline int add_binary(W mask) {
+static W modrow[65536], binary[32], shifted[32];
+static Row shifted_basis[32];
+static int level2[2];
+static bool mod2, plain, one, physical, census, orbit;
+static inline int add_binary(W mask, W *columns = binary) {
   W v = modrow[mask];
   while (v) {
     int j = __builtin_ctz(v);
-    if (!binary[j]) {
-      binary[j] = v;
+    if (!columns[j]) {
+      columns[j] = v;
       return j;
     }
-    v ^= binary[j];
+    v ^= columns[j];
   }
   return -1;
 }
 
-static inline int add(W mask) {
+static inline int add(W mask, Row *columns = basis) {
   Row v = table[mask];
   while (v.nz) {
     int t = __builtin_ctz(v.nz);
-    const Row &b = basis[t];
+    const Row &b = columns[t];
     if (!b.nz) {
-      basis[t] = v;
+      columns[t] = v;
       return t;
     }
     I x = b.a[t], y = v.a[t], g = std::gcd(x, y);
@@ -114,10 +116,17 @@ static void runs() {
   }
 }
 static int found;
-static bool visit(int t, int gap, int missing, W diff, W seen, W used) {
+// The second origin follows the first crossing of the word. At all orders
+// only the inversion of its two affected labels has changed.
+static inline int turn(Front &x, int i, int j, int sign) {
+  return (x.site[i] | x.site[j]) == 3 ? -sign : sign;
+}
+template <bool joint>
+static bool visit(int t, int gap, int missing, W diff, W seen, W used,
+                  int other) {
   if (++nodes > bound)
     return true;
-  if (gap == 0 && missing == 0) {
+  if (gap == 0 && missing == 0 && (!joint || other == 0)) {
     int seam = physical ? n - 1 : __builtin_ctz(~used);
     assert(seam < n);
     found = t;
@@ -134,7 +143,7 @@ static bool visit(int t, int gap, int missing, W diff, W seen, W used) {
     }
     return true;
   }
-  int slack = target - t - missing;
+  int slack = target - t - (joint ? std::max(missing, other) : missing);
   if (slack < __builtin_popcount(diff) + needed[seen])
     return false;
   int b = one ? 0 : t % 2;
@@ -142,12 +151,39 @@ static bool visit(int t, int gap, int missing, W diff, W seen, W used) {
   W orig = x.asleep, skip = orig;
   int from = physical ? n - 1 : t ? n : 1;
   W options = ((1u << from) - 1) & ~orig;
+  if (orbit && t < 4) {
+    // At depth one, reflect around the first edge. At depth two,
+    // a diametral or equal pair of outer edges is still reflection-fixed.
+    // Reversing time and reflecting in the midpoint exchanges the two arms.
+    if (t == 1 || (t == 2 && !(path[1][0] % m)))
+      options &= (1u << (m + 1)) - 1;
+    if (t == 3) {
+      int end = path[1][0], second = path[0][1];
+      for (W h = options; h; h &= h - 1) {
+        int i = __builtin_ctz(h);
+        if (second > (end - i + n) % n ||
+            (!(end % m) && second > (i - end + n) % n))
+          options ^= 1u << i;
+      }
+    }
+  }
+  if (joint && t == 1 && !physical) {
+    // Reflect in the first edge, fixing it and the origin just after it.
+    options &= (1u << (m + 1)) - 1;
+    // At 16 sites an equal final crossing leaves at most the 40-move
+    // middle word at the shifted origin. Both remaining answers are zero.
+    if (m == 8 && target == 42)
+      options &= ~1u;
+  }
   while (options) {
     int i = __builtin_ctz(options), j = i + 1 == n ? 0 : i + 1, h = i % m;
     W a = 1u << i, z = 1u << h;
     options &= options - 1;
     int sign = x.down(i) ? -1 : 1;
     if (x.length + sign > cap || (used | a) == ((1u << n) - 1))
+      continue;
+    int change = joint ? turn(x, i, j, sign) : 0;
+    if (joint && level2[b] + change > cap)
       continue;
     int dist = gap + (y.position(x.p[i]) > y.position(x.at(i + 1)) ? -1 : 1);
     if (dist > target - t - 1)
@@ -158,21 +194,39 @@ static bool visit(int t, int gap, int missing, W diff, W seen, W used) {
     if (spare < 0)
       continue;
     int pivot = mod2 ? add_binary(mask) : add(mask);
-    if (!spare && pivot < 0)
+    if (!spare && pivot < 0 && (!joint || missing >= other))
       continue;
+    int pv2 = -1;
+    if (joint) {
+      W v = (mask & 3) == 1 || (mask & 3) == 2 ? mask ^ 3 : mask;
+      pv2 = mod2 ? add_binary(v, shifted) : add(v, shifted_basis);
+      if (!spare && other >= missing && pv2 < 0) {
+        if (pivot >= 0)
+          basis[pivot].nz = binary[pivot] = 0;
+        continue;
+      }
+      level2[b] += change;
+    }
     path[b][x.t++] = i;
     x.swap(i, j, h);
     x.length += sign;
     x.asleep = skip & ~adjacent[i];
-    if (x.length == cap) {
+    if (x.length == cap || (joint && level2[b] == cap)) {
       for (W r = x.asleep; r; r &= r - 1) {
         int l = __builtin_ctz(r);
-        if (!x.down(l))
+        if ((x.length == cap && !x.down(l)) ||
+            (joint && level2[b] == cap &&
+             turn(x, l, l + 1 == n ? 0 : l + 1, x.down(l) ? -1 : 1) == 1))
           x.asleep ^= 1u << l;
       }
     }
-    bool stop =
-        visit(t + 1, dist, missing - (pivot >= 0), changed, seen | z, used | a);
+    bool stop = visit<joint>(t + 1, dist, missing - (pivot >= 0), changed,
+                             seen | z, used | a, other - (pv2 >= 0));
+    if (joint) {
+      level2[b] -= change;
+      if (pv2 >= 0)
+        shifted_basis[pv2].nz = shifted[pv2] = 0;
+    }
     x.length -= sign;
     x.swap(i, j, h);
     --x.t;
@@ -229,11 +283,16 @@ int main() {
     plain = mode & 4;
     physical = mode & 8;
     census = mode & 16;
+    orbit = mode & 64;
+    assert(!orbit || (!one && !census && !physical && !(mode & 32)));
     nodes = 0;
     found = -1;
     F[0].start();
     F[1].start();
-    bool stop = visit(0, 0, d, 0, 0, 0);
+    level2[0] = level2[1] = 1;
+    assert(!(mode & 32) || (m % 2 == 0 && !one));
+    bool stop = (mode & 32) ? visit<true>(0, 0, d, 0, 0, 0, d)
+                            : visit<false>(0, 0, d, 0, 0, 0, 0);
     std::printf("%d %d %d %lld %s", cap, mode, target, nodes,
                 !stop           ? (census ? "complete" : "excluded")
                 : nodes > bound ? "limit"

@@ -12,6 +12,8 @@ The drop on fourteen sites occurs **at thirteen**. In particular both of the LVI
 
 The prices apply both to rational and to integral recovery on the [signed lattice](campaign56_itinerary.md). Every excluded price uses rational rank. Every upper certificate specifies actual adjacent swaps on the line. In particular the 42-move trip found from the two ends has an integer minor of absolute determinant one, with maximum inverse entry four in absolute value. The [earlier witness](campaign56_homeward.md) remains valid. The prices agree for the two clients throughout the stated rows, so one may defer the choice all the way to the end of those trips. This contrasts with the [open deadline at 28](campaign56_highroute.md).
 
+**Update at close.** The [additional peak calculations](campaign57_earlycaps.md) extend the 16-site row down to 12 with a unit-minor tour and prove the least integral peak. They also settle the adjacent-reset requirement at 14.
+
 ## The bound across an unfinished interval
 
 Take a closed trip on $2m$ sites. Begin one list $A$ in the ordinary direction from identity and a second $B$ in reverse order from the terminal identity. Let $t$ be their combined length and $P,Q$ the current orders. Regard the positions cyclically for measuring, keeping an unused wall for actual travel. For residue $h$ the current mask consists of labels at positions $h+1,\ldots,h+m$. A swap changes exactly one such mask. At the opposite edge the half-window used for the reading is complementary. This changes an entire row by the sign $(-1)^m$. Start with zero rows on all home masks.
