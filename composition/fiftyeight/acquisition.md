@@ -1,0 +1,9 @@
+# An overlap with hidden and restarted scales
+
+Use the proposed GD, Gamma and RDIC handoff dated 30 December, especially §§6–7. Freeze the actual Theory 317 point $[1:1+i:2-i]$, then allow either sign on its middle coordinate as a hidden input. Carry its ordinary projective overlap and tangent transport. In chart one each candidate gets a Euclidean four-ball at scale $1/8$. The receiver gets only a binary hit in a test ball of relative radius $1/2$ per attempt. Require probability at least $1/2$ for either sign. No resets of the sign, radius hidden, directions resampled, randomization allowed, stop on a hit. Price the sign or an oriented tangent response as one marked reading at a specified date.
+
+I predict different latest useful sign times even if both hidden processes have the same transition spectrum, same local metric and the same law at each single date. The ordinary Gamma shape-one control and a two-scale finite model should agree through the necessary two conditional moments when using $q=13/16,1/16$. Expect minimal unmarked prices three and four, with the mark due before query two and one respectively if only two queries can be paid. Verify adaptive lower bounds by unreached all-negative candidate paths and the two-step posterior explicitly. Then check whether the gap can be made unbounded in a matched family, and give an obstruction to inferring cross-date dependence from single-date curves alone. No claim about changing the rate for a gradient oracle.
+
+## Harder control after the one-time design
+
+Let $T_i^4=1/(6-i)$ for states $i=1,\ldots,5$. Perturb the complete uniform five-state transition by $\pm (ab^T+ba^T)/20$ with $a=(1,-1,0,0,0)$ and $b=(0,0,1,-2,1)$. I predict identical laws for every fixed-radius stream of centred bits, even when the hidden clocks have different transitions. Test a mixed pair of fourth powers $1/5,1/2$. Try to prove the general obstruction and the two-radius inverse including atoms.

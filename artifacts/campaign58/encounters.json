@@ -1,0 +1,48 @@
+{
+  "fixed": {
+    "3": ["-3147/9604", "-5665/38416"],
+    "49/10": ["-3197/384160", "4173/54880"],
+    "31959/6457": ["0", "20306267/248052112"],
+    "499/100": ["26143/3841600", "332781/3841600"],
+    "5": ["163/19208", "3373/38416"]
+  },
+  "scales": {"gaps": "1/2744", "rounding": "587/2744", "nested_smoothing": "587/5488", "smoothing_vs_width": "4519/38416", "width_vs_draw": "6457/38416", "derivatives": "205/19208", "waiting": "2171/38416"},
+  "stage_threshold": "31959/6457",
+  "connection_threshold": "19222/4519",
+  "critical_log_sum_factor": "2744/587",
+  "ancestor_controls": [
+    {"b": "11/14", "h": "2157/2744", "s": "499/100", "decay": "26143/3841600", "partition_loss_exponent": "1/2744", "log2_floor": 21953, "log2_K_bound": 8},
+    {"b": "781/1000", "h": "7811/10000", "s": "49/10", "decay": "866931/100000000", "partition_loss_exponent": "1/10000", "log2_floor": 80001, "log2_K_bound": 8}
+  ],
+  "alternate": {
+    "scales": {
+      "gaps": "1/10000",
+      "rounding": "2189/10000",
+      "nested_smoothing": "2189/20000",
+      "smoothing_vs_width": "1100391/10000000",
+      "width_vs_draw": "1709609/10000000",
+      "derivatives": "5891/10000000",
+      "waiting": "242641/5000000"
+    },
+    "charges": ["866931/100000000", "3909159/100000000"]
+  },
+  "reuse": {"cutoff": "1/1000", "label_growth": "1/500", "powers": ["837/240100", "79523/960400", "1/1000"], "sufficient_growth_ceiling_exclusive": "489/96040", "fresh_growth": "587/2744"},
+  "cantor": {
+    "contraction": ["496511483/1000000000", "124127871/250000000"],
+    "depth": 7,
+    "minimum_gap_lower_bound": "204160211650425940249474214427502014871302490775885169853/1953125000000000000000000000000000000000000000000000000000000",
+    "intervals": [[0, 128, 128], [1, 64, 128], [2, 33, 64], [3, 17, 32], [4, 9, 16], [5, 5, 8], [6, 3, 4], [7, 2, 2]]
+  },
+  "late_root": {
+    "a": "534/12005",
+    "radial_threshold": "20545/4272",
+    "u3_duration_power": "88311/96040",
+    "selected_address_power": "17235/19208",
+    "address_growth": "267/2401",
+    "u3_accuracy_power": "88311/48020",
+    "pressure": {"3": "7729/96040", "20545/4272": "0", "49/10": "-277/68600", "5": "-163/19208"},
+    "dyadic": {"log2_duration": 192080, "log2_inverse_radius": 8544, "log2_children_floor": 41089, "log2_trials": 25634, "log2_grid_per_child_floor": 150981, "log2_D": 150990}
+  },
+  "recursive": {"tail": "3", "duration": "58113/65842", "accuracy": "58113/32921", "radius": "11370777/180670448", "attempts": "34112331/180670448", "trial_grid": "125349741/180670448"},
+  "transitions": {"atom": "6457/38416", "grid_endpoint": "587/2157", "grid_endpoint_power": "6457/30198", "pure_critical_double_log_saving": "163/4109", "positive_log_gain_multiplier": "4272/4109"}
+}

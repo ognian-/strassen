@@ -2,7 +2,7 @@
 
 30 December 2026 · A proposal and a small mathematical pilot
 
-[Interactive pilot](index.html) · [57-line context index](frontier.md) · [Pappus calculation](pappus.md) · [Nestohedra and counterexamples](hierarchies.md) · [Recursive gadget test](recursive.md) · [Checks](checks.txt)
+[Interactive pilot](index.html) · [Acquiring a sign or a scale](acquisition.html) · [Exact and asymptotic prices](../../campaign58_rates.md) · [57-line context index](frontier.md) · [Pappus calculation](pappus.md) · [Nestohedra and counterexamples](hierarchies.md) · [Recursive gadget test](recursive.md) · [Checks](checks.txt)
 
 ## Recommendation
 
