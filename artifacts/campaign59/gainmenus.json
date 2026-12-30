@@ -1,0 +1,630 @@
+[
+  {
+    "phases": 3,
+    "opens": [
+      [3, "ab"],
+      [4, "gh"],
+      [5, "bc"],
+      [6, "hi"],
+      [7, "ac"],
+      [8, "gi"],
+      [11, "eg"],
+      [12, "ae"],
+      [13, "cg"],
+      [14, "ai"],
+      [15, "ce"],
+      [16, "ei"],
+      [18, "dh"],
+      [21, "ah"],
+      [22, "bd"],
+      [23, "cd"],
+      [25, "bg"],
+      [26, "ch"],
+      [27, "af"],
+      [28, "di"],
+      [29, "fh"],
+      [30, "bi"],
+      [31, "fg"],
+      [33, "bf"],
+      [34, "de"],
+      [35, "ef"],
+      [36, "df"]
+    ],
+    "levels": [
+      {
+        "k": 0,
+        "tests": 18,
+        "two_parent_options": 57,
+        "prices": [2, 6, 7],
+        "parents": ["beh", "cdf"],
+        "joint": ["abg", "abi", "adf", "beh", "cdg", "cfi", "egh"],
+        "plain": ["abi", "adg", "beh", "cde", "cfi", "fgh"],
+        "tight_checks": 57
+      },
+      {
+        "k": 1,
+        "tests": 18,
+        "two_parent_options": 38,
+        "prices": [2, 6, 7],
+        "parents": ["beh", "cdf"],
+        "joint": ["abg", "abi", "adf", "beh", "cdg", "cfi", "egh"],
+        "plain": ["abi", "adg", "beh", "cde", "cfi", "fgh"],
+        "tight_checks": 38
+      },
+      {
+        "k": 2,
+        "tests": 18,
+        "two_parent_options": 26,
+        "prices": [2, 6, 7],
+        "parents": ["beh", "cdf"],
+        "joint": ["abg", "abi", "adf", "beh", "cdg", "cfi", "egh"],
+        "plain": ["abi", "adg", "beh", "cde", "cfi", "fgh"],
+        "tight_checks": 26
+      },
+      {
+        "k": 3,
+        "tests": 19,
+        "two_parent_options": 14,
+        "prices": [2, 7, 7],
+        "parents": ["aeg", "cfi"],
+        "joint": ["abe", "abh", "adg", "bcf", "chi", "dfi", "egh"],
+        "plain": ["abe", "abh", "adg", "bcf", "chi", "dfi", "egh"],
+        "tight_checks": 0
+      },
+      {
+        "k": 4,
+        "tests": 20,
+        "two_parent_options": 7,
+        "prices": [2, 7, 7],
+        "parents": ["aeg", "cfi"],
+        "joint": ["abe", "abh", "adg", "bcf", "chi", "dfi", "egh"],
+        "plain": ["abe", "abh", "adg", "bcf", "chi", "dfi", "egh"],
+        "tight_checks": 0
+      },
+      {
+        "k": 5,
+        "tests": 21,
+        "two_parent_options": 2,
+        "prices": [2, 7, 8],
+        "parents": ["adg", "efi"],
+        "joint": ["abc", "acd", "agh", "bdg", "beh", "cef", "cfi", "ehi"],
+        "plain": ["abc", "adg", "ahi", "bdf", "beh", "cfi", "cgh"],
+        "tight_checks": 2
+      },
+      {
+        "k": 6,
+        "tests": 22,
+        "two_parent_options": 0,
+        "prices": [3, 8, 8],
+        "parents": ["adf", "beh", "cgi"],
+        "joint": ["abd", "acg", "aeh", "bch", "beg", "cfi", "dfg", "ghi"],
+        "plain": ["abd", "acg", "aeh", "bch", "beg", "cfi", "dfg", "ghi"],
+        "tight_checks": 0
+      },
+      {
+        "k": 7,
+        "tests": 22,
+        "two_parent_options": 0,
+        "prices": [3, 8, 8],
+        "parents": ["adf", "beh", "cgi"],
+        "joint": ["abd", "acg", "aeh", "bch", "beg", "cfi", "dfg", "ghi"],
+        "plain": ["abd", "acg", "aeh", "bch", "beg", "cfi", "dfg", "ghi"],
+        "tight_checks": 0
+      },
+      {
+        "k": 8,
+        "tests": 22,
+        "two_parent_options": 0,
+        "prices": [3, 8, 8],
+        "parents": ["adf", "beh", "cgi"],
+        "joint": ["abd", "acg", "aeh", "bch", "beg", "cfi", "dfg", "ghi"],
+        "plain": ["abd", "acg", "aeh", "bch", "beg", "cfi", "dfg", "ghi"],
+        "tight_checks": 0
+      },
+      {
+        "k": 9,
+        "tests": 23,
+        "two_parent_options": 0,
+        "prices": [3, 8, 8],
+        "parents": ["adf", "beh", "cgi"],
+        "joint": ["abd", "acg", "aeh", "bch", "beg", "cfi", "dfg", "ghi"],
+        "plain": ["abd", "acg", "aeh", "bch", "beg", "cfi", "dfg", "ghi"],
+        "tight_checks": 0
+      },
+      {
+        "k": 10,
+        "tests": 24,
+        "two_parent_options": 0,
+        "prices": [3, 9, 9],
+        "parents": ["bdg", "cef", "dhi"],
+        "joint": ["abe", "aci", "adg", "aeh", "bcf", "bdh", "ceg", "efi", "ghi"],
+        "plain": ["abe", "aci", "adg", "aeh", "bcf", "bdh", "ceg", "efi", "ghi"],
+        "tight_checks": 0
+      },
+      {
+        "k": 11,
+        "tests": 25,
+        "two_parent_options": 0,
+        "prices": [3, 9, 9],
+        "parents": ["bdg", "cef", "dhi"],
+        "joint": ["abe", "aci", "adg", "aeh", "bcf", "bdh", "ceg", "efi", "ghi"],
+        "plain": ["abe", "aci", "adg", "aeh", "bcf", "bdh", "ceg", "efi", "ghi"],
+        "tight_checks": 0
+      },
+      {
+        "k": 12,
+        "tests": 26,
+        "two_parent_options": 0,
+        "prices": [3, 9, 9],
+        "parents": ["bdg", "cef", "dhi"],
+        "joint": ["abe", "aci", "adg", "aeh", "bcf", "bdh", "ceg", "efi", "ghi"],
+        "plain": ["abe", "aci", "adg", "aeh", "bcf", "bdh", "ceg", "efi", "ghi"],
+        "tight_checks": 0
+      },
+      {
+        "k": 13,
+        "tests": 26,
+        "two_parent_options": 0,
+        "prices": [3, 9, 9],
+        "parents": ["bdg", "cef", "dhi"],
+        "joint": ["abe", "aci", "adg", "aeh", "bcf", "bdh", "ceg", "efi", "ghi"],
+        "plain": ["abe", "aci", "adg", "aeh", "bcf", "bdh", "ceg", "efi", "ghi"],
+        "tight_checks": 0
+      },
+      {
+        "k": 14,
+        "tests": 26,
+        "two_parent_options": 0,
+        "prices": [3, 9, 9],
+        "parents": ["bdg", "cef", "dhi"],
+        "joint": ["abe", "aci", "adg", "aeh", "bcf", "bdh", "ceg", "efi", "ghi"],
+        "plain": ["abe", "aci", "adg", "aeh", "bcf", "bdh", "ceg", "efi", "ghi"],
+        "tight_checks": 0
+      },
+      {
+        "k": 15,
+        "tests": 26,
+        "two_parent_options": 0,
+        "prices": [3, 9, 9],
+        "parents": ["bdg", "cef", "dhi"],
+        "joint": ["abe", "aci", "adg", "aeh", "bcf", "bdh", "ceg", "efi", "ghi"],
+        "plain": ["abe", "aci", "adg", "aeh", "bcf", "bdh", "ceg", "efi", "ghi"],
+        "tight_checks": 0
+      },
+      {
+        "k": 16,
+        "tests": 27,
+        "two_parent_options": 0,
+        "prices": [3, 10, 10],
+        "parents": ["adf", "bgh", "efi"],
+        "joint": ["abc", "adf", "aei", "agh", "bdg", "beh", "cdh", "ceg", "cfi", "ghi"],
+        "plain": ["abc", "adf", "aei", "agh", "bdg", "beh", "cdh", "ceg", "cfi", "ghi"],
+        "tight_checks": 0
+      },
+      {
+        "k": 17,
+        "tests": 27,
+        "two_parent_options": 0,
+        "prices": [3, 10, 10],
+        "parents": ["adf", "bgh", "efi"],
+        "joint": ["abc", "adf", "aei", "agh", "bdg", "beh", "cdh", "ceg", "cfi", "ghi"],
+        "plain": ["abc", "adf", "aei", "agh", "bdg", "beh", "cdh", "ceg", "cfi", "ghi"],
+        "tight_checks": 0
+      },
+      {
+        "k": 18,
+        "tests": 28,
+        "two_parent_options": 0,
+        "prices": [3, 10, 10],
+        "parents": ["adf", "bgh", "efi"],
+        "joint": ["abc", "adf", "aei", "agh", "bdg", "beh", "cdh", "ceg", "cfi", "ghi"],
+        "plain": ["abc", "adf", "aei", "agh", "bdg", "beh", "cdh", "ceg", "cfi", "ghi"],
+        "tight_checks": 0
+      },
+      {
+        "k": 19,
+        "tests": 29,
+        "two_parent_options": 0,
+        "prices": [3, 10, 10],
+        "parents": ["adf", "bgh", "efi"],
+        "joint": ["abc", "adf", "aei", "agh", "bdg", "beh", "cdh", "ceg", "cfi", "ghi"],
+        "plain": ["abc", "adf", "aei", "agh", "bdg", "beh", "cdh", "ceg", "cfi", "ghi"],
+        "tight_checks": 0
+      },
+      {
+        "k": 20,
+        "tests": 30,
+        "two_parent_options": 0,
+        "prices": [3, 11, 11],
+        "parents": ["acf", "bdg", "efi"],
+        "joint": ["abg", "aci", "adh", "aef", "bcd", "beh", "cef", "cgh", "dgi", "egi", "fhi"],
+        "plain": ["abg", "aci", "adh", "aef", "bcd", "beh", "cef", "cgh", "dgi", "egi", "fhi"],
+        "tight_checks": 0
+      },
+      {
+        "k": 21,
+        "tests": 31,
+        "two_parent_options": 0,
+        "prices": [3, 11, 11],
+        "parents": ["acf", "bdg", "efi"],
+        "joint": ["abg", "aci", "adh", "aef", "bcd", "beh", "cef", "cgh", "dgi", "egi", "fhi"],
+        "plain": ["abg", "aci", "adh", "aef", "bcd", "beh", "cef", "cgh", "dgi", "egi", "fhi"],
+        "tight_checks": 0
+      },
+      {
+        "k": 22,
+        "tests": 32,
+        "two_parent_options": 0,
+        "prices": [3, 12, 12],
+        "parents": ["aeh", "bcd", "fgi"],
+        "joint": ["abe", "acd", "afi", "agh", "bcg", "bdh", "bdi", "ceh", "cfi", "dfg", "egi", "fhi"],
+        "plain": ["abe", "acd", "afi", "agh", "bcg", "bdh", "bdi", "ceh", "cfi", "dfg", "egi", "fhi"],
+        "tight_checks": 0
+      },
+      {
+        "k": 23,
+        "tests": 33,
+        "two_parent_options": 0,
+        "prices": [3, 12, 12],
+        "parents": ["aeh", "bcd", "fgi"],
+        "joint": ["abe", "acd", "afi", "agh", "bcg", "bdh", "bdi", "ceh", "cfi", "dfg", "egi", "fhi"],
+        "plain": ["abe", "acd", "afi", "agh", "bcg", "bdh", "bdi", "ceh", "cfi", "dfg", "egi", "fhi"],
+        "tight_checks": 0
+      },
+      {
+        "k": 24,
+        "tests": 34,
+        "two_parent_options": 0,
+        "prices": [3, 12, 13],
+        "parents": ["abd", "ceg", "fhi"],
+        "joint": ["abc", "abe", "abg", "adi", "afh", "bdf", "bhi", "cdg", "ceh", "cfi", "dhi", "egi", "fgh"],
+        "plain": ["abc", "ade", "afg", "ahi", "bdf", "beh", "bgi", "cdi", "ceg", "cfh", "dgh", "efi"],
+        "tight_checks": 0
+      },
+      {
+        "k": 25,
+        "tests": 34,
+        "two_parent_options": 0,
+        "prices": [3, 12, 13],
+        "parents": ["abd", "ceg", "fhi"],
+        "joint": ["abc", "abf", "ade", "adg", "ahi", "bdh", "bdi", "beg", "cdg", "ceh", "cfi", "egi", "fgh"],
+        "plain": ["abc", "ade", "afg", "ahi", "bdf", "beh", "bgi", "cdi", "ceg", "cfh", "dgh", "efi"],
+        "tight_checks": 0
+      },
+      {
+        "k": 26,
+        "tests": 35,
+        "two_parent_options": 0,
+        "prices": [3, 12, 14],
+        "parents": ["abc", "deg", "fhi"],
+        "joint": ["abe", "aci", "adg", "afh", "bcd", "bcf", "bcg", "bhi", "cde", "chi", "dhi", "efi", "egh", "fgi"],
+        "plain": ["abc", "ade", "afg", "ahi", "bdf", "beh", "bgi", "cdi", "ceg", "cfh", "dgh", "efi"],
+        "tight_checks": 0
+      },
+      {
+        "k": 27,
+        "tests": 36,
+        "two_parent_options": 0,
+        "prices": [3, 12, 15],
+        "parents": ["abc", "def", "ghi"],
+        "joint": ["abd", "abg", "acg", "aef", "ahi", "bcf", "bch", "bci", "bde", "cde", "dfh", "dgi", "efg", "efi", "egh"],
+        "plain": ["abc", "ade", "afg", "ahi", "bdf", "beh", "bgi", "cdi", "ceg", "cfh", "dgh", "efi"],
+        "tight_checks": 0
+      }
+    ]
+  },
+  {
+    "phases": 4,
+    "opens": [
+      [1, "bc"],
+      [2, "hi"],
+      [3, "ab"],
+      [5, "gh"],
+      [9, "ac"],
+      [10, "gi"],
+      [15, "eg"],
+      [16, "ae"],
+      [20, "cg"],
+      [21, "ai"],
+      [23, "ce"],
+      [25, "ei"],
+      [31, "dh"],
+      [36, "ah"],
+      [37, "bd"],
+      [46, "cd"],
+      [49, "bg"],
+      [52, "ch"],
+      [55, "af"],
+      [56, "di"],
+      [59, "fh"],
+      [61, "bi"],
+      [68, "fg"],
+      [76, "bf"],
+      [96, "ef"],
+      [104, "de"],
+      [112, "df"]
+    ],
+    "levels": [
+      {
+        "k": 0,
+        "tests": 18,
+        "two_parent_options": 57,
+        "prices": [2, 6, 7],
+        "parents": ["adg", "bce"],
+        "joint": ["adf", "agi", "bce", "bhi", "ceh", "cfi", "dfg"],
+        "plain": ["adg", "aef", "bcg", "beh", "cfi", "dhi"],
+        "tight_checks": 57
+      },
+      {
+        "k": 1,
+        "tests": 18,
+        "two_parent_options": 38,
+        "prices": [2, 6, 7],
+        "parents": ["adg", "bce"],
+        "joint": ["adf", "agi", "bce", "bhi", "ceh", "cfi", "dfg"],
+        "plain": ["adg", "aef", "bcg", "beh", "cfi", "dhi"],
+        "tight_checks": 38
+      },
+      {
+        "k": 2,
+        "tests": 18,
+        "two_parent_options": 26,
+        "prices": [2, 6, 7],
+        "parents": ["adg", "bce"],
+        "joint": ["adf", "agi", "bce", "bhi", "ceh", "cfi", "dfg"],
+        "plain": ["adg", "aef", "bcg", "beh", "cfi", "dhi"],
+        "tight_checks": 26
+      },
+      {
+        "k": 3,
+        "tests": 19,
+        "two_parent_options": 14,
+        "prices": [2, 7, 7],
+        "parents": ["aeg", "cfi"],
+        "joint": ["abe", "abh", "adg", "bcf", "chi", "dfi", "egh"],
+        "plain": ["abe", "abh", "adg", "bcf", "chi", "dfi", "egh"],
+        "tight_checks": 0
+      },
+      {
+        "k": 4,
+        "tests": 20,
+        "two_parent_options": 7,
+        "prices": [2, 7, 7],
+        "parents": ["aeg", "cfi"],
+        "joint": ["abe", "abh", "adg", "bcf", "chi", "dfi", "egh"],
+        "plain": ["abe", "abh", "adg", "bcf", "chi", "dfi", "egh"],
+        "tight_checks": 0
+      },
+      {
+        "k": 5,
+        "tests": 21,
+        "two_parent_options": 2,
+        "prices": [2, 7, 8],
+        "parents": ["adg", "efi"],
+        "joint": ["abc", "acd", "agh", "bdg", "beh", "cef", "cfi", "ehi"],
+        "plain": ["abc", "adg", "ahi", "bdf", "beh", "cfi", "cgh"],
+        "tight_checks": 2
+      },
+      {
+        "k": 6,
+        "tests": 22,
+        "two_parent_options": 0,
+        "prices": [3, 8, 8],
+        "parents": ["adf", "beh", "cgi"],
+        "joint": ["abd", "acg", "aeh", "bch", "beg", "cfi", "dfg", "ghi"],
+        "plain": ["abd", "acg", "aeh", "bch", "beg", "cfi", "dfg", "ghi"],
+        "tight_checks": 0
+      },
+      {
+        "k": 7,
+        "tests": 22,
+        "two_parent_options": 0,
+        "prices": [3, 8, 8],
+        "parents": ["adf", "beh", "cgi"],
+        "joint": ["abd", "acg", "aeh", "bch", "beg", "cfi", "dfg", "ghi"],
+        "plain": ["abd", "acg", "aeh", "bch", "beg", "cfi", "dfg", "ghi"],
+        "tight_checks": 0
+      },
+      {
+        "k": 8,
+        "tests": 22,
+        "two_parent_options": 0,
+        "prices": [3, 8, 8],
+        "parents": ["adf", "beh", "cgi"],
+        "joint": ["abd", "acg", "aeh", "bch", "beg", "cfi", "dfg", "ghi"],
+        "plain": ["abd", "acg", "aeh", "bch", "beg", "cfi", "dfg", "ghi"],
+        "tight_checks": 0
+      },
+      {
+        "k": 9,
+        "tests": 23,
+        "two_parent_options": 0,
+        "prices": [3, 8, 8],
+        "parents": ["adf", "beh", "cgi"],
+        "joint": ["abd", "acg", "aeh", "bch", "beg", "cfi", "dfg", "ghi"],
+        "plain": ["abd", "acg", "aeh", "bch", "beg", "cfi", "dfg", "ghi"],
+        "tight_checks": 0
+      },
+      {
+        "k": 10,
+        "tests": 24,
+        "two_parent_options": 0,
+        "prices": [3, 9, 9],
+        "parents": ["bdg", "cef", "dhi"],
+        "joint": ["abe", "aci", "adg", "aeh", "bcf", "bdh", "ceg", "efi", "ghi"],
+        "plain": ["abe", "aci", "adg", "aeh", "bcf", "bdh", "ceg", "efi", "ghi"],
+        "tight_checks": 0
+      },
+      {
+        "k": 11,
+        "tests": 25,
+        "two_parent_options": 0,
+        "prices": [3, 9, 9],
+        "parents": ["bdg", "cef", "dhi"],
+        "joint": ["abe", "aci", "adg", "aeh", "bcf", "bdh", "ceg", "efi", "ghi"],
+        "plain": ["abe", "aci", "adg", "aeh", "bcf", "bdh", "ceg", "efi", "ghi"],
+        "tight_checks": 0
+      },
+      {
+        "k": 12,
+        "tests": 26,
+        "two_parent_options": 0,
+        "prices": [3, 9, 9],
+        "parents": ["bdg", "cef", "dhi"],
+        "joint": ["abe", "aci", "adg", "aeh", "bcf", "bdh", "ceg", "efi", "ghi"],
+        "plain": ["abe", "aci", "adg", "aeh", "bcf", "bdh", "ceg", "efi", "ghi"],
+        "tight_checks": 0
+      },
+      {
+        "k": 13,
+        "tests": 26,
+        "two_parent_options": 0,
+        "prices": [3, 9, 9],
+        "parents": ["bdg", "cef", "dhi"],
+        "joint": ["abe", "aci", "adg", "aeh", "bcf", "bdh", "ceg", "efi", "ghi"],
+        "plain": ["abe", "aci", "adg", "aeh", "bcf", "bdh", "ceg", "efi", "ghi"],
+        "tight_checks": 0
+      },
+      {
+        "k": 14,
+        "tests": 26,
+        "two_parent_options": 0,
+        "prices": [3, 9, 9],
+        "parents": ["bdg", "cef", "dhi"],
+        "joint": ["abe", "aci", "adg", "aeh", "bcf", "bdh", "ceg", "efi", "ghi"],
+        "plain": ["abe", "aci", "adg", "aeh", "bcf", "bdh", "ceg", "efi", "ghi"],
+        "tight_checks": 0
+      },
+      {
+        "k": 15,
+        "tests": 26,
+        "two_parent_options": 0,
+        "prices": [3, 9, 9],
+        "parents": ["bdg", "cef", "dhi"],
+        "joint": ["abe", "aci", "adg", "aeh", "bcf", "bdh", "ceg", "efi", "ghi"],
+        "plain": ["abe", "aci", "adg", "aeh", "bcf", "bdh", "ceg", "efi", "ghi"],
+        "tight_checks": 0
+      },
+      {
+        "k": 16,
+        "tests": 27,
+        "two_parent_options": 0,
+        "prices": [3, 10, 10],
+        "parents": ["adf", "bgh", "efi"],
+        "joint": ["abc", "adf", "aei", "agh", "bdg", "beh", "cdh", "ceg", "cfi", "ghi"],
+        "plain": ["abc", "adf", "aei", "agh", "bdg", "beh", "cdh", "ceg", "cfi", "ghi"],
+        "tight_checks": 0
+      },
+      {
+        "k": 17,
+        "tests": 27,
+        "two_parent_options": 0,
+        "prices": [3, 10, 10],
+        "parents": ["adf", "bgh", "efi"],
+        "joint": ["abc", "adf", "aei", "agh", "bdg", "beh", "cdh", "ceg", "cfi", "ghi"],
+        "plain": ["abc", "adf", "aei", "agh", "bdg", "beh", "cdh", "ceg", "cfi", "ghi"],
+        "tight_checks": 0
+      },
+      {
+        "k": 18,
+        "tests": 28,
+        "two_parent_options": 0,
+        "prices": [3, 10, 10],
+        "parents": ["adf", "bgh", "efi"],
+        "joint": ["abc", "adf", "aei", "agh", "bdg", "beh", "cdh", "ceg", "cfi", "ghi"],
+        "plain": ["abc", "adf", "aei", "agh", "bdg", "beh", "cdh", "ceg", "cfi", "ghi"],
+        "tight_checks": 0
+      },
+      {
+        "k": 19,
+        "tests": 29,
+        "two_parent_options": 0,
+        "prices": [3, 10, 10],
+        "parents": ["adf", "bgh", "efi"],
+        "joint": ["abc", "adf", "aei", "agh", "bdg", "beh", "cdh", "ceg", "cfi", "ghi"],
+        "plain": ["abc", "adf", "aei", "agh", "bdg", "beh", "cdh", "ceg", "cfi", "ghi"],
+        "tight_checks": 0
+      },
+      {
+        "k": 20,
+        "tests": 30,
+        "two_parent_options": 0,
+        "prices": [3, 11, 11],
+        "parents": ["acf", "bdg", "efi"],
+        "joint": ["abg", "aci", "adh", "aef", "bcd", "beh", "cef", "cgh", "dgi", "egi", "fhi"],
+        "plain": ["abg", "aci", "adh", "aef", "bcd", "beh", "cef", "cgh", "dgi", "egi", "fhi"],
+        "tight_checks": 0
+      },
+      {
+        "k": 21,
+        "tests": 31,
+        "two_parent_options": 0,
+        "prices": [3, 11, 11],
+        "parents": ["acf", "bdg", "efi"],
+        "joint": ["abg", "aci", "adh", "aef", "bcd", "beh", "cef", "cgh", "dgi", "egi", "fhi"],
+        "plain": ["abg", "aci", "adh", "aef", "bcd", "beh", "cef", "cgh", "dgi", "egi", "fhi"],
+        "tight_checks": 0
+      },
+      {
+        "k": 22,
+        "tests": 32,
+        "two_parent_options": 0,
+        "prices": [3, 12, 12],
+        "parents": ["aeh", "bcd", "fgi"],
+        "joint": ["abe", "acd", "afi", "agh", "bcg", "bdh", "bdi", "ceh", "cfi", "dfg", "egi", "fhi"],
+        "plain": ["abe", "acd", "afi", "agh", "bcg", "bdh", "bdi", "ceh", "cfi", "dfg", "egi", "fhi"],
+        "tight_checks": 0
+      },
+      {
+        "k": 23,
+        "tests": 33,
+        "two_parent_options": 0,
+        "prices": [3, 12, 12],
+        "parents": ["aeh", "bcd", "fgi"],
+        "joint": ["abe", "acd", "afi", "agh", "bcg", "bdh", "bdi", "ceh", "cfi", "dfg", "egi", "fhi"],
+        "plain": ["abe", "acd", "afi", "agh", "bcg", "bdh", "bdi", "ceh", "cfi", "dfg", "egi", "fhi"],
+        "tight_checks": 0
+      },
+      {
+        "k": 24,
+        "tests": 34,
+        "two_parent_options": 0,
+        "prices": [3, 12, 13],
+        "parents": ["abd", "ceg", "fhi"],
+        "joint": ["abc", "abe", "abg", "adi", "afh", "bdf", "bhi", "cdg", "ceh", "cfi", "dhi", "egi", "fgh"],
+        "plain": ["abc", "ade", "afg", "ahi", "bdf", "beh", "bgi", "cdi", "ceg", "cfh", "dgh", "efi"],
+        "tight_checks": 0
+      },
+      {
+        "k": 25,
+        "tests": 34,
+        "two_parent_options": 0,
+        "prices": [3, 12, 13],
+        "parents": ["abd", "ceg", "fhi"],
+        "joint": ["abe", "acd", "adg", "adh", "afi", "bcg", "bdi", "bfh", "ceh", "cfi", "efg", "efi", "ghi"],
+        "plain": ["abc", "ade", "afg", "ahi", "bdf", "beh", "bgi", "cdi", "ceg", "cfh", "dgh", "efi"],
+        "tight_checks": 0
+      },
+      {
+        "k": 26,
+        "tests": 35,
+        "two_parent_options": 0,
+        "prices": [3, 12, 14],
+        "parents": ["abc", "deg", "fhi"],
+        "joint": ["abe", "aci", "adg", "afh", "bcd", "bcf", "bcg", "bhi", "cde", "chi", "dhi", "efi", "egh", "fgi"],
+        "plain": ["abc", "ade", "afg", "ahi", "bdf", "beh", "bgi", "cdi", "ceg", "cfh", "dgh", "efi"],
+        "tight_checks": 0
+      },
+      {
+        "k": 27,
+        "tests": 36,
+        "two_parent_options": 0,
+        "prices": [3, 12, 15],
+        "parents": ["abc", "def", "ghi"],
+        "joint": ["abd", "abg", "acg", "aef", "ahi", "bcf", "bch", "bci", "bde", "cde", "dfh", "dgi", "efg", "efi", "egh"],
+        "plain": ["abc", "ade", "afg", "ahi", "bdf", "beh", "bgi", "cdi", "ceg", "cfh", "dgh", "efi"],
+        "tight_checks": 0
+      }
+    ]
+  }
+]
