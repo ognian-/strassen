@@ -1,0 +1,303 @@
+{
+  "claims": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "closures": {
+    "alt": 19233,
+    "assembly": 9707,
+    "axis": 19283,
+    "strongfull": 19189
+  },
+  "comparisons": {
+    "applied-public": {
+      "census": {
+        "absent": 531,
+        "body": 1,
+        "match": 11860
+      },
+      "discrepancies": {
+        "SolubleTowers.algebraicTwistSeparation_holds": [
+          "body"
+        ]
+      },
+      "sha256": "b38906eeb292d5f8cfed8aba510432eb8d92108c6db390855242fbfda32b3cbb"
+    },
+    "applied-replacement": {
+      "census": {
+        "body": 5,
+        "match": 19217,
+        "type": 4,
+        "type+body": 8
+      },
+      "discrepancies": {
+        "Filter.eventually_all_finite": [
+          "body"
+        ],
+        "Lean.Grind.not_or": [
+          "type"
+        ],
+        "List.nodup_range'": [
+          "body"
+        ],
+        "Nat.instNontrivial": [
+          "body"
+        ],
+        "Nonempty.some": [
+          "type",
+          "body"
+        ],
+        "Semiring.toGrindSemiring._proof_16": [
+          "type",
+          "body"
+        ],
+        "Set.indicator_apply_eq_zero._simp_1": [
+          "body"
+        ],
+        "_private.Init.Data.Int.Order.#0.Int.ofNat_le.match_1_3": [
+          "type",
+          "body"
+        ],
+        "_private.Init.Data.Nat.Basic.#0.Nat.add_le_add_left.match_1_1": [
+          "type",
+          "body"
+        ],
+        "_private.Init.Data.Nat.Basic.#0.Nat.le.dest.match_1_1": [
+          "type",
+          "body"
+        ],
+        "_private.Init.Data.Nat.Basic.#0.Nat.mul_le_mul_left.match_1_1": [
+          "type",
+          "body"
+        ],
+        "_private.Init.Data.Nat.Basic.#0.Nat.sub_eq_zero_of_le.match_1_1": [
+          "type",
+          "body"
+        ],
+        "_private.Mathlib.Data.Finsupp.Basic.#0.Finsupp.filter_eq_self_iff._simp_1_2": [
+          "body"
+        ],
+        "_private.Mathlib.Order.Bounds.Basic.#0.isGreatest_univ_iff._simp_1_1": [
+          "type",
+          "body"
+        ],
+        "mem_upperBounds": [
+          "type"
+        ],
+        "not_or._simp_1": [
+          "type"
+        ],
+        "not_or._simp_2": [
+          "type"
+        ]
+      },
+      "sha256": "ca3621085b14e9394e5879c2ff9230242e174a5d1b9cc8e9d01a25fa30834811"
+    },
+    "replacement-match": {
+      "census": {
+        "absent": 531,
+        "body": 1,
+        "match": 11860
+      },
+      "discrepancies": {
+        "SolubleTowers.algebraicTwistSeparation_holds": [
+          "body"
+        ]
+      },
+      "sha256": "da85e0175ab6b92fc3576ca3a7ec41f0c9ca0be9b09a344da14ab344e7d27338"
+    }
+  },
+  "exports": {
+    "applied": {
+      "bytes": 220106529,
+      "kernel_records": 17997,
+      "kinds": {
+        "axiom": 3,
+        "ctors": 657,
+        "def": 4844,
+        "opaque": 15,
+        "quot": 4,
+        "recs": 580,
+        "thm": 12553,
+        "types": 578
+      },
+      "names": 19234,
+      "sha256": "1bb36b528a8e54cf676e343db1617a1ef1421d4743bb97fa361563ee68571133",
+      "tsv_sha256": "91f87b3e516adf2b8262c80a764abcffd80272a6e3cb7016191c0a95f6684aed"
+    },
+    "axis": {
+      "bytes": 85266565,
+      "kernel_records": 18043,
+      "kinds": {
+        "axiom": 3,
+        "ctors": 659,
+        "def": 4852,
+        "opaque": 15,
+        "quot": 4,
+        "recs": 581,
+        "thm": 12590,
+        "types": 579
+      },
+      "names": 19283,
+      "sha256": "b0e095f9a1588d1a67f8fe27dddf9a16fddd24d171dc428a0eb2ac34f4a92602",
+      "tsv_sha256": "ac06cdd938e6f90a35898b7c7ac205f0849c0ccec90195dfc110447289849a09"
+    },
+    "replacement": {
+      "bytes": 85129465,
+      "kernel_records": 17997,
+      "kinds": {
+        "axiom": 3,
+        "ctors": 657,
+        "def": 4844,
+        "opaque": 15,
+        "quot": 4,
+        "recs": 580,
+        "thm": 12553,
+        "types": 578
+      },
+      "names": 19234,
+      "sha256": "df4c0618ae35b096ba86b9c3488d6fc517e804d433ba0af2a4c6d675949a5b7d",
+      "tsv_sha256": "cec0b6c0e0594e9eb1d2bc1ebc25bab651b9a546dc82e1eb4346ca79ef4d2a2f"
+    },
+    "strength": {
+      "bytes": 105682264,
+      "kernel_records": 20751,
+      "kinds": {
+        "axiom": 3,
+        "ctors": 695,
+        "def": 5445,
+        "opaque": 15,
+        "quot": 4,
+        "recs": 613,
+        "thm": 14673,
+        "types": 611
+      },
+      "names": 22059,
+      "sha256": "6092ab62093793ba8c9503b1f58af3ab3343a1c30f28f3fae5ab67875c9ba823",
+      "tsv_sha256": "deb1a1c06925f923a5d3d12647d9c7ed64fc648f9dca5abadea9d0ea55efb59c"
+    },
+    "twist": {
+      "bytes": 51857453,
+      "kinds": {
+        "axiom": 3,
+        "ctors": 510,
+        "def": 3437,
+        "opaque": 12,
+        "quot": 4,
+        "recs": 445,
+        "thm": 7538,
+        "types": 443
+      },
+      "names": 12392,
+      "sha256": "9e5ce5da10084df40d5d9924c1f42c90dee025f87f32d3a185972ced4de3afe5",
+      "tsv_sha256": "50fa30c1fbd1911f0bc2362728da811d1031f7458fb843df7dd469137588d8e9"
+    },
+    "twist-public": {
+      "bytes": 184767990,
+      "kernel_records": 11437,
+      "kinds": {
+        "axiom": 3,
+        "ctors": 510,
+        "def": 3437,
+        "opaque": 12,
+        "quot": 4,
+        "recs": 445,
+        "thm": 7538,
+        "types": 443
+      },
+      "names": 12392,
+      "sha256": "226f32e4130d0e6805ebff7afa5aef9fce52f58840f7f53b1985233d1b4bd881",
+      "tsv_sha256": "1b89e51b96de736acb49681659dcd30b38bf8e6f5a0fe23bb7ee94c4674115e1"
+    }
+  },
+  "generated": {
+    "LinearKey": "5142c96460ba925b63fa11eb797ca46522508716885142a8b60ec948fa8427fe",
+    "OriginalClaim": "f367962f2799535f62b77114d8389950bf25a89051fd9a901cda098cd1cd4c28",
+    "OriginalProof": "6123cb1f4e235cbccd858c872f9bb40d3ccb9048de97a475e03a9e061e401afd",
+    "Readings": "a766940092979884c49cf4b141b6a1b80e1d6b9d6fb42e10a22ca9d5660beb4b",
+    "TwistPrefix": "089d1509b3ccbf284e591ddb195a45909723d940ca2ea316e8d284c59074d8ef"
+  },
+  "original": {
+    "binder_info_only": {
+      "Filter.eventually_all_finite": [
+        "body"
+      ],
+      "Lean.Grind.not_or": [
+        "type"
+      ],
+      "List.nodup_range'": [
+        "body"
+      ],
+      "Nat.instNontrivial": [
+        "body"
+      ],
+      "Nonempty.some": [
+        "type",
+        "body"
+      ],
+      "Semiring.toGrindSemiring._proof_16": [
+        "type",
+        "body"
+      ],
+      "Set.indicator_apply_eq_zero._simp_1": [
+        "body"
+      ],
+      "_private.Init.Data.Int.Order.#0.Int.ofNat_le.match_1_3": [
+        "type",
+        "body"
+      ],
+      "_private.Init.Data.Nat.Basic.#0.Nat.add_le_add_left.match_1_1": [
+        "type",
+        "body"
+      ],
+      "_private.Init.Data.Nat.Basic.#0.Nat.le.dest.match_1_1": [
+        "type",
+        "body"
+      ],
+      "_private.Init.Data.Nat.Basic.#0.Nat.mul_le_mul_left.match_1_1": [
+        "type",
+        "body"
+      ],
+      "_private.Init.Data.Nat.Basic.#0.Nat.sub_eq_zero_of_le.match_1_1": [
+        "type",
+        "body"
+      ],
+      "_private.Mathlib.Data.Finsupp.Basic.#0.Finsupp.filter_eq_self_iff._simp_1_2": [
+        "body"
+      ],
+      "_private.Mathlib.Order.Bounds.Basic.#0.isGreatest_univ_iff._simp_1_1": [
+        "type",
+        "body"
+      ],
+      "mem_upperBounds": [
+        "type"
+      ],
+      "not_or._simp_1": [
+        "type"
+      ],
+      "not_or._simp_2": [
+        "type"
+      ]
+    },
+    "exact": 12375,
+    "paired": 12392
+  },
+  "path": "Functoriality/SmallRank/AutomorphicForms/SolubleTransfers/GroupRingCancellation.lean",
+  "proofs": {
+    "Axis.lean": "d2ca685c9d841aa74e0eabf5e042ba155b52ae6fbd231deedb8de164d17e59de",
+    "Check.lean": "f603113cd2ce3916a440cfcb7a486c539ab7334a6ba1aaf1b0708fac513fcfc7",
+    "Cocycle.lean": "40b520625425ad265abb3d0845c9751e913cb259b4ad3a9d3f67a7f44558fca5",
+    "Identify.lean": "3c228bbedb20f4ce7b33be8859e7f00eee3023b17a6e0c6c3120201becd56c71",
+    "LocalOrder.lean": "ca77adb2414b1fa3644f6aa1021477d487a81f7dd90c6bb4bd45c6da28b7c27c",
+    "Moments.lean": "977ecb0102febc7551da3a20d0d1a8f08f0c26fb5902c689b2b6afdcfff0b3d7",
+    "PowerPanel.lean": "03899a6e2b5767417dcc109ddfc1429baa6542e992199218fb07414042c961c2",
+    "Separate.lean": "820e9ff8863cdfd8e3725409bcbeb0fa770d0812bc3ab35a3c17b70a2afbd57d",
+    "Split.lean": "0b09762d3daf691594c029bbe72cfdb238820a3186454f16e9e70e604e258c6a",
+    "Substitute.lean": "4a456e822e0a637033737d5d89268f6e4d73822ba1077bff03d1991e5996b463",
+    "Target.lean": "59f8d98d55b8ddacc73cb91f679db218d4ff415c8847b886838eb221c7067ad0",
+    "Three.lean": "cd55bfdd024e6590e36f6d5ece0960cc3817e42abedb526cb155e09a0e17c267"
+  },
+  "revision": "9924a353b78b2920c20fdf585ae0e302d6206451",
+  "source_sha256": "9942a0889c2025bb33e17204c3dc65c30f6ec1b6ead3dc922e1c3432155b5fea"
+}

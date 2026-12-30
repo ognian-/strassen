@@ -1,0 +1,445 @@
+{
+  "all_powers": [
+    {
+      "candidates": 8,
+      "fixed": 2,
+      "free": 2,
+      "mass": 1,
+      "patterns": 2,
+      "period": 2,
+      "phases": [
+        0,
+        1
+      ]
+    },
+    {
+      "candidates": 36,
+      "fixed": 3,
+      "free": 1,
+      "mass": 2,
+      "patterns": 3,
+      "period": 2,
+      "phases": [
+        0,
+        1
+      ]
+    },
+    {
+      "candidates": 120,
+      "fixed": 4,
+      "free": 0,
+      "mass": 3,
+      "patterns": 4,
+      "period": 2,
+      "phases": [
+        0,
+        1
+      ]
+    },
+    {
+      "candidates": 330,
+      "fixed": 4,
+      "free": 0,
+      "mass": 4,
+      "patterns": 5,
+      "period": 2,
+      "phases": [
+        0,
+        1
+      ]
+    },
+    {
+      "candidates": 12,
+      "fixed": 3,
+      "free": 1,
+      "mass": 1,
+      "patterns": 3,
+      "period": 2,
+      "phases": [
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "candidates": 78,
+      "fixed": 5,
+      "free": 0,
+      "mass": 2,
+      "patterns": 6,
+      "period": 2,
+      "phases": [
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "candidates": 364,
+      "fixed": 7,
+      "free": 0,
+      "mass": 3,
+      "patterns": 10,
+      "period": 2,
+      "phases": [
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "candidates": 1365,
+      "fixed": 7,
+      "free": 0,
+      "mass": 4,
+      "patterns": 15,
+      "period": 2,
+      "phases": [
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "candidates": 18,
+      "fixed": 3,
+      "free": 3,
+      "mass": 1,
+      "patterns": 3,
+      "period": 3,
+      "phases": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "candidates": 171,
+      "fixed": 6,
+      "free": 6,
+      "mass": 2,
+      "patterns": 6,
+      "period": 3,
+      "phases": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "candidates": 1140,
+      "fixed": 10,
+      "free": 7,
+      "mass": 3,
+      "patterns": 10,
+      "period": 3,
+      "phases": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "candidates": 5985,
+      "fixed": 15,
+      "free": 6,
+      "mass": 4,
+      "patterns": 15,
+      "period": 3,
+      "phases": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "candidates": 24,
+      "fixed": 3,
+      "free": 3,
+      "mass": 1,
+      "patterns": 3,
+      "period": 4,
+      "phases": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "candidates": 300,
+      "fixed": 6,
+      "free": 4,
+      "mass": 2,
+      "patterns": 6,
+      "period": 4,
+      "phases": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "candidates": 2600,
+      "fixed": 10,
+      "free": 4,
+      "mass": 3,
+      "patterns": 10,
+      "period": 4,
+      "phases": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "candidates": 17550,
+      "fixed": 14,
+      "free": 3,
+      "mass": 4,
+      "patterns": 15,
+      "period": 4,
+      "phases": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "candidates": 36,
+      "fixed": 3,
+      "free": 3,
+      "mass": 1,
+      "patterns": 3,
+      "period": 6,
+      "phases": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "candidates": 666,
+      "fixed": 6,
+      "free": 4,
+      "mass": 2,
+      "patterns": 6,
+      "period": 6,
+      "phases": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "candidates": 8436,
+      "fixed": 10,
+      "free": 3,
+      "mass": 3,
+      "patterns": 10,
+      "period": 6,
+      "phases": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "candidates": 82251,
+      "fixed": 14,
+      "free": 1,
+      "mass": 4,
+      "patterns": 15,
+      "period": 6,
+      "phases": [
+        0,
+        2,
+        3
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "blind": false,
+      "packet_checks": 176,
+      "singleton_orders": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "walsh_rows": 32,
+      "words": 32
+    },
+    {
+      "blind": true,
+      "packet_checks": 176,
+      "singleton_orders": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "walsh_rows": 32,
+      "words": 32
+    }
+  ],
+  "three": [
+    {
+      "checked_keys": 54,
+      "collision": null,
+      "period": 3,
+      "rank": 1
+    },
+    {
+      "checked_keys": 160,
+      "collision": null,
+      "period": 4,
+      "rank": 1
+    },
+    {
+      "checked_keys": 375,
+      "collision": null,
+      "period": 5,
+      "rank": 1
+    },
+    {
+      "checked_keys": 540,
+      "collision": null,
+      "period": 3,
+      "rank": 2
+    },
+    {
+      "checked_keys": 2102,
+      "collision": [
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            3
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      ],
+      "period": 4,
+      "rank": 2
+    },
+    {
+      "checked_keys": 15750,
+      "collision": null,
+      "period": 5,
+      "rank": 2
+    }
+  ],
+  "two": [
+    {
+      "first_different": 2,
+      "main": [
+        [
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            3
+          ]
+        ]
+      ],
+      "period": 3
+    },
+    {
+      "first_different": 2,
+      "main": [
+        [
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            4
+          ]
+        ]
+      ],
+      "period": 4
+    },
+    {
+      "first_different": 2,
+      "main": [
+        [
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            5
+          ]
+        ]
+      ],
+      "period": 5
+    },
+    {
+      "first_different": 2,
+      "main": [
+        [
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            11
+          ]
+        ]
+      ],
+      "period": 11
+    },
+    {
+      "first_different": 2,
+      "main": [
+        [
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            101
+          ]
+        ]
+      ],
+      "period": 101
+    }
+  ]
+}
