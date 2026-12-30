@@ -1,0 +1,776 @@
+{
+  "all_assignments": {
+    "2": 6,
+    "3": 24
+  },
+  "axes": [
+    {
+      "feasible": false,
+      "labels": 2,
+      "local_powers": false,
+      "mass": 3,
+      "numerator_minima": [
+        -1,
+        1
+      ],
+      "p": 2,
+      "packets": [
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ]
+      ],
+      "profiles": [
+        [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "profiles_checked": 12,
+      "r": 2,
+      "ranks": [
+        1,
+        2
+      ],
+      "shifts": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "signed_denominator": 2,
+      "signed_numerators": [
+        [
+          1,
+          1,
+          1,
+          -1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "twists": 4
+    },
+    {
+      "feasible": false,
+      "labels": 2,
+      "local_powers": false,
+      "mass": 4,
+      "numerator_minima": [
+        -1,
+        1
+      ],
+      "p": 2,
+      "profiles_checked": 56,
+      "r": 3,
+      "ranks": [
+        2,
+        2
+      ],
+      "signed_denominator": 4,
+      "twists": 8
+    },
+    {
+      "feasible": false,
+      "labels": 2,
+      "local_powers": false,
+      "mass": 5,
+      "numerator_minima": [
+        -1,
+        1
+      ],
+      "p": 2,
+      "profiles_checked": 240,
+      "r": 4,
+      "ranks": [
+        3,
+        2
+      ],
+      "signed_denominator": 8,
+      "twists": 16
+    },
+    {
+      "feasible": false,
+      "labels": 3,
+      "local_powers": false,
+      "mass": 8,
+      "numerator_minima": [
+        -1,
+        1,
+        0
+      ],
+      "p": 3,
+      "profiles_checked": 351,
+      "r": 3,
+      "ranks": [
+        4,
+        3,
+        1
+      ],
+      "signed_denominator": 9,
+      "twists": 27
+    },
+    {
+      "feasible": false,
+      "labels": 4,
+      "local_powers": false,
+      "mass": 15,
+      "numerator_minima": [
+        -1,
+        1,
+        0,
+        0
+      ],
+      "p": 5,
+      "profiles_checked": 3875,
+      "r": 3,
+      "ranks": [
+        8,
+        5,
+        1,
+        1
+      ],
+      "signed_denominator": 25,
+      "twists": 125
+    }
+  ],
+  "fewer": [
+    {
+      "feasible": false,
+      "labels": 4,
+      "local_powers": true,
+      "mass": 16,
+      "numerator_minima": [
+        -1,
+        -1,
+        -1,
+        -2
+      ],
+      "p": 5,
+      "profiles_checked": 150,
+      "r": 2,
+      "ranks": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "signed_denominator": 5,
+      "twists": 25
+    },
+    {
+      "feasible": false,
+      "labels": 6,
+      "local_powers": true,
+      "mass": 24,
+      "numerator_minima": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -2
+      ],
+      "p": 7,
+      "profiles_checked": 392,
+      "r": 2,
+      "ranks": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "signed_denominator": 7,
+      "twists": 49
+    },
+    {
+      "feasible": false,
+      "labels": 10,
+      "local_powers": true,
+      "mass": 40,
+      "numerator_minima": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -2
+      ],
+      "p": 11,
+      "profiles_checked": 1452,
+      "r": 2,
+      "ranks": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "signed_denominator": 11,
+      "twists": 121
+    }
+  ],
+  "p_labels": [
+    {
+      "feasible": false,
+      "labels": 3,
+      "local_powers": true,
+      "mass": 5,
+      "numerator_minima": [
+        -1,
+        -1,
+        -1
+      ],
+      "p": 3,
+      "profiles_checked": 36,
+      "r": 2,
+      "ranks": [
+        1,
+        2,
+        2
+      ],
+      "signed_denominator": 3,
+      "twists": 9
+    },
+    {
+      "feasible": false,
+      "labels": 5,
+      "local_powers": true,
+      "mass": 9,
+      "numerator_minima": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "p": 5,
+      "profiles_checked": 150,
+      "r": 2,
+      "ranks": [
+        1,
+        2,
+        2,
+        2,
+        2
+      ],
+      "signed_denominator": 5,
+      "twists": 25
+    },
+    {
+      "feasible": false,
+      "labels": 7,
+      "local_powers": true,
+      "mass": 13,
+      "numerator_minima": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "p": 7,
+      "profiles_checked": 392,
+      "r": 2,
+      "ranks": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "signed_denominator": 7,
+      "twists": 49
+    },
+    {
+      "feasible": false,
+      "labels": 11,
+      "local_powers": true,
+      "mass": 21,
+      "numerator_minima": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "p": 11,
+      "profiles_checked": 1452,
+      "r": 2,
+      "ranks": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "signed_denominator": 11,
+      "twists": 121
+    }
+  ],
+  "pencils": [
+    {
+      "feasible": false,
+      "labels": 3,
+      "local_powers": true,
+      "mass": 3,
+      "numerator_minima": [
+        0,
+        -1,
+        -1
+      ],
+      "p": 2,
+      "packets": [
+        [
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          1,
+          2,
+          0
+        ]
+      ],
+      "profiles": [
+        [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      ],
+      "profiles_checked": 12,
+      "r": 2,
+      "ranks": [
+        1,
+        1,
+        1
+      ],
+      "shifts": [
+        [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "signed_denominator": 2,
+      "signed_numerators": [
+        [
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          1,
+          1
+        ]
+      ],
+      "twists": 4
+    },
+    {
+      "feasible": false,
+      "labels": 4,
+      "local_powers": true,
+      "mass": 4,
+      "numerator_minima": [
+        0,
+        -1,
+        -1,
+        -1
+      ],
+      "p": 3,
+      "profiles_checked": 36,
+      "r": 2,
+      "ranks": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "signed_denominator": 3,
+      "twists": 9
+    },
+    {
+      "feasible": false,
+      "labels": 6,
+      "local_powers": true,
+      "mass": 6,
+      "numerator_minima": [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "p": 5,
+      "profiles_checked": 150,
+      "r": 2,
+      "ranks": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "signed_denominator": 5,
+      "twists": 25
+    },
+    {
+      "feasible": false,
+      "labels": 8,
+      "local_powers": true,
+      "mass": 8,
+      "numerator_minima": [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "p": 7,
+      "profiles_checked": 392,
+      "r": 2,
+      "ranks": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "signed_denominator": 7,
+      "twists": 49
+    },
+    {
+      "feasible": false,
+      "labels": 12,
+      "local_powers": true,
+      "mass": 12,
+      "numerator_minima": [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "p": 11,
+      "profiles_checked": 1452,
+      "r": 2,
+      "ranks": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "signed_denominator": 11,
+      "twists": 121
+    }
+  ],
+  "positive": [
+    {
+      "feasible": true,
+      "labels": 2,
+      "local_powers": true,
+      "mass": 2,
+      "numerator_minima": [
+        0,
+        0
+      ],
+      "p": 2,
+      "profiles_checked": 56,
+      "r": 3,
+      "ranks": [
+        1,
+        1
+      ],
+      "signed_denominator": 4,
+      "twists": 8
+    },
+    {
+      "feasible": true,
+      "labels": 3,
+      "local_powers": true,
+      "mass": 6,
+      "numerator_minima": [
+        0,
+        0,
+        0
+      ],
+      "p": 3,
+      "profiles_checked": 351,
+      "r": 3,
+      "ranks": [
+        2,
+        2,
+        2
+      ],
+      "signed_denominator": 9,
+      "twists": 27
+    },
+    {
+      "feasible": true,
+      "labels": 5,
+      "local_powers": true,
+      "mass": 20,
+      "numerator_minima": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "p": 5,
+      "profiles_checked": 3875,
+      "r": 3,
+      "ranks": [
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "signed_denominator": 25,
+      "twists": 125
+    }
+  ],
+  "variable": [
+    {
+      "inconsistent_sizes": true,
+      "labels": 3,
+      "local_powers": true,
+      "mass": 1,
+      "p": 2,
+      "profiles_checked": 12,
+      "r": 2,
+      "twists": 4
+    },
+    {
+      "inconsistent_sizes": true,
+      "labels": 4,
+      "local_powers": true,
+      "mass": 1,
+      "p": 3,
+      "profiles_checked": 36,
+      "r": 2,
+      "twists": 9
+    },
+    {
+      "inconsistent_sizes": true,
+      "labels": 6,
+      "local_powers": true,
+      "mass": 1,
+      "p": 5,
+      "profiles_checked": 150,
+      "r": 2,
+      "twists": 25
+    },
+    {
+      "inconsistent_sizes": true,
+      "labels": 8,
+      "local_powers": true,
+      "mass": 1,
+      "p": 7,
+      "profiles_checked": 392,
+      "r": 2,
+      "twists": 49
+    }
+  ]
+}
