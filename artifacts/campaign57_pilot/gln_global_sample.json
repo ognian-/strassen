@@ -1,0 +1,812 @@
+{
+  "meaning": "labels are exponents of a common primitive root, indices begin at zero",
+  "menus": [
+    {
+      "d": 3,
+      "fibres": [
+        {
+          "failed": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "first_labels": 9,
+          "x": [
+            0,
+            1317100707910,
+            1337363795724
+          ],
+          "y": [
+            0,
+            1363586615248,
+            1372557579822
+          ]
+        },
+        {
+          "failed": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "first_labels": 9,
+          "x": [
+            0,
+            1385819005714,
+            1398851786332
+          ],
+          "y": [
+            0,
+            1402074947130,
+            1409653730628
+          ]
+        }
+      ],
+      "mandatory_options": 9,
+      "order": 1448810778701,
+      "ordered": true,
+      "orders": [
+        11,
+        13,
+        17,
+        19,
+        23,
+        29,
+        31,
+        37,
+        41
+      ],
+      "ranks": [
+        1,
+        1
+      ],
+      "recovered_cells": 18
+    },
+    {
+      "d": 3,
+      "fibres": [
+        {
+          "failed": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "first_labels": 9,
+          "x": [
+            0,
+            212021089566,
+            224870852570
+          ],
+          "y": [
+            0,
+            228330404148,
+            232807470896
+          ]
+        },
+        {
+          "failed": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "first_labels": 9,
+          "x": [
+            0,
+            234339098994,
+            236603244878
+          ],
+          "y": [
+            0,
+            238828353764,
+            239378649510
+          ]
+        }
+      ],
+      "mandatory_options": 9,
+      "order": 247357937827,
+      "ordered": false,
+      "orders": [
+        7,
+        11,
+        13,
+        17,
+        19,
+        23,
+        29,
+        31,
+        37
+      ],
+      "ranks": [
+        1,
+        1
+      ],
+      "recovered_cells": 6
+    },
+    {
+      "d": 2,
+      "fibres": [
+        {
+          "failed": [
+            0,
+            1
+          ],
+          "first_labels": 4,
+          "x": [
+            0,
+            308
+          ],
+          "y": [
+            0,
+            330
+          ]
+        }
+      ],
+      "mandatory_options": 3,
+      "order": 385,
+      "ordered": true,
+      "orders": [
+        5,
+        7,
+        11
+      ],
+      "ranks": [
+        1,
+        1
+      ],
+      "recovered_cells": 4
+    },
+    {
+      "d": 2,
+      "fibres": [
+        {
+          "failed": [
+            0,
+            1
+          ],
+          "first_labels": 4,
+          "x": [
+            0,
+            70
+          ],
+          "y": [
+            0,
+            84
+          ]
+        }
+      ],
+      "mandatory_options": 3,
+      "order": 105,
+      "ordered": false,
+      "orders": [
+        3,
+        5,
+        7
+      ],
+      "ranks": [
+        1,
+        1
+      ],
+      "recovered_cells": 2
+    },
+    {
+      "d": 3,
+      "fibres": [
+        {
+          "failed": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "first_labels": 18,
+          "x": [
+            0,
+            3213735546538,
+            3243958764844
+          ],
+          "y": [
+            0,
+            3251433324210,
+            3269008639476,
+            3277867741480,
+            3281679215598,
+            3288329021506
+          ]
+        }
+      ],
+      "mandatory_options": 8,
+      "order": 3359814435017,
+      "ordered": true,
+      "orders": [
+        23,
+        29,
+        31,
+        37,
+        41,
+        43,
+        47,
+        53
+      ],
+      "ranks": [
+        1,
+        2
+      ],
+      "recovered_cells": 9
+    },
+    {
+      "d": 3,
+      "fibres": [
+        {
+          "failed": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "first_labels": 18,
+          "x": [
+            0,
+            3213735546538,
+            3243958764844
+          ],
+          "y": [
+            0,
+            3251433324210,
+            3269008639476,
+            3277867741480,
+            3281679215598,
+            3288329021506
+          ]
+        }
+      ],
+      "mandatory_options": 8,
+      "order": 3359814435017,
+      "ordered": false,
+      "orders": [
+        23,
+        29,
+        31,
+        37,
+        41,
+        43,
+        47,
+        53
+      ],
+      "ranks": [
+        1,
+        2
+      ],
+      "recovered_cells": 3
+    },
+    {
+      "d": 4,
+      "fibres": [
+        {
+          "failed": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "first_labels": 16,
+          "x": [
+            0,
+            60636519746,
+            61206769148,
+            61347798570
+          ],
+          "y": [
+            0,
+            61679408292,
+            61846561160,
+            61918475766
+          ]
+        }
+      ],
+      "mandatory_options": 7,
+      "order": 63392725189,
+      "ordered": true,
+      "orders": [
+        23,
+        29,
+        31,
+        37,
+        41,
+        43,
+        47
+      ],
+      "ranks": [
+        1,
+        1
+      ],
+      "recovered_cells": 16
+    },
+    {
+      "d": 4,
+      "fibres": [
+        {
+          "failed": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "first_labels": 16,
+          "x": [
+            0,
+            60636519746,
+            61206769148,
+            61347798570
+          ],
+          "y": [
+            0,
+            61679408292,
+            61846561160,
+            61918475766
+          ]
+        }
+      ],
+      "mandatory_options": 7,
+      "order": 63392725189,
+      "ordered": false,
+      "orders": [
+        23,
+        29,
+        31,
+        37,
+        41,
+        43,
+        47
+      ],
+      "ranks": [
+        1,
+        1
+      ],
+      "recovered_cells": 4
+    }
+  ],
+  "two_fixed": [
+    {
+      "changed": 2,
+      "d": 2,
+      "distinct_observed": [
+        4,
+        4
+      ],
+      "order": 6131714,
+      "ranks": [
+        1,
+        1
+      ]
+    },
+    {
+      "changed": 2,
+      "d": 2,
+      "distinct_observed": [
+        4,
+        4
+      ],
+      "order": 6131714,
+      "ranks": [
+        1,
+        3
+      ]
+    },
+    {
+      "changed": 2,
+      "d": 2,
+      "distinct_observed": [
+        4,
+        4
+      ],
+      "order": 6131714,
+      "ranks": [
+        3,
+        2
+      ]
+    },
+    {
+      "changed": 3,
+      "d": 3,
+      "distinct_observed": [
+        9,
+        9
+      ],
+      "order": 9197571,
+      "ranks": [
+        1,
+        1
+      ]
+    },
+    {
+      "changed": 3,
+      "d": 3,
+      "distinct_observed": [
+        9,
+        9
+      ],
+      "order": 9197571,
+      "ranks": [
+        1,
+        3
+      ]
+    },
+    {
+      "changed": 3,
+      "d": 3,
+      "distinct_observed": [
+        9,
+        9
+      ],
+      "order": 9197571,
+      "ranks": [
+        3,
+        2
+      ]
+    },
+    {
+      "changed": 4,
+      "d": 4,
+      "distinct_observed": [
+        16,
+        16
+      ],
+      "order": 12263428,
+      "ranks": [
+        1,
+        1
+      ]
+    },
+    {
+      "changed": 4,
+      "d": 4,
+      "distinct_observed": [
+        16,
+        16
+      ],
+      "order": 12263428,
+      "ranks": [
+        1,
+        3
+      ]
+    },
+    {
+      "changed": 4,
+      "d": 4,
+      "distinct_observed": [
+        16,
+        16
+      ],
+      "order": 12263428,
+      "ranks": [
+        3,
+        2
+      ]
+    },
+    {
+      "changed": 5,
+      "d": 5,
+      "distinct_observed": [
+        25,
+        25
+      ],
+      "order": 15329285,
+      "ranks": [
+        1,
+        1
+      ]
+    },
+    {
+      "changed": 5,
+      "d": 5,
+      "distinct_observed": [
+        25,
+        25
+      ],
+      "order": 15329285,
+      "ranks": [
+        1,
+        3
+      ]
+    },
+    {
+      "changed": 5,
+      "d": 5,
+      "distinct_observed": [
+        25,
+        25
+      ],
+      "order": 15329285,
+      "ranks": [
+        3,
+        2
+      ]
+    },
+    {
+      "changed": 6,
+      "d": 6,
+      "distinct_observed": [
+        36,
+        36
+      ],
+      "order": 18395142,
+      "ranks": [
+        1,
+        1
+      ]
+    },
+    {
+      "changed": 6,
+      "d": 6,
+      "distinct_observed": [
+        36,
+        36
+      ],
+      "order": 18395142,
+      "ranks": [
+        1,
+        3
+      ]
+    },
+    {
+      "changed": 6,
+      "d": 6,
+      "distinct_observed": [
+        36,
+        36
+      ],
+      "order": 18395142,
+      "ranks": [
+        3,
+        2
+      ]
+    },
+    {
+      "changed": 7,
+      "d": 7,
+      "distinct_observed": [
+        49,
+        49
+      ],
+      "order": 21460999,
+      "ranks": [
+        1,
+        1
+      ]
+    },
+    {
+      "changed": 7,
+      "d": 7,
+      "distinct_observed": [
+        49,
+        49
+      ],
+      "order": 21460999,
+      "ranks": [
+        1,
+        3
+      ]
+    },
+    {
+      "changed": 7,
+      "d": 7,
+      "distinct_observed": [
+        49,
+        49
+      ],
+      "order": 21460999,
+      "ranks": [
+        3,
+        2
+      ]
+    },
+    {
+      "changed": 8,
+      "d": 8,
+      "distinct_observed": [
+        64,
+        64
+      ],
+      "order": 24526856,
+      "ranks": [
+        1,
+        1
+      ]
+    },
+    {
+      "changed": 8,
+      "d": 8,
+      "distinct_observed": [
+        64,
+        64
+      ],
+      "order": 24526856,
+      "ranks": [
+        1,
+        3
+      ]
+    },
+    {
+      "changed": 8,
+      "d": 8,
+      "distinct_observed": [
+        64,
+        64
+      ],
+      "order": 24526856,
+      "ranks": [
+        3,
+        2
+      ]
+    },
+    {
+      "changed": 9,
+      "d": 9,
+      "distinct_observed": [
+        81,
+        81
+      ],
+      "order": 27592713,
+      "ranks": [
+        1,
+        1
+      ]
+    },
+    {
+      "changed": 9,
+      "d": 9,
+      "distinct_observed": [
+        81,
+        81
+      ],
+      "order": 27592713,
+      "ranks": [
+        1,
+        3
+      ]
+    },
+    {
+      "changed": 9,
+      "d": 9,
+      "distinct_observed": [
+        81,
+        81
+      ],
+      "order": 27592713,
+      "ranks": [
+        3,
+        2
+      ]
+    },
+    {
+      "changed": 10,
+      "d": 10,
+      "distinct_observed": [
+        100,
+        100
+      ],
+      "order": 30658570,
+      "ranks": [
+        1,
+        1
+      ]
+    },
+    {
+      "changed": 10,
+      "d": 10,
+      "distinct_observed": [
+        100,
+        100
+      ],
+      "order": 30658570,
+      "ranks": [
+        1,
+        3
+      ]
+    },
+    {
+      "changed": 10,
+      "d": 10,
+      "distinct_observed": [
+        100,
+        100
+      ],
+      "order": 30658570,
+      "ranks": [
+        3,
+        2
+      ]
+    },
+    {
+      "changed": 11,
+      "d": 11,
+      "distinct_observed": [
+        121,
+        121
+      ],
+      "order": 33724427,
+      "ranks": [
+        1,
+        1
+      ]
+    },
+    {
+      "changed": 11,
+      "d": 11,
+      "distinct_observed": [
+        121,
+        121
+      ],
+      "order": 33724427,
+      "ranks": [
+        1,
+        3
+      ]
+    },
+    {
+      "changed": 11,
+      "d": 11,
+      "distinct_observed": [
+        121,
+        121
+      ],
+      "order": 33724427,
+      "ranks": [
+        3,
+        2
+      ]
+    },
+    {
+      "changed": 12,
+      "d": 12,
+      "distinct_observed": [
+        144,
+        144
+      ],
+      "order": 36790284,
+      "ranks": [
+        1,
+        1
+      ]
+    },
+    {
+      "changed": 12,
+      "d": 12,
+      "distinct_observed": [
+        144,
+        144
+      ],
+      "order": 36790284,
+      "ranks": [
+        1,
+        3
+      ]
+    },
+    {
+      "changed": 12,
+      "d": 12,
+      "distinct_observed": [
+        144,
+        144
+      ],
+      "order": 36790284,
+      "ranks": [
+        3,
+        2
+      ]
+    }
+  ]
+}

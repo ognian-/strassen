@@ -6,6 +6,8 @@ The most useful common question is **when can witnesses chosen separately at eac
 
 **Start with the proof we could change.** The [new Lean proof of twist separation](separation.md) uses the project’s work on differences, projections and compatible local solutions. It weakens both final hypotheses of a lemma reached by 18 of the 24 primary declarations. The [diagonal application](diagonal.md) isolates the one conjugate used in the tensor product step. The [kernel audit](group_ring/README.md) distinguishes those two assertions.
 
+**What finite data would the local step cost?** We obtain the [sharp fixed costs](siblings.md) for all diagonals in sufficiently large ranks and [genuine global input witnesses](global_sample.md) on any finite split sample. For one diagonal, three fixed readings are optimal in every positive rank and two with feedback recover all ordered products simultaneously. There are also exact costs for a [single character](sumsets.md) under a linear filter restriction and for [integral recovery](clock_ring.md) on a cyclic orbit. These experiments count observations after the global decomposition. They do not prove global transfer from finitely many places.
+
 **Two more ways into the comparison.** For the four experiments in the handoff see [Tests A–D](#the-function-field-argument-and-the-four-handoff-tests). For a single example that connects the full program see [What realizes a parameter?](realization.md). It distinguishes local conjugacy, a global excursion character, occurrence at some level, a common vector at the requested level and the Whittaker reading on that vector.
 
 Three results from this assessment illustrate three different answers.
