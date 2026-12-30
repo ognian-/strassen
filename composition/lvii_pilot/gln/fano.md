@@ -93,4 +93,6 @@ The 13 line determinants in dual point order have magnitudes
 \]
 The coordinate supports have sizes $6,6,5,5$. Thus each nonzero coefficient fits on a different row in its group of $q+1$ copies. Put the 13 private variables in one slot. Alternate the columns joining consecutive copies in the other two slots, reversing the choice of starting slot on two of the four paths. This uses exactly $13,2q,2q$ entries and no row repeats a slot. The obstruction for two slots proves that the least number of slots at this rank threshold is **three**. At $q=5$ this is the last line of the table. The plane construction still forces 36 failures on $16,17$ because its excess is three.
 
+The [signed surface construction](signed_plane.md) determines the first total at which two lists can attain excess $p+1$ for every odd $p<q$. The proof uses the order-two class of a real projective plane alongside this finite one.
+
 The arithmetic witness was found by a short search among signed unit and two-coordinate vectors. Its verification checks every projective line and the actual incidence matrix. No random inference enters the proof. The first graph uses the binary plane to attain the optimum with two slots. The second plane requires a genuine third slot. This gives a direct test of the distinction between local incidence coverage and legal simultaneous assembly.

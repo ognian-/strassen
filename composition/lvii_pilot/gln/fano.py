@@ -14,8 +14,9 @@ def plane(p):
         for y in points
     ]
     assert all(len(line) == p + 1 for line in lines)
+    counts = Counter(pair for c in lines for pair in product(c, repeat=2))
     assert all(
-        sum(i in c and j in c for c in lines) == (p + 1 if i == j else 1)
+        counts[i, j] == (p + 1 if i == j else 1)
         for i, j in product(range(len(points)), repeat=2)
     )
     return points, lines
