@@ -3,3 +3,7 @@
 The [direction forecast](detune.md) assumed two separate costs too quickly. For imaginary orthogonal inputs the two parenthesizations have **opposite** imaginary parts. Recovering a signed associator from one of them is free. Recovering the product direction as well may still cost an action.
 
 Try arbitrary orthogonal transports of the full Cayley–Dickson table with the unit fixed. Charge for one evaluation of the calibrated Pascal instrument on a named input. I predict that all future questions cost three adaptive queries or four fixed ones. Reflection gives the first lower bound. For fixed queries try three traceless Hermitian forms, a complex projective plane and its cup product. Test whether the fourth pair $(e_1+e_3+e_5,e_2+2e_4+3e_6+e_7)$ along with the first three consecutive disjoint coordinate pairs works in both orientations. Drop the $e_7$ component, or make all three ratios equal, to expose possible failures. Check the hidden sign, calibrated noise, and the actual difference between conveying the product direction and asking only for the residual.
+
+## Reverse control
+
+Two of the four possible deletions still distinguish all 480 signed permutation tables. The cup-square obstruction used the continuous family. I predict that a **single** integer-weighted question suffices on the 480, with at least four addressed coordinate directions. Price the sum of squared lengths before rescaling inputs, separately test the number of active addresses, and compare the ordinary unit-error tolerance with two or more cheap questions.
