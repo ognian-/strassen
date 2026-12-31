@@ -302,6 +302,24 @@ The *realperiod* checker accepted **all 67,218 declarations** with exit status z
 
 The [period report](../artifacts/campaign59_verification/gln/period.json) identifies 14 added constants. Both deductions directly name the existing public proof. We checked the recorded input against the [export inventory](../artifacts/campaign59_verification/gln/exports.json). The [third substitution](campaign59_supports.md) has a direct and an indirect path to the single changed shared value.
 
+### Completion of the seven independent checks
+
+All seven runs in the [verdict record](../artifacts/campaign59_verification/gln/verdicts.json) finished with exit status zero. The [input manifest](../artifacts/campaign59_verification/gln/exports.json) identifies the files, declared names and checker. The second column records the old interrupted run, which never counted as acceptance. The third gives the actual new checker verdict. Declarations may be shared across exports.
+
+| Checked input and raw log | Old progress | Fresh verified declarations |
+|---|---:|---:|
+| [g1](../artifacts/campaign59_verification/gln/g1.txt) | 100,000 | 120,582 |
+| [qb](../artifacts/campaign59_verification/gln/qb.txt) | 120,000 | 126,655 |
+| [realperiod](../artifacts/campaign59_verification/gln/realperiod.txt) | 50,000 | 67,218 |
+| [tpu](../artifacts/campaign59_verification/gln/tpu.txt) | 160,000 | 372,819 |
+| [tpualt](../artifacts/campaign59_verification/gln/tpualt.txt) | 60,000 | 372,834 |
+| [five](../artifacts/campaign59_verification/gln/five.txt) | 120,000 | 378,971 |
+| [both](../artifacts/campaign59_verification/gln/both.txt) | 350,000 | 386,044 in the solution and 114,424 in the specification |
+
+The original `SolubleTowers.M.tpu` and the alternative using the reduced step and diagonal lemma were checked separately. Both contain the assembled auxiliary statement. The difference of fifteen is a difference of **declaration counts**. The `five` input is the original selection of five callers, as distinct from the [joint substitution experiment](lvii_pilot/gln/client/reproduce.md#replace-the-five-applications-simultaneously). The paired checker on `both` also reports **493 obligations justified by the solution**. The parser compares every name against the inventory and the six public names against that set. An equal number of changed names fails the check.
+
+The last jobs crossed the pause for the scope review. The live processes were stopped, identified and continued with the same inputs. Their end records were collected during LX. The [procedure](fiftynine/protocol.md#six-support-sets-and-seven-separate-export-checks) includes the independent frozen rejection control. These verdicts apply to the indicated exported declarations and hypotheses. They do not prove that a support selection or a further replacement forms a valid proof, or that a mathematical interpretation outside the statements is valid.
+
 ### Transfers worth requiring in reverse
 
 * [Arithmetic cohomology and local marks](context/liu-local.md#e-use-one-genuinely-local-arithmetic-example) supply an exact test of **which** reference was transported. The unknown unit at the new uniformizer is invisible on all inertia-invariant tensor words. The correct inverse character marked at the original uniformizer succeeds. Conversely a proposed spectral or arithmetic lift must specify the operator it transports as well as which reference character was supplied. Test it first without the inverse extension, then with the right unit and wrong unramified value.

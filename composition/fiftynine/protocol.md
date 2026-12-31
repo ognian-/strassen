@@ -62,7 +62,7 @@ The two recorded trees were computed during the campaign, in batches. They use t
 
 ## Environment and load
 
-The host was Linux x86-64 using Python 3.14.10 and GCC 16.2.1, with the [LVII solver environment](../fiftyseven/protocol.md#environment-and-costs). C++20 and the numerical and exact packages used there are relevant for the larger jobs. The main calculations shared one logical CPU and used thermal holds. This makes elapsed times unsuitable for comparing implementations. On Linux the optional [earlier pacing tool](../fiftyseven/_paced.py) accepts a CPU affinity and a local millidegree sensor. Pacing limits load and provides no temperature guarantee. The largest stock jobs also need several gigabytes of free memory. For a small entry point the tests for `hiddenfv` recover the curvature by independent implicit differentiation, and the tests for `serial` include positive and negative signed paths on a small directed graph.
+The host was Linux x86-64 using Python 3.14.10 and GCC 16.2.1, with the [LVII solver environment](../fiftyseven/protocol.md#environment-and-costs). C++20 and the numerical and exact packages used there are relevant for the larger jobs. The main calculations shared one logical CPU and used thermal holds. After the host became exclusive, the last three independent kernel jobs ran on separate physical cores with temperature holds, one worker per job. The commands below run the same checks sequentially. This makes elapsed times unsuitable for comparing implementations. On Linux the optional [earlier pacing tool](../fiftyseven/_paced.py) accepts a CPU affinity and a local millidegree sensor. Pacing limits load and provides no temperature guarantee. The largest stock jobs also need several gigabytes of free memory. For a small entry point the tests for `hiddenfv` recover the curvature by independent implicit differentiation, and the tests for `serial` include positive and negative signed paths on a small directed graph.
 
 ## Six support sets and seven separate export checks
 
@@ -102,6 +102,8 @@ The [manifest reader](_exports.py) hashes the declarations and auxiliary tables,
 cp artifacts/campaign59_verification/gln/exports.json "$W/"
 python -B -m composition.fiftynine._exports --logs "$W" --out "$W/verdicts.json"
 ~~~
+
+All seven [recorded verdicts](../../artifacts/campaign59_verification/gln/verdicts.json) now pass. Run `python -B -m composition.fiftynine._exports` with no arguments to compare the archived logs, input inventory and frozen progress against those records. The [final comparison](../campaign59_local.md#completion-of-the-seven-independent-checks) describes the two checked inputs on the paired job. Its 493 names must match, even if a different list has the right size.
 
 For the [period report](../../artifacts/campaign59_verification/gln/period.json) run the LVII [period reader](../lvii_pilot/gln/lattice/period.py) from the export directory with `report --log "$W/realperiod.txt"`.
 

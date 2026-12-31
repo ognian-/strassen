@@ -1,0 +1,39 @@
+{
+  "both": {
+    "justified": 493,
+    "old_stop": 350000,
+    "sha256": "6dcaac787029874bf8a18afa17516861fce2507aac1c0be7e669a39652050c3d",
+    "solution": 386044,
+    "specification": 114424
+  },
+  "five": {
+    "accepted": 378971,
+    "old_stop": 120000,
+    "sha256": "efe2673095c2effae8c72b8f79a3048d5423f948d4555bd7cf5a229f61a8916f"
+  },
+  "g1": {
+    "accepted": 120582,
+    "old_stop": 100000,
+    "sha256": "300f0e51cd7161baadd518cd38d819d71425df0b3b02794889269a406b373cba"
+  },
+  "qb": {
+    "accepted": 126655,
+    "old_stop": 120000,
+    "sha256": "971db8afeec11ca9435b4b2bc02cab878f6876a32b64a2393ff18b9540f9efa6"
+  },
+  "realperiod": {
+    "accepted": 67218,
+    "old_stop": 50000,
+    "sha256": "40fb32df6f613520302a3d4e53652676a6f0528491a1823f7fc7e4d15792c050"
+  },
+  "tpu": {
+    "accepted": 372819,
+    "old_stop": 160000,
+    "sha256": "937e59658d9a5c59dd0542931bead824204ae405025a8031ea4584a117d0a516"
+  },
+  "tpualt": {
+    "accepted": 372834,
+    "old_stop": 60000,
+    "sha256": "31199d115d4ba0f15a98205cb73f707ae3f3218f2053fb8d416efcb165aba4e2"
+  }
+}

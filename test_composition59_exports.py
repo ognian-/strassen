@@ -64,3 +64,25 @@ class TestExports(TestCase):
         ]:
             with self.assertRaises(AssertionError):
                 audit.verdict("both", "\n".join([*lines[:-1], replacement]), evidence)
+
+    def test_all_seven_fresh_checks(self):
+        results = audit.verify(audit.OUT)
+        self.assertEqual(results, audit.load(audit.OUT / "verdicts.json"))
+        self.assertEqual(
+            {k: v["accepted"] for k, v in results.items() if k != "both"},
+            {
+                "g1": 120582,
+                "qb": 126655,
+                "realperiod": 67218,
+                "tpu": 372819,
+                "tpualt": 372834,
+                "five": 378971,
+            },
+        )
+        self.assertEqual(
+            [
+                results["both"][key]
+                for key in ("solution", "specification", "justified")
+            ],
+            [386044, 114424, 493],
+        )
