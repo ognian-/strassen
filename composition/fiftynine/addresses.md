@@ -33,3 +33,7 @@ A binary replacement of the greedy last five by four spare bins now succeeds on 
 ## A damaged selection can beat a protected name
 
 The disjointness graph on the sixteen five-bin stocks has nine cliques of size four and no clique of size five. On four mutually disjoint sets of costly calls, any client forbids at most one stock. Use all four received two-bit strings to choose stocks, sending the opposite string to avoid a forbidden choice. This predicts two bits suffice with one false bit, where repeating a stock name takes three. Test necessity and how much more space this uses. Generalize to arbitrary false and erased bits, including several descriptions for the **same** shelf. For four candidate stocks reduce nonintersection of four Hamming balls at even length by canceling repeated column types. Compare the obstruction for two, three and four shelves and return the resulting rule to the knot calendar and other clients.
+
+## Beyond the four-stock reduction
+
+The actual costly sets take five losses to meet every stock. This allows a uniform lower bound by balancing five corrupted sender words simultaneously. For one false bit with two erasures, four bits would require the five senders to realize all four patterns on every two columns. Try to make all six projections compatible with the stock choices, or build a local obstruction. For larger errors the balanced columns are the pairs of a five-set up to complement. Look for an extremal star in that graph.
