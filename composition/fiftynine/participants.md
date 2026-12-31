@@ -27,3 +27,7 @@ The count on the new cycle leaves four distinct prices and a small set of non-ge
 ## Deletion after polarization
 
 For the redundant test a first calculation suggests using the index of the **horizontal** line in the two-row lattice of scaled slopes. Predict that even on one active address and with one exterior direction, every new product can be necessary for the best multiplier, with no bound on how many are critical. Compare three slopes where a two-element subbank suffices to another with the same full prices where it never suffices. Hold the unaltered installation, rank, first active turn and the reference product fixed. Also compare opposite orientations on the two inputs and purchases splitting the heavier or the lighter child of a two-to-one branch. Reverse the height test by charging erased labels independently, then jointly, before observing the readout.
+
+## Pricing the gain after a minimum-scale success
+
+The raw Bézout witness on nine slopes uses an enormous coefficient. Deriving its residue before trying to reduce it predicts a real lower bound above 111 million at the minimum scale. On the full nine, a scalar sweep of that lower bound predicts five successive records and a best record at 479 times the minimum. Test actual integer coefficients, the other input orientation and both signs of the reference correction. Then try the protected deletions whose slopes were fixed earlier. Record all compulsory costs, including any larger optimum still left by the slope variables.
