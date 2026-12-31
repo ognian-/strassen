@@ -1,0 +1,3 @@
+# Can the last hidden split be priced before the second action?
+
+Continue the [remaining six-warning test](../campaign59_sixalarms.md). At a tight source with an interior slope, changing the frequency of v at fixed fv forces a trade between the Z and W parents. Predict that a fixed first side survives infinitesimal changes of the split at the early-base-two corner but may fail as the terminal cost approaches seven. Test the exact optimum at several slopes, with first-side probabilities held fixed and the second decision made after the split. Compare moving the other way and recomputing the first decision. A failure on just four parents leaves the full physical problem open. Check actual availability before inferring necessity.
