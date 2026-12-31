@@ -1,0 +1,7 @@
+# Changing the purchased tree
+
+[Comparison deadlines](../campaign58_choices.md#comparisons-with-shorter-names) · [Gains and trees](../campaign58_calibrations.md)
+
+* Preserve all Fox banks and switches, the clipped-segment controls and the old signed pair. Predict an active contact changing before the next saturation on a path through the first denominator change. Recheck actual signed labels over the full feasible domain. On protected pole programs, compare the cost of a physical common repair directory with and without allowing noncanonical or longer replacements. I expect some savings under optimizing the common directory but not on every clean tree. Retain the option to duplicate patches.
+* Refit the physical ordered descriptor installation under its measured navigation tariff. Predict that allowing two edits through a common node changes the winning installation at least once. Retain all split ties, independent trees and a fresh call sequence separate from the earlier replay. Return an explicit address charge to the line and circle controls and to a final finite flush.
+* Price five overwrites on the two-long-name calendar with outside pairs and triples. Predict that the surviving short-name matching now matters, but only through a limited number of marks. On the two exposed width-two bills use all prior edges and certificates. Test a new prefix or an independent first-step bound, keeping clean, spent and terminal acceptance distinct. A truncated enumeration is not a deadline lower bound.
