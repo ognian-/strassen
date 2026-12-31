@@ -41,3 +41,7 @@ At the same time keep all 150 ordered second openings on the earlier prefix law.
 ## Crossing two dates with an invisible debt
 
 The first component table, allowing exterior terms as arguments but no exterior results and requiring serial aggregate use, gives ranks 161, 129 and 111 at slots 30, 44 and 76. These are three different fixed dates. Before comparing them, predict a large common signed subspace. More strongly look for a liability at one date which needs both others, independent even of the span of everything repayable by one other date at a time. Compare the full ledgers, exterior projections and liabilities which explicitly keep every old balance unchanged. Test a genuine nested transfer in the original program. A fractional rank suffices for a lower bound with arbitrary repetitions, but require integral witnesses for actual payments.
+
+## Time limits on physical returns
+
+The 211 independent cancellation directions on the three dates admit pairwise payments even integrally. Now bound the length of each closed excursion at the same three paid slots, permitting repetition. Before reading those results, predict at least one deadline where cancellation through both later slots works and independent pair transfers do not generate it. Keep the same signs, slots and physical calendar. Separate the cap per excursion and total work. As a control, retain every deadline up to the final rank plateau and test integer generation, including when ranks agree.
