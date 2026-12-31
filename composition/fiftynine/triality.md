@@ -19,3 +19,7 @@ One mixed reading costs 14 and two cost 10 on the signed board. A third might st
 ## Repeatable coordinate instruments
 
 After identifying the 210 minimal disagreement sets as 105 stars with a perfect matching on the remaining vertices and their complements, price every required distance $h$. Repeating every edge once buys distance nine at cost 21 actions. Try writing $h=9q+r$ and **subtract** $q$ from every edge weight before seeking lower bounds. I predict that some residuals use the extra slack on complement masks and hence beat simply appending an intact small kit. The control is the price with all weights binary. Check the first move returning from that larger population to the three mixed integer actions.
+
+## Adaptive return to the signed population
+
+With four coordinate readings possible after seeing the plane, try choosing the plane while learning the signs. The signs cost four bits on each individual Fano geometry, but a reply can disclose a geometric point at the same time. Predict an adaptive coordinate minimum of four. Under total integer price, try three questions of costs $2,2,3$ in all orders. I expect at least one ordering to work. At cost six test two questions with the larger price first as well as last. Apply the same timing change to errors and erasures.
