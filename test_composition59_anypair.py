@@ -79,24 +79,25 @@ class TestPair(TestCase):
         self.assertEqual(D["new"][3] - 162501 - D["old"][3], 40)
         self.assertEqual(len(D["traces"]), 40)
         self.assertEqual(sum(r[3] == 0 for r in D["traces"]), 3)
+
+        def step(live, q):
+            a, b = map(set, s.sides(q))
+            possible = a <= live and len(set(map(s.column, (live - a) | b))) == len(
+                live - a
+            ) + len(b)
+            if possible:
+                live.difference_update(a)
+                live.update(b)
+            return possible
+
         ends = set()
         for _, _, date, reg, returns, n, *w in D["traces"]:
             self.assertEqual((date, returns, len(w)), (6, 0, 2 * n))
             self.assertGreater(max(map(abs, w[1::2])), 630)
             live, loans, count, pos = set(I), Counter(), Counter(), 0
 
-            def step(q, run):
-                a, b = map(set, s.sides(q))
-                possible = a <= live and len(set(map(s.column, (live - a) | b))) == len(
-                    live - a
-                ) + len(b)
-                if possible and run:
-                    live.difference_update(a)
-                    live.update(b)
-                return possible
-
             for j in range(n + 1):
-                while pos < len(T) and step(T[pos], True):
+                while pos < len(T) and step(live, T[pos]):
                     pos += 1
                 if j == n:
                     break
@@ -116,7 +117,7 @@ class TestPair(TestCase):
                 else:
                     self.assertGreater(loans[u], 0)
                     loans[u] -= 1
-                self.assertTrue(step(q, True))
+                self.assertTrue(step(live, q))
                 if abs(e) > 310:
                     count[abs(e)] += 1 if e > 0 else -1
                     if not count[abs(e)]:

@@ -57,7 +57,7 @@ class Curvature(TestCase):
             def h(x, y):
                 return l(x + y) - l(x) - l(y)
 
-            for theta in ["0.6", "0.625", "0.72", "0.82", "0.873", "0.9"]:
+            def verify(theta):
                 s = mp.mpf(theta)
                 w = 1 - s
                 K = 2 / (1 + 2**s)
@@ -99,3 +99,6 @@ class Curvature(TestCase):
                 cross = (curve(1, 1) - l1 - l2) / 2
                 self.assertLess(max(l1, l2), -6)
                 self.assertGreater(l1 * l2 - cross**2, 50)
+
+            for theta in ["0.6", "0.625", "0.72", "0.82", "0.873", "0.9"]:
+                verify(theta)

@@ -5,6 +5,7 @@ from fractions import Fraction as F
 from unittest import TestCase
 
 import numpy as np
+
 from composition.campaign59 import ARCHIVE
 from composition.fiftyeight.radial import law
 from composition.fiftynine import greencal as p
