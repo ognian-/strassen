@@ -17,3 +17,7 @@ Open the additional triple purchases at the seven fixed degree-thirteen markings
 ## Follow-up after the first finite table
 
 The smallest coset estimate in the first table leaves an order-six versus order-three discrepancy. An exploratory pairing of the six-letter quotient groups exposed this distinction. Test it by taking a **cube**, using both the bit and divisibility at the nodes. Forecast that the remaining smallest mismatch can be attained by the two octahedral actions on the Bolza branch labels sharing only the permutation of the opposite pairs. On the finite upper side check every previously admissible normal kernel, and on the lower side count the joint sign changes under an actual common lift. This is a follow-up prediction, subsequent to the first coset table.
+
+## Changing the bit
+
+The Bolza experiment exposes the one local ambiguity still needed for a fifteen-sixteenths boundary. Mark just the places with **four** rational nodes instead. Forecast that the global threshold returns to seven eighths without any second extension. Check the only affordable mismatches by a finite-character argument. Compare the three pairs of rotation distributions and test the original cubic, quarter-turn and Bolza failures. Hold the Jacobian family with common two-torsion fixed.
