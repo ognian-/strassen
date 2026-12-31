@@ -35,3 +35,7 @@ After $e_1e_2=e_3$ let $\ell=e_4$ and identify the remaining three-space with im
 ## Beyond the order of the loss
 
 After reducing the two measured projections to a sphere coordinate and a transverse angle, the leading mean square constant looks like $2/c^2+2/(d^2-c^2)$ where $c\le d$ are the sines of the two principal angles. I predict a minimum **eight** on the exact integer design, using normalized product error, Frobenius loss on one right quaternion frame, a disclosed orientation, and the first product exact. Try the paired polar shifts in both measured coordinates. Test the degenerating angles too before claiming an optimum over angle choices depending on noise. Compare a charged orientation with a third response selected after seeing the weak direction.
+
+## Does the same angle optimize the signed receiver?
+
+Change the lengths continuously after observing a first coordinate. Keep a second mixed input $(a e_3-c\ell,y)$ with $y$ in the three remaining coordinates and both inputs unit. Three competitors from reflections and quarter turns predict a maximum squared gap of $4/9$ attained only at $(c^2, |y|)$ of the forms $(1/3,1:1:1)$ and $(2/3,1:1:2)$ up to external signs and permutations. Check all 1,128 pairs on each candidate. The strongest continuous mean-square design instead uses $c^2=1/2$. Try pricing the precision needed to distinguish these two optima on the Pascal meter.
