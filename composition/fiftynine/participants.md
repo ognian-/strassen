@@ -97,3 +97,7 @@ The [path test](../campaign59_cellpath.md) gives 5,230 lists still open above si
 ## Beyond rational slopes
 
 After the first projection, the isolated ideals appear to contain either a positive even sum or a golden-ratio quadratic. Test the stronger claim that **every ordered real coefficient field admitting an unmarked completion contains $\sqrt5$**. On the surviving curves evaluate every reachable exceptional irreducible, not just rational points. If an irreducible changes the verdict test both sides, preserve zero and translated controls, and check its real roots. Keep separate the earlier path obstructions, some of which had already used the missing golden ratio. Use the actual real example for the reverse test.
+
+## On reducing the sum further
+
+The spin of a pure-pair rectangle does not automatically constrain a complementary rank of two or three. Return to direct scalar tests. With both marks installed, projecting away the two origins gives binary two-by-two cells, each zero or invertible. I predict at least one of the $(7,7)$ and $(7,8)$ cases with both marks can be eliminated by propagating fractional-linear weights and testing the spare addresses, even without the old rank-one complementary law. Without marks, use the requirement that disjoint specified pairs on one side and every component on the other side must realize the same target in the projected direct readings. Retain the earliest reverse example over the golden field, and keep marks on either side distinct from a point at the origin with no mark.
