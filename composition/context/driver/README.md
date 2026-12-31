@@ -65,3 +65,9 @@ Each proposal should answer the standing question about new deep connections bet
 This pilot preceded [adoption in Campaign LVII](../README.md). The earlier register, outstanding proof and source obligations, and permanent omissions requirement continue unchanged. The new results are mathematical deductions and finite checks, without a priority claim or proof-assistant verification. The unrestricted four-by-four minimum remains open.
 
 Run `python3 -B pilot.py` in this directory with Python 3.10+ and assertions enabled. An optional first argument selects a different checkout. The [checker](pilot.py) reads the archived witnesses and the original Strassen slots. The nine-point modular replay checks a specialization, while the written proofs establish the real statements. The [offline experiment](index.html) was checked in Firefox at desktop and mobile widths against the 84 coefficient outcomes and through 81 positions of the precision slider. No external Python packages or campaign computations are needed.
+
+## LIX · Bits in a braid
+
+Open [Bits in a braid](braid.html) offline. Select the quartet, scroll to [What the count misses](braid.html#phase), and choose a calibration rule. Read B, add A, or try the alternating four marks. The dial shows a phase at the marked cut, in thirteenths of a turn. Expand the decoder to see the multipliers each candidate would require. The simulator chooses examples of hidden multipliers, including a deliberate ambiguity through the third reading under a single change. The decoder tests every allowed explanation of the readings.
+
+[Derivation and scope](../../campaign59_jacobi.md) · [Test the raw colour propagation](braid.test.cjs) with `node --test composition/context/driver/braid.test.cjs` at repository root.

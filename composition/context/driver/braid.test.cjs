@@ -108,3 +108,46 @@ test("the eight positive braids match the exact archive at each selected prime",
     assert.equal(engine.count(bits, 5), 5);
   }
 });
+
+const phase = runInNewContext(script[1] + "\n;PhaseLab");
+const family = ["00", "01", "10", "11"];
+
+test("phase exponents from propagated colours solve the two cut equations", () => {
+  for (const [k, bits] of family.entries()) {
+    const word = quartet.readings[k][0];
+    const seen = new Set();
+    for (let u = 0; u < 13; ++u) {
+      for (let v = 0; v < 13; ++v) {
+        const [a,b,c] = propagate(word, 13, [(u+v)%13,u,0]);
+        const x = (u-b+c+13)%13, y = (v-a+b+13)%13;
+        seen.add(13*x+y);
+        const area = (7 * (x*v-y*u) % 13 + 13) % 13;
+        assert.equal(phase.area(bits,x,y), area);
+        assert.equal(area === 0, x+y === 0);
+      }
+    }
+    assert.equal(seen.size, 169);
+    assert.equal(phase.area(bits,1,0), 7);
+    assert.equal(phase.area(bits,1,2), [4,10,6,5][k]);
+  }
+});
+
+test("phase dial tracks ambiguity as calibration changes", () => {
+  for (const bits of family) {
+    for (const [law, expected] of [
+      ["known", [4,4,1,1,1]], ["shared",[4,4,1,1,1]],
+      ["once",[4,4,4,2,1]], ["fresh",[4,4,4,4,4]]
+    ]) {
+      const accepts = probes => phase.infer(law, phase.read(bits,law,[...probes])).filter(r=>r.ok);
+      for (let n=0; n<=4; n++) {
+        const list = accepts("ABAB".slice(0,n));
+        assert.ok(list.some(r=>r.bits===bits));
+        assert.equal(list.length, expected[n], bits+" "+law+" "+n);
+      }
+      assert.equal(accepts("B").length, law==="known"?1:4);
+    }
+  }
+  for(const [,body] of html.matchAll(/<script[^>]*>([\s\S]*?)<\/script>/g)) {
+    assert.doesNotThrow(()=>new Function(body));
+  }
+});

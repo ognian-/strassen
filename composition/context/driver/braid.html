@@ -225,6 +225,21 @@ dialog .pill{margin-top:20px}
  nav .pill{padding:9px}
 }
 @media(pointer:coarse){.nudge{width:44px;height:44px}.trip select,.trip>span{height:43px}.choice button,.bits .choice button{min-height:40px}}
+#phase{display:grid;grid-template-columns:30% minmax(0,1fr);margin:34px 0;background:var(--sheet);border-radius:20px;overflow:hidden;border:1px solid var(--line)}
+.phasePlot{background:var(--night);color:white;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;gap:12px}
+.phasePlot .hint{color:#c6d9db}
+.phaseBody{padding:clamp(16px,2.4vw,36px);display:grid;gap:16px;min-width:0}
+.phaseBody select{padding:7px;max-width:100%;border-radius:8px;background:var(--sheet);border:1px solid #93a6a4}
+.phaseBody [data-mark]{background:var(--green);color:white}
+.phaseBody [data-mark]:hover{background:#084c42}
+#phaseReadings,#phaseCases{display:flex;flex-wrap:wrap;gap:8px;font-family:var(--mono)}
+#phaseReadings span{padding:4px 8px;border-radius:6px;background:#f3e7d2;color:#623816}
+#phaseCases span{flex:1;min-width:48px;text-align:center;padding:8px 3px;border-radius:8px;background:var(--wash);color:var(--green);font-weight:bold}
+#phaseCases .out{background:#eeefed;text-decoration:line-through;color:var(--muted);font-weight:400}
+#phaseAudit{white-space:pre-wrap;overflow-wrap:anywhere}
+#phaseResult{color:var(--green)}
+#phase details{margin:0}
+@media(max-width:800px){#phase{grid-template-columns:1fr}.phasePlot{padding:20px}.phasePlot svg{width:205px}.phaseBody .row{gap:7px}.phaseBody .pill{font-size:.86rem;padding:10px}}
 </style>
 </head>
 <body>
@@ -339,6 +354,40 @@ dialog .pill{margin-top:20px}
     <table aria-label="Number of Fox colourings for each knot at each prime" id="table"></table>
     <p class="hint" id="controlsNote"></p>
   </section>
+  <section id="phase" aria-labelledby="phaseTitle">
+    <div class="phasePlot">
+      <div class="label">Marked braid <span id="phaseWord"></span> · p = 13</div>
+      <svg id="phaseCompass" viewBox="-128 -128 256 256" width="270" role="img"></svg>
+      <div class="hint">Each step around the dial is 1/13 of a turn.</div>
+    </div>
+    <div class="phaseBody">
+      <h2 id="phaseTitle">What the count misses</h2>
+      <p>All four counts at 13 equal 13. Mark the cut and measure a phase instead. Try B alone, then A. Change the calibration rule to see which braids still fit.</p>
+      <label class="row"><strong>Calibration</strong>
+        <select id="phaseLaw">
+          <option value="known">Known</option>
+          <option value="shared" selected>Hidden, held fixed</option>
+          <option value="once">One hidden change allowed</option>
+          <option value="fresh">Fresh at each reading</option>
+        </select>
+      </label>
+      <div class="row">
+        <button class="pill" data-mark="A">Read A (1, 0)</button>
+        <button class="pill" data-mark="B">Read B (1, 2)</button>
+        <button class="pill" id="phaseTrial">Try A B A B</button>
+        <button class="pill" id="phaseReset">Clear</button>
+      </div>
+      <div id="phaseReadings"></div>
+      <div id="phaseCases"></div>
+      <p id="phaseResult" role="status"></p>
+      <details>
+        <summary>How can I check the decoder?</summary>
+        <p>For each candidate compute its colour matrix M at 13. Given a mark v, solve (I − M)w = v. The exponent is half the signed area determinant of v and w, modulo 13. Calibration multiplies that exponent by a nonzero number. The simulator picks example multipliers to show ambiguity. The decoder allows every nonzero multiplier consistent with the chosen rule. Divide each observed step by the candidate exponent to get the required multipliers below.</p>
+        <p id="phaseAudit" class="mono"></p>
+        <p>A always has exponent 7. B has exponents 4, 10, 6 and 5 in table order. With one hidden change, the four alternating readings have three boundaries. Two different candidates would have to change at every boundary between them, but together they can afford only two. This tests a marked presentation. A Fox count is an invariant of the closed knot.</p>
+      </details>
+    </div>
+  </section>
   <details id="mathDetails">
     <summary>How the words and counts are computed</summary>
     <div id="construction"></div>
@@ -437,6 +486,40 @@ var BraidMath = (() => {
   }
   return {word,trace,transfer,rank,count,apply,stages,mod};
 })();
+/* Phase exponent of a marked displacement, in thirteenths of a turn. */
+var PhaseLab=(()=>{
+  const words=["00","01","10","11"];
+  const mod=x=>BraidMath.mod(x,13);
+  function divide(a,b){
+    for(let i=0;i<13;i++) if(mod(i*b)===mod(a)&&mod(b))return i;
+    throw Error("A regular reading needs a nonzero denominator.");
+  }
+  function area(bits,x,y){
+    const [a,b,c,d]=BraidMath.transfer(bits,13);
+    const det=(1-a)*(1-d)-b*c;
+    const u=divide((1-d)*x+b*y,det), v=divide(c*x+(1-a)*y,det);
+    return divide(x*v-y*u,2);
+  }
+  const q=(bits,probe)=>area(bits,1,probe==="A"?0:2);
+  function read(bits,law,probes){
+    const other=bits==="00"?"01":"00";
+    const change=divide(q(bits,"B"),q(other,"B"));
+    return probes.map((probe,i)=>{
+      const scale=law==="known"?1:law==="fresh"?divide(2+i%10,q(bits,probe)):
+         law==="once"&&i>=2?mod(3*change):3;
+      return [probe,mod(scale*q(bits,probe))];
+    });
+  }
+  function infer(law,readings){
+    return words.map(bits=>{
+      const scales=readings.map(([probe,r])=>divide(r,q(bits,probe)));
+      const shifts=scales.filter((s,i)=>i>0&&s!==scales[i-1]).length;
+      const ok=scales.every(Boolean) && (law==="known"?scales.every(s=>s===1):law==="fresh"||shifts<=(law==="once"?1:0));
+      return {bits,shifts,scales,ok};
+    });
+  }
+  return {area,read,infer};
+})();
 </script>
 <script>
 (() => {
@@ -494,7 +577,47 @@ var BraidMath = (() => {
   }
 
 
+  let marks=["B"];
+  function phaseLab(){
+    $("phase").hidden=game||bits.length!==2;
+    if($("phase").hidden) return;
+    const law=$("phaseLaw").value;
+    const reads=PhaseLab.read(bits,law,marks);
+    const cases=PhaseLab.infer(law,reads);
+    const count=cases.filter(x=>x.ok).length;
+    write("phaseWord",bits);
+    $("phaseReadings").innerHTML=reads.map(([m,r])=>'<span>'+m+' · '+r+'</span>').join("")||"No readings yet";
+    $("phaseCases").innerHTML=cases.map(x=>'<span class="'+(x.ok?"":"out")+'" aria-label="'+
+       x.bits+(x.ok?" fits":" ruled out")+'">'+x.bits+'</span>').join("");
+    write("phaseAudit",cases.map(x=>x.bits+"   "+(x.scales.join(" ")||"—")+"   "+(x.ok?"fits":"ruled out")).join("\n"));
+    const note=law==="known"?"B alone separates all four.":
+      law==="shared"?"Dividing the B step by the A step modulo 13 cancels one shared multiplier.":
+      law==="once"?"Try A B A, then B. Each candidate gets at most one change.":
+      "Any nonzero step can be explained by any candidate at each reading.";
+    write("phaseResult",(count===1?"One braid fits. ":count+" braids fit. ")+note);
+    document.querySelectorAll("[data-mark]").forEach(b=>b.disabled=marks.length>=8);
+    const last=reads.length?reads[reads.length-1][1]:null;
+    const pt=(i,d)=>[d*Math.sin(2*Math.PI*i/13),-d*Math.cos(2*Math.PI*i/13)];
+    let dial='<circle r="82" fill="none" stroke="#698187" stroke-dasharray="2 4"/>';
+    const path=reads.map(([,r])=>pt(r,82).join(",")).join(" ");
+    if(path) dial+='<polyline points="'+path+'" stroke="#b09bff" stroke-width="2" fill="none" opacity=".65"/>';
+    for(let i=0;i<13;i++){
+      const [x,y]=pt(i,82),[u,v]=pt(i,106);
+      const colour=i===last?"#ffbf6a":reads.some(([,r])=>r===i)?"#84efc2":"#afc4ce";
+      dial+='<circle cx="'+x+'" cy="'+y+'" r="'+(i===last?7:4)+'" fill="'+colour+'"/>'+
+        '<text x="'+u+'" y="'+(v+5)+'" text-anchor="middle" fill="'+colour+'" font-size="15">'+i+'</text>';
+    }
+    $("phaseCompass").innerHTML=dial+'<circle r="35" fill="#112931"/><text y="10" text-anchor="middle" font-size="32" fill="#ffc269">'+(last??"–")+'</text>';
+    $("phaseCompass").setAttribute("aria-label",last===null?"Phase dial with no readings":"Latest phase step "+last+" of 13");
+  }
+  $("phaseLaw").onchange=phaseLab;
+  $("phaseTrial").onclick=()=>{marks=["A","B","A","B"];phaseLab();};
+  $("phaseReset").onclick=()=>{marks=[];phaseLab();};
+  document.querySelectorAll("[data-mark]").forEach(b=>b.onclick=()=>{
+    if(marks.length<8){marks.push(b.dataset.mark);phaseLab();}
+  });
   function render() {
+    phaseLab();
     const two=bits.length===2;
     if (!game) measured = new Map(primes.map(q=>[q,B.count(bits,q)]));
     const {possible,reading}=decode();
