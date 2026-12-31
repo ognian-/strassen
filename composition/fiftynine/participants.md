@@ -49,3 +49,11 @@ The 211 independent cancellation directions on the three dates admit pairwise pa
 ## Directed visits to both debt openings
 
 All 150 ordered second openings of LVIII keep their original first-prefix law. First compare literal reversal from the 130- and 412-action programs. Then allow any directed prefix and any directed continuation on the single-signed-pair graph around the brief second loan. Predict some of the 95 missing pairs die even before a signed completion is requested. For the others try to pay a nonzero residual using the integral return groups on the actual prefix or suffix. Test a new visit carrying a loan over a change of fixed date. If only some of these modifications close, state exactly which restrictions each exclusion needs.
+
+## Retaining actual continuations at two deadlines
+
+The [six requests on the short stock tape](../campaign57_outwalk.md#the-exact-obstruction-and-its-disappearance) give a filled triangle, its boundary and three isolated groups at 42, 43 and 44. Predict that a **single** legal prefix at 42 still admits the three pairwise options at 43. Test a joint tree at all three dates. More strongly, compute how far one can synchronize the individually cheapest prefixes of all 64 at two or more dates. Test whether minimizing the total number of prefixes at each date separately gives a physically impossible sequence. Keep the 412-action tape and smaller induced populations. Return any new obstruction to the history and order question using the actual occupied columns.
+
+## How sharp is the six-cell requirement?
+
+Four univariate exclusions and three exclusions after inverting the indispensable factors survived the five-cell pilot. The next comparison changes the test. Before expanding the census, keep the same rational arithmetic at six and predict that some classes survive the full scalar equations over the reals even if all rational factorizations still fail. Try to lift a surviving class back to addresses. For five, test actual irrational solutions and identify their field and earliest failing condition if they lift only part way.
