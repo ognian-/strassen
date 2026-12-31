@@ -38,3 +38,8 @@ For exchange the original graph catalogue exhausts the old target choices. Use t
 
 The first price-42 three-slot program uses an extra reconstruction of the input 48. Try running the final block first while holding $X_{304}$ through every birth. Then compute $X_{52}=X_{260}\oplus X_{304}$, letting the schedule buy 14, 11, 5, 4 and 2 in a different order. Predict 41 without an off-target push on three slots. Require a direct replay and a lower bound independent of this order.
 
+
+## Beyond moving the old addresses
+
+Keeping the old programs as templates found five joint transfers to all 32 cases. For the other three, allow the old branches to change. Refit directly on the six original classes and two new ones, requiring correctness under one damaged answer. Forecast the first increase on the sparse full half. Prove minima by restriction to the old rows or a separate exact search, keeping path ordinals distinct within a query history. Reprice the original 28-case traffic at both pointer costs including all 32 in discovery and installation. The installation verdict alone is requested.
+

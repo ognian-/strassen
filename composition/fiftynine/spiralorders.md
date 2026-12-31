@@ -1,3 +1,5 @@
 # Before disclosing the first order
 
 Use the four physical nine-step menus and LVIII's three envelopes per menu. Permit a limited number of menus to buy an early mode bit. Predict that a fixed choice at the old peak 201/4 fails to optimize at every fee. Keep the 457/2 control and the unchanged order prices at zero and in the terminal region. Optimize a single installation against every later replacement fee. Return the result to the either-deadline hierarchy. For the switch survivor 60 check whether the second power alone ties a distinct pair and whether the orientation-invariant coupling separates it.
+
+After the mode-order study require the original 42-name installation on the 625-site chronology and ask how many reachable labels must change when retiring one through four names. I predict at least one compulsory additional moved label beyond the size of the least retired union at each width. Count actual changed addresses, test every overlapping center via the chronological conflicts and allow replacements by any surviving name. Use a bounded exact exclusion with 600 residual tests per width.
