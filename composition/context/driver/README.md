@@ -77,3 +77,7 @@ Open [Bits in a braid](braid.html) offline. Select the quartet, scroll to [What 
 Open [One spare for two holes](holes.html) offline. Compare a single hole, adjacent sites and two kinds of separated pair. Erase a reading to recover it, then erase another and switch between two populations. The grid shows what the receiver can see. At the source the visited sites show the underlying binary labels in walk order. Switching leaves the visible grid and every old edge and triangle reading unchanged.
 
 [Two-person proof](../../campaign60_people.md) · [Insured walks](../../campaign60_glue.md) · [Tests](holes.test.cjs). Run `node --test composition/context/driver/holes.test.cjs` to check the embedded geometry and every pair of erasures.
+
+## LX · Can you keep the first bit?
+
+Open [the warning experiment](warning.html) locally. Select an address, change the warning policy, then try the second installation. One cell needs all six purchases even with a full report. The [proof](../../campaign60_upgrade.md) gives the two-loss prices and the bill at both dates. Run `node --test composition/context/driver/warning.test.cjs` to compare every displayed decision with the integer certificates.

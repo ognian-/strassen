@@ -1,8 +1,8 @@
 # Two losses and the price of keeping a signed repair
 
-[Prediction](sixty/upgrade.md) · [One-loss drawings and role lists](campaign60_joint.md) · [Primitive subspace](campaign60_middle.md) · [Exact check](sixty/upgrade.py) · [Relations and decisions](../artifacts/campaign60/upgrade.json)
+[Try the warning bits](context/driver/warning.html) · [Prediction](sixty/upgrade.md) · [One-loss drawings and role lists](campaign60_joint.md) · [Primitive subspace](campaign60_middle.md) · [Exact check](sixty/upgrade.py) · [Relations and decisions](../artifacts/campaign60/upgrade.json)
 
-**The full population needs 77 readings after two disclosed losses. Keeping either of the optimal 72-reading installations costs 78. One substitution of an old role removes the premium on the second installation.** There is an analogous effect on the primitive target. It costs two coordinates there and one here.
+**The full population needs 77 readings after two disclosed losses. Keeping either of the optimal 72-reading installations costs 78. Retiring one old reading removes the premium on the second installation.** There is an analogous effect on the primitive target. It costs two coordinates there and one here.
 
 Use precisely the [two types of physical readings](campaign60_joint.md#the-contract), with unknown total. Each spot is purchased in advance. Require a linear integer reconstruction for every pair of missing addresses. The result also applies to a linear decoder with one erasure and one other disclosed position of unknown multiplicative gain [as before](campaign60_middle.md). To see the reverse implication, subtract the required decoder identities at two distinct gains. The coefficient on the uncertain position must vanish because each reading is a nonzero functional. There is no assumption of real-valued calibration noise on the intact positions.
 
@@ -32,7 +32,7 @@ The search for six rows grouped old addresses by their first two binary checks. 
 
 ## Retiring an old reading
 
-On the first 78-panel, no old position can be retired while retaining two-loss recovery, even modulo two. On the second panel all but two fail the binary test. Of the two survivors only **58** succeeds integrally. Retiring **33**, then losing 2 and 4, leaves index three. This is a failure of a fixed integer-linear inverse, even though on that particular triple the rational population is still identifiable.
+On the first 78-panel, no old position can be retired while retaining two-loss recovery, even modulo two. On the second panel all but two fail the binary test. Of the two survivors only **58** succeeds integrally. This removes role 6325. The replacement need not use that support. Retiring **33**, then losing 2 and 4, leaves index three. This is a failure of a fixed integer-linear inverse, even though on that particular triple the rational population is still identifiable.
 
 There is a useful geometric explanation for the binary test. Group the old addresses by the second check bit. In each class retain the six new bits as the coordinates of a vertex of the binary cube. All vertices in each class must be distinct. To retire an old position and allow two further losses, it must be isolated within its class at Hamming distance one. Indeed two other old positions cannot sum to the retiring column because its trade bit is one. Two supplements cannot either. The only possible sum uses an old position of matching class and a supplement, which toggles one of the six bits. This proves both directions over the binary field. The failure at 33 measures exactly what this geometry missed.
 
@@ -53,14 +53,14 @@ Waiting for a full report leaves the worst-case price unchanged, including on th
 
 ## More purchase options and more warning bits
 
-Sum the bill over all 72 first failures with equal weight. Divide by 72 to get the average. For $m$ possible messages, let the sender disclose any one of $m$ menus. The receiver then buys that menu. In the [full enumeration](sixty/warning.py) both installations have **a single order of adding menus** whose every prefix is optimal at its own message count. Represent a menu by the mask of the six supplements above with bit zero on the leftmost supplement. Here are two such orders, checked [at every step](../test_composition60_upgrade.py).
+Sum the bill over all 72 first failures with equal weight. Divide by 72 to get the average. For $m$ possible messages, let the sender disclose any one of $m$ menus. The receiver then buys that menu. In the [full enumeration](sixty/warning.py) both installations **admit an ordering of the menus** whose every prefix is optimal at its own message count. Represent a menu by the mask of the six supplements above with bit zero on the leftmost supplement. Here are two such orders, checked [at every step](../test_composition60_upgrade.py).
 
 | List | Masks in order |
 |---|---|
 | FIRST | 63, 62, 31, 51, 61, 60, 23, 45, 58, 47, 54, 15, 46, 55, 57, 27, 29, 39, 53 |
 | ADVANCED | 63, 59, 31, 46, 55, 30, 15, 27, 23, 57, 62, 29, 39, 45, 47, 53, 58, 61 |
 
-Mask 63 is mandatory. Of the 63 others, exactly the 21 having size four or five are useful. A menu saves one unit wherever it works and another unit if it has size four. Count the union of these two layers of savings over all $2^{21}$ collections. This proves the minima and makes the [inclusion–exclusion problem](campaign60_observations.md) literal. The [totals](../artifacts/campaign60/warning.json) agree for one message. ADVANCED wins at two through thirteen, they tie at fourteen, then FIRST wins. With full disclosure the totals are 327 and 325 respectively. We predicted an earlier reversal.
+Mask 63 is mandatory. Of the 63 others, exactly the 21 having size four or five are useful. A menu saves one unit wherever it works and another unit if it has size four. Count the union of these two layers of savings over all $2^{21}$ collections. This proves the minima and makes the [inclusion–exclusion problem](campaign60_observations.md) literal. The [totals](../artifacts/campaign60/warning.json) agree for one message. ADVANCED wins at two through thirteen, they tie at fourteen, then FIRST wins. With full disclosure FIRST costs 325 and ADVANCED costs 327. We predicted an earlier reversal.
 
 **It is impossible on either list to extend an optimal one-bit report to an optimal two-bit report.** Send a first warning bit about the loss. If called now the installer must decide with that bit alone. Otherwise one further bit arrives. The first is fixed and its sender cannot anticipate which call will be made. The bills are for these two alternative call dates. There is no charge for a purchase on the unused branch. Here are all efficient pairs of total bills for deterministic reporting.
 
