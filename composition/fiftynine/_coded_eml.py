@@ -8,13 +8,13 @@ from ..fiftyseven import rightsets_eml as prior
 from ..fiftyseven.rightsets import read
 
 
-def alias():
+def alias(*, candidate=None):
     import numpy as np
     from scipy.optimize import linear_sum_assignment
 
     from ..fiftyfive import fourthlight as lv
 
-    g = lv.extend()
+    g = lv.extend() if candidate is None else candidate
     E = lv.Extension(g)
     D = read("cycleprice")["proof"]["codes"]
     words = {x: lv.name(g, x) for x in g.nodes}
@@ -94,6 +94,9 @@ def alias():
 
     def names(plan):
         return [(E.new[u], invisible[S[v]]) for u, v in plan]
+
+    if candidate is not None:
+        return families(A, S, rule, implications, invisible, names)
 
     anchored = []
     full = []
@@ -176,3 +179,62 @@ def alias():
         "subset": len(alternatives),
         "offcalendar": controls,
     }
+
+
+def families(A, S, eligible, implies, old_slots, names):
+    """Minimum necessary matching price per alias set strictly below 14,035."""
+    from functools import cache
+    from heapq import heappop, heappush
+
+    from scipy.optimize import linear_sum_assignment
+
+    pending = []
+    accepted = {}
+
+    @cache
+    def push(banned, fixed):
+        M = A.copy()
+        for i, j in banned:
+            M[i, j] = 1000000
+        for i, j in fixed:
+            M[i, :j] = 1000000
+            M[i, j + 1 :] = 1000000
+        I, J = linear_sum_assignment(M)
+        price = 11949 + int(M[I, J].sum())
+        if price < 14035:
+            heappush(pending, (price, banned, fixed, tuple(map(int, J))))
+
+    push((), ())
+    while pending:
+        price, ban, force, J = heappop(pending)
+        plan = tuple((i, j) for i, j in enumerate(J) if S[j] in old_slots)
+        need = implies(plan)
+
+        def fails(pairs, J=J):
+            return pairs is None or any(J[i] != j for i, j in pairs)
+
+        legal = not fails(need)
+        core = list(plan)
+        if legal:
+            accepted.setdefault(tuple(names(plan)), price)
+        else:
+            # Drop superfluous hypotheses before branching on a failed plan.
+            for t in plan:
+                sub = [x for x in core if x != t]
+                close = implies(sub)
+                if fails(close):
+                    core, need = sub, close
+        full = set(force)
+        for t in core:
+            if t not in full:
+                push(tuple(sorted((*ban, t))), tuple(sorted(full)))
+                full.add(t)
+        if legal:
+            # This exact plan is accounted for. Still explore each possible
+            # additional identification, allowing multiple orders via cache.
+            for t in eligible:
+                if t not in ban and all(i != t[0] and j != t[1] for i, j in full):
+                    push(ban, tuple(sorted(full | {t})))
+        elif need is not None:
+            push(ban, tuple(sorted(full | set(need))))
+    return accepted
