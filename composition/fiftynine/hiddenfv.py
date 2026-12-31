@@ -64,10 +64,10 @@ def run(times, inputs):
 
     for i in range(60000, 90000, 500):
         visit(i, i + 500)
-    return dict(
-        high=end,
-        denominator=100000,
-        cells=cuts,
-        diagonal_upper=-6,
-        determinant_lower=50,
-    )
+    return {
+        "high": end,
+        "denominator": 100000,
+        "cells": cuts,
+        "diagonal_upper": -6,
+        "determinant_lower": 50,
+    }

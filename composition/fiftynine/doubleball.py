@@ -24,17 +24,17 @@ def run(times, inputs):
         slope = [x * x for x in p]
         best = min(LIMITS, key=lambda s: abs(direct - LIMITS[s]))
         result.append(
-            dict(
-                dimension=m,
-                law=name,
-                k=k,
-                paired=both,
-                independent=slope,
-                coefficient=direct,
-                comparison=control,
-                same_point=base,
-                decision=best,
-                miss=miss,
-            )
+            {
+                "dimension": m,
+                "law": name,
+                "k": k,
+                "paired": both,
+                "independent": slope,
+                "coefficient": direct,
+                "comparison": control,
+                "same_point": base,
+                "decision": best,
+                "miss": miss,
+            }
         )
     return result

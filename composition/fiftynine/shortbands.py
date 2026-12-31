@@ -9,7 +9,7 @@ from ..fiftyeight import radial
 
 REQUIRES = ("taps",)
 ALPHA = 2.5
-LIMITS = dict(weight=125 / 42, time=25 / 6, selected=65 / 12)
+LIMITS = {"weight": 125 / 42, "time": 25 / 6, "selected": 65 / 12}
 
 
 def cdf(x, name, n):
@@ -71,4 +71,4 @@ def run(times, inputs):
             if s == name and j >= 4096
         ]
         moments[name] = (1 - p / q) / (a - b)
-    return dict(bands=result, moments=moments)
+    return {"bands": result, "moments": moments}
