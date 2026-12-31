@@ -1,0 +1,6 @@
+[
+  [false, false, {"ordinary": 266, "noisy": 2034, "certified": 54}, {"ordinary": [8, 0, -1, 0, -1, 1, -1], "noisy": [12, 8, 1, 3, 8, 1, -1], "certified": [10, 8, 1, 3, -1, 1, 1]}],
+  [false, true, {"ordinary": 192, "noisy": 1206}, {"ordinary": [8, 4, -1, 1, -1, 1, -1], "noisy": [9, 0, -1, 0, 2, 1, -1]}],
+  [true, false, {"ordinary": 320, "noisy": 1684}, {"ordinary": [8, 4, 1, 1, -1, 1, -1], "noisy": [9, 0, -1, 0, 2, 1, -1]}],
+  [true, true, {"ordinary": 192, "noisy": 1206}, {"ordinary": [8, 4, -1, 1, -1, 1, -1], "noisy": [9, 0, -1, 0, 2, 1, -1]}]
+]
