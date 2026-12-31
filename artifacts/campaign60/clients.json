@@ -1,0 +1,314 @@
+{
+  "columns": {
+    "12": [
+      23,
+      [
+        "AdmissibleClasses.Q.AIw",
+        "AdmissibleClasses.Q.BCu",
+        "AdmissibleClasses.Q.IsPrimitiveLiftingStep",
+        "AdmissibleClasses.Q.Prim",
+        "AdmissibleClasses.Q.Prim._proof_1",
+        "AdmissibleClasses.Q.Step1G",
+        "AdmissibleClasses.Q.Step1G._proof_1",
+        "AdmissibleClasses.Q.StrongMultiplicityOneCoprime"
+      ]
+    ],
+    "128": [
+      15,
+      [
+        "LVII.Twists.others",
+        "LVII.Twists.others.eq_1",
+        "LVII.Twists.two_blocks",
+        "LVII.Twists.two_blocks._proof_1_1",
+        "LVII.Twists.two_blocks._proof_1_2",
+        "LVII.Twists.two_total",
+        "SolubleTowers.GroupRingCancellation.Readings.SingleMark",
+        "SolubleTowers.GroupRingCancellation.Readings.single_list"
+      ]
+    ],
+    "16": [
+      87,
+      [
+        "Finset.empty_mem_powerset",
+        "MonoidAlgebra.coeff_eq_zero",
+        "MonoidAlgebra.coeff_sub",
+        "MonoidAlgebra.instDecidableEq",
+        "SolubleTowers.GroupRingCancellation.SeparationHypotheses\u2082",
+        "SolubleTowers.GroupRingCancellation.SeparationHypotheses\u2082.AlternatingTwistElement",
+        "SolubleTowers.GroupRingCancellation.SeparationHypotheses\u2082.AlternatingTwistElement.eq_1",
+        "SolubleTowers.GroupRingCancellation.SeparationHypotheses\u2082.AlternatingTwistOperator"
+      ]
+    ],
+    "170": [
+      91,
+      [
+        "LVII.Twists.determined",
+        "LVII.Twists.determined._proof_1_1",
+        "LVII.Twists.determined._proof_1_2",
+        "LVII.Twists.determined._proof_1_3",
+        "LVII.Twists.moment",
+        "LVII.Twists.moment._proof_1",
+        "LVII.Twists.moment._proof_2",
+        "LVII.Twists.moment_sg"
+      ]
+    ],
+    "186": [
+      80,
+      [
+        "Finsupp.filter",
+        "Finsupp.filter._proof_3",
+        "Finsupp.filterAddHom",
+        "Finsupp.filterAddHom._proof_1",
+        "Finsupp.filterAddHom._proof_2",
+        "Finsupp.filterAddHom._proof_3",
+        "Finsupp.filter_apply_pos",
+        "Finsupp.filter_eq_indicator"
+      ]
+    ],
+    "191": [
+      51,
+      [
+        "AddLECancellable.tsub_tsub_assoc",
+        "Finset.disjUnion.congr_simp",
+        "Finset.disjoint_powersetCard_of_ne",
+        "Finset.esymm_map_val",
+        "Finset.map_val_val_powersetCard",
+        "Finset.mem_powersetCard_univ",
+        "Finset.pairwise_disjoint_powersetCard",
+        "Multiset.prod_X_sub_X_eq_sum_esymm"
+      ]
+    ],
+    "192": [
+      1117,
+      [
+        "AutomorphicComparison.unr_sum",
+        "AutomorphicComparison.unr_sum._simp_1_1",
+        "AutomorphicRepresentationsGL.Adm",
+        "AutomorphicRepresentationsGL.CasselmanUnramifiedClassification",
+        "AutomorphicRepresentationsGL.GK",
+        "AutomorphicRepresentationsGL.HenniartLocalConverseTheorem",
+        "AutomorphicRepresentationsGL.IsRec'",
+        "AutomorphicRepresentationsGL.IsRec'.cc"
+      ]
+    ],
+    "21": [
+      10,
+      [
+        "IsOfFinOrder.pow",
+        "SolubleTowers.S1.exists_heckePair_ratio_orderOf_gt",
+        "SolubleTowers.S1.exists_heckePair_ratio_prod_ramified",
+        "SolubleTowers.S1.exists_heckePair_ratio_prod_ramified.match_1_1",
+        "SolubleTowers.S1.key",
+        "SolubleTowers.S1.key._simp_1_1",
+        "SolubleTowers.S1.key0",
+        "SolubleTowers.S1.pw"
+      ]
+    ],
+    "223": [
+      1,
+      [
+        "SolubleTowers.AlgebraicTwistSeparation"
+      ]
+    ],
+    "240": [
+      3279,
+      [
+        "AddEquiv.piUnique",
+        "AddEquiv.piUnique._proof_1",
+        "Antivary",
+        "Antivary.antivaryOn",
+        "Antivary.sum_mul_eq_sum_mul_comp_perm_iff",
+        "Antivary.sum_mul_le_sum_mul_comp_perm",
+        "Antivary.sum_smul_comp_perm_eq_sum_smul_iff",
+        "Antivary.sum_smul_le_sum_smul_comp_perm"
+      ]
+    ],
+    "243": [
+      12053,
+      [
+        "Abelianization",
+        "Abelianization.of",
+        "Abelianization.of._proof_1",
+        "Abelianization.of._proof_2",
+        "AbsoluteValue.LiesOver",
+        "AbsoluteValue.LiesOver.mk",
+        "AbsoluteValue.LiesOver.rec",
+        "AbsoluteValue.LiesOver.under_eq"
+      ]
+    ],
+    "251": [
+      8,
+      [
+        "Finsupp.count_toMultiset",
+        "Finsupp.support_zero",
+        "Multiset.countAddMonoidHom",
+        "Multiset.countPAddMonoidHom",
+        "Multiset.count_singleton_self",
+        "MvPolynomial.aeval_sum",
+        "Nat.cast_sum._simp_1",
+        "mul_inv_cancel_comm_assoc"
+      ]
+    ],
+    "252": [
+      3718,
+      [
+        "AEMeasurable.fst",
+        "AEMeasurable.lintegral_prod_left",
+        "AddChar.inv_apply",
+        "AddChar.inv_apply'",
+        "AddEquiv.ext",
+        "AddEquiv.ext_iff",
+        "Algebra.charZero_of_charZero",
+        "Antitone.sortedGE_ofFn"
+      ]
+    ],
+    "255": [
+      110026,
+      [
+        "AEMeasurable",
+        "AEMeasurable._auto_1",
+        "AEMeasurable.add",
+        "AEMeasurable.ae_eq_mk",
+        "AEMeasurable.ae_of_bind",
+        "AEMeasurable.ae_of_join",
+        "AEMeasurable.aestronglyMeasurable",
+        "AEMeasurable.biInf"
+      ]
+    ],
+    "34": [
+      2,
+      [
+        "SolubleTowers.step1_diagonal",
+        "SolubleTowers.step1_reduced"
+      ]
+    ],
+    "4": [
+      1,
+      [
+        "AdmissibleClasses.T.step1G_of.match_1_1"
+      ]
+    ],
+    "42": [
+      21,
+      [
+        "LVII.Twists.Three",
+        "LVII.Twists.p_zero",
+        "LVII.Twists.three",
+        "LVII.Twists.three_moments",
+        "LVII.Twists.three_moments._simp_1_1",
+        "LVII.Twists.three_size",
+        "LVII.Twists.three_total",
+        "LVII.Twists.three_total._proof_1_1"
+      ]
+    ],
+    "48": [
+      240508,
+      [
+        "AEMeasurable.const_add",
+        "AEMeasurable.ennreal_ofReal",
+        "AEMeasurable.ennreal_toNNReal",
+        "AEMeasurable.enorm",
+        "AEMeasurable.lintegral_prod_right",
+        "AEMeasurable.real_toNNReal",
+        "Abelianization.ker_of",
+        "Abelianization.lift"
+      ]
+    ],
+    "51": [
+      10,
+      [
+        "SolubleTowers.CyclicInductionAndBaseChange",
+        "SolubleTowers.ForallAdmissibleCyclicExtensions",
+        "SolubleTowers.NonUnitaryIsobaricCyclicTransfer",
+        "SolubleTowers.S1.exS",
+        "SolubleTowers.S1.exists_induction_satake_of_split",
+        "SolubleTowers.SplitC",
+        "SolubleTowers.Step1",
+        "SolubleTowers.Step1._proof_1"
+      ]
+    ],
+    "60": [
+      599,
+      [
+        "AddUnits.isAddRegular",
+        "AnalyticAt.analyticAt_localInverse",
+        "AnalyticAt.analyticOrderAt_eq_natCast",
+        "AnalyticAt.analyticOrderAt_eq_one_of_zero_deriv_ne_zero",
+        "AnalyticAt.analyticOrderAt_eq_zero",
+        "AnalyticAt.analyticOrderAt_sub_eq_one_of_deriv_ne_zero",
+        "AnalyticAt.comp\u2082_analyticWithinAt",
+        "AnalyticAt.fun_smul"
+      ]
+    ],
+    "63": [
+      9521,
+      [
+        "AEMeasurable.comp_aemeasurable'",
+        "AEMeasurable.comp_fst",
+        "AEMeasurable.exists_measurable_nonneg",
+        "AEMeasurable.iUnion",
+        "AEMeasurable.indicator\u2080",
+        "Absorbent.eq_univ_of_smulMemClass",
+        "Absorbent.eventually_nhdsNE_zero",
+        "Absorbent.mono"
+      ]
+    ],
+    "64": [
+      9,
+      [
+        "IsOfFinOrder.zpow",
+        "SolubleTowers.Qb.core",
+        "SolubleTowers.Qb.exists_char_conj_ratio_orderOf_gt",
+        "SolubleTowers.Qb.exists_char_conj_ratio_orderOf_gt._proof_1_1",
+        "SolubleTowers.Qb.exists_char_conj_ratio_orderOf_gt._proof_1_3",
+        "SolubleTowers.Qb.exists_char_conj_ratio_prod_ramified",
+        "SolubleTowers.Qb.exists_char_conj_ratio_prod_ramified._proof_1_1",
+        "SolubleTowers.Qb.exists_char_conj_ratio_prod_ramified._proof_1_3"
+      ]
+    ],
+    "8": [
+      2,
+      [
+        "AdmissibleClasses.T.step1G_reduced",
+        "AdmissibleClasses.T.step1G_reduced.match_1"
+      ]
+    ]
+  },
+  "counts": [
+    131681,
+    131865,
+    123951,
+    124142,
+    379954,
+    379969,
+    130212,
+    130440
+  ],
+  "files": [
+    "s1",
+    "s1alt",
+    "g1",
+    "g1alt",
+    "tpu",
+    "tpualt",
+    "qb",
+    "qbalt"
+  ],
+  "sha256": {
+    "g1": "e36303c70ea1f55fb0b13a72121c35d8d7ecbe7073e48cc00bf5996ad4d00515",
+    "g1alt": "8302b9acda14d451a4cc324c902563b45eab0b7b37e025e827a0abaece7a0c8c",
+    "qb": "898ec4bff873838ec4bb8135ac2c28f8701cd3b636ef9b95281902a944d07104",
+    "qbalt": "c335e117f80f754ccb69edc405a7b6b9a020315163c1a10f857dda9876f1f754",
+    "s1": "caf385e5afb92da00c3eebd1b80b56d4f35c6fc9ef143e92db15165b4d5b9737",
+    "s1alt": "ccd7725bb2f55ffaf3b88a3e2e4781ce9450696dad25c6c1b5375d97bb52b900",
+    "tpu": "5869bc0a02f039b6ac46eb8ffdce92868f7f88ff60d95e1c09fb0263bc33c003",
+    "tpualt": "a68016131ebdfcf9113d5a65b8256d3bcf5f1b802d2854c2ada7f0b95971ecd0"
+  },
+  "special": {
+    "AdmissibleClasses.T.step1G_of": 12,
+    "SolubleTowers.M.assembled_auxiliary_statement": 48,
+    "SolubleTowers.M.tpu": 48,
+    "SolubleTowers.N.sep1": 192,
+    "SolubleTowers.step1": 19
+  }
+}
