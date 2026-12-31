@@ -1,0 +1,5 @@
+# Can a multiplication law be recovered before the question is known?
+
+The [direction forecast](detune.md) assumed two separate costs too quickly. For imaginary orthogonal inputs the two parenthesizations have **opposite** imaginary parts. Recovering a signed associator from one of them is free. Recovering the product direction as well may still cost an action.
+
+Try arbitrary orthogonal transports of the full Cayley–Dickson table with the unit fixed. Charge for one evaluation of the calibrated Pascal instrument on a named input. I predict that all future questions cost three adaptive queries or four fixed ones. Reflection gives the first lower bound. For fixed queries try three traceless Hermitian forms, a complex projective plane and its cup product. Test whether the fourth pair $(e_1+e_3+e_5,e_2+2e_4+3e_6+e_7)$ along with the first three consecutive disjoint coordinate pairs works in both orientations. Drop the $e_7$ component, or make all three ratios equal, to expose possible failures. Check the hidden sign, calibrated noise, and the actual difference between conveying the product direction and asking only for the residual.
