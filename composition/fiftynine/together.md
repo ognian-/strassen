@@ -38,3 +38,7 @@ The one-hole test keeps the same minimum as all three original deadlines even un
 ## Beyond the first hidden vector
 
 After the 309-tap intact and damaged witness, try exact decreases supported on one or two of the eight tap counts, then local and global replacements under a deterministic proposal stream. I expect at least one saving. For the lower side test whether whole-shell exclusions beyond 72 can be made economical by intersecting sets of compatible half installations before taking the full joins. Keep individual weight changes under the original 371-vector contract with all nine possible failures and direct multiplication checks.
+
+## Four totals before eight addresses
+
+The only coordinate repeats without an immediate two-vector obstruction are precisely the four two-position differences of LIX. The 25 rows on the $R$ axis alone take the form $0,\pm u_i,\pm2u_i$ for six sign patterns **constant on those same pairs**. For fixed totals on the pairs, the only effect of a hole is to name one split of one total. First check each pair split, then its simultaneous compatibility with the three other splits, then orient and return to all 371 vectors. I expect at least a new integer lower bound beyond 90 without redoing the 72-tap joins and a separation between recovering this one axis and all available exponents. Check whether coincident weights help before quotienting by the unit action.
