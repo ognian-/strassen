@@ -94,7 +94,9 @@ def verdict(name, log, evidence):
     assert read == [f"{name}.ndjson"]
     count = audit.accepted(log)
     assert count == PLAIN[name][0]
-    done = re.findall(r"^con-leche: check done: (\d+) declarations\b", log, re.MULTILINE)
+    done = re.findall(
+        r"^con-leche: check done: (\d+) declarations\b", log, re.MULTILINE
+    )
     assert done == [str(count)]
     return {"accepted": count}
 
