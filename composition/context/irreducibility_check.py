@@ -485,9 +485,9 @@ def triality():
     print("Triality · 97 cycles, trace -5, five lost ternary directions")
 
 
-def square_panels():
+def square_roles():
     # Role order matters. Each 4-subset occurs once, in lexicographic support order.
-    words = """
+    return """
 2013 2014 5012 0216 0217 3401 1035 1036 3701 5401
 0146 0147 0156 0157 7601 4203 5203 0236 2037 5402
 0246 2047 0256 0257 2067 5304 4306 3407 5306 3507
@@ -496,6 +496,10 @@ def square_panels():
 7613 4516 4517 6714 6715 3524 3426 3427 5326 3527
 7623 5426 5427 6724 7625 3456 5437 4367 5367 6745
 """.split()  # noqa: SIM905
+
+
+def square_panels():
+    words = square_roles()
     subsets = ["".join(s) for s in combinations("01234567", 4)]
     assert ["".join(sorted(t)) for t in words] == subsets
     a = sp.Matrix([[mask(*(int(i in s) for i in t)) for s in subsets] for t in words])
