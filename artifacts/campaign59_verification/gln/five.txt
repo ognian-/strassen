@@ -1,0 +1,47 @@
+con-leche: reading five.ndjson
+con-leche: parse done: 378971 fold records — the file's 378971, 0 built-in prelude records synthesised t=370.4s (parse 370.4s)
+con-leche: checking: 378971 declarations on 1 workers t=370.4s
+con-leche: check 10000 (2%) t=389.4s
+con-leche: check 20000 (5%) t=423.7s
+con-leche: check 30000 (7%) t=459.5s
+con-leche: check 40000 (10%) t=491.0s
+con-leche: check 50000 (13%) t=547.3s
+con-leche: check 60000 (15%) t=593.8s
+con-leche: check 70000 (18%) t=659.1s
+con-leche: check 80000 (21%) t=780.8s
+con-leche: check 90000 (23%) t=859.4s
+con-leche: check 100000 (26%) t=992.5s
+con-leche: check 110000 (29%) t=1085.9s
+con-leche: check 120000 (31%) t=1205.7s
+con-leche: check 130000 (34%) t=1451.6s
+con-leche: check 140000 (36%) t=1665.0s
+con-leche: check 150000 (39%) t=1918.9s
+con-leche: check 160000 (42%) t=2119.8s
+con-leche: check 170000 (44%) t=2372.7s
+con-leche: check 180000 (47%) t=2695.3s
+con-leche: check 190000 (50%) t=2911.7s
+con-leche: check 200000 (52%) t=3225.3s
+con-leche: check 210000 (55%) t=3531.3s
+con-leche: check 220000 (58%) t=3790.8s
+con-leche: check 230000 (60%) t=4085.1s
+con-leche: check 240000 (63%) t=6575.1s
+con-leche: check 250000 (65%) t=8114.7s
+con-leche: check 260000 (68%) t=9179.9s
+con-leche: check 270000 (71%) t=9857.7s
+con-leche: check 280000 (73%) t=11117.8s
+con-leche: check 290000 (76%) t=11908.2s
+con-leche: check 300000 (79%) t=12835.0s
+con-leche: check 310000 (81%) t=14052.2s
+con-leche: check 320000 (84%) t=15146.4s
+con-leche: check 330000 (87%) t=16180.7s
+con-leche: check 340000 (89%) t=16479.6s
+con-leche: check 350000 (92%) t=16887.4s
+con-leche: check 360000 (94%) t=17699.8s
+con-leche: check 370000 (97%) t=18549.1s
+con-leche: check done: 378971 declarations t=18897.3s (check 18526.9s)
+con-leche: done: parse 370.4s, check 18526.9s, 1 worker t=18897.3s
+con-leche: stats: phases: parse 370.4s (index 34.6s), check 18526.9s
+con-leche: stats: check (one worker): 18526.921s wall, 1 worker, 378971 records, busy 18515.402s (99.9%)
+con-leche: stats: slowest checks: 2212.363s theorem UnitaryShimuraModels.AmpleSpreading.rO_compatible_of_sec (#237007); 57.521s theorem PadicHodge.O.j_surj (#273283); 50.371s theorem EtaleCohomologyTheory.unitsH0Equiv_kummerTriangle_b_act (#256362); 49.456s theorem PerfectRingCohomology.LP.pull_extPullback (#249650); 46.935s theorem PerfectRingCohomology.L.C_of (#244297)
+con-leche: stats: peak RSS 6.79 GiB
+con-leche: accepted 378971 declarations (--verified)
