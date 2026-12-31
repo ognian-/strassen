@@ -212,8 +212,18 @@ struct Test {
                 break;
               }
           }
-      if (!added)
+      if (!added) {
+#ifdef SHOW_COMPONENTS
+        if (repeated)
+          for (int i = 0; i < h; i++) {
+            Mat a = R[i];
+            cout << x[i] * 16 + y[i] << " " << I.get(i) << " " << tag[i]
+                 << " " << ex[i] << " " << a.a << " " << a.b << " " << a.c
+                 << " " << a.d << " ";
+          }
+#endif
         return 9;
+      }
     }
     assert(false);
     return -1;
