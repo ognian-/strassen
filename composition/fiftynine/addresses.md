@@ -25,3 +25,7 @@ The trial at 429 excludes nine binary spares. Try ten and all integer winners if
 ## After counting all small common stocks
 
 At 1,430 the first complete enumeration gives sixteen five-bin stocks, each with some two-contact calls. Try buying a single message from a controller who sees the missing name before choosing the stock. Predict two of these stocks suffice for one contact on every call. Price also the **union** of all stocks if the shelves are shared, then requiring the stocks to survive a lost label in that message. Test the reverse restriction where the controller can choose any five readings and has no obligation to cover an unannounced loss outside the selected block.
+
+## Retaining ten readings on the large two-loss instrument
+
+A binary replacement of the greedy last five by four spare bins now succeeds on the 1,430 board. At the prefix of ten, binary failures account for 291 of the 299 known integer failures. Predict that a single additional small residue field reveals all eight missing obstructions. If fewer appear, check larger primes or rerun the determinant test. Try to make the price 14 integral. Before extending the search to 13, test a capacity or parity obstruction involving the original two signatures and every binary suffix.
