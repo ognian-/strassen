@@ -34,3 +34,7 @@ All four least installations with known damage keep **every** full-prefix distan
 ## Beyond one missing attempt
 
 The one-hole test keeps the same minimum as all three original deadlines even under a hidden tap. Use the actual eight types of dates in the complements of the six masks. I predict a closed deletion count at each horizon from the two disjoint large masks and the two exceptional dates. Test all prefixes, all finite hole budgets through saturation, and the optimal hardware staircase. Try to prove that no second complete period is needed for the minimum number of holes.
+
+## Beyond the first hidden vector
+
+After the 309-tap intact and damaged witness, try exact decreases supported on one or two of the eight tap counts, then local and global replacements under a deterministic proposal stream. I expect at least one saving. For the lower side test whether whole-shell exclusions beyond 72 can be made economical by intersecting sets of compatible half installations before taking the full joins. Keep individual weight changes under the original 371-vector contract with all nine possible failures and direct multiplication checks.
