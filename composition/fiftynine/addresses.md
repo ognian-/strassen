@@ -29,3 +29,7 @@ At 1,430 the first complete enumeration gives sixteen five-bin stocks, each with
 ## Retaining ten readings on the large two-loss instrument
 
 A binary replacement of the greedy last five by four spare bins now succeeds on the 1,430 board. At the prefix of ten, binary failures account for 291 of the 299 known integer failures. Predict that a single additional small residue field reveals all eight missing obstructions. If fewer appear, check larger primes or rerun the determinant test. Try to make the price 14 integral. Before extending the search to 13, test a capacity or parity obstruction involving the original two signatures and every binary suffix.
+
+## A damaged selection can beat a protected name
+
+The disjointness graph on the sixteen five-bin stocks has nine cliques of size four and no clique of size five. On four mutually disjoint sets of costly calls, any client forbids at most one stock. Use all four received two-bit strings to choose stocks, sending the opposite string to avoid a forbidden choice. This predicts two bits suffice with one false bit, where repeating a stock name takes three. Test necessity and how much more space this uses. Generalize to arbitrary false and erased bits, including several descriptions for the **same** shelf. For four candidate stocks reduce nonintersection of four Hamming balls at even length by canceling repeated column types. Compare the obstruction for two, three and four shelves and return the resulting rule to the knot calendar and other clients.
