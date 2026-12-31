@@ -1,4 +1,3 @@
 # LIX · Before running the repeated-direction experiment
 
 On the [two-readout example](../campaign59_partial.md) let the inner length grow to m, with arbitrary sharing. Work in a fixed Euclidean frame, with unit input forms and independent bounded errors at the stored products. The singular projectors at positive t suggest an exact gain of 2m times their norm for 2m products. With k extra products predict a **linear** interpolation to gain 2m at k=m, even allowing simultaneous mixing of all m channels. A five-slot special case suggested testing trace excess on the two forced eigendirections. Check the nonreal and repeated-root cases, and require a common priced installation before the sign is revealed. Return this prediction to the price of an early message and test a change of basis at fixed determinant roots.
-

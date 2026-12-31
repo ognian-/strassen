@@ -52,4 +52,3 @@ Hold the physical schedules on all 28 boards fixed. Ask for the simultaneous vec
 ## Closing the last numerical rank gap
 
 The previous two perturbations differed both in exact dimension and numerical price from the unperturbed chart. Retain the same norm and gain limit. To locate the threshold for **all sixteen** purchases, bound the largest norm of a missed row by treating the six chambers as three opposite pairs. At the two off-diagonal outer positions retain the extra constraints from the actual installed list. Predict an extreme missed row with central blocks proportional to $(4,2,-2,-4)$ and off-diagonal blocks proportional to $(3,3,0,-3)$ and $(3,0,-3,-3)$. Require a completion by eight actual products with gain below 100 and check at least one price of exactly fifteen.
-

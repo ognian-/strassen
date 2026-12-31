@@ -16,4 +16,3 @@ walk must balance all the original counts. Opposite marks elsewhere
 in the graph and a zero total on a scalar price alone are the controls.
 Reverse the experiment by taking the corrected counts as observations
 of the physical stock and asking whether they determine future actions.
-
