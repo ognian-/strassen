@@ -1,0 +1,12 @@
+# Two physical clocks and a missing mark
+
+Use one transmitter and both [the operation walk](../campaign57_nivenwalk.md) and [the weighted knot clock](../campaign58_weighted.md). A report can be sent by only one of the instruments at any tick. Keep the 24 and 30 frames separate with arbitrary hidden bit action on the former and arbitrary hidden translate on the latter. Neither resets. First keep a common required distance $h\ge2$ against loss or false reports and a common deadline $6h-3$ from the three-client experiment. Require a knot answer **and** the requested Niven answer. Count the number of paid levels and the number of knot reports independently. Weight 17 on the exact encoder is the tap control per knot report.
+
+Before new joint enumeration I predict the exact Pareto curves below. Use $(a,b,c)$ as in the older walk. At knot report allowance $K$ put $s=\lfloor h/2\rfloor,z=2h-K,y=(2z-h)_+$.
+
+* No answer with $K<\lceil4h/3\rceil$. For the point the first feasible $K$ should already suffice at the original optimum.
+* For the action pay at least $y(a+b-c)$ extra at $K$ reports, plus $c-a$ when $z+y=h$. The start of this curve should see a three-step dependence on $h$.
+* For both pay $(c-a)(z-s+1)_+$ extra. At the old optimum and $h=2,3$ expect failure for every $K$. At $h\ge4$ expect the last change of price at $K=2h-s+1$.
+* Check the actual physical schedules, including the forced count of lost and repaid odd slots, even lift and calendar collision constraints. At common $K$ seek the latest possible disclosure between the three clients keeping all their separate optima. Return an unavailable date to the original weighted continuation. Vary the missing mark before installation, after installation and after an early bit. An unavailable physical input, a failed report at a named date, and an unavailable chord at zero are three different losses.
+
+For a missing physical address the zero entries of the 17-tap encoder already give a legal retuning. Try to make one installation work without retuning. I predict at least one of the eight deletions kills the injectivity of the positive encoder at 21 taps, while another still permits the full knot decision calendar. Compare the first critical tick with and without a paid unit reorientation, and with an individual time unavailable on every lap. A recovered address vector and just a recovered knot name have different deadlines. Preserve the signed angle frame and the 15/30 and 21/42 [integrated controls](../campaign59_aperture.md).
