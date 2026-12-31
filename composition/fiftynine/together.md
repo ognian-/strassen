@@ -26,3 +26,7 @@ After the first 54-tap witness and the four minimum decision installations, the 
 ## Cost over the whole physical record
 
 Three failure names enter at either minimum installation, although a single name preserves all three initial optimal deadlines. Where do the first and second extra messages actually enter if the receiver must keep **every** schedule on the prefix? Before computing them, predict that some distinguishing subset is earlier than the first failing full-prefix distance. Return to the dates in order and test the full sequence of compromises for both minimum orbits, the 17 and the positive reconstruction minimum.
+
+## Beyond the first three deadlines
+
+All four least installations with known damage keep **every** full-prefix distance with no damage message. This suggests still cheaper programs. Optimize the bill under just these uninterrupted prefixes, at one, two or unlimited messages. Check if protecting the first two, three and five dates already implies every prefix at those minima. Try to recover the price of selected schedules by putting back a single deleted date, with the unit-rotated origins treated consistently.
