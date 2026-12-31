@@ -82,9 +82,13 @@ struct Test {
           return 3;
       }
     }
-    return angular();
+    int early = angular(false);
+    if (early != 9)
+      return early;
+    int late = angular(true);
+    return late == 9 ? 15 : late + 5;
   }
-  int angular() {
+  int angular(bool repeated) {
     Word signs{};
     for (int v = 0; v < h; v++)
       if (!signs[v]) {
@@ -103,7 +107,7 @@ struct Test {
     for (int i = 0; i < h; i++)
       if (signs[i] < 0)
         swap(x[i], y[i]);
-    array<Edge, 40> L;
+    array<Edge, 256> L;
     int l = 0;
     for (int i = 0; i < n; i++)
       for (int j = n; j < h; j++) {
@@ -120,6 +124,29 @@ struct Test {
         Mat O = a.b == a.c ? Mat{a.a, 0, 0, -a.a} : Mat{0, a.b, a.b, 0};
         L[l++] = {i, j, 0, O};
       }
+    if (repeated) {
+      // A repeated direction gives two independent equations on each
+      // common opposite reading. Equal signs give a quarter-turn link.
+      for (int i = 0; i < h; i++)
+        for (int k = 0; k < i; k++)
+          if (!across(i, k) && dx[i] == dx[k]) {
+            int first[2] = {-1, -1};
+            for (int j = 0; j < h; j++)
+              if (across(i, j) && full(i, j)) {
+                Mat A = T[i][j], B = T[k][j];
+                assert(A == B || A == B * (-1));
+                int &v = first[A == B];
+                if (v < 0)
+                  v = j;
+                else {
+                  Mat Z = A.tr() * T[i][v];
+                  Mat O{Z.a / 2, Z.b / 2, Z.c / 2, Z.d / 2};
+                  assert(O.det() == 1 && l < 256);
+                  L[l++] = {v, j, 2, O};
+                }
+              }
+          }
+    }
     for (int step = 0; step < h; step++) {
       int tag[10], ex[10] = {};
       Mat R[10];
@@ -139,7 +166,7 @@ struct Test {
                 swap(i, j);
                 a = a.tr() * (t ? 1 : a.flip());
               }
-              int u = -ex[i] - t;
+              int u = t == 2 ? ex[i] : -ex[i] - t;
               Mat b = (a * R[i]) * (t ? 1 : R[i].flip());
               if (tag[j] < 0) {
                 tag[j] = r;
@@ -179,7 +206,7 @@ struct Test {
                   return 8;
                 Mat O{(A.a + B.a) / 2, (A.c + B.c) / 2, (A.b + B.b) / 2,
                       (A.d + B.d) / 2};
-                assert(O.det() == 1 && l < 40);
+                assert(O.det() == 1 && l < 256);
                 L[l++] = {i, j, 1, O};
                 added = true;
                 break;
