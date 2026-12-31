@@ -1,0 +1,3 @@
+# Must the page bank know the fee before its capacity is announced?
+
+The first integer-fee replay for [packetfront](packetfront.md) found three and five layouts for exact recovery at the two capacities. Replace the fee grid by the full closed interval. A message sent before learning the capacity may be decoded into one of two different installations when the capacity arrives. Keep the same thermal controls, pages, build charges, optional records and actual visit ledger. I expect at least one new layout between the integers. Test when this raises the minimum advice width and when it changes the optimal compromise without changing width. Price continuous regret jointly and compare against choosing a single directory without even an announcement about capacity.
