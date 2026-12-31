@@ -1,0 +1,9 @@
+{
+  "restrictions": [[36, 47, [[0, 1, 0, 0], [1, 0, 0, 0], [0, 0, 0, 1]]], [72, 93, [[0, 0, -1, 0], [0, 0, 0, -1], [-1, 0, 0, 0]]], [18, 115, [[-2, 2, -2, 2], [2, 0, 2, 0], [-2, 2, 0, 0]]]],
+  "experiments": [
+    {"products": 16, "E": 6, "complex": [[3, 4], [6, 8], [6, 12]], "classes": [[2, 3, 4]], "joint": 16, "excess": 6, "ordinary": 4},
+    {"products": 32, "E": 6, "complex": [[3, 4], [6, 8], [6, 12]], "classes": [[2, 3, 4]], "joint": 22, "excess": 10, "ordinary": 6},
+    {"products": 32, "E": 6, "complex": [[3, 4], [6, 8], [6, 12]], "classes": [[2, 3, 4]], "joint": 24, "excess": 11, "ordinary": 7},
+    {"products": 48, "E": 6, "complex": [[3, 4], [6, 8], [6, 12]], "classes": [[2, 3, 4]], "joint": 30, "excess": 12, "ordinary": 12}
+  ]
+}
