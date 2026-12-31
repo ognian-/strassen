@@ -65,3 +65,7 @@ The six actual clients at 42 and 44 have a sharp conflict. A single shared early
 ## The repeated value at the missing crossing
 
 Every remaining choice of a further pure pair on both sides fails the direct equation by four. The four signed contributions at the missing cell seem to be a single golden-ratio matrix up to permutations. Test the **complementary** rank prediction there and ask whether all 24 other cells actually pass on the same weights. Before inspecting their normalized terms, predict a loss at the prime two in the scalar residual that can be detected earlier by splitting the cell. Keep the 5-by-3 address obstruction separate. Use the same signed and permutation invariance to test six invertible cells.
+
+## Paying for the sixteen directed visits
+
+The integral ledger correction gives sixteen executable programs, each using over 1,500 actions. Most of the cost appears in reaching the required loops and coming back. Test the lengths by optimizing integer combinations of exactly the recorded directed return words with ordinary separate charges, then gluing those returns at common prefixes. Keep the directed path fixed and use its original slots and all signed obligations. Predict a strict difference even when each signed vector has a unique compulsory usage or each return is individually cheapest in the list. Test whether some correction still costs over 200 actions after the gluing. A lower bound in the fixed return list must be separated from a lower bound with arbitrary signed continuations.
