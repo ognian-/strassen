@@ -58,3 +58,5 @@ All three 148 solutions keep all calendar distances on at least 26 of the 28 two
 ## Control for the two-failure menu
 
 The 24 least one-hole vector installations require a choice bit for calendars under two holes, even with no other charge on the bit. Release the requirement of one-shot vector recovery. Try a single, cheaper weight for this decision with no diagnosis. I expect at least one such installation, even at smaller positive price. Keep the four pairs at Hamming distance two as the impossibility control for full vector recovery.
+
+The eight agreement types form an incidence system with a stronger property. Any empty intersection contains a disjoint pair, by the list of 17 incompatible type pairs. Thus the product comparison reduces to two simultaneous linear equations in eight weights. Cross the two laws directly on two dates, with the time and both physical origins retained. Test whether this leads to exact prices beyond the first explicit control.
