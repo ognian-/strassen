@@ -54,3 +54,7 @@ At agreement dates 2, 4 and 30, the first lap needs 23 holes. Returning to dates
 ## One bit of diagnosis before reinstallation
 
 All three 148 solutions keep all calendar distances on at least 26 of the 28 two-hole laws **if told which two**. These failures are disjoint between representatives. Test whether a single diagnosis bit selecting a weight before observation also suffices without revealing the holes. Require the bit to be the *only* message for the decoder. Check the original two knot clients for arbitrary calendars and keep ranks of individual measurements separate. If the bit fails, minimize the number of messages over this finite installation list, including unit transforms.
+
+## Control for the two-failure menu
+
+The 24 least one-hole vector installations require a choice bit for calendars under two holes, even with no other charge on the bit. Release the requirement of one-shot vector recovery. Try a single, cheaper weight for this decision with no diagnosis. I expect at least one such installation, even at smaller positive price. Keep the four pairs at Hamming distance two as the impossibility control for full vector recovery.
