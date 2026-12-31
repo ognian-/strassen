@@ -7,20 +7,20 @@ Keep the seven original Strassen products. Buy additional real products of two l
 ## Price table
 
 Let $a_-,a_+$ be the sufficient and necessary thresholds divided by $\epsilon$ from [the tilted construction](#a-strict-saving-by-relaxing-the-old-answer), and let
-$b_-=\sqrt{55/56}$, $b_+=b_-/\sqrt{1-5\epsilon^2/4}$. Set $x=t/\epsilon$. Install the extra products before knowing which products will disappear. Announce failed addresses before decoding. In the following intervals the first three prices are exact except for the indicated range.
+$b=\sqrt{T_4}/\epsilon$ from the [exact four-dimensional threshold](#closing-the-four-dimensional-transition). Set $x=t/\epsilon$. Install the extra products before knowing which products will disappear. Announce failed addresses before decoding. In the following intervals the first three prices are exact except for the indicated range.
 
 | $x$ | No loss | Any one loss | Any two losses | Maximal erasure sets checked on the stated witness | Gain strictly below |
 |---|---:|---:|---:|---:|---:|
 | $0\le x\le a_-$ | 11 | 12 | 13–14 | 12 singles on 12 | 52 |
-| $a_+<x\le b_-$ | 12 | 13 | 14 | 91 pairs on 14 | 90 |
-| $b_+<x\le 5/\sqrt{18}$ | 13 | 14 | 15 | 105 pairs on 15 | 96 |
+| $a_+<x\le b$ | 12 | 13 | 14 | 91 pairs on 14 | 90 |
+| $b<x\le 5/\sqrt{18}$ | 13 | 14 | 15 | 105 pairs on 15 | 96 |
 | $5/\sqrt{18}<x\le 5/\sqrt{12}$ | 14 | 15 | 16 | 120 pairs on 16 | 73 |
 | $5/\sqrt{12}<x\le \sqrt{67/18}$ | 15 | 16 | 17 | 136 pairs on 17 | 77 |
 | $\sqrt{67/18}<x\le 62.5$ | 16 | 17 | 18 | 153 pairs on 18 | 80 |
 
-The two omitted intervals $(a_-,a_+]$ and $(b_-,b_+]$ have the bounds of their neighboring rows. At zero, requiring the original turn exactly closes the 13–14 range at 14. With two losses the four-plane construction gives the upper bound throughout the first row. If instead new purchases can be made *after* learning the losses, buying exact replacements of the damaged products restores a minimum no-loss list at one replacement per loss. This changes when the extra products must be chosen.
+The one omitted interval $(a_-,a_+]$ has the bounds of its neighboring rows. At zero, requiring the original turn exactly closes the 13–14 range at 14. With two losses the four-plane construction gives the upper bound throughout the first row, with gain below 90. The bound of 52 there concerns the twelve-product witness. If instead new purchases can be made *after* learning the losses, buying exact replacements of the damaged products restores a minimum no-loss list at one replacement per loss. This changes when the extra products must be chosen.
 
-[All bounds and counts](../artifacts/campaign60/turnprice.json) · [Verification program](sixty/turnprice.py) · [Independent checks](../test_composition60_turnprice.py). The starting bound of eleven uses the [four private coordinates](campaign59_gocstep.md#stability-under-a-genuine-metric-change). The last transition uses the [earlier one-dimensional obstruction](campaign59_gocstep.md#the-exact-last-threshold-for-the-perturbed-metric). The new calculations concern the simultaneous directions, true scalar product realizations, the first two brackets and failure of entire products.
+[All bounds and counts](../artifacts/campaign60/turnprice.json) · [Verification program](sixty/turnprice.py) · [Independent checks](../test_composition60_turnprice.py). The starting bound of eleven uses the [four private coordinates](campaign59_gocstep.md#stability-under-a-genuine-metric-change). The last transition uses the [earlier one-dimensional obstruction](campaign59_gocstep.md#the-exact-last-threshold-for-the-perturbed-metric). The new calculations concern the simultaneous directions, true scalar product realizations, the strict savings at both early transitions and failure of entire products.
 
 
 ## What two signs buy in a lower bound
@@ -111,7 +111,63 @@ $$
 
 Minimizing over $\eta$ proves
 $t^2\le (55/56)\epsilon^2/(1-5\epsilon^2/4)$.
-The bracket for the transition from twelve to thirteen has width below $6.3\times10^{-10}$ in $t$.
+Before using the eigenspaces, the resulting bracket for the transition from twelve to thirteen has width below $6.3\times10^{-10}$ in $t$.
+
+## Closing the four-dimensional transition
+
+The preceding bracket came from discarding the direction of the correction. Retain the entire nine-space perpendicular to the seven purchases. Let $T=t^2$, $e=\epsilon^2$ and let $\lambda$ be the smaller generalized eigenvalue in the block below. The sum of the four smallest eigenvalues gives **the exact threshold**. It is
+
+$$
+ T_4=\frac{\sqrt{501759884800009}-22399977}{20800000},
+ \qquad
+ 0.000991031210257914<\sqrt{T_4}<0.000991031210257915.
+$$
+
+This lies strictly above the best threshold with $D$ exact. [Witnesses and gain](../artifacts/campaign60/turnedge.json) · [Verification](sixty/turnedge.py) · [Independent check](../test_composition60_turnedge.py).
+
+Write $a=(r_{11}-r_{22})/2$, $c=(r_{11}+r_{22})/2$, $d_i=r_{12},r_{21}$ for the two off-diagonal residuals. Use the same weights $1/2,1/2,3/4,3/4$. The weighted inequalities of the preceding section bound by $5e/2$ the trace over four orthonormal directions of the quadratic form
+
+$$
+ L=T((P^2+Q^2)/2+6f^2+6h^2)+a^2+c^2+
+ \tfrac34(1-T/4)\sum d_i^2 .
+$$
+
+Orthonormality uses the full squared norm
+
+$$
+ G=(P^2+Q^2)/2+6f^2+11h^2+5u^2+ha-uc+
+ (a^2+c^2+\sum d_i^2)/4 .
+$$
+
+In $u,c$ one eigenvalue is zero. In $h,a$ the smaller eigenvalue $\lambda$ minimizes
+$(6T h^2+a^2)/(11h^2+ha+a^2/4)$. Its determinant equation is
+
+$$
+ (6T-11\lambda)(1-\lambda/4)-\lambda^2/4=0.
+$$
+
+For $T>0$ this eigenvalue is positive and at most $6T/11$. The larger eigenvalue in either two-dimensional block is at least four, by restricting to the residual axis. The off-diagonal residual axes have eigenvalue $3(1-T/4)>T$. The remaining triple $P,Q,f$ has eigenvalue $T$. The four lowest thus sum to $2T+\lambda$. In a $G$-orthonormal eigenbasis any four-plane puts weight in $[0,1]$ on each eigenvalue with total four, proving the trace lower bound. Since $\lambda$ is nondecreasing in $T$, the threshold equation $2T+\lambda=5e/2$ is unique. Substitution gives the stated positive root with $0<\lambda<T$.
+
+For equality take $T=T_4$ and
+
+$$
+ \gamma=\frac{\lambda}{2-\lambda/2},\qquad
+ H=11+\gamma+\gamma^2/4,\qquad
+ \eta=\sqrt{\frac{4T}{e-4T/H}-6}.
+$$
+
+Take the plane $c=d_1=d_2=0$, $a=\gamma h$, $P+Q=-2\eta f$. This retains the minimizing $h,a$ line and the two required directions in the triple. Both off-diagonal maxima are exactly $4T(1/H+1/(6+\eta^2))=e$. The two diagonal $P,Q$ readings have equal squared errors and their $r$ directions are perpendicular to their slopes. Trace equality forces both errors to equal $e$ as well. The other diagonal errors are at most
+
+$$
+ 9T/20+(\gamma+(3/2-\gamma/4)\sqrt T)^2/H
+       +T(1+\eta^2/(6+\eta^2))/4<e.
+$$
+
+The formula follows by using the residual correction to $(3A\pm P)/2$ and $(3V\pm Q)/2$ and the orthogonal coordinates $u,h,f,(P-Q)/2$. At zero the only residual has squared size $\gamma^2/H<e$. Convexity covers the entire interval with the new plane held fixed.
+
+For this plane the [second verifier](sixty/turnedge.py) uses the same seven new seeds as for the untilted four-plane. It brackets a new determinant root within **one thousandth** either side of the stored centre, using interval signs through 85 bisections. The gain proof below certifies every two-loss readout. The stronger lower bound at zero with two losses and $D$ exact still uses the original untilted four-plane.
+
+The same eigenvalue sum does not settle the first transition. Taking five eigenvalues here gives $3T+\lambda$, still less than $5e/2$ at $T=e/2$. Weighting the two off-diagonal costs separately is essential there.
 
 ## A strict saving by relaxing the old answer
 
@@ -179,7 +235,7 @@ The geometry of **rank one** inside this space matters. Over the reals the nonze
 
 For verification take $x=(a,b,c,d)$, $q(a,b)=a^2-ab+b^2$, $s=ac-ad+bd$. The five equations for $y$ come from the coefficients of $A,B,C,P,Q$ after eliminating $V$. On doubling those equations, two maximal minors are $4q(a,b)(s+q(c,d))$ and $-4q(c,d)(s+q(a,b))$. With both pairs nonzero, positivity gives $s=-q(a,b)$ and $q(c,d)=q(a,b)$. The line and ellipse have the two displayed solutions, distinct for every nonzero pair. With one pair zero the first two rows apply. Substitution gives the stated null vectors. The equation matrix has rank three on each family. For instance the sum of the squares of its three-row minors is a positive homogeneous sextic for each family, checked in the [independent test](../test_composition60_turnprice.py) by excluding real roots in one affine chart and checking infinity.
 
-Each family spans at most three dimensions by quadratic dependence on $a,b$. Among thirteen purchases some four therefore have dependent rows. Delete two others. The remaining eleven are dependent, a contradiction. Fourteen suffice by the four-plane construction, which reproduces $D$ exactly. Combined with the preceding twelve-product construction, the exact cost at zero for zero, one and two losses is **11, 12, 14**. With ordinary tolerance the second-loss lower bound remains thirteen. The dependency proof uses exact membership and does not settle that one-product gap.
+Each family spans at most three dimensions by quadratic dependence on $a,b$. Among thirteen purchases some four therefore have dependent rows. Delete two new products outside these four. At least two of the six new products are still available, so all seven original purchases remain. The remaining eleven are dependent, a contradiction. Fourteen suffice by the four-plane construction, which reproduces $D$ exactly. Use the explicitly listed twelve products without any tilt ($\beta=0$) for the single-loss case. The same gain certificate applies to the centre of each box. Combined with the preceding lower bounds, the exact cost at zero for zero, one and two losses is **11, 12, 14**. With ordinary tolerance the second-loss lower bound remains thirteen. The dependency proof uses exact membership and does not settle that one-product gap.
 
 ## How to verify the witnesses
 

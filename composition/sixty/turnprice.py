@@ -209,6 +209,10 @@ def certify(k):
         buys = [g.apply(x, y) for x, y in dyads()]
     else:
         buys = [product(k, s, ns) for s in SEEDS[k]]
+    return {**gaincheck(k, ns, buys), "squared_slopes": slopes(k)}
+
+
+def gaincheck(k, ns, buys):
     d = 16 - k
     m = len(OLD) + len(buys)
     e = 1 if k == 5 else 2
@@ -244,7 +248,6 @@ def certify(k):
         "installed": m,
         "losses": e,
         "checked": checked,
-        "squared_slopes": slopes(k),
         "gain_below": worst,
         "gain_until": f"1/{den}",
     }

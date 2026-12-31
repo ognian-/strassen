@@ -1,0 +1,9 @@
+{
+  "checked": 91,
+  "gain_below": 90,
+  "gain_until": "1/500",
+  "installed": 14,
+  "losses": 2,
+  "missed": 4,
+  "t_squared": "(sqrt(501759884800009)-22399977)/20800000"
+}
