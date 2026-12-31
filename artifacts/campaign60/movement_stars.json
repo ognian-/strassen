@@ -1,0 +1,120 @@
+[
+  {
+    "automorphisms": [
+      [
+        1,
+        17675
+      ],
+      [
+        2,
+        17752
+      ],
+      [
+        4,
+        2607
+      ],
+      [
+        6,
+        1440
+      ],
+      [
+        8,
+        114
+      ],
+      [
+        12,
+        474
+      ],
+      [
+        24,
+        156
+      ],
+      [
+        120,
+        11
+      ]
+    ],
+    "by_deficiency": [
+      {
+        "jobs": 35613,
+        "only_live": 130482,
+        "only_lost": 336904
+      },
+      {
+        "jobs": 14586,
+        "only_live": 68792,
+        "only_lost": 31654
+      },
+      {
+        "jobs": 2710,
+        "only_live": 0,
+        "only_lost": 0
+      },
+      {
+        "jobs": 221,
+        "only_live": 0,
+        "only_lost": 0
+      }
+    ],
+    "interval": true,
+    "n": 6,
+    "named": 3300371,
+    "stars": 40229,
+    "t": 5
+  },
+  {
+    "automorphisms": [
+      [
+        1,
+        1130
+      ],
+      [
+        2,
+        1027
+      ],
+      [
+        4,
+        93
+      ],
+      [
+        6,
+        100
+      ],
+      [
+        8,
+        6
+      ],
+      [
+        24,
+        12
+      ]
+    ],
+    "by_deficiency": [
+      {
+        "jobs": 1998,
+        "only_live": 2640,
+        "only_lost": 6764
+      },
+      {
+        "jobs": 948,
+        "only_live": 1464,
+        "only_lost": 1228
+      },
+      {
+        "jobs": 110,
+        "only_live": 0,
+        "only_lost": 0
+      },
+      {
+        "jobs": 4,
+        "only_live": 0,
+        "only_lost": 0
+      }
+    ],
+    "interval": false,
+    "n": 4,
+    "named": 40432,
+    "stars": 2368,
+    "t": 4
+  }
+]

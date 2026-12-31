@@ -1,0 +1,187 @@
+{
+  "case": "new-6-0",
+  "charges": [
+    {
+      "append": 132300,
+      "compare": 633544,
+      "fresh_join": 316772,
+      "group_create": 14775,
+      "group_lookup": 132300,
+      "minima": 13230,
+      "output": 405164,
+      "profile_write": 265356,
+      "read_old": 0,
+      "remove_score": 0,
+      "scratch": 316772,
+      "split": 49266,
+      "subjoin": 263970,
+      "visit_list": 94982,
+      "write_score": 316772
+    },
+    {
+      "append": 119070,
+      "compare": 519960,
+      "delete_profile": 208656,
+      "drop_group": 130003,
+      "fresh_join": 97398,
+      "group_create": 9269,
+      "group_lookup": 119070,
+      "minima": 13230,
+      "output": 276739,
+      "profile_write": 208656,
+      "read_old": 259980,
+      "remove_score": 316772,
+      "scratch": 259980,
+      "split": 26586,
+      "subjoin": 208530,
+      "test_subtree": 7938,
+      "visit_list": 68973,
+      "write_score": 259980
+    },
+    {
+      "append": 119070,
+      "compare": 452736,
+      "delete_profile": 208656,
+      "drop_group": 128339,
+      "fresh_join": 106407,
+      "group_create": 8033,
+      "group_lookup": 119070,
+      "minima": 13230,
+      "output": 356183,
+      "profile_write": 208656,
+      "read_old": 226368,
+      "remove_score": 259980,
+      "scratch": 226368,
+      "split": 26586,
+      "subjoin": 208530,
+      "test_subtree": 7938,
+      "visit_list": 72371,
+      "write_score": 226368
+    },
+    {
+      "append": 119070,
+      "compare": 588086,
+      "delete_profile": 208656,
+      "drop_group": 127103,
+      "fresh_join": 126006,
+      "group_create": 9877,
+      "group_lookup": 119070,
+      "minima": 13230,
+      "output": 195205,
+      "profile_write": 208656,
+      "read_old": 294043,
+      "remove_score": 226368,
+      "scratch": 294043,
+      "split": 26586,
+      "subjoin": 208530,
+      "test_subtree": 7938,
+      "visit_list": 61701,
+      "write_score": 294043
+    },
+    {
+      "append": 60270,
+      "compare": 675018,
+      "delete_profile": 105896,
+      "drop_group": 67034,
+      "fresh_join": 204244,
+      "group_create": 7380,
+      "group_lookup": 60270,
+      "minima": 13230,
+      "output": 356821,
+      "profile_write": 105896,
+      "read_old": 337509,
+      "remove_score": 294043,
+      "scratch": 337509,
+      "split": 16366,
+      "subjoin": 105770,
+      "test_subtree": 5698,
+      "visit_list": 76508,
+      "write_score": 337509
+    }
+  ],
+  "edits": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      2,
+      3
+    ]
+  ],
+  "stats": [
+    {
+      "cells": 316772,
+      "change": 0,
+      "charged": 2955203,
+      "checksum": 10507629538,
+      "cold": 2638431,
+      "hit": 0,
+      "maintain": 2638431,
+      "overwrite": 2638431,
+      "receiver_edit": 0,
+      "storage": 729203,
+      "winning": 27103
+    },
+    {
+      "cells": 259980,
+      "change": 7986,
+      "charged": 3110790,
+      "checksum": 7004512314,
+      "cold": 2255165,
+      "hit": 162582,
+      "maintain": 2436640,
+      "overwrite": 2108914,
+      "receiver_edit": 126,
+      "storage": 670747,
+      "winning": 18494
+    },
+    {
+      "cells": 226368,
+      "change": 7350,
+      "charged": 2974889,
+      "checksum": 8786601736,
+      "cold": 2202323,
+      "hit": 119961,
+      "maintain": 2382134,
+      "overwrite": 2054408,
+      "receiver_edit": 126,
+      "storage": 635899,
+      "winning": 19424
+    },
+    {
+      "cells": 294043,
+      "change": 3698,
+      "charged": 3128211,
+      "checksum": 4653768483,
+      "cold": 2303219,
+      "hit": 168037,
+      "maintain": 2481794,
+      "overwrite": 2154068,
+      "receiver_edit": 126,
+      "storage": 705418,
+      "winning": 17306
+    },
+    {
+      "cells": 337509,
+      "change": 8942,
+      "charged": 3166971,
+      "checksum": 9166955511,
+      "cold": 2654122,
+      "hit": 133265,
+      "maintain": 2331175,
+      "overwrite": 2165009,
+      "receiver_edit": 56,
+      "storage": 749500,
+      "winning": 25969
+    }
+  ]
+}
