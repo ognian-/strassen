@@ -1,0 +1,5014 @@
+{
+  "gaussian_lines": [
+    {
+      "c": 1,
+      "p": 2,
+      "principal": [
+        [
+          1,
+          1
+        ]
+      ],
+      "reduced_trace": 0,
+      "reflection": [
+        [
+          1,
+          1
+        ]
+      ],
+      "shear": [
+        [
+          0,
+          1
+        ]
+      ],
+      "stable": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "c": 3,
+      "p": 2,
+      "principal": [],
+      "reduced_trace": 0,
+      "reflection": [
+        [
+          1,
+          1
+        ]
+      ],
+      "shear": [
+        [
+          0,
+          1
+        ]
+      ],
+      "stable": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "c": 1,
+      "p": 3,
+      "principal": [],
+      "reduced_trace": -1,
+      "reflection": [],
+      "shear": [],
+      "stable": []
+    },
+    {
+      "c": 3,
+      "p": 3,
+      "principal": [],
+      "reduced_trace": 0,
+      "reflection": [
+        [
+          0,
+          1
+        ]
+      ],
+      "shear": [
+        [
+          1,
+          1
+        ]
+      ],
+      "stable": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "c": 1,
+      "p": 5,
+      "principal": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "reduced_trace": 1,
+      "reflection": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "shear": [
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "stable": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ]
+    },
+    {
+      "c": 3,
+      "p": 5,
+      "principal": [],
+      "reduced_trace": 1,
+      "reflection": [
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "shear": [
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "stable": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          4
+        ]
+      ]
+    },
+    {
+      "c": 1,
+      "p": 7,
+      "principal": [],
+      "reduced_trace": -1,
+      "reflection": [],
+      "shear": [],
+      "stable": []
+    },
+    {
+      "c": 3,
+      "p": 7,
+      "principal": [],
+      "reduced_trace": -1,
+      "reflection": [],
+      "shear": [],
+      "stable": []
+    },
+    {
+      "c": 1,
+      "p": 11,
+      "principal": [],
+      "reduced_trace": -1,
+      "reflection": [],
+      "shear": [],
+      "stable": []
+    },
+    {
+      "c": 3,
+      "p": 11,
+      "principal": [],
+      "reduced_trace": -1,
+      "reflection": [],
+      "shear": [],
+      "stable": []
+    },
+    {
+      "c": 1,
+      "p": 13,
+      "principal": [
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          8
+        ]
+      ],
+      "reduced_trace": 1,
+      "reflection": [
+        [
+          1,
+          8
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "shear": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          11
+        ]
+      ],
+      "stable": [
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          8
+        ]
+      ]
+    },
+    {
+      "c": 3,
+      "p": 13,
+      "principal": [
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          7
+        ]
+      ],
+      "reduced_trace": 1,
+      "reflection": [
+        [
+          1,
+          7
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "shear": [
+        [
+          1,
+          12
+        ],
+        [
+          1,
+          9
+        ]
+      ],
+      "stable": [
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          7
+        ]
+      ]
+    }
+  ],
+  "orders": {
+    "double": {
+      "2": {
+        "directions": 150,
+        "lattice_index": 16,
+        "left": 145,
+        "left_weights": {
+          "4": 144,
+          "48": 1
+        },
+        "line_weights": {
+          "4": 144,
+          "8": 6
+        },
+        "pair_weights": {
+          "4": 144,
+          "48": 1
+        },
+        "pairs": 145,
+        "right": 145,
+        "right_weights": {
+          "4": 144,
+          "48": 1
+        },
+        "shell": 624,
+        "unit_moves": {
+          "component_sizes": {
+            "192": 3,
+            "48": 1
+          },
+          "components": 4,
+          "two_steps_needed": {
+            "a": [
+              -2,
+              1,
+              1,
+              1,
+              -2,
+              1,
+              1,
+              1
+            ],
+            "au_v": [
+              1,
+              0,
+              -1,
+              0,
+              -1,
+              1,
+              1,
+              0
+            ],
+            "u": [
+              0,
+              0,
+              0,
+              0,
+              -1,
+              0,
+              0,
+              0
+            ],
+            "v": [
+              0,
+              -1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "3": {
+        "bracket": {
+          "all_pairs": false,
+          "cases": [
+            [
+              2,
+              false,
+              96,
+              4,
+              2
+            ],
+            [
+              2,
+              true,
+              48,
+              2,
+              2
+            ],
+            [
+              6,
+              false,
+              96,
+              12,
+              2
+            ],
+            [
+              6,
+              true,
+              48,
+              6,
+              2
+            ]
+          ],
+          "first_not_equal": {
+            "a": [
+              0,
+              0,
+              1,
+              -1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "ab": [
+              0,
+              0,
+              2,
+              1,
+              0,
+              0,
+              0,
+              2
+            ],
+            "b": [
+              2,
+              -2,
+              -1,
+              -1,
+              -2,
+              1,
+              1,
+              1
+            ],
+            "bad_inverse_entry": [
+              1,
+              0,
+              -1,
+              3
+            ]
+          },
+          "signed_a_per_b": 1344,
+          "tested_signed_b": 8,
+          "unit_changes_image": {
+            "b": [
+              2,
+              -2,
+              -1,
+              -1,
+              -2,
+              1,
+              1,
+              1
+            ],
+            "b_times_unit": [
+              -2,
+              0,
+              1,
+              1,
+              0,
+              -1,
+              0,
+              0
+            ],
+            "unit": [
+              0,
+              -1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "directions": 608,
+        "lattice_index": 81,
+        "left": 608,
+        "left_weights": {
+          "2": 576,
+          "6": 32
+        },
+        "line_weights": {
+          "2": 576,
+          "6": 32
+        },
+        "pair_weights": {
+          "2": 576,
+          "6": 32
+        },
+        "pairs": 608,
+        "right": 608,
+        "right_weights": {
+          "2": 576,
+          "6": 32
+        },
+        "shell": 1344,
+        "trace_zero_directions": 236,
+        "unit_moves": {
+          "component_sizes": {
+            "1152": 1,
+            "192": 1
+          },
+          "components": 2,
+          "two_steps_needed": {
+            "a": [
+              -2,
+              0,
+              1,
+              1,
+              -2,
+              1,
+              1,
+              1
+            ],
+            "au_v": [
+              0,
+              0,
+              -1,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "u": [
+              0,
+              0,
+              -1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "v": [
+              0,
+              -1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "5": {
+        "bracket": {
+          "all_pairs": false,
+          "cases": [
+            [
+              2,
+              false,
+              96,
+              4,
+              2
+            ],
+            [
+              2,
+              true,
+              48,
+              2,
+              2
+            ],
+            [
+              4,
+              false,
+              96,
+              8,
+              2
+            ],
+            [
+              4,
+              true,
+              48,
+              4,
+              2
+            ]
+          ],
+          "first_not_equal": {
+            "a": [
+              0,
+              1,
+              -1,
+              -1,
+              0,
+              0,
+              1,
+              -1
+            ],
+            "ab": [
+              0,
+              0,
+              0,
+              -5,
+              0,
+              0,
+              0,
+              0
+            ],
+            "b": [
+              2,
+              -2,
+              -2,
+              -1,
+              -2,
+              0,
+              1,
+              1
+            ],
+            "bad_inverse_entry": [
+              1,
+              0,
+              -2,
+              5
+            ]
+          },
+          "signed_a_per_b": 6048,
+          "tested_signed_b": 8,
+          "unit_changes_image": {
+            "b": [
+              2,
+              -2,
+              -2,
+              -1,
+              -2,
+              0,
+              1,
+              1
+            ],
+            "b_times_unit": [
+              -2,
+              0,
+              1,
+              0,
+              2,
+              -2,
+              -1,
+              -1
+            ],
+            "unit": [
+              0,
+              -1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "directions": 2664,
+        "lattice_index": 625,
+        "left": 2664,
+        "left_weights": {
+          "2": 2304,
+          "4": 360
+        },
+        "line_weights": {
+          "2": 2304,
+          "4": 360
+        },
+        "pair_weights": {
+          "2": 2304,
+          "4": 360
+        },
+        "pairs": 2664,
+        "right": 2664,
+        "right_weights": {
+          "2": 2304,
+          "4": 360
+        },
+        "shell": 6048,
+        "trace_zero_directions": 786
+      },
+      "7": {
+        "directions": 8128,
+        "lattice_index": 2401,
+        "left": 8128,
+        "left_weights": {
+          "2": 8064,
+          "6": 64
+        },
+        "line_weights": {
+          "2": 8064,
+          "6": 64
+        },
+        "pair_weights": {
+          "2": 8064,
+          "6": 64
+        },
+        "pairs": 8128,
+        "right": 8128,
+        "right_weights": {
+          "2": 8064,
+          "6": 64
+        },
+        "shell": 16512,
+        "trace_zero_directions": 2144
+      },
+      "dimension": 8,
+      "doubled_basis_columns": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          2
+        ]
+      ],
+      "hex_planes": 32,
+      "index_over_coordinate": 4,
+      "polar_determinant": 16,
+      "square_planes": 180,
+      "units": 48
+    },
+    "gauss": {
+      "11": {
+        "directions": 0,
+        "lattice_index": 11,
+        "left": 0,
+        "left_weights": {},
+        "line_weights": {},
+        "pair_weights": {},
+        "pairs": 0,
+        "right": 0,
+        "right_weights": {},
+        "shell": 0,
+        "unit_moves": {}
+      },
+      "13": {
+        "directions": 2,
+        "lattice_index": 13,
+        "left": 2,
+        "left_weights": {
+          "4": 2
+        },
+        "line_weights": {
+          "4": 2
+        },
+        "pair_weights": {
+          "4": 2
+        },
+        "pairs": 2,
+        "right": 2,
+        "right_weights": {
+          "4": 2
+        },
+        "shell": 8,
+        "unit_moves": {
+          "component_sizes": {
+            "4": 2
+          },
+          "components": 2
+        }
+      },
+      "2": {
+        "directions": 1,
+        "lattice_index": 2,
+        "left": 1,
+        "left_weights": {
+          "4": 1
+        },
+        "line_weights": {
+          "4": 1
+        },
+        "pair_weights": {
+          "4": 1
+        },
+        "pairs": 1,
+        "right": 1,
+        "right_weights": {
+          "4": 1
+        },
+        "shell": 4,
+        "unit_moves": {
+          "component_sizes": {
+            "4": 1
+          },
+          "components": 1
+        }
+      },
+      "3": {
+        "directions": 0,
+        "lattice_index": 3,
+        "left": 0,
+        "left_weights": {},
+        "line_weights": {},
+        "pair_weights": {},
+        "pairs": 0,
+        "right": 0,
+        "right_weights": {},
+        "shell": 0,
+        "unit_moves": {}
+      },
+      "5": {
+        "directions": 2,
+        "lattice_index": 5,
+        "left": 2,
+        "left_weights": {
+          "4": 2
+        },
+        "line_weights": {
+          "4": 2
+        },
+        "pair_weights": {
+          "4": 2
+        },
+        "pairs": 2,
+        "right": 2,
+        "right_weights": {
+          "4": 2
+        },
+        "shell": 8,
+        "unit_moves": {
+          "component_sizes": {
+            "4": 2
+          },
+          "components": 2
+        }
+      },
+      "7": {
+        "directions": 0,
+        "lattice_index": 7,
+        "left": 0,
+        "left_weights": {},
+        "line_weights": {},
+        "pair_weights": {},
+        "pairs": 0,
+        "right": 0,
+        "right_weights": {},
+        "shell": 0,
+        "unit_moves": {}
+      },
+      "dimension": 2,
+      "doubled_basis_columns": [
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "hex_planes": 0,
+      "index_over_coordinate": 1,
+      "polar_determinant": 4,
+      "square_planes": 1,
+      "units": 4
+    },
+    "graves": {
+      "11": {
+        "directions": 10656,
+        "extra_planes": {},
+        "lattice_index": 14641,
+        "left": 10656,
+        "left_weights": {
+          "2": 10656
+        },
+        "line_weights": {
+          "2": 10656
+        },
+        "nonunital_planes": 0,
+        "pair_weights": {
+          "2": 10656
+        },
+        "pairs": 10656,
+        "right": 10656,
+        "right_weights": {
+          "2": 10656
+        },
+        "shell": 21312,
+        "trace_zero_directions": 3780,
+        "unit_moves": {
+          "component_sizes": {
+            "128": 156,
+            "64": 21
+          },
+          "components": 177,
+          "two_steps_needed": {
+            "a": [
+              -2,
+              -2,
+              -1,
+              -1,
+              -1,
+              0,
+              0,
+              0
+            ],
+            "au_v": [
+              -1,
+              1,
+              -2,
+              2,
+              0,
+              0,
+              0,
+              1
+            ],
+            "u": [
+              0,
+              0,
+              -1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "v": [
+              0,
+              -1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "13": {
+        "directions": 17528,
+        "extra_planes": {
+          "8": 28
+        },
+        "lattice_index": 28561,
+        "left": 17528,
+        "left_weights": {
+          "2": 17472,
+          "4": 56
+        },
+        "line_weights": {
+          "2": 17472,
+          "4": 56
+        },
+        "nonunital_planes": 21,
+        "pair_weights": {
+          "2": 17472,
+          "4": 56
+        },
+        "pairs": 17528,
+        "right": 17528,
+        "right_weights": {
+          "2": 17472,
+          "4": 56
+        },
+        "shell": 35168,
+        "trace_zero_directions": 4186,
+        "unit_moves": {
+          "component_sizes": {
+            "128": 266,
+            "32": 7,
+            "64": 14
+          },
+          "components": 287,
+          "two_steps_needed": {
+            "a": [
+              -3,
+              -1,
+              -1,
+              -1,
+              -1,
+              0,
+              0,
+              0
+            ],
+            "au_v": [
+              -1,
+              1,
+              -1,
+              3,
+              0,
+              0,
+              0,
+              1
+            ],
+            "u": [
+              0,
+              0,
+              -1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "v": [
+              0,
+              -1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "2": {
+        "directions": 28,
+        "lattice_index": 16,
+        "left": 7,
+        "left_weights": {
+          "16": 7
+        },
+        "line_weights": {
+          "4": 28
+        },
+        "pair_weights": {
+          "16": 7
+        },
+        "pairs": 7,
+        "right": 7,
+        "right_weights": {
+          "16": 7
+        },
+        "shell": 112,
+        "unit_moves": {
+          "component_sizes": {
+            "16": 7
+          },
+          "components": 7
+        }
+      },
+      "3": {
+        "bracket": {
+          "all_pairs": true,
+          "cases": [
+            [
+              2,
+              false,
+              32,
+              4,
+              168
+            ],
+            [
+              2,
+              true,
+              16,
+              2,
+              280
+            ]
+          ],
+          "first_not_equal": {
+            "a": [
+              1,
+              -1,
+              0,
+              -1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "ab": [
+              0,
+              0,
+              -3,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "b": [
+              0,
+              1,
+              -1,
+              -1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bad_inverse_entry": [
+              4,
+              4,
+              -1,
+              3
+            ]
+          },
+          "signed_a_per_b": 448,
+          "tested_signed_b": 448,
+          "unit_changes_image": {
+            "b": [
+              0,
+              1,
+              -1,
+              -1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "b_times_unit": [
+              1,
+              0,
+              1,
+              -1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "unit": [
+              0,
+              -1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "directions": 224,
+        "extra_planes": {},
+        "lattice_index": 81,
+        "left": 224,
+        "left_weights": {
+          "2": 224
+        },
+        "line_weights": {
+          "2": 224
+        },
+        "nonunital_planes": 0,
+        "pair_weights": {
+          "2": 224
+        },
+        "pairs": 224,
+        "right": 224,
+        "right_weights": {
+          "2": 224
+        },
+        "shell": 448,
+        "trace_zero_directions": 140,
+        "unit_moves": {
+          "component_sizes": {
+            "64": 7
+          },
+          "components": 7,
+          "two_steps_needed": {
+            "a": [
+              -1,
+              -1,
+              -1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "au_v": [
+              0,
+              0,
+              0,
+              0,
+              -1,
+              1,
+              0,
+              -1
+            ],
+            "u": [
+              0,
+              0,
+              0,
+              0,
+              -1,
+              0,
+              0,
+              0
+            ],
+            "v": [
+              0,
+              -1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "5": {
+        "bracket": {
+          "all_pairs": false,
+          "cases": [
+            [
+              2,
+              false,
+              32,
+              4,
+              2
+            ],
+            [
+              2,
+              true,
+              16,
+              2,
+              2
+            ],
+            [
+              4,
+              false,
+              32,
+              8,
+              2
+            ],
+            [
+              4,
+              true,
+              16,
+              4,
+              2
+            ]
+          ],
+          "first_not_equal": {
+            "a": [
+              1,
+              -1,
+              -1,
+              1,
+              0,
+              0,
+              -1,
+              0
+            ],
+            "ab": [
+              0,
+              0,
+              -5,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "b": [
+              1,
+              -1,
+              -1,
+              -1,
+              -1,
+              0,
+              0,
+              0
+            ],
+            "bad_inverse_entry": [
+              1,
+              1,
+              3,
+              5
+            ]
+          },
+          "signed_a_per_b": 2016,
+          "tested_signed_b": 8,
+          "unit_changes_image": {
+            "b": [
+              1,
+              -1,
+              -1,
+              -1,
+              -1,
+              0,
+              0,
+              0
+            ],
+            "b_times_unit": [
+              -1,
+              -1,
+              1,
+              -1,
+              0,
+              -1,
+              0,
+              0
+            ],
+            "unit": [
+              0,
+              -1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "directions": 952,
+        "extra_planes": {
+          "8": 28
+        },
+        "lattice_index": 625,
+        "left": 952,
+        "left_weights": {
+          "2": 896,
+          "4": 56
+        },
+        "line_weights": {
+          "2": 896,
+          "4": 56
+        },
+        "nonunital_planes": 21,
+        "pair_weights": {
+          "2": 896,
+          "4": 56
+        },
+        "pairs": 952,
+        "right": 952,
+        "right_weights": {
+          "2": 896,
+          "4": 56
+        },
+        "shell": 2016,
+        "trace_zero_directions": 378,
+        "unit_moves": {
+          "component_sizes": {
+            "128": 14,
+            "32": 7
+          },
+          "components": 21,
+          "two_steps_needed": {
+            "a": [
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              0,
+              0,
+              0
+            ],
+            "au_v": [
+              -1,
+              1,
+              -1,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "u": [
+              0,
+              0,
+              -1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "v": [
+              0,
+              -1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "7": {
+        "bracket": {
+          "all_pairs": false,
+          "cases": [
+            [
+              2,
+              false,
+              32,
+              4,
+              2
+            ],
+            [
+              2,
+              true,
+              16,
+              2,
+              2
+            ]
+          ],
+          "first_not_equal": {
+            "a": [
+              1,
+              -1,
+              -1,
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            "ab": [
+              0,
+              0,
+              -7,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "b": [
+              1,
+              -2,
+              -1,
+              -1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bad_inverse_entry": [
+              4,
+              4,
+              -3,
+              7
+            ]
+          },
+          "signed_a_per_b": 5504,
+          "tested_signed_b": 4,
+          "unit_changes_image": {
+            "b": [
+              1,
+              -2,
+              -1,
+              -1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "b_times_unit": [
+              -2,
+              -1,
+              1,
+              -1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "unit": [
+              0,
+              -1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "directions": 2752,
+        "extra_planes": {},
+        "lattice_index": 2401,
+        "left": 2752,
+        "left_weights": {
+          "2": 2752
+        },
+        "line_weights": {
+          "2": 2752
+        },
+        "nonunital_planes": 0,
+        "pair_weights": {
+          "2": 2752
+        },
+        "pairs": 2752,
+        "right": 2752,
+        "right_weights": {
+          "2": 2752
+        },
+        "shell": 5504,
+        "trace_zero_directions": 1184,
+        "unit_moves": {
+          "component_sizes": {
+            "128": 36,
+            "64": 14
+          },
+          "components": 50,
+          "two_steps_needed": {
+            "a": [
+              -2,
+              -1,
+              -1,
+              0,
+              -1,
+              0,
+              0,
+              0
+            ],
+            "au_v": [
+              0,
+              1,
+              -1,
+              2,
+              0,
+              0,
+              0,
+              1
+            ],
+            "u": [
+              0,
+              0,
+              -1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "v": [
+              0,
+              -1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "dimension": 8,
+      "doubled_basis_columns": [
+        [
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ]
+      ],
+      "hex_planes": 0,
+      "index_over_coordinate": 1,
+      "polar_determinant": 256,
+      "square_planes": 28,
+      "units": 16
+    },
+    "hurwitz": {
+      "11": {
+        "directions": 144,
+        "lattice_index": 121,
+        "left": 12,
+        "left_weights": {
+          "24": 12
+        },
+        "line_weights": {
+          "2": 144
+        },
+        "pair_weights": {
+          "2": 144
+        },
+        "pairs": 144,
+        "right": 12,
+        "right_weights": {
+          "24": 12
+        },
+        "shell": 288,
+        "tree": {
+          "cyclic": 132,
+          "first_lifts": [
+            [
+              -6,
+              4,
+              3,
+              4
+            ],
+            [
+              -6,
+              4,
+              3,
+              2
+            ],
+            [
+              -6,
+              4,
+              4,
+              3
+            ],
+            [
+              -6,
+              2,
+              4,
+              3
+            ],
+            [
+              -6,
+              3,
+              4,
+              2
+            ],
+            [
+              -6,
+              2,
+              3,
+              2
+            ],
+            [
+              -6,
+              2,
+              2,
+              3
+            ],
+            [
+              -6,
+              3,
+              2,
+              2
+            ],
+            [
+              -6,
+              3,
+              2,
+              4
+            ],
+            [
+              -6,
+              2,
+              3,
+              4
+            ],
+            [
+              -6,
+              3,
+              4,
+              4
+            ],
+            [
+              -6,
+              4,
+              2,
+              3
+            ]
+          ],
+          "label_order": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              1,
+              6
+            ],
+            [
+              1,
+              7
+            ],
+            [
+              1,
+              8
+            ],
+            [
+              1,
+              9
+            ],
+            [
+              1,
+              10
+            ]
+          ],
+          "left_right_weights": [
+            [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ],
+          "return_index": [
+            5,
+            9,
+            6,
+            11,
+            8,
+            0,
+            2,
+            10,
+            4,
+            1,
+            7,
+            3
+          ],
+          "splitting": [
+            1,
+            19
+          ],
+          "stable_depth_two": []
+        },
+        "unit_moves": {
+          "component_sizes": {
+            "24": 12
+          },
+          "components": 12
+        }
+      },
+      "13": {
+        "directions": 68,
+        "lattice_index": 169,
+        "left": 14,
+        "left_weights": {
+          "24": 14
+        },
+        "line_weights": {
+          "4": 36,
+          "6": 32
+        },
+        "pair_weights": {
+          "4": 36,
+          "6": 32
+        },
+        "pairs": 68,
+        "right": 14,
+        "right_weights": {
+          "24": 14
+        },
+        "shell": 336,
+        "tree": {
+          "cyclic": 182,
+          "first_lifts": [
+            [
+              -6,
+              3,
+              3,
+              5
+            ],
+            [
+              -6,
+              3,
+              3,
+              1
+            ],
+            [
+              -6,
+              3,
+              5,
+              3
+            ],
+            [
+              -4,
+              0,
+              3,
+              0
+            ],
+            [
+              -4,
+              0,
+              3,
+              4
+            ],
+            [
+              -4,
+              0,
+              1,
+              0
+            ],
+            [
+              -6,
+              1,
+              3,
+              3
+            ],
+            [
+              -4,
+              0,
+              1,
+              4
+            ],
+            [
+              -4,
+              0,
+              4,
+              1
+            ],
+            [
+              -6,
+              5,
+              3,
+              3
+            ],
+            [
+              -4,
+              0,
+              0,
+              1
+            ],
+            [
+              -4,
+              0,
+              4,
+              3
+            ],
+            [
+              -4,
+              0,
+              0,
+              3
+            ],
+            [
+              -6,
+              3,
+              1,
+              3
+            ]
+          ],
+          "label_order": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              1,
+              6
+            ],
+            [
+              1,
+              7
+            ],
+            [
+              1,
+              8
+            ],
+            [
+              1,
+              9
+            ],
+            [
+              1,
+              10
+            ],
+            [
+              1,
+              11
+            ],
+            [
+              1,
+              12
+            ]
+          ],
+          "left_right_weights": [
+            [
+              4,
+              4,
+              4,
+              0,
+              0,
+              0,
+              4,
+              0,
+              0,
+              4,
+              0,
+              0,
+              0,
+              4
+            ],
+            [
+              4,
+              4,
+              4,
+              0,
+              0,
+              0,
+              4,
+              0,
+              0,
+              4,
+              0,
+              0,
+              0,
+              4
+            ],
+            [
+              4,
+              4,
+              4,
+              0,
+              0,
+              0,
+              4,
+              0,
+              0,
+              4,
+              0,
+              0,
+              0,
+              4
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              6,
+              6,
+              0,
+              0,
+              0,
+              0,
+              6,
+              6,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              6,
+              0,
+              0,
+              0,
+              6,
+              6,
+              0,
+              0,
+              0,
+              6,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              6,
+              0,
+              0,
+              0,
+              6,
+              6,
+              0,
+              0,
+              0,
+              6,
+              0
+            ],
+            [
+              4,
+              4,
+              4,
+              0,
+              0,
+              0,
+              4,
+              0,
+              0,
+              4,
+              0,
+              0,
+              0,
+              4
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              6,
+              6,
+              0,
+              0,
+              0,
+              0,
+              6,
+              6,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              6,
+              6,
+              0,
+              0,
+              0,
+              0,
+              6,
+              6,
+              0,
+              0
+            ],
+            [
+              4,
+              4,
+              4,
+              0,
+              0,
+              0,
+              4,
+              0,
+              0,
+              4,
+              0,
+              0,
+              0,
+              4
+            ],
+            [
+              0,
+              0,
+              0,
+              6,
+              0,
+              0,
+              0,
+              6,
+              6,
+              0,
+              0,
+              0,
+              6,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              6,
+              0,
+              0,
+              0,
+              6,
+              6,
+              0,
+              0,
+              0,
+              6,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              6,
+              6,
+              0,
+              0,
+              0,
+              0,
+              6,
+              6,
+              0,
+              0
+            ],
+            [
+              4,
+              4,
+              4,
+              0,
+              0,
+              0,
+              4,
+              0,
+              0,
+              4,
+              0,
+              0,
+              0,
+              4
+            ]
+          ],
+          "return_index": [
+            1,
+            0,
+            13,
+            11,
+            12,
+            8,
+            9,
+            10,
+            4,
+            6,
+            3,
+            7,
+            5,
+            2
+          ],
+          "splitting": [
+            0,
+            70
+          ],
+          "stable_depth_two": [
+            [
+              1,
+              70
+            ],
+            [
+              1,
+              99
+            ]
+          ]
+        },
+        "unit_moves": {
+          "component_sizes": {
+            "24": 14
+          },
+          "components": 14
+        }
+      },
+      "2": {
+        "directions": 3,
+        "lattice_index": 4,
+        "left": 1,
+        "left_weights": {
+          "24": 1
+        },
+        "line_weights": {
+          "8": 3
+        },
+        "pair_weights": {
+          "24": 1
+        },
+        "pairs": 1,
+        "right": 1,
+        "right_weights": {
+          "24": 1
+        },
+        "shell": 24,
+        "unit_moves": {
+          "component_sizes": {
+            "24": 1
+          },
+          "components": 1
+        }
+      },
+      "3": {
+        "bracket": {
+          "all_pairs": false,
+          "cases": [
+            [
+              6,
+              false,
+              96,
+              96,
+              2
+            ],
+            [
+              6,
+              true,
+              96,
+              96,
+              2
+            ]
+          ],
+          "first_not_equal": null,
+          "signed_a_per_b": 96,
+          "tested_signed_b": 4,
+          "unit_changes_image": null
+        },
+        "directions": 16,
+        "lattice_index": 9,
+        "left": 4,
+        "left_weights": {
+          "24": 4
+        },
+        "line_weights": {
+          "6": 16
+        },
+        "pair_weights": {
+          "6": 16
+        },
+        "pairs": 16,
+        "right": 4,
+        "right_weights": {
+          "24": 4
+        },
+        "shell": 96,
+        "tree": {
+          "cyclic": 12,
+          "first_lifts": [
+            [
+              -2,
+              0,
+              1,
+              0
+            ],
+            [
+              -2,
+              0,
+              1,
+              2
+            ],
+            [
+              -2,
+              0,
+              0,
+              1
+            ],
+            [
+              -2,
+              0,
+              2,
+              1
+            ]
+          ],
+          "label_order": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "left_right_weights": [
+            [
+              6,
+              6,
+              6,
+              6
+            ],
+            [
+              6,
+              6,
+              6,
+              6
+            ],
+            [
+              6,
+              6,
+              6,
+              6
+            ],
+            [
+              6,
+              6,
+              6,
+              6
+            ]
+          ],
+          "return_index": [
+            3,
+            2,
+            0,
+            1
+          ],
+          "splitting": [
+            1,
+            4
+          ],
+          "stable_depth_two": []
+        },
+        "unit_moves": {
+          "component_sizes": {
+            "24": 4
+          },
+          "components": 4
+        }
+      },
+      "5": {
+        "bracket": {
+          "all_pairs": false,
+          "cases": [
+            [
+              4,
+              false,
+              144,
+              144,
+              2
+            ],
+            [
+              4,
+              true,
+              144,
+              144,
+              2
+            ]
+          ],
+          "first_not_equal": null,
+          "signed_a_per_b": 144,
+          "tested_signed_b": 4,
+          "unit_changes_image": null
+        },
+        "directions": 36,
+        "lattice_index": 25,
+        "left": 6,
+        "left_weights": {
+          "24": 6
+        },
+        "line_weights": {
+          "4": 36
+        },
+        "pair_weights": {
+          "4": 36
+        },
+        "pairs": 36,
+        "right": 6,
+        "right_weights": {
+          "24": 6
+        },
+        "shell": 144,
+        "tree": {
+          "cyclic": 30,
+          "first_lifts": [
+            [
+              -4,
+              2,
+              2,
+              1
+            ],
+            [
+              -4,
+              2,
+              2,
+              3
+            ],
+            [
+              -4,
+              2,
+              1,
+              2
+            ],
+            [
+              -4,
+              3,
+              2,
+              2
+            ],
+            [
+              -4,
+              1,
+              2,
+              2
+            ],
+            [
+              -4,
+              2,
+              3,
+              2
+            ]
+          ],
+          "label_order": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              4
+            ]
+          ],
+          "left_right_weights": [
+            [
+              4,
+              4,
+              4,
+              4,
+              4,
+              4
+            ],
+            [
+              4,
+              4,
+              4,
+              4,
+              4,
+              4
+            ],
+            [
+              4,
+              4,
+              4,
+              4,
+              4,
+              4
+            ],
+            [
+              4,
+              4,
+              4,
+              4,
+              4,
+              4
+            ],
+            [
+              4,
+              4,
+              4,
+              4,
+              4,
+              4
+            ],
+            [
+              4,
+              4,
+              4,
+              4,
+              4,
+              4
+            ]
+          ],
+          "return_index": [
+            1,
+            0,
+            5,
+            4,
+            3,
+            2
+          ],
+          "splitting": [
+            0,
+            7
+          ],
+          "stable_depth_two": [
+            [
+              1,
+              7
+            ],
+            [
+              1,
+              18
+            ]
+          ]
+        },
+        "unit_moves": {
+          "component_sizes": {
+            "24": 6
+          },
+          "components": 6
+        }
+      },
+      "7": {
+        "directions": 32,
+        "lattice_index": 49,
+        "left": 8,
+        "left_weights": {
+          "24": 8
+        },
+        "line_weights": {
+          "6": 32
+        },
+        "pair_weights": {
+          "6": 32
+        },
+        "pairs": 32,
+        "right": 8,
+        "right_weights": {
+          "24": 8
+        },
+        "shell": 192,
+        "tree": {
+          "cyclic": 56,
+          "first_lifts": [
+            [
+              -4,
+              1,
+              1,
+              3
+            ],
+            [
+              -4,
+              1,
+              3,
+              1
+            ],
+            [
+              -4,
+              1,
+              3,
+              3
+            ],
+            [
+              -4,
+              3,
+              1,
+              3
+            ],
+            [
+              -4,
+              3,
+              3,
+              1
+            ],
+            [
+              -4,
+              3,
+              1,
+              1
+            ],
+            [
+              -4,
+              3,
+              3,
+              3
+            ],
+            [
+              -4,
+              1,
+              1,
+              1
+            ]
+          ],
+          "label_order": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              1,
+              6
+            ]
+          ],
+          "left_right_weights": [
+            [
+              0,
+              0,
+              6,
+              6,
+              6,
+              0,
+              0,
+              6
+            ],
+            [
+              0,
+              0,
+              6,
+              6,
+              6,
+              0,
+              0,
+              6
+            ],
+            [
+              6,
+              6,
+              0,
+              0,
+              0,
+              6,
+              6,
+              0
+            ],
+            [
+              6,
+              6,
+              0,
+              0,
+              0,
+              6,
+              6,
+              0
+            ],
+            [
+              6,
+              6,
+              0,
+              0,
+              0,
+              6,
+              6,
+              0
+            ],
+            [
+              0,
+              0,
+              6,
+              6,
+              6,
+              0,
+              0,
+              6
+            ],
+            [
+              0,
+              0,
+              6,
+              6,
+              6,
+              0,
+              0,
+              6
+            ],
+            [
+              6,
+              6,
+              0,
+              0,
+              0,
+              6,
+              6,
+              0
+            ]
+          ],
+          "return_index": [
+            4,
+            3,
+            5,
+            1,
+            0,
+            2,
+            7,
+            6
+          ],
+          "splitting": [
+            2,
+            17
+          ],
+          "stable_depth_two": []
+        },
+        "unit_moves": {
+          "component_sizes": {
+            "24": 8
+          },
+          "components": 8
+        }
+      },
+      "dimension": 4,
+      "doubled_basis_columns": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          2,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          2
+        ]
+      ],
+      "hex_planes": 16,
+      "index_over_coordinate": 2,
+      "polar_determinant": 4,
+      "square_planes": 18,
+      "units": 24
+    },
+    "lipschitz": {
+      "11": {
+        "directions": 48,
+        "lattice_index": 121,
+        "left": 12,
+        "left_weights": {
+          "8": 12
+        },
+        "line_weights": {
+          "2": 48
+        },
+        "pair_weights": {
+          "2": 48
+        },
+        "pairs": 48,
+        "right": 12,
+        "right_weights": {
+          "8": 12
+        },
+        "shell": 96,
+        "tree": {
+          "cyclic": 132,
+          "first_lifts": [
+            [
+              -3,
+              1,
+              0,
+              1
+            ],
+            [
+              -3,
+              1,
+              0,
+              -1
+            ],
+            [
+              -3,
+              1,
+              1,
+              0
+            ],
+            [
+              -3,
+              -1,
+              1,
+              0
+            ],
+            [
+              -3,
+              0,
+              1,
+              -1
+            ],
+            [
+              -3,
+              -1,
+              0,
+              -1
+            ],
+            [
+              -3,
+              -1,
+              -1,
+              0
+            ],
+            [
+              -3,
+              0,
+              -1,
+              -1
+            ],
+            [
+              -3,
+              0,
+              -1,
+              1
+            ],
+            [
+              -3,
+              -1,
+              0,
+              1
+            ],
+            [
+              -3,
+              0,
+              1,
+              1
+            ],
+            [
+              -3,
+              1,
+              -1,
+              0
+            ]
+          ],
+          "label_order": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              1,
+              6
+            ],
+            [
+              1,
+              7
+            ],
+            [
+              1,
+              8
+            ],
+            [
+              1,
+              9
+            ],
+            [
+              1,
+              10
+            ]
+          ],
+          "left_right_weights": [
+            [
+              2,
+              2,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              2,
+              2,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              2,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              0,
+              2,
+              2,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              2,
+              2,
+              0,
+              2,
+              0
+            ],
+            [
+              2,
+              2,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              2,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              2,
+              2,
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              2,
+              2,
+              0,
+              2,
+              0
+            ],
+            [
+              2,
+              2,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              2,
+              2,
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              2,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              2
+            ]
+          ],
+          "return_index": [
+            5,
+            9,
+            6,
+            11,
+            8,
+            0,
+            2,
+            10,
+            4,
+            1,
+            7,
+            3
+          ],
+          "splitting": [
+            1,
+            19
+          ],
+          "stable_depth_two": []
+        },
+        "unit_moves": {
+          "component_sizes": {
+            "8": 12
+          },
+          "components": 12
+        }
+      },
+      "13": {
+        "directions": 44,
+        "lattice_index": 169,
+        "left": 14,
+        "left_weights": {
+          "8": 14
+        },
+        "line_weights": {
+          "2": 32,
+          "4": 12
+        },
+        "pair_weights": {
+          "2": 32,
+          "4": 12
+        },
+        "pairs": 44,
+        "right": 14,
+        "right_weights": {
+          "8": 14
+        },
+        "shell": 112,
+        "tree": {
+          "cyclic": 182,
+          "first_lifts": [
+            [
+              -3,
+              0,
+              0,
+              2
+            ],
+            [
+              -3,
+              0,
+              0,
+              -2
+            ],
+            [
+              -3,
+              0,
+              2,
+              0
+            ],
+            [
+              -2,
+              -2,
+              1,
+              -2
+            ],
+            [
+              -2,
+              -2,
+              1,
+              2
+            ],
+            [
+              -2,
+              -2,
+              -1,
+              -2
+            ],
+            [
+              -3,
+              -2,
+              0,
+              0
+            ],
+            [
+              -2,
+              -2,
+              -1,
+              2
+            ],
+            [
+              -2,
+              -2,
+              2,
+              -1
+            ],
+            [
+              -3,
+              2,
+              0,
+              0
+            ],
+            [
+              -2,
+              -2,
+              -2,
+              -1
+            ],
+            [
+              -2,
+              -2,
+              2,
+              1
+            ],
+            [
+              -2,
+              -2,
+              -2,
+              1
+            ],
+            [
+              -3,
+              0,
+              -2,
+              0
+            ]
+          ],
+          "label_order": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              1,
+              6
+            ],
+            [
+              1,
+              7
+            ],
+            [
+              1,
+              8
+            ],
+            [
+              1,
+              9
+            ],
+            [
+              1,
+              10
+            ],
+            [
+              1,
+              11
+            ],
+            [
+              1,
+              12
+            ]
+          ],
+          "left_right_weights": [
+            [
+              4,
+              4,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              4,
+              4,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              4,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              4
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              2,
+              2,
+              0,
+              0,
+              0,
+              0,
+              2,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              2,
+              2,
+              0,
+              0,
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              2,
+              2,
+              0,
+              0,
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              4,
+              0,
+              0,
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              2,
+              2,
+              0,
+              0,
+              0,
+              0,
+              2,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              2,
+              2,
+              0,
+              0,
+              0,
+              0,
+              2,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              4,
+              0,
+              0,
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              2,
+              2,
+              0,
+              0,
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              2,
+              2,
+              0,
+              0,
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              2,
+              2,
+              0,
+              0,
+              0,
+              0,
+              2,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              4,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              4
+            ]
+          ],
+          "return_index": [
+            1,
+            0,
+            13,
+            11,
+            12,
+            8,
+            9,
+            10,
+            4,
+            6,
+            3,
+            7,
+            5,
+            2
+          ],
+          "splitting": [
+            0,
+            70
+          ],
+          "stable_depth_two": [
+            [
+              1,
+              70
+            ],
+            [
+              1,
+              99
+            ]
+          ]
+        },
+        "unit_moves": {
+          "component_sizes": {
+            "8": 14
+          },
+          "components": 14
+        }
+      },
+      "2": {
+        "directions": 6,
+        "lattice_index": 4,
+        "left": 3,
+        "left_weights": {
+          "8": 3
+        },
+        "line_weights": {
+          "4": 6
+        },
+        "pair_weights": {
+          "8": 3
+        },
+        "pairs": 3,
+        "right": 3,
+        "right_weights": {
+          "8": 3
+        },
+        "shell": 24,
+        "unit_moves": {
+          "component_sizes": {
+            "8": 3
+          },
+          "components": 3
+        }
+      },
+      "3": {
+        "bracket": {
+          "all_pairs": true,
+          "cases": [
+            [
+              2,
+              false,
+              32,
+              32,
+              24
+            ],
+            [
+              2,
+              true,
+              32,
+              32,
+              8
+            ]
+          ],
+          "first_not_equal": null,
+          "signed_a_per_b": 32,
+          "tested_signed_b": 32,
+          "unit_changes_image": null
+        },
+        "directions": 16,
+        "lattice_index": 9,
+        "left": 4,
+        "left_weights": {
+          "8": 4
+        },
+        "line_weights": {
+          "2": 16
+        },
+        "pair_weights": {
+          "2": 16
+        },
+        "pairs": 16,
+        "right": 4,
+        "right_weights": {
+          "8": 4
+        },
+        "shell": 32,
+        "tree": {
+          "cyclic": 12,
+          "first_lifts": [
+            [
+              -1,
+              -1,
+              0,
+              -1
+            ],
+            [
+              -1,
+              -1,
+              0,
+              1
+            ],
+            [
+              -1,
+              -1,
+              -1,
+              0
+            ],
+            [
+              -1,
+              -1,
+              1,
+              0
+            ]
+          ],
+          "label_order": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "left_right_weights": [
+            [
+              2,
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2,
+              2
+            ]
+          ],
+          "return_index": [
+            3,
+            2,
+            0,
+            1
+          ],
+          "splitting": [
+            1,
+            4
+          ],
+          "stable_depth_two": []
+        },
+        "unit_moves": {
+          "component_sizes": {
+            "8": 4
+          },
+          "components": 4
+        }
+      },
+      "5": {
+        "bracket": {
+          "all_pairs": false,
+          "cases": [
+            [
+              4,
+              false,
+              48,
+              48,
+              2
+            ],
+            [
+              4,
+              true,
+              48,
+              48,
+              2
+            ]
+          ],
+          "first_not_equal": null,
+          "signed_a_per_b": 48,
+          "tested_signed_b": 4,
+          "unit_changes_image": null
+        },
+        "directions": 12,
+        "lattice_index": 25,
+        "left": 6,
+        "left_weights": {
+          "8": 6
+        },
+        "line_weights": {
+          "4": 12
+        },
+        "pair_weights": {
+          "4": 12
+        },
+        "pairs": 12,
+        "right": 6,
+        "right_weights": {
+          "8": 6
+        },
+        "shell": 48,
+        "tree": {
+          "cyclic": 30,
+          "first_lifts": [
+            [
+              -2,
+              0,
+              0,
+              -1
+            ],
+            [
+              -2,
+              0,
+              0,
+              1
+            ],
+            [
+              -2,
+              0,
+              -1,
+              0
+            ],
+            [
+              -2,
+              1,
+              0,
+              0
+            ],
+            [
+              -2,
+              -1,
+              0,
+              0
+            ],
+            [
+              -2,
+              0,
+              1,
+              0
+            ]
+          ],
+          "label_order": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              4
+            ]
+          ],
+          "left_right_weights": [
+            [
+              4,
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              4,
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              4,
+              0,
+              0,
+              4
+            ],
+            [
+              0,
+              0,
+              0,
+              4,
+              4,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              4,
+              4,
+              0
+            ],
+            [
+              0,
+              0,
+              4,
+              0,
+              0,
+              4
+            ]
+          ],
+          "return_index": [
+            1,
+            0,
+            5,
+            4,
+            3,
+            2
+          ],
+          "splitting": [
+            0,
+            7
+          ],
+          "stable_depth_two": [
+            [
+              1,
+              7
+            ],
+            [
+              1,
+              18
+            ]
+          ]
+        },
+        "unit_moves": {
+          "component_sizes": {
+            "8": 6
+          },
+          "components": 6
+        }
+      },
+      "7": {
+        "directions": 32,
+        "lattice_index": 49,
+        "left": 8,
+        "left_weights": {
+          "8": 8
+        },
+        "line_weights": {
+          "2": 32
+        },
+        "pair_weights": {
+          "2": 32
+        },
+        "pairs": 32,
+        "right": 8,
+        "right_weights": {
+          "8": 8
+        },
+        "shell": 64,
+        "tree": {
+          "cyclic": 56,
+          "first_lifts": [
+            [
+              -2,
+              -1,
+              -1,
+              1
+            ],
+            [
+              -2,
+              -1,
+              1,
+              -1
+            ],
+            [
+              -2,
+              -1,
+              1,
+              1
+            ],
+            [
+              -2,
+              1,
+              -1,
+              1
+            ],
+            [
+              -2,
+              1,
+              1,
+              -1
+            ],
+            [
+              -2,
+              1,
+              -1,
+              -1
+            ],
+            [
+              -2,
+              1,
+              1,
+              1
+            ],
+            [
+              -2,
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          "label_order": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              1,
+              6
+            ]
+          ],
+          "left_right_weights": [
+            [
+              0,
+              0,
+              2,
+              2,
+              2,
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              0,
+              2,
+              2,
+              2,
+              0,
+              0,
+              2
+            ],
+            [
+              2,
+              2,
+              0,
+              0,
+              0,
+              2,
+              2,
+              0
+            ],
+            [
+              2,
+              2,
+              0,
+              0,
+              0,
+              2,
+              2,
+              0
+            ],
+            [
+              2,
+              2,
+              0,
+              0,
+              0,
+              2,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              2,
+              2,
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              0,
+              2,
+              2,
+              2,
+              0,
+              0,
+              2
+            ],
+            [
+              2,
+              2,
+              0,
+              0,
+              0,
+              2,
+              2,
+              0
+            ]
+          ],
+          "return_index": [
+            4,
+            3,
+            5,
+            1,
+            0,
+            2,
+            7,
+            6
+          ],
+          "splitting": [
+            2,
+            17
+          ],
+          "stable_depth_two": []
+        },
+        "unit_moves": {
+          "component_sizes": {
+            "8": 8
+          },
+          "components": 8
+        }
+      },
+      "dimension": 4,
+      "doubled_basis_columns": [
+        [
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2
+        ]
+      ],
+      "hex_planes": 0,
+      "index_over_coordinate": 1,
+      "polar_determinant": 16,
+      "square_planes": 6,
+      "units": 8
+    },
+    "octaves": {
+      "2": {
+        "bracket": {
+          "all_pairs": false,
+          "cases": [
+            [
+              16,
+              false,
+              480,
+              32,
+              2
+            ],
+            [
+              16,
+              true,
+              240,
+              16,
+              2
+            ]
+          ],
+          "first_not_equal": {
+            "a": [
+              0,
+              0,
+              0,
+              1,
+              -1,
+              0,
+              0,
+              0
+            ],
+            "ab": [
+              0,
+              0,
+              -2,
+              2,
+              2,
+              -2,
+              0,
+              0
+            ],
+            "b": [
+              1,
+              -2,
+              0,
+              0,
+              0,
+              0,
+              1,
+              -1
+            ],
+            "bad_inverse_entry": [
+              1,
+              0,
+              3,
+              2
+            ]
+          },
+          "signed_a_per_b": 2160,
+          "tested_signed_b": 4,
+          "unit_changes_image": {
+            "b": [
+              1,
+              -2,
+              0,
+              0,
+              0,
+              0,
+              1,
+              -1
+            ],
+            "b_times_unit": [
+              -2,
+              -1,
+              1,
+              1,
+              1,
+              1,
+              -1,
+              0
+            ],
+            "unit": [
+              0,
+              -2,
+              0,
+              1,
+              0,
+              1,
+              1,
+              0
+            ]
+          }
+        },
+        "directions": 135,
+        "lattice_index": 16,
+        "left": 135,
+        "left_weights": {
+          "16": 135
+        },
+        "line_weights": {
+          "16": 135
+        },
+        "pair_weights": {
+          "16": 135
+        },
+        "pairs": 135,
+        "right": 135,
+        "right_weights": {
+          "16": 135
+        },
+        "shell": 2160,
+        "trace_zero_directions": 63,
+        "unit_moves": {
+          "component_sizes": {
+            "2160": 1
+          },
+          "components": 1,
+          "two_steps_needed": {
+            "a": [
+              -2,
+              -2,
+              0,
+              2,
+              0,
+              2,
+              1,
+              1
+            ],
+            "au_v": [
+              1,
+              1,
+              1,
+              -2,
+              1,
+              -2,
+              -1,
+              -2
+            ],
+            "u": [
+              0,
+              0,
+              -1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "v": [
+              0,
+              0,
+              0,
+              0,
+              -1,
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "3": {
+        "bracket": {
+          "all_pairs": false,
+          "cases": [
+            [
+              6,
+              false,
+              480,
+              12,
+              2
+            ],
+            [
+              6,
+              true,
+              240,
+              6,
+              2
+            ]
+          ],
+          "first_not_equal": {
+            "a": [
+              0,
+              2,
+              -2,
+              -1,
+              0,
+              -1,
+              0,
+              1
+            ],
+            "ab": [
+              0,
+              0,
+              0,
+              -3,
+              0,
+              0,
+              0,
+              0
+            ],
+            "b": [
+              2,
+              -2,
+              -2,
+              1,
+              0,
+              0,
+              2,
+              0
+            ],
+            "bad_inverse_entry": [
+              4,
+              0,
+              -2,
+              3
+            ]
+          },
+          "signed_a_per_b": 6720,
+          "tested_signed_b": 4,
+          "unit_changes_image": {
+            "b": [
+              2,
+              -2,
+              -2,
+              1,
+              0,
+              0,
+              2,
+              0
+            ],
+            "b_times_unit": [
+              -2,
+              -2,
+              0,
+              1,
+              0,
+              2,
+              1,
+              1
+            ],
+            "unit": [
+              0,
+              -2,
+              0,
+              1,
+              0,
+              1,
+              1,
+              0
+            ]
+          }
+        },
+        "directions": 1120,
+        "lattice_index": 81,
+        "left": 1120,
+        "left_weights": {
+          "6": 1120
+        },
+        "line_weights": {
+          "6": 1120
+        },
+        "pair_weights": {
+          "6": 1120
+        },
+        "pairs": 1120,
+        "right": 1120,
+        "right_weights": {
+          "6": 1120
+        },
+        "shell": 6720,
+        "trace_zero_directions": 364,
+        "unit_moves": {
+          "component_sizes": {
+            "6720": 1
+          },
+          "components": 1,
+          "two_steps_needed": {
+            "a": [
+              -2,
+              -2,
+              -2,
+              3,
+              0,
+              2,
+              2,
+              2
+            ],
+            "au_v": [
+              0,
+              0,
+              0,
+              0,
+              -2,
+              2,
+              1,
+              0
+            ],
+            "u": [
+              0,
+              0,
+              0,
+              0,
+              -2,
+              1,
+              1,
+              1
+            ],
+            "v": [
+              0,
+              -2,
+              0,
+              1,
+              0,
+              1,
+              1,
+              0
+            ]
+          }
+        }
+      },
+      "5": {
+        "bracket": {
+          "all_pairs": false,
+          "cases": [
+            [
+              4,
+              false,
+              480,
+              8,
+              2
+            ],
+            [
+              4,
+              true,
+              240,
+              4,
+              2
+            ]
+          ],
+          "first_not_equal": {
+            "a": [
+              0,
+              0,
+              2,
+              -3,
+              0,
+              0,
+              -1,
+              -1
+            ],
+            "ab": [
+              0,
+              0,
+              10,
+              -5,
+              0,
+              0,
+              -5,
+              -5
+            ],
+            "b": [
+              2,
+              -4,
+              0,
+              1,
+              0,
+              1,
+              2,
+              -1
+            ],
+            "bad_inverse_entry": [
+              4,
+              0,
+              -4,
+              5
+            ]
+          },
+          "signed_a_per_b": 30240,
+          "tested_signed_b": 4,
+          "unit_changes_image": {
+            "b": [
+              2,
+              -4,
+              0,
+              1,
+              0,
+              1,
+              2,
+              -1
+            ],
+            "b_times_unit": [
+              0,
+              0,
+              -2,
+              3,
+              0,
+              0,
+              1,
+              1
+            ],
+            "unit": [
+              0,
+              0,
+              -2,
+              1,
+              0,
+              0,
+              1,
+              1
+            ]
+          }
+        },
+        "directions": 7560,
+        "lattice_index": 625,
+        "left": 7560,
+        "left_weights": {
+          "4": 7560
+        },
+        "line_weights": {
+          "4": 7560
+        },
+        "pair_weights": {
+          "4": 7560
+        },
+        "pairs": 7560,
+        "right": 7560,
+        "right_weights": {
+          "4": 7560
+        },
+        "shell": 30240,
+        "trace_zero_directions": 1890
+      },
+      "7": {
+        "directions": 36800,
+        "lattice_index": 2401,
+        "left": 36800,
+        "left_weights": {
+          "2": 34560,
+          "6": 2240
+        },
+        "line_weights": {
+          "2": 34560,
+          "6": 2240
+        },
+        "pair_weights": {
+          "2": 34560,
+          "6": 2240
+        },
+        "pairs": 36800,
+        "right": 36800,
+        "right_weights": {
+          "2": 34560,
+          "6": 2240
+        },
+        "shell": 82560,
+        "trace_zero_directions": 7008
+      },
+      "dimension": 8,
+      "doubled_basis_columns": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          1,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          2,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          2
+        ]
+      ],
+      "hex_planes": 1120,
+      "index_over_coordinate": 16,
+      "polar_determinant": 1,
+      "square_planes": 3780,
+      "units": 240
+    }
+  },
+  "rejected_hamming_product": {
+    "4ab_in_basis": [
+      -4,
+      0,
+      4,
+      2,
+      0,
+      2,
+      0,
+      0
+    ],
+    "a_twice": [
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0
+    ],
+    "b_twice": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1
+    ],
+    "violating_component": 3
+  }
+}
