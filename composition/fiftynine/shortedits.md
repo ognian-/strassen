@@ -1,0 +1,3 @@
+# Freeze · The remaining rare sign on B
+
+I predict no unrestricted strict drop through directed price 988 for B message 7 phases zero and seven. The active [larger comparison](renewals.md) already tests a candidate satisfying the derivative constraints on the 42-residue family, a different problem. For B I will now test all five-sign vertical corrections with the required XOR, and all unpaired supports of a possible strict drop at Hamming distance at most ten from the original sign table. Compare the earlier 31,680 connected five-sets and explicit 1128 witnesses. Use packed Walsh arithmetic with direct spot checks.

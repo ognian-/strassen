@@ -9,3 +9,7 @@ Separate two physical tapes by the wall between sites seven and eight. Each new 
 ## A binary reverse prediction using the earlier disclosure controls
 
 Before enumerating assignments, use the known failure at five and the Q/Z failure at 29. For n independent 32/33/35 requests, give an informed sender n bits by swap five and reopen the channel only after a common date t. Expect a jump at t equal to 29 from rounded ternary capacity to two bits per board. Test n from one through seven by matching actual products into the seats of early physical programmes. Keep a sender learning only Q versus Z/H before the first deadline and replay every H erasure. Reverse the bound by changing the number of early bits at fixed final width.
+
+## Several opposite swaps planned in advance
+
+After the first cap screens, take each of the three LVIII closed words as written. Before replaying any edited walk, use the integral relation module on the original readings to predict simultaneous opposite changes. Retain all nonempty sets of disjoint consecutive opposite pairs. Expect the projected defect to permit at least one individually bad swap when taken together with another individually bad swap. Check every prediction against actual signed readings and each peak.

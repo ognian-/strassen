@@ -1,0 +1,3 @@
+# Reusable angular questions before a purchase
+
+Train solely on the 64 old charts. Permit up to three successive probes in adaptive order. Keep all ten old positions, fee one even for absent replies and double exposure, count costs and second-reading credit. Predict a strict training gain over single questions with reuse, with no reliable gain on both orientations. Test both original and even-first order. Separate the LVIII 32-chart replay from two new eligible permutations at seed 592021 (four charts, reversed exposure as well). At six leaves remove clades with and without descendants. Predict that a descendant closure can change finite prices even at endpoints where connectivity survives. Check every quotient pair by literal breadth first search.
