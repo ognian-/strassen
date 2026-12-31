@@ -1,0 +1,479 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Two curves, one count · Geometry of Context</title>
+<style>
+:root{
+ --paper:#f6f5ef;--sheet:#fffefa;--ink:#172e32;--muted:#52666b;--line:#d7ddd7;--green:#066358;
+ --wash:#e0f2e7;--night:#112931;--mint:#84efc2;--peach:#ffbf88;
+ --mono:"SFMono-Regular",Consolas,"Liberation Mono",monospace;
+ --serif:"Iowan Old Style",Palatino,"Palatino Linotype",Georgia,serif
+}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.49 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+a,summary{color:var(--green);text-underline-offset:.2em}
+button,select{font:inherit;color:inherit}
+button,summary,select{cursor:pointer}
+button{border:0;background:transparent;padding:0;touch-action:manipulation}
+button:active{transform:translateY(1px)}
+:focus-visible{outline:3px solid #d47932;outline-offset:3px}
+p,h1,h2,h3{margin:0}
+h1,h2{font-family:var(--serif);font-weight:500;line-height:1.04;letter-spacing:-.043em}
+h1{font-size:clamp(2.5rem,5.1vw,4.4rem);text-wrap:balance}
+h2{font-size:clamp(1.7rem,2.7vw,2.25rem)}
+h3,summary{font-size:1rem;line-height:1.35;font-weight:650}
+code,.mono,td{font-family:var(--mono);overflow-wrap:anywhere}
+.shell{max-width:1130px;width:92%;margin:auto}
+.row,nav,.brand,.choice,.spread{display:flex;align-items:center;gap:12px}
+.row,.spread,nav{flex-wrap:wrap}
+.spread,nav{justify-content:space-between}
+.brand{font-weight:680;letter-spacing:-.026em}
+nav{min-height:70px;border-bottom:1px solid var(--line);padding:11px 0}
+.pill,select{font-weight:600;font-size:.925rem;padding:9px 14px;border-radius:10px;border:1px solid var(--line)}
+.pill:hover{background:#e8ebe4}
+select{background:var(--sheet);color:var(--green)}
+.intro{padding:clamp(1.4rem,3vw,2.2rem) 0}
+.intro p{font-size:clamp(1rem,1.35vw,1.12rem);color:var(--muted);max-width:780px;margin-top:12px;line-height:1.55}
+.intro em{color:var(--green);font-weight:400}
+.label{font-size:.74rem;line-height:1.35;font-weight:690;letter-spacing:.11em;text-transform:uppercase}
+.hint,footer{font-size:.9rem;color:var(--muted);line-height:1.55}
+.hero{display:grid;grid-template-columns:minmax(0,1.85fr) minmax(320px,1fr);gap:18px}
+.stage,.sheet{border-radius:20px;min-width:0;padding:clamp(17px,2.2vw,27px)}
+.sheet{border:1px solid var(--line);background:var(--sheet)}
+.stage{display:grid;align-content:space-between;gap:21px;background:var(--night);color:var(--sheet)}
+.stage .label{color:#abc6c8}
+.stage .hint{color:#c6d9db}
+#total{font:500 clamp(2.4rem,5vw,4rem)/1.14 var(--mono);letter-spacing:-.05em;color:var(--mint);margin:7px 0}
+#total.long{font-size:clamp(1.35rem,2.4vw,2rem)}
+#total.wide{font-size:clamp(1.03rem,1.86vw,1.42rem)}
+#field{font-family:var(--mono);font-size:.95rem;background:#204348;border-radius:7px;padding:5px 10px}
+#ribbon{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:5px;margin:12px 0 8px}
+#ribbon button{border:1px solid #4d696f;border-radius:9px;min-height:71px;padding:5px 1px;font:600 .94rem var(--mono);color:#e9f4f4}
+#ribbon button:hover{border-color:var(--mint)}
+#ribbon [aria-pressed=true]{background:#21474c;border:2px solid var(--mint);padding:4px 0}
+#ribbon b{display:block;color:#a9bfc2;font-size:.8rem;margin:4px 0}
+#ribbon .distinct b{color:var(--peach)}
+#ribbon button span{display:block;letter-spacing:.03em}
+#verdict{border-top:1px solid #365156;padding-top:17px}
+#verdict h2{color:var(--mint);letter-spacing:-.027em}
+#verdict[data-diff=true] h2{color:var(--peach)}
+#verdict p{margin-top:7px}
+.controls{display:grid;gap:17px}
+.choice{background:#e8eae4;border-radius:10px;padding:4px;gap:2px;max-width:100%;margin-top:7px}
+.choice button{padding:8px 6px;font-size:.89rem;font-weight:610;border-radius:7px;color:var(--muted);flex:1;white-space:nowrap}
+.choice [aria-pressed=true]{background:var(--sheet);color:var(--ink);box-shadow:0 1px 5px #142b311a}
+.choice button:hover:not([aria-pressed=true]){background:#dce1db}
+.modes{display:grid;gap:5px;margin-top:8px}
+.modes button{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:9px 12px;border:1px solid var(--line);border-radius:10px;text-align:left;line-height:1.25;font-size:.92rem;font-weight:560}
+.modes b{font-family:var(--mono);color:var(--green)}
+.modes button:hover{border-color:var(--green)}
+.modes [aria-pressed=true]{background:var(--wash);border-color:var(--green)}
+.panel{margin:18px 0}
+.panel p{margin-top:10px}
+#help{color:var(--muted);margin:14px 0 18px;font-size:.96rem}
+table{width:100%;border-collapse:collapse;font-size:.96rem;margin:13px 0}
+th,td{text-align:right;padding:10px 9px;border-bottom:1px solid var(--line)}
+thead th{font-weight:600;color:var(--muted);font-size:.85rem}
+th:first-child{text-align:left}
+tbody th{font-weight:580}
+td{font-family:var(--mono)}
+tfoot{background:var(--wash)}
+tfoot th,tfoot td{font-weight:650}
+table[data-wrong=true] tfoot{background:#fee4d0;color:#7e3008}
+#routes{display:grid;grid-template-columns:1fr 1fr;gap:17px;margin:13px 0}
+.route{background:#f0f3ed;border-radius:14px;min-width:0;padding:14px}
+.route svg{width:100%;max-width:320px;display:block;margin:auto}
+.route p{font-size:.9rem;color:var(--muted);margin:5px 0 0}
+details{border-top:1px solid var(--line);padding-top:14px;margin-top:14px}
+#signs{color:var(--green);font-weight:620}
+#grid{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;margin:15px 0}
+#grid button{text-align:left;border:1px solid var(--line);background:#f0f3ed;border-radius:12px;padding:11px 14px;font-size:.9rem}
+#grid button.paid{background:var(--wash)}
+#grid button:hover{border-color:var(--green)}
+#grid button.here{box-shadow:inset 0 0 0 2px var(--green)}
+#grid span,#grid b{display:block}
+#grid b{font-size:1.04rem}
+#grid .mono{margin:3px 0;color:var(--green)}
+footer{padding:7px 0 34px}
+@media(max-width:965px){
+ .hero{gap:12px}
+ .stage,.sheet{padding:17px}
+ #ribbon{grid-template-columns:repeat(6,1fr)}
+ #ribbon button{min-height:50px}
+ #ribbon b,#ribbon button span{display:inline;margin-top:0}
+ #ribbon b{margin-left:5px}
+ .stage{gap:14px}
+ th,td{padding:8px 5px}
+}
+@media(max-width:790px){
+ .shell{max-width:615px}
+ .hero{grid-template-columns:minmax(0,1fr)}
+ .intro{padding:17px 0}
+ .brand{gap:6px;font-size:.93rem}
+ nav{min-height:56px;padding:10px 0}
+ nav svg{width:36px}
+ nav .hint{display:none}
+ .controls{gap:13px}
+ #grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:700px){
+ #routes{grid-template-columns:1fr;gap:9px}
+}
+@media(max-width:965px){
+ table,tbody,tr,th,td,tfoot{display:block}
+ thead{position:absolute;height:1px;width:1px;overflow:hidden;clip-path:inset(50%)}
+ tr{padding:9px 7px;border-top:1px solid var(--line)}
+ th,td{border:0;padding:2px}
+ td{display:flex;align-items:center;justify-content:space-between;gap:10px;text-align:right;flex-wrap:wrap}
+ td:before{content:attr(data-label);font:.83rem system-ui,sans-serif;color:var(--muted)}
+ td span{margin-left:auto}
+}
+@media(min-width:966px){
+ table.big{table-layout:fixed;font-size:.875rem}
+ table.big th:nth-child(1),table.big th:nth-child(4){width:9%}
+}
+@media(max-width:520px){
+ .stage,.sheet{border-radius:15px;padding:15px}
+ #ribbon button{min-height:62px;padding:4px 1px}
+ #ribbon b,#ribbon button span{display:block;margin:3px 0}
+ #ribbon button{font-size:.84rem}
+ .stage .label{font-size:.66rem}
+ .stage .hint{font-size:.84rem}
+ #field{font-size:.86rem}
+ .choice button{padding:10px 2px}
+ #grid button{padding:9px;font-size:.84rem}
+}
+</style>
+</head>
+<body>
+<div class="shell">
+<nav aria-label="Experiment">
+  <div class="brand">
+    <svg viewBox="0 0 54 38" width="48" aria-hidden="true" fill="#087666">
+      <path d="M7 18Q27 -10 47 18Q27 46 7 18M7 18H47" fill="none" stroke="#172e32" stroke-width="2"/>
+      <circle cx="7" cy="18" r="4"/><circle cx="47" cy="18" r="4"/><circle cx="27" cy="4" r="4"/><circle cx="27" cy="32" r="4"/>
+    </svg>
+    Geometry of Context
+  </div>
+  <div class="row"><span class="hint">Arithmetic · Exact point counts</span>
+    <button class="pill" id="reset">↺ &nbsp; Reset</button>
+  </div>
+</nav>
+<main>
+<header class="intro">
+  <h1>Two curves, <em>one count</em></h1>
+  <p>Two genus-two curves give Kummer surfaces with identical point counts after resolution. One question about the original surfaces can separate them. Are exactly four nodes rational?</p>
+</header>
+<noscript>Enable JavaScript to count points and compare the two curves. Everything runs locally.</noscript>
+<section class="hero" aria-label="Receiver">
+  <section class="stage">
+    <div>
+      <div class="spread"><span class="label">Smooth count · both surfaces</span><span id="field"></span></div>
+      <div class="mono" id="total"></div>
+      <p class="hint" id="size"></p>
+    </div>
+    <div>
+      <h3>Choose the extension degree</h3>
+      <div id="ribbon" role="group" aria-label="Degree and two node bits"></div>
+      <p class="hint">The two digits under each degree give the bits for curves A and B. A 1 means four nodes. A dash means the calendar skips this prime.</p>
+    </div>
+    <div id="verdict" aria-live="polite">
+      <h2 id="decision"></h2>
+      <p class="hint" id="why"></p>
+    </div>
+  </section>
+  <div class="sheet controls">
+    <div>
+      <h3 id="family">Rational curve pair</h3>
+      <div class="choice" role="group" aria-labelledby="family">
+        <button data-n="3">n = 3 &nbsp; · &nbsp; P = 7</button><button data-n="5">n = 5 &nbsp; · &nbsp; P = 23</button>
+      </div>
+    </div>
+    <div>
+      <div class="spread"><h3><label for="prime">Prime p</label></h3><select id="prime"></select></div>
+      <div class="choice" role="group" aria-label="Example primes">
+        <button data-p="19">19</button><button data-p="11">11</button><button data-p="3">3</button><button data-p="163">163</button>
+      </div>
+    </div>
+    <div>
+      <div class="spread"><h3 id="calendar">Node calendar</h3><span class="hint">Density paid</span></div>
+      <div class="modes" role="group" aria-labelledby="calendar">
+        <button data-plan="none">Smooth counts only <b>0</b></button>
+        <button data-plan="pair">Selected pair <b>1/8</b></button>
+        <button data-plan="union">Either pair <b>3/16</b></button>
+        <button data-plan="quarter">All primes 3 mod 8 <b>1/4</b></button>
+      </div>
+    </div>
+  </div>
+</section>
+<p id="help"><b>Try it.</b> At 19 compare degrees one and two. Then switch to 11 and change the curve pair. Try 163 to see what the broadest calendar buys.</p>
+<section class="sheet panel">
+  <div class="spread">
+    <h2>Where the difference went</h2>
+    <div class="choice" role="group" aria-label="Sign in the audit calculation">
+      <button data-sign="1">Add qf</button><button data-sign="-1">Subtract qf</button>
+    </div>
+  </div>
+  <p class="hint">This audit opens the full arithmetic, including readings the receiver skipped. Resolution adds <i>q</i> points for each rational node. Add the common term 1 + <i>q</i>² to <i>B + qf</i> to obtain the surface count.</p>
+  <table id="audit">
+    <thead><tr><th scope="col">Curve</th><th scope="col">Curve points</th><th scope="col">Exterior B</th><th scope="col">Nodes f</th><th scope="col">qf</th><th scope="col" id="term"></th></tr></thead>
+    <tbody id="counts"></tbody><tfoot id="difference"></tfoot>
+  </table>
+  <p id="result"></p>
+  <div id="routes"></div>
+  <p class="hint">Each dot is a branch point. The loops group points cycled together by the field action. A fixed unordered pair consists of two fixed dots or the two ends of a swap. Add one for the zero two-torsion point to get <i>f</i>.</p>
+  <details>
+    <summary>Inspect the equations and point counts</summary>
+    <p>Each curve has the equation</p>
+    <p><code>Y² = (X² − 2)(aX⁴ + 8bX³ + 12aX² + 16bX + 4a)</code>.</p>
+    <p id="equations"></p>
+    <p id="base"></p>
+    <p>The page counts square roots over the prime field and its quadratic extension, including the point or points at infinity. With <i>N</i> curve points, the trace is <i>s = q + 1 − N</i>. At degree one the coefficient <i>B</i> equals (s₁² − s₂)/2. Newton identities for the polynomial <code>T⁴ − s₁T³ + BT² − ps₁T + p²</code> give all further traces. At degree <i>k</i> use (sₖ² − s₂ₖ)/2.</p>
+    <p>The six branches are the roots of the homogeneous sextic. The dihedral action in the proof has exponent four even with central inversion. So counting roots in the first two fields determines all cycles, including any branch at infinity.</p>
+  </details>
+</section>
+<section class="sheet panel">
+  <h2>Which primes earn a reading?</h2>
+  <p>At odd degree a pair needs the bit exactly when <i>p</i> is 3 modulo 8 and <i>P = n² − 2</i> is a square modulo <i>p</i>. Inside that quarter of primes the four sign patterns below each have density 1/16 among all primes.</p>
+  <p id="signs"></p>
+  <div id="grid" role="group" aria-label="Example for each sign pattern inside the quarter"></div>
+  <p id="price"></p>
+  <p class="hint">Green cells reserve the bit at the chosen prime for any degree. The outline marks its sign pattern when it belongs to the quarter. The price counts the density of scheduled primes. Each degree is a separate preview. The densities follow from independent square classes −1, 2, 7 and 23 by Chebotarev, independently of the size of this menu.</p>
+  <details>
+    <summary>Why a single parity costs the full quarter</summary>
+    <p>To serve either pair, the only pattern one can skip inside the quarter is two negative signs. One fixed binary linear test of the two signs groups that pattern with another that needs a reading. The entire quarter must then be reserved. One unrestricted yes-or-no question asking whether both signs are negative attains 3/16.</p>
+    <p>The menu covers good odd primes through 127 for each pair and adds 163 as a separate check. Switching away from a pair at a prime excluded for the other resets the prime to 19. The reservation rule uses the base prime. Even powers erase the difference even with a reservation.</p>
+  </details>
+</section>
+<footer class="spread">
+  <span>Geometry of Context · Campaign LIX</span>
+  <div class="row"><a href="../../campaign59_nodecurves.md">Equations and proof</a><a href="../../campaign59_maskednodes.md">Missing readings</a><a href="../../../artifacts/campaign59/nodecurves.json">Point-count record</a></div>
+</footer>
+</main>
+</div>
+<script id="node-math">
+"use strict";
+const Nodes = (() => {
+  const primes = [];
+  for(let p=3;p<=127;p+=2) if(primes.every(d => p%d)) primes.push(p);
+  primes.push(163);
+  function square(x,p) {
+    for(let i=1;i<=p/2;i++) if(i*i%p === x%p) return true;
+    return false;
+  }
+  function signs(p) { return [7,23].map(x => x===p ? 0 : square(x,p) ? 1 : -1); }
+  function scheduled(n,p,plan) {
+    const [a,b]=signs(p);
+    return p%8===3 && (plan==="quarter" || (plan==="union" && (a===1 || b===1)) ||
+      (plan==="pair" && (n===3 ? a : b)===1));
+  }
+  function form(n,t) {
+    let a=n**3+6*n, b=3*n*n+2;
+    if(t) [a,b]=[3*a+4*b,2*a+3*b];
+    return {a,b,coeff:[-8*a,-32*b,-20*a,0,10*a,8*b,a]};
+  }
+  // Encode x+y√d as x+py. Build root multiplicities independently in each field.
+  function fields(p) {
+    let d=2;
+    while(square(d,p)) d++;
+    const first=new Uint8Array(p), second=new Uint8Array(p*p);
+    for(let x=0;x<p;x++) {
+      first[x*x%p]++;
+      for(let y=0;y<p;y++) second[(x*x+d*y*y)%p+p*(2*x*y%p)]++;
+    }
+    return {first,second,d};
+  }
+  function initial(p,form,{first,second,d}) {
+    const f=form.coeff.map(c => (c%p+p)%p);
+    // Evaluate the binary sextic at [1:0] before looping over finite points.
+    let one=first[f[6]], two=second[f[6]];
+    let r=Number(f[6]===0), s=r;
+    for(let y=0;y<p;y++) for(let x=0;x<p;x++) {
+      let a=0, b=0;
+      for(let j=6;j>=0;j--) {
+        const c=(a*x+b*y*d+f[j])%p;
+        b=(a*y+b*x)%p;
+        a=c;
+      }
+      if(!y) { one+=first[a]; if(!a) r++; }
+      two+=second[a+p*b];
+      if(!a && !b) s++;
+    }
+    // Here all cycle lengths divide 4. The archive instead uses polynomial gcds.
+    const cycles=[...Array(r).fill(1),...Array((s-r)/2).fill(2),...Array((6-s)/4).fill(4)];
+    const trace=p+1-one;
+    return {...form,one,two,trace,B:(trace*trace+two-p*p-1)/2,cycles};
+  }
+  function series(p,row) {
+    const prime=BigInt(p), s=BigInt(row.trace);
+    const poly=[1n,-s,BigInt(row.B),-prime*s,prime*prime];
+    const traces=[4n];
+    for(let k=1;k<=24;k++) {
+      let v=k<=4 ? -BigInt(k)*poly[k] : 0n;
+      for(let j=1;j<=4 && j<k;j++) v-=poly[j]*traces[k-j];
+      traces.push(v);
+    }
+    return Array.from({length:12},(_,i) => {
+      const k=i+1, q=prime**BigInt(k);
+      const cycles=[];
+      for(const size of row.cycles) {
+        const length=k%size===0 ? 1 : k%2===0 ? 2 : size;
+        for(let j=0;j<size;j+=length) cycles.push(length);
+      }
+      const singles=cycles.filter(v=>v===1).length, swaps=cycles.filter(v=>v===2).length;
+      const f=1+singles*(singles-1)/2+swaps;
+      const B=(traces[k]*traces[k]-traces[2*k])/2n, correction=q*BigInt(f);
+      return {k,q,cycles,singles,swaps,f,bit:Number(f===4),B,correction,
+        count:q+1n-traces[k],total:1n+q*q+B+correction};
+    });
+  }
+  const cache=new Map();
+  function pair(n,p) {
+    if(![3,5].includes(n) || !primes.includes(p) || p===n*n-2) throw RangeError("Unavailable prime or pair");
+    const key=n+"/"+p;
+    if(!cache.has(key)) {
+      const field=fields(p);
+      const records=[0,1].map(t=>initial(p,form(n,t),field));
+      cache.set(key,records.map(r=>({...r,values:series(p,r)})));
+    }
+    return cache.get(key);
+  }
+  function audit(a,b,sign) {
+    const columns=v=>[v.count,v.B,BigInt(v.f),v.correction,v.B+BigInt(sign)*v.correction];
+    const left=columns(a),right=columns(b);
+    return [left,right,left.map((x,j)=>x-right[j])];
+  }
+  return {primes,signs,scheduled,pair,audit,form};
+})();
+</script>
+<script id="node-view">
+"use strict";
+(() => {
+  const $=id=>document.getElementById(id);
+  const text=(id,value)=>{ $(id).textContent=value; };
+  const display=x=>String(x).replace("-","−");
+  const signed=x=>(x>0n ? "+" : "")+display(x);
+  const examples=[19,3,11,163];
+  const initial={n:3,p:19,k:1,plan:"pair",sign:1};
+  const state={...initial};
+  const prices={
+    none:"The receiver gets only the common smooth count. Every distinguishing bit is absent.",
+    pair:"Two of the four patterns need a reading for this pair. Scheduling them costs 1/8.",
+    union:"Three patterns need a reading for at least one pair. Reserving their union costs 3/16.",
+    quarter:"All four patterns get a reading. The last pattern costs an extra 1/16 and helps neither pair."
+  };
+  const buttons=document.querySelectorAll("[data-p],[data-n],[data-plan],[data-sign]");
+  function routes(v,i) {
+    let start=0,figure="";
+    for(const len of v.cycles) {
+      const x=start*50+25, span=(len-1)*50;
+      const color=len===1 ? "#066358" : len===2 ? "#99401e" : "#284e8c";
+      figure+='<rect x="'+(x-17)+'" y="6" width="'+(34+span)+'" height="34" rx="17" stroke="'+color+'" stroke-width="1.7" fill="none"/>';
+      for(let j=0;j<len;j++) figure+='<circle cx="'+(x+50*j)+'" cy="23" r="5.5" fill="'+color+'"/>';
+      start+=len;
+    }
+    return '<div class="route"><div class="spread"><h3>Curve '+(i?"B":"A")+'</h3><span class="mono">f = '+v.f+
+      '</span></div><svg viewBox="0 0 300 46" role="img" aria-label="Cycle lengths '+v.cycles.join(", ")+
+      '">'+figure+'</svg><p>'+v.singles+' fixed · '+v.swaps+(v.swaps===1 ? ' swap' : ' swaps')+
+      ' · '+(v.f-1)+(v.f===2 ? ' fixed pair' : ' fixed pairs')+'</p></div>';
+  }
+  function audit(rows,a,b) {
+    const plus=state.sign===1;
+    const label=plus ? "B + qf" : "B − qf";
+    const columns=["Curve points","Exterior B","Nodes f","qf",label];
+    const [x,y,d]=Nodes.audit(a,b,state.sign);
+    const tr=(head,tuple,format)=>'<tr><th scope="row">'+head+'</th>'+
+      tuple.map((v,j)=>'<td data-label="'+columns[j]+'"><span>'+format(v)+'</span></td>').join("")+"</tr>";
+    text("term",label);
+    $("counts").innerHTML=tr("A",x,display)+tr("B",y,display);
+    $("difference").innerHTML=tr("A − B",d,signed);
+    $("audit").dataset.wrong=String(!plus);
+    $("audit").className=a.q>1000000000n ? "big" : "";
+    const diff=signed(d[1])+(plus ? " + (" : " − (")+signed(d[3])+") = "+signed(d[4])+". ";
+    text("result",diff+(plus ? d[1]!==0n ? "The exterior and node differences cancel exactly." :
+      "Both terms agree separately at this setting." :
+      "Subtracting is a control with the wrong sign. It leaves the receiver above unchanged."));
+    $("routes").innerHTML=routes(a,0)+routes(b,1);
+    text("equations",rows.map((r,j)=>(j?"Curve B":"Curve A")+" uses (a, b) = ("+r.a+", "+r.b+").").join(" "));
+    text("base",rows.map((r,j)=>(j?"B":"A")+" has "+r.one+" points at degree one and "+r.two+" at degree two.").join(" "));
+  }
+  const pairSign=x=>x.map(s=>s===1 ? "+" : s===-1 ? "−" : "0").join("  ");
+  function calendar() {
+    const {n,p,plan}=state;
+    const signs=Nodes.signs(p);
+    const inside=p%8===3;
+    text("signs","At "+p+", the signs of 7 and 23 are "+pairSign(signs)+". "+
+      (inside ? "This prime lies inside the quarter." : "This prime lies outside the quarter.")+
+      (signs.includes(0) ? " Zero marks a prime excluded for the other pair." : ""));
+    text("price",prices[plan]);
+    for(const [j,ex] of examples.entries()) {
+      const pat=Nodes.signs(ex);
+      const book=Nodes.scheduled(n,ex,plan);
+      const here=inside && pairSign(signs)===pairSign(pat);
+      const button=$("cell"+j);
+      button.className=(book ? "paid " : "")+(here ? "here" : "");
+      button.setAttribute("aria-pressed",String(here));
+      button.innerHTML="<b>"+["Both pairs","Only n = 3","Only n = 5","Neither pair"][j]+
+        '</b><span class="mono">'+pairSign(pat)+" · "+(book?"reserved":"skip")+"</span>Try p = "+ex;
+    }
+  }
+  function update() {
+    const {n,p,k,plan}=state;
+    for(const button of buttons) {
+      const key=Object.keys(button.dataset)[0];
+      button.setAttribute("aria-pressed",String(String(state[key])===button.dataset[key]));
+    }
+    $("prime").innerHTML=Nodes.primes.filter(v=>v!==n*n-2).map(v=>"<option>"+v+"</option>").join("");
+    $("prime").value=String(p);
+    const rows=Nodes.pair(n,p),a=rows[0].values[k-1],b=rows[1].values[k-1];
+    const paid=Nodes.scheduled(n,p,plan);
+    const diff=a.bit!==b.bit;
+    text("field","p = "+p+" · k = "+k);
+    text("total",display(a.total));
+    $("total").className="mono "+(a.total>10n**25n ? "wide" : a.total>10n**10n ? "long" : "");
+    text("size","Field size q = "+p+"^"+k+" = "+a.q);
+    for(let j=0;j<12;j++) {
+      const button=$("degree"+j);
+      const left=rows[0].values[j].bit,right=rows[1].values[j].bit;
+      button.className=paid && left!==right ? "distinct" : "";
+      button.setAttribute("aria-pressed",String(k===j+1));
+      button.setAttribute("aria-label","Degree "+(j+1)+(paid ? ", A "+left+", B "+right : ", bits skipped"));
+      button.innerHTML="<span>"+(j+1)+"</span><b>"+(paid ? left+" "+right : "– –")+"</b>";
+    }
+    $("verdict").dataset.diff=String(paid && diff);
+    text("decision",!paid ? "Only the smooth count arrives" : diff ? "One bit separates the curves" : "The two bits agree");
+    text("why",!paid ? "The receiver cannot distinguish the surfaces. The audit below shows what a reservation would reveal." :
+      "A sends "+a.bit+" and B sends "+b.bit+". "+(diff ? "Try an even degree to erase the difference." :
+      k%2===0 && Nodes.scheduled(n,p,"pair") ? "Switch to an odd degree to recover the difference." :
+      "This prime gives matching bits at every degree."));
+    audit(rows,a,b);
+    calendar();
+  }
+  function select(key,value) {
+    state[key]=key==="plan" ? value : Number(value);
+    if(state.p===state.n*state.n-2) state.p=19;
+    update();
+  }
+  for(const button of buttons) {
+    const [key,value]=Object.entries(button.dataset)[0];
+    button.addEventListener("click",()=>select(key,value));
+  }
+  function attach(id,name,fn) {
+    const button=document.createElement("button");
+    button.id=name;
+    button.addEventListener("click",fn);
+    $(id).appendChild(button);
+  }
+  for(let j=0;j<12;j++) attach("ribbon","degree"+j,()=>select("k",j+1));
+  for(const [j,ex] of examples.entries()) attach("grid","cell"+j,()=>{
+    state.k=1;select("p",ex);$("ribbon").scrollIntoView({block:"center"});
+  });
+  $("prime").addEventListener("change",()=>select("p",$("prime").value));
+  $("reset").addEventListener("click",()=>{Object.assign(state,initial);update();});
+  update();
+})();
+</script>
+</body>
+</html>
