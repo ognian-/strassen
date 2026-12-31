@@ -4,3 +4,7 @@
 * Reprice decision paths for the hard receipt 4294983684 by the full dual deficits. Forecast a worst path that breaks seventeen even allowing more copies of a partition. Charge repeated or complementary addresses separately in the actual game. Test 18 against a dual conditional on compulsory tests, with the two old forced positions held and the 81-unit certificate as a control. Return a third flip of tip 0 at column 2 to the eleven-tip table. Check every winner under a bucket arrangement charging writes for **all** changed labelled scores rather than only changed receiver rows.
 
 After certifying the six-address fractional control, test how the adaptive lower bound responds to alternative simultaneous prices on the same board. A charging cut can cap each individual price at the worst required path sum. Expect a stronger fractional obstruction, leaving the full integrality question uncertain. Preserve the same hard receipt, all demand masks and simultaneous profile caps.
+
+## Returning the two cheaper triples to the graph
+
+The first greedy run ended with ten unplaced predecessors on one triple, 24 on the other. Try respecting constraints from the reporting dates before examining common historical destinations. Compare frontier degree, number of incoming observations, and deterministic spare usage. A minimal remaining frontier can still be infeasible. Forecast that the ten-predecessor case can be completed in 128 states. Require a replay on every physical edge, every report sequence and the named-code charges before changing that verdict.
