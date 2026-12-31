@@ -30,3 +30,7 @@ Three failure names enter at either minimum installation, although a single name
 ## Beyond the first three deadlines
 
 All four least installations with known damage keep **every** full-prefix distance with no damage message. This suggests still cheaper programs. Optimize the bill under just these uninterrupted prefixes, at one, two or unlimited messages. Check if protecting the first two, three and five dates already implies every prefix at those minima. Try to recover the price of selected schedules by putting back a single deleted date, with the unit-rotated origins treated consistently.
+
+## Beyond one missing attempt
+
+The one-hole test keeps the same minimum as all three original deadlines even under a hidden tap. Use the actual eight types of dates in the complements of the six masks. I predict a closed deletion count at each horizon from the two disjoint large masks and the two exceptional dates. Test all prefixes, all finite hole budgets through saturation, and the optimal hardware staircase. Try to prove that no second complete period is needed for the minimum number of holes.
