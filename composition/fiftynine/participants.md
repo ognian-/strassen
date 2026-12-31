@@ -45,3 +45,7 @@ The first component table, allowing exterior terms as arguments but no exterior 
 ## Time limits on physical returns
 
 The 211 independent cancellation directions on the three dates admit pairwise payments even integrally. Now bound the length of each closed excursion at the same three paid slots, permitting repetition. Before reading those results, predict at least one deadline where cancellation through both later slots works and independent pair transfers do not generate it. Keep the same signs, slots and physical calendar. Separate the cap per excursion and total work. As a control, retain every deadline up to the final rank plateau and test integer generation, including when ranks agree.
+
+## Directed visits to both debt openings
+
+All 150 ordered second openings of LVIII keep their original first-prefix law. First compare literal reversal from the 130- and 412-action programs. Then allow any directed prefix and any directed continuation on the single-signed-pair graph around the brief second loan. Predict some of the 95 missing pairs die even before a signed completion is requested. For the others try to pay a nonzero residual using the integral return groups on the actual prefix or suffix. Test a new visit carrying a loan over a change of fixed date. If only some of these modifications close, state exactly which restrictions each exclusion needs.
