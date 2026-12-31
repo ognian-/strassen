@@ -1,0 +1,47 @@
+con-leche: reading tpu.ndjson
+con-leche: parse done: 372819 fold records — the file's 372819, 0 built-in prelude records synthesised t=1490.6s (parse 1490.6s)
+con-leche: checking: 372819 declarations on 1 workers t=1490.6s
+con-leche: check 10000 (2%) t=1569.7s
+con-leche: check 20000 (5%) t=1737.4s
+con-leche: check 30000 (8%) t=1909.1s
+con-leche: check 40000 (10%) t=2066.6s
+con-leche: check 50000 (13%) t=2334.9s
+con-leche: check 60000 (16%) t=2553.3s
+con-leche: check 70000 (18%) t=2863.6s
+con-leche: check 80000 (21%) t=3480.4s
+con-leche: check 90000 (24%) t=3835.3s
+con-leche: check 100000 (26%) t=4210.1s
+con-leche: check 110000 (29%) t=4459.1s
+con-leche: check 120000 (32%) t=4776.2s
+con-leche: check 130000 (34%) t=5356.9s
+con-leche: check 140000 (37%) t=5813.3s
+con-leche: check 150000 (40%) t=6273.2s
+con-leche: check 160000 (42%) t=6613.8s
+con-leche: check 170000 (45%) t=7117.3s
+con-leche: check 180000 (48%) t=7795.4s
+con-leche: check 190000 (50%) t=8283.0s
+con-leche: check 200000 (53%) t=8920.0s
+con-leche: check 210000 (56%) t=9269.2s
+con-leche: check 220000 (59%) t=9417.5s
+con-leche: check 230000 (61%) t=9573.3s
+con-leche: check 240000 (64%) t=9716.3s
+con-leche: check 250000 (67%) t=9886.8s
+con-leche: check 260000 (69%) t=10029.0s
+con-leche: check 270000 (72%) t=10151.9s
+con-leche: check 280000 (75%) t=10341.2s
+con-leche: check 290000 (77%) t=10467.0s
+con-leche: check 300000 (80%) t=10588.2s
+con-leche: check 310000 (83%) t=10771.5s
+con-leche: check 320000 (85%) t=10950.0s
+con-leche: check 330000 (88%) t=11122.7s
+con-leche: check 340000 (91%) t=11260.4s
+con-leche: check 350000 (93%) t=11442.8s
+con-leche: check 360000 (96%) t=11629.9s
+con-leche: check 370000 (99%) t=11776.8s
+con-leche: check done: 372819 declarations t=11821.9s (check 10331.2s)
+con-leche: done: parse 1490.6s, check 10331.2s, 1 worker t=11821.9s
+con-leche: stats: phases: parse 1490.6s (index 139.0s), check 10331.2s
+con-leche: stats: check (one worker): 10331.212s wall, 1 worker, 372819 records, busy 10308.591s (99.7%)
+con-leche: stats: slowest checks: 13.688s def ZMod.ringEquiv (#76997)
+con-leche: stats: peak RSS 6.64 GiB
+con-leche: accepted 372819 declarations (--verified)
