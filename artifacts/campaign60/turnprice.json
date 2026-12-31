@@ -1,0 +1,88 @@
+{
+  "panels": [
+    {
+      "checked": 153,
+      "gain_below": 80,
+      "gain_until": "1/16",
+      "installed": 18,
+      "losses": 2,
+      "missed": 0,
+      "squared_slopes": [
+        "0"
+      ]
+    },
+    {
+      "checked": 136,
+      "gain_below": 77,
+      "gain_until": "1/500",
+      "installed": 17,
+      "losses": 2,
+      "missed": 1,
+      "squared_slopes": [
+        "0",
+        "9/134",
+        "18/67"
+      ]
+    },
+    {
+      "checked": 120,
+      "gain_below": 73,
+      "gain_until": "1/500",
+      "installed": 16,
+      "losses": 2,
+      "missed": 2,
+      "squared_slopes": [
+        "0",
+        "3/25",
+        "12/25"
+      ]
+    },
+    {
+      "checked": 105,
+      "gain_below": 96,
+      "gain_until": "1/500",
+      "installed": 15,
+      "losses": 2,
+      "missed": 3,
+      "squared_slopes": [
+        "0",
+        "9/50",
+        "18/25"
+      ]
+    },
+    {
+      "checked": 91,
+      "gain_below": 90,
+      "gain_until": "1/500",
+      "installed": 14,
+      "losses": 2,
+      "missed": 4,
+      "squared_slopes": [
+        "0",
+        "14/55",
+        "10/11",
+        "56/55"
+      ]
+    },
+    {
+      "checked": 12,
+      "gain_below": 52,
+      "gain_until": "1/500",
+      "installed": 12,
+      "losses": 1,
+      "missed": 5,
+      "squared_slopes": [
+        "0",
+        "17/66",
+        "34/33",
+        "127/110",
+        "2"
+      ]
+    }
+  ],
+  "tilt": {
+    "beta": "24609/50000000",
+    "necessary_squared": "43999989/87999967310678",
+    "sufficient_squared": "5000000605602881/10000000000000000000000"
+  }
+}
