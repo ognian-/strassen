@@ -15,3 +15,7 @@ With $e$ known erasures and $f$ substitutions of entire vectors, try $3+e+2f$ ca
 ## After two readings
 
 One mixed reading costs 14 and two cost 10 on the signed board. A third might still pay. Predict the global minimum is at least eight and that at equal total cost normalized noise may distinguish two sets of purchases. Test the cheap coordinate-only case by reading which signed Fano products can survive a simultaneous loss.
+
+## Repeatable coordinate instruments
+
+After identifying the 210 minimal disagreement sets as 105 stars with a perfect matching on the remaining vertices and their complements, price every required distance $h$. Repeating every edge once buys distance nine at cost 21 actions. Try writing $h=9q+r$ and **subtract** $q$ from every edge weight before seeking lower bounds. I predict that some residuals use the extra slack on complement masks and hence beat simply appending an intact small kit. The control is the price with all weights binary. Check the first move returning from that larger population to the three mixed integer actions.
