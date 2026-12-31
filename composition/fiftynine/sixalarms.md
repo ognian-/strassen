@@ -1,0 +1,9 @@
+# LIX · Which of the five warnings should split?
+
+Use the [warning proof](../campaign59_alarms.md) and [original physical menus](../campaign59_calendar.md), all 31 losses and the eight compulsory letters, at end three. Price a deterministic first warning per board with no extra counts. Choose all first moves before learning any extra information. The actual losses are then available before choosing the second moves. Require the optimal rates simultaneously at all three dates.
+
+The five warning classes at the tight early-base-two law are forced by a weighted equality. I predict that if we are allowed just one split, it must separate $a$ from $b$. On the first move use only the event of starting with 4 or 12. On this side $a$ and either $d$ or $e$ cannot keep the same second prefix. On the other side $u$ conflicts with $c,d,f$. A single exceptional prefix that can serve $e,u$ prevents silently adding $e$ to this last set.
+
+Compare the tight law to one moving all $b$ mass to $a$ and merging whichever of $de,fv$ remains hidden. Evaluate the increase of a conditional entropy lower bound **relative to the tight channel at the same slope**. An absolute bound on the second information can lose the effect near one end of the bracket. Keep the two alternative splits separate. As a control, retain $b$ and merge both other pairs. Preliminary point estimates suggested this last lower test falls below the tight channel. Certify the signs on the whole active interval and compare with the original five-warning obstruction. Check all physical menus before making the inference.
+
+Return the surviving candidate to an actual sender with access to a single count, then price the precision of that count. Compare supplying the whole count, a growing but sublogarithmic number of bits, and no statistics. A proof with a shared message would still leave open the first-move experiment without that message.
