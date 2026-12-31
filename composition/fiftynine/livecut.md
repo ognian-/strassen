@@ -1,0 +1,3 @@
+# LIX · A compatible downstream interaction
+
+Refine [the local-degree prediction](capsule.md) on the [unchanged LIV component](../campaign54_maskreplay.md). At each read site split a potential mixed support into incoming blockers and downstream coefficients. Predict the largest correction needs three blockers. Try combining them with a further nonconstant downstream marginal on that same site. For the [two physical cubes](../campaign55_contingent.md) optimize the available fourth differences first using a fixed menu rank and then the observed list itself, testing every script on the actual incoming list. Return the price of forgetting each list class to this contrast.
