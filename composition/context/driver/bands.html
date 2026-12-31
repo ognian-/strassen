@@ -1,0 +1,948 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Two points, one hidden clock · Geometry of Context</title>
+<style>
+:root{
+ --paper:#f6f5ef;--sheet:#fffefa;--ink:#172e32;--muted:#52666b;--line:#d7ddd7;--green:#066358;
+ --wash:#e0f2e7;--night:#112931;--mint:#84efc2;--darkline:#365156;--peach:#ffbf88;
+ --mono:"SFMono-Regular",Consolas,"Liberation Mono",monospace;
+ --serif:"Iowan Old Style",Palatino,"Palatino Linotype",Georgia,serif
+}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.49 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+::selection{background:#b3f6da;color:#15242b}
+a,summary{color:var(--green);text-underline-offset:.2em}
+button,input{font:inherit;color:inherit;accent-color:var(--green)}
+button,summary,input,label{cursor:pointer}
+button{border:0;background:transparent;padding:0;touch-action:manipulation}
+button:active{transform:translateY(1px)}
+:focus-visible{outline:3px solid #d47932;outline-offset:3px}
+p,h1,h2,h3,figure{margin:0}
+h1,h2{font-family:var(--serif);font-weight:500;line-height:1.04;letter-spacing:-.043em}
+h1{font-size:clamp(2.55rem,5.1vw,4.6rem)}
+h2{font-size:clamp(1.7rem,2.7vw,2.25rem)}
+h3,summary{font-size:1.02rem;line-height:1.35;font-weight:650}
+code,.mono{font-family:var(--mono)}
+code{overflow-wrap:anywhere}
+svg{display:block;max-width:100%}
+.shell{max-width:1180px;width:92%;margin:auto}
+.row,nav,.brand,.choice,label,.spread{display:flex;align-items:center;gap:12px}
+.row,.spread,nav{flex-wrap:wrap}
+.spread,nav{justify-content:space-between}
+.brand{font-weight:680;letter-spacing:-.026em}
+nav,footer{padding:15px 0}
+nav{min-height:72px;border-bottom:1px solid var(--line)}
+.pill{display:inline-flex;align-items:center;gap:9px;font-weight:600;font-size:.925rem;padding:9px 14px;border-radius:10px;border:1px solid var(--line)}
+.pill:hover{background:#e8ebe4}
+.intro{padding:clamp(1.5rem,3vw,2.3rem) 0}
+.intro p{font-size:clamp(1rem,1.35vw,1.12rem);color:var(--muted);max-width:815px;margin-top:12px;line-height:1.55}
+.intro em{color:var(--green);font-weight:400}
+.label{font-size:.74rem;line-height:1.35;font-weight:690;letter-spacing:.11em;text-transform:uppercase}
+.label i{text-transform:none}
+.hint,footer{font-size:.9rem;color:var(--muted);line-height:1.55}
+.hero{display:grid;grid-template-columns:minmax(0,1.84fr) minmax(346px,1fr);gap:20px}
+.stage,.sheet{border-radius:20px;min-width:0;padding:clamp(17px,2.2vw,27px)}
+.sheet{border:1px solid var(--line);background:var(--sheet)}
+.stage{display:flex;flex-direction:column;background:var(--night);color:var(--sheet)}
+.stage .label{color:#abc6c8}
+.stage .hint{color:#c6d9db}
+.stage h2{font-size:clamp(2rem,4vw,3.5rem);color:var(--mint);margin:7px 0}
+.stage h2[data-miss=true]{color:var(--peach)}
+#estimate{font:500 clamp(1.25rem,2.5vw,2.1rem)/1.2 var(--mono);letter-spacing:-.055em}
+#verdict{gap:7px 15px}
+#verdict>div:last-child{text-align:right}
+#verdict p{margin-top:5px}
+#figure{flex:1;display:grid;align-content:center}
+#plot svg{width:100%;margin:12px 0 0}
+.spacing{display:grid;grid-template-columns:30% repeat(3,1fr);gap:0;align-items:center;margin-bottom:12px}
+.spacing button{margin:0 auto;width:90%;max-width:103px;padding:8px 0;font:600 1rem var(--mono);color:var(--sheet);border:1px solid #587378;border-radius:9px}
+.spacing button:hover{border-color:var(--mint)}
+.spacing [aria-pressed=true]{background:var(--mint);color:var(--night);border-color:transparent}
+#diagnosis{border-top:1px solid var(--darkline);padding-top:13px;min-height:4.15em}
+#diagnosis b{color:var(--mint)}
+.controls{display:grid;gap:17px}
+.mobile{display:none}
+.choice{background:#e8eae4;border-radius:10px;padding:4px;gap:2px;max-width:100%;margin-top:7px}
+.choice button{padding:8px 2px;font-size:.88rem;font-weight:610;border-radius:7px;color:var(--muted);flex:1}
+.choice [aria-pressed=true]{background:var(--sheet);color:var(--ink);box-shadow:0 1px 5px #142b311a}
+.choice button:hover:not([aria-pressed=true]){background:#dce1db}
+.modes{display:grid;gap:6px;margin-top:8px}
+.modes button{display:flex;align-items:center;gap:13px;padding:8px 12px;border:1px solid var(--line);border-radius:11px;text-align:left;line-height:1.25}
+.modes button:hover{border-color:var(--green)}
+.modes [aria-pressed=true]{background:var(--wash);border-color:var(--green)}
+.modes svg{width:66px;flex-shrink:0;stroke:var(--green);fill:none;stroke-width:1.45}
+.modes b{font-size:.95rem;font-weight:640;display:block}
+.modes small{display:block;color:var(--muted);margin-top:3px}
+.check{margin-top:10px;gap:8px;font-size:.9rem;font-weight:560}
+input[type=checkbox]{width:19px;height:19px;margin:0;flex-shrink:0}
+.experiments{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin:17px 0 28px}
+.experiments button{display:flex;text-align:left;align-items:baseline;gap:11px;border:1px solid var(--line);border-radius:13px;padding:13px 15px}
+.experiments button:hover{border-color:var(--green);background:var(--sheet)}
+.experiments b{display:block;color:var(--green);font-weight:650;margin-bottom:3px}
+.experiments .mono{color:var(--green);font-size:.86rem}
+.experiments .hint{display:block}
+.panel{margin:20px 0}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.panel h2{margin-bottom:13px}
+.panel p+p,details p{margin-top:.65em}
+.panel h3{margin:12px 0 6px}
+.inset{background:#f1f3eb;padding:19px;border-radius:14px;min-width:0}
+.inset .label{color:var(--green)}
+#share{font-size:clamp(1.3rem,2.5vw,2rem);letter-spacing:-.04em;margin-top:7px}
+#bar{height:13px;background:#d3dcd4;border-radius:10px;margin:11px 0 9px;overflow:hidden}
+#part{height:100%;background:var(--green)}
+#budget{width:145px;max-width:42vw}
+#n{font-weight:600;min-width:44px;color:var(--green)}
+table{width:100%;border-collapse:collapse;font-size:.91rem;margin:14px 0}
+th,td{text-align:right;padding:10px 9px;border-bottom:1px solid var(--line)}
+thead th{font-weight:600;color:var(--muted);font-size:.85rem}
+th:first-child{text-align:left}
+tbody th{font-weight:580}
+td{font-family:var(--mono)}
+tr.current{background:var(--wash)}
+details{border-top:1px solid var(--line);padding-top:14px;margin-top:14px}
+.formula{padding:10px 14px;background:#f1f3eb;border-radius:9px;margin:9px 0;font:1rem/1.65 var(--mono);overflow-wrap:anywhere}
+footer{padding:7px 0 34px}
+@media(max-width:900px){
+ .hero{grid-template-columns:minmax(0,1.45fr) 326px;gap:12px}
+ .stage,.sheet{padding:17px}
+ .controls{gap:12px}
+ .split{gap:14px}
+ .experiments{gap:8px}
+ .experiments button{padding:11px;gap:6px}
+ .modes button{padding:8px}
+ #estimate{font-size:1.25rem}
+ .hint{font-size:.87rem}
+}
+@media(max-width:765px){
+ h1{text-wrap:balance}
+ .shell{max-width:615px}
+ .hero,.split,.experiments{grid-template-columns:minmax(0,1fr)}
+ .intro{padding:18px 0}
+ .brand{gap:6px;font-size:.93rem}
+ nav{min-height:56px;padding:10px 0}
+ nav .hint{display:none}
+ nav svg{width:35px}
+ .controls{grid-template-columns:1fr 1fr;gap:15px}
+ .controls>div:nth-of-type(n+3){grid-column:1/-1}
+ .mobile{display:flex;grid-column:1/-1;align-items:center;gap:9px;justify-content:space-between;font-size:.81rem;padding:9px 10px;background:var(--night);color:var(--sheet);border-radius:8px;position:sticky;top:5px;z-index:1}
+ .mobile a{color:var(--mint);white-space:nowrap}
+ .experiments{margin:13px 0}
+ .experiments button{padding:11px 14px;gap:10px}
+ #diagnosis{min-height:0}
+ th,td{padding:9px 4px}
+}
+@media(max-width:565px){
+ .controls{display:flex;flex-direction:column;gap:11px}
+ .stage,.sheet{border-radius:15px;padding:15px}
+ .modes{gap:5px}
+ .modes button{gap:12px;padding:6px 9px}
+ .modes svg{width:54px}
+ .modes b{font-size:.90rem}
+ .modes small{font-size:.8rem}
+ .choice button{padding:10px 3px}
+ .stage h2{font-size:1.85rem}
+ #estimate{font-size:1.2rem}
+ .spacing .label{letter-spacing:.04em}
+ .spacing button{font-size:.94rem;padding:11px 0}
+ .stage .label{font-size:.68rem}
+ .inset{padding:14px}
+}
+@media(max-width:765px){
+ table,tbody,tr,th,td{display:block}
+ thead{position:absolute;height:1px;width:1px;overflow:hidden;clip-path:inset(50%)}
+ tr{padding:9px 8px;border-top:1px solid var(--line)}
+ th,td{border:0;padding:2px}
+ td{display:flex;align-items:center;justify-content:space-between;gap:7px}
+ td:before{content:attr(data-label);font:.83rem system-ui,sans-serif;color:var(--muted)}
+}
+@media(max-width:380px){
+ #verdict{display:grid;grid-template-columns:minmax(0,1fr) auto}
+ #verdict>div:last-child{font-size:.8rem}
+ #estimate{font-size:1rem}
+ .stage h2{font-size:1.5rem}
+ .stage .hint{font-size:.81rem}
+ .stage .label{font-size:.63rem}
+}
+</style>
+</head>
+<body>
+<div class="shell">
+<nav aria-label="Experiment">
+  <div class="brand">
+    <svg viewBox="0 0 54 40" width="49" aria-hidden="true" fill="none" stroke-width="2.6">
+      <circle cx="20" cy="20" r="16" stroke="#087666"/><circle cx="35" cy="20" r="14" stroke="#182f35"/>
+      <circle cx="15" cy="16" r="3" fill="#087666"/><circle cx="38" cy="24" r="3" fill="#182f35"/>
+    </svg>
+    Geometry of Context
+  </div>
+  <div class="row"><span class="hint">Population quadrature · 54 records</span>
+    <button class="pill" id="reset">↺ &nbsp; Reset</button>
+  </div>
+</nav>
+<main>
+<header class="intro">
+  <h1>Two points, one <em>hidden clock</em></h1>
+  <p>A clock sets the size of a ball. You get one bit when you ask whether both points are close to its centre. Can three settings of the same sensor tell you which clock shift happened?</p>
+</header>
+<noscript>Enable JavaScript to explore the population readings stored in this file. All calculations run locally.</noscript>
+<section class="hero" aria-label="Clock experiment" id="experiment">
+  <section class="stage">
+    <div class="spread" aria-live="polite" id="verdict">
+      <div>
+        <div class="label">Nearest clock shift</div>
+        <h2 id="decision"></h2>
+        <span class="hint" id="match"></span>
+      </div>
+      <div>
+        <div class="label">Estimated <i>c</i></div>
+        <p id="estimate"></p>
+        <p class="hint" id="target"></p>
+      </div>
+    </div>
+    <figure id="figure">
+      <div id="plot"></div>
+      <figcaption class="spacing" role="group" aria-label="Threshold spacing h">
+        <span class="label">Spacing <i>h</i></span>
+        <button data-k="8">2⁻⁸</button>
+        <button data-k="12">2⁻¹²</button>
+        <button data-k="16">2⁻¹⁶</button>
+      </figcaption>
+    </figure>
+    <p class="hint" id="diagnosis"></p>
+  </section>
+  <div class="sheet controls">
+    <p class="mobile"><span id="mini"></span><a href="#experiment">↑ Plot</a></p>
+    <div>
+      <h3 id="clock">Actual clock shift</h3>
+      <div class="choice" role="group" aria-labelledby="clock">
+        <button data-law="weight">Weighting</button><button data-law="time">Time</button><button data-law="selected">Selection</button>
+      </div>
+    </div>
+    <div>
+      <h3 id="dimension">Ball dimension</h3>
+      <div class="choice" role="group" aria-labelledby="dimension">
+        <button data-d="4">4</button><button data-d="5">5</button><button data-d="6">6</button>
+      </div>
+    </div>
+    <div>
+      <h3 id="restart">What do you keep for the second look?</h3>
+      <div class="modes" role="group" aria-labelledby="restart">
+        <button data-mode="point">
+          <svg viewBox="0 0 68 36" aria-hidden="true">
+            <circle cx="34" cy="18" r="16"/><circle cx="39" cy="13" r="5.6"/><circle cx="39" cy="13" r="2.6" fill="#066358"/>
+          </svg>
+          <span><b>Same point</b><small>Check the very same location twice</small></span>
+        </button>
+        <button data-mode="shared">
+          <svg viewBox="0 0 68 36" aria-hidden="true">
+            <circle cx="34" cy="18" r="16"/><circle cx="39" cy="13" r="2.6" fill="#066358"/><circle cx="28" cy="22" r="2.6" fill="#066358"/>
+          </svg>
+          <span><b>Same scale</b><small>Two fresh points inside one ball</small></span>
+        </button>
+        <button data-mode="fresh">
+          <svg viewBox="0 0 68 36" aria-hidden="true">
+            <circle cx="17" cy="18" r="15"/><circle cx="51" cy="18" r="11"/><circle cx="21" cy="13" r="2.6" fill="#066358"/><circle cx="47" cy="21" r="2.6" fill="#066358"/>
+          </svg>
+          <span><b>Fresh scale</b><small>Restart the clock for each point</small></span>
+        </button>
+      </div>
+    </div>
+    <div>
+      <h3 id="gain">Gain on the three readings</h3>
+      <div class="choice" role="group" aria-labelledby="gain">
+        <button data-gain="unit">1×</button><button data-gain="flat">0.73×</button><button data-gain="drift">Drift</button>
+      </div>
+      <label class="check"><input type="checkbox" id="calibrate">Correct with two reference channels</label>
+    </div>
+  </div>
+</section>
+<div class="experiments" role="group" aria-label="Suggested experiments">
+  <button data-try="bias"><span class="mono">01</span><span><b>Find a wrong answer ↗</b><span class="hint">Start with time at 2⁻⁸. Move to 2⁻¹². What changed in the two bands?</span></span></button>
+  <button data-try="cost"><span class="mono">02</span><span><b>Move the restart ↗</b><span class="hint">Keep the spacing fine. Compare all three chances of a hit below.</span></span></button>
+  <button data-try="gain"><span class="mono">03</span><span><b>Break the calibration ↗</b><span class="hint">Add 10 parts per million at 2h, then use both references to repair the reading.</span></span></button>
+</div>
+<section class="sheet panel">
+  <div class="split">
+    <div>
+      <h2>The same point hides the scale</h2>
+      <p>Let <i>S</i> be the ball’s squared radius. At threshold <i>h</i>, let <i>p</i> be the chance that one uniform point has squared distance at most <i>h</i>, given <i>S</i>. Every protocol has the same chance <i>H</i> of a hit on its first look.</p>
+      <p>Rechecking the point gives <i>H</i> again for two hits. Starting over gives <i>H</i>². Two fresh points in one ball give the average of <i>p</i>². Subtracting <i>H</i>² reveals exactly how much <i>p</i> varies across balls.</p>
+    </div>
+    <div class="inset">
+      <div class="label">Share of hit variance due to scale</div>
+      <div id="share" class="mono"></div>
+      <div id="bar"><div id="part"></div></div>
+      <p id="split" class="hint"></p>
+      <p class="hint" id="limit"></p>
+    </div>
+  </div>
+  <details>
+    <summary>Why does the share depend on dimension?</summary>
+    <p>Write <i>b</i> for half the dimension. The conditional chance is <code>p = min(1, (h/S)ᵇ)</code>. Let <i>H</i><sub>e</sub> be the mean with exponent <i>e</i>. The share is the correlation between the two fresh hit bits in one ball.</p>
+    <div class="formula">ρ = (H<sub>2b</sub> − H<sub>b</sub>²) / [H<sub>b</sub>(1 − H<sub>b</sub>)]</div>
+    <p>For a scale law with <code>F(s) = A s<sup>α</sup>(1 − cs + O(s²))</code> near zero, <i>α</i> = 5/2, integration gives <code>H<sub>e</sub>(h) = h<sup>e</sup>(1 + e ∫<sub>h</sub>¹ F(s)s<sup>−e−1</sup> ds)</code>. Above α the leading term is <code>A e h<sup>α</sup>/(e − α)</code>. At equality it is <code>A α h<sup>α</sup> log(1/h)</code>. Below α it is a positive constant times <code>h<sup>e</sup></code>.</p>
+    <p>Thus ρ tends to zero in dimensions four and five, even where the second placement improves the sample cost. In dimension six the two leading powers match and their ratio tends to 2/7.</p>
+  </details>
+</section>
+<section class="sheet panel" id="costs">
+  <div class="spread">
+    <h2>How rare is one hit?</h2>
+    <label for="budget">Trials at h <input type="range" min="3" max="30" value="12" id="budget"><span class="mono" id="n"></span></label>
+  </div>
+  <p class="hint" id="context"></p>
+  <table aria-label="Chance of both points passing at h, before gain">
+    <thead><tr><th scope="col">Second look</th><th scope="col">Hit probability</th><th scope="col">Expected hits</th><th scope="col">No hits</th><th scope="col">Fixed accuracy</th></tr></thead>
+    <tbody id="counts"></tbody>
+  </table>
+  <p id="costText"></p>
+  <p class="hint">A hit means both checks pass. The first three numbers use the population probability <i>P</i> before gain, <i>NP</i> and <i>(1 − P)ᴺ</i> for independent trials. No samples were drawn here. A single hit cannot resolve a small difference between bands.</p>
+  <details>
+    <summary>What the rate theorem covers</summary>
+    <p>These are asymptotic orders for estimating <i>c</i> to fixed small error and fixed confidence over a class of scale laws. Settings are exact and at most <i>4h</i>. The expansion above holds on a common interval, <i>A</i> is bounded above and away from zero, <i>c</i> is bounded and the remainder has a uniform quadratic bound. The class includes the written lower-bound controls. The theorem gives no finite sample guarantee for these three clocks.</p>
+    <p>With a single point the cost grows as <i>h</i><sup>−5</sup>, <i>h</i><sup>−9/2</sup>(1 + log(1/<i>h</i>)) and <i>h</i><sup>−9/2</sup> in dimensions four, five and six respectively. Two independent placements per scale attain <i>h</i><sup>−9/2</sup> in all three, matching direct scale observation. Multiply each by <i>h</i><sup>−2</sup> for error of order <i>h</i>.</p>
+    <p>Two independent restarts with both answers kept have the single-point order. Keeping only their joint hit at one common threshold costs more, as derived below. No rate here includes gain correction or the cost of extra reference measurements.</p>
+  </details>
+  <details>
+    <summary>What does discarding the two individual answers cost?</summary>
+    <p>Here is an extra deduction for the fresh-scale control. Use one common threshold <i>y</i> for the two independent draws and keep only their joint hit. Its probability is <i>P = H(y)²</i>. The fixed-accuracy order is <i>h</i><sup>−7</sup> in every dimension shown. For accuracy of order <i>h</i> the order is <i>h</i><sup>−9</sup>.</p>
+    <p><b>Upper bound.</b> Use the square root of the empirical joint frequency at each setting. Its mean squared error for <i>H</i> is at most the variance of the frequency divided by <i>P</i>, hence at most 1/<i>N</i>. The two bands need errors in <i>H</i> of order <i>h</i><sup>7/2</sup> or <i>h</i><sup>9/2</sup>, respectively. Markov’s inequality on squared error gives the claimed budgets for fixed confidence.</p>
+    <p><b>Lower bound.</b> Use the two control pairs from the <a href="../../campaign59_shortbands.md">compensation proof</a>. At fixed accuracy, for every permitted <i>y ≤ 4h</i>, the difference in <i>H</i> is a constant times <i>y</i><sup>7/2</sup>. For shrinking error the difference vanishes above <i>h</i>. Below it the absolute difference is</p>
+    <div class="formula">b A y<sup>b</sup> ∫<sub>y</sub><sup>h</sup> s<sup>5/2−b</sup>(h−s) ds = O(h<sup>9/2</sup>).</div>
+    <p>In both cases <i>H₁/H₀</i> stays bounded at positive thresholds with a difference, and <i>H₀</i> there tends uniformly to zero. The one-bit chi-square divergence is</p>
+    <div class="formula">(H₁ − H₀)² (1 + H₁/H₀)² / (1 − H₀²).</div>
+    <p>It is thus at most a constant times <i>h</i><sup>7</sup> or <i>h</i><sup>9</sup>. With adaptive settings the conditional bound applies at each history. Iterating conditional expectation bounds the second moment of the likelihood ratio by (1 + this bound)<sup>N</sup>. At a small multiple of the indicated budget, total variation is below 1/2, so the two coefficients cannot be distinguished with success 3/4.</p>
+    <p>Even two different thresholds chosen in advance of each pair give the same fixed-accuracy lower bound if both are at most 4<i>h</i>. Put <i>d</i> = min(<i>b</i>, 5/2) and let <i>L</i> be the logarithmic factor in dimension five and 1 elsewhere. The baseline joint probability is at most of order <i>h</i><sup>2d</sup><i>L</i>². Each relative change is at most of order <i>h</i><sup>7/2−d</sup>/<i>L</i> by the fixed control. Multiplying the probability by the squared relative change again gives order at most <i>h</i><sup>7</sup>. For shrinking error with unrestricted unequal settings, one could instead let the second check always pass, recovering the single-point rate.</p>
+  </details>
+</section>
+<section class="sheet panel">
+  <h2>Read the two bands</h2>
+  <p id="gainText"></p>
+  <table aria-label="Selected population probabilities, gained readings and values used for subtraction">
+    <thead><tr><th scope="col">Setting</th><th scope="col">Probability P</th><th scope="col">Gain × P</th><th scope="col">Input Q</th><th scope="col">Band D</th></tr></thead>
+    <tbody id="readings"></tbody>
+  </table>
+  <p class="hint" id="bandText"></p>
+  <details>
+    <summary>How the clock is inferred</summary>
+    <p>The three changes to the clock share the exponent 5/2. Their next coefficients differ. Weighting by the scale gives 125/42, advancing time gives 25/6 and selecting with a fresh radius gives 65/12. The display reports the nearest of these three values, with no prior knowledge of the leading amplitude <i>A</i>.</p>
+    <p>For a repeated point, <i>Q</i> uses the reading directly with <i>e = b</i>. For two fresh points with shared scale, use <i>e = 2b</i>. For independent scales take the square root first and use <i>e = b</i>. A common gain becomes a common square-root factor in this last case.</p>
+    <div class="formula">D(y) = [Q(y) − 2<sup>−e</sup> Q(2y)] / y<sup>5/2</sup><br>
+      C<sub>i</sub> = ∫₁² u<sup>5/2+i−e−1</sup> du<br>
+      ĉ = C₀ [D(h) − D(2h)] / (h C₁ [2D(h) − D(2h)])</div>
+    <p>The first subtraction cancels every contribution from scales above 2<i>y</i> when the same gain applies. The ratio removes the leading amplitude. The remaining error is of order <i>h</i>. A smaller spacing reduces this bias but demands finer readings. The two bands share the middle setting, so drift there changes both subtractions in opposite directions.</p>
+  </details>
+  <details>
+    <summary>How two reference channels can remove drift</summary>
+    <p>Assume gain multiplies the population probability after the joint hit is formed. At each setting let all three channels share the same unknown gain <i>g</i>, which may change between settings. Use a same-point reference <i>R</i> and a fresh-scale reference <i>T</i> at that setting.</p>
+    <div class="formula">R = g H &nbsp;·&nbsp; T = g H²<br>H = T / R &nbsp;·&nbsp; g = R² / T</div>
+    <p>Divide the selected reading by this inferred gain before computing <i>Q</i>. A selected reference channel can double as one of the two measurements. Positive population frequencies suffice. Unequal gains across channels break the identity, and a finite trial with no fresh-scale hits cannot supply the division. Check the no-hit column before trying to pay for this correction.</p>
+    <p class="hint" id="references"></p>
+  </details>
+</section>
+<footer class="spread">
+  <span>Geometry of Context · Campaign LIX</span>
+  <span>Population quadrature · 96 nodes per rule · Offline</span>
+  <div class="row"><a href="../../campaign59_shortbands.md">Proof and assumptions</a><a href="../../../artifacts/campaign59/shortbands.json">Single points</a><a href="../../../artifacts/campaign59/doubleball.json">Paired points</a></div>
+</footer>
+</main>
+</div>
+<script type="application/json" id="shortbands">
+{
+  "bands": [
+    [4, "weight", 8, [2.6271362474069565e-05, 0.00010390936781823126, 0.00040907876115029964], 2.4294457682065485, 2.429445769145369, "weight"],
+    [4, "weight", 12, [1.047252236035029e-07, 4.1773508546898874e-07, 1.664352481871229e-06], 2.9311142378648833, 2.931114257756524, "weight"],
+    [4, "weight", 16, [4.111458550008549e-10, 1.6434437985883065e-09, 6.5673289524924035e-09], 2.9733049356122443, 2.973307345857498, "weight"],
+    [4, "time", 8, [2.1748717085164505e-05, 8.628707320775276e-05, 0.0003412244870349988], 3.411867049736108, 3.4118670518828766, "weight"],
+    [4, "time", 12, [8.622711693821526e-08, 3.442025792490488e-07, 1.3728231054973232e-06], 4.104860854102338, 4.10486090351377, "time"],
+    [4, "time", 16, [3.3807415014592395e-10, 1.3516062927456253e-09, 5.402520565150427e-09], 4.162714065404466, 4.162720053803689, "time"],
+    [4, "selected", 8, [3.331087021531878e-05, 0.00013051039048368187, 0.0005069787776022245], 4.365433111305027, 4.365433111668687, "time"],
+    [4, "selected", 12, [1.3505167294225593e-07, 5.374640620993123e-07, 2.134371334785424e-06], 5.326404838314324, 5.32640484614415, "selected"],
+    [4, "selected", 16, [5.324017742510807e-10, 2.1269238817694244e-09, 8.492518813748206e-09], 5.410863244732896, 5.410864214529454, "selected"],
+    [5, "weight", 8, [3.335948975053583e-06, 1.7130926723893916e-05, 8.72010302363852e-05], 2.437336885245804, 2.437336885307491, "weight"],
+    [5, "weight", 12, [4.473686341009712e-09, 2.3582613384437443e-08, 1.2365893435464394e-07], 2.931926084441384, 2.9319260841970594, "weight"],
+    [5, "weight", 16, [5.560526947576116e-12, 2.976947959998897e-11, 1.5886697620781215e-10], 2.9733579026094348, 2.97335790592278, "weight"],
+    [5, "time", 8, [2.345399700486802e-06, 1.2220251956199094e-05, 6.332010727353208e-05], 3.422802859687787, 3.4228028598274967, "weight"],
+    [5, "time", 12, [3.0258425098629293e-09, 1.6072643437220894e-08, 8.502279653844007e-08], 4.105974926363796, 4.105974925822751, "time"],
+    [5, "time", 16, [3.676721935730015e-12, 1.9777647154176948e-11, 1.0610396209304199e-10], 4.1627864944518675, 4.162786502302015, "time"],
+    [5, "selected", 8, [5.60429694902738e-06, 2.76580164485765e-05, 0.0001341562978913402], 4.380051217429976, 4.380051217454179, "time"],
+    [5, "selected", 12, [8.32700779003681e-09, 4.3047906064542904e-08, 2.2061035848282092e-07], 5.328023807784752, 5.328023807692696, "selected"],
+    [5, "selected", 16, [1.0937248888258434e-11, 5.790168235522842e-11, 3.0509346588394336e-10], 5.410969920414503, 5.410969921792026, "selected"],
+    [6, "weight", 8, [1.0237336042573364e-06, 5.693555861928497e-06, 3.162054422259956e-05], 2.4453813883988533, 2.4453813884031224, "weight"],
+    [6, "weight", 12, [1.0401075274833774e-09, 5.8477041162927065e-09, 3.2805529986254804e-08], 2.9327510756865505, 2.9327510756702537, "weight"],
+    [6, "weight", 16, [1.0276439955005514e-12, 5.803643596886716e-12, 3.275453382336082e-11], 2.9734118221406214, 2.9734118223680945, "weight"],
+    [6, "time", 8, [6.291459942200993e-07, 3.5304619325953315e-06, 1.990748165122119e-05], 3.4339527548992224, 3.433952754907682, "weight"],
+    [6, "time", 12, [6.317011419746889e-10, 3.5561070821588825e-09, 1.9989735362413102e-08], 4.107107038195298, 4.1071070381443535, "time"],
+    [6, "time", 16, [6.228660509288257e-13, 3.51855902539536e-12, 1.9865492244806235e-11], 4.162860359605543, 4.162860359739457, "time"],
+    [6, "selected", 8, [2.1699533723957993e-06, 1.155565413733136e-05, 6.0429972746375935e-05], 4.394964368664163, 4.394964368665954, "time"],
+    [6, "selected", 12, [2.385994083733994e-09, 1.3269520438864719e-08, 7.330281910666073e-08], 5.32966913651455, 5.329669136510273, "selected"],
+    [6, "selected", 16, [2.4040347897333866e-12, 1.3540292363607656e-11, 7.612736415351758e-11], 5.4110783310505495, 5.411078331241006, "selected"]
+  ],
+  "moments": {"weight": 2.930186209832312, "time": 4.1038109254470605, "selected": 5.325257648176892}
+}
+</script>
+<script type="application/json" id="doubleball">
+[
+  {
+    "dimension": 4,
+    "law": "weight",
+    "k": 8,
+    "paired": [4.6917679582200703e-07, 2.6066104788835615e-06, 1.435303650490967e-05],
+    "independent": [6.901844862439505e-10, 1.0797156720384474e-08, 1.673454328242639e-07],
+    "coefficient": 2.461556565609327,
+    "comparison": 2.4615565656101093,
+    "same_point": 2.4294457682065485,
+    "decision": "weight",
+    "miss": [0.9999479264518477, 0.9997947878748424, 0.9991961955142042]
+  },
+  {
+    "dimension": 4,
+    "law": "weight",
+    "k": 12,
+    "paired": [4.686488244759386e-10, 2.646171642554033e-09, 1.4917258474199024e-08],
+    "independent": [1.096737245880368e-14, 1.7450260163178332e-13, 2.77006918391092e-12],
+    "coefficient": 2.9344020182170847,
+    "comparison": 2.9344020182243136,
+    "same_point": 2.9311142378648833,
+    "decision": "weight",
+    "miss": [0.9999997910182016, 0.9999991671760007, 0.9999966862122946]
+  },
+  {
+    "dimension": 4,
+    "law": "weight",
+    "k": 16,
+    "paired": [4.585177796822043e-13, 2.5934289880780167e-12, 1.4666876336451632e-11],
+    "independent": [1.69040914084384e-19, 2.700907519118362e-18, 4.312980957024497e-17],
+    "coefficient": 2.9735196652594316,
+    "comparison": 2.9735196655937353,
+    "same_point": 2.9733049356122443,
+    "decision": "weight",
+    "miss": [0.9999999991781668, 0.9999999967157058, 0.9999999868800089]
+  },
+  {
+    "dimension": 4,
+    "law": "time",
+    "k": 8,
+    "paired": [2.813979836034469e-07, 1.5518961387150596e-06, 8.451975513030958e-06],
+    "independent": [4.730066948505265e-10, 7.445459002760085e-09, 1.1643415055229808e-07],
+    "coefficient": 3.4563763319692584,
+    "comparison": 3.456376331970269,
+    "same_point": 3.411867049736108,
+    "decision": "weight",
+    "miss": [0.9999567839638133, 0.9998289777497232, 0.999326003001443]
+  },
+  {
+    "dimension": 4,
+    "law": "time",
+    "k": 12,
+    "paired": [2.8365769102577223e-10, 1.600451706648532e-09, 9.009681599345428e-09],
+    "independent": [7.435115695476648e-15, 1.1847541556169773e-13, 1.8846432789873145e-12],
+    "coefficient": 4.10937257854741,
+    "comparison": 4.109372578559853,
+    "same_point": 4.104860854102338,
+    "decision": "time",
+    "miss": [0.9999998278294238, 0.9999993131952931, 0.9999972633634706]
+  },
+  {
+    "dimension": 4,
+    "law": "time",
+    "k": 16,
+    "paired": [2.777325895324164e-13, 1.5708050923446416e-12, 8.882615803051266e-12],
+    "independent": [1.1429413099688872e-19, 1.826839570589573e-18, 2.9187228456873295e-17],
+    "coefficient": 4.163008096141305,
+    "comparison": 4.163008096567938,
+    "same_point": 4.162714065404466,
+    "decision": "time",
+    "miss": [0.9999999993241295, 0.9999999972983583, 0.9999999892038415]
+  },
+  {
+    "dimension": 4,
+    "law": "selected",
+    "k": 8,
+    "paired": [1.0815716816407108e-06, 5.906752009795892e-06, 3.158033715048009e-05],
+    "independent": [1.109614074501812e-09, 1.7032962024203118e-08, 2.5702748093904586e-07],
+    "coefficient": 4.424982719953997,
+    "comparison": 4.4249827199546985,
+    "same_point": 4.365433111305027,
+    "decision": "time",
+    "miss": [0.9999344598312511, 0.9997448859710425, 0.999017622781946]
+  },
+  {
+    "dimension": 4,
+    "law": "selected",
+    "k": 12,
+    "paired": [1.1016722631621232e-09, 6.2109104031996435e-09, 3.491127827864208e-08],
+    "independent": [1.8238954364502063e-14, 2.888676180482934e-13, 4.5555409947537115e-12],
+    "coefficient": 5.3329621478690035,
+    "comparison": 5.332962147878342,
+    "same_point": 5.326404838314324,
+    "decision": "selected",
+    "miss": [0.9999997309983264, 0.9999989312827863, 0.9999957661686087]
+  },
+  {
+    "dimension": 4,
+    "law": "selected",
+    "k": 16,
+    "paired": [1.0795118102397475e-12, 6.105186437885299e-12, 3.451996785705621e-11],
+    "independent": [2.834516492256987e-19, 4.523805198841116e-18, 7.212287580186724e-17],
+    "coefficient": 5.411295162168845,
+    "comparison": 5.411295162440502,
+    "same_point": 5.410863244732896,
+    "decision": "selected",
+    "miss": [0.9999999989362759, 0.9999999957522575, 0.9999999830494823]
+  },
+  {
+    "dimension": 5,
+    "law": "weight",
+    "k": 8,
+    "paired": [3.5436891961337924e-07, 1.974596010228837e-06, 1.0888987421805833e-05],
+    "independent": [1.112855556416105e-11, 2.9346865041942276e-10, 7.604019674286964e-09],
+    "coefficient": 2.477213167763035,
+    "comparison": 2.4772131677639164,
+    "same_point": 2.437336885245804,
+    "decision": "weight",
+    "miss": [0.9999936824709695, 0.9999677127425625, 0.999836486926949]
+  },
+  {
+    "dimension": 5,
+    "law": "weight",
+    "k": 12,
+    "paired": [3.5176592493037787e-10, 1.9875370970568817e-09, 1.1217195471775621e-08],
+    "independent": [2.001386947773687e-17, 5.561396540398481e-16, 1.5291532045726138e-14],
+    "coefficient": 2.9359900127687633,
+    "comparison": 2.935990012780766,
+    "same_point": 2.931926084441384,
+    "decision": "weight",
+    "miss": [0.9999999914043932, 0.9999999548223104, 0.9999997638993268]
+  },
+  {
+    "dimension": 5,
+    "law": "weight",
+    "k": 16,
+    "paired": [3.4390814334465654e-13, 1.945291251891469e-12, 1.1002568998502256e-11],
+    "independent": [3.091945993472016e-23, 8.862219156541594e-22, 2.523871612941355e-20],
+    "coefficient": 2.9736233220696264,
+    "comparison": 2.973623322437255,
+    "same_point": 2.9733579026094348,
+    "decision": "weight",
+    "miss": [0.9999999999892228, 0.9999999999424064, 0.9999999996932686]
+  },
+  {
+    "dimension": 5,
+    "law": "time",
+    "k": 8,
+    "paired": [2.131322289287788e-07, 1.1801375168107506e-06, 6.436798667054385e-06],
+    "independent": [5.50089975504358e-12, 1.4933455787298778e-10, 4.00943598513161e-09],
+    "coefficient": 3.478085950695764,
+    "comparison": 3.478085950697039,
+    "same_point": 3.422802859687787,
+    "decision": "weight",
+    "miss": [0.999995522332828, 0.9999767396336045, 0.99987979658412]
+  },
+  {
+    "dimension": 5,
+    "law": "time",
+    "k": 12,
+    "paired": [2.1297992756117627e-10, 1.2028013429392076e-09, 6.78199515377651e-09],
+    "independent": [9.155722894493591e-18, 2.5832986706003987e-16, 7.228875931216977e-15],
+    "coefficient": 4.1115517306559255,
+    "comparison": 4.111551730672178,
+    "same_point": 4.105974926363796,
+    "decision": "time",
+    "miss": [0.9999999941612949, 0.9999999690575144, 0.9999998367364021]
+  },
+  {
+    "dimension": 5,
+    "law": "time",
+    "k": 16,
+    "paired": [2.083162388702432e-13, 1.178289941258741e-12, 6.6640065226915405e-12],
+    "independent": [1.351828419267827e-23, 3.911553269551235e-22, 1.1258050771841691e-20],
+    "coefficient": 4.163150097628126,
+    "comparison": 4.1631500981141025,
+    "same_point": 4.1627864944518675,
+    "decision": "time",
+    "miss": [0.9999999999928548, 0.999999999961623, 0.9999999997944561]
+  },
+  {
+    "dimension": 5,
+    "law": "selected",
+    "k": 8,
+    "paired": [8.224815431097179e-07, 4.525691229463335e-06, 2.441094123972739e-05],
+    "independent": [3.14081442928776e-11, 7.649658738697283e-10, 1.799791226391001e-08],
+    "coefficient": 4.454078700115885,
+    "comparison": 4.454078700116789,
+    "same_point": 4.380051217429976,
+    "decision": "time",
+    "miss": [0.9999896138876451, 0.9999492096583323, 0.9997560983454571]
+  },
+  {
+    "dimension": 5,
+    "law": "selected",
+    "k": 12,
+    "paired": [8.27456520494477e-10, 4.670746991063111e-09, 2.6310706295467104e-08],
+    "independent": [6.933905873533371e-17, 1.8531222165417095e-15, 4.8668930269918755e-14],
+    "coefficient": 5.336130148727352,
+    "comparison": 5.336130148740761,
+    "same_point": 5.328023807784752,
+    "decision": "selected",
+    "miss": [0.9999999841734409, 0.9999999185749349, 0.9999995850899893]
+  },
+  {
+    "dimension": 5,
+    "law": "selected",
+    "k": 16,
+    "paired": [8.097187973597232e-13, 4.579831425669491e-12, 2.5900327277368556e-11],
+    "independent": [1.1962341324371035e-22, 3.35260481956577e-21, 9.30820229250769e-20],
+    "coefficient": 5.411503578653467,
+    "comparison": 5.411503578986709,
+    "same_point": 5.410969920414503,
+    "decision": "selected",
+    "miss": [0.9999999999789352, 0.9999999998887764, 0.9999999994157134]
+  },
+  {
+    "dimension": 6,
+    "law": "weight",
+    "k": 8,
+    "paired": [3.04466109071187e-07, 1.6992547315112854e-06, 9.389763027071276e-06],
+    "independent": [1.0480304924857166e-12, 3.2416578352900354e-11, 9.998588169333745e-10],
+    "coefficient": 2.491690833030292,
+    "comparison": 2.4916908330313956,
+    "same_point": 2.4453813883988533,
+    "decision": "weight",
+    "miss": [0.9999982569989005, 0.9999903121430076, 0.9999461486745819]
+  },
+  {
+    "dimension": 6,
+    "law": "weight",
+    "k": 12,
+    "paired": [3.015705448797849e-10, 1.7042318106768951e-09, 9.621558126147414e-09],
+    "independent": [1.0818236687275847e-18, 3.419564343170666e-17, 1.0762027976790632e-15],
+    "coefficient": 2.937449299773818,
+    "comparison": 2.9374492997896104,
+    "same_point": 2.9327510756865505,
+    "decision": "weight",
+    "miss": [0.9999999982213555, 0.9999999900088236, 0.9999999440104982]
+  },
+  {
+    "dimension": 6,
+    "law": "weight",
+    "k": 16,
+    "paired": [2.9478197150580624e-13, 1.667432734177771e-12, 9.431226927875456e-12],
+    "independent": [1.0560521814883373e-24, 3.368227899968418e-23, 1.072859485985688e-21],
+    "coefficient": 2.9737185094568166,
+    "comparison": 2.9737185098407286,
+    "same_point": 2.9734118221406214,
+    "decision": "weight",
+    "miss": [0.9999999999982395, 0.9999999999900602, 0.9999999999439222]
+  },
+  {
+    "dimension": 6,
+    "law": "time",
+    "k": 8,
+    "paired": [1.8329802224721404e-07, 1.0172838450009092e-06, 5.565244002902393e-06],
+    "independent": [3.9582468204319724e-13, 1.2464161457504762e-11, 3.963078256937084e-10],
+    "coefficient": 3.4981643923858847,
+    "comparison": 3.498164392387377,
+    "same_point": 3.4339527548992224,
+    "decision": "weight",
+    "miss": [0.9999989250060337, 0.9999939563599799, 0.9999657502807004]
+  },
+  {
+    "dimension": 6,
+    "law": "time",
+    "k": 12,
+    "paired": [1.8260249613222109e-10, 1.0315060746374634e-09, 5.818928985246359e-09],
+    "independent": [3.9904633277212605e-19, 1.264589757978056e-17, 3.9958951985930886e-16],
+    "coefficient": 4.113554246827689,
+    "comparison": 4.113554246850404,
+    "same_point": 4.107107038195298,
+    "decision": "time",
+    "miss": [0.9999999989192002, 0.999999993919292, 0.9999999658394583]
+  },
+  {
+    "dimension": 6,
+    "law": "time",
+    "k": 16,
+    "paired": [1.785597978386928e-13, 1.0099969286993474e-12, 5.712390238500006e-12],
+    "independent": [3.8796211739967043e-25, 1.2380257615191147e-23, 3.9463778212845667e-22],
+    "coefficient": 4.163280496619574,
+    "comparison": 4.163280497149569,
+    "same_point": 4.162860359605543,
+    "decision": "time",
+    "miss": [0.9999999999989327, 0.9999999999939728, 0.9999999999659814]
+  },
+  {
+    "dimension": 6,
+    "law": "selected",
+    "k": 8,
+    "paired": [7.080380791614877e-07, 3.907797233606619e-06, 2.1168433293327194e-05],
+    "independent": [4.708697638371902e-12, 1.3353314254162338e-10, 3.6517816061277383e-09],
+    "coefficient": 4.481018418993114,
+    "comparison": 4.4810184189942275,
+    "same_point": 4.394964368664163,
+    "decision": "time",
+    "miss": [0.9999963681313344, 0.9999807964889589, 0.9999003084878006]
+  },
+  {
+    "dimension": 6,
+    "law": "selected",
+    "k": 12,
+    "paired": [7.094916798114621e-10, 4.006180129747939e-09, 2.2581064255807675e-08],
+    "independent": [5.692967767613622e-18, 1.7608017267744853e-16, 5.373303288983825e-15],
+    "coefficient": 5.3390418632482906,
+    "comparison": 5.3390418632623575,
+    "same_point": 5.32966913651455,
+    "decision": "selected",
+    "miss": [0.9999999959375035, 0.9999999774671393, 0.9999998759754261]
+  },
+  {
+    "dimension": 6,
+    "law": "selected",
+    "k": 16,
+    "paired": [6.940599488936008e-13, 3.925742139058667e-12, 2.2202222536619552e-11],
+    "independent": [5.779383270248448e-24, 1.833395172919718e-22, 5.795375572962273e-21],
+    "coefficient": 5.411694968442705,
+    "comparison": 5.411694968797829,
+    "same_point": 5.4110783310505495,
+    "decision": "selected",
+    "miss": [0.9999999999958861, 0.9999999999768452, 0.9999999998699475]
+  }
+]
+</script>
+<script id="band-math">
+"use strict";
+const Bands = (() => {
+  const clocks = {weight:125/42, time:25/6, selected:65/12};
+  const modes = ["point","shared","fresh"];
+  const steps = [8,12,16];
+  const alpha = 2.5;
+  const integrate = u => u === 0 ? Math.LN2 : Math.expm1(u*Math.LN2)/u;
+  function recover(h, e, q) {
+    const [a,b] = [0,1].map(i => (q[i]-q[i+1]/2**e)/(h*2**i)**alpha);
+    const c = integrate(alpha-e)*(a-b)/(h*integrate(alpha+1-e)*(2*a-b));
+    const decision = Object.keys(clocks).reduce((x,y) =>
+      Math.abs(c-clocks[x]) <= Math.abs(c-clocks[y]) ? x : y);
+    return {bands:[a,b], c, decision};
+  }
+  // The channels are joint pass probabilities, not independently gained bits.
+  function read(record, gains, calibrate) {
+    const measured = Object.fromEntries(modes.map(m =>
+      [m,record[m].map((x,i) => x*gains[i])]));
+    const references = measured.point.map((r,i) => r*r/measured.fresh[i]);
+    return {measured,references,inputs:Object.fromEntries(modes.map(m => [
+      m,measured[m].map((x,i) => {
+        const adjusted = calibrate ? x/references[i] : x;
+        return m === "fresh" ? Math.sqrt(adjusted) : adjusted;
+      })
+    ]))};
+  }
+  function gainValues(gain) {
+    const g = gain === "unit" ? 1 : .73;
+    return [g, gain === "drift" ? g*(1+10e-6) : g, g];
+  }
+  function measure(records, state) {
+    const {d,law,k,gain,mode,calibrate} = state;
+    const r = records.find(v => v.d === d && v.law === law && v.k === k);
+    const gains = gainValues(gain);
+    const {measured,references,inputs} = read(r,gains,calibrate);
+    const e = mode === "shared" ? d : d/2;
+    const q = inputs[mode];
+    const h = 2**-k;
+    const between = r.shared[0]-r.fresh[0];
+    const within = r.point[0]-r.shared[0];
+    return {r,gains,references,e,between,within,share:between/(between+within),
+      p:r[mode],observed:measured[mode],q,...recover(h,e,q)};
+  }
+  function load(single, pair) {
+    return single.bands.map(([d,law,k,point]) => {
+      const row = pair.find(v => v.dimension === d && v.law === law && v.k === k);
+      return {d,law,k,point,shared:row.paired,fresh:row.independent};
+    });
+  }
+  function budget(p,n) {
+    return {hits:n*p, empty:Math.exp(n*Math.log1p(-p))};
+  }
+  return {load,read,recover,measure,budget,gainValues,modes,steps,clocks};
+})();
+</script>
+<script id="band-view">
+"use strict";
+(() => {
+  const $ = id => document.getElementById(id);
+  const records = Bands.load(...["shortbands","doubleball"].map(s => JSON.parse($(s).textContent)));
+  const names = {weight:"Weighting",time:"Time",selected:"Selection"};
+  const modes = {point:"Same point",shared:"Same scale",fresh:"Fresh scale"};
+  const initial = {d:5,k:8,mode:"shared",law:"time",gain:"unit",calibrate:false};
+  const state = {...initial};
+  const digits = s => String(s).replace(/[0-9-]/g,v => v === "-" ? "⁻" : "⁰¹²³⁴⁵⁶⁷⁸⁹"[+v]);
+  const power = k => "2"+digits(-k);
+  const sci = (n,len=3) => {
+    const [a,b] = n.toExponential(len-1).split("e");
+    return a+" × 10"+digits(Number(b));
+  };
+  const percentage = p => (100*p).toFixed(p<.01 ? 3 : 2)+"%";
+  const coefficient = c => Math.abs(c)<100 ? c.toFixed(5) : c.toFixed(2);
+  const labels = ["Same point","Same scale","Fresh scale"];
+  const text = (id,message) => { $(id).textContent = message; };
+  const cell = (label,value) => '<td data-label="'+label+'">'+value+'</td>';
+  const chart = $("plot");
+  let curve;
+  function draw() {
+    const w = Math.max(250,chart.clientWidth);
+    const compact = w < 430;
+    const height = compact ? 193 : 233;
+    const x = i => w*(.3+(i+.5)*.7/3);
+    const left = .30*w, right = w-2;
+    const max = 5.94, min = 1.94;
+    const y = c => 8+(height-26)*(max-Math.max(min,Math.min(c,max)))/(max-min);
+    const color = "#84efc2", muted = "#abc6c8", orange = "#ffbf88";
+    const line = (x1,y1,x2,y2,stroke,attrs="") =>
+      '<line x1="'+x1+'" y1="'+y1+'" x2="'+x2+'" y2="'+y2+'" stroke="'+stroke+'" '+attrs+'/>';
+    const path = (pts,c,attrs="") =>
+      '<polyline points="'+pts.join(" ")+'" fill="none" stroke="'+c+'" '+attrs+'/>';
+    const label = (a,b,t,c,size,attrs="") =>
+      '<text x="'+a+'" y="'+b+'" fill="'+c+'" font-size="'+size+'" '+attrs+'>'+t+'</text>';
+    const description = curve.map((v,i) =>
+      "h = "+power(Bands.steps[i])+", "+coefficient(v.c)+", nearest "+names[v.decision]).join(". ");
+    let svg = '<svg viewBox="0 0 '+w+' '+height+'" role="img" aria-label="'+description+'">';
+    const targets = Object.entries(Bands.clocks);
+    const idx = Bands.steps.indexOf(state.k);
+    svg += '<rect fill="#1b3c42" x="'+(x(idx)-w*.10)+'" y="0" width="'+(w*.20)+'" height="'+height+'" rx="10"/>';
+    for (let j=0; j<targets.length; j++) {
+      const [law,c] = targets[j];
+      const active = law === state.law;
+      svg += label(0,y(c)-2,names[law],active ? color : "#e4ecec",compact ? 12 : 15,'font-weight="600"');
+      svg += label(0,y(c)+15,c.toFixed(5),muted,compact ? 11 : 13,'font-family="monospace"');
+      svg += line(left,y(c),right,y(c),active ? color : "#6b8589",'stroke-dasharray="4 5"');
+      if(j>0) {
+        const boundary = y((targets[j-1][1]+c)*.5);
+        svg += line(left,boundary,right,boundary,"#395559");
+      }
+    }
+    const coords = curve.map((v,i) => x(i)+","+y(v.c));
+    svg += path(coords,"#112931",'stroke-width="6"');
+    svg += path(coords,"#deeee9",'stroke-width="2.2" stroke-linejoin="round"');
+    curve.forEach((v,i) => {
+      const a = x(i), b = y(v.c);
+      const hit = v.decision===state.law, c = hit ? color : orange;
+      if(i === idx) svg += '<circle cx="'+a+'" cy="'+b+'" r="10" stroke="'+c+'" fill="#112931" stroke-width="2"/>';
+      if(v.c<min || v.c>max) {
+        const s = v.c<min ? 1 : -1;
+        svg += path([(a-4)+","+(b-3*s),a+","+(b+4*s),(a+4)+","+(b-3*s)],c,'stroke-width="2.8"');
+      } else {
+        svg += '<circle cx="'+a+'" cy="'+b+'" r="5.5" stroke="#112931" stroke-width="1.5" fill="'+c+'"/>';
+      }
+      const value = Math.abs(v.c)<100 ? v.c.toFixed(3) : v.c.toFixed(0);
+      svg += label(a,b+(b>height-41 ? -16 : 26),value,c,compact ? 11 : 13,
+        'text-anchor="middle" font-family="monospace" stroke="#112931" stroke-width="4" paint-order="stroke"');
+    });
+    chart.innerHTML = svg+"</svg>";
+  }
+  function countTable(v) {
+    const {k,d,law,mode} = state;
+    const n = Number($("budget").value);
+    text("n","10"+digits(n));
+    text("context", "Population quadrature · "+names[law]+" · dimension "+d+" · h = "+power(k)+" · "+modes[mode]+" selected");
+    const rates = {4:"h<sup>−5</sup>",5:"h<sup>−9/2</sup>(1 + log(1/h))",6:"h<sup>−9/2</sup>"};
+    const costs = [rates[d],rates[6],"h<sup>−7</sup>"];
+    $("counts").innerHTML = Bands.modes.map((m,i) => {
+      const p = v.r[m][0];
+      const {hits,empty} = Bands.budget(p,10**n);
+      const count = hits>=.01 && hits<10000 ? hits.toFixed(2) : sci(hits);
+      const none = empty<.0001 ? "<0.01%" : empty>.9999 ? ">99.99%" : percentage(empty);
+      return '<tr class="'+(mode===m ? "current" : "")+'"><th scope="row">'+labels[i]+"</th>"+
+        cell("Hit probability",sci(p,4))+cell("Expected hits",count)+
+        cell("No hits",none)+cell("Fixed accuracy","<span>"+costs[i]+"</span>")+"</tr>";
+    }).join("");
+    const gain = {4:"removes a power penalty",5:"removes a logarithmic penalty",6:"preserves the optimal order"};
+    text("costText","The same-scale pair sees fewer hits than a single point. It also suppresses background from large balls. That "+gain[d]+" for estimating c in dimension "+d+".");
+  }
+  function explain(v) {
+    const {k,d,law,mode,gain,calibrate} = state;
+    const drift = gain==="drift";
+    const mixed = drift && !calibrate;
+    const correction = calibrate ? " The references recover the gain at every setting." :
+      drift ? " Both bands now inherit the error." : " The common factor cancels.";
+    const instruction = mixed ? "Try both references." :
+      k===8 ? "Try h = 2⁻¹² to narrow the bands." :
+      k===12 ? "Compare the hit counts at 2⁻¹⁶." : "Compare with h = 2⁻⁸.";
+    const protocol = {point:"A repeated point carries the same bit.",shared:"A second placement doubles the exponent.",fresh:"A full restart squares the hit probability."};
+    const effect = mixed ? "The middle gain is 10 parts per million higher." :
+      calibrate ? "Two reference channels remove the gain." :
+      k===8 ? "Wide bands bias the estimate." : "Narrow bands reduce the bias.";
+    $("diagnosis").innerHTML = protocol[mode]+" "+effect+" <b>"+instruction+"</b>";
+    const lower = v.c<1.94;
+    text("match",(v.decision === law ? "Matches " : "Misses ")+names[law].toLowerCase()+(lower ? " · below plot" : ""));
+    text("decision",names[v.decision]);
+    $("decision").dataset.miss = String(v.decision !== law);
+    text("estimate",coefficient(v.c));
+    text("mini",power(k)+" · "+coefficient(v.c)+" → "+names[v.decision]);
+    text("target","Target "+Bands.clocks[law].toFixed(5));
+    text("share",percentage(v.share)+" at h = "+power(k));
+    $("part").style.width = 100*v.share+"%";
+    text("split","Scale contributes "+sci(v.between,4)+" to hit variance. Placement inside the ball contributes "+sci(v.within,4)+".");
+    text("limit",{
+      4:"In four dimensions this share falls towards zero in proportion to √h.",
+      5:"In five dimensions the share decays as 0.8 / log(1/h) for small h.",
+      6:"In six dimensions the share tends to 2/7, about 28.57%."
+    }[d]);
+    const feature = drift ? "The middle gain is 0.7300073, ten parts per million above both neighbours." :
+      "All three settings use gain "+v.gains[0]+".";
+    text("gainText",feature+correction);
+    $("readings").innerHTML = ["h","2h","4h"].map((name,i) =>
+      '<tr><th scope="row">'+name+"</th>"+cell("Probability P",sci(v.p[i],8))+
+      cell("Gain × P",sci(v.observed[i],8))+cell("Input Q",sci(v.q[i],8))+
+      cell("Band D",i===2 ? "—" : v.bands[i].toPrecision(8))+"</tr>").join("");
+    text("bandText",modes[mode]+" uses exponent "+v.e+(mode==="fresh" ? " after taking a square root" : "")+
+      ". The bands subtract adjacent settings. Their difference is "+(v.bands[0]-v.bands[1]).toPrecision(6)+
+      ". The inferred coefficient is "+coefficient(v.c)+".");
+    text("references","Gains inferred from the same-point and fresh-scale readings at h, 2h and 4h are "+
+      v.references.map(g => g.toFixed(7)).join(", ")+".");
+  }
+  const controls = document.querySelectorAll("[data-k],[data-law],[data-mode],[data-d],[data-gain]");
+  function update() {
+    for(const button of controls) {
+      const key = Object.keys(button.dataset)[0];
+      button.setAttribute("aria-pressed",String(state[key]) === button.dataset[key] ? "true" : "false");
+    }
+    $("calibrate").checked = state.calibrate;
+    curve = Bands.steps.map(k => Bands.measure(records,{...state,k}));
+    const v = curve[Bands.steps.indexOf(state.k)];
+    explain(v);
+    draw();
+    countTable(v);
+  }
+  for(const button of controls) {
+    const [key,value] = Object.entries(button.dataset)[0];
+    button.addEventListener("click",() => {
+      state[key] = key==="k" || key==="d" ? Number(value) : value;
+      update();
+    });
+  }
+  $("budget").addEventListener("input",() => countTable(curve[Bands.steps.indexOf(state.k)]));
+  $("calibrate").addEventListener("change",() => {
+    state.calibrate = $("calibrate").checked;
+    update();
+  });
+  const presets = {bias:{},cost:{k:16,mode:"point"},gain:{k:16,gain:"drift"}};
+  function preset(values) {
+    Object.assign(state,initial,values);
+    $("budget").value = 12;
+    update();
+  }
+  $("reset").addEventListener("click",() => preset({}));
+  for(const button of document.querySelectorAll("[data-try]")) {
+    button.addEventListener("click",() => {
+      preset(presets[button.dataset.try]);
+      $("experiment").scrollIntoView({block:"start"});
+    });
+  }
+  window.addEventListener("resize",draw);
+  preset({});
+})();
+</script>
+</body>
+</html>
