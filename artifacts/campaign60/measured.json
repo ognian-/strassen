@@ -1,0 +1,2293 @@
+{
+  "coexist_cases": 876,
+  "controls": {
+    "1/15": {
+      "counts": [
+        3,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        26
+      ],
+      "marked": 0.06473414728212,
+      "real_support": [
+        0.43333333333333335,
+        0.36666666666666664,
+        0.3
+      ]
+    },
+    "1/2": {
+      "counts": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "marked": 0,
+      "real_support": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "1/21": {
+      "counts": [
+        3,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        26
+      ],
+      "marked": 0.04691174300941,
+      "real_support": [
+        0.4523809523809524,
+        0.40476190476190477,
+        0.35714285714285715
+      ]
+    },
+    "1/3": {
+      "counts": [
+        3,
+        5,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "marked": 0.13783222385545,
+      "real_support": [
+        0.16666666666666666,
+        0.0,
+        0.0
+      ]
+    },
+    "1/30": {
+      "counts": [
+        3,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        26
+      ],
+      "marked": 0.03309017332024,
+      "real_support": [
+        0.4666666666666667,
+        0.43333333333333335,
+        0.4
+      ]
+    },
+    "1/4": {
+      "counts": [
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "marked": 0.1591549430919,
+      "real_support": [
+        0.25,
+        0.0,
+        0.0
+      ]
+    },
+    "1/42": {
+      "counts": [
+        3,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        26
+      ],
+      "marked": 0.02372081339156,
+      "real_support": [
+        0.47619047619047616,
+        0.4523809523809524,
+        0.42857142857142855
+      ]
+    },
+    "10/21": {
+      "counts": [
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25
+      ],
+      "marked": 0.02372081339156,
+      "real_support": [
+        0.023809523809523808,
+        0.0,
+        0.0
+      ]
+    },
+    "11/30": {
+      "counts": [
+        3,
+        5,
+        7,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        26
+      ],
+      "marked": 0.11827517240789,
+      "real_support": [
+        0.13333333333333333,
+        0.0,
+        0.0
+      ]
+    },
+    "11/42": {
+      "counts": [
+        3,
+        5,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        26
+      ],
+      "marked": 0.15870991359139,
+      "real_support": [
+        0.23809523809523808,
+        0.0,
+        0.0
+      ]
+    },
+    "13/30": {
+      "counts": [
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        18,
+        20,
+        22,
+        24,
+        26
+      ],
+      "marked": 0.06473414728212,
+      "real_support": [
+        0.06666666666666667,
+        0.0,
+        0.0
+      ]
+    },
+    "13/42": {
+      "counts": [
+        3,
+        5,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        26
+      ],
+      "marked": 0.14815315849121,
+      "real_support": [
+        0.19047619047619047,
+        0.0,
+        0.0
+      ]
+    },
+    "17/42": {
+      "counts": [
+        3,
+        5,
+        7,
+        9,
+        11,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        26
+      ],
+      "marked": 0.08965517178364,
+      "real_support": [
+        0.09523809523809523,
+        0.0,
+        0.0
+      ]
+    },
+    "19/42": {
+      "counts": [
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        24,
+        26
+      ],
+      "marked": 0.04691174300941,
+      "real_support": [
+        0.047619047619047616,
+        0.0,
+        0.0
+      ]
+    },
+    "2/15": {
+      "counts": [
+        3,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        26
+      ],
+      "marked": 0.11827517240789,
+      "real_support": [
+        0.36666666666666664,
+        0.23333333333333334,
+        0.1
+      ]
+    },
+    "2/21": {
+      "counts": [
+        3,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        26
+      ],
+      "marked": 0.08965517178364,
+      "real_support": [
+        0.40476190476190477,
+        0.30952380952380953,
+        0.21428571428571427
+      ]
+    },
+    "2/5": {
+      "counts": [
+        3,
+        5,
+        7,
+        9,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "marked": 0.09354892837886,
+      "real_support": [
+        0.1,
+        0.0,
+        0.0
+      ]
+    },
+    "4/15": {
+      "counts": [
+        3,
+        5,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        26
+      ],
+      "marked": 0.15828307566098,
+      "real_support": [
+        0.23333333333333334,
+        0.0,
+        0.0
+      ]
+    },
+    "4/21": {
+      "counts": [
+        3,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        26
+      ],
+      "marked": 0.14815315849121,
+      "real_support": [
+        0.30952380952380953,
+        0.11904761904761904,
+        0.0
+      ]
+    },
+    "5/21": {
+      "counts": [
+        3,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        26
+      ],
+      "marked": 0.15870991359139,
+      "real_support": [
+        0.2619047619047619,
+        0.023809523809523808,
+        0.0
+      ]
+    },
+    "5/42": {
+      "counts": [
+        3,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        26
+      ],
+      "marked": 0.10825285337259,
+      "real_support": [
+        0.38095238095238093,
+        0.2619047619047619,
+        0.14285714285714285
+      ]
+    },
+    "7/15": {
+      "counts": [
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25
+      ],
+      "marked": 0.03309017332024,
+      "real_support": [
+        0.03333333333333333,
+        0.0,
+        0.0
+      ]
+    },
+    "7/30": {
+      "counts": [
+        3,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        26
+      ],
+      "marked": 0.15828307566098,
+      "real_support": [
+        0.26666666666666666,
+        0.03333333333333333,
+        0.0
+      ]
+    },
+    "8/21": {
+      "counts": [
+        3,
+        5,
+        7,
+        9,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        26
+      ],
+      "marked": 0.10825285337259,
+      "real_support": [
+        0.11904761904761904,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "pooled": {
+    "budgets": [
+      {
+        "budget": 1,
+        "cuts": 14,
+        "free_origin_lengths": 50,
+        "least_gap_ticks": 2663665512009470,
+        "missing": 0,
+        "shared": 6
+      },
+      {
+        "budget": 2,
+        "cuts": 50,
+        "free_origin_lengths": 258,
+        "least_gap_ticks": 432633195967985,
+        "missing": 8,
+        "shared": 10
+      },
+      {
+        "budget": 3,
+        "cuts": 126,
+        "free_origin_lengths": 754,
+        "least_gap_ticks": 432633195967985,
+        "missing": 40,
+        "shared": 14
+      }
+    ],
+    "disconnected_at_one": [
+      12,
+      [
+        1,
+        3,
+        5,
+        8,
+        10,
+        12
+      ]
+    ]
+  },
+  "special": {
+    "2": [
+      0.5,
+      0
+    ],
+    "3": [
+      1,
+      0
+    ],
+    "7": [
+      1,
+      0
+    ]
+  },
+  "split": {
+    "5": {
+      "a": 0.4096655293982669,
+      "dated": [
+        {
+          "absolute_Bayes_bit_error": 0.4096655293982669,
+          "ambiguity": 0.8193310587965338,
+          "betti": [
+            2.4516723530086657,
+            3.084013647220797,
+            1.903344706017331,
+            0.3613378824069324,
+            0.0903344706017331
+          ],
+          "complex_mass": 0.909665529398267,
+          "counts": 3,
+          "histories": 4,
+          "r": 1,
+          "real_mass": 0.0903344706017331
+        },
+        {
+          "absolute_Bayes_bit_error": 0.3193310587965338,
+          "ambiguity": 0.6386621175930676,
+          "betti": [
+            1.180668941203466,
+            0.3613378824069324,
+            0.1806689412034662,
+            0.0,
+            0.0
+          ],
+          "complex_mass": 0.1806689412034662,
+          "counts": 5,
+          "histories": 6,
+          "r": 2,
+          "real_mass": 0.0
+        },
+        {
+          "absolute_Bayes_bit_error": 0.2289965881948007,
+          "ambiguity": 0.4579931763896014,
+          "betti": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "complex_mass": 0.0,
+          "counts": 7,
+          "histories": 8,
+          "r": 3,
+          "real_mass": 0.0
+        },
+        {
+          "absolute_Bayes_bit_error": 0.13866211759306762,
+          "ambiguity": 0.27732423518613525,
+          "betti": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "complex_mass": 0.0,
+          "counts": 9,
+          "histories": 10,
+          "r": 4,
+          "real_mass": 0.0
+        },
+        {
+          "absolute_Bayes_bit_error": 0.048327646991334516,
+          "ambiguity": 0.09665529398266903,
+          "betti": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "complex_mass": 0.0,
+          "counts": 11,
+          "histories": 12,
+          "r": 5,
+          "real_mass": 0.0
+        },
+        {
+          "absolute_Bayes_bit_error": 0.0,
+          "ambiguity": 0.0,
+          "betti": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "complex_mass": 0.0,
+          "counts": 14,
+          "histories": 14,
+          "r": 6,
+          "real_mass": 0.0
+        },
+        {
+          "absolute_Bayes_bit_error": 0.0,
+          "ambiguity": 0.0,
+          "betti": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "complex_mass": 0.0,
+          "counts": 16,
+          "histories": 16,
+          "r": 7,
+          "real_mass": 0.0
+        },
+        {
+          "absolute_Bayes_bit_error": 0.0,
+          "ambiguity": 0.0,
+          "betti": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "complex_mass": 0.0,
+          "counts": 18,
+          "histories": 18,
+          "r": 8,
+          "real_mass": 0.0
+        },
+        {
+          "absolute_Bayes_bit_error": 0.0,
+          "ambiguity": 0.0,
+          "betti": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "complex_mass": 0.0,
+          "counts": 20,
+          "histories": 20,
+          "r": 9,
+          "real_mass": 0.0
+        },
+        {
+          "absolute_Bayes_bit_error": 0.0,
+          "ambiguity": 0.0,
+          "betti": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "complex_mass": 0.0,
+          "counts": 22,
+          "histories": 22,
+          "r": 10,
+          "real_mass": 0.0
+        },
+        {
+          "absolute_Bayes_bit_error": 0.0,
+          "ambiguity": 0.0,
+          "betti": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "complex_mass": 0.0,
+          "counts": 24,
+          "histories": 24,
+          "r": 11,
+          "real_mass": 0.0
+        },
+        {
+          "absolute_Bayes_bit_error": 0.0,
+          "ambiguity": 0.0,
+          "betti": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "complex_mass": 0.0,
+          "counts": 26,
+          "histories": 26,
+          "r": 12,
+          "real_mass": 0.0
+        }
+      ],
+      "floor18": 409665529398266903,
+      "mark": 0.0855616974062,
+      "narrow": [
+        {
+          "absolute_Bayes_bit_error": 0.1193310587965338,
+          "ambiguity": 0.4193310587965338,
+          "betti": [
+            2.896655293982669,
+            4.231972705558405,
+            2.993310587965338,
+            0.8773242351861352,
+            0.2193310587965338
+          ],
+          "complex_mass": 0.5806689412034662,
+          "counts": 4,
+          "histories": 5,
+          "r": 2,
+          "real_mass": 0.2193310587965338
+        },
+        {
+          "absolute_Bayes_bit_error": 0.1193310587965338,
+          "ambiguity": 0.2386621175930676,
+          "betti": [
+            1.9869897645844021,
+            2.193310587965338,
+            1.5353174115757366,
+            0.4386621175930676,
+            0.1096655293982669
+          ],
+          "complex_mass": 0.3289965881948007,
+          "counts": 7,
+          "histories": 8,
+          "r": 3,
+          "real_mass": 0.1096655293982669
+        },
+        {
+          "absolute_Bayes_bit_error": 0.0,
+          "ambiguity": 0.0,
+          "betti": [
+            1.2193310587965338,
+            0.4386621175930676,
+            0.2193310587965338,
+            0.0,
+            0.0
+          ],
+          "complex_mass": 0.2193310587965338,
+          "counts": 10,
+          "histories": 10,
+          "r": 4,
+          "real_mass": 0.0
+        }
+      ],
+      "one": [
+        {
+          "defect": 0.4096655293982669,
+          "inactive": 0.0,
+          "independent": 0.16782584597716227,
+          "q": 0.4096655293982669,
+          "reflected": 0.4096655293982669,
+          "visible": 0.1806689412034662
+        },
+        {
+          "defect": 0.4096655293982669,
+          "inactive": 0.0903344706017331,
+          "independent": 0.25,
+          "q": 0.5,
+          "reflected": 0.4096655293982669,
+          "visible": 0.0903344706017331
+        },
+        {
+          "defect": 0.4096655293982669,
+          "inactive": 0.1806689412034662,
+          "independent": 0.34849478718062843,
+          "q": 0.590334470601733,
+          "reflected": 0.4096655293982669,
+          "visible": 0.0
+        },
+        {
+          "defect": 0.3,
+          "inactive": 0.4,
+          "independent": 0.48999999999999994,
+          "q": 0.7,
+          "reflected": 0.4096655293982669,
+          "visible": 0.0
+        }
+      ],
+      "phase_sign": -1
+    },
+    "13": {
+      "a": 0.25133183275600474,
+      "dated": [
+        {
+          "absolute_Bayes_bit_error": 0.25133183275600474,
+          "ambiguity": 0.5026636655120095,
+          "betti": [
+            3.2433408362199763,
+            4.984018006927943,
+            3.4866816724399525,
+            0.9946726689759811,
+            0.24866816724399526
+          ],
+          "complex_mass": 0.7513318327560047,
+          "counts": 3,
+          "histories": 4,
+          "r": 1,
+          "real_mass": 0.24866816724399526
+        },
+        {
+          "absolute_Bayes_bit_error": 0.00266366551200947,
+          "ambiguity": 0.00532733102401894,
+          "betti": [
+            1.4973363344879906,
+            0.9946726689759811,
+            0.49733633448799053,
+            0.0,
+            0.0
+          ],
+          "complex_mass": 0.49733633448799053,
+          "counts": 5,
+          "histories": 6,
+          "r": 2,
+          "real_mass": 0.0
+        },
+        {
+          "absolute_Bayes_bit_error": 0.0,
+          "ambiguity": 0.0,
+          "betti": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "complex_mass": 0.0,
+          "counts": 8,
+          "histories": 8,
+          "r": 3,
+          "real_mass": 0.0
+        },
+        {
+          "absolute_Bayes_bit_error": 0.0,
+          "ambiguity": 0.0,
+          "betti": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "complex_mass": 0.0,
+          "counts": 10,
+          "histories": 10,
+          "r": 4,
+          "real_mass": 0.0
+        },
+        {
+          "absolute_Bayes_bit_error": 0.0,
+          "ambiguity": 0.0,
+          "betti": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "complex_mass": 0.0,
+          "counts": 12,
+          "histories": 12,
+          "r": 5,
+          "real_mass": 0.0
+        },
+        {
+          "absolute_Bayes_bit_error": 0.0,
+          "ambiguity": 0.0,
+          "betti": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "complex_mass": 0.0,
+          "counts": 14,
+          "histories": 14,
+          "r": 6,
+          "real_mass": 0.0
+        },
+        {
+          "absolute_Bayes_bit_error": 0.0,
+          "ambiguity": 0.0,
+          "betti": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "complex_mass": 0.0,
+          "counts": 16,
+          "histories": 16,
+          "r": 7,
+          "real_mass": 0.0
+        },
+        {
+          "absolute_Bayes_bit_error": 0.0,
+          "ambiguity": 0.0,
+          "betti": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "complex_mass": 0.0,
+          "counts": 18,
+          "histories": 18,
+          "r": 8,
+          "real_mass": 0.0
+        },
+        {
+          "absolute_Bayes_bit_error": 0.0,
+          "ambiguity": 0.0,
+          "betti": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "complex_mass": 0.0,
+          "counts": 20,
+          "histories": 20,
+          "r": 9,
+          "real_mass": 0.0
+        },
+        {
+          "absolute_Bayes_bit_error": 0.0,
+          "ambiguity": 0.0,
+          "betti": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "complex_mass": 0.0,
+          "counts": 22,
+          "histories": 22,
+          "r": 10,
+          "real_mass": 0.0
+        },
+        {
+          "absolute_Bayes_bit_error": 0.0,
+          "ambiguity": 0.0,
+          "betti": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "complex_mass": 0.0,
+          "counts": 24,
+          "histories": 24,
+          "r": 11,
+          "real_mass": 0.0
+        },
+        {
+          "absolute_Bayes_bit_error": 0.0,
+          "ambiguity": 0.0,
+          "betti": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "complex_mass": 0.0,
+          "counts": 26,
+          "histories": 26,
+          "r": 12,
+          "real_mass": 0.0
+        }
+      ],
+      "floor18": 251331832756004735,
+      "mark": 0.15914937063494,
+      "narrow": [
+        {
+          "absolute_Bayes_bit_error": 0.0,
+          "ambiguity": 0.0,
+          "betti": [
+            2.8840180069279433,
+            4.162708682831868,
+            2.870699679367896,
+            0.7893453379519622,
+            0.19733633448799054
+          ],
+          "complex_mass": 0.7,
+          "counts": 6,
+          "histories": 6,
+          "r": 2,
+          "real_mass": 0.19733633448799054
+        },
+        {
+          "absolute_Bayes_bit_error": 0.0,
+          "ambiguity": 0.0,
+          "betti": [
+            1.394672668975981,
+            0.7893453379519622,
+            0.3946726689759811,
+            0.0,
+            0.0
+          ],
+          "complex_mass": 0.3946726689759811,
+          "counts": 8,
+          "histories": 8,
+          "r": 3,
+          "real_mass": 0.0
+        },
+        {
+          "absolute_Bayes_bit_error": 0.0,
+          "ambiguity": 0.0,
+          "betti": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "complex_mass": 0.0,
+          "counts": 10,
+          "histories": 10,
+          "r": 4,
+          "real_mass": 0.0
+        }
+      ],
+      "one": [
+        {
+          "defect": 0.25133183275600474,
+          "inactive": 0.0,
+          "independent": 0.06316769015649233,
+          "q": 0.25133183275600474,
+          "reflected": 0.25133183275600474,
+          "visible": 0.49733633448799053
+        },
+        {
+          "defect": 0.25133183275600474,
+          "inactive": 0.24866816724399526,
+          "independent": 0.25,
+          "q": 0.5,
+          "reflected": 0.25133183275600474,
+          "visible": 0.24866816724399526
+        },
+        {
+          "defect": 0.25133183275600474,
+          "inactive": 0.4486681672439953,
+          "independent": 0.48999999999999994,
+          "q": 0.7,
+          "reflected": 0.4,
+          "visible": 0.04866816724399527
+        },
+        {
+          "defect": 0.25133183275600474,
+          "inactive": 0.49733633448799053,
+          "independent": 0.5605040246444829,
+          "q": 0.7486681672439953,
+          "reflected": 0.49733633448799053,
+          "visible": 0.0
+        }
+      ],
+      "phase_sign": -1
+    },
+    "17": {
+      "a": 0.3119165215094773,
+      "dated": [
+        {
+          "absolute_Bayes_bit_error": 0.3119165215094773,
+          "ambiguity": 0.6238330430189546,
+          "betti": [
+            2.9404173924526136,
+            4.257001741886272,
+            2.880834784905227,
+            0.7523339139620908,
+            0.1880834784905227
+          ],
+          "complex_mass": 0.8119165215094774,
+          "counts": 3,
+          "histories": 4,
+          "r": 1,
+          "real_mass": 0.1880834784905227
+        },
+        {
+          "absolute_Bayes_bit_error": 0.1238330430189546,
+          "ambiguity": 0.2476660860379092,
+          "betti": [
+            1.3761669569810453,
+            0.7523339139620908,
+            0.3761669569810454,
+            0.0,
+            0.0
+          ],
+          "complex_mass": 0.3761669569810454,
+          "counts": 5,
+          "histories": 6,
+          "r": 2,
+          "real_mass": 0.0
+        },
+        {
+          "absolute_Bayes_bit_error": 0.0,
+          "ambiguity": 0.0,
+          "betti": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "complex_mass": 0.0,
+          "counts": 8,
+          "histories": 8,
+          "r": 3,
+          "real_mass": 0.0
+        },
+        {
+          "absolute_Bayes_bit_error": 0.0,
+          "ambiguity": 0.0,
+          "betti": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "complex_mass": 0.0,
+          "counts": 10,
+          "histories": 10,
+          "r": 4,
+          "real_mass": 0.0
+        },
+        {
+          "absolute_Bayes_bit_error": 0.0,
+          "ambiguity": 0.0,
+          "betti": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "complex_mass": 0.0,
+          "counts": 12,
+          "histories": 12,
+          "r": 5,
+          "real_mass": 0.0
+        },
+        {
+          "absolute_Bayes_bit_error": 0.0,
+          "ambiguity": 0.0,
+          "betti": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "complex_mass": 0.0,
+          "counts": 14,
+          "histories": 14,
+          "r": 6,
+          "real_mass": 0.0
+        },
+        {
+          "absolute_Bayes_bit_error": 0.0,
+          "ambiguity": 0.0,
+          "betti": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "complex_mass": 0.0,
+          "counts": 16,
+          "histories": 16,
+          "r": 7,
+          "real_mass": 0.0
+        },
+        {
+          "absolute_Bayes_bit_error": 0.0,
+          "ambiguity": 0.0,
+          "betti": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "complex_mass": 0.0,
+          "counts": 18,
+          "histories": 18,
+          "r": 8,
+          "real_mass": 0.0
+        },
+        {
+          "absolute_Bayes_bit_error": 0.0,
+          "ambiguity": 0.0,
+          "betti": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "complex_mass": 0.0,
+          "counts": 20,
+          "histories": 20,
+          "r": 9,
+          "real_mass": 0.0
+        },
+        {
+          "absolute_Bayes_bit_error": 0.0,
+          "ambiguity": 0.0,
+          "betti": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "complex_mass": 0.0,
+          "counts": 22,
+          "histories": 22,
+          "r": 10,
+          "real_mass": 0.0
+        },
+        {
+          "absolute_Bayes_bit_error": 0.0,
+          "ambiguity": 0.0,
+          "betti": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "complex_mass": 0.0,
+          "counts": 24,
+          "histories": 24,
+          "r": 11,
+          "real_mass": 0.0
+        },
+        {
+          "absolute_Bayes_bit_error": 0.0,
+          "ambiguity": 0.0,
+          "betti": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "complex_mass": 0.0,
+          "counts": 26,
+          "histories": 26,
+          "r": 12,
+          "real_mass": 0.0
+        }
+      ],
+      "floor18": 311916521509477301,
+      "mark": 0.1472622933411,
+      "narrow": [
+        {
+          "absolute_Bayes_bit_error": 0.0,
+          "ambiguity": 0.0,
+          "betti": [
+            2.3,
+            2.8,
+            1.8,
+            0.4,
+            0.1
+          ],
+          "complex_mass": 0.7,
+          "counts": 4,
+          "histories": 4,
+          "r": 2,
+          "real_mass": 0.1
+        },
+        {
+          "absolute_Bayes_bit_error": 0.0,
+          "ambiguity": 0.0,
+          "betti": [
+            1.3787478226421594,
+            0.8289947743411828,
+            0.557495645284319,
+            0.1429982581137276,
+            0.0357495645284319
+          ],
+          "complex_mass": 0.1642504354715681,
+          "counts": 6,
+          "histories": 6,
+          "r": 3,
+          "real_mass": 0.0357495645284319
+        },
+        {
+          "absolute_Bayes_bit_error": 0.0,
+          "ambiguity": 0.0,
+          "betti": [
+            1.190664344151637,
+            0.4289947743411828,
+            0.3098295592464098,
+            0.09533217207581841,
+            0.023833043018954603
+          ],
+          "complex_mass": 0.04766608603790921,
+          "counts": 9,
+          "histories": 9,
+          "r": 4,
+          "real_mass": 0.023833043018954603
+        }
+      ],
+      "one": [
+        {
+          "defect": 0.3119165215094773,
+          "inactive": 0.0,
+          "independent": 0.0972919163905722,
+          "q": 0.3119165215094773,
+          "reflected": 0.3119165215094773,
+          "visible": 0.3761669569810454
+        },
+        {
+          "defect": 0.3119165215094773,
+          "inactive": 0.1880834784905227,
+          "independent": 0.25,
+          "q": 0.5,
+          "reflected": 0.3119165215094773,
+          "visible": 0.1880834784905227
+        },
+        {
+          "defect": 0.3119165215094773,
+          "inactive": 0.3761669569810454,
+          "independent": 0.4734588733716175,
+          "q": 0.6880834784905226,
+          "reflected": 0.3761669569810454,
+          "visible": 0.0
+        },
+        {
+          "defect": 0.3,
+          "inactive": 0.4,
+          "independent": 0.48999999999999994,
+          "q": 0.7,
+          "reflected": 0.4,
+          "visible": 0.0
+        }
+      ],
+      "phase_sign": 1
+    },
+    "29": {
+      "a": 0.4844757663633736,
+      "dated": [
+        {
+          "absolute_Bayes_bit_error": 0.4844757663633736,
+          "ambiguity": 0.9689515327267472,
+          "betti": [
+            2.077621168183132,
+            2.1862908036395168,
+            1.155242336366264,
+            0.062096934546505625,
+            0.015524233636626406
+          ],
+          "complex_mass": 0.9844757663633736,
+          "counts": 3,
+          "histories": 4,
+          "r": 1,
+          "real_mass": 0.015524233636626406
+        },
+        {
+          "absolute_Bayes_bit_error": 0.46895153272674717,
+          "ambiguity": 0.9379030654534943,
+          "betti": [
+            1.0310484672732527,
+            0.062096934546505625,
+            0.031048467273252812,
+            0.0,
+            0.0
+          ],
+          "complex_mass": 0.031048467273252812,
+          "counts": 5,
+          "histories": 6,
+          "r": 2,
+          "real_mass": 0.0
+        },
+        {
+          "absolute_Bayes_bit_error": 0.4534272990901208,
+          "ambiguity": 0.9068545981802416,
+          "betti": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "complex_mass": 0.0,
+          "counts": 7,
+          "histories": 8,
+          "r": 3,
+          "real_mass": 0.0
+        },
+        {
+          "absolute_Bayes_bit_error": 0.4379030654534944,
+          "ambiguity": 0.8758061309069888,
+          "betti": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "complex_mass": 0.0,
+          "counts": 9,
+          "histories": 10,
+          "r": 4,
+          "real_mass": 0.0
+        },
+        {
+          "absolute_Bayes_bit_error": 0.422378831816868,
+          "ambiguity": 0.844757663633736,
+          "betti": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "complex_mass": 0.0,
+          "counts": 11,
+          "histories": 12,
+          "r": 5,
+          "real_mass": 0.0
+        },
+        {
+          "absolute_Bayes_bit_error": 0.40685459818024156,
+          "ambiguity": 0.8137091963604831,
+          "betti": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "complex_mass": 0.0,
+          "counts": 13,
+          "histories": 14,
+          "r": 6,
+          "real_mass": 0.0
+        },
+        {
+          "absolute_Bayes_bit_error": 0.39133036454361514,
+          "ambiguity": 0.7826607290872303,
+          "betti": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "complex_mass": 0.0,
+          "counts": 15,
+          "histories": 16,
+          "r": 7,
+          "real_mass": 0.0
+        },
+        {
+          "absolute_Bayes_bit_error": 0.3758061309069888,
+          "ambiguity": 0.7516122618139776,
+          "betti": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "complex_mass": 0.0,
+          "counts": 17,
+          "histories": 18,
+          "r": 8,
+          "real_mass": 0.0
+        },
+        {
+          "absolute_Bayes_bit_error": 0.36028189727036236,
+          "ambiguity": 0.7205637945407247,
+          "betti": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "complex_mass": 0.0,
+          "counts": 19,
+          "histories": 20,
+          "r": 9,
+          "real_mass": 0.0
+        },
+        {
+          "absolute_Bayes_bit_error": 0.34475766363373594,
+          "ambiguity": 0.6895153272674719,
+          "betti": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "complex_mass": 0.0,
+          "counts": 21,
+          "histories": 22,
+          "r": 10,
+          "real_mass": 0.0
+        },
+        {
+          "absolute_Bayes_bit_error": 0.32923342999710953,
+          "ambiguity": 0.6584668599942191,
+          "betti": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "complex_mass": 0.0,
+          "counts": 23,
+          "histories": 24,
+          "r": 11,
+          "real_mass": 0.0
+        },
+        {
+          "absolute_Bayes_bit_error": 0.3137091963604831,
+          "ambiguity": 0.6274183927209662,
+          "betti": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "complex_mass": 0.0,
+          "counts": 25,
+          "histories": 26,
+          "r": 12,
+          "real_mass": 0.0
+        }
+      ],
+      "floor18": 484475766363373594,
+      "mark": 0.01549962812541,
+      "narrow": [
+        {
+          "absolute_Bayes_bit_error": 0.2689515327267472,
+          "ambiguity": 0.5689515327267471,
+          "betti": [
+            3.6447576636337358,
+            6.027418392720966,
+            4.489515327267472,
+            1.4758061309069888,
+            0.3689515327267472
+          ],
+          "complex_mass": 0.4310484672732528,
+          "counts": 4,
+          "histories": 5,
+          "r": 2,
+          "real_mass": 0.3689515327267472
+        },
+        {
+          "absolute_Bayes_bit_error": 0.2689515327267472,
+          "ambiguity": 0.5379030654534944,
+          "betti": [
+            3.4274183927209663,
+            5.5306429163489215,
+            4.116933719988438,
+            1.3516122618139774,
+            0.33790306545349436
+          ],
+          "complex_mass": 0.4,
+          "counts": 6,
+          "histories": 7,
+          "r": 3,
+          "real_mass": 0.33790306545349436
+        },
+        {
+          "absolute_Bayes_bit_error": 0.23790306545349438,
+          "ambiguity": 0.5068545981802416,
+          "betti": [
+            3.2100791218081968,
+            5.033867439976876,
+            3.7443521127094046,
+            1.2274183927209663,
+            0.3068545981802416
+          ],
+          "complex_mass": 0.3689515327267472,
+          "counts": 8,
+          "histories": 9,
+          "r": 4,
+          "real_mass": 0.3068545981802416
+        }
+      ],
+      "one": [
+        {
+          "defect": 0.4844757663633736,
+          "inactive": 0.0,
+          "independent": 0.23471676819337814,
+          "q": 0.4844757663633736,
+          "reflected": 0.4844757663633736,
+          "visible": 0.031048467273252812
+        },
+        {
+          "defect": 0.4844757663633736,
+          "inactive": 0.015524233636626406,
+          "independent": 0.25,
+          "q": 0.5,
+          "reflected": 0.4844757663633736,
+          "visible": 0.015524233636626406
+        },
+        {
+          "defect": 0.4844757663633736,
+          "inactive": 0.031048467273252812,
+          "independent": 0.26576523546663094,
+          "q": 0.5155242336366264,
+          "reflected": 0.4844757663633736,
+          "visible": 0.0
+        },
+        {
+          "defect": 0.3,
+          "inactive": 0.4,
+          "independent": 0.48999999999999994,
+          "q": 0.7,
+          "reflected": 0.4844757663633736,
+          "visible": 0.0
+        }
+      ],
+      "phase_sign": 1
+    },
+    "37": {
+      "a": 0.21027382684501372,
+      "dated": [
+        {
+          "absolute_Bayes_bit_error": 0.21027382684501372,
+          "ambiguity": 0.42054765369002745,
+          "betti": [
+            3.4486308657749314,
+            5.476714077859835,
+            3.8972617315498628,
+            1.158904692619945,
+            0.2897261731549863
+          ],
+          "complex_mass": 0.7102738268450137,
+          "counts": 3,
+          "histories": 4,
+          "r": 1,
+          "real_mass": 0.2897261731549863
+        },
+        {
+          "absolute_Bayes_bit_error": 0.0,
+          "ambiguity": 0.0,
+          "betti": [
+            1.9767140778598353,
+            2.1123328483396158,
+            1.373975809409698,
+            0.3178093852398903,
+            0.07945234630997257
+          ],
+          "complex_mass": 0.5,
+          "counts": 6,
+          "histories": 6,
+          "r": 2,
+          "real_mass": 0.07945234630997257
+        },
+        {
+          "absolute_Bayes_bit_error": 0.0,
+          "ambiguity": 0.0,
+          "betti": [
+            1.158904692619945,
+            0.3178093852398903,
+            0.15890469261994514,
+            0.0,
+            0.0
+          ],
+          "complex_mass": 0.15890469261994514,
+          "counts": 8,
+          "histories": 8,
+          "r": 3,
+          "real_mass": 0.0
+        },
+        {
+          "absolute_Bayes_bit_error": 0.0,
+          "ambiguity": 0.0,
+          "betti": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "complex_mass": 0.0,
+          "counts": 10,
+          "histories": 10,
+          "r": 4,
+          "real_mass": 0.0
+        },
+        {
+          "absolute_Bayes_bit_error": 0.0,
+          "ambiguity": 0.0,
+          "betti": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "complex_mass": 0.0,
+          "counts": 12,
+          "histories": 12,
+          "r": 5,
+          "real_mass": 0.0
+        },
+        {
+          "absolute_Bayes_bit_error": 0.0,
+          "ambiguity": 0.0,
+          "betti": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "complex_mass": 0.0,
+          "counts": 14,
+          "histories": 14,
+          "r": 6,
+          "real_mass": 0.0
+        },
+        {
+          "absolute_Bayes_bit_error": 0.0,
+          "ambiguity": 0.0,
+          "betti": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "complex_mass": 0.0,
+          "counts": 16,
+          "histories": 16,
+          "r": 7,
+          "real_mass": 0.0
+        },
+        {
+          "absolute_Bayes_bit_error": 0.0,
+          "ambiguity": 0.0,
+          "betti": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "complex_mass": 0.0,
+          "counts": 18,
+          "histories": 18,
+          "r": 8,
+          "real_mass": 0.0
+        },
+        {
+          "absolute_Bayes_bit_error": 0.0,
+          "ambiguity": 0.0,
+          "betti": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "complex_mass": 0.0,
+          "counts": 20,
+          "histories": 20,
+          "r": 9,
+          "real_mass": 0.0
+        },
+        {
+          "absolute_Bayes_bit_error": 0.0,
+          "ambiguity": 0.0,
+          "betti": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "complex_mass": 0.0,
+          "counts": 22,
+          "histories": 22,
+          "r": 10,
+          "real_mass": 0.0
+        },
+        {
+          "absolute_Bayes_bit_error": 0.0,
+          "ambiguity": 0.0,
+          "betti": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "complex_mass": 0.0,
+          "counts": 24,
+          "histories": 24,
+          "r": 11,
+          "real_mass": 0.0
+        },
+        {
+          "absolute_Bayes_bit_error": 0.0,
+          "ambiguity": 0.0,
+          "betti": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "complex_mass": 0.0,
+          "counts": 26,
+          "histories": 26,
+          "r": 12,
+          "real_mass": 0.0
+        }
+      ],
+      "floor18": 210273826845013719,
+      "mark": 0.1542226676632,
+      "narrow": [
+        {
+          "absolute_Bayes_bit_error": 0.0,
+          "ambiguity": 0.0,
+          "betti": [
+            3.3767140778598352,
+            5.312332848339616,
+            3.773975809409698,
+            1.1178093852398903,
+            0.27945234630997257
+          ],
+          "complex_mass": 0.7,
+          "counts": 6,
+          "histories": 6,
+          "r": 2,
+          "real_mass": 0.27945234630997257
+        },
+        {
+          "absolute_Bayes_bit_error": 0.0,
+          "ambiguity": 0.0,
+          "betti": [
+            1.9047972899447394,
+            1.9479516188193964,
+            1.2506898872695336,
+            0.2767140778598354,
+            0.06917851946495884
+          ],
+          "complex_mass": 0.4897261731549863,
+          "counts": 8,
+          "histories": 8,
+          "r": 3,
+          "real_mass": 0.06917851946495884
+        },
+        {
+          "absolute_Bayes_bit_error": 0.0,
+          "ambiguity": 0.0,
+          "betti": [
+            1.1383570389299176,
+            0.2767140778598354,
+            0.1383570389299177,
+            0.0,
+            0.0
+          ],
+          "complex_mass": 0.1383570389299177,
+          "counts": 10,
+          "histories": 10,
+          "r": 4,
+          "real_mass": 0.0
+        }
+      ],
+      "one": [
+        {
+          "defect": 0.21027382684501372,
+          "inactive": 0.0,
+          "independent": 0.04421508225604681,
+          "q": 0.21027382684501372,
+          "reflected": 0.21027382684501372,
+          "visible": 0.5794523463099726
+        },
+        {
+          "defect": 0.21027382684501372,
+          "inactive": 0.2897261731549863,
+          "independent": 0.25,
+          "q": 0.5,
+          "reflected": 0.21027382684501372,
+          "visible": 0.2897261731549863
+        },
+        {
+          "defect": 0.21027382684501372,
+          "inactive": 0.4897261731549863,
+          "independent": 0.48999999999999994,
+          "q": 0.7,
+          "reflected": 0.4,
+          "visible": 0.08972617315498628
+        },
+        {
+          "defect": 0.21027382684501372,
+          "inactive": 0.5794523463099726,
+          "independent": 0.6236674285660194,
+          "q": 0.7897261731549863,
+          "reflected": 0.5794523463099726,
+          "visible": 0.0
+        }
+      ],
+      "phase_sign": 1
+    },
+    "41": {
+      "a": 0.1408931499091091,
+      "dated": [
+        {
+          "absolute_Bayes_bit_error": 0.1408931499091091,
+          "ambiguity": 0.2817862998182182,
+          "betti": [
+            3.7955342504544545,
+            6.309282201090691,
+            4.591068500908909,
+            1.4364274003635635,
+            0.3591068500908909
+          ],
+          "complex_mass": 0.6408931499091091,
+          "counts": 3,
+          "histories": 4,
+          "r": 1,
+          "real_mass": 0.3591068500908909
+        },
+        {
+          "absolute_Bayes_bit_error": 0.0,
+          "ambiguity": 0.0,
+          "betti": [
+            2.809282201090691,
+            4.054991802544945,
+            2.9003507019995998,
+            0.8728548007271272,
+            0.2182137001817818
+          ],
+          "complex_mass": 0.5,
+          "counts": 6,
+          "histories": 6,
+          "r": 2,
+          "real_mass": 0.2182137001817818
+        },
+        {
+          "absolute_Bayes_bit_error": 0.0,
+          "ambiguity": 0.0,
+          "betti": [
+            1.8230301517269272,
+            1.8007014039991998,
+            1.2096329030902908,
+            0.3092822010906908,
+            0.0773205502726727
+          ],
+          "complex_mass": 0.3591068500908909,
+          "counts": 8,
+          "histories": 8,
+          "r": 3,
+          "real_mass": 0.0773205502726727
+        },
+        {
+          "absolute_Bayes_bit_error": 0.0,
+          "ambiguity": 0.0,
+          "betti": [
+            1.1546411005453454,
+            0.3092822010906908,
+            0.1546411005453454,
+            0.0,
+            0.0
+          ],
+          "complex_mass": 0.1546411005453454,
+          "counts": 10,
+          "histories": 10,
+          "r": 4,
+          "real_mass": 0.0
+        },
+        {
+          "absolute_Bayes_bit_error": 0.0,
+          "ambiguity": 0.0,
+          "betti": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "complex_mass": 0.0,
+          "counts": 12,
+          "histories": 12,
+          "r": 5,
+          "real_mass": 0.0
+        },
+        {
+          "absolute_Bayes_bit_error": 0.0,
+          "ambiguity": 0.0,
+          "betti": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "complex_mass": 0.0,
+          "counts": 14,
+          "histories": 14,
+          "r": 6,
+          "real_mass": 0.0
+        },
+        {
+          "absolute_Bayes_bit_error": 0.0,
+          "ambiguity": 0.0,
+          "betti": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "complex_mass": 0.0,
+          "counts": 16,
+          "histories": 16,
+          "r": 7,
+          "real_mass": 0.0
+        },
+        {
+          "absolute_Bayes_bit_error": 0.0,
+          "ambiguity": 0.0,
+          "betti": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "complex_mass": 0.0,
+          "counts": 18,
+          "histories": 18,
+          "r": 8,
+          "real_mass": 0.0
+        },
+        {
+          "absolute_Bayes_bit_error": 0.0,
+          "ambiguity": 0.0,
+          "betti": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "complex_mass": 0.0,
+          "counts": 20,
+          "histories": 20,
+          "r": 9,
+          "real_mass": 0.0
+        },
+        {
+          "absolute_Bayes_bit_error": 0.0,
+          "ambiguity": 0.0,
+          "betti": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "complex_mass": 0.0,
+          "counts": 22,
+          "histories": 22,
+          "r": 10,
+          "real_mass": 0.0
+        },
+        {
+          "absolute_Bayes_bit_error": 0.0,
+          "ambiguity": 0.0,
+          "betti": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "complex_mass": 0.0,
+          "counts": 24,
+          "histories": 24,
+          "r": 11,
+          "real_mass": 0.0
+        },
+        {
+          "absolute_Bayes_bit_error": 0.0,
+          "ambiguity": 0.0,
+          "betti": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "complex_mass": 0.0,
+          "counts": 26,
+          "histories": 26,
+          "r": 12,
+          "real_mass": 0.0
+        }
+      ],
+      "floor18": 140893149909109097,
+      "mark": 0.12319837251682,
+      "narrow": [
+        {
+          "absolute_Bayes_bit_error": 0.0,
+          "ambiguity": 0.0,
+          "betti": [
+            4.209282201090691,
+            7.254991802544946,
+            5.3003507019996,
+            1.6728548007271273,
+            0.41821370018178183
+          ],
+          "complex_mass": 0.7,
+          "counts": 6,
+          "histories": 6,
+          "r": 2,
+          "real_mass": 0.41821370018178183
+        },
+        {
+          "absolute_Bayes_bit_error": 0.0,
+          "ambiguity": 0.0,
+          "betti": [
+            3.223030151726927,
+            5.0007014039992,
+            3.6096329030902905,
+            1.1092822010906909,
+            0.2773205502726727
+          ],
+          "complex_mass": 0.5591068500908909,
+          "counts": 8,
+          "histories": 8,
+          "r": 3,
+          "real_mass": 0.2773205502726727
+        },
+        {
+          "absolute_Bayes_bit_error": 0.0,
+          "ambiguity": 0.0,
+          "betti": [
+            2.2367781023631634,
+            2.7464110054534543,
+            1.9189151041809815,
+            0.5457096014542544,
+            0.1364274003635636
+          ],
+          "complex_mass": 0.41821370018178183,
+          "counts": 10,
+          "histories": 10,
+          "r": 4,
+          "real_mass": 0.1364274003635636
+        }
+      ],
+      "one": [
+        {
+          "defect": 0.1408931499091091,
+          "inactive": 0.0,
+          "independent": 0.019850879691310688,
+          "q": 0.1408931499091091,
+          "reflected": 0.1408931499091091,
+          "visible": 0.7182137001817818
+        },
+        {
+          "defect": 0.1408931499091091,
+          "inactive": 0.3591068500908909,
+          "independent": 0.25,
+          "q": 0.5,
+          "reflected": 0.1408931499091091,
+          "visible": 0.3591068500908909
+        },
+        {
+          "defect": 0.1408931499091091,
+          "inactive": 0.5591068500908909,
+          "independent": 0.48999999999999994,
+          "q": 0.7,
+          "reflected": 0.4,
+          "visible": 0.1591068500908909
+        },
+        {
+          "defect": 0.1408931499091091,
+          "inactive": 0.7182137001817818,
+          "independent": 0.7380645798730926,
+          "q": 0.8591068500908909,
+          "reflected": 0.7182137001817818,
+          "visible": 0.0
+        }
+      ],
+      "phase_sign": -1
+    }
+  },
+  "width_cases": 14832
+}

@@ -1,0 +1,248 @@
+{
+  "native": {
+    "energy_times_epsilon": 4.042270635,
+    "order_gap_per_epsilon": 0.265041939
+  },
+  "profiles": {
+    "41/1": {
+      "centred": {
+        "derivative_energy_times_eps": 67.120463319,
+        "eps": 0.035223287,
+        "l1_per_eps": 3.206269169,
+        "l2sq_per_eps": 4.265792051,
+        "native_failure": 0.272164914,
+        "next_date_commutator": 0.314269681,
+        "op": 2.0
+      },
+      "upper": {
+        "derivative_energy_times_eps": 69.763259974,
+        "eps": 0.035223287,
+        "l1_per_eps": 3.687808243,
+        "l2sq_per_eps": 4.546730862,
+        "native_failure": 0.272164914,
+        "next_date_commutator": 0.314269681,
+        "op": 2.0
+      }
+    },
+    "41/16": {
+      "centred": {
+        "derivative_energy_times_eps": 107.633099771,
+        "eps": 0.003436988,
+        "l1_per_eps": 7.132067884,
+        "l2sq_per_eps": 7.229146125,
+        "native_failure": 0.378548586,
+        "next_date_commutator": 0.0,
+        "op": 2.0
+      },
+      "upper": {
+        "derivative_energy_times_eps": 86.661240577,
+        "eps": 0.003436988,
+        "l1_per_eps": 5.940426851,
+        "l2sq_per_eps": 5.798304342,
+        "native_failure": 0.230341604,
+        "next_date_commutator": 0.0,
+        "op": 1.999999983
+      }
+    },
+    "41/2": {
+      "centred": {
+        "derivative_energy_times_eps": 72.043009483,
+        "eps": 0.019330138,
+        "l1_per_eps": 3.899277216,
+        "l2sq_per_eps": 4.465873505,
+        "native_failure": 0.247566881,
+        "next_date_commutator": 0.314269681,
+        "op": 2.0
+      },
+      "upper": {
+        "derivative_energy_times_eps": 72.522694719,
+        "eps": 0.019330138,
+        "l1_per_eps": 4.366685153,
+        "l2sq_per_eps": 4.831172177,
+        "native_failure": 0.247566881,
+        "next_date_commutator": 0.314269681,
+        "op": 2.0
+      }
+    },
+    "41/32": {
+      "centred": {
+        "derivative_energy_times_eps": 128.448655972,
+        "eps": 0.002145199,
+        "l1_per_eps": 8.593809517,
+        "l2sq_per_eps": 8.600775968,
+        "native_failure": 0.377482854,
+        "next_date_commutator": 0.0,
+        "op": 2.0
+      },
+      "upper": {
+        "derivative_energy_times_eps": 87.595435187,
+        "eps": 0.002145199,
+        "l1_per_eps": 6.095624344,
+        "l2sq_per_eps": 5.859815703,
+        "native_failure": 0.229952746,
+        "next_date_commutator": 0.0,
+        "op": 2.0
+      }
+    },
+    "41/4": {
+      "centred": {
+        "derivative_energy_times_eps": 83.297621887,
+        "eps": 0.01589315,
+        "l1_per_eps": 5.320903414,
+        "l2sq_per_eps": 5.597156326,
+        "native_failure": 0.394805542,
+        "next_date_commutator": 0.0,
+        "op": 2.0
+      },
+      "upper": {
+        "derivative_energy_times_eps": 82.07615587,
+        "eps": 0.01589315,
+        "l1_per_eps": 5.358896086,
+        "l2sq_per_eps": 5.492768004,
+        "native_failure": 0.236020397,
+        "next_date_commutator": 0.0,
+        "op": 2.0
+      }
+    },
+    "41/8": {
+      "centred": {
+        "derivative_energy_times_eps": 98.793325733,
+        "eps": 0.003436988,
+        "l1_per_eps": 6.500830547,
+        "l2sq_per_eps": 6.644239704,
+        "native_failure": 0.382336866,
+        "next_date_commutator": 0.0,
+        "op": 2.0
+      },
+      "upper": {
+        "derivative_energy_times_eps": 85.035659586,
+        "eps": 0.003436988,
+        "l1_per_eps": 5.731391386,
+        "l2sq_per_eps": 5.691013847,
+        "native_failure": 0.231707153,
+        "next_date_commutator": 0.0,
+        "op": 2.0
+      }
+    },
+    "5/1": {
+      "centred": {
+        "derivative_energy_times_eps": 67.120463319,
+        "eps": 0.022583618,
+        "l1_per_eps": 3.206269169,
+        "l2sq_per_eps": 4.265792051,
+        "native_failure": 0.272164914,
+        "next_date_commutator": 0.314269681,
+        "op": 2.0
+      },
+      "upper": {
+        "derivative_energy_times_eps": 69.763259974,
+        "eps": 0.022583618,
+        "l1_per_eps": 3.687808243,
+        "l2sq_per_eps": 4.546730862,
+        "native_failure": 0.272164914,
+        "next_date_commutator": 0.314269681,
+        "op": 2.0
+      }
+    },
+    "5/16": {
+      "centred": {
+        "derivative_energy_times_eps": 75.899956485,
+        "eps": 0.001580206,
+        "l1_per_eps": 4.161855816,
+        "l2sq_per_eps": 4.614998756,
+        "native_failure": 0.230341604,
+        "next_date_commutator": 0.314269681,
+        "op": 2.0
+      },
+      "upper": {
+        "derivative_energy_times_eps": 77.546031481,
+        "eps": 0.001580206,
+        "l1_per_eps": 4.856854839,
+        "l2sq_per_eps": 5.262115189,
+        "native_failure": 0.230341604,
+        "next_date_commutator": 0.314269681,
+        "op": 2.0
+      }
+    },
+    "5/2": {
+      "centred": {
+        "derivative_energy_times_eps": 72.043009483,
+        "eps": 0.022583618,
+        "l1_per_eps": 3.899277216,
+        "l2sq_per_eps": 4.465873505,
+        "native_failure": 0.247566881,
+        "next_date_commutator": 0.314269681,
+        "op": 2.0
+      },
+      "upper": {
+        "derivative_energy_times_eps": 72.522694719,
+        "eps": 0.022583618,
+        "l1_per_eps": 4.366685153,
+        "l2sq_per_eps": 4.831172177,
+        "native_failure": 0.247566881,
+        "next_date_commutator": 0.314269681,
+        "op": 2.0
+      }
+    },
+    "5/32": {
+      "centred": {
+        "derivative_energy_times_eps": 95.120445959,
+        "eps": 0.001580206,
+        "l1_per_eps": 6.230014989,
+        "l2sq_per_eps": 6.390871074,
+        "native_failure": 0.377482854,
+        "next_date_commutator": 0.0,
+        "op": 2.0
+      },
+      "upper": {
+        "derivative_energy_times_eps": 87.427528347,
+        "eps": 0.001580206,
+        "l1_per_eps": 5.932317874,
+        "l2sq_per_eps": 5.847863826,
+        "native_failure": 0.229952746,
+        "next_date_commutator": 0.0,
+        "op": 1.999999264
+      }
+    },
+    "5/4": {
+      "centred": {
+        "derivative_energy_times_eps": 74.587161304,
+        "eps": 0.012081912,
+        "l1_per_eps": 4.081041289,
+        "l2sq_per_eps": 4.56489759,
+        "native_failure": 0.236020397,
+        "next_date_commutator": 0.314269681,
+        "op": 2.0
+      },
+      "upper": {
+        "derivative_energy_times_eps": 74.878160877,
+        "eps": 0.012081912,
+        "l1_per_eps": 4.632235353,
+        "l2sq_per_eps": 5.042447352,
+        "native_failure": 0.236020397,
+        "next_date_commutator": 0.314269681,
+        "op": 2.0
+      }
+    },
+    "5/8": {
+      "centred": {
+        "derivative_energy_times_eps": 91.845728546,
+        "eps": 0.010501706,
+        "l1_per_eps": 5.993719269,
+        "l2sq_per_eps": 6.17453386,
+        "native_failure": 0.382336866,
+        "next_date_commutator": 0.0,
+        "op": 2.0
+      },
+      "upper": {
+        "derivative_energy_times_eps": 84.914056907,
+        "eps": 0.010501706,
+        "l1_per_eps": 5.687354581,
+        "l2sq_per_eps": 5.682202209,
+        "native_failure": 0.231707153,
+        "next_date_commutator": 0.0,
+        "op": 1.999999572
+      }
+    }
+  }
+}
