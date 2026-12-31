@@ -1,0 +1,15 @@
+con-leche: reading realperiod.ndjson
+con-leche: parse done: 67218 fold records — the file's 67218, 0 built-in prelude records synthesised t=124.0s (parse 124.0s)
+con-leche: checking: 67218 declarations on 1 workers t=124.0s
+con-leche: check 10000 (14%) t=164.8s
+con-leche: check 20000 (29%) t=246.6s
+con-leche: check 30000 (44%) t=338.3s
+con-leche: check 40000 (59%) t=434.4s
+con-leche: check 50000 (74%) t=555.0s
+con-leche: check 60000 (89%) t=1016.8s
+con-leche: check done: 67218 declarations t=1616.5s (check 1492.4s)
+con-leche: done: parse 124.0s, check 1492.4s, 1 worker t=1616.5s
+con-leche: stats: phases: parse 124.0s (index 5.3s), check 1492.4s
+con-leche: stats: check (one worker): 1492.491s wall, 1 worker, 67218 records, busy 1487.901s (99.6%)
+con-leche: stats: peak RSS 1.68 GiB
+con-leche: accepted 67218 declarations (--verified)

@@ -1,0 +1,22 @@
+con-leche: reading qb.ndjson
+con-leche: parse done: 126655 fold records — the file's 126655, 0 built-in prelude records synthesised t=164.4s (parse 164.4s)
+con-leche: checking: 126655 declarations on 1 workers t=164.4s
+con-leche: check 10000 (7%) t=211.2s
+con-leche: check 20000 (15%) t=310.4s
+con-leche: check 30000 (23%) t=414.2s
+con-leche: check 40000 (31%) t=511.1s
+con-leche: check 50000 (39%) t=679.7s
+con-leche: check 60000 (47%) t=801.6s
+con-leche: check 70000 (55%) t=953.6s
+con-leche: check 80000 (63%) t=1248.5s
+con-leche: check 90000 (71%) t=1444.8s
+con-leche: check 100000 (78%) t=1716.0s
+con-leche: check 110000 (86%) t=2112.9s
+con-leche: check 120000 (94%) t=2595.4s
+con-leche: check done: 126655 declarations t=3267.4s (check 3102.9s)
+con-leche: done: parse 164.4s, check 3102.9s, 1 worker t=3267.4s
+con-leche: stats: phases: parse 164.4s (index 15.6s), check 3102.9s
+con-leche: stats: check (one worker): 3102.911s wall, 1 worker, 126655 records, busy 3094.611s (99.7%)
+con-leche: stats: slowest checks: 10.111s theorem WeilDeligneTheory.laws_fin._proof_1_3 (#121042)
+con-leche: stats: peak RSS 1.38 GiB
+con-leche: accepted 126655 declarations (--verified)

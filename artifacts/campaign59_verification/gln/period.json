@@ -1,0 +1,42 @@
+{
+  "combined": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "bytes": 1729659503,
+    "constants": 69526,
+    "expressions": 12966733,
+    "records_accepted": 67218,
+    "sha256": "2d10938a0f80460ccf218a53af78b5d4f269f9321aef630479e6d3340c1ef2ef"
+  },
+  "direct_value_references_within_panel": {
+    "LVII.PeriodReading.additive": [
+      "LVII.PeriodReading.supplied"
+    ],
+    "LVII.PeriodReading.crystalline": [
+      "LVII.PeriodReading.geometric",
+      "Results.periodRings"
+    ],
+    "LVII.PeriodReading.geometric": [],
+    "LVII.PeriodReading.reading": [
+      "LVII.PeriodReading.additive",
+      "LVII.PeriodReading.supplied",
+      "Results.periodRings"
+    ],
+    "LVII.PeriodReading.supplied": []
+  },
+  "new_constants": 14,
+  "public": "Results.periodRings",
+  "published_prefix": {
+    "bytes": 1728903152,
+    "constants": 69512,
+    "sha256": "47fea01d48888650d510333f1a9152eb5b8f0f135270b370bf7dc7c9f6482024"
+  },
+  "revision": "9924a353b78b2920c20fdf585ae0e302d6206451",
+  "source_sha256": {
+    "PeriodSlope.lean": "0a659f661cb0ef19e0cb64a57df978399fb8d464aada388001ce8596f32cd114",
+    "PeriodUse.lean": "0a976193cd7a1d1038aa7118232c40a4d2e5254d05a8f4d3e3eb7c49fa96da78"
+  }
+}

@@ -1,6 +1,6 @@
 # Campaign LIX · Studies and evidence
 
-[Main findings and register](campaign59.md) · [Original scope](campaign59_plan.md) · [Following scope](campaign60_plan.md) · [Interactive braid](context/driver/braid.html#phase) · [Reproduction](campaign59.md#reproduction)
+[Main findings and register](campaign59.md) · [Original scope](campaign59_plan.md) · [Following scope](campaign60_plan.md) · [Rational curves](context/driver/nodes.html) · [Paired thresholds](context/driver/bands.html) · [Interactive braid](context/driver/braid.html#phase) · [Reproduction](campaign59.md#reproduction)
 
 The 129 studies below are grouped by question. The six collections link each of the 57 recurring assignments to its evidence and return experiment.
 

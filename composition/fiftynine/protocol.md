@@ -103,4 +103,6 @@ cp artifacts/campaign59_verification/gln/exports.json "$W/"
 python -B -m composition.fiftynine._exports --logs "$W" --out "$W/verdicts.json"
 ~~~
 
+For the [period report](../../artifacts/campaign59_verification/gln/period.json) run the LVII [period reader](../lvii_pilot/gln/lattice/period.py) from the export directory with `report --log "$W/realperiod.txt"`.
+
 Fresh logs carry timings, so compare accepted counts and the justified names separately from the digests of the logs. The comparison reader tests the whole set of 493 names. A prefix, even when close to completion, provides no verdict. A structural replacement of a particular proof does not formalize any new mathematical argument in the current campaign.
