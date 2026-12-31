@@ -1,0 +1,5 @@
+# LIX · Forecast for replacements and receipts
+
+With four withdrawals the naive repeated installation suggests activity 24, 4, 2, 1 in middle-first order. A weak point is an extra active group via three hits spread across two original groups. Test every old maximal transversal profile before borrowing the old retirement proof. Expect the first fresh retirement to suppress a second broken group. Contrast a preannounced ban on retiring newcomers, compare seed-first and price actual installation against the nine-slot agenda. Return the necessary agenda to physical transitions in the supplied lists.
+
+For independent charges on a directed receipt graph, expect two disconnected regions to have finite observation despite absence of a common maximizer. A one-way passage should reintroduce a counter across regions. Test the original series and mixed purchases, keep the same quotas and vary when the last eligible face is disclosed. Demand a criterion using whole reachable histories. A criterion checking each recurrent component in isolation should fail.

@@ -1,0 +1,7 @@
+# Forecast on puncture certificates, tree charges and gluing
+
+[LVIII paid graphs](../campaign58_choices.md) · [Mark](../campaign58_choices.md#the-three-substitution-mark-on-a-whole-tariff-ray) · [Receipts](../campaign58_rightsets.md#marks)
+
+* Compute every puncture forcing each admissible pair in the three graphs. Predict that a proper subset suffices even without any cost-increase-only certificates. Test cost against orphaning, include the 27 induced triples and date 43. Seek the first obstruction beyond a triple on an enlarged paid graph by putting an induced cycle on the neighborhoods of a split.
+* In game 14 retain the first two reads and the unchanged subtree outside the two-answer prefix. Predict that requiring exactly seven histories at a fifth reading still requires a write for 636, but just the count needs fewer than seventeen paid contacts when edits can be traded. Compare each hidden path against the LVII forced fourth and LVIII forced third readings. Test all six possible cost priorities by Pareto elimination.
+* For downstream order three, expect 28i/(i+3) is the eventual supremum. Test the whole cone for a stronger common continuation bound conditional on absence of a cheap balanced alternative. Inspect the first order separately, where the ninth unit can be decisive. Preserve the slack-three obstruction. Test a real collision and substitution map of a commutative chiral example, and compare the price of activation before and after the first invalid on the gate. Try to force a clash of trees even when all final outputs glue.
