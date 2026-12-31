@@ -8,3 +8,5 @@ After certifying the six-address fractional control, test how the adaptive lower
 ## Returning the two cheaper triples to the graph
 
 The first greedy run ended with ten unplaced predecessors on one triple, 24 on the other. Try respecting constraints from the reporting dates before examining common historical destinations. Compare frontier degree, number of incoming observations, and deterministic spare usage. A minimal remaining frontier can still be infeasible. Forecast that the ten-predecessor case can be completed in 128 states. Require a replay on every physical edge, every report sequence and the named-code charges before changing that verdict.
+
+The incoming-edge refinement found a full candidate at 14,035. An exploratory traversal then found twelve alias sets below that value. Reconstruct the traversal from the original matrix and identify the common aliases. Independently close the extra physical mask assignments simultaneously, discard the discovery order and recheck all reporting transitions. Keep the prior 14,027 matching and compare against a second one at that price with at least one further alias.
