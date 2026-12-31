@@ -1,0 +1,3 @@
+# Exact edits on the seven named arrivals
+
+[Prior route question](jacobipuncture.md). After the route computation, predict that the extended sibling trees realizing the two route frontiers can use fewer additional edits. Try to close the total edit price at contact caps 16, 17 and 18, holding the first two counts, exact arrival set and original outside tree. Compare free access to every past receipt, one rewritable register and no writes. Keep the compulsory disclosure stages and one-reset issue. Independently test the new all-order first-flag inequality for the chiral tariffs on the three previously computed downstream games.
