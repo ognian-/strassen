@@ -23,3 +23,7 @@ After identifying the 210 minimal disagreement sets as 105 stars with a perfect 
 ## Adaptive return to the signed population
 
 With four coordinate readings possible after seeing the plane, try choosing the plane while learning the signs. The signs cost four bits on each individual Fano geometry, but a reply can disclose a geometric point at the same time. Predict an adaptive coordinate minimum of four. Under total integer price, try three questions of costs $2,2,3$ in all orders. I expect at least one ordering to work. At cost six test two questions with the larger price first as well as last. Apply the same timing change to errors and erasures.
+
+## Adaptive questions after a dishonest report
+
+On the original signed tables one may query a pair outside every previously reported triple until the seventh action. I expect seven coordinate actions to be sharp for one substitution. The geometry should survive because two Fano planes share at most three lines. The signs in a fixed plane have the Hamming code. For two false replies a binary counting bound gives ten. Test whether that works even on the known plane. A competing incidence plane at the seventh action should have spent both lies. If ten fails, I predict eleven works on the original population even without naming the plane.
