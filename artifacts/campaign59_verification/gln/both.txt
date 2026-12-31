@@ -1,0 +1,559 @@
+con-leche: reading panelbridged.ndjson
+con-leche: reading bothbridged.ndjson
+con-leche: checking: 386044 declarations on 1 workers t=436.1s
+con-leche: check 10000 (2%) t=452.8s
+con-leche: check 20000 (5%) t=486.3s
+con-leche: check 30000 (7%) t=522.6s
+con-leche: check 40000 (10%) t=553.8s
+con-leche: check 50000 (12%) t=611.0s
+con-leche: check 60000 (15%) t=659.1s
+con-leche: check 70000 (18%) t=725.4s
+con-leche: check 80000 (20%) t=838.3s
+con-leche: check 90000 (23%) t=981.2s
+con-leche: check 100000 (25%) t=1112.0s
+con-leche: check 110000 (28%) t=1188.2s
+con-leche: check 120000 (31%) t=1291.5s
+con-leche: check 130000 (33%) t=1413.7s
+con-leche: check 140000 (36%) t=1572.7s
+con-leche: check 150000 (38%) t=1664.7s
+con-leche: check 160000 (41%) t=1870.1s
+con-leche: check 170000 (44%) t=2011.3s
+con-leche: check 180000 (46%) t=2159.5s
+con-leche: check 190000 (49%) t=2266.4s
+con-leche: check 200000 (51%) t=2428.7s
+con-leche: check 210000 (54%) t=2654.9s
+con-leche: check 220000 (56%) t=3033.9s
+con-leche: check 230000 (59%) t=3341.3s
+con-leche: check 240000 (62%) t=3515.1s
+con-leche: check 250000 (64%) t=3693.4s
+con-leche: check 260000 (67%) t=3830.8s
+con-leche: check 270000 (69%) t=3966.0s
+con-leche: check 280000 (72%) t=4124.1s
+con-leche: check 290000 (75%) t=6546.1s
+con-leche: check 300000 (77%) t=7237.1s
+con-leche: check 310000 (80%) t=8600.0s
+con-leche: check 320000 (82%) t=9226.7s
+con-leche: check 330000 (85%) t=9896.3s
+con-leche: check 340000 (88%) t=10803.7s
+con-leche: check 350000 (90%) t=11398.3s
+con-leche: check 360000 (93%) t=12440.7s
+con-leche: check 370000 (95%) t=13362.8s
+con-leche: check 380000 (98%) t=14986.8s
+con-leche: check done: 386044 declarations t=15777.7s (check 15341.6s)
+con-leche: done: parse 436.1s, check 15341.6s, 1 worker t=15777.7s
+con-leche: stats: phases: parse 436.1s (index 31.7s), check 15341.6s
+con-leche: stats: check (one worker): 15341.525s wall, 1 worker, 386044 records, busy 15331.235s (99.9%)
+con-leche: stats: slowest checks: 2212.358s theorem GaussianFoundations.Motives.Tiny.exists_tail (#285273); 54.051s theorem PCurvatureTheory.Zero.Heights.key (#332946); 52.676s theorem ArthurParameters.Tower.Assembled.natural (#377101); 49.459s theorem GaussianVarieties.Pascal.dist_eval_le (#306575); 40.409s theorem Grand.Pencil.exists_short_marks (#298892)
+con-leche: stats: peak RSS 8.14 GiB
+con-leche: checking: 114424 declarations on 1 workers t=15842.1s
+con-leche: check 10000 (8%) t=15870.3s
+con-leche: check 20000 (17%) t=15900.0s
+con-leche: check 30000 (26%) t=15969.4s
+con-leche: check 40000 (34%) t=16066.7s
+con-leche: check 50000 (43%) t=16229.2s
+con-leche: check 60000 (52%) t=16371.8s
+con-leche: check 70000 (61%) t=16473.1s
+con-leche: check 80000 (69%) t=16614.2s
+con-leche: check 90000 (78%) t=16761.1s
+con-leche: check 100000 (87%) t=16837.9s
+con-leche: check 110000 (96%) t=16955.3s
+con-leche: check done: 114424 declarations t=17198.2s (check 1356.1s)
+con-leche: done: parse 15842.1s, check 1356.1s, 1 worker t=17198.2s
+con-leche: stats: phases: parse 15842.1s (index 9.1s), check 1356.1s
+con-leche: stats: check (one worker): 1356.135s wall, 1 worker, 114424 records, busy 1352.831s (99.7%)
+con-leche: stats: slowest checks: 20.828s theorem PadicHodge.instCommRingAcris._proof_26 (#110048); 15.713s axiom GaussianFoundations.Motives.Aut.smul_top (#37972); 10.594s inductive SectionsAndComplements.Close.Gr.Representations (#113130)
+con-leche: stats: peak RSS 8.14 GiB
+con-leche: accepted 114424 declarations, 493 axioms justified by the solution bothbridged.ndjson (386044 declarations accepted) (--verified)
+con-leche: theorem GaussianFoundations.Mat.zero_app justified by the solution
+con-leche: theorem GaussianFoundations.sup_eq_map justified by the solution
+con-leche: theorem GaussianFoundations.Ranked.rank_bot justified by the solution
+con-leche: theorem GaussianFoundations.Ranked.rank_prod justified by the solution
+con-leche: theorem GaussianFoundations.Lin.Sub.sup_eq_map justified by the solution
+con-leche: theorem GaussianFoundations.Ranked.rank_map justified by the solution
+con-leche: theorem GaussianFoundations.Mat.pair_app justified by the solution
+con-leche: theorem GaussianFoundations.Mat.one_app justified by the solution
+con-leche: theorem GaussianFoundations.Mat.neg_app justified by the solution
+con-leche: theorem GaussianFoundations.Lin.Sub.map_le_iff justified by the solution
+con-leche: theorem GaussianFoundations.Lin.Sub.mem_prod justified by the solution
+con-leche: theorem GaussianFoundations.Mat.add_app justified by the solution
+con-leche: theorem GaussianFoundations.Mat.pull_app justified by the solution
+con-leche: theorem GaussianFoundations.Lin.Sub.instAddSubgroupClassForallM justified by the solution
+con-leche: theorem GaussianFoundations.Hom.map_inf justified by the solution
+con-leche: theorem GaussianFoundations.excess_self₃ justified by the solution
+con-leche: theorem GaussianFoundations.excess_triangle₄ justified by the solution
+con-leche: theorem GaussianFoundations.excess_eq_zero₂ justified by the solution
+con-leche: theorem GaussianFoundations.exc_nonneg justified by the solution
+con-leche: theorem GaussianFoundations.Mat.app_natural justified by the solution
+con-leche: theorem GaussianFoundations.ht_inf_le justified by the solution
+con-leche: theorem GaussianFoundations.ht_map_le justified by the solution
+con-leche: theorem GaussianFoundations.ht_comap_le justified by the solution
+con-leche: theorem GaussianFoundations.Motives.GateOn.mul justified by the solution
+con-leche: theorem GaussianFoundations.Motives.GateOn.mono justified by the solution
+con-leche: theorem GaussianFoundations.Motives.GateOn.one justified by the solution
+con-leche: theorem GaussianFoundations.Motives.GateOn.inv justified by the solution
+con-leche: theorem GaussianFoundations.Lin.Map.rel_graph justified by the solution
+con-leche: theorem GaussianFoundations.Lin.Sub.rel_relComp justified by the solution
+con-leche: theorem GaussianFoundations.Lin.Sub.rel_relOfMat justified by the solution
+con-leche: theorem GaussianFoundations.Lin.Sub.rel_relProd justified by the solution
+con-leche: theorem GaussianFoundations.Lin.Map.pair_apply justified by the solution
+con-leche: theorem GaussianFoundations.Mat.nsmul_app justified by the solution
+con-leche: theorem GaussianFoundations.Mat.sub_app justified by the solution
+con-leche: theorem GaussianFoundations.Mat.zsmul_app justified by the solution
+con-leche: theorem GaussianFoundations.Lin.Map.ext justified by the solution
+con-leche: theorem GaussianFoundations.Lin.Sub.Rel.add justified by the solution
+con-leche: theorem GaussianFoundations.Lin.Sub.Rel.zero justified by the solution
+con-leche: theorem GaussianFoundations.Class.HasMap.comp justified by the solution
+con-leche: theorem GaussianFoundations.Class.HasMap.one justified by the solution
+con-leche: theorem GaussianFoundations.Flag.antitone justified by the solution
+con-leche: theorem GaussianFoundations.Flag.exists_law_map justified by the solution
+con-leche: theorem GaussianFoundations.rk_eq_zero justified by the solution
+con-leche: theorem GaussianFoundations.Lin.Map.image_comp justified by the solution
+con-leche: theorem GaussianFoundations.Lin.Map.image_one justified by the solution
+con-leche: theorem GaussianFoundations.Motives.Aut.smul_le_smul justified by the solution
+con-leche: theorem GaussianFoundations.Motives.Aut.smul_top justified by the solution
+con-leche: theorem GaussianFoundations.Motives.Aut.rk_smul justified by the solution
+con-leche: theorem GaussianFoundations.Flag.ext justified by the solution
+con-leche: theorem GaussianFoundations.Flag.instIsFiniteMeasureRealLaw justified by the solution
+con-leche: theorem GaussianFoundations.Flag.on_mono justified by the solution
+con-leche: theorem GaussianFoundations.Flag.Score.memLp justified by the solution
+con-leche: theorem GaussianFoundations.Flag.law_univ justified by the solution
+con-leche: theorem GaussianFoundations.Flag.Score.cases justified by the solution
+con-leche: theorem GaussianFoundations.Flag.on_empty justified by the solution
+con-leche: theorem GaussianFoundations.Flag.on_univ justified by the solution
+con-leche: theorem GaussianFoundations.Flag.on_Ici justified by the solution
+con-leche: theorem GaussianFoundations.Flag.law_Ici justified by the solution
+con-leche: theorem GaussianFoundations.rk_nonneg justified by the solution
+con-leche: theorem GaussianFoundations.Flag.rk_le_top justified by the solution
+con-leche: theorem GaussianFoundations.Flag.Score.const justified by the solution
+con-leche: theorem GaussianFoundations.Galois.SubField.ext justified by the solution
+con-leche: theorem GaussianFoundations.closed_neutral justified by the solution
+con-leche: theorem GaussianFoundations.neutral_perm justified by the solution
+con-leche: theorem GaussianFoundations.Class.closed_iInf justified by the solution
+con-leche: theorem GaussianFoundations.Class.iInf_apply justified by the solution
+con-leche: theorem GaussianFoundations.Galois.SubField.sInf_apply justified by the solution
+con-leche: theorem GaussianFoundations.Class.ext justified by the solution
+con-leche: theorem GaussianFoundations.Class.Closed.inf justified by the solution
+con-leche: theorem GaussianFoundations.Class.closed_top justified by the solution
+con-leche: theorem GaussianFoundations.Flow.instIsTopologicalGroupCarrier justified by the solution
+con-leche: theorem GaussianFoundations.Flow.instBorelSpaceCarrier justified by the solution
+con-leche: theorem GaussianFoundations.Flow.isCompact_setOf_pos_mem_Icc justified by the solution
+con-leche: theorem GaussianFoundations.Flow.continuous_pos justified by the solution
+con-leche: theorem GaussianFoundations.Flow.pos_phase justified by the solution
+con-leche: theorem GaussianFoundations.Integers.log_prime_pos justified by the solution
+con-leche: theorem GaussianFoundations.Integers.tendsto_log_prime justified by the solution
+con-leche: theorem GaussianFoundations.Flow.exp_real justified by the solution
+con-leche: theorem GaussianFoundations.Integers.prime_pos justified by the solution
+con-leche: theorem GaussianFoundations.Flow.measurePreserving_pos justified by the solution
+con-leche: theorem GaussianFoundations.Integers.exists_acts justified by the solution
+con-leche: theorem GaussianFoundations.Integers.Theta.mem_symmetries justified by the solution
+con-leche: theorem GaussianFoundations.Admissible.mul justified by the solution
+con-leche: theorem GaussianFoundations.Admissible.of_zero_one justified by the solution
+con-leche: theorem GaussianFoundations.Admissible.add justified by the solution
+con-leche: theorem GaussianFoundations.Admissible.neg justified by the solution
+con-leche: theorem GaussianFoundations.Integers.instPrimeNumbers justified by the solution
+con-leche: theorem GaussianFoundations.TestsBoundedBy.instChargedBitModelsWithSwapsExistOfFirstChargedBitModelsExist justified by the solution
+con-leche: theorem GaussianFoundations.instFirstChargedBitModelsExist justified by the solution
+con-leche: theorem GaussianFoundations.SlidingFunctions.instNumberFieldSubtypeQbarMemIntermediateFieldRatBot justified by the solution
+con-leche: theorem GaussianFoundations.Flag.Score.mul justified by the solution
+con-leche: theorem GaussianFoundations.Flag.instIsFiniteMeasureProdRealJoint justified by the solution
+con-leche: theorem GaussianFoundations.Flag.exists_tendsto_finset_inf justified by the solution
+con-leche: theorem GaussianFoundations.Flag.le_glb justified by the solution
+con-leche: theorem GaussianFoundations.Flag.glb_le justified by the solution
+con-leche: theorem GaussianFoundations.Flag.step_le justified by the solution
+con-leche: theorem GaussianFoundations.Flag.memLp_add justified by the solution
+con-leche: theorem GaussianFoundations.Flag.joint_univ justified by the solution
+con-leche: theorem GaussianFoundations.Flag.joint_real_le_add_eq_rk_glb justified by the solution
+con-leche: theorem GaussianFoundations.Flag.Integrates.unique justified by the solution
+con-leche: theorem GaussianFoundations.Flag.integrates_abs justified by the solution
+con-leche: theorem GaussianFoundations.Flag.Integrates.zero justified by the solution
+con-leche: theorem GaussianFoundations.Flag.Integrates.le justified by the solution
+con-leche: theorem GaussianFoundations.Flag.Integrates.add justified by the solution
+con-leche: theorem GaussianFoundations.Flag.eq_of_ae justified by the solution
+con-leche: theorem GaussianFoundations.Flag.memLp_sub justified by the solution
+con-leche: theorem GaussianFoundations.Motives.Arithmetic.exists_frac justified by the solution
+con-leche: theorem GaussianFoundations.Sheaf.sheaf_top justified by the solution
+con-leche: theorem GaussianFoundations.Lin.Sub.map_one justified by the solution
+con-leche: theorem GaussianFoundations.Class.prod justified by the solution
+con-leche: theorem GaussianFoundations.Class.bot justified by the solution
+con-leche: theorem GaussianFoundations.Sheaf.sheaf_inf justified by the solution
+con-leche: theorem GaussianFoundations.Sheaf.sheaf_prod justified by the solution
+con-leche: theorem GaussianFoundations.Sheaf.sheaf_ker justified by the solution
+con-leche: theorem GaussianFoundations.Lin.Sub.ext justified by the solution
+con-leche: theorem GaussianFoundations.Mat.comp_app justified by the solution
+con-leche: theorem GaussianFoundations.Lin.Sub.comap_one justified by the solution
+con-leche: theorem GaussianFoundations.Lin.Sub.map_map justified by the solution
+con-leche: theorem GaussianFoundations.rk_mono justified by the solution
+con-leche: theorem GaussianFoundations.Class.sup justified by the solution
+con-leche: theorem GaussianFoundations.deg_sup_add_inf justified by the solution
+con-leche: theorem GaussianFoundations.deg_le_vol justified by the solution
+con-leche: theorem GaussianFoundations.vol_zero' justified by the solution
+con-leche: theorem GaussianFoundations.abs_vol_sub_vol_le_sum justified by the solution
+con-leche: theorem GaussianFoundations.instTopologicalLattice_gaussianModel justified by the solution
+con-leche: theorem GaussianFoundations.Lin.Sub.continuous_map justified by the solution
+con-leche: theorem GaussianFoundations.Lin.Sub.continuous_comap justified by the solution
+con-leche: theorem ShtukaTheory.AlgebraicPrime.exists_over justified by the solution
+con-leche: theorem ShtukaTheory.instBorelSpaceGalQ justified by the solution
+con-leche: theorem ShtukaTheory.instIsAlgClosureRatQbar justified by the solution
+con-leche: theorem GaussianFoundations.PartialRankEmbedding.exists_closure justified by the solution
+con-leche: theorem GaussianFoundations.SameRanks.exists_adjoin justified by the solution
+con-leche: theorem GaussianFoundations.Curve.sameRanks justified by the solution
+con-leche: theorem GaussianFoundations.Class.isCountable_iSup justified by the solution
+con-leche: theorem GaussianFoundations.Curve.Point.alg justified by the solution
+con-leche: theorem GaussianFoundations.Curve.tr_const justified by the solution
+con-leche: theorem GaussianFoundations.Curve.tr_perm justified by the solution
+con-leche: theorem GaussianFoundations.Constants.sheavesOff_move justified by the solution
+con-leche: theorem GaussianFoundations.Sheaf.move_move_inv justified by the solution
+con-leche: theorem GaussianFoundations.Sheaf.move_le_move justified by the solution
+con-leche: theorem GaussianFoundations.Sheaf.height_bot justified by the solution
+con-leche: theorem GaussianFoundations.Sheaf.height_move justified by the solution
+con-leche: theorem GaussianFoundations.Sheaf.sat_move justified by the solution
+con-leche: theorem GaussianFoundations.Constants.perm_iff justified by the solution
+con-leche: theorem GaussianFoundations.on_image_perm justified by the solution
+con-leche: theorem GaussianFoundations.Emb.le_iff justified by the solution
+con-leche: theorem GaussianFoundations.Sheaf.move_mul justified by the solution
+con-leche: theorem GaussianFoundations.perm_perm_inv justified by the solution
+con-leche: theorem GaussianFoundations.Constants.perm justified by the solution
+con-leche: theorem GaussianFoundations.Lax.map_right justified by the solution
+con-leche: theorem GaussianFoundations.Lax.map_left justified by the solution
+con-leche: theorem GaussianFoundations.Emb.excess_hom_eq justified by the solution
+con-leche: theorem GaussianFoundations.Curve.tr_tr justified by the solution
+con-leche: theorem GaussianFoundations.Curve.alg_tr justified by the solution
+con-leche: theorem GaussianFoundations.Curve.tr_one justified by the solution
+con-leche: theorem GaussianFoundations.Curve.alg_of_const justified by the solution
+con-leche: theorem GaussianFoundations.Places.val_perm justified by the solution
+con-leche: theorem GaussianFoundations.Places.val_map justified by the solution
+con-leche: theorem GaussianFoundations.Curve.Build.nonempty justified by the solution
+con-leche: theorem GaussianFoundations.instRegularDivisors justified by the solution
+con-leche: theorem GaussianFoundations.Graphs.nonempty justified by the solution
+con-leche: theorem GaussianFoundations.Curve.instPurePlaces justified by the solution
+con-leche: theorem GaussianFoundations.Fibres.inst justified by the solution
+con-leche: theorem GaussianFoundations.Boxes.exists_boxes justified by the solution
+con-leche: theorem ShtukaTheory.ModelOverPrimes.Zones.over_nonneg justified by the solution
+con-leche: theorem ShtukaTheory.ModelOverPrimes.Zones.divisorDegree_div_oneOver justified by the solution
+con-leche: theorem ShtukaTheory.ModelOverPrimes.Zones.over_inf justified by the solution
+con-leche: theorem GaussianFoundations.Super.of_tendsto justified by the solution
+con-leche: theorem GaussianFoundations.continuous_excess₃ justified by the solution
+con-leche: theorem GaussianFoundations.Super.excess_submodular₃ justified by the solution
+con-leche: theorem GaussianFoundations.ht_sup_add_inf justified by the solution
+con-leche: theorem GaussianFoundations.instOrderClosedTopology_gaussianModel justified by the solution
+con-leche: theorem GaussianFoundations.Super.exists_best justified by the solution
+con-leche: theorem GaussianFoundations.Curve.reg_of_alg justified by the solution
+con-leche: theorem GaussianFoundations.Constants.ample_algebraic justified by the solution
+con-leche: theorem GaussianFoundations.Constants.ample_regular justified by the solution
+con-leche: theorem GaussianFoundations.Constants.regular_step justified by the solution
+con-leche: theorem GaussianFoundations.Class.stepClosure_le justified by the solution
+con-leche: theorem GaussianFoundations.Curve.closed_alg justified by the solution
+con-leche: theorem GaussianFoundations.Class.Ample.hasSteps justified by the solution
+con-leche: theorem GaussianFoundations.Rules.HasManyDisjointDivisors.prices justified by the solution
+con-leche: theorem GaussianFoundations.Rules.hasManyDisjointDivisors_sheaves justified by the solution
+con-leche: theorem GaussianFoundations.Rules.HasManyDisjointDivisors.smoothing justified by the solution
+con-leche: theorem GaussianFoundations.Class.hasSteps_stepClosure justified by the solution
+con-leche: theorem GaussianFoundations.Constants.exists_regular_subbundle_near justified by the solution
+con-leche: theorem GaussianFoundations.Curve.continuous_tr justified by the solution
+con-leche: theorem GaussianFoundations.Curve.instNeBotPointGeneric justified by the solution
+con-leche: theorem GaussianFoundations.Curve.instCountableInterFilterPointGeneric justified by the solution
+con-leche: theorem GaussianFoundations.Curve.eventually_dom justified by the solution
+con-leche: theorem GaussianFoundations.Curve.Point.on justified by the solution
+con-leche: theorem GaussianFoundations.Rules.distant justified by the solution
+con-leche: theorem GaussianFoundations.Constants.Regular.integrable justified by the solution
+con-leche: theorem GaussianFoundations.Constants.Regular.nonneg justified by the solution
+con-leche: theorem GaussianFoundations.Curve.Point.Normal.integral_graph justified by the solution
+con-leche: theorem GaussianFoundations.IsProfile.add justified by the solution
+con-leche: theorem GaussianFoundations.Curve.Point.graph_add justified by the solution
+con-leche: theorem GaussianFoundations.Agreement.exists_bump justified by the solution
+con-leche: theorem GaussianFoundations.Agreement.isProfile_bump justified by the solution
+con-leche: theorem GaussianFoundations.Agreement.continuous_bump justified by the solution
+con-leche: theorem GaussianFoundations.Agreement.bump_one_pos justified by the solution
+con-leche: theorem GaussianFoundations.Rules.box_eq_zero justified by the solution
+con-leche: theorem AutomorphicRepresentationsGL.instNonemptyRp justified by the solution
+con-leche: theorem AutomorphicRepresentationsGL.ext_ev justified by the solution
+con-leche: theorem AutomorphicRepresentationsGL.ev_update_self justified by the solution
+con-leche: theorem AutomorphicRepresentationsGL.ev_update_ne justified by the solution
+con-leche: theorem WeilDeligneTheory.isIrr_triv justified by the solution
+con-leche: theorem WeilDeligneTheory.Pt.instNumberFieldSubtypeQbMemFldK justified by the solution
+con-leche: theorem WeilDeligneTheory.exists_over justified by the solution
+con-leche: theorem WittGaussValuation.gaussSup_add_mul justified by the solution
+con-leche: theorem WittGaussValuation.gaussSup_mul_le justified by the solution
+con-leche: theorem WittGaussValuation.le_gaussSup_mul justified by the solution
+con-leche: theorem WittGaussValuation.gaussSup_add_le justified by the solution
+con-leche: theorem WittGaussValuation.gaussValuation_p justified by the solution
+con-leche: theorem PeriodRingTheory.instAwayWittVectorCastB0 justified by the solution
+con-leche: theorem WittGaussValuation.gaussValuation_ne_zero justified by the solution
+con-leche: theorem PeriodRingTheory.isDomain_tilt justified by the solution
+con-leche: theorem PeriodRingTheory.exists_theta justified by the solution
+con-leche: theorem PeriodRingTheory.exists_tiltValuation justified by the solution
+con-leche: theorem PeriodRingTheory.rad_mem justified by the solution
+con-leche: theorem PeriodRingTheory.instFactNotIsUnitAlgClosureIntegersCastOfIsFractionRingOfCharPResidueField justified by the solution
+con-leche: theorem FontaineMazurTheory.charP_residueField_padicInt justified by the solution
+con-leche: theorem PeriodRingTheory.discreteAbsoluteValue_le_pow_iff justified by the solution
+con-leche: theorem PeriodRingTheory.ultraK justified by the solution
+con-leche: theorem PeriodRingTheory.completeK justified by the solution
+con-leche: theorem FontaineMazurTheory.Local.Periods.instPerfectFieldResidueFieldPadicInt justified by the solution
+con-leche: theorem PeriodRingTheory.instIsUltrametricDistCompletedAlgebraicClosure justified by the solution
+con-leche: theorem PeriodRingTheory.instCompleteSpaceCompletedAlgebraicClosure justified by the solution
+con-leche: theorem PeriodRingTheory.instIsAlgClosedCompletedAlgebraicClosure justified by the solution
+con-leche: theorem PeriodRingTheory.instCharZeroCompletedAlgebraicClosure justified by the solution
+con-leche: theorem PeriodRingTheory.isC justified by the solution
+con-leche: theorem PeriodRingTheory.instIsDomainGaussNormCompletionRing justified by the solution
+con-leche: theorem PeriodRingTheory.isUnit_p_gaussCompletion justified by the solution
+con-leche: theorem PeriodRingTheory.exists_toDeRham justified by the solution
+con-leche: theorem PeriodRingTheory.exists_fr justified by the solution
+con-leche: theorem PeriodRingTheory.exists_cyclotomicPeriod_associated justified by the solution
+con-leche: theorem FontaineMazurTheory.Local.Periods.exists_twoPiI justified by the solution
+con-leche: theorem PeriodRingTheory.exists_padicToTiltCompletion justified by the solution
+con-leche: theorem SymmetricPowerDeduction.GlobalParameters₂.instIsGaloisRatOm justified by the solution
+con-leche: theorem FontaineMazurTheory.Local.Parameters.AtEll.instIsScalarTowerPadicBmaxBcris justified by the solution
+con-leche: theorem FontaineMazurTheory.Local.Parameters.AtEll.instAwayBmaxTwoPiIBcris justified by the solution
+con-leche: theorem FontaineMazurTheory.Local.Parameters.AtEll.isUnit_incl justified by the solution
+con-leche: theorem PeriodRingTheory.exists_deRhamPlusAction justified by the solution
+con-leche: theorem PeriodRingTheory.exists_tiltCompletion_action justified by the solution
+con-leche: theorem PeriodRingTheory.exists_galoisAction_completion justified by the solution
+con-leche: theorem PeriodRingTheory.instIsActGalKAlgClosureIntegersCompletedAlgebraicClosure justified by the solution
+con-leche: theorem PeriodRingTheory.coeff_tiltMap justified by the solution
+con-leche: theorem PeriodRingTheory.exists_smul_eq_mul_tilt justified by the solution
+con-leche: theorem PeriodRingTheory.exists_pFlat₂ justified by the solution
+con-leche: theorem PeriodRingTheory.fr_smul justified by the solution
+con-leche: theorem PeriodRingTheory.toDeRham_smul₂ justified by the solution
+con-leche: theorem PeriodRingTheory.eig_one justified by the solution
+con-leche: theorem PeriodRingTheory.eigenvector_teichmullerLog justified by the solution
+con-leche: theorem PeriodRingTheory.norm_sharp_sub_one justified by the solution
+con-leche: theorem PeriodRingTheory.sharp_kummerCocycle_pflat justified by the solution
+con-leche: theorem PeriodRingTheory.toDeRham_log_kummerCocycle_pflat justified by the solution
+con-leche: theorem PeriodRingTheory.log_kummerCocycle_mul justified by the solution
+con-leche: theorem PeriodRingTheory.pflat_ne_zero justified by the solution
+con-leche: theorem PeriodRingTheory.smul_sharp_pFlat₂ justified by the solution
+con-leche: theorem PeriodRingTheory.continuous_galois_smul_tiltCompletion justified by the solution
+con-leche: theorem PeriodRingTheory.continuousOn_log_kummerCocycle justified by the solution
+con-leche: theorem PeriodRingTheory.cyclotomicPeriod_spec justified by the solution
+con-leche: theorem PeriodRingTheory.toDeRham_apply_Ainf justified by the solution
+con-leche: theorem PeriodRingTheory.fr_ιB justified by the solution
+con-leche: theorem PeriodRingTheory.smul_ιb justified by the solution
+con-leche: theorem PeriodRingTheory.toDeRham_injective₂ justified by the solution
+con-leche: theorem PeriodRingTheory.qp_coe_eq_zp justified by the solution
+con-leche: theorem PeriodRingTheory.toDeRham_frobenius_mem_Bcris justified by the solution
+con-leche: theorem PeriodRingTheory.tB_pow_dvd_of_eigenvector justified by the solution
+con-leche: theorem PeriodRingTheory.eig_iff justified by the solution
+con-leche: theorem PeriodRingTheory.isInducing_cyclotomicPeriod_mul justified by the solution
+con-leche: theorem PeriodRingTheory.eq_zero_of_lt justified by the solution
+con-leche: theorem PeriodRingTheory.exists_pow_mul_eq_of_frobenius_fixed justified by the solution
+con-leche: theorem PeriodRingTheory.eventually_eq_pow_mul_of_frobenius_fixed justified by the solution
+con-leche: theorem PeriodRingTheory.Plus.a_q justified by the solution
+con-leche: theorem FontaineMazurTheory.Local.Periods.Range.chi_ne_zero justified by the solution
+con-leche: theorem FontaineMazurTheory.Local.Parameters.AtEll.polynomialGaloisAction_twoPiI justified by the solution
+con-leche: theorem FontaineMazurTheory.Local.Periods.fr_algebraMap justified by the solution
+con-leche: theorem FontaineMazurTheory.Local.Parameters.AtEll.polynomialFrobenius_twoPiI justified by the solution
+con-leche: theorem GaussianFoundations.Flag.d2_self justified by the solution
+con-leche: theorem GaussianFoundations.Flag.d2_comm justified by the solution
+con-leche: theorem GaussianFoundations.Flag.d2_triangle justified by the solution
+con-leche: theorem GaussianFoundations.Flag.d2_eq_zero justified by the solution
+con-leche: theorem GaussianFoundations.Flag.memLp_fst justified by the solution
+con-leche: theorem GaussianFoundations.Flag.memLp_snd justified by the solution
+con-leche: theorem GaussianFoundations.Flag.joint_or justified by the solution
+con-leche: theorem GaussianFoundations.Flag.joint_and justified by the solution
+con-leche: theorem ShtukaTheory.ModelOverPrimes.exists_label justified by the solution
+con-leche: theorem ShtukaTheory.ModelOverPrimes.natOf_spec justified by the solution
+con-leche: theorem ShtukaTheory.ModelOverPrimes.natOf_injective justified by the solution
+con-leche: theorem GaussianFoundations.Flag.Score.add justified by the solution
+con-leche: theorem GaussianFoundations.TestsBoundedBy.exists_move justified by the solution
+con-leche: theorem Cover.nonempty_completes justified by the solution
+con-leche: theorem ShtukaTheory.Model.eval_le justified by the solution
+con-leche: theorem ShtukaTheory.Model.le_eval justified by the solution
+con-leche: theorem GaussianFoundations.Flag.exists_lub justified by the solution
+con-leche: theorem GaussianFoundations.Flag.le_lub justified by the solution
+con-leche: theorem GaussianFoundations.Flag.lub_le justified by the solution
+con-leche: theorem GaussianFoundations.Motives.Local.exists_model justified by the solution
+con-leche: theorem GaussianFoundations.Lax.mono justified by the solution
+con-leche: theorem ShtukaTheory.ModelOverPrimes.Site.tendsto_share justified by the solution
+con-leche: theorem FiniteCoverTheory.DivisibilityMarkings.Av.NeutralBundleDegrees.len_le_len justified by the solution
+con-leche: theorem GaussianFoundations.Motives.instCompleteLoc justified by the solution
+con-leche: theorem GaussianFoundations.Flag.Map.monotone justified by the solution
+con-leche: theorem FiniteCoverTheory.DivisibilityMarkings.Av.NeutralBundleDegrees.len_modular justified by the solution
+con-leche: theorem GaussianFoundations.Flag.Map.IsSpec.scales justified by the solution
+con-leche: theorem ShtukaTheory.ModelOverPrimes.grade_redTo justified by the solution
+con-leche: theorem Cover.Compl.len_of justified by the solution
+con-leche: theorem ShtukaTheory.Model.Shares.val_sub justified by the solution
+con-leche: theorem GaussianFoundations.Flag.Map.IsEmb.id justified by the solution
+con-leche: theorem FiniteCoverTheory.Flags.push_id justified by the solution
+con-leche: theorem ArchimedeanLanglandsParameter.W_le justified by the solution
+con-leche: theorem ArthurParameters.Chevalley.matrixAt_exp justified by the solution
+con-leche: theorem ArthurParameters.Split.matrixAt_torus justified by the solution
+con-leche: theorem ArthurParameters.DualLieAlgebra.exists_dual justified by the solution
+con-leche: theorem ArtinAllFields.EF.MC.TupleDescent.DescentTheorem₂.topRing justified by the solution
+con-leche: theorem ArtinAllFields.EF.MC.TupleDescent.DescentTheorem₂.unifGroup justified by the solution
+con-leche: theorem LocalCorrespondence.instNumberFieldF justified by the solution
+con-leche: theorem AutomorphicRepresentationsGL.BadulescuRenardClassification.iwasawa_decomposition₂ justified by the solution
+con-leche: theorem SymplecticTransfer.mem_int_iff justified by the solution
+con-leche: theorem AutomorphicRepresentationsGL.ZelevinskyClassification.iso_reidx_of_iso justified by the solution
+con-leche: theorem AutomorphicRepresentationsGL.ZelevinskyClassification.reidx_perm_iso justified by the solution
+con-leche: theorem AutomorphicRepresentationsGL.ZelevinskyClassification.reidx_reidx_iso justified by the solution
+con-leche: theorem AutomorphicRepresentationsGL.ZelevinskyClassification.rx2 justified by the solution
+con-leche: theorem AutomorphicRepresentationsGL.ZelevinskyClassification.sy justified by the solution
+con-leche: theorem AutomorphicRepresentationsGL.ZelevinskyClassification.tr justified by the solution
+con-leche: theorem AutomorphicRepresentationsGL.embeddingComponent_mul justified by the solution
+con-leche: theorem AutomorphicRepresentationsGL.ev_int justified by the solution
+con-leche: theorem AutomorphicRepresentationsGL.exists_completion_hom_of_mem_plOv justified by the solution
+con-leche: theorem AutomorphicRepresentationsGL.finite_placeLiesOver justified by the solution
+con-leche: theorem AutomorphicRepresentationsGL.idele_ext_embeddingComponent justified by the solution
+con-leche: theorem AutomorphicRepresentationsGL.instFactCharCusp justified by the solution
+con-leche: theorem SymplecticTransfer.infPl justified by the solution
+con-leche: theorem BaseChangeAndInduction.LocalBaseChange₃.instCharCusp justified by the solution
+con-leche: theorem BaseChangeAndInduction.QuadraticCharacterInduction.mem_under justified by the solution
+con-leche: theorem BaseChangeAndInduction.QuadraticCharacterInduction.norm_iL_le_one justified by the solution
+con-leche: theorem BaseChangeAndInduction.QuadraticCharacterInduction.exists_ideleInclusion justified by the solution
+con-leche: theorem BaseChangeAndInduction.QuadraticCharacterInduction.continuous_iI justified by the solution
+con-leche: theorem BaseChangeAndInduction.QuadraticCharacterInduction.iI_ratI_eq_ratI_map justified by the solution
+con-leche: theorem CharactersWithLocalConditions.Gal_anti justified by the solution
+con-leche: theorem EtaleCohomologyTheory.shAb_aux justified by the solution
+con-leche: theorem EtaleCohomologyTheory.instEtaleEh justified by the solution
+con-leche: theorem EtaleCohomologyTheory.e_w justified by the solution
+con-leche: theorem EtaleCohomologyTheory.e_ext justified by the solution
+con-leche: theorem EtaleCohomologyTheory.instIsContinuousEtaleBcESmallEtaleTopology justified by the solution
+con-leche: theorem EtaleCohomologyTheory.instIsRightAdjointSheafEtaleSmallEtaleTopologyModuleCatSheafPushforwardContinuousBcE justified by the solution
+con-leche: theorem EtaleCohomologyTheory.instAdditiveShPb justified by the solution
+con-leche: theorem EtaleCohomologyTheory.instPreservesFiniteLimitsShPb justified by the solution
+con-leche: theorem EtaleCohomologyTheory.instPreservesFiniteColimitsShPb justified by the solution
+con-leche: theorem EtaleCohomologyTheory.shExt justified by the solution
+con-leche: theorem EtaleCohomologyTheory.cst_isIso justified by the solution
+con-leche: theorem EtaleCohomologyTheory.instAdditiveShRestrictScalarsSheaf justified by the solution
+con-leche: theorem EtaleCohomologyTheory.instPreservesFiniteLimitsShRestrictScalarsSheaf justified by the solution
+con-leche: theorem EtaleCohomologyTheory.instPreservesFiniteColimitsShRestrictScalarsSheaf justified by the solution
+con-leche: theorem EtaleCohomologyTheory.chg_bij justified by the solution
+con-leche: theorem EtaleCohomologyTheory.cmp_symm_smul_toZModPow justified by the solution
+con-leche: theorem EtaleCohomologyTheory.cmp_toZModPow_smul justified by the solution
+con-leche: theorem EtaleCohomologyTheory.dNat_comp justified by the solution
+con-leche: theorem EtaleCohomologyTheory.dNat_id justified by the solution
+con-leche: theorem EtaleCohomologyTheory.etaleBaseChange_isPullback justified by the solution
+con-leche: theorem EtaleCohomologyTheory.etaleBaseChange_map_fst justified by the solution
+con-leche: theorem EtaleCohomologyTheory.instPreservesFiniteLimitsEtaleBcE justified by the solution
+con-leche: theorem EtaleCohomologyTheory.ofD_eq_mk justified by the solution
+con-leche: theorem EtaleCohomologyTheory.ofD_bijective₂ justified by the solution
+con-leche: theorem EtaleCohomologyTheory.instAdditiveShPush justified by the solution
+con-leche: theorem EtaleCohomologyTheory.instIsContinuousEtaleEtMapSmallEtaleTopology justified by the solution
+con-leche: theorem EtaleCohomologyTheory.instIsRightAdjointSheafEtaleSmallEtaleTopologyModuleCatSheafPushforwardContinuousEtMap justified by the solution
+con-leche: theorem EtaleCohomologyTheory.instLinearShPb justified by the solution
+con-leche: theorem EtaleCohomologyTheory.instLinearShPush justified by the solution
+con-leche: theorem EtaleCohomologyTheory.instPreservesFiniteLimitsShPush justified by the solution
+con-leche: theorem EtaleCohomologyTheory.red_mul justified by the solution
+con-leche: theorem Maass.Chart.kernel_map justified by the solution
+con-leche: theorem Maass.Adic.Admissible.map justified by the solution
+con-leche: theorem GaussianFoundations.Motives.Fields.NumberFieldEmbedding.exists_fibre justified by the solution
+con-leche: theorem Maass.Wide.divisor_nonneg justified by the solution
+con-leche: theorem Maass.Adic.liftSize_apply justified by the solution
+con-leche: theorem Maass.Adic.weight_cast_pos justified by the solution
+con-leche: theorem Maass.Adic.sum_weight justified by the solution
+con-leche: theorem Maass.Wide.divisor_inf justified by the solution
+con-leche: theorem Maass.Matrices.restrict_act justified by the solution
+con-leche: theorem Maass.Adic.SizeLe.map justified by the solution
+con-leche: theorem GaussianFoundations.Class.Closed.image justified by the solution
+con-leche: theorem GaussianFoundations.Galois.SubField.perm_iff justified by the solution
+con-leche: theorem GaussianFoundations.Integers.Acts.apply_apply justified by the solution
+con-leche: theorem GaussianFoundations.Ideles.finite_pnorm_le justified by the solution
+con-leche: theorem Maass.Legs.exists_pnorm_eq_pow justified by the solution
+con-leche: theorem GaussianFoundations.Ideles.norm_uniformiser justified by the solution
+con-leche: theorem GaussianFoundations.Ideles.one_lt_pnorm justified by the solution
+con-leche: theorem GaussianFoundations.Crossings.κ_spec justified by the solution
+con-leche: theorem GaussianFoundations.Curve.graph_add justified by the solution
+con-leche: theorem GaussianFoundations.Emb.eq_iff justified by the solution
+con-leche: theorem GaussianFoundations.Emb.isometry justified by the solution
+con-leche: theorem GaussianFoundations.Ideles.eventually_unit justified by the solution
+con-leche: theorem GaussianFoundations.Ideles.inorm_diag justified by the solution
+con-leche: theorem GaussianFoundations.Lie.S3.inv_eq justified by the solution
+con-leche: theorem GaussianFoundations.Lie.det_pauli justified by the solution
+con-leche: theorem GaussianFoundations.Lie.toSU2_bijective justified by the solution
+con-leche: theorem GaussianFoundations.Lin.Sub.map_bot justified by the solution
+con-leche: theorem GaussianFoundations.Places.on_val justified by the solution
+con-leche: theorem GaussianFoundations.WeakExt.distAt_eq justified by the solution
+con-leche: theorem GaussianFoundations.WeakExt.div_inf justified by the solution
+con-leche: theorem GaussianFoundations.rk_tens justified by the solution
+con-leche: theorem GaussianVarieties.Fibre.instFactPrimeValNat_gaussianModel_2 justified by the solution
+con-leche: theorem GeneralLinearForms.Converse.factPrime justified by the solution
+con-leche: theorem RamanujanSelberg.blk_mul justified by the solution
+con-leche: theorem GeneralLinearForms.Local.factPrime justified by the solution
+con-leche: theorem QuaternionForms.PadicAbsoluteGaloisGroup.norm_pow_sub_le justified by the solution
+con-leche: theorem QuaternionForms.PadicAbsoluteGaloisGroup.norm_apply justified by the solution
+con-leche: theorem QuaternionForms.WeilGroup.borelSpace justified by the solution
+con-leche: theorem GeneralLinearForms.Local.compactInertia justified by the solution
+con-leche: theorem GeneralLinearForms.Main.Top.s_Ra_adelesLocallyCompact justified by the solution
+con-leche: theorem GeneralLinearForms.MainStatements₂.norm_pow_sub justified by the solution
+con-leche: theorem GeneralLinearForms.MainStatements₂.norm_gal justified by the solution
+con-leche: theorem IntermediateField.isScalarTower_of_isScalarTower justified by the solution
+con-leche: theorem LocalHarmonicAnalysis.Lr.gB justified by the solution
+con-leche: theorem SymplecticTransfer.borelSpace_subgroup justified by the solution
+con-leche: theorem LocalHarmonicAnalysis.NumberFieldFlath.mem_trivialAtSubgroup_iff₂ justified by the solution
+con-leche: theorem MainClauses.AnabelianReciprocity.Forms.HyperbolicCurveLGroup.SurfaceGroup.map_surfaceWord justified by the solution
+con-leche: theorem MainClauses.AnabelianReciprocity.Forms.HyperbolicCurveLGroup.SurfaceGroup.relation justified by the solution
+con-leche: theorem MainClauses.AnabelianReciprocity.Forms.HyperbolicCurveLGroup.instNormalAutRangeInn justified by the solution
+con-leche: theorem MainClauses.AnabelianReciprocity.Tower.derived_normal justified by the solution
+con-leche: theorem MainClauses.AnabelianReciprocity.Tower.instNumberFieldSubtypeAlgebraicClosureMemIntermediateFieldFieldOf justified by the solution
+con-leche: theorem MainClauses.AnabelianReciprocity.ProP.comp_inv_left_eq_iff justified by the solution
+con-leche: theorem MainClauses.AnabelianReciprocity.Tower.ContinuousAut.instNormalInner justified by the solution
+con-leche: theorem ReciprocityAllWeights.EtaleCohomologyOfVarieties.X_mem justified by the solution
+con-leche: theorem SymmetricPowerDeduction.instNumberFieldSubtypeOmMemIntermediateFieldRatK justified by the solution
+con-leche: theorem WeilDeligneTheory.WeilDeligneRep₂.instNonempty justified by the solution
+con-leche: theorem UnitarySimilitudeShimura.Over.instIsMaximalZbP justified by the solution
+con-leche: theorem MainClauses.ArithmeticGeometry.Chow.Variety.isAlgebraic_id justified by the solution
+con-leche: theorem PadicHodge.instFactNotIsUnitPadicComplexIntegers₃Cast justified by the solution
+con-leche: theorem PadicHodge.instIsAdicCompletePadicComplexIntegers₃SpanSingletonSetCast justified by the solution
+con-leche: theorem PadicHodge.instIsLocalizationBdRpDeRhamSubmonoidBdR justified by the solution
+con-leche: theorem PadicHodge.factorPow_comp_completionLevel justified by the solution
+con-leche: theorem PadicHodge.instAwayAinfCastAinfP justified by the solution
+con-leche: theorem PadicHodge.isometry_gal justified by the solution
+con-leche: theorem PadicHodge.mem_padicComplexInt_iff_norm_le_one₃ justified by the solution
+con-leche: theorem PadicHodge.norm_σC justified by the solution
+con-leche: theorem PadicHodge.wittVector_map_padicInt justified by the solution
+con-leche: theorem PadicHodge.ker_σ justified by the solution
+con-leche: theorem PadicHodge.gen_σ justified by the solution
+con-leche: theorem PadicHodge.compMap_of justified by the solution
+con-leche: theorem PadicHodge.ainfExtension_algebraMap justified by the solution
+con-leche: theorem PadicHodge.instIsLocalizationAcrisMuMonBcris justified by the solution
+con-leche: theorem PadicHodge.Good.mem justified by the solution
+con-leche: theorem PadicHodge.ainfExtension_algebraMap_of_good justified by the solution
+con-leche: theorem PadicHodge.good_σ justified by the solution
+con-leche: theorem PadicHodge.instAwayAinfWithCoefficientsCastRP justified by the solution
+con-leche: theorem PadicHodge.iP_mem_M0_of_mem_Acris0 justified by the solution
+con-leche: theorem PadicHodge.instIsDomainFl justified by the solution
+con-leche: theorem PadicHodge.W.instAwayBmaxPlusWithCoefficientsTBBmaxInvertT justified by the solution
+con-leche: theorem PadicHodge.kerP_le justified by the solution
+con-leche: theorem PadicHodge.G.jD_padicInt_bijective justified by the solution
+con-leche: theorem PadicHodge.ex_iota justified by the solution
+con-leche: theorem PadicHodge.G.coef_padicInt₂ justified by the solution
+con-leche: theorem PadicHodge.Z.associated_tBdRPlus_xi justified by the solution
+con-leche: theorem PadicHodge.W.isUnit_dD_xB justified by the solution
+con-leche: theorem PadicHodge.Z.ιp_i justified by the solution
+con-leche: theorem PadicHodge.cM_alg justified by the solution
+con-leche: theorem PadicHodge.t_set justified by the solution
+con-leche: theorem PadicHodge.W.tT_unit justified by the solution
+con-leche: theorem PadicHodge.p_ne_zero justified by the solution
+con-leche: theorem PadicHodge.G.D_unit justified by the solution
+con-leche: theorem PadicHodge.G.thetaBdR_padicInt justified by the solution
+con-leche: theorem PadicHodge.Z.ex_ell justified by the solution
+con-leche: theorem PadicHodge.G.ex_alg justified by the solution
+con-leche: theorem PadicHodge.G.algClosureToBdRPlus_padicInt justified by the solution
+con-leche: theorem PadicHodge.good_φ justified by the solution
+con-leche: theorem PadicHodge.instAwayAmaxWithCoefficientsCastBmaxPlusWithCoefficients justified by the solution
+con-leche: theorem PadicHodge.Mor.P_mem justified by the solution
+con-leche: theorem PadicHodge.J0_map justified by the solution
+con-leche: theorem PadicHodge.φA_sub justified by the solution
+con-leche: theorem PadicHodge.θ_σA justified by the solution
+con-leche: theorem PadicHodge.Mor.P_alg justified by the solution
+con-leche: theorem PadicHodge.Mor.morphism_map_ainf justified by the solution
+con-leche: theorem PadicHodge.G.ex_t justified by the solution
+con-leche: theorem PadicHodge.max justified by the solution
+con-leche: theorem PadicHodge.drs justified by the solution
+con-leche: theorem PadicHodge.W.tBdRPlus_associated_xi justified by the solution
+con-leche: theorem MainClauses.ArithmeticGeometry.Joint.unitaryIsGroup justified by the solution
+con-leche: theorem PadicHodge.σC_coe justified by the solution
+con-leche: theorem PadicHodge.G.instIsDomainBdRPlus justified by the solution
+con-leche: theorem PadicHodge.instCharPCfl justified by the solution
+con-leche: theorem PadicHodge.σF_injective justified by the solution
+con-leche: theorem WeilDeligneTheory.q_ne justified by the solution
+con-leche: theorem WeilDeligneTheory.weil justified by the solution
+con-leche: theorem WeilDeligneTheory.E.F.ord_units_mul₂ justified by the solution
+con-leche: theorem SectionsAndComplements.Close.FunctorialLifts.topologicalRingMatrix justified by the solution
+con-leche: theorem SymmetricPowerDeduction.instFactPrimeL justified by the solution
+con-leche: theorem Results.p_curvature_theorem justified by the solution
+con-leche: theorem Results.points_are_zeros_definition justified by the solution
+con-leche: theorem Results.shtukas_definition justified by the solution
+con-leche: theorem Results.periodRings justified by the solution
+con-leche: theorem Results.arthurForm justified by the solution
+con-leche: theorem Results.genericTempered justified by the solution
