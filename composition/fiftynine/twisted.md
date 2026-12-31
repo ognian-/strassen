@@ -11,3 +11,11 @@ The historical summary already gives eight objects, one orbit and the same two-e
 ## After identifying the old labels
 
 The historical files identify the two isotropy elements as 0 and 1, with traces 81 and 9 on the integral cycle module. Before testing joint precision on that concrete receiver, predict that the bare fold paired with the cycle trace loses three binary levels in the hidden coefficient. Even adding the translated cycle trace without the fold should lose four levels. A single opposite-chamber coefficient at a nonfixed apartment should instead read the missing direction over every modulus. Compare the signed character pair, the cycle pair and a control at a fixed apartment, with the original multiplier 2 and the literal order-16 lifts held apart.
+
+## After the twelve minimizers
+
+Twelve sections attain two states on the old signs. Forecast that precisely four compute a binary carry from a fourth-root character, and the other eight require noncommuting signed permutations of two states. Read S and T in both orders. Charge a single bit before hearing an arbitrarily long word, then require every intermediate sign. Return the distinction to the lost central coefficient via the same two-step T walk, with the direct-product control and a wrong starting bit.
+
+## Forecast for a moving calibration
+
+A two-state transfer squares to minus one on T. Its action on the two states switches them. I predict T,S,T,S on one trajectory is a minimal fixed calibration of all twelve optimal transfers with the initial state known. With that state hidden, keep the same schedule and test whether the receiver can price every future sign without identifying the absolute lift. Rival order S,T,S,T and the final longest-word sign are independent controls. Two placements of the same leg with distinct signs are two observations throughout.

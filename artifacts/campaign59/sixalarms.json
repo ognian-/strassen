@@ -1,0 +1,8 @@
+{
+  "starts": [[4, 12], [2, 3, 5, 6, 10, 11, 13, 14]],
+  "eu_exceptions": [[11, 14], [14, 11]],
+  "slopes": ["39/64", "41/64"],
+  "pieces": 512,
+  "bounds_in_thousandths": {"none": [10, 30], "de": [1, 25], "fv": [1, 25], "ab": [-25, -5]},
+  "surviving_split": ["a", "b", "c", "de", "fv", "u"]
+}
