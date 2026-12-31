@@ -1,0 +1,5 @@
+# Can we identify a shift without knowing its normalization?
+
+After the [height test](../campaign59_taps.md#which-shift-occurred), keep the three shifts and the five-ball receiver. The ratio of two normalized moments should identify the second coefficient without the leading one. Predict that a finite geometric difference at squared thresholds $h,2h,4h$ does the same directly using one bit per new sample. Try $h=2^{-8},2^{-12},2^{-16}$. Check which thresholds classify all three interventions. No use of rejection counts or known relative amplitudes for the inverse. Compare the direct unblurred threshold.
+
+I expect a logarithmic sample penalty at the matching exponent when the leading amplitude and the rest of the distribution are unknown. Test against a pair with the same leading coefficient and different second coefficients. Vary ball dimension through the critical one. Ask whether any adaptive choice among all small thresholds saves that penalty, then restore the large thresholds. Price known calibration separately from relative precision on the actuation. Return the scale estimate to the chart inversion with unknown amplitude.
