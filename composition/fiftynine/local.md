@@ -7,3 +7,9 @@ Use the saved LVII exports, pinned 4.37.0-rc2 con-leche, one verified worker on 
 ## Local arithmetic and metric
 
 Take the actual split torus over Q_5. Forecast an exact five-way ambiguity after hiding a unit at the initial deadline, broken by one unit-character reading. Powers five and ten as controls should fail, two and three should work as long as geometry and arithmetic Frobenius are kept apart. Try unit twists against local scalar transport and all nilpotents of a two-eigenline Weil representation, pushing the surviving reading back into the toric and Jacobian panels. Expect distinct nilpotents with the same power traces and a disparity in legal intertwiners.
+
+## Joint extension and return to genus five
+
+Use odd gluing at 13 and 37 for the enhanced count agreement problem. Forecast that the joint diagonal Galois image over the three quadratic signs is full under determinant equality. Test using actual point counts at split primes, then check anti-isometry, the eight surviving sign triples, and failure on forcing the same gluing prime. Price the density loss in the one-count case by the sizes of possible classes on cosets of nontrivial kernels. A bound based on the split element alone should miss a stronger constraint on large images.
+
+Open the additional triple purchases at the seven fixed degree-thirteen markings of LVIII. Predict that a single new certified purchase removes the first (3,4,5) gap but another expansion retains a premium. Distinguish being first told one type from an unknown family and enforce the already issued working triple. Use the fixed degree-fourteen stock as a control. On the signed network test the least delay of an interval test with the same held sign. Reverse the probe on a two-edit Hessian with fixed total perturbation.
