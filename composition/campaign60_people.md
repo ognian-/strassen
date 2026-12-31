@@ -1,5 +1,7 @@
 # Two individuals suffice to hide sixteen independent bits
 
+**[Open the offline experiment](context/driver/holes.html)**. Erase two readings and switch between two explicit populations. Check every old edge and triangle and follow the changed walk at the source. Restore both readings for a fresh test.
+
 [Forecasts](sixty/glue.md) · [The lattice calculation](campaign60_glue.md) · [A fixed list before losses](campaign60_sphere.md) · [Checker](sixty/people.py) · [Populations and charts](../artifacts/campaign60/people.json)
 
 A loss of $\beta$ binary coordinates on a space of arbitrary coefficients does not by itself establish what happens with a small population. Here **all $2^\beta$ answers occur at a common old observation with just two individuals**. If every old edge total must also be even, three individuals suffice and are necessary. This holds for every one- and two-site deletion with $\beta>0$ at both radii. The old observation can be chosen after the holes are specified. The all-even version uses the same old convention throughout.

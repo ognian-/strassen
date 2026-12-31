@@ -71,3 +71,9 @@ Run `python3 -B pilot.py` in this directory with Python 3.10+ and assertions ena
 Open [Bits in a braid](braid.html) offline. Select the quartet, scroll to [What the count misses](braid.html#phase), and choose a calibration rule. Read B, add A, or try the alternating four marks. The dial shows a phase at the marked cut, in thirteenths of a turn. Expand the decoder to see the multipliers each candidate would require. The simulator chooses examples of hidden multipliers, including a deliberate ambiguity through the third reading under a single change. The decoder tests every allowed explanation of the readings.
 
 [Derivation and scope](../../campaign59_jacobi.md) · [Test the raw colour propagation](braid.test.cjs) with `node --test composition/context/driver/braid.test.cjs` at repository root.
+
+## LX · One spare for two holes
+
+Open [One spare for two holes](holes.html) offline. Compare a single hole, adjacent sites and two kinds of separated pair. Erase a reading to recover it, then erase another and switch between two populations. The grid shows what the receiver can see. At the source the visited sites show the underlying binary labels in walk order. Switching leaves the visible grid and every old edge and triangle reading unchanged.
+
+[Two-person proof](../../campaign60_people.md) · [Insured walks](../../campaign60_glue.md) · [Tests](holes.test.cjs). Run `node --test composition/context/driver/holes.test.cjs` to check the embedded geometry and every pair of erasures.
