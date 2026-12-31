@@ -46,3 +46,7 @@ The only coordinate repeats without an immediate two-vector obstruction are prec
 ## Count the entire first shell
 
 The first hit in the four-total search has price 148 and one repeated coordinate. The eight cyclotomic products with a missing address, as well as the intact products, agree only on equal original names. Complete the entire shell, check all orbits by direct multiplication and test whether a repeat is compulsory. I predict at least two unit orbits. As a reverse test, check whether losing one of the four totals still leaves a usable choice when the address of the lost coordinate is given.
+
+## A uniform horizon over competing clocks
+
+At agreement dates 2, 4 and 30, the first lap needs 23 holes. Returning to dates 2 and 4 on the next lap lowers it to 19. At 2, 4, 8, 10, 14, 15, 16 and 30 the first minimum is reached only at 46. Determine the latest first minimum on *every* 30-bit rival and the exact law of the number of skipped dates. These are controls on the six-mask contract. The 371-name receiver produces only some of these rivals. I expect at least one feature of the long return to be absent on all optimal instruments.
