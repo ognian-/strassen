@@ -13,6 +13,11 @@ Start with [the first note](geometry-of-context.md). Then try any of the local e
 | [Nine sites](driver/index.html) · [proofs](driver/pappus.md) | Change which third products are purchased and which groups are joined. | Dual matroids govern the ordinary decision. A triple that groups cheaply can be a disastrous omission. |
 | [Delayed protection](driver/disclosure.html) · [proofs](../campaign57_contextdate.md) · [inverse theorem](../campaign57_flatmenus.md) | Keep the sites, change one phase and hide which sites may lose a reading. | A comparison of counts buys three early decisions. The next decision needs a larger alphabet. |
 | [Two clocks](driver/acquisition.html) · [proofs](../campaign58_acquisition.md) | Change when the sign is revealed. Then change one of two radii. | The same one-time hit probability can demand different disclosure dates. All fixed-radius streams can agree while a mixed pair separates the laws. |
+| [Bits in a braid](driver/braid.html) · [four knots](../campaign59_closures.md#four-short-simultaneous-witnesses) · [eight knots](../campaign59_colourbits.md) | Reverse blocks, change the colouring prime or try a mystery knot. | Each assigned prime recovers one bit that three knot polynomials miss. A marked braid can also distinguish outputs that its closure count merges. |
+
+## LIX scope assessments
+
+The [local Langlands](liu-local.md) and [Coxeter](coxeter.md) extensions are accepted for when work resumes. The [Green and Gamma assessment](green.md) proposes testing which latent variables must persist across two readings, how a threshold distribution changes recoverability and what a triangular rotation detects that the exact circular average loses.
 
 ## How to run a campaign
 

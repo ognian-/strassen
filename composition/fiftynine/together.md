@@ -60,3 +60,10 @@ All three 148 solutions keep all calendar distances on at least 26 of the 28 two
 The 24 least one-hole vector installations require a choice bit for calendars under two holes, even with no other charge on the bit. Release the requirement of one-shot vector recovery. Try a single, cheaper weight for this decision with no diagnosis. I expect at least one such installation, even at smaller positive price. Keep the four pairs at Hamming distance two as the impossibility control for full vector recovery.
 
 The eight agreement types form an incidence system with a stronger property. Any empty intersection contains a disjoint pair, by the list of 17 incompatible type pairs. Thus the product comparison reduces to two simultaneous linear equations in eight weights. Cross the two laws directly on two dates, with the time and both physical origins retained. Test whether this leads to exact prices beyond the first explicit control.
+
+## Beyond the first two-loss installation
+
+The first search gave an installation of weight 37 with two unused inputs, and excluded all-positive totals through 46. Continue the latter until a positive witness or a hard resource limit, retaining the 175-tap exploratory control. Predict that the all-positive optimum still lies below the 148-tap one-loss naming bill. Test the low-weight success directly against both histories and all 37 laws before trusting the learned exclusions. Distinguish storing the five-dimensional exponent vectors, the marked point and the mere calendar decisions.
+
+Test the cost of making a damage message error tolerant. In addition to choosing between 148-tap optima, try every damaged controller selecting among the 24 installed orientations. Compare three repetitions with the two-bit control from the four disjoint shelves in the physical bin experiment. A message which never has to name a hidden case may require less protection than a stored name.
+

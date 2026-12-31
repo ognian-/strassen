@@ -1,0 +1,721 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bits in a braid · Geometry of Context</title>
+<style>
+:root{
+ --paper:#f6f5ef;--sheet:#fffefa;--ink:#172e32;--muted:#52666b;--line:#d7ddd7;--green:#066358;
+ --wash:#e0f2e7;--night:#112931;--mint:#84efc2;--darkline:#365156;--mono:"SFMono-Regular",Consolas,"Liberation Mono",monospace;
+ --serif:"Iowan Old Style",Palatino,"Palatino Linotype",Georgia,serif
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.49 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+::selection{background:#b3f6da;color:#15242b}
+button,select,input{font:inherit;color:inherit}
+button,select,summary,input[type=range]{cursor:pointer}
+button{border:0;background:transparent;padding:0;touch-action:manipulation}
+button:disabled{opacity:.42;cursor:default}
+button:not(:disabled):active{transform:translateY(1px)}
+:focus-visible{outline:3px solid #d47932;outline-offset:3px}
+a{color:var(--green);text-underline-offset:.2em}
+p,h1,h2,h3{margin:0}
+h1,h2{font-family:var(--serif);font-weight:500;line-height:1.04;letter-spacing:-.043em}
+h1{font-size:clamp(2.6rem,5.1vw,4.6rem)}
+h2{font-size:clamp(1.7rem,2.7vw,2.25rem)}
+h3{font-size:1.02rem;line-height:1.35}
+code,.mono{font-family:var(--mono)}
+code{overflow-wrap:anywhere}
+svg{display:block;max-width:100%}
+.shell{max-width:1228px;width:92%;margin:auto}
+.row,nav,.spread,.brand,.pill,.choice,.trip,.nudge{display:flex;align-items:center}
+.row,.spread,nav{flex-wrap:wrap;gap:12px}
+.spread,nav{justify-content:space-between}
+.brand{font-weight:680;letter-spacing:-.026em;gap:12px}
+nav{min-height:77px;border-bottom:1px solid var(--line);padding:14px 0}
+.pill{display:inline-flex;justify-content:center;gap:9px;font-weight:600;font-size:.925rem;padding:10px 15px;border-radius:10px;border:1px solid var(--line)}
+.pill svg{width:18px;height:18px}
+.pill:hover{background:#e8ebe4}
+.primary{background:var(--green);color:white;border-color:transparent;padding:13px 19px}
+.primary:hover{background:#084c42}
+.choice{background:#e8eae4;border-radius:10px;padding:4px;gap:2px;max-width:100%}
+.choice button{padding:7px 14px;font-size:.88rem;font-weight:610;border-radius:7px;color:var(--muted)}
+.choice [aria-pressed=true]{background:var(--sheet);color:var(--ink);box-shadow:0 1px 5px #142b311a}
+.choice button:hover:not([aria-pressed=true]){background:#dce1db}
+.intro{padding:clamp(1.55rem,3.8vw,3rem) 0 clamp(1.35rem,2.8vw,2.2rem)}
+.intro p{font-size:clamp(1rem,1.35vw,1.12rem);color:var(--muted);max-width:690px;margin-top:12px;line-height:1.55}
+.intro em{color:var(--green);font-weight:400}
+.label{font-size:.74rem;line-height:1.35;font-weight:690;letter-spacing:.11em;text-transform:uppercase}
+.hint{font-size:.9rem;color:var(--muted);line-height:1.55}
+.hero{display:grid;grid-template-columns:minmax(0,1.93fr) minmax(345px,1fr);gap:20px;align-items:stretch}
+.stage,.reader{border-radius:20px;min-width:0}
+.stage{display:flex;flex-direction:column;background:var(--night);color:#fffefa;position:relative;overflow:hidden;padding:24px 26px}
+.stage .label{color:#abc6c8}
+.stage .hint{color:#c6d9db}
+.stage .spread{gap:9px}
+.stage h2{font-size:1.8rem;letter-spacing:-.02em}
+#modulus{font-family:var(--mono);letter-spacing:-.04em;font-size:1rem;font-weight:500;color:var(--mint);background:#1b3e40;padding:5px 11px;border-radius:7px}
+#visual{flex:1;display:flex;flex-direction:column;justify-content:center}
+#window{margin-top:16px;font-size:.81rem;color:#c1d9db}
+#plot{width:100%;margin:6px 0 0}
+#plot svg{touch-action:manipulation}
+#plot svg text{font-family:var(--mono)}
+#equation{display:flex;align-items:center;font-size:.93rem;gap:8px;flex-wrap:wrap;color:#eef6f6;line-height:1.5}
+#equation strong{font-family:var(--mono);color:var(--mint);font-weight:600}
+.control{display:flex;align-items:center;gap:10px;margin:18px 0 21px}
+.nudge{height:36px;width:36px;border-radius:50%;border:1px solid #597479;justify-content:center;flex-shrink:0}
+.nudge:hover:not(:disabled){background:var(--darkline)}
+.nudge svg{width:17px}
+input[type=range]{width:100%;min-width:36px;margin:0;height:32px;accent-color:var(--mint);background:none}
+#position{font-family:var(--mono);font-size:.87rem;white-space:nowrap;min-width:9ch;text-align:right}
+#traces{padding-top:18px;border-top:1px solid var(--darkline)}
+#traces .tableline{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}
+#traces .label{display:block;margin-bottom:9px}
+.trip{gap:6px;min-height:35px}
+.trip>span,.trip select{font:600 .94rem var(--mono);border-radius:8px;width:39px;height:36px;display:grid;place-items:center}
+.trip>span{border:1px solid var(--darkline)}
+.trip select{appearance:none;text-align:center;text-align-last:center;border:1px solid #648083;color:inherit;background:#203d45}
+.trip select:hover{border-color:var(--mint)}
+#seedHint{display:inline;font-size:.79rem;letter-spacing:0;text-transform:none;font-weight:400}
+#resultFlag{display:flex;align-items:center;gap:6px;font-size:.88rem;font-weight:650;margin-bottom:3px}
+#nextSeed{font-size:.84rem;text-decoration:underline;text-underline-offset:3px;color:#c4d9d8}
+#nextSeed:hover{color:white}
+.reader{background:var(--sheet);border:1px solid var(--line);padding:24px;display:flex;flex-direction:column}
+.reader .label,.fact .label{color:var(--green)}
+.bits{display:flex;gap:14px;margin:14px 0 22px}
+.bits>div{flex:1;min-width:0}
+.bits .choice{margin-top:5px;gap:1px}
+.bits .choice button{padding:7px 0;flex:1;font:600 1.1rem var(--mono)}
+.bits .choice [aria-pressed=true]{color:white;background:var(--green)}
+.bits .tag{font-size:.89rem;font-weight:550}
+#receiver{border-top:1px solid var(--line);padding-top:18px;flex:1}
+#receiver h3{margin-bottom:3px}
+#probes{display:grid;gap:7px;margin:14px 0 0}
+.probe{position:relative;width:100%;display:grid;align-items:center;grid-template-columns:auto 1fr 30px;text-align:left;gap:12px;padding:10px 12px;border:1px solid var(--line);border-radius:11px;background:var(--sheet)}
+.probe:hover{border-color:var(--green)}
+.probe[aria-pressed=true]{background:var(--wash);border-color:#549584}
+.probe .measure{display:flex;gap:9px;align-items:center;font-weight:600;font-size:.97rem}
+.probe .ring{border-radius:99px;background:transparent;border:1px solid #9cadab;width:12px;height:12px}
+.probe[aria-pressed=true] .ring{border:3px solid #0b675c}
+.probe .count{text-align:right;font-size:.97rem;font-weight:600}
+.probe .n{display:grid;place-items:center;height:28px;border-radius:7px;font:600 1rem var(--mono);color:var(--green);background:#edf1eb}
+.probe[aria-pressed=true] .n{background:var(--green);color:white}
+.probe.neutral .n{background:transparent;color:var(--muted)}
+#readout{margin-top:15px;display:flex;align-items:center;justify-content:space-between;gap:9px;color:var(--green)}
+#readout output{font:600 1.45rem var(--mono);letter-spacing:.09em}
+#compressed{padding:22px 0;flex:1;display:flex;flex-direction:column;justify-content:center}
+#compressed .track{display:flex;gap:15px;flex-wrap:wrap;align-items:center;margin:15px 0}
+#compressed .stageBox{padding:10px;background:#1f3a43;border-radius:12px;flex:1;text-align:center;min-width:110px}
+.stageBox b{display:block;font-size:.83rem;margin-bottom:10px;color:#b8d3d5}
+.stageBox.selected{box-shadow:inset 0 0 0 1px var(--mint);color:var(--mint)}
+.reader.gaming #receiver{padding:0;border:0}
+#game{margin:auto 0;padding:16px 0}
+#game p{margin:12px 0}
+#survivors{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;margin:23px 0}
+#survivors span{display:grid;place-items:center;padding:clamp(12px,2.4vw,27px) 2px;font:500 clamp(1.3rem,2.25vw,1.98rem) var(--mono);border:1px solid #4f796f;color:var(--mint);background:#1e4142;border-radius:10px}
+#survivors .ruled{background:transparent;color:#9eb0b6;border-color:var(--darkline);text-decoration:line-through}
+#game .pill{color:var(--mint);border-color:#618988;margin-top:10px}
+#game .pill:hover{background:#1d4743}
+#explain{margin:30px 0 25px;border:1px solid var(--line);padding:24px 26px;border-radius:18px;background:var(--sheet)}
+.fixed{display:grid;grid-template-columns:auto minmax(0,1fr) minmax(187px,.52fr);gap:26px;align-items:center}
+#map{display:block;width:151px;height:151px}
+#fixedText p{max-width:54ch;margin:9px 0 0}
+#fixedText h2{font-size:1.8rem}
+.matrixWrap{padding-left:22px;border-left:1px solid var(--line)}
+.matrix{font:1rem/1.55 var(--mono);display:inline-grid;grid-template-columns:repeat(2,minmax(1.5ch,auto));gap:1px 15px;text-align:center;position:relative;padding:2px 12px}
+.matrix:before,.matrix:after{position:absolute;content:"";inset:0 auto 0 0;width:5px;border:1.5px solid currentColor;border-right:none}
+.matrix:after{left:auto;right:0;border-left:none;border-right:1.5px solid currentColor}
+#matrixLine{display:flex;align-items:center;gap:8px;margin:12px 0}
+#matrixLine .matrix{font-size:1.09rem}
+#formula{font-size:.94rem;color:var(--green);font-weight:560}
+#compare{margin:37px 0}
+#compare .spread{align-items:flex-end;margin-bottom:14px}
+table{width:100%;border-collapse:collapse;font-size:.96rem}
+td,th{padding:10px 18px;font-weight:400;text-align:right}
+th{font-size:.85rem;color:var(--muted);font-weight:620;line-height:1.4}
+td:first-child, th:first-child{text-align:left}
+tbody tr{border-top:1px solid var(--line)}
+tbody tr:hover{background:#ebeee9}
+tbody tr.selected{background:#dcece3}
+tbody tr.selected td:first-child{box-shadow:inset 3px 0 var(--green)}
+tbody button{padding:2px 12px;font:600 1rem var(--mono);color:var(--green);letter-spacing:.08em;border:1px solid #b5c8bf;background:var(--sheet);border-radius:7px}
+tbody button[aria-pressed=true]{background:var(--green);color:white}
+#compare p{margin-top:13px}
+details{border-block:1px solid var(--line);padding:18px 0}
+summary{font-size:1.04rem;font-weight:600}
+summary:hover{color:var(--green)}
+details p,dialog p{margin-top:12px;color:var(--muted);max-width:78ch}
+details code{line-height:1.7;font-size:.94rem;color:var(--ink)}
+#actualWord{padding:12px 16px;display:block;background:var(--sheet);font-size:.88rem;margin-top:12px;border-radius:8px;letter-spacing:.08em}
+footer{padding:23px 0 36px;color:var(--muted);font-size:.9rem}
+dialog{background:var(--sheet);color:var(--ink);border:0;border-radius:18px;max-width:min(92vw,570px);padding:26px}
+dialog::backdrop{background:#082125aa}
+dialog .pill{margin-top:20px}
+.sr{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+@media(min-width:1450px){.hero{grid-template-columns:2fr 1fr}}
+@media(max-width:980px){
+ .hero{grid-template-columns:minmax(0,1.5fr) minmax(313px,1fr);gap:13px}
+ .stage,.reader{padding:20px}
+ .intro p{max-width:55ch}
+ .fixed{gap:18px}
+}
+@media(max-width:820px){
+ .shell{width:93%}.hero{grid-template-columns:1fr}
+ .reader{padding:19px;display:grid;grid-template-columns:1fr 1.5fr;gap:20px}
+ #receiver{padding:0 0 0 19px;border:0;border-left:1px solid var(--line)}
+ #probes{display:grid;grid-template-columns:1fr 1fr;margin:10px 0 0}
+ .probe{gap:5px;padding:9px 6px;grid-template-columns:auto 1fr 22px}
+ .probe .measure,.probe .count{font-size:.83rem}
+ .probe .measure{gap:4px}.probe .ring{width:10px;height:10px}
+ .intro{gap:16px}.bits{flex-wrap:wrap;gap:11px}
+ .bits>div{min-width:61px}
+ .fixed{grid-template-columns:auto 1fr}
+ .matrixWrap{grid-column:1/-1;border-left:0;border-top:1px solid var(--line);padding:16px 0 0;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+ #matrixLine{margin:0}
+ .stage{padding:21px}
+ #explain{padding:19px}
+ .reader.gaming{display:block}
+}
+@media(max-width:650px){
+ .hero{display:flex;flex-direction:column}
+ .reader{display:block;order:-1}
+ .reader .bits{margin:5px 0 15px;gap:10px}
+ .reader #receiver{padding:12px 0 0;border:0;border-top:1px solid var(--line)}
+ .reader #probes{grid-template-columns:1fr 1fr;gap:6px}
+ .reader .probe{gap:4px;padding:8px;grid-template-columns:1fr 26px}
+ .probe .count{grid-row:2;grid-column:1;text-align:left;padding-left:14px}
+ .probe .n{grid-column:2;grid-row:1/3}
+ .probe .measure,.probe .count{font-size:.9rem}
+ #readout{margin-top:10px}
+ #receiver .hint{font-size:.85rem}
+ nav{gap:12px}.brand{font-size:.98rem}
+ nav>.row{width:100%;justify-content:space-between;gap:5px}
+ nav .choice button{padding:6px 10px}
+ .shell{width:92%}.intro{padding:20px 0}.intro p{margin-top:10px}
+ .intro .primary{padding:10px 14px}
+ .stage,.reader{padding:16px;border-radius:16px}
+ .fixed{grid-template-columns:1fr}
+ #map{width:130px;height:130px;margin:auto}
+ .stage h2{font-size:1.52rem}
+ #traces .tableline{justify-content:space-around;gap:13px 4px}
+ #traces .tableline>div:last-child{display:flex;align-items:center;gap:16px;flex-wrap:wrap;justify-content:center}
+ #traces .tableline>div:last-child>div{margin:0}
+ #traces .trip select,#traces .trip>span{width:34px}
+ #equation{font-size:.85rem}
+ #explain,#compare{margin:19px 0}
+ th,td{font-size:.84rem;padding:11px 3px}
+ th{font-size:.75rem}
+ tbody button{font-size:.85rem;padding:6px}
+ #survivors{grid-template-columns:1fr 1fr}
+ #position{min-width:auto;font-size:.79rem}
+ #seedHint{display:none}
+}
+@media(max-width:370px){
+ .reader .probe{padding:6px;gap:1px}.reader .probe .count{font-size:.81rem}.reader .probe .ring{display:none}.probe .count{padding-left:0}
+ .intro h1{font-size:2.4rem}
+ #traces .trip{gap:3px}
+ #traces .tableline>svg{width:18px}
+ #traces .label{font-size:.65rem}
+ #traces .tableline>div:last-child{gap:8px}
+ #modulus{font-size:.85rem;padding:4px 7px}
+ #compressed .stageBox{padding:10px 4px}
+ nav .choice button{padding:6px 8px}
+ nav .pill{padding:9px}
+}
+@media(pointer:coarse){.nudge{width:44px;height:44px}.trip select,.trip>span{height:43px}.choice button,.bits .choice button{min-height:40px}}
+</style>
+</head>
+<body>
+<div class="shell">
+<nav aria-label="Experiment">
+  <div class="brand">
+    <svg viewBox="0 0 54 40" width="49" aria-hidden="true" fill="none" stroke-linecap="round" stroke-width="4">
+      <path d="M3 9 C15 9 15 31 27 31 S39 9 51 9" stroke="#087666"/>
+      <path d="M3 31 C15 31 15 9 27 9 S39 31 51 31" stroke="#f6f5ef" stroke-width="9"/>
+      <path d="M3 31 C15 31 15 9 27 9 S39 31 51 31" stroke="#182f35"/>
+      <path d="M33 28 C37 24 40 14 45 11" stroke="#f6f5ef" stroke-width="9"/>
+      <path d="M27 31 C39 31 39 9 51 9" stroke="#087666"/>
+    </svg>
+    Geometry of Context
+  </div>
+  <div class="row">
+    <div class="choice" role="group" aria-label="Family size">
+      <button data-size="2" aria-pressed="true">4 knots</button>
+      <button data-size="3" aria-pressed="false">8 knots</button>
+    </div>
+    <button class="pill" id="guideBtn" aria-haspopup="dialog">
+      <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="10" cy="10" r="8"/><path d="M7.5 8 A2.5 2.5 0 1 1 11 10L10 11V12M10 13.5V15"/></svg>How to play
+    </button>
+  </div>
+</nav>
+<main>
+<header class="intro spread">
+  <div><h1><span id="amount">Two</span> bits in a <em>braid</em></h1>
+    <p id="subtitle"></p>
+  </div>
+  <button class="pill primary" id="mystery">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M3 6H5Q8 6 10 10L14 17Q15 19 18 19H21M3 19H5Q8 19 10 15M14 9Q15 6 18 6H21M18 3L21 6L18 9M18 16L21 19L18 22"/>
+    </svg><span>Try a mystery knot</span>
+  </button>
+</header>
+<section class="hero" aria-label="Braid experiment">
+  <section class="stage">
+    <div class="spread">
+      <h2 id="stageTitle">Follow the colours</h2>
+      <span id="modulus"></span>
+    </div>
+    <div id="visual">
+      <div id="window"></div>
+      <div id="plot"></div>
+      <div id="equation"></div>
+      <div class="control">
+        <button id="prev" class="nudge" aria-label="Previous crossing"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M13 4l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+        <input id="crossing" type="range" min="1" max="202" value="4" aria-label="Crossing to inspect">
+        <button id="next" class="nudge" aria-label="Next crossing"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 4l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+        <output id="position" for="crossing"></output>
+      </div>
+    </div>
+    <div id="compressed" hidden>
+      <div class="hint">The same pair of colour differences travels through three successive block choices. Each matrix below acts on the original input.</div>
+      <div class="track" id="track"></div>
+      <div class="hint" id="stageNote"></div>
+    </div>
+    <div id="traces">
+      <div class="tableline">
+        <div>
+          <div class="label">Start <span id="seedHint">· editable</span></div>
+          <div class="trip" id="seed"><select aria-label="Starting colour x"></select><select aria-label="Starting colour y"></select><select aria-label="Starting colour z"></select></div>
+        </div>
+        <svg width="26" viewBox="0 0 26 20" fill="none" stroke="#a2c6c9" stroke-width="1.6" aria-hidden="true"><path d="M0 10H24M18 4L24 10L18 16"/></svg>
+        <div>
+          <div class="label" id="returnLabel">After 202</div>
+          <div class="trip" id="end"></div>
+        </div>
+        <div><div id="resultFlag"></div><button id="nextSeed">Try a closing triple</button></div>
+      </div>
+    </div>
+    <div id="game" hidden>
+      <h2 id="candidates"></h2>
+      <div id="survivors" aria-label="Possible bit strings"></div>
+      <p class="hint" id="feedback"></p>
+      <button class="pill" id="reveal">Reveal the knot</button>
+    </div>
+  </section>
+  <section class="reader" aria-label="Controls and results">
+    <div id="encoder">
+      <div class="label">Block order</div>
+      <div class="bits" id="bitControls"></div>
+    </div>
+    <div id="receiver">
+      <h3 id="readTitle">Fox colourings</h3>
+      <p class="hint" id="readInstruction"></p>
+      <div id="probes" aria-label="Prime measurements"></div>
+      <div id="readout"><span class="label">Recovered bits</span><output id="decoded"></output></div>
+    </div>
+  </section>
+</section>
+<div role="status" id="status" class="sr"></div>
+<div id="lesson">
+  <section id="explain" aria-label="Closure counts">
+    <div class="fixed">
+      <canvas id="map" role="img"></canvas>
+      <div id="fixedText">
+        <h2 id="why"></h2>
+        <p id="reading"></p>
+        <p class="hint" id="interpretation"></p>
+      </div>
+      <div class="matrixWrap">
+        <div class="label">Colour transfer</div>
+        <div id="matrixLine"></div>
+        <div id="formula"></div>
+      </div>
+    </div>
+  </section>
+  <section id="compare">
+    <div class="spread"><h2>Same polynomials, different counts</h2><span class="hint">Choose a bit string to compare.</span></div>
+    <table aria-label="Number of Fox colourings for each knot at each prime" id="table"></table>
+    <p class="hint" id="controlsNote"></p>
+  </section>
+  <details id="mathDetails">
+    <summary>How the words and counts are computed</summary>
+    <div id="construction"></div>
+    <p>Each positive crossing takes a pair of neighbouring colours <code>(u, v)</code> to <code>(2u − v, u)</code> modulo the chosen prime. The inverse takes them to <code>(v, 2v − u)</code>. The overstrand keeps its colour. The understrand changes colour so that its two values add up to twice the overstrand.</p>
+    <p>To close a braid, join each output position to the same input position. Count all triples that return unchanged, including the constant triples. The number of valid colourings is an invariant of the closed knot. A particular starting triple refers to our chosen cut.</p>
+    <p>In the coordinates <code>(y − z, x − y, x − y + z)</code>, the last coordinate stays fixed. The first two transform by the matrix M above. If <code>r = rank(M − I)</code> over the field of p colours, there are <code>p²⁻ʳ</code> fixed pairs. Each represents p starting triples. The final count is <code>p³⁻ʳ</code>.</p>
+    <p>Why do the polynomials agree? Reversing the order of blocks in these two-letter substitutions preserves the reduced Burau trace, by the two-by-two Cayley–Hamilton identity and cyclicity of trace. The writhe stays fixed as well. For three-braid closures these imply equality of the Alexander, Jones and HOMFLY-PT polynomials within each family. Equality of traces does not force the fixed spaces modulo a prime to agree.</p>
+  </details>
+</div>
+</main>
+<footer class="spread"><span>Geometry of Context · Campaign LIX</span><span id="credit"></span></footer>
+</div>
+<dialog id="guide" aria-labelledby="guidetitle">
+  <h2 id="guidetitle">Find the block choices</h2>
+  <p>Each bit sets the order of four blocks. Choose a bit, flip it, and watch which count changes. Select a prime to inspect how its colours travel through the braid.</p>
+  <p>Each assigned prime p reads one bit. If all p³ starting triples close, the bit is <b>0</b>. When only p² close, the bit is <b>1</b>. A control prime gives the same count throughout its family.</p>
+  <p>In the four-knot family, try the starting triple <b>(0, 1, 2)</b> with 7 or 11 colours. Slide along the crossings to see each change. The return at the bottom of the diagram always uses the entire word.</p>
+  <p><b>Mystery knot</b> hides the choices. Each measurement rules out incompatible knots. Find the hidden string using as few distinct primes as possible.</p>
+  <form method="dialog"><button class="pill primary">Back to the braid</button></form>
+</dialog>
+<script id="braid-math">
+/* The small family uses the actual signed words of campaign59_closures.md.
+   The other uses the positive lifts from artifacts/campaign59/colourbits.json.
+   Products are written left to right, so the rightmost letter acts first. */
+var BraidMath = (() => {
+  const identity = [1,0,0,1];
+  const base = "bbbbAbbbbAAb";
+  const lift = [
+    [316701,433417,433951,433416,472565,10364],
+    [409731,312331,359113,312330,472565,233858]
+  ]; // alternating b,a,b,a,b,a
+  const steps = [[16,4633,60229],[40,1921,59551],[112,697,57851]];
+  const mod = (x,p) => ((x % p)+p)%p;
+  const order = (parts,bit) => bit==="1" ? parts.slice().reverse() : parts;
+  function word(bits) {
+    if (!/^[01]{2}$/.test(bits)) throw Error("This family needs two bits");
+    const Y = order([base.repeat(2),"A",base,"aa"],bits[0]).join("");
+    return order([Y.repeat(4),"AAAAAA",Y,"A"],bits[1]).join("");
+  }
+  function cross(rgb,letter,p) {
+    const i = Number(letter.toLowerCase()==="b"), u = rgb[i], v = rgb[i+1];
+    const out = rgb.slice();
+    if (letter===letter.toLowerCase()) {
+      out[i]=mod(2*u-v,p); out[i+1]=u;
+    } else {
+      out[i]=v; out[i+1]=mod(2*v-u,p);
+    }
+    return out;
+  }
+  function trace(bits,p,seed) {
+    const states = [seed.slice()], s=word(bits);
+    for(let i=s.length-1;i>=0;--i) states.push(cross(states[states.length-1],s[i],p));
+    return states;
+  }
+  function mul(p,[a,b,c,d],[e,f,g,h]) {
+    return [a*e+b*g,a*f+b*h,c*e+d*g,c*f+d*h].map(x=>mod(x,p));
+  }
+  function pow(p,x,n) {
+    let v=identity;
+    while(n>0) {
+      if(n%2) v=mul(p,v,x);
+      x=mul(p,x,x);
+      n=Math.floor(n/2);
+    }
+    return v;
+  }
+  function stages(bits,p) {
+    if (!/^[01]{3}$/.test(bits)) throw Error("This family needs three bits");
+    const times = (...ms)=>ms.reduce((a,b)=>mul(p,a,b),identity);
+    const [X,Y]=lift.map(t=>times(...t.map((n,i)=>i%2?[1,n%p,0,1]:[1,0,mod(-n,p),1])));
+    const Z=pow(p,times(Y,pow(p,X,1678),Y),2);
+    const result=[X];
+    let M=X;
+    steps.forEach(([a,u,v],i)=>{
+      M=times(...order([pow(p,M,a-1),pow(p,Z,u),M,pow(p,Z,v)],bits[i]));
+      result.push(M);
+    });
+    return result;
+  }
+  function transfer(bits,p) {
+    if(bits.length===3) return stages(bits,p)[3];
+    const generators={a:[1,1,0,1],A:[1,-1,0,1],b:[1,0,-1,1],B:[1,0,1,1]};
+    return [...word(bits)].reduce((m,c)=>mul(p,m,generators[c]),identity);
+  }
+  function rank(m,p) {
+    const [a,b,c,d]=m;
+    if (mod((a-1)*(d-1)-b*c,p)) return 2;
+    return a===1 && !b && !c && d===1 ? 0 : 1;
+  }
+  // p is one of the primes offered by the experiment.
+  const count=(bits,p)=>p**(3-rank(transfer(bits,p),p));
+  function apply([a,b,c,d],p,[x,y,z]) {
+    const u=y-z, v=x-y, k=x-y+z;
+    const r=a*u+b*v, s=c*u+d*v;
+    return [k+r,k+r-s,k-s].map(q=>mod(q,p));
+  }
+  return {word,trace,transfer,rank,count,apply,stages,mod};
+})();
+</script>
+<script>
+(() => {
+  "use strict";
+  const $ = id => document.getElementById(id);
+  const write = (id, value) => { $(id).textContent = value; };
+  const B = BraidMath;
+  const number = n => n.toLocaleString("en-US");
+  const matrix = m => '<span class="matrix">'+m.map(n=>'<span>'+n+'</span>').join("")+'</span>';
+  const equal = (s,t) => s.every((value,i)=>value===t[i]);
+  const colours = ["#80efc3","#ffc269","#b29aff","#83d8ff","#ff8c9a","#dded7b","#f7acff",
+                   "#ff955e","#54cabe","#e2e8fc","#e0b280","#a7d983","#ffbdd3"];
+  const ink = n => n<colours.length ? colours[n] : "hsl("+((n*137.5)%360)+" 78% 79%)";
+  const seedInputs = [...$("seed").querySelectorAll("select")];
+  const press = (btn,on) => btn.setAttribute("aria-pressed",String(on));
+  let bits="01", p=11, seed=[0,1,2], game=false, addresses, primes, words;
+  let trace, letters, measured=new Map();
+  // Only measured counts enter the decoder. A control removes no candidates.
+  function decode() {
+    const possible=words.filter(w=>[...measured].every(([q,count])=>B.count(w,q)===count));
+    const reading=addresses.map((_,i)=>possible.every(w=>w[i]===possible[0][i]) ? possible[0][i] : "?").join("");
+    return {possible,reading};
+  }
+  function configure(size) {
+    const two=size===2;
+    addresses=two ? [7,11] : [17,41,113];
+    primes=two ? [7,11,5,13] : [17,41,113,3];
+    words=Array.from({length:2**size},(_,i)=>i.toString(2).padStart(size,"0"));
+    bits=two?"01":"010";
+    p=addresses[1];
+    seed=[0,1,2];
+    game=false;
+    document.querySelectorAll("[data-size]").forEach(b=>press(b,+b.dataset.size===size));
+    write("amount",two?"Two":"Three");
+    write("subtitle",(two?"Four":"Eight")+" knots share the same Alexander, Jones and HOMFLY-PT polynomials. Flip a bit and see which colouring count changes.");
+    write("returnLabel",two?"After 202":"After all blocks");
+    write("credit",two?"Four signed three-braids · 202 crossings each":"Eight positive three-braids · 2,099,751,055,216,000,032 crossings each");
+    $("bitControls").innerHTML=addresses.map((q,i)=>
+      '<div><span class="tag">Bit '+(i+1)+'</span><div class="choice" role="group" aria-label="Bit '+(i+1)+'">'+
+      [0,1].map(v=>'<button data-bit="'+i+'" data-value="'+v+'">'+v+'</button>').join("")+'</div></div>').join("");
+    $("probes").innerHTML=primes.map(q=>
+      '<button class="probe" data-p="'+q+'"><span class="measure"><i class="ring"></i>p = '+q+
+      '</span><span class="count"></span><span class="n"></span></button>').join("");
+    $("table").innerHTML='<thead><tr><th>Bits</th>'+primes.map(q=>'<th>p = '+q+'</th>').join("")+
+      '</tr></thead><tbody>'+words.map(w=>'<tr><td><button data-word="'+w+'">'+w+'</button></td>'+
+      primes.map(q=>'<td>'+number(B.count(w,q))+'</td>').join("")+'</tr>').join("")+'</tbody>';
+    write("controlsNote",two?
+      "Try 13 with the start (0, 1, 2). The four braids give four different outputs, yet all four knots have just 13 colourings. At 5 the common count is 25.":
+      "At 3, all 27 triples close for every knot. Only the three assigned primes in this table distinguish the block orders.");
+    $("construction").innerHTML='<p>The letters <code>a, b</code> cross positions 1 and 2, or 2 and 3. Uppercase denotes the inverse. Bit 0 keeps a list of blocks in order. Bit 1 reverses the list, preserving the letters inside each block.</p>'+
+      (two?'<p>Set <code>X = bbbbAbbbbAAb</code>. The first bit chooses the order of <code>(X², A, X, aa)</code> to make Y. The second does the same for <code>(Y⁴, AAAAAA, Y, A)</code>. Here is the full signed word. Its rightmost letter acts first. The diagram shows successive crossings from left to right.</p><code id="actualWord"></code>':
+      '<p>The positive lifts alternate powers of b and a. The six exponents for X are <code>(316701, 433417, 433951, 433416, 472565, 10364)</code> and for Y they are <code>(409731, 312331, 359113, 312330, 472565, 233858)</code>.</p>'+
+      '<p>Set <code>Z = (Y X¹⁶⁷⁸ Y)²</code> and start at M = X. At each bit replace M by the ordered product of <code>(M<sup>a−1</sup>, Z<sup>u</sup>, M, Z<sup>v</sup>)</code> or by the reversed list. The successive values of (a, u, v) are <code>(16, 4633, 60229), (40, 1921, 59551), (112, 697, 57851)</code>. Modular matrix powers compute the full action by repeated squaring.</p>');
+    render();
+  }
+
+
+  function render() {
+    const two=bits.length===2;
+    if (!game) measured = new Map(primes.map(q=>[q,B.count(bits,q)]));
+    const {possible,reading}=decode();
+    $("lesson").hidden=$("encoder").hidden=$("traces").hidden=game;
+    $("visual").hidden=game||!two;
+    $("compressed").hidden=game||two;
+    $("game").hidden=!game;
+    document.querySelector(".reader").classList.toggle("gaming",game);
+    $("mystery").querySelector("span").textContent=game?"New mystery knot":"Try a mystery knot";
+    write("stageTitle", game?"Which knot is it?":two?"Follow the colours":"Follow the block choices");
+    write("modulus",game ? measured.size+" measured" : "mod "+p);
+    write("readTitle",game?"Measure a prime":"Fox colourings");
+    write("readInstruction",game?"Choose a prime to reveal its count. A dash means it carries no bit.":
+      "Each count gives the number of starting triples that close. Select a prime to inspect it.");
+    write("decoded",reading);
+    document.querySelectorAll("[data-bit]").forEach(b=>press(b,!game && bits[b.dataset.bit]===b.dataset.value));
+    document.querySelectorAll("[data-word]").forEach(b=>{
+      const active=!game && b.dataset.word===bits;
+      press(b,active);
+      b.closest("tr").classList.toggle("selected",active);
+    });
+    document.querySelectorAll("[data-p]").forEach(b=>{
+      const q=+b.dataset.p, i=addresses.indexOf(q), n=measured.get(q);
+      const label=n===undefined ? "?" : i<0 ? "–" : reading[i];
+      b.classList.toggle("neutral",i<0 && n!==undefined);
+      b.querySelector(".count").textContent=n===undefined?"Measure":number(n);
+      b.querySelector(".n").textContent=label;
+      b.setAttribute("aria-label","Prime "+q+(n===undefined?", measure":", "+number(n)+" colourings, "+
+        (i<0?"control":"bit "+(i+1)+" is "+label)));
+      press(b,q===p && n!==undefined);
+    });
+    if (game) {
+      const solved=possible.length===1;
+      write("candidates",solved?"Found it!  "+reading:possible.length+" of "+words.length+" still possible");
+      $("survivors").innerHTML=words.map(w=>'<span class="'+(possible.includes(w)?"":"ruled")+'">'+w+'</span>').join("");
+      write("feedback",solved?"You recovered all "+bits.length+" bits with "+measured.size+" distinct primes. The minimum here is "+bits.length+".":
+        measured.size===0?"Each string gives a different order of the braid blocks. All the polynomials agree. Which counts will narrow the field?":
+        !addresses.includes(p)?"Every candidate has "+number(measured.get(p))+" colourings at "+p+". This measurement rules out none.":
+        "At "+p+", "+number(measured.get(p))+" colourings give bit "+(addresses.indexOf(p)+1)+" = "+reading[addresses.indexOf(p)]+". The crossed-out knots disagree with your measurements.");
+      write("reveal",solved?"Inspect this knot":"Reveal the knot");
+      write("status",$("candidates").textContent+". "+$("feedback").textContent);
+      return;
+    }
+    const m=B.transfer(bits,p);
+    if(two) {
+      const word=B.word(bits);
+      letters=[...word].reverse();
+      write("actualWord",word);
+      trace=B.trace(bits,p,seed);
+      drawBraid();
+    } else {
+      const stages=B.stages(bits,p);
+      $("track").innerHTML=stages.map((s,i)=>'<div class="stageBox'+
+        (i && addresses[i-1]===p?" selected":"")+'"><b>'+(i?"Bit "+i+" = "+bits[i-1]:"Start · X")+
+        '</b>'+matrix(s)+'</div>').join("");
+      write("stageNote","The full braid has over two quintillion crossings. Each step computes a matrix modulo "+p+
+        " without expanding the word. "+(addresses.includes(p)?"The highlighted choice is the bit this prime reads.":"At this control prime every final matrix is the identity."));
+    }
+    const end=two?trace[trace.length-1]:B.apply(m,p,seed);
+    const closes=equal(seed,end);
+    seedInputs.forEach((select,i)=>{
+      if(select.length!==p) select.innerHTML=Array.from({length:p},(_,v)=>'<option>'+v+'</option>').join("");
+      select.value=String(seed[i]);
+      select.style.color=ink(seed[i]);
+    });
+    $("end").innerHTML=end.map(n=>'<span style="color:'+ink(n)+'">'+n+'</span>').join("");
+    write("resultFlag",closes?"✓  Closes":"≠  Does not close");
+    $("resultFlag").style.color=closes?"var(--mint)":"#ffbd91";
+    const next=alternate(m);
+    write("nextSeed",(equal(seed,[0,1,2])?"Try ":"Reset to ")+"("+next.join(", ")+")");
+    explain(m);
+    write("status","Recovered "+reading+". At "+p+", "+number(measured.get(p))+" colourings. "+
+      "Output "+end.join(", ")+". "+(closes?"Closes.":"Does not close."));
+  }
+
+  // Every class up to translation has a representative with x = 0.
+  function alternate(m) {
+    if(!equal(seed,[0,1,2])) return [0,1,2];
+    for(let i=1;i<p*p;i++){
+      const s=[0,Math.floor(i/p),i%p];
+      if(equal(s,B.apply(m,p,s))) return s;
+    }
+    return [1,1,1];
+  }
+
+
+  // Position labels run left to right in time. Keep a gap in the lower
+  // strand by drawing the upper strand over a wider dark centre stroke.
+  function drawBraid() {
+    const w=$("plot").clientWidth;
+    if(!w || game || bits.length!==2) return;
+    const k=+$("crossing").value-1;
+    const n=Math.max(3,Math.min(11,Math.floor((w-68)/55)));
+    const lo=Math.max(0,Math.min(k-Math.floor(n/2),letters.length-n));
+    write("window","Crossings "+(lo+1)+"–"+(lo+n)+" of 202   ·   left to right");
+    const dx=(w-68)/n, dy=w>420?62:53, h=2*dy+105;
+    const Y=j=>50+j*dy, X=i=>34+(i-lo)*dx;
+    const sw=Math.min(11,dx*.17), text=(x,y,t,fill,sz=13)=>
+      '<text x="'+x+'" y="'+y+'" text-anchor="middle" fill="'+fill+'" font-size="'+sz+'">'+t+'</text>';
+    const path=(d,c,width=sw,attr="")=>'<path d="'+d+'" stroke="'+c+'" stroke-width="'+width+'" fill="none" '+attr+'/>';
+    let svg='<svg width="100%" height="'+h+'" role="img" aria-label="Crossings '+(lo+1)+' to '+(lo+n)+
+      ' from '+trace[lo].join(", ")+' to '+trace[lo+n].join(", ")+'. Crossing '+(k+1)+' is selected.">';
+    svg+='<rect x="'+(X(k)+1)+'" width="'+(dx-2)+'" height="'+(h-10)+'" rx="10" fill="#20454b"/>';
+    const targets=[];
+    for(let i=lo;i<lo+n;i++){
+      const letter=letters[i], lower=letter.toLowerCase(), j=+(lower==="b");
+      const over=letter===lower?j:j+1, under=2*j+1-over, other=j?0:2;
+      const a=trace[i], b=trace[i+1], x=X(i), x1=X(i+1), mid=(x+x1)/2;
+      const tone=i===k?"#84efc2":"#a4bec4";
+      svg+=text(mid,18,i+1,tone,12)+text(mid,h-20,letter,tone,15);
+      svg+=path("M"+(x-.25)+" "+Y(other)+"H"+(x1+.25),ink(a[other]));
+      // Split the underpass at the midpoint of the cubic Bézier.
+      const yu=Y(under), yo=Y(over), ym=(yu+yo)/2;
+      svg+=path("M"+(x-.25)+" "+yu+" C"+(x+dx*.25)+" "+yu+" "+(x+dx*.375)+" "+((yu+ym)/2)+" "+mid+" "+ym,ink(a[under]));
+      svg+=path("M"+mid+" "+ym+" C"+(x+dx*.625)+" "+((yo+ym)/2)+" "+(x+dx*.75)+" "+yo+" "+(x1+.25)+" "+yo,ink(b[over]));
+      const up="M"+(x-.25)+" "+yo+" C"+mid+" "+yo+" "+mid+" "+yu+" "+(x1+.25)+" "+yu;
+      svg+=path(up,i===k?"#20454b":"#112931",sw+9,'pathLength="100" stroke-dasharray="0 20 60 20"');
+      svg+=path(up,ink(a[over]));
+      targets.push('<rect data-step="'+(i+1)+'" style="cursor:pointer" x="'+x+'" width="'+dx+
+        '" height="'+h+'" fill="transparent"><title>Crossing '+(i+1)+' · '+letter+'</title></rect>');
+    }
+    for(const [x,edge,s] of [[15,34,trace[lo]],[w-15,w-34,trace[lo+n]]]){
+      s.forEach((v,j)=>{
+        svg+=path("M"+x+" "+Y(j)+"H"+edge,ink(v));
+        svg+='<circle cx="'+x+'" cy="'+Y(j)+'" r="14" fill="'+ink(v)+'"/>'+text(x,Y(j)+4.5,v,"#112931",14);
+      });
+    }
+    $("plot").innerHTML=svg+targets.join("")+"</svg>";
+    const c=letters[k], offset=+(c.toLowerCase()==="b");
+    const o=offset+Number(c!==c.toLowerCase()), u=2*offset+1-o;
+    const rule="2 × "+trace[k][o]+" − "+trace[k][u]+" ≡ "+trace[k+1][o]+" (mod "+p+")";
+    $("equation").innerHTML="Understrand <strong>"+rule+"</strong>";
+    $("crossing").setAttribute("aria-valuetext","Crossing "+(k+1)+" of 202, "+c+". "+rule);
+    write("position",(k+1)+" / 202");
+    $("prev").disabled=k===0;
+    $("next").disabled=k===201;
+  }
+
+  function explain(m) {
+    // Enumerate all fixed difference pairs for an independent picture of rank.
+    const [a,b,c,d]=m, canvas=$("map"), unit=Math.ceil(500/p);
+    canvas.width=canvas.height=p*unit;
+    const ctx=canvas.getContext("2d");
+    let fixed=0;
+    for(let u=0;u<p;u++) for(let v=0;v<p;v++){
+      const ok=B.mod(a*u+b*v,p)===u && B.mod(c*u+d*v,p)===v;
+      if(ok) ++fixed;
+      ctx.fillStyle=ok?"#087666":"#dde7e1";
+      const gap=p<20?4:p<50?2:0;
+      ctx.fillRect(unit*u,unit*v,unit-gap,unit-gap);
+    }
+    const sx=B.mod(seed[1]-seed[2],p), sy=B.mod(seed[0]-seed[1],p);
+    const radius=Math.min(.48*unit,Math.max(3,.19*unit));
+    ctx.beginPath();
+    ctx.arc((sx+.5)*unit,(sy+.5)*unit,radius,0,Math.PI*2);
+    ctx.fillStyle="#ffae4d";
+    ctx.fill();
+    ctx.strokeStyle="#132f33";
+    ctx.lineWidth=p<50?2:1;
+    ctx.stroke();
+    canvas.setAttribute("aria-label",fixed+" fixed pairs out of "+p*p+". The chosen differences are "+sx+", "+sy+".");
+    write("why",number(fixed*p)+" of "+number(p**3)+" triples close");
+    write("reading","Green marks the "+(fixed===1?"one pair":number(fixed)+" pairs")+
+      " of differences (y − z, x − y) that return unchanged. Each gives "+p+
+      " triples by shifting all three colours together. The dot marks your pair ("+sx+", "+sy+").");
+    const i=addresses.indexOf(p);
+    write("interpretation",i<0?(fixed===1?"Only constant triples close. ":"")+
+      "This count is the same for every knot in the family. It reveals no bits.":
+      "At "+p+", all "+number(p**3)+" triples close for bit "+(i+1)+" = 0. Only "+
+      number(p**2)+" close for bit "+(i+1)+" = 1."+(bits.length===2?" The start (0, 1, 2) closes exactly for 0.":""));
+    $("matrixLine").innerHTML="M = "+matrix(m);
+    write("formula",number(fixed)+" × "+p+" = "+number(fixed*p));
+  }
+
+
+  document.querySelectorAll("[data-size]").forEach(b=>b.onclick=()=>{
+    if(+b.dataset.size!==bits.length) configure(+b.dataset.size);
+  });
+  $("bitControls").onclick=e=>{
+    const b=e.target.closest("[data-bit]");
+    if(!b) return;
+    const i=+b.dataset.bit;
+    bits=bits.slice(0,i)+b.dataset.value+bits.slice(i+1);
+    render();
+  };
+  $("probes").onclick=e=>{
+    const b=e.target.closest("[data-p]");
+    if(!b) return;
+    p=+b.dataset.p;
+    seed=seed.map(n=>n%p);
+    measured.set(p,B.count(bits,p));
+    render();
+  };
+  $("table").onclick=e=>{
+    const btn=e.target.closest("[data-word]");
+    if(btn) { bits=btn.dataset.word; render(); }
+  };
+  $("mystery").onclick=()=>{
+    bits=words[Math.floor(Math.random()*words.length)];
+    game=true;
+    measured.clear();
+    render();
+  };
+  $("reveal").onclick=()=>{
+    game=false;
+    render();
+    $("mystery").focus({preventScroll:true});
+  };
+  seedInputs.forEach((s,i)=>s.onchange=()=>{seed[i]=+s.value;render();});
+  $("nextSeed").onclick=()=>{seed=alternate(B.transfer(bits,p));render();};
+  $("crossing").oninput=drawBraid;
+  $("prev").onclick=()=>{$("crossing").stepDown();drawBraid();};
+  $("next").onclick=()=>{$("crossing").stepUp();drawBraid();};
+  $("plot").onclick=e=>{
+    const step=e.target.closest("[data-step]");
+    if(step) { $("crossing").value=step.dataset.step; drawBraid(); }
+  };
+  $("guideBtn").onclick=()=>$("guide").showModal();
+  configure(2);
+  new ResizeObserver(drawBraid).observe($("plot"));
+})();
+</script>
+</body>
+</html>
