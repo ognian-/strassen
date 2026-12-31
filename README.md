@@ -14,6 +14,17 @@ Every campaign report from LII onward ends with a
 
 ## Read first
 
+- [Campaign LIX](composition/campaign59.md) tests what must stay fixed between readings.
+  Try [two curves with the same smooth counts](composition/context/driver/nodes.html),
+  [two points in one ball](composition/context/driver/bands.html) and
+  [bits in a braid](composition/context/driver/braid.html).
+  See [a finite message for five local warnings](composition/campaign59_hiddenfv.md),
+  [the rational cost of the two pentagons](composition/campaign59_descent.md)
+  and [the inverse with missing frequencies](composition/campaign59_spirallimits.md#all-lengths-including-singular-product-tables).
+  The [study index](composition/campaign59_index.md), [verification](composition/fiftynine/protocol.md),
+  [omissions](composition/campaign59.md#research-omissions-and-constraints)
+  and [Campaign LX scope](composition/campaign60_plan.md) cover all 57 assignments.
+
 - [Geometry of Context](composition/context/README.md) drives the six investigations.
   Try the [atlas](composition/context/atlas/atlas.html),
   [representation experiments](composition/context/harmonics/index.html)

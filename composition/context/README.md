@@ -1,6 +1,6 @@
 # Geometry of Context
 
-[Campaign LVIII](../campaign58.md) · [Study sheet](atlas/study-sheet.md) · [57 recurring lines](driver/frontier.md) · [Six investigations](../campaignR.md#six-investigations) · [Next tests](../campaign59_plan.md)
+[Campaign LIX](../campaign59.md) · [Study sheet](atlas/study-sheet.md) · [57 recurring lines](driver/frontier.md) · [Six investigations](../campaignR.md#six-investigations) · [Next tests](../campaign60_plan.md)
 
 **What does a representation leave for its surroundings to supply, and how early is that information needed?** Use this question to choose joint discoveries across the six investigations. Each recurring line retains its own mathematical questions, evidence and standards. One subject may support many contexts. One context may be tested in several subjects. We leave the nature and existence of a single common object open.
 
@@ -14,10 +14,12 @@ Start with [the first note](geometry-of-context.md). Then try any of the local e
 | [Delayed protection](driver/disclosure.html) · [proofs](../campaign57_contextdate.md) · [inverse theorem](../campaign57_flatmenus.md) | Keep the sites, change one phase and hide which sites may lose a reading. | A comparison of counts buys three early decisions. The next decision needs a larger alphabet. |
 | [Two clocks](driver/acquisition.html) · [proofs](../campaign58_acquisition.md) | Change when the sign is revealed. Then change one of two radii. | The same one-time hit probability can demand different disclosure dates. All fixed-radius streams can agree while a mixed pair separates the laws. |
 | [Bits in a braid](driver/braid.html) · [four knots](../campaign59_closures.md#four-short-simultaneous-witnesses) · [eight knots](../campaign59_colourbits.md) | Reverse blocks, change the colouring prime or try a mystery knot. | Each assigned prime recovers one bit that three knot polynomials miss. A marked braid can also distinguish outputs that its closure count merges. |
+| [Two points in one ball](driver/bands.html) · [proofs](../campaign59_shortbands.md) · [partial sharing](../campaign59_leak.md) | Draw the second point in the same ball, then change which part of the clock stays fixed. | Sharing a scale can change the sample exponent. Two matched reference readings can also cancel a drifting gain. |
+| [Two curves, one count](driver/nodes.html) · [rational curves](../campaign59_nodecurves.md) · [erasure law](../campaign59_maskednodes.md) | Open the nodes at 19, then take a square or a cube. At 11 switch the pair. | The correction can cancel every smooth discrepancy. Three signs locate the places where a single bit reveals it. |
 
-## LIX scope assessments
+## What the LIX extensions revealed
 
-The [local Langlands](liu-local.md) and [Coxeter](coxeter.md) extensions are accepted for when work resumes. The [Green and Gamma assessment](green.md) proposes testing which latent variables must persist across two readings, how a threshold distribution changes recoverability and what a triangular rotation detects that the exact circular average loses.
+The [local Langlands](liu-local.md) and [Coxeter](coxeter.md) extensions led to [an observable sign in 128 arrows](../campaign59_twisted.md), a [phase charge in marked braids](../campaign59_jacobi.md) and a [dimension bound for retained products](../campaign59_gocstep.md). The [Green and Gamma assessment](green.md) led to a [threshold inverse](../campaign59_rayscan.md), [calibration tests](../campaign59_greencal.md) and a [third harmonic detected by a triangle](../campaign59_spiralgreen.md#what-the-coxeter-rotations-forget).
 
 ## How to run a campaign
 
@@ -26,6 +28,12 @@ The [local Langlands](liu-local.md) and [Coxeter](coxeter.md) extensions are acc
 3. **Test a transfer and its reverse.** Supply the actual construction and the extra choices it uses. Price both directions in their own units. Return a prediction or a smallest failure to the sending line. Retrospective fits can generate hypotheses.
 4. **Hide the context.** Ask which announcement, measurement or continuation recovers the decision. Include the timing, legality and whole family of possible cases. Two acceptable answers need not have an acceptable common implementation.
 5. **Test the rule itself.** Propose combining contexts only for the specified readings, decisions, operations and resources that survive the [tests](driver/README.md#what-would-justify-combining-contexts). Reserve another family for a prospective prediction. A new counterexample should specify the extra distinction to keep. Preserve unresolved lines and the permanent omissions record.
+
+## Worked transfer at the close of LIX
+
+Take the same unknown gain at two settings. In the [band inverse](../campaign59_shortbands.md), common multiplication cancels when a ratio of differences is taken. In the [phase dial](driver/braid.html#phase), the same additive character lets the receiver compare two marks. Vary just the date at which the reference changes. Even with the original marginal distribution at every position, the band estimate may move and two phase readings may cease to identify a braid.
+
+Now ask for a repair on the original instruments. A reference pair consisting of a repeated point and an independent restart allows the band gain to be determined at each setting. A sequence of alternating phase settings tolerates a **bounded number** of changes. Neither repair can be transferred without checking its hypotheses. In the reverse direction, let gains change only a bounded number of times, or buy a separate character reference at every phase measurement. The [LX plan](../campaign60_plan.md) asks for the cheapest way to learn which repair will work before the deadline.
 
 ## Worked transfer at the close of LVIII
 
