@@ -1,0 +1,14 @@
+# Two physical taps and a held polygon pair
+
+Start with the [pilot](../lix_pilot/tetrahedral.md#7-a-paid-return-and-two-useful-negative-controls) and the [physical knot addresses](../campaign57_nivenclock.md#which-part-of-the-clock-should-a-receiver-keep). The real integrated tap reports $\Re F_3(z)$, with the height-one tap as control. Keep the start and stride throughout, in the respective polygon, and use the same named positive tick and same odd physical address in both candidates. Measure the worst separation before logging. Travel is elapsed ticks on one simultaneous cursor bank. Also count taps, changes between successive purchased addresses and the number of installed labels. Charge zero separately if purchased. No free phase adjustment after a reply.
+
+**Prediction before either census.** For two purchased offsets $u=j a,v=k b$ of opposite parity, let $d=\gcd(u-v,m)$. I predict the exact maximum tolerable absolute error has open upper endpoint
+\[
+  \frac{I(-\cos((d+1)\pi/(2m)))-I(-\cos((d-1)\pi/(2m)))}2,\qquad
+ I(c)=\Re F_3(\exp(i\arccos c)).
+\]
+Two equal readings after a changed origin give the single-parity control. The reverse prediction is that a *more* resonant displacement improves tolerance. A fixed address must walk to ticks $1,1+d$ to attain the $d$ level for the first time, while switching at tick two to 23 in the 15/30 test and **11** on the held 21/42 test attains the best two-reading level. For the first pair enumerate all offsets and compare with height one and with a paid origin chord. Then repeat on the held pair unchanged. Error thresholds concern the closed error boxes of both hypotheses.
+
+Next keep one erased report and positive dates one through four. Try to beat the fixed-address margin with only one change. Both sizes have one tick divisible by three, so a schedule made of two disjoint opposite pairs at separation $m$ cannot fit. Predict that a fixed address is strictly worse than a switched address at both sizes and that on at least one size the best integrated and height-one schedules disagree. Examine the actual choice sets, with at most four reads and then with an additional paid zero. Retain all hidden phases, and as controls force the phase to be shared in the common polygon or start both at the named zero. Varying the common phase is different from changing the two strides to be units on the very same polygon.
+
+Return the timing result to the ordinary [Niven receiver](../campaign57_nivenwalk.md) and the [translated knot experiment](../campaign57_nivenclock.md). Seek a common loss-protected schedule with one transmitter per tick. Test what changes when one mark cannot be bought, including continuation beyond the first damaged deadline. Do not equate the order parameter of the knot polynomial with the hidden size of an integrated polygon.
