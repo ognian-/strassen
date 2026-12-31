@@ -33,3 +33,8 @@ For exchange the original graph catalogue exhausts the old target choices. Use t
 * On binary walk 19 the common translations did not leave the old catalogue. Two contractions pairing 54 on the second leg and 4 on the third both see the same first coordinate. Try eliminating those directions simultaneously and returning a shorter candidate to the full 322-list census. Check the marks on every old and additional row and count how many retained choices disappear, before opening the ten-product cases.
 * The nine 506 squares each have a one-unit strict intermediate change. For 539 compare all orders of the chains with the signed executions on the original payments and the DC removal before returning this change to a real deadline test.
 
+
+## Retaining the other input on row 26
+
+The first price-42 three-slot program uses an extra reconstruction of the input 48. Try running the final block first while holding $X_{304}$ through every birth. Then compute $X_{52}=X_{260}\oplus X_{304}$, letting the schedule buy 14, 11, 5, 4 and 2 in a different order. Predict 41 without an off-target push on three slots. Require a direct replay and a lower bound independent of this order.
+

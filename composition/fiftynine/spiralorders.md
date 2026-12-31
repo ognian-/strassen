@@ -1,0 +1,3 @@
+# Before disclosing the first order
+
+Use the four physical nine-step menus and LVIII's three envelopes per menu. Permit a limited number of menus to buy an early mode bit. Predict that a fixed choice at the old peak 201/4 fails to optimize at every fee. Keep the 457/2 control and the unchanged order prices at zero and in the terminal region. Optimize a single installation against every later replacement fee. Return the result to the either-deadline hierarchy. For the switch survivor 60 check whether the second power alone ties a distinct pair and whether the orientation-invariant coupling separates it.

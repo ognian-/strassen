@@ -1,0 +1,3 @@
+# LIX · Nonnegative multiplicities and simultaneous column spaces
+
+Apply [the forecast](hinges.md) at the first no-deletion boundary, leaving one intact exterior block. Require every common count to pass all original tight rows and the fifteen scalar rank inequalities. At each scalar equality couple both sides of each term by a bilinear inverse test, then demand cross-orthogonality. I expect at least one of the previously surviving representatives to fail this joint test. Preserve the three old orientation controls. Probe the dependence of the parity contradiction on the last letter of a longer path.

@@ -13,3 +13,9 @@ Before enumerating assignments, use the known failure at five and the Q/Z failur
 ## Several opposite swaps planned in advance
 
 After the first cap screens, take each of the three LVIII closed words as written. Before replaying any edited walk, use the integral relation module on the original readings to predict simultaneous opposite changes. Retain all nonempty sets of disjoint consecutive opposite pairs. Expect the projected defect to permit at least one individually bad swap when taken together with another individually bad swap. Check every prediction against actual signed readings and each peak.
+
+## If a transmitted bit also disappears
+
+Separate a lost message bit from losing a physical reading. Give n+1 early bits, fixed width, one known erasure anywhere in the transmitted stream and no sender feedback. Before checking small constructions, predict that at the earlier deadline one parity bit suffices at sizes one and two, but the minimal immediate address forces two redundancy bits already at three. Compare systematic parity labels with arbitrary relabellings of the early cube. After swap 28 expect separate early and late redundancies to be forced for every size.
+
+**Seven boards.** At the first unresolved size, 139 requests must move to the opposite early parity if 13 total bits are to suffice. Partition the 128 early corners into sixteen disjoint neighbourhoods of odd words using the length-eight extended Hamming code coset. Try labelling the neighbourhoods by parallel faces, then by three-dimensional faces oriented differently. Expect that a sufficiently mixed partition can support 139 releases even though the parallel partition supports at most 81. Require an actual integral assignment for every ternary request with late erasure still possible.
