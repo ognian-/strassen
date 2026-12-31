@@ -49,8 +49,8 @@ class CampaignHandoff(unittest.TestCase):
     def test_frontier(self):
         planned = frontier.identifiers(SCOPE)
         self.assertEqual(len(planned), 57)
-        for doc in (REPORT, NEXT):
-            self.assertEqual(frontier.identifiers(doc), planned)
+        self.assertEqual(frontier.identifiers(REPORT), planned)
+        self.assertEqual(frontier.identifiers(NEXT), planned | {"irreducibility"})
         frontier.check_disclosure(REPORT)
 
     def test_outcomes_are_results_with_evidence(self):

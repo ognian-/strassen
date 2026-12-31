@@ -1,6 +1,6 @@
 # Geometry of Context
 
-[Campaign LIX](../campaign59.md) · [Study sheet](atlas/study-sheet.md) · [57 recurring lines](driver/frontier.md) · [Six investigations](../campaignR.md#six-investigations) · [Next tests](../campaign60_plan.md)
+[Campaign LIX](../campaign59.md) · [Study sheet](atlas/study-sheet.md) · [Original 57 lines](driver/frontier.md) · [Six investigations](../campaignR.md#six-investigations) · [58 recurring assignments for LX](../campaign60_plan.md#recurring-assignments)
 
 **What does a representation leave for its surroundings to supply, and how early is that information needed?** Use this question to choose joint discoveries across the six investigations. Each recurring line retains its own mathematical questions, evidence and standards. One subject may support many contexts. One context may be tested in several subjects. We leave the nature and existence of a single common object open.
 
@@ -16,6 +16,12 @@ Start with [the first note](geometry-of-context.md). Then try any of the local e
 | [Bits in a braid](driver/braid.html) · [four knots](../campaign59_closures.md#four-short-simultaneous-witnesses) · [eight knots](../campaign59_colourbits.md) | Reverse blocks, change the colouring prime or try a mystery knot. | Each assigned prime recovers one bit that three knot polynomials miss. A marked braid can also distinguish outputs that its closure count merges. |
 | [Two points in one ball](driver/bands.html) · [proofs](../campaign59_shortbands.md) · [partial sharing](../campaign59_leak.md) | Draw the second point in the same ball, then change which part of the clock stays fixed. | Sharing a scale can change the sample exponent. Two matched reference readings can also cancel a drifting gain. |
 | [Two curves, one count](driver/nodes.html) · [rational curves](../campaign59_nodecurves.md) · [erasure law](../campaign59_maskednodes.md) | Open the nodes at 19, then take a square or a cube. At 11 switch the pair. | The correction can cancel every smooth discrepancy. Three signs locate the places where a single bit reveals it. |
+
+## New for LX · Which intermediate configurations are legal?
+
+[Geometry of Generalized Irreducibility](irreducibility_scope.md) adds one recurring question across the six investigations. Change the permitted intermediate operation while keeping the observed data fixed. The same geometry can admit a new commuting operation before it admits a direct decomposition.
+
+Read the [source proposal](irreducibility_handoff.md), try [the four Jones controls](irreducibility.md), or follow the [arithmetic and topological calculations](irreducibility_proofs.md). The [checker](irreducibility_check.py) replays the finite pilot. The next tests include which prime images lift, how the observable dimension varies with the aperture and what disappears when controls move together.
 
 ## What the LIX extensions revealed
 

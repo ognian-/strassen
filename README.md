@@ -22,8 +22,14 @@ Every campaign report from LII onward ends with a
   [the rational cost of the two pentagons](composition/campaign59_descent.md)
   and [the inverse with missing frequencies](composition/campaign59_spirallimits.md#all-lengths-including-singular-product-tables).
   The [study index](composition/campaign59_index.md), [verification](composition/fiftynine/protocol.md),
-  [omissions](composition/campaign59.md#research-omissions-and-constraints)
-  and [Campaign LX scope](composition/campaign60_plan.md) cover all 57 assignments.
+  and [omissions](composition/campaign59.md#research-omissions-and-constraints)
+  cover the 57 LIX assignments.
+
+- [Campaign LX](composition/campaign60_plan.md) retains all 57 and adds
+  [generalized irreducibility](composition/context/irreducibility_scope.md).
+  Start with [one octonion reading that gives a Jones panel an integer inverse](composition/context/irreducibility.md#6-one-physical-substitution-removes-an-integral-obstruction).
+  The scope also compares hypercomplex prime images, discrete Lie geometry,
+  resolutions and non-integer dimensions in RDIC.
 
 - [Geometry of Context](composition/context/README.md) drives the six investigations.
   Try the [atlas](composition/context/atlas/atlas.html),
