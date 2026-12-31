@@ -1,0 +1,22 @@
+con-leche: reading g1.ndjson
+con-leche: parse done: 120582 fold records — the file's 120582, 0 built-in prelude records synthesised t=289.1s (parse 289.1s)
+con-leche: checking: 120582 declarations on 1 workers t=289.1s
+con-leche: check 10000 (8%) t=387.9s
+con-leche: check 20000 (16%) t=588.9s
+con-leche: check 30000 (24%) t=779.9s
+con-leche: check 40000 (33%) t=948.4s
+con-leche: check 50000 (41%) t=1263.1s
+con-leche: check 60000 (49%) t=1488.9s
+con-leche: check 70000 (58%) t=1830.6s
+con-leche: check 80000 (66%) t=2144.5s
+con-leche: check 90000 (74%) t=2643.7s
+con-leche: check 100000 (82%) t=3289.2s
+con-leche: check 110000 (91%) t=4156.7s
+con-leche: check 120000 (99%) t=5191.1s
+con-leche: check done: 120582 declarations t=5241.2s (check 4952.1s)
+con-leche: done: parse 289.1s, check 4952.1s, 1 worker t=5241.2s
+con-leche: stats: phases: parse 289.1s (index 27.8s), check 4952.1s
+con-leche: stats: check (one worker): 4952.097s wall, 1 worker, 120582 records, busy 4931.678s (99.5%)
+con-leche: stats: slowest checks: 14.912s theorem LocalHarmonicAnalysis.Lr.D.lD_eq_sin_cos_mul_LD_JJ._proof_1_5 (#118333)
+con-leche: stats: peak RSS 1.23 GiB
+con-leche: accepted 120582 declarations (--verified)

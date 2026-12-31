@@ -292,6 +292,8 @@ The [frozen checkpoint](../artifacts/campaign57_pilot/gln_checkpoint.json) repor
 
 A fresh LIX verified one-worker run uses the preserved exports, starting from the beginning with con-leche 4.37.0-rc2 and a progress interval of 10,000. The *g1* parser consumed 120,582 records. A prefix checked in a fresh run cannot be added to a prefix in the old run. Use the [reproduction guide](lvii_pilot/gln/reproduce.md) for the frozen inputs. No clone, prior exported file or proof source has been changed here.
 
+The first LIX *g1* attempt reached 90,000 declarations before external termination. In a separate fresh run the checker reported acceptance of **all 120,582 declarations** with exit status zero. This concerns the [dependency closure](lvii_pilot/gln/client/reproduce.md) of the original `AdmissibleClasses.T.step1G_of` declaration. The [manifest and log verifier](fiftynine/_exports.py) distinguishes declaration records from individual constant names. It also distinguishes this original closure from the previously accepted alternate proof. This check gives no verdict on an export containing a different chosen root.
+
 ### Transfers worth requiring in reverse
 
 * [Arithmetic cohomology and local marks](context/liu-local.md#e-use-one-genuinely-local-arithmetic-example) supply an exact test of **which** reference was transported. The unknown unit at the new uniformizer is invisible on all inertia-invariant tensor words. The correct inverse character marked at the original uniformizer succeeds. Conversely a proposed spectral or arithmetic lift must specify the operator it transports as well as which reference character was supplied. Test it first without the inverse extension, then with the right unit and wrong unramified value.
