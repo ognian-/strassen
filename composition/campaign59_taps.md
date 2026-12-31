@@ -84,4 +84,6 @@ Indeed $M_j=j\int_0^1(1-s)^{j-1}F(s)\,ds$. Substitution and beta ratios give the
 
 The two positive quadratures agree to within $10^{-4}$. This calculation uses the known transform and normalization, not fitted labels or an inversion of the sampled first heights. At fixed absolute probability precision $10^{-6}$ the centred band method at $t=2^{-10}$ has best tested width about .00841. At $t=2^{10}$ the selected CDF is only $1.32\cdot10^{-8}$ against width .000382. The near-one slope and near-zero relative signal have different costs. In the high-moment display the difference enters at absolute scale $j^{-7/2}$, making direct numerical discrimination costly.
 
-The finite populations and quadratures are reproducible floating experiments. The derivative-free formula, asymptotic index observation and moment limits are deductions. Numerical quadrature, random draws, relative shift classification without the normalization, and bit costs of evaluating the ideal radial threshold are outside the proofs.
+The finite populations and quadratures are reproducible floating experiments. The derivative-free formula, asymptotic index observation and moment limits are deductions. Numerical quadrature, random draws, and bit costs of evaluating the ideal radial threshold are outside the proofs.
+
+The [unknown-amplitude follow-up](campaign59_shortbands.md) cancels the scale and compares one and two placements before a restart.
