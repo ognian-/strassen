@@ -1,0 +1,3 @@
+# Can a settled extra letter change reachable stock?
+
+The large-alphabet projection contains 281,728 physical vertices, 162,501 with one of the new registers active. This leaves forty more states than in the old graph. Are they only on unfinishable prefixes, or can one get back to the terminal inventory? Recompute the old subgraph, measure distance both ways with the active identity and recover the physical script to a new vertex. Count the raw multiplicity before identifying anonymous terms. Reachability must remain distinct from signed success. Predict a strict difference in reachable prefixes even when the optimum stays 65.
