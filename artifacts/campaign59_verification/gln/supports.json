@@ -1,0 +1,846 @@
+{
+  "comparison": {
+    "common": 379855,
+    "different": [
+      "SolubleTowers.M.assembled_auxiliary_statement"
+    ],
+    "dropped": 99,
+    "new": 114,
+    "omitted": [
+      "SolubleTowers.AlgebraicTwistSeparation",
+      "SolubleTowers.S1.exists_heckePair_ratio_orderOf_gt",
+      "SolubleTowers.S1.exists_heckePair_ratio_prod_ramified",
+      "SolubleTowers.algebraicTwistSeparation_holds",
+      "SolubleTowers.step1_replacement"
+    ],
+    "removed_separation_steps": [
+      "SolubleTowers.S1.exists_heckePair_ratio_orderOf_gt",
+      "SolubleTowers.S1.exists_heckePair_ratio_prod_ramified",
+      "SolubleTowers.algebraicTwistSeparation_holds",
+      "SolubleTowers.step1"
+    ],
+    "reused_expressions": {
+      "changed": "SolubleTowers.M.assembled_auxiliary_statement",
+      "cut": 9670366520,
+      "kept_after": 2,
+      "last_ids": [
+        3451059,
+        19256,
+        170027942
+      ],
+      "new_value": 170095488,
+      "old_value": 170027930,
+      "reused_type": 161607326
+    },
+    "sha256": "be6923c79ba58b4fdce65880f3e466bd128cbf685c92a34200c3dd91872076d3"
+  },
+  "direct": {
+    "SolubleTowers.M.tpt": [
+      "SolubleTowers.M.I",
+      "SolubleTowers.M.arthur_clozel_induction_baseChange",
+      "SolubleTowers.M.assembled_auxiliary_statement",
+      "SolubleTowers.M.nonUnitaryLifts_holds",
+      "SolubleTowers.M.qe",
+      "SolubleTowers.cmp",
+      "SolubleTowers.tPt",
+      "SolubleTowers.twF"
+    ],
+    "SolubleTowers.M.tpu": [
+      "SolubleTowers.M.I",
+      "SolubleTowers.M.assembled_auxiliary_statement",
+      "SolubleTowers.M.tpt",
+      "SolubleTowers.tPu"
+    ]
+  },
+  "edit_added": [
+    "SolubleTowers.step1_reduced"
+  ],
+  "edit_removed": [
+    "SolubleTowers.algebraicTwistSeparation_holds",
+    "SolubleTowers.step1"
+  ],
+  "files": {
+    "g1": {
+      "count": 123951,
+      "tsv_sha256": "e36303c70ea1f55fb0b13a72121c35d8d7ecbe7073e48cc00bf5996ad4d00515"
+    },
+    "g1alt": {
+      "count": 124142,
+      "tsv_sha256": "8302b9acda14d451a4cc324c902563b45eab0b7b37e025e827a0abaece7a0c8c"
+    },
+    "s1": {
+      "count": 131681,
+      "tsv_sha256": "caf385e5afb92da00c3eebd1b80b56d4f35c6fc9ef143e92db15165b4d5b9737"
+    },
+    "s1alt": {
+      "count": 131865,
+      "tsv_sha256": "ccd7725bb2f55ffaf3b88a3e2e4781ce9450696dad25c6c1b5375d97bb52b900"
+    },
+    "tpu": {
+      "count": 379954,
+      "tsv_sha256": "5869bc0a02f039b6ac46eb8ffdce92868f7f88ff60d95e1c09fb0263bc33c003"
+    },
+    "tpualt": {
+      "count": 379969,
+      "tsv_sha256": "a68016131ebdfcf9113d5a65b8256d3bcf5f1b802d2854c2ada7f0b95971ecd0"
+    }
+  },
+  "hidden": {
+    "AdmissibleClasses.T.step1G_of": 12,
+    "SolubleTowers.M.assembled_auxiliary_statement": 48,
+    "SolubleTowers.M.tpu": 48,
+    "SolubleTowers.step1": 19
+  },
+  "other": {
+    "12": [
+      23,
+      [
+        "AdmissibleClasses.Q.AIw",
+        "AdmissibleClasses.Q.BCu",
+        "AdmissibleClasses.Q.IsPrimitiveLiftingStep"
+      ]
+    ],
+    "16": [
+      87,
+      [
+        "Finset.empty_mem_powerset",
+        "MonoidAlgebra.coeff_eq_zero",
+        "MonoidAlgebra.coeff_sub"
+      ]
+    ],
+    "21": [
+      10,
+      [
+        "IsOfFinOrder.pow",
+        "SolubleTowers.S1.exists_heckePair_ratio_orderOf_gt",
+        "SolubleTowers.S1.exists_heckePair_ratio_prod_ramified"
+      ]
+    ],
+    "31": [
+      1,
+      [
+        "SolubleTowers.AlgebraicTwistSeparation"
+      ]
+    ],
+    "34": [
+      2,
+      [
+        "SolubleTowers.step1_diagonal",
+        "SolubleTowers.step1_reduced"
+      ]
+    ],
+    "4": [
+      1,
+      [
+        "AdmissibleClasses.T.step1G_of.match_1_1"
+      ]
+    ],
+    "42": [
+      112,
+      [
+        "LVII.Twists.Three",
+        "LVII.Twists.determined",
+        "LVII.Twists.determined._proof_1_1"
+      ]
+    ],
+    "48": [
+      243787,
+      [
+        "AEMeasurable.const_add",
+        "AEMeasurable.ennreal_ofReal",
+        "AEMeasurable.ennreal_toNNReal"
+      ]
+    ],
+    "51": [
+      12063,
+      [
+        "Abelianization",
+        "Abelianization.of",
+        "Abelianization.of._proof_1"
+      ]
+    ],
+    "58": [
+      80,
+      [
+        "Finsupp.filter",
+        "Finsupp.filter._proof_3",
+        "Finsupp.filterAddHom"
+      ]
+    ],
+    "59": [
+      8,
+      [
+        "Finsupp.count_toMultiset",
+        "Finsupp.support_zero",
+        "Multiset.countAddMonoidHom"
+      ]
+    ],
+    "60": [
+      4317,
+      [
+        "AEMeasurable.fst",
+        "AEMeasurable.lintegral_prod_left",
+        "AddChar.inv_apply"
+      ]
+    ],
+    "63": [
+      119598,
+      [
+        "AEMeasurable",
+        "AEMeasurable._auto_1",
+        "AEMeasurable.add"
+      ]
+    ],
+    "8": [
+      2,
+      [
+        "AdmissibleClasses.T.step1G_reduced",
+        "AdmissibleClasses.T.step1G_reduced.match_1"
+      ]
+    ]
+  },
+  "prices": {
+    "all": {
+      "client": [
+        {
+          "calls": [
+            1,
+            3
+          ],
+          "labels": [
+            [
+              60,
+              "AEMeasurable.fst"
+            ],
+            [
+              12,
+              "AdmissibleClasses.Q.AIw"
+            ]
+          ]
+        },
+        {
+          "calls": [
+            1,
+            4
+          ],
+          "labels": [
+            [
+              60,
+              "AEMeasurable.fst"
+            ],
+            [
+              12,
+              "AdmissibleClasses.Q.AIw"
+            ],
+            [
+              48,
+              "AEMeasurable.const_add"
+            ]
+          ]
+        },
+        {
+          "calls": [
+            1,
+            1,
+            6
+          ],
+          "labels": [
+            [
+              60,
+              "AEMeasurable.fst"
+            ],
+            [
+              60,
+              "AEMeasurable.lintegral_prod_left"
+            ],
+            [
+              12,
+              "AdmissibleClasses.Q.AIw"
+            ],
+            [
+              12,
+              "AdmissibleClasses.Q.BCu"
+            ],
+            [
+              48,
+              "AEMeasurable.const_add"
+            ]
+          ]
+        }
+      ],
+      "cuts": 11,
+      "edit": [
+        {
+          "calls": [
+            2
+          ],
+          "labels": [
+            [
+              21,
+              "IsOfFinOrder.pow"
+            ]
+          ]
+        },
+        {
+          "calls": [
+            3
+          ],
+          "labels": [
+            [
+              21,
+              "IsOfFinOrder.pow"
+            ],
+            [
+              21,
+              "SolubleTowers.S1.exists_heckePair_ratio_orderOf_gt"
+            ]
+          ]
+        },
+        {
+          "calls": [
+            4
+          ],
+          "labels": [
+            [
+              21,
+              "IsOfFinOrder.pow"
+            ],
+            [
+              21,
+              "SolubleTowers.S1.exists_heckePair_ratio_orderOf_gt"
+            ],
+            [
+              21,
+              "SolubleTowers.S1.exists_heckePair_ratio_prod_ramified"
+            ]
+          ]
+        }
+      ],
+      "joint": [
+        {
+          "calls": [
+            1,
+            8,
+            7
+          ],
+          "labels": [
+            [
+              60,
+              "AEMeasurable.fst"
+            ],
+            [
+              12,
+              "AdmissibleClasses.Q.AIw"
+            ],
+            [
+              21,
+              "IsOfFinOrder.pow"
+            ]
+          ]
+        },
+        {
+          "calls": [
+            1,
+            1,
+            65,
+            26
+          ],
+          "labels": [
+            [
+              60,
+              "AEMeasurable.fst"
+            ],
+            [
+              4,
+              "AdmissibleClasses.T.step1G_of.match_1_1"
+            ],
+            [
+              48,
+              "AEMeasurable.const_add"
+            ],
+            [
+              21,
+              "IsOfFinOrder.pow"
+            ],
+            [
+              34,
+              "SolubleTowers.step1_diagonal"
+            ]
+          ]
+        },
+        {
+          "calls": [
+            1,
+            1,
+            5,
+            357,
+            1486,
+            208
+          ],
+          "labels": [
+            [
+              60,
+              "AEMeasurable.fst"
+            ],
+            [
+              60,
+              "AEMeasurable.lintegral_prod_left"
+            ],
+            [
+              4,
+              "AdmissibleClasses.T.step1G_of.match_1_1"
+            ],
+            [
+              12,
+              "AdmissibleClasses.Q.AIw"
+            ],
+            [
+              48,
+              "AEMeasurable.const_add"
+            ],
+            [
+              21,
+              "IsOfFinOrder.pow"
+            ],
+            [
+              21,
+              "SolubleTowers.S1.exists_heckePair_ratio_orderOf_gt"
+            ],
+            [
+              34,
+              "SolubleTowers.step1_diagonal"
+            ]
+          ]
+        }
+      ]
+    },
+    "internal": {
+      "client": [
+        {
+          "calls": [
+            1,
+            3
+          ],
+          "labels": [
+            [
+              60,
+              "AEMeasurable.fst"
+            ],
+            [
+              12,
+              "AdmissibleClasses.Q.AIw"
+            ]
+          ]
+        },
+        {
+          "calls": [
+            1,
+            4
+          ],
+          "labels": [
+            [
+              60,
+              "AEMeasurable.fst"
+            ],
+            [
+              12,
+              "AdmissibleClasses.Q.AIw"
+            ],
+            [
+              48,
+              "AEMeasurable.const_add"
+            ]
+          ]
+        },
+        {
+          "calls": [
+            1,
+            1,
+            6
+          ],
+          "labels": [
+            [
+              60,
+              "AEMeasurable.fst"
+            ],
+            [
+              60,
+              "AEMeasurable.lintegral_prod_left"
+            ],
+            [
+              12,
+              "AdmissibleClasses.Q.AIw"
+            ],
+            [
+              12,
+              "AdmissibleClasses.Q.BCu"
+            ],
+            [
+              48,
+              "AEMeasurable.const_add"
+            ]
+          ]
+        }
+      ],
+      "cuts": 8,
+      "edit": [
+        {
+          "calls": [
+            2
+          ],
+          "labels": [
+            [
+              21,
+              "IsOfFinOrder.pow"
+            ]
+          ]
+        },
+        {
+          "calls": [
+            3
+          ],
+          "labels": [
+            [
+              21,
+              "IsOfFinOrder.pow"
+            ],
+            [
+              21,
+              "SolubleTowers.S1.exists_heckePair_ratio_orderOf_gt"
+            ]
+          ]
+        },
+        {
+          "calls": [
+            4
+          ],
+          "labels": [
+            [
+              21,
+              "IsOfFinOrder.pow"
+            ],
+            [
+              21,
+              "SolubleTowers.S1.exists_heckePair_ratio_orderOf_gt"
+            ],
+            [
+              21,
+              "SolubleTowers.S1.exists_heckePair_ratio_prod_ramified"
+            ]
+          ]
+        }
+      ],
+      "joint": [
+        {
+          "calls": [
+            1,
+            6,
+            6
+          ],
+          "labels": [
+            [
+              60,
+              "AEMeasurable.fst"
+            ],
+            [
+              12,
+              "AdmissibleClasses.Q.AIw"
+            ],
+            [
+              21,
+              "IsOfFinOrder.pow"
+            ]
+          ]
+        },
+        {
+          "calls": [
+            1,
+            1,
+            36,
+            25
+          ],
+          "labels": [
+            [
+              60,
+              "AEMeasurable.fst"
+            ],
+            [
+              58,
+              "Finsupp.filter"
+            ],
+            [
+              12,
+              "AdmissibleClasses.Q.AIw"
+            ],
+            [
+              21,
+              "IsOfFinOrder.pow"
+            ],
+            [
+              31,
+              "SolubleTowers.AlgebraicTwistSeparation"
+            ]
+          ]
+        },
+        {
+          "calls": [
+            1,
+            1,
+            3,
+            139,
+            420,
+            108
+          ],
+          "labels": [
+            [
+              60,
+              "AEMeasurable.fst"
+            ],
+            [
+              60,
+              "AEMeasurable.lintegral_prod_left"
+            ],
+            [
+              58,
+              "Finsupp.filter"
+            ],
+            [
+              12,
+              "AdmissibleClasses.Q.AIw"
+            ],
+            [
+              12,
+              "AdmissibleClasses.Q.BCu"
+            ],
+            [
+              21,
+              "IsOfFinOrder.pow"
+            ],
+            [
+              21,
+              "SolubleTowers.S1.exists_heckePair_ratio_orderOf_gt"
+            ],
+            [
+              31,
+              "SolubleTowers.AlgebraicTwistSeparation"
+            ]
+          ]
+        }
+      ]
+    },
+    "old": {
+      "client": [
+        {
+          "calls": [
+            1,
+            3
+          ],
+          "labels": [
+            [
+              60,
+              "AEMeasurable.fst"
+            ],
+            [
+              12,
+              "AdmissibleClasses.Q.AIw"
+            ]
+          ]
+        },
+        {
+          "calls": [
+            1,
+            4
+          ],
+          "labels": [
+            [
+              60,
+              "AEMeasurable.fst"
+            ],
+            [
+              12,
+              "AdmissibleClasses.Q.AIw"
+            ],
+            [
+              48,
+              "AEMeasurable.const_add"
+            ]
+          ]
+        },
+        {
+          "calls": [
+            1,
+            1,
+            6
+          ],
+          "labels": [
+            [
+              60,
+              "AEMeasurable.fst"
+            ],
+            [
+              60,
+              "AEMeasurable.lintegral_prod_left"
+            ],
+            [
+              12,
+              "AdmissibleClasses.Q.AIw"
+            ],
+            [
+              12,
+              "AdmissibleClasses.Q.BCu"
+            ],
+            [
+              48,
+              "AEMeasurable.const_add"
+            ]
+          ]
+        }
+      ],
+      "cuts": 9,
+      "edit": [
+        {
+          "calls": [
+            2
+          ],
+          "labels": [
+            [
+              21,
+              "IsOfFinOrder.pow"
+            ]
+          ]
+        },
+        {
+          "calls": [
+            3
+          ],
+          "labels": [
+            [
+              21,
+              "IsOfFinOrder.pow"
+            ],
+            [
+              21,
+              "SolubleTowers.S1.exists_heckePair_ratio_orderOf_gt"
+            ]
+          ]
+        },
+        {
+          "calls": [
+            4
+          ],
+          "labels": [
+            [
+              21,
+              "IsOfFinOrder.pow"
+            ],
+            [
+              21,
+              "SolubleTowers.S1.exists_heckePair_ratio_orderOf_gt"
+            ],
+            [
+              21,
+              "SolubleTowers.S1.exists_heckePair_ratio_prod_ramified"
+            ]
+          ]
+        }
+      ],
+      "joint": [
+        {
+          "calls": [
+            1,
+            7,
+            6
+          ],
+          "labels": [
+            [
+              60,
+              "AEMeasurable.fst"
+            ],
+            [
+              12,
+              "AdmissibleClasses.Q.AIw"
+            ],
+            [
+              21,
+              "IsOfFinOrder.pow"
+            ]
+          ]
+        },
+        {
+          "calls": [
+            1,
+            1,
+            46,
+            28
+          ],
+          "labels": [
+            [
+              60,
+              "AEMeasurable.fst"
+            ],
+            [
+              58,
+              "Finsupp.filter"
+            ],
+            [
+              12,
+              "AdmissibleClasses.Q.AIw"
+            ],
+            [
+              21,
+              "IsOfFinOrder.pow"
+            ],
+            [
+              31,
+              "SolubleTowers.AlgebraicTwistSeparation"
+            ]
+          ]
+        },
+        {
+          "calls": [
+            1,
+            1,
+            5,
+            194,
+            627,
+            135
+          ],
+          "labels": [
+            [
+              60,
+              "AEMeasurable.fst"
+            ],
+            [
+              60,
+              "AEMeasurable.lintegral_prod_left"
+            ],
+            [
+              58,
+              "Finsupp.filter"
+            ],
+            [
+              12,
+              "AdmissibleClasses.Q.AIw"
+            ],
+            [
+              12,
+              "AdmissibleClasses.Q.BCu"
+            ],
+            [
+              21,
+              "IsOfFinOrder.pow"
+            ],
+            [
+              21,
+              "SolubleTowers.S1.exists_heckePair_ratio_orderOf_gt"
+            ],
+            [
+              31,
+              "SolubleTowers.AlgebraicTwistSeparation"
+            ]
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -63,3 +63,44 @@ The two recorded trees were computed during the campaign, in batches. They use t
 ## Environment and load
 
 The host was Linux x86-64 using Python 3.14.10 and GCC 16.2.1, with the [LVII solver environment](../fiftyseven/protocol.md#environment-and-costs). C++20 and the numerical and exact packages used there are relevant for the larger jobs. The main calculations shared one logical CPU and used thermal holds. This makes elapsed times unsuitable for comparing implementations. On Linux the optional [earlier pacing tool](../fiftyseven/_paced.py) accepts a CPU affinity and a local millidegree sensor. Pacing limits load and provides no temperature guarantee. The largest stock jobs also need several gigabytes of free memory. For a small entry point the tests for `hiddenfv` recover the curvature by independent implicit differentiation, and the tests for `serial` include positive and negative signed paths on a small directed graph.
+
+## Six support sets and seven separate export checks
+
+The [six proof selections](../campaign59_supports.md) use the LVII [solution inputs](../lvii_pilot/gln/reproduce.md) and [client exports](../lvii_pilot/gln/client/reproduce.md). The small [support table](../../artifacts/campaign59_verification/gln/supports.json) and the [input manifest](../../artifacts/campaign59_verification/gln/exports.json) are separate from the 190 computational panels. The first command below replays the finite menu searches. The tests verify each distance, including the cyclic lower bounds, and exercise log parsing with success and failure controls.
+
+~~~sh
+python -B -m composition.fiftynine._supports
+python -B -m unittest test_composition59_supports test_composition59_exports
+~~~
+
+For a full reconstruction let `J` name the preserved LVII run directory. The programs use the existing names and hard links under `ck` for verifying the same inputs. They require the earlier checker, the frozen control in `review-notes/verification`, the name tables and conversion suffixes. The new comparison uses the [same expression reader](../lvii_pilot/gln/compare.cpp) compiled from source. Choose a fresh scratch directory. These jobs can use substantial memory.
+
+~~~sh
+W=$(mktemp -d)
+for f in tpu.tsv tpualt.tsv tpualt.json tpualt.ndjson; do
+  ln -s "$J/$f" "$W/$f"
+done
+g++ -std=c++20 -O3 composition/lvii_pilot/gln/compare.cpp -lsimdjson -o "$W/compare"
+"$W/compare" "$J/tpu.ndjson" <"$J/tpualt.ndjson" >"$W/tpualt.diff.tsv"
+python -B -m composition.fiftynine._supports --source "$J" --compare "$W"
+python -B -m composition.fiftynine._exports --source "$J"
+~~~
+
+The [manifest reader](_exports.py) hashes the declarations and auxiliary tables, checks the two sets of appended maps and reads the old negative control. For fresh proof checking use the pinned con-leche from Lean 4.37.0-rc2 with one worker and assertions in the log reader. The commands below assume a compatible runtime for that distribution. The recorded host used the same local dynamic loader and libraries as the earlier checker. Stop on failure and inspect that job before drawing any conclusion.
+
+~~~sh
+(
+  set -e
+  cd "$J/ck"
+  checker="$J/lean-4.37.0-rc2-linux/bin/con-leche"
+  for key in g1 qb realperiod tpu tpualt five; do
+    "$checker" --jobs=1 --verified --progress=10000 "$key.ndjson" >"$W/$key.txt" 2>&1
+  done
+  "$checker" --jobs=1 --verified --progress=10000 --compare \
+    panelbridged.ndjson bothbridged.ndjson >"$W/both.txt" 2>&1
+)
+cp artifacts/campaign59_verification/gln/exports.json "$W/"
+python -B -m composition.fiftynine._exports --logs "$W" --out "$W/verdicts.json"
+~~~
+
+Fresh logs carry timings, so compare accepted counts and the justified names separately from the digests of the logs. The comparison reader tests the whole set of 493 names. A prefix, even when close to completion, provides no verdict. A structural replacement of a particular proof does not formalize any new mathematical argument in the current campaign.

@@ -2,7 +2,7 @@
 
 [Main findings and register](campaign59.md) · [Original scope](campaign59_plan.md) · [Following scope](campaign60_plan.md) · [Interactive braid](context/driver/braid.html#phase) · [Reproduction](campaign59.md#reproduction)
 
-The 128 studies below are grouped by question. The six collections link each of the 57 recurring assignments to its evidence and return experiment.
+The 129 studies below are grouped by question. The six collections link each of the 57 recurring assignments to its evidence and return experiment.
 
 ## Where to start
 
@@ -115,6 +115,7 @@ The 128 studies below are grouped by question. The six collections link each of 
 - [Which changes of local data must be paid for?](campaign59_local.md)
 - [One eighth of the places can carry the entire distinction](campaign59_maskednodes.md)
 - [Rational sextics that spend their entire disagreement on the nodes](campaign59_nodecurves.md)
+- [Two pentagons in six proof selections](campaign59_supports.md)
 - [A binary carry on eight chambers](campaign59_twisted.md)
 
 ## Actual probes, damage and signs
