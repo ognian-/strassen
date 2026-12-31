@@ -1,0 +1,47 @@
+con-leche: reading tpualt.ndjson
+con-leche: parse done: 372834 fold records — the file's 372834, 0 built-in prelude records synthesised t=148.1s (parse 148.1s)
+con-leche: checking: 372834 declarations on 1 workers t=148.1s
+con-leche: check 10000 (2%) t=156.7s
+con-leche: check 20000 (5%) t=175.1s
+con-leche: check 30000 (8%) t=194.6s
+con-leche: check 40000 (10%) t=212.0s
+con-leche: check 50000 (13%) t=244.5s
+con-leche: check 60000 (16%) t=272.6s
+con-leche: check 70000 (18%) t=308.9s
+con-leche: check 80000 (21%) t=376.0s
+con-leche: check 90000 (24%) t=420.4s
+con-leche: check 100000 (26%) t=485.1s
+con-leche: check 110000 (29%) t=533.4s
+con-leche: check 120000 (32%) t=597.5s
+con-leche: check 130000 (34%) t=733.4s
+con-leche: check 140000 (37%) t=849.5s
+con-leche: check 150000 (40%) t=991.3s
+con-leche: check 160000 (42%) t=1097.3s
+con-leche: check 170000 (45%) t=1237.3s
+con-leche: check 180000 (48%) t=1434.9s
+con-leche: check 190000 (50%) t=1624.8s
+con-leche: check 200000 (53%) t=1883.1s
+con-leche: check 210000 (56%) t=2122.6s
+con-leche: check 220000 (59%) t=2317.7s
+con-leche: check 230000 (61%) t=2572.6s
+con-leche: check 240000 (64%) t=2786.8s
+con-leche: check 250000 (67%) t=3045.4s
+con-leche: check 260000 (69%) t=3248.0s
+con-leche: check 270000 (72%) t=3432.6s
+con-leche: check 280000 (75%) t=3721.6s
+con-leche: check 290000 (77%) t=3899.6s
+con-leche: check 300000 (80%) t=4073.5s
+con-leche: check 310000 (83%) t=4338.1s
+con-leche: check 320000 (85%) t=4606.6s
+con-leche: check 330000 (88%) t=4860.5s
+con-leche: check 340000 (91%) t=5053.2s
+con-leche: check 350000 (93%) t=5328.4s
+con-leche: check 360000 (96%) t=5593.2s
+con-leche: check 370000 (99%) t=8082.2s
+con-leche: check done: 372834 declarations t=8322.5s (check 8174.4s)
+con-leche: done: parse 148.1s, check 8174.4s, 1 worker t=8322.5s
+con-leche: stats: phases: parse 148.1s (index 12.2s), check 8174.4s
+con-leche: stats: check (one worker): 8174.382s wall, 1 worker, 372834 records, busy 8167.936s (99.9%)
+con-leche: stats: slowest checks: 2212.348s theorem UnitaryWhittaker.nonVanS (#362541); 24.716s theorem UnitaryWhittaker.R.CMAdelicEmbedding.ext_class_contribution (#372339); 15.906s theorem RankinSelbergTheory.PoleAnalysis.ConjugateAdditiveCharacters.jG_E_eq_eG (#369535); 10.062s theorem UnitaryConverseTheorem.SolubleBaseChangeInduction.monoB (#371647)
+con-leche: stats: peak RSS 6.65 GiB
+con-leche: accepted 372834 declarations (--verified)
