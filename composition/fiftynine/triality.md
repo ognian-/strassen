@@ -7,3 +7,7 @@ Try arbitrary orthogonal transports of the full Cayley–Dickson table with the 
 ## Reverse control
 
 Two of the four possible deletions still distinguish all 480 signed permutation tables. The cup-square obstruction used the continuous family. I predict that a **single** integer-weighted question suffices on the 480, with at least four addressed coordinate directions. Price the sum of squared lengths before rescaling inputs, separately test the number of active addresses, and compare the ordinary unit-error tolerance with two or more cheap questions.
+
+## Damaged replies
+
+With $e$ known erasures and $f$ substitutions of entire vectors, try $3+e+2f$ calls adaptively and $4+e+2f$ planned in advance. Keep both orientations. Two genuine matching replies on disjoint planes should leave at most two circles of possibilities, so a next question should be able to separate every survivor within each already seen pair simultaneously. Return this criterion to the finite signed board and check an actual three-question transcript with an altered record. Test any proposed online strategy against a pair of honest laws made indistinguishable by splitting the remaining errors.
