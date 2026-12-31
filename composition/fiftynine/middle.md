@@ -1,0 +1,7 @@
+# LIX · Forecast for hidden indices
+
+Keep the [35 addressed middle readings](../campaign58_horizons.md#a-first-nonintegral-coordinate-receiver) and their fourteen integral diagrams. Try a successful integral list of length fifteen by adding a row with every coefficient a sign to a unit basis. Prediction: this should work with a completely fresh start. Test the hidden parity obstruction after allowing all four replacements around the old index-two list. Look for an independent odd obstruction. Charge every deleted inverse, its column sums, and positive lifts on the same labels.
+
+Use the [signed bins](../campaign59_binboth.md) as a reverse test. Four simultaneous replacements with both old entrants kept should fail whenever the two old relation columns restricted to the four dropped slots lie on a common binary line. Count the resulting exclusions even with two further entrants of arbitrary choice and remove the old restrictions on drop positions. Compare with the stronger requirement that a bank withstand any four missing rows.
+
+For [common elliptic lifts](../campaign57_jointlifts.md) test the first two-generator assignment beyond the dimension restriction. I predict that even a nonzero quotient direction might fail to save the expected factor two once winding on both signs is admitted. Identify the precise obstruction for a second effective direction and require genuine integral synthesis when attainable.

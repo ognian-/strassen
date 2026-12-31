@@ -1,0 +1,3 @@
+# Forecast of the all-name control
+
+Use the first physical tuple on each of the four old leaves of 41,16,34. Release all 17 names and predict an ambiguous first transition on at least one pilot, with service ties persisting after repair. Partition all 17! orders symbolically by successful ties. Test every surviving path by an actual compatible order. Compare allowing the repair decision per pilot to the original leaf, charging both capacities, setup 48, a new one-question exception on every tuple and the original four-leaf controller. Test the first lower bound on every tuple by the second call in the opening, including potential cache collisions at 24,31,37,41. I expect at least one more unavoidable arc beyond 90,228,420 per tuple.
