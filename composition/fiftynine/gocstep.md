@@ -17,3 +17,12 @@ Other recurring tests keep distinct laws.
 * **rank-nine**. Try joint moves beyond the 387 lists, with exact ten-column and full reconstruction tests, before treating a new incidence as evidence. Expect the naive common-leg transfer to fail. On 26 test whether one temporary wrong push suffices to realize 44. Compare three live slots with zero wrong pushes, the older restricted 45 and the positive 51.
 * **wires**. Revisit the rational 49 task after the priced fourth-copy supports and scalar-field change. Use distinct signs, private columns, and explicit operations. Predict that a small extension of rational operations can recover part of the forbidden readout without extending the field. Keep the 44,50,54 controls and a genuine failure of a fixed rational support. Reference the companion physical deletion studies for the bin payments.
 
+
+## Before opening the larger request alphabets
+
+On each of the 28 binary mergers keep all eight earlier games and every physical schedule. In addition to labelled commands, allow an alternative of two named products at the same deadline. For comparison allow any nonempty subset. A request is met if some listed product was furnished by that very schedule. Expect arity to rise even on a board whose original minimal conflicts are all pairs. Test reversibility by decoding from these winners and separating two orders under the longest new conflict. Dispatch retains the original event, live, round and scratch rules.
+
+On the pentagon ask for postprocessing by addition of a fixed number of independent contracted terms on the old four copies. Each contraction evaluates a rational linear functional on the two known coefficient lists at each site. Test the actual physical response kernel before claiming necessity. Also test an integral multiplier and the mod-two lower bound. This is separate from changing the number of copies or allowing a field extension.
+
+For exchange the original graph catalogue exhausts the old target choices. Use the first directed edge in the root chart to build a two-sheet path graph recording passage parity. Charge the observer's scan separately, keeping both original tariff clients on the unmarked execution. Compare complete twins and operational grouping at every old date. Then hold out a physical vertex as a target on the original rotation graph, beginning with the first nonroot destination outside the old list. The third-party prices are fixed on the former installation problem. Treat side recognition as a second target independent of new install times.
+
