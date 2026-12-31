@@ -43,3 +43,13 @@ The first price-42 three-slot program uses an extra reconstruction of the input 
 
 Keeping the old programs as templates found five joint transfers to all 32 cases. For the other three, allow the old branches to change. Refit directly on the six original classes and two new ones, requiring correctness under one damaged answer. Forecast the first increase on the sparse full half. Prove minima by restriction to the old rows or a separate exact search, keeping path ordinals distinct within a query history. Reprice the original 28-case traffic at both pointer costs including all 32 in discovery and installation. The installation verdict alone is requested.
 
+
+## Do higher conflict orders lead to higher message costs?
+
+Hold the physical schedules on all 28 boards fixed. Ask for the simultaneous vector of attained masks on the eight questions, with one common priority over requests of at most $k$ named products each. Test every $k$ through the full alphabet. Predict that the first increase on the large boards occurs at $k=2$. Expect the message alphabet to saturate before additive order arity, since some disjunctions can change a minimal conflict without changing the attainable vector of winners. Use the 4,19,3 historical counts as controls. Check the full alphabet independently by a partial order on actual delivered sets.
+
+
+## Closing the last numerical rank gap
+
+The previous two perturbations differed both in exact dimension and numerical price from the unperturbed chart. Retain the same norm and gain limit. To locate the threshold for **all sixteen** purchases, bound the largest norm of a missed row by treating the six chambers as three opposite pairs. At the two off-diagonal outer positions retain the extra constraints from the actual installed list. Predict an extreme missed row with central blocks proportional to $(4,2,-2,-4)$ and off-diagonal blocks proportional to $(3,3,0,-3)$ and $(3,0,-3,-3)$. Require a completion by eight actual products with gain below 100 and check at least one price of exactly fifteen.
+

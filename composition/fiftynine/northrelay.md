@@ -1,0 +1,3 @@
+# Freeze · A common policy through three dates
+
+The first price in [ringshift](ringshift.md) ignores differences between the trees after that question. Can all three-date minima still be attained by one nested sequence? I expect a second split at each precision after the universal initial pair of sites. Test the first three dates on the 125 triples, permitting reply-dependent choices of site but **no reply-dependent disclosure** by the encoder. Hold the single-fibre mean optimum exactly. Price the late signal in reverse by suppressing the messages altogether until after two queries. Retain the old two-ring three-date result and refusal to count an extra third-ring bit as an actuator.
