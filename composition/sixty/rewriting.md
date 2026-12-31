@@ -1,0 +1,7 @@
+# Can an optimal flag be corrected in place?
+
+[Previous two dates](../campaign60_upgrade.md) · [Retirement control](../campaign60_walkcellsseats.md) · [Signed purchase test](../campaign60_joint.md)
+
+Keep the same six supplements and each of the 72 possible loss addresses. Previously a best first bit in an immutable register forced five excess purchases at the second date. A lowest-cost sequence of available actions existed nevertheless. Forecast that the matching five-unit penalties conceal unequal numbers of bit rewrites. A choice of the same extra physical reading to keep at both dates may behave differently. Count the least number of labels needing a write to the original bit if both individual optima must be achieved. Then allow a third bit. Distinguish changing a report at some address, changing a particular stored bit, and actually having to buy a new reading. Assume the three dates offer successive answers to the same emergency, with adoption at one date. Price advance purchases separately.
+
+Try a control in the other direction. Lift the suffix limit but leave the early message fixed. How many different late instructions must a receiver be able to take on the busier early branch? Can all three individual optima be embedded in the resulting tree? Give the receiver the easier task of buying one more spare instead of rewriting one bit, and test which assignments can be kept for every address. Return the obstruction to the release game. There a first seat may already have been occupied and the continuation has to work from that seat.
