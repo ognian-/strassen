@@ -90,3 +90,73 @@ class Triangle(unittest.TestCase):
 
         self.assertFalse(any(cover((0,) + s) for s in combinations(range(1, 27), 3)))
         self.assertTrue(any(cover((0,) + s) for s in combinations(range(1, 27), 4)))
+
+    def test_strips(self):
+        v = json.loads((ARCHIVE / "interior.json").read_text())
+        for bank in v["controllers"]:
+            self.replay(bank)
+        self.assertEqual(v["crossed"], [[3, 23, 29], [5, 235, 245], [7, 2171, 2189]])
+        for i, floor, low, high, t in v["bounds"]:
+            self.assertLessEqual(low, high)
+            self.assertLessEqual(t, i)
+            bound = max(27, 54 - 5 * i // 3, 69 - 10 * i // 3)
+            self.assertEqual(bound, floor)
+            c = next(b for b in v["controllers"] if b["parents"] == t)
+            self.assertEqual(c["leaves"], high)
+        self.assertEqual(
+            [x[0] for x in v["bounds"] if x[2] == x[3]], [8, 23, 24, 25, 26, 27]
+        )
+
+    def test_weighted(self):
+        from functools import cache
+
+        from composition.fiftynine.nine import TARIFF
+
+        v = json.loads((ARCHIVE / "nine.json").read_text())
+        self.assertEqual(sum(r[1] for r in v["promoted"]), 6288)
+        d = v["difficult"]
+        self.assertEqual(sum(c for t, c in d["bounds"]), 3**9)
+        self.assertEqual(sum(c for _, __, c in d["refused"]), 569)
+        self.assertEqual(len(v["other"]), 189)
+        self.assertEqual(sum(m for _, m in v["optional"]), 1833)
+        self.assertEqual(v["lower"], 49)
+        w = d["parents"]
+        lines = list(
+            map(set, ["cd", "be", "af", "ce", "cf", "ef", "abc", "ade", "bdf"])
+        )
+
+        def sites(x):
+            return {k for j, k in enumerate("abcdef") if x >> j & 1}
+
+        def masks(p):
+            sets = [[k for k, L in enumerate(lines) if len(L - u) >= 2] for u in p]
+            return {i * 81 + j * 9 + k for i, j, k in product(*sets)}
+
+        old = [masks(list(map(sites, p))) for p in w]
+        rate = {i: k for k, indices in TARIFF.items() for i in indices}
+        self.assertEqual(sum(rate.values()), 549)
+        self.assertTrue(all(sum(i in o for o in old) > 1 for i in rate))
+
+        def offer(i, p):
+            private = old[i].difference(*[r for j, r in enumerate(old) if j != i])
+            bits = {j: 1 << k for k, j in enumerate(sorted(private))}
+            options = []
+            for x in product(
+                *[[t | {u} for u in set("abcdef") - t] for t in map(sites, p)]
+            ):
+                covered = masks(x)
+                left = 88 - sum(rate.get(j, 0) for j in covered)
+                self.assertGreaterEqual(left, 0)
+                options.append((sum(bits.get(j, 0) for j in covered), left))
+
+            @cache
+            def price(m):
+                if not m:
+                    return 0
+                t = 1 << (m.bit_length() - 1)
+                return min(w + price(m & ~u) for u, w in options if t & u)
+
+            return price((1 << len(bits)) - 1)
+
+        self.assertEqual([offer(i, p) for i, p in enumerate(w)], d["scaled"])
+        self.assertEqual((sum(d["scaled"]) + 549 + 87) // 88, 46)

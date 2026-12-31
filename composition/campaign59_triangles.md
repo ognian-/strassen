@@ -1,6 +1,6 @@
 # LIX · Joint commitments on the triangle
 
-[Forecast](fiftynine/covers.md) · [Enumeration](fiftynine/_triangle.py) · [Early minima](fiftynine/triangles.py) · [Late minima](fiftynine/triangle_reverse.py) · [First extra](fiftynine/planes.py) · [Request replay](../test_composition59_triangles.py)
+[Forecast](fiftynine/covers.md) · [Enumeration](fiftynine/_triangle.py) · [Early minima](fiftynine/triangles.py) · [Late minima](fiftynine/triangle_reverse.py) · [First extra](fiftynine/planes.py) · [Request replay](../test_composition59_triangles.py) · [Three-copy interior](campaign59_interior.md)
 
 The five-parent forecast failed. It costs **13** leaves. There are also three-copy histories that beat every product of the old one- and two-copy optima. A single extra leaf at the other end of the tradeoff permits exponentially many parents to disappear.
 
