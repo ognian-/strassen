@@ -1,0 +1,5 @@
+# Can the physical edit intervals correct a wrong measurement?
+
+The [mixed words](flush.md) give literal circular intervals by testing whether the last edit can recover offline price. Retain all actual lengths first. How many physical continuations are needed to identify the response class if at most one answer is wrong, or two are erased? Keep independent repetitions distinct from a shared fault spoiling an entire kind. Compare the original width eight with the full family through saturation. Test whether any expanded width loses all protection when repeated purchases are forbidden.
+
+Now allow a public offset on the phase and choose one physical test to translate. Each translated window has two ends. I predict that beyond exact identification the number of copies required to separate every neighboring phase will already suffice for all pairs. Try arbitrary length, width, error count and erasure count. In reverse check the small installed family against this bound and identify the first shortage. Compare with the [tap tests](../campaign59_sixmessages.md) where non-neighboring obligations can be critical.
