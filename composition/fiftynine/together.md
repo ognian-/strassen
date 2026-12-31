@@ -42,3 +42,7 @@ After the 309-tap intact and damaged witness, try exact decreases supported on o
 ## Four totals before eight addresses
 
 The only coordinate repeats without an immediate two-vector obstruction are precisely the four two-position differences of LIX. The 25 rows on the $R$ axis alone take the form $0,\pm u_i,\pm2u_i$ for six sign patterns **constant on those same pairs**. For fixed totals on the pairs, the only effect of a hole is to name one split of one total. First check each pair split, then its simultaneous compatibility with the three other splits, then orient and return to all 371 vectors. I expect at least a new integer lower bound beyond 90 without redoing the 72-tap joins and a separation between recovering this one axis and all available exponents. Check whether coincident weights help before quotienting by the unit action.
+
+## Count the entire first shell
+
+The first hit in the four-total search has price 148 and one repeated coordinate. The eight cyclotomic products with a missing address, as well as the intact products, agree only on equal original names. Complete the entire shell, check all orbits by direct multiplication and test whether a repeat is compulsory. I predict at least two unit orbits. As a reverse test, check whether losing one of the four totals still leaves a usable choice when the address of the lost coordinate is given.
