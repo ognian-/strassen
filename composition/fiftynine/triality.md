@@ -11,3 +11,7 @@ Two of the four possible deletions still distinguish all 480 signed permutation 
 ## Damaged replies
 
 With $e$ known erasures and $f$ substitutions of entire vectors, try $3+e+2f$ calls adaptively and $4+e+2f$ planned in advance. Keep both orientations. Two genuine matching replies on disjoint planes should leave at most two circles of possibilities, so a next question should be able to separate every survivor within each already seen pair simultaneously. Return this criterion to the finite signed board and check an actual three-question transcript with an altered record. Test any proposed online strategy against a pair of honest laws made indistinguishable by splitting the remaining errors.
+
+## After two readings
+
+One mixed reading costs 14 and two cost 10 on the signed board. A third might still pay. Predict the global minimum is at least eight and that at equal total cost normalized noise may distinguish two sets of purchases. Test the cheap coordinate-only case by reading which signed Fano products can survive a simultaneous loss.
