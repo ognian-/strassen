@@ -9,3 +9,7 @@ First require exact $D$ and the original $AB$ and test actual products. Then all
 ## A second tilt
 
 The four-dimensional bracket above still discards the eigenspaces of the weighted sum. Retain all nine directions perpendicular to the seven purchases. I now predict that the least four generalized eigenvalues will give the **exact** threshold. Try rotating the $h$ axis by opposite diagonal residuals and balancing the plane in $P,Q,f$. If the old rank-one witnesses persist, the weighted bound and both active pairs should be sharp together. Require the actual real purchases and two-loss gains at the new endpoint. Reject the transfer if an inactive reading dominates. Return the same spectral test to the first transition, where simultaneous $P$ and $Q$ constraints are different.
+
+## Return from four dimensions to five
+
+Use the full trace argument from the fourth transition, now with separate weights on the two pairs. Tune the common off-diagonal weight to make the price of an unused residual direction equal to the price on $P,Q$. Expect the earlier $1.4\cdot10^{-13}$ gap to fall below $10^{-18}$. Put a small multiple of the off-diagonal slope into the tilt, aiming to make the two signs equally expensive. Retain the same five pairs, contraction boxes and gain. Check all 28 requested rows without a floating-point tolerance.

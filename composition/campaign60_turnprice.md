@@ -1,4 +1,4 @@
-# Two exact middle prices for the order-three turn
+# Pricing the order-three turn and insuring its products
 
 [Predictions](sixty/turnprice.md) · [Previous thresholds and inputs](campaign59_gocstep.md#the-exact-last-threshold-for-the-perturbed-metric) · [Orders five and six](campaign60_calibrations_localmetric.md)
 
@@ -6,19 +6,19 @@ Keep the seven original Strassen products. Buy additional real products of two l
 
 ## Price table
 
-Let $a_-,a_+$ be the sufficient and necessary thresholds divided by $\epsilon$ from [the tilted construction](#a-strict-saving-by-relaxing-the-old-answer), and let
+Let $a_-,a_+$ be the lower and upper thresholds divided by $\epsilon$ from [the final spectral bounds](#the-remaining-interval-at-eleven), and let
 $b=\sqrt{T_4}/\epsilon$ from the [exact four-dimensional threshold](#closing-the-four-dimensional-transition). Set $x=t/\epsilon$. Install the extra products before knowing which products will disappear. Announce failed addresses before decoding. In the following intervals the first three prices are exact except for the indicated range.
 
 | $x$ | No loss | Any one loss | Any two losses | Maximal erasure sets checked on the stated witness | Gain strictly below |
 |---|---:|---:|---:|---:|---:|
-| $0\le x\le a_-$ | 11 | 12 | 13–14 | 12 singles on 12 | 52 |
-| $a_+<x\le b$ | 12 | 13 | 14 | 91 pairs on 14 | 90 |
+| $0\le x\le a_-$ | 11 | 12 | 13–14 | 12 singles on 12 | 100 |
+| $a_+\le x\le b$ | 12 | 13 | 14 | 91 pairs on 14 | 90 |
 | $b<x\le 5/\sqrt{18}$ | 13 | 14 | 15 | 105 pairs on 15 | 96 |
 | $5/\sqrt{18}<x\le 5/\sqrt{12}$ | 14 | 15 | 16 | 120 pairs on 16 | 73 |
 | $5/\sqrt{12}<x\le \sqrt{67/18}$ | 15 | 16 | 17 | 136 pairs on 17 | 77 |
 | $\sqrt{67/18}<x\le 62.5$ | 16 | 17 | 18 | 153 pairs on 18 | 80 |
 
-The one omitted interval $(a_-,a_+]$ has the bounds of its neighboring rows. At zero, requiring the original turn exactly closes the 13–14 range at 14. With two losses the four-plane construction gives the upper bound throughout the first row, with gain below 90. The bound of 52 there concerns the twelve-product witness. If instead new purchases can be made *after* learning the losses, buying exact replacements of the damaged products restores a minimum no-loss list at one replacement per loss. This changes when the extra products must be chosen.
+The one omitted interval $(a_-,a_+)$ has the bounds of its neighboring rows. At zero, requiring the original turn exactly closes the 13–14 range at 14. With two losses the four-plane construction gives the upper bound throughout the first row, with gain below 90. The earlier twelve-product witness has gain below 52 on its shorter interval. Extending to the final lower endpoint uses the larger gain budget. If instead new purchases can be made *after* learning the losses, buying exact replacements of the damaged products restores a minimum no-loss list at one replacement per loss. This changes when the extra products must be chosen.
 
 [All bounds and counts](../artifacts/campaign60/turnprice.json) · [Verification program](sixty/turnprice.py) · [Independent checks](../test_composition60_turnprice.py). The starting bound of eleven uses the [four private coordinates](campaign59_gocstep.md#stability-under-a-genuine-metric-change). The last transition uses the [earlier one-dimensional obstruction](campaign59_gocstep.md#the-exact-last-threshold-for-the-perturbed-metric). The new calculations concern the simultaneous directions, true scalar product realizations, the strict savings at both early transitions and failure of entire products.
 
@@ -171,7 +171,7 @@ The same eigenvalue sum does not settle the first transition. Taking five eigenv
 
 ## A strict saving by relaxing the old answer
 
-The first price has a surprise. With eleven products and all unperturbed answers exact, the missed space is $K$ so the maximum $t$ is $\epsilon/\sqrt2$. Relaxing exactness strictly increases it. This remains true with twelve installed and one disclosed loss. The new upper and lower bounds on the **largest feasible** $t$ are
+The first price has a surprise. With eleven products and all unperturbed answers exact, the missed space is $K$ so the maximum $t$ is $\epsilon/\sqrt2$. Relaxing exactness strictly increases it. This remains true with twelve installed and one disclosed loss. Before the spectral improvement below, the first upper and lower bounds on the **largest feasible** $t$ are
 
 $$
  \epsilon\sqrt{(1+\beta^2/2)/2}
@@ -219,6 +219,57 @@ $$
 $$
 
 has maximum norm bounded by $16s^2+\beta(1+s)^2/2<0.0003$. Indeed the first derivative cancels, each untilted matrix has entrywise absolute sum at most sixteen and a tilt moves just one entry in each affected matrix. Brouwer's theorem supplies a fixed point in the box. One can also iterate the map, whose Lipschitz bound there is $(5/2)(32s+\beta(1+s))<1$. Every product row changes by absolute sum at most $16(2s+s^2)<1/40$. The same bound includes the tilted basis rows. The gain check below works throughout these boxes, for any single loss. This proves existence with a convergent real construction, without assuming that floating-point products annihilate the space exactly.
+
+## The remaining interval at eleven
+
+Return the spectral argument to the first price. It gives the following rational bracket for the supremum of $t$ at eleven products and also at twelve with one loss.
+
+$$
+\begin{aligned}
+ t_- &=0.000707106824041502651765738,\\
+ t_+ &=0.000707106824041502651765760 .
+\end{aligned}
+$$
+
+The first is attained, the second is impossible, and the difference is $2.2\cdot10^{-26}$. These are exact rational certificates, given in [the program](sixty/turnlimit.py), [the receipt](../artifacts/campaign60/turnlimit.json) and [the independent check](../test_composition60_turnlimit.py). Resolving the small interval still requires an argument. The gain cap and the original normalization remain fixed.
+
+**Why change the weights?** The four-dimensional calculation used all four active forms at comparable prices. At eleven the two diagonal slopes already meet the budget while the off-diagonal ones have room. Weight each diagonal by $1/2$ and each off-diagonal by $w$ of order $t^2/4$. The latter choice balances the price of an unused residual direction against the diagonal slope. For $T=t_+^2$ put
+
+$$
+ w=0.000000125000001364749393914,\qquad
+ \nu=0.000000235294129915074929714 .
+$$
+
+Write $p=(P+Q)/2,\ q=(P-Q)/2$ locally, and put $r=(d_1+d_2)/2,\ s=(d_1-d_2)/2$. For the active off-diagonal slopes $x+d/2$, with $x=2B,2C$, take the convex combination of the two squared errors $(d\pm t_+(x+d/2))^2$ with difference of weights $(\nu-T/2)/t_+$. Its absolute value is below one. This produces $Tx^2+2\nu xd+(1-T/4+\nu)d^2$. Average the two signs equally on the diagonals. Feasibility at any greater parameter implies the same inequalities at $t_+$ by the two signs, regardless of what decoder was used.
+
+Use the same full metric $G$ as for the four-dimensional calculation. Its diagonal in the order $p,q,f,h,u,a,c,r,s$ is $(1,1,6,11,5,1/4,1/4,1/2,1/2)$ and the two mixed terms remain $ha-uc$. The weighted form is now
+
+$$
+ L=T(p^2+q^2)+8wT(f^2+h^2)+a^2+c^2+
+ 2w(1-T/4+\nu)(r^2+s^2)+8w\nu(fr+hs).
+$$
+
+Its trace on five missed directions must be at most $(1+2w)e$. Count negative pivots of $L-zG$ in the seven coordinates after $p,q$, using exact symmetric elimination. At
+
+$$
+ z_1=4.54545464274301099\cdot10^{-14},\quad
+ z_2=8.33333351169545886\cdot10^{-14},\quad T
+$$
+
+the counts are respectively one, two and three. The two omitted eigenvalues equal $T$. Since $L$ is positive semidefinite, the five smallest eigenvalues therefore sum to at least $z_1+z_2+2T>(1+2w)e$. This proves the upper bound.
+
+**A different kind of tilt.** Instead of adding two independent diagonal signals to the off-diagonal residuals, add just their difference with opposite signs. At $t_-$ use $a=c=0$ and
+
+$$
+ r=-0.00000047058828635841326648947328957\,f,\qquad
+ s=-0.00000047058825070778582933958990341\,h
+       +0.0006963106659458703579700\,q .
+$$
+
+The small multiples of $f,h$ make opposite signs almost equally expensive. These rational numbers were selected by balancing the two active pairs and the eigenvalue constraint. The first numerical proposal failed the exact off-diagonal test by about $1.35\cdot10^{-23}$ after a floating division. Recomputing the candidate at higher precision and retaining rational endpoints gave the stated successful test. No rounding allowance is added to the requested tolerance.
+
+Evaluate all 28 squared errors on the new rational plane at zero and $t_-$ using its exact Gram inverse. All are strictly below $e$. For the same five pairs as before, the largest entrywise sum of a change to any basis matrix in $u,h,P,Q,f$ is less than $0.000349$. Increase the fixed-point box to $0.0004$, giving displacement at most $0.001$. The resulting bound $16(0.001)^2+0.000349(1.001)^2<0.0004$ again gives existence. Each product row changes by less than $0.033$ in absolute sum. For each of the twelve deletions the exact rational inverse at the centre, with this enlarged radius, gives gain below 100 even when charging all sixteen coordinates of the intermediate decoder. This argument also protects the original products against erasure. It leaves the separate question of thirteen purchases against two losses open.
+
 
 ## Where a second spare fails
 
