@@ -14,6 +14,18 @@ Every campaign report from LII onward ends with a
 
 ## Read first
 
+- [Campaign LX](composition/campaign60.md) asks when a calibration travels.
+  Try [one spare for two holes](composition/context/driver/holes.html)
+  and [the price of an early warning](composition/context/driver/warning.html).
+  See [all five generalized irreducibility studies](composition/campaign60_irreducibility.md),
+  [three trace dimensions and the hidden aperture](composition/campaign60_aperture.md),
+  [the middle rotation prices](composition/campaign60_turnprice.md),
+  [return polygons and moving origins](composition/campaign60_instruments.md)
+  and [the Collatz stopping rule](composition/campaign60_movement_collatz.md).
+  The [index](composition/campaign60_index.md), [checks](composition/sixty/protocol.md)
+  and [omissions](composition/campaign60.md#research-omissions-and-constraints)
+  accompany the [58 questions for LXI](composition/campaign61_plan.md).
+
 - [Campaign LIX](composition/campaign59.md) tests what must stay fixed between readings.
   Try [two curves with the same smooth counts](composition/context/driver/nodes.html),
   [two points in one ball](composition/context/driver/bands.html) and
@@ -24,12 +36,6 @@ Every campaign report from LII onward ends with a
   The [study index](composition/campaign59_index.md), [verification](composition/fiftynine/protocol.md),
   and [omissions](composition/campaign59.md#research-omissions-and-constraints)
   cover the 57 LIX assignments.
-
-- [Campaign LX](composition/campaign60_plan.md) retains all 57 and adds
-  [generalized irreducibility](composition/context/irreducibility_scope.md).
-  Start with [one octonion reading that gives a Jones panel an integer inverse](composition/context/irreducibility.md#6-one-physical-substitution-removes-an-integral-obstruction).
-  The scope also compares hypercomplex prime images, discrete Lie geometry,
-  resolutions and non-integer dimensions in RDIC.
 
 - [Geometry of Context](composition/context/README.md) drives the six investigations.
   Try the [atlas](composition/context/atlas/atlas.html),
@@ -462,6 +468,8 @@ Every campaign report from LII onward ends with a
 
 | command | purpose |
 |---|---|
+| `python -B -m composition.campaign60 --check` | check the LX inventory against the paired reconstruction record |
+| `python -B -m composition.campaign60 --list` | list the LX experiments available for [independent replay](composition/sixty/protocol.md) |
 | `python -B -m composition.campaign4b geometry` | check Pascal grafts, Work2 attachments and Gamma angle changes |
 | `python -B -m composition.campaign4b prediction` | reconstruct binary recipes from individual atoms and compare rankings for composition and signing |
 | `python -B -m composition.campaign4b edits` | test geometric scores on circuit edits, with optional `--cache` for the four imported hosts |
