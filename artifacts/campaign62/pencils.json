@@ -1,0 +1,162 @@
+{
+  "geometric": {
+    "candidates": [
+      {
+        "additive_pair": true,
+        "change": "t",
+        "same_j": true,
+        "width_classes": [
+          1,
+          1
+        ]
+      },
+      {
+        "additive_pair": false,
+        "change": "-t",
+        "same_j": false,
+        "width_classes": [
+          1,
+          1
+        ]
+      },
+      {
+        "additive_pair": true,
+        "change": "49/t",
+        "same_j": false,
+        "width_classes": [
+          7,
+          7
+        ]
+      },
+      {
+        "additive_pair": false,
+        "change": "-49/t",
+        "same_j": false,
+        "width_classes": [
+          7,
+          7
+        ]
+      }
+    ],
+    "discriminant": "2176782336*t*(t - 7)**6*(t + 7)**6*(t**2 + 13*t + 49)**2",
+    "j": "(t**8 + 28*t**7 + 322*t**6 + 1904*t**5 + 5915*t**4 + 8624*t**3 + 4018*t**2 + 748*t + 49)/t"
+  },
+  "local_system_control": {
+    "changed": [
+      [
+        [
+          1,
+          7
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      [
+        [
+          1,
+          0
+        ],
+        [
+          -1,
+          1
+        ]
+      ],
+      [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      [
+        [
+          1,
+          -7
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      [
+        [
+          1,
+          7
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      [
+        [
+          -6,
+          49
+        ],
+        [
+          -1,
+          8
+        ]
+      ],
+      [
+        [
+          8,
+          -49
+        ],
+        [
+          1,
+          -6
+        ]
+      ],
+      [
+        [
+          1,
+          -7
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    ],
+    "intertwiner": [
+      [
+        7,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "prefix_dimensions": [
+      [
+        4,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        4,
+        2,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ]
+    ]
+  }
+}
