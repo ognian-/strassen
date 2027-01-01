@@ -47,7 +47,7 @@ $$
 $$
 A primitive complex $(3,3)$ coordinate is a monomial $x^e$ of degree eight with $0\le e_i\le2$. Its character under diagonal fourth roots has entries $e_i+1$ because of the volume factor. It is convenient to write $v_i=e_i-1$ with $v_i\in\{-1,0,1\}$ and $\sum v_i=0$. There are equally many plus and minus signs, and an even number of zeros. Thus one may pair the eight sites so that $v_i+v_k=0$ on every pair. The complex dimension is
 $$
- [z^8](1+z+z^2)^8=\binom{15}{7}-8\binom{12}{7}+28\binom97=1107.
+ [z^8] (1+z+z^2)^8=\binom{15}{7}-8\binom{12}{7}+28\binom97=1107.
 $$
 
 For a pair $(i,k)$ put $x_i=\lambda x_k$ with $\lambda^4=-1$. The product decomposition
@@ -143,9 +143,9 @@ $$
 $$
 where the second ring uses the remaining six variables. Inclusion from right to left follows by the plane construction, varying the other three pairs. This already gives 141 dimensions. We prove equality and bound every competing hyperplane at the same time.
 
-Suppose $\ell$ has $t$ active variables. For every $P$ of a supported Hodge class, the first period test above gives $P\ell g=0$ in $R_{12}$ for all cubics $g$. Completion of monomials from degree nine to twelve gives $P\ell=0$ in $R_9$. This step uses no invertibility assumption on $P$. Rescale the active variables over $\mathbb C$ to bring $\ell$ to their sum in the truncated ring. The same weight strings as above on these $t$ variables make multiplication by $\ell$ injective below their middle degree $t$. Separate the inactive monomials, so every term of a surviving class has active degree at least $t$. Betti conjugation interchanges each character with its inverse, taking $e_i$ to $2-e_i$. Rational Betti reality thus forces active degree exactly $t$. This argument uses the original character basis, with rescaling only for computing the kernel. On that middle degree multiplication surjects to degree $t+1$ by the same strings. With $C_t=[z^t](1+z+z^2)^t$ the resulting dimension bound is
+Suppose $\ell$ has $t$ active variables. For every $P$ of a supported Hodge class, the first period test above gives $P\ell g=0$ in $R_{12}$ for all cubics $g$. Completion of monomials from degree nine to twelve gives $P\ell=0$ in $R_9$. This step uses no invertibility assumption on $P$. Rescale the active variables over $\mathbb C$ to bring $\ell$ to their sum in the truncated ring. The same weight strings as above on these $t$ variables make multiplication by $\ell$ injective below their middle degree $t$. Separate the inactive monomials, so every term of a surviving class has active degree at least $t$. Betti conjugation interchanges each character with its inverse, taking $e_i$ to $2-e_i$. Rational Betti reality thus forces active degree exactly $t$. This argument uses the original character basis, with rescaling only for computing the kernel. On that middle degree multiplication surjects to degree $t+1$ by the same strings. With $C_t=[z^t] (1+z+z^2)^t$ the resulting dimension bound is
 $$
- \big(C_t-[z^{t+1}](1+z+z^2)^t\big) C_{8-t} .
+ \big(C_t-[z^{t+1}] (1+z+z^2)^t\big) C_{8-t} .
 $$
 
 | Active variables $t$ | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |

@@ -1,0 +1,41 @@
+# Paying for simultaneous witnesses
+
+[Ten observations](campaign62_observations.md) · [Projection and matching code](sixtytwo/observations_boards.py) · [Results and complete plates](../artifacts/campaign62/observations_boards.json)
+
+## Ten occupied fibres cannot lift along an unused direction
+
+Consider the [linear Hamming board with fifteen positions](campaign61_observations_split.md). Each retired centre $c$ of syndrome zero sends its replacement one step in a chosen direction $i$. All seven triples of distinct labels $i,j,i+j$ must lead to retired centres from $c$. This is an incidence condition, strictly weaker than a disjoint cover. A new matching of size at most 128 has to use at least thirteen labels by LXI. **Every projection along an unused label must occupy at least eleven quotient fibres.** In particular, if two labels are missing, the test applies to both directions.
+
+### Project twice
+
+Send the unused label to 8. Pair $j,j+8$ for $j=1,\ldots,7$. A point consists of the seven-bit word $x$ of pair parities and the seven upper labels' bits $w$. The remaining bit at 8 is the parity of $w$. The word $x$ belongs to the syndrome-zero board of size sixteen. Number masks starting at the least significant bit with label 1. Choosing $r$ or $r+8$ locally requires the neighbour with $w_r$ flipped. It also requires three quotient neighbours, each with **two** lifts. For neighbour $y$ with changed bits $r,j,k$ the two displacements of $w$ are
+$$
+ \{0,e_j+e_k\}\quad\text{or}\quad\{e_r+e_j,e_r+e_k\}
+$$
+respectively. These exhaust the physical line moves.
+
+LXI already excludes nine or fewer occupied fibres. For ten, require at each $x$ a nonempty menu of $r$ for which all three quotient neighbours occur. The combined menu has size at least six. Exhaustion gives 210 sets containing zero. Applying the 168 linear relabellings on the quotient and the ten allowed translations to the first gives **all 210**. These transformations lift by fixing the eighth label. The representative and its menus are
+
+| $x$ | 0 | 7 | 25 | 30 | 42 | 45 | 51 | 75 | 76 | 82 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| $r$ | 2,4 | 3,4 | 2,5 | 3,5 | 1,6 | 6 | 6 | 1,7 | 7 | 7 |
+
+Keep only $z$, the projection of $w$ to bits $2,3,4,5$. For each of the 160 cells take an occupancy bit. Translate by a word with all pair parities zero so that $(45,0)$ occurs. Use one Boolean for each possible orientation at a cell, allowing several. Each occupied cell must use at least one, and each used orientation requires the seven projected destinations above. A cell ordinarily costs one. At 42 and 75 it costs at least two by the local flip.
+
+### The two demanded squares
+
+The vertices with a singleton menu pair up as $45,76$ and $51,82$. Each pair uses the quotient line $1,6,7$, leaving $z$ unchanged. Suppose a point in the first member uses direction 6 or 14. Its two demands at the partner differ by $e_1+e_7$. Both destinations independently need their local $e_7$ flip. This fills the square on bits 1 and 7, fixing bit 6. The reverse implication exchanges bits 6 and 7. Thus each occupied cell here costs at least **four**, with cost **eight** allowed by an extra flag.
+
+If the partner is below eight, every incoming demand must fix the **same** value of bit 6 there. Thus the original orientation bit must equal the source bit 6 plus this constant modulo two. The source cell contains a full square on bits 1 and 6. Both orientations are therefore compulsory, with at least two different source points per orientation. At each of the two remaining quotient neighbours in $0,7,25,30$, and at either of the two prescribed projected destinations, this yields two distinct physical points by translation by the same displacement. Charge at least two in each such cell. Use just one extra Boolean per destination even if many demands have that consequence. The argument in reverse and on the second pair is identical.
+
+These conditions already fail at 128. The checker gives the exact finite reduction. It uses a cardinality totalizer with repeated input literals according to these costs and CaDiCaL for unsatisfiability. This is a solver result, without an external proof transcript. The calculation relaxes the possible orientations on all larger cells and charges no further collisions. Omitting the simultaneous charges would leave the inference unsupported. If label 8 is present its own seven demands need not leave the fibre and this calculation does not apply. The unrestricted case and eleven or more cells remain open. The old independent full-footprint control still distinguishes 15 covering cubes of size 2,048 from 120 with only 1,152 covered points.
+
+## Two pinned endpoints
+
+Take the [two adjacent overfull centres](campaign61_observations_anchors.md#protecting-one-whole-neighbourhood), degree at least $d=2n-3$, with exactly four extra failing pairs beyond one private failure per client. Pin two distinct endpoint neighbourhoods. Each may contain exactly one failing pair, its designated **different** private leaf top. Allow $h$ shared leaves of degree two, the rest private. A shared leaf has one top and two different compulsory edge witnesses.
+
+With no shared leaves **20** sites are necessary and sufficient. At 19 sites the least feasible $h$ is **5**, and the smallest size with any sharing is **18**, requiring and attaining **13** shared leaves. Indeed with the two centre degrees at least $d$, the number of failed pairs is at least $8n-9-h$, against capacity $\binom{n-2}{2}+2$. Also $h$ cannot exceed the smaller number of external edges, hence at least $3d+4$ failures are required even when the degrees increase. This excludes $n\le15$.
+
+Here are the additional constraints at 16 and 17. Subtract half the respective cap at each site. A private edge witness must be a zero pair at both ends since neither ordinary client may fail. Each centre has at most five positive pairs, its own one and at most four extras. With one positive site and $b\le5$ zeros there are at most $n-1-b+\binom b2$ zero pairs. With two positives and $b\le2$ zeros there are at most $2(n-2-b)+\binom b2$. Both fall short and four positives already give six positive pairs. Hence each centre has three positive sites and zero pairs must meet them. Their union has at least five sites by the $2d-1$ distinct edge witnesses, since four sites meet only $4n-10$ pairs. Thus the two positive triangles are disjoint as pair families. They exhaust the four extras. There can be no other positive pair and every zero pair joins a maximum positive to an equal magnitude negative. The protected endpoints meet none of these edge witnesses or triangles. Five high sites among at most fifteen unprotected positions meet at most 60 pairs, too few for the $2d-1$ edges **plus six** positives at 17, and likewise at 16. The triples are therefore disjoint. Both must have all three weights maximal to reach $d$. For each, the ordinary low sites supply at most $3(n-8)$ edge witnesses. The rest require at least two eligible opposite high sites at both centres. This gives at least four common zeros on the cross rectangle, forcing four failures on the common edge, impossible as all extras are spent.
+
+For attainment centre triples are $012,345$ at weight 2. Use $-2$ at ordinary lows and the first high of the opposite centre, $-4$ elsewhere. The common edge is 03. The final two sites are protected. Fix edges 06 and 37 to tops $\{0,n-2\}$ and $\{3,n-1\}$ **before** the matching. At all three sizes choose external zero pairs as in the table generated by the checker. A shared leaf couples two of them with the same low endpoint. Require its top to meet both in that endpoint and to be strictly negative at both parents. Match the private and common tops simultaneously. A leaf has cap 26 and weights 20 at its common site, 7 at its other top site, 6 at each remaining edge site and zero elsewhere. The two 6 sites of a shared leaf create no extra failure. The archive checks every ordinary and summed edge inequality on all pairs, leaving respectively 31, 33 and 39 unused pairs including the forbidden neighbourhoods. Extending an unshared solution by a fresh $-2$ site works as in LXI with the six old high sites. Add two edges per centre to the new site with private tops meeting that site and distinct old ordinary lows.

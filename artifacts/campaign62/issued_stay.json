@@ -1,0 +1,19 @@
+{
+  "examples": [],
+  "stats": [
+    [
+      [
+        false,
+        "paths"
+      ],
+      360
+    ],
+    [
+      [
+        true,
+        "paths"
+      ],
+      840
+    ]
+  ]
+}

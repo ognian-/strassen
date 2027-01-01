@@ -1,6 +1,6 @@
 # Geometry of Context
 
-[Campaign LX](../campaign60.md) · [Studies](../campaign60_index.md) · [Study sheet](atlas/study-sheet.md) · [Original 57 lines](driver/frontier.md) · [Six investigations](../campaignR.md#six-investigations) · [58 recurring assignments for LXI](../campaign61_plan.md#recurring-assignments)
+[Campaign LXII](../campaign62.md) · [Studies](../campaign62_index.md) · [Study sheet](atlas/study-sheet.md) · [Original 57 lines](driver/frontier.md) · [Six investigations](../campaignR.md#six-investigations) · [59 recurring assignments for LXIII](../campaign63_plan.md#recurring-assignments)
 
 **What does a representation leave for its surroundings to supply, and how early is that information needed?** Use this question to choose joint discoveries across the six investigations. Each recurring line retains its own mathematical questions, evidence and standards. One subject may support many contexts. One context may be tested in several subjects. We leave the nature and existence of a single common object open.
 

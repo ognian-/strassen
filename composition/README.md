@@ -2,6 +2,13 @@
 
 **17 December 2026** · [Research overview](../README.md) · [Code and reproduction](#7-reproduce-the-campaign)
 
+[Campaign LXII](campaign62.md) asks which observations require one shared frame.
+See the [arithmetic tensor curve assessment](campaign62_atc.md),
+[Hodge detectors](campaign62_algebraic.md), [physical inventories](campaign62_issued.md),
+[59 results](campaign62.md#recurring-results), [study index](campaign62_index.md),
+[checks](sixtytwo/protocol.md), [open cases](campaign62.md#research-omissions-and-constraints)
+and [LXIII proposal](campaign63_plan.md).
+
 [Campaign LXI](campaign61.md) studies when the context of a measurement can be recovered.
 See [the signed multiplication experiments](campaign61_spinor.md),
 [the rational Hodge program](campaign61_algebraic.md), [π and Pascal heights](context/pascal/index.html),

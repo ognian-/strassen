@@ -14,6 +14,15 @@ Every campaign report from LII onward ends with a
 
 ## Read first
 
+- [Campaign LXII](composition/campaign62.md) asks when a single context can explain
+  several observations. Start with the [arithmetic tensor curve assessment](composition/campaign62_atc.md),
+  [Hodge detection and support](composition/campaign62_algebraic.md),
+  [octonion products](composition/campaign62_pivotjet.md) or
+  [Pascal moment staircase](composition/campaign62_pi.md).
+  See the [59 results](composition/campaign62.md#recurring-results),
+  [study index](composition/campaign62_index.md), [replay guide](composition/sixtytwo/protocol.md),
+  [omissions](composition/campaign62.md#research-omissions-and-constraints)
+  and [LXIII proposal](composition/campaign63_plan.md).
 - [Campaign LXI](composition/campaign61.md) asks what the context supplies.
   Try [the Pascal height experiment](composition/context/pascal/index.html)
   and compare [two quartics with identical moments](composition/campaign61_rulerinverse.md).
@@ -479,6 +488,8 @@ Every campaign report from LII onward ends with a
 
 | command | purpose |
 |---|---|
+| `python -B -m composition.campaign62 --check` | verify the LXII table inventory and both comparison lists |
+| `python -B -m composition.campaign62 --list` | list the LXII experiments available for [independent replay](composition/sixtytwo/protocol.md) |
 | `python -B -m composition.campaign61 --check` | verify the LXI table inventory and both comparison lists |
 | `python -B -m composition.campaign61 --list` | list the LXI experiments available for [independent replay](composition/sixtyone/protocol.md) |
 | `python -B -m composition.campaign60 --check` | check the LX inventory against the paired reconstruction record |

@@ -104,7 +104,7 @@ For $p=2,d=7$ and $K=x_1^j x_2^{5-j}$ the monomial of $T$ with $x_1$ exponent $i
 
 ## Two heavy coefficients on the twenty coordinates
 
-Use the [signed middle kernel](campaign61_rulermiddle.md#return-to-the-twenty-coordinates) on the twenty triples of six labels. On the first four light labels take every pair $S$. Write $i,j$ for the last two labels. Move from one heavy coefficient to the polarization
+Use the [signed middle kernel](campaign61_rulermiddle.md#return-to-the-twenty-coordinates-with-a-different-measurement) on the twenty triples of six labels. On the first four light labels take every pair $S$. Write $i,j$ for the last two labels. Move from one heavy coefficient to the polarization
 $$
  y_T=a^{[i\in T]} b^{[j\in T]}x_T,\qquad a,b>0 .
 $$
