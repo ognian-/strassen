@@ -1,0 +1,29 @@
+# LXI · Before the restricted scroll test
+
+[Plan](../lxi_hodge/scope.md) · [Historical cubic lattice](../campaign61_orbit_lattice.md) · [Existing scroll forecast](scroll.md)
+
+I have seen the declared bound of 396 from all translates of a projected linear scroll and its common-valuation count. This is a review and a return test, not a blind reconstruction. The previous calendar comparison suggests retaining only twenty translates, each indexed by a generator of a rational orbit. Price **one** common polynomial containing the resulting cycles. Test projective pullback on the torus and record the boundary cost separately. Compare the invariant twenty-address context with all thirty-three addresses. I expect choosing representatives of only a spanning set to improve 396 by allowing simultaneously two out of three phases and ten out of eleven. If a global coefficient count fails, use the actual weights, removing fixed divisors and testing base points. Reserve the alternative of changing geometric producer. Compare a different motion of the same scroll and an explicit failure of interpolation to bound the minimum over arbitrary representatives.
+
+### Before the intersection test
+
+Simple symmetric quotas recovered 395, improving to 384 by observing that the two phases above each of ten translated projected scrolls are tied along a hyperplane section. Predict a further gain from proper pair intersections in the ambient cubic. Test actual ten translated scroll projections over a good finite field (including triple intersections and the fixed locus). If pairwise degree-nine intersections are finite with no triple, apply interpolation after killing the other surfaces by one quadric per neighbor. Use cohomological intersection lengths to charge the exact overlap of two pairs of branches and choose omitted phases using the 11 by 3 grid. A second route is to vary the scroll within its determinant presentation so the required transversality can be forced while preserving its marked class.
+
+### Before the joint boundary and overlap test
+
+A field calculation found quotient dimensions nine through degree four for each pair of projected scrolls and zero in degree three for all triples of translates. The hyperplane with all coefficients one misses the intersections. A better quota at $D=19$ and $N=372$ gave 10660 candidate columns. The ten pairs of phase branches cost at most 11220 before overlaps. Proper pair intersections of distinct projected surfaces have length nine, and the two-winding scheme over that intersection should save at least twelve per pair **on average**. Even that leaves twenty missing equations. Force the five loci $y_i=y_{i+2}=0$ as bases of the linear system. The computed cost is at most 271 deleted columns, gaining 300 restrictions if the projected points impose independent conditions jointly with all pair overlaps. I predict surjectivity by degree eighteen, and the common support improvement to 372. Check it over the marked chart and use a deliberate repeated-translate failure as the control. Also try retaining the whole low-powered space and precisely tracking any remaining base jets.
+
+### Before the integral calendar test
+
+The two signed families attain the full integral lattice jointly, and one alone has index $3^5$. Can we attain it with no more than ten projected scrolls and two of three phases over each? In the cyclotomic coordinates the two chosen phases over each column are a free Eisenstein basis of the same column regardless of the choice of omitted phase. I expect at least one choice of five plus and five minus signs at ten distinct projection labels to give determinant one. If so, test the mixed intersections. Include the same-label mixed pair as a negative control because the directrix is then common. A joint simple-section result for the integral class would additionally have to pay for the ambient term. Test the cost of an extra linear factor and ways to dispose of it geometrically.
+
+### Before the ambient coordinate test
+
+There is a unimodular choice with five consecutive plus signs followed by five minus signs. For its integral correction the key question is whether any coordinate *pair* upstairs always has a positive total exponent after the restricted pullback, or has only a few violating terms. Price deleting those terms against the previous margin of nine. Exact simultaneous zeros are governed by a congruence, so the shared torus character could already impose what the marked lattice needs.
+
+### Before the coincident-label return
+
+The initial controls used the shared directrix of opposite signs at the **same** label as a warning against proper-intersection counts. It may be cheaper to preserve this coincidence deliberately. In the ruled coordinates the two additional equations produce $m^3g^2=0$, a common divisor $2H-f$ of degree five. Triple overlaps then matter. Test for unimodularity on five matched labels, check the doubled schemes and force compatible values on this divisor before accounting for any residual finite overlaps. Predict a further gain if the mixed calendar retains full rank. Compare keeping only this positive-dimensional coincidence against combining it with transverse conditions.
+
+### Before the signed phase test
+
+For the matched labels $0,2,4,6,8$ the determinant is one and finite interpolation survives off the common divisor. The resulting average-phase bound gives degree 360. The next candidate needs at least fifteen additional conditions from the forty transverse pairs, or ten if we can keep a possible embedded point in each same-label comparison. Predict that deliberate choice of omitted phases from the marked Gram entries will do this, provided the two normalized roots $C$ really match. Compare to the unmarked average and to the opposite relative orientation as controls.
