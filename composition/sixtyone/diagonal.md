@@ -19,3 +19,13 @@ Ask for a guarantee on every nonzero positive moment law on $[0,1]$. The receive
 ## Second prediction on timing
 
 Before comparing ranks, write the normalized residual as a generating polynomial evaluated at $-t$. Its coefficients are probabilities of stopping at a depth $J$. I expect each optimal distribution to extend to the next by a stay or a single advance, using the interlacing zeros. I also expect independent increments to fail after the first step, and *deterministic* simultaneous optimal polynomial answers to require all $m$ old linear readings once $m$ distinct terminal budgets must still be served. Test this with exact prefix ranks and both a fresh and a state-dependent Bernoulli update. Do not equate one randomized path to its mean.
+
+## Before varying the unit chart
+
+A possible failure of the forecast about the three pairings is specific to the swapped Hamming code. Test actual algebra automorphisms preserving the first three generators as signed axes. With the four complementary axes fixed as a set, XOR forces the three matchings to follow the first three generators under permutation. I predict all three are equivalent in the coordinate order and double. In the integral octaves swapping the first two positions of the code could leave a distinguished matching. If we may also move the complementary frame through **all** permitted unit vectors, try a half-integral change of quaternionic frame. I expect this to restore transitivity on the three induced complex structures. Return the distinction to the experiment of buying a pair before the multiplication frame is disclosed. Independently test each plane from its actual basis and the shell-vector union for higher incidence.
+
+Also close all the plane labels under transport by products of actual left and right units, before restricting to automorphisms. Expect the seven difference classes of coordinate square planes, one orbit per shape for integral octaves by pairs of root reflections, two kinds of square plane in the double. Compare this action with preserving or moving the actual algebra frame. Infer an unknown common angular displacement with both harmonics and try independent displacements as a negative control.
+
+## On seeing the identity counts
+
+The computed 63 and 28 through the identity in the octaves give exactly $9/13$ square weight. I predict universal equality of angular distributions for two unlike laws at common split heights. One law samples a plane through one known unit uniformly. The other samples all plane-vector incidences uniformly. Try reversing it at the next simultaneous split and breaking it by disclosing the identity membership or by remembering a second shared unit. Keep the angles and order fixed.
