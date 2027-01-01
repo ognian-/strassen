@@ -1,0 +1,656 @@
+[
+  {
+    "m": 5,
+    "proofs": [
+      {
+        "cert": {
+          "count": 14,
+          "gain_milli": 22709,
+          "inverse": 10,
+          "loss": 3,
+          "patterns": 108,
+          "peak_gain_loss": [
+            8,
+            12,
+            9
+          ],
+          "width": 11
+        },
+        "types": [
+          0,
+          0
+        ]
+      },
+      {
+        "cert": {
+          "count": 14,
+          "gain_milli": 38729,
+          "inverse": 17,
+          "loss": 3,
+          "patterns": 108,
+          "peak_gain_loss": [
+            7,
+            1,
+            10
+          ],
+          "width": 11
+        },
+        "types": [
+          0,
+          1
+        ]
+      },
+      {
+        "cert": {
+          "count": 14,
+          "gain_milli": 37846,
+          "inverse": 17,
+          "loss": 3,
+          "patterns": 108,
+          "peak_gain_loss": [
+            7,
+            4,
+            9
+          ],
+          "width": 11
+        },
+        "types": [
+          0,
+          2
+        ]
+      },
+      {
+        "cert": {
+          "count": 14,
+          "gain_milli": 42648,
+          "inverse": 18,
+          "loss": 3,
+          "patterns": 108,
+          "peak_gain_loss": [
+            7,
+            11,
+            10
+          ],
+          "width": 11
+        },
+        "types": [
+          0,
+          3
+        ]
+      },
+      {
+        "cert": {
+          "count": 14,
+          "gain_milli": 38729,
+          "inverse": 17,
+          "loss": 3,
+          "patterns": 108,
+          "peak_gain_loss": [
+            1,
+            7,
+            10
+          ],
+          "width": 11
+        },
+        "types": [
+          1,
+          0
+        ]
+      },
+      {
+        "cert": {
+          "count": 14,
+          "gain_milli": 23341,
+          "inverse": 10,
+          "loss": 3,
+          "patterns": 108,
+          "peak_gain_loss": [
+            3,
+            9,
+            10
+          ],
+          "width": 11
+        },
+        "types": [
+          1,
+          1
+        ]
+      },
+      {
+        "cert": {
+          "count": 14,
+          "gain_milli": 25792,
+          "inverse": 11,
+          "loss": 3,
+          "patterns": 108,
+          "peak_gain_loss": [
+            1,
+            10,
+            13
+          ],
+          "width": 11
+        },
+        "types": [
+          1,
+          2
+        ]
+      },
+      {
+        "cert": {
+          "count": 14,
+          "gain_milli": 33700,
+          "inverse": 15,
+          "loss": 3,
+          "patterns": 108,
+          "peak_gain_loss": [
+            1,
+            11,
+            10
+          ],
+          "width": 11
+        },
+        "types": [
+          1,
+          3
+        ]
+      },
+      {
+        "cert": {
+          "count": 14,
+          "gain_milli": 37846,
+          "inverse": 17,
+          "loss": 3,
+          "patterns": 108,
+          "peak_gain_loss": [
+            4,
+            7,
+            9
+          ],
+          "width": 11
+        },
+        "types": [
+          2,
+          0
+        ]
+      },
+      {
+        "cert": {
+          "count": 14,
+          "gain_milli": 25792,
+          "inverse": 11,
+          "loss": 3,
+          "patterns": 108,
+          "peak_gain_loss": [
+            10,
+            1,
+            12
+          ],
+          "width": 11
+        },
+        "types": [
+          2,
+          1
+        ]
+      },
+      {
+        "cert": {
+          "count": 14,
+          "gain_milli": 23356,
+          "inverse": 10,
+          "loss": 3,
+          "patterns": 108,
+          "peak_gain_loss": [
+            4,
+            12,
+            9
+          ],
+          "width": 11
+        },
+        "types": [
+          2,
+          2
+        ]
+      },
+      {
+        "cert": {
+          "count": 14,
+          "gain_milli": 32818,
+          "inverse": 14,
+          "loss": 3,
+          "patterns": 108,
+          "peak_gain_loss": [
+            4,
+            11,
+            9
+          ],
+          "width": 11
+        },
+        "types": [
+          2,
+          3
+        ]
+      },
+      {
+        "cert": {
+          "count": 14,
+          "gain_milli": 42648,
+          "inverse": 18,
+          "loss": 3,
+          "patterns": 108,
+          "peak_gain_loss": [
+            11,
+            7,
+            10
+          ],
+          "width": 11
+        },
+        "types": [
+          3,
+          0
+        ]
+      },
+      {
+        "cert": {
+          "count": 14,
+          "gain_milli": 33700,
+          "inverse": 15,
+          "loss": 3,
+          "patterns": 108,
+          "peak_gain_loss": [
+            11,
+            1,
+            10
+          ],
+          "width": 11
+        },
+        "types": [
+          3,
+          1
+        ]
+      },
+      {
+        "cert": {
+          "count": 14,
+          "gain_milli": 32818,
+          "inverse": 14,
+          "loss": 3,
+          "patterns": 108,
+          "peak_gain_loss": [
+            11,
+            4,
+            9
+          ],
+          "width": 11
+        },
+        "types": [
+          3,
+          2
+        ]
+      },
+      {
+        "cert": {
+          "count": 14,
+          "gain_milli": 24157,
+          "inverse": 10,
+          "loss": 3,
+          "patterns": 108,
+          "peak_gain_loss": [
+            11,
+            12,
+            9
+          ],
+          "width": 11
+        },
+        "types": [
+          3,
+          3
+        ]
+      }
+    ],
+    "second": [
+      [
+        3,
+        2
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        2
+      ]
+    ]
+  },
+  {
+    "m": 6,
+    "proofs": [
+      {
+        "cert": {
+          "count": 14,
+          "gain_milli": 23195,
+          "inverse": 10,
+          "loss": 3,
+          "patterns": 108,
+          "peak_gain_loss": [
+            8,
+            12,
+            10
+          ],
+          "width": 11
+        },
+        "types": [
+          0,
+          0
+        ]
+      },
+      {
+        "cert": {
+          "count": 14,
+          "gain_milli": 49850,
+          "inverse": 21,
+          "loss": 3,
+          "patterns": 108,
+          "peak_gain_loss": [
+            7,
+            1,
+            10
+          ],
+          "width": 11
+        },
+        "types": [
+          0,
+          1
+        ]
+      },
+      {
+        "cert": {
+          "count": 14,
+          "gain_milli": 47632,
+          "inverse": 20,
+          "loss": 3,
+          "patterns": 108,
+          "peak_gain_loss": [
+            7,
+            4,
+            9
+          ],
+          "width": 11
+        },
+        "types": [
+          0,
+          2
+        ]
+      },
+      {
+        "cert": {
+          "count": 14,
+          "gain_milli": 52251,
+          "inverse": 22,
+          "loss": 3,
+          "patterns": 108,
+          "peak_gain_loss": [
+            7,
+            11,
+            9
+          ],
+          "width": 11
+        },
+        "types": [
+          0,
+          3
+        ]
+      },
+      {
+        "cert": {
+          "count": 14,
+          "gain_milli": 49850,
+          "inverse": 21,
+          "loss": 3,
+          "patterns": 108,
+          "peak_gain_loss": [
+            1,
+            7,
+            10
+          ],
+          "width": 11
+        },
+        "types": [
+          1,
+          0
+        ]
+      },
+      {
+        "cert": {
+          "count": 14,
+          "gain_milli": 27855,
+          "inverse": 13,
+          "loss": 3,
+          "patterns": 108,
+          "peak_gain_loss": [
+            3,
+            12,
+            10
+          ],
+          "width": 11
+        },
+        "types": [
+          1,
+          1
+        ]
+      },
+      {
+        "cert": {
+          "count": 14,
+          "gain_milli": 33561,
+          "inverse": 14,
+          "loss": 3,
+          "patterns": 108,
+          "peak_gain_loss": [
+            1,
+            10,
+            13
+          ],
+          "width": 11
+        },
+        "types": [
+          1,
+          2
+        ]
+      },
+      {
+        "cert": {
+          "count": 14,
+          "gain_milli": 42144,
+          "inverse": 18,
+          "loss": 3,
+          "patterns": 108,
+          "peak_gain_loss": [
+            1,
+            11,
+            10
+          ],
+          "width": 11
+        },
+        "types": [
+          1,
+          3
+        ]
+      },
+      {
+        "cert": {
+          "count": 14,
+          "gain_milli": 47632,
+          "inverse": 20,
+          "loss": 3,
+          "patterns": 108,
+          "peak_gain_loss": [
+            4,
+            7,
+            9
+          ],
+          "width": 11
+        },
+        "types": [
+          2,
+          0
+        ]
+      },
+      {
+        "cert": {
+          "count": 14,
+          "gain_milli": 33561,
+          "inverse": 14,
+          "loss": 3,
+          "patterns": 108,
+          "peak_gain_loss": [
+            10,
+            1,
+            12
+          ],
+          "width": 11
+        },
+        "types": [
+          2,
+          1
+        ]
+      },
+      {
+        "cert": {
+          "count": 14,
+          "gain_milli": 29634,
+          "inverse": 12,
+          "loss": 3,
+          "patterns": 108,
+          "peak_gain_loss": [
+            4,
+            12,
+            9
+          ],
+          "width": 11
+        },
+        "types": [
+          2,
+          2
+        ]
+      },
+      {
+        "cert": {
+          "count": 14,
+          "gain_milli": 39927,
+          "inverse": 17,
+          "loss": 3,
+          "patterns": 108,
+          "peak_gain_loss": [
+            4,
+            11,
+            9
+          ],
+          "width": 11
+        },
+        "types": [
+          2,
+          3
+        ]
+      },
+      {
+        "cert": {
+          "count": 14,
+          "gain_milli": 52251,
+          "inverse": 22,
+          "loss": 3,
+          "patterns": 108,
+          "peak_gain_loss": [
+            11,
+            7,
+            9
+          ],
+          "width": 11
+        },
+        "types": [
+          3,
+          0
+        ]
+      },
+      {
+        "cert": {
+          "count": 14,
+          "gain_milli": 42144,
+          "inverse": 18,
+          "loss": 3,
+          "patterns": 108,
+          "peak_gain_loss": [
+            11,
+            1,
+            10
+          ],
+          "width": 11
+        },
+        "types": [
+          3,
+          1
+        ]
+      },
+      {
+        "cert": {
+          "count": 14,
+          "gain_milli": 39927,
+          "inverse": 17,
+          "loss": 3,
+          "patterns": 108,
+          "peak_gain_loss": [
+            11,
+            4,
+            9
+          ],
+          "width": 11
+        },
+        "types": [
+          3,
+          2
+        ]
+      },
+      {
+        "cert": {
+          "count": 14,
+          "gain_milli": 28928,
+          "inverse": 16,
+          "loss": 3,
+          "patterns": 108,
+          "peak_gain_loss": [
+            6,
+            12,
+            9
+          ],
+          "width": 11
+        },
+        "types": [
+          3,
+          3
+        ]
+      }
+    ],
+    "second": [
+      [
+        5,
+        4
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        5,
+        4
+      ]
+    ]
+  }
+]
