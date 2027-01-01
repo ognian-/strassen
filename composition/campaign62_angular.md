@@ -37,3 +37,20 @@ in radians for a common or independent zero. No decimal participates in the comp
 Use the [calibrated beta readings](campaign61_diagonal.md), with both channels. A literal transfer of the [minimax schedule](campaign62_pi.md) to *increments* on these laws fails completely. All chosen physical heights $2i+1$ are odd. Even the whole staircase then sees zero, at every dimension. The same schedule on a single supplied Gaussian direction can resolve a folded visit at every height. What changed is the averaging step.
 
 Now buy held **prefixes** through odd heights instead. Under the unperturbed shell law, the difference between consecutive odd prefixes isolates a single even harmonic because the odd term vanishes. Prefixes 3, 5 and 7 recover the fourth and sixth moments after beta calibration, hence the norm, mixture and the optimal origin information of LXI. In the reverse direction, height 5 already tests any proposed square weight at known norm. At the collisions above, even every prefix fails together. With only these two moments and positive error we make no full-law guarantee. Even at zero error two unmarked visits still cannot tell a shared unit from independent incidences, since their conditional angular distributions coincide. One must retain the plane or another joint mark to ask that question.
+
+## At the first error the price jumps from zero bits to unbounded
+
+[All feasible polygons](../artifacts/campaign62/law.json) · [Clipping and colouring](sixtytwo/law.py)
+
+Give an adviser only the mixture weight before either rotation or motion is chosen. The receiver later gets the exact law, together with the adviser's message. Require exact recovery of the weight at a fixed known norm. With independent laboratory zeroes, write $x\le y$ for two weights. At the respective **first** collision budgets the complete relation of possible confusion is
+\[
+ 13:\quad 2y\le 1+x,\qquad
+ 37:\quad 2y\le 1+x,\quad 2y\le5x.
+\]
+To see this retain every feasible polygon at the optimum instead of one point. There are 38 distinct interval starts in each case. Only six and two respectively admit strict change. Every retained vertex satisfies the inequalities. Conversely one polygon already contains both diagonal endpoints and the third vertex, $(0,1/2)$ or $(1/4,5/8)$. Convexity on that **one** graph supplies the entire triangle. The diagonal is automatic.
+
+All weights in $[0,1/2]$ at 13, or $[1/4,5/8]$ at 37, are pairwise confusable. Therefore even countably many messages cannot work on the continuum. This costs a whole real parameter already at first contact. The adviser may depend only on the weight, so pairwise collisions suffice for the lower bound. We have no need to posit a single observation common to the entire interval.
+
+On the grid $0,1/N,\ldots,1$ the minimum alphabet is **$1+\lfloor N/2\rfloor$ at 13 and $1+\lfloor3N/8\rfloor$ at 37**. Indeed each index $i$ has later neighbors extending to $i+d_i$, where $d_i=\lfloor(N-i)/2\rfloor$ at 13, further capped at $\lfloor3i/2\rfloor$ at 37. The right endpoints are nondecreasing. Thus an index and all its later neighbors form a clique. So do all earlier neighbors of an index together with it. Greedy colouring in increasing order costs exactly $1+\max d_i$ and provides a code, since within a colour the possible laws are disjoint.
+
+For 37 write $N=8q+r$. The continuous maximum is $3N/8$. Add $0,1,2$ respectively to $2q$ when $r$ lies in $0$–$2$, $3$–$5$, $6$–$7$. These indices attain its floor. At 13 take zero. The [tests](../test_composition62_angular.py) check finite prices independently. Under a common zero, at its own later first collision, both pure endpoints already admit the same law. Mixing their realizing movements gives **one law common to all weights**, costing all $N+1$ messages. Below each first contact a single message suffices. So the receiver that is more robust to motion can also lose more information at its own threshold.

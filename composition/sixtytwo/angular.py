@@ -89,7 +89,7 @@ def masses(m):
     return 3 * (m & 15).bit_count() - t, t
 
 
-def fits(graph, mode):
+def fits(graph, mode, *, polygon=False):
     if mode == "pure":
         poly = [(0, 1)]
     elif mode == "change":
@@ -111,6 +111,8 @@ def fits(graph, mode):
             poly = clip(poly, *h)
             if not poly or (mode == "change" and all(x == y for x, y in poly)):
                 return None
+    if polygon:
+        return sorted(set(poly))
     return max(poly, key=lambda pt: pt[1] - pt[0])
 
 

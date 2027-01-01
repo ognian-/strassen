@@ -53,3 +53,10 @@ class Angular(unittest.TestCase):
         identity = [1 << i for i in range(10)]
         self.assertIsNone(fits(identity, "change"))
         self.assertEqual(fits([1023] * 10, "change"), (0, 1))
+
+    def test_grid_prices(self):
+        path = Path(__file__).parent / "artifacts/campaign62/law.json"
+        data = json.loads(path.read_text())
+        for p, a, b in [("13", 1, 2), ("37", 3, 8)]:
+            self.assertEqual(data[p]["prices"], [1 + a * n // b for n in range(1, 65)])
+            self.assertEqual(len(data[p]["polygons"]), 6 if p == "13" else 2)

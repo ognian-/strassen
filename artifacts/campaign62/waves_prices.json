@@ -1,0 +1,49 @@
+{
+  "all_fits": [
+    5288,
+    5385
+  ],
+  "cells": {
+    "moved": 168,
+    "moved_mids": 80,
+    "moved_pairs": 43808,
+    "same": 2472,
+    "same_mids": 160,
+    "same_pairs": 645112
+  },
+  "endpoint": [
+    5280,
+    5369
+  ],
+  "extra_linear": 43640,
+  "extra_point": [
+    44081,
+    44065
+  ],
+  "nonmidpoint": [
+    1377840,
+    1377921
+  ],
+  "pair_code": [
+    [
+      -515,
+      0,
+      0
+    ],
+    [
+      173,
+      -1,
+      0
+    ],
+    [
+      -1,
+      1,
+      1
+    ]
+  ],
+  "signed_rank": [
+    686272,
+    642632,
+    729912
+  ]
+}
