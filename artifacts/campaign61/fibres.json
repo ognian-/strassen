@@ -1,0 +1,854 @@
+{
+  "bills": [
+    {
+      "2": {
+        "corrections": 7,
+        "covered": 3,
+        "independent": {
+          "best": 2,
+          "cap": 2,
+          "chosen": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "lines": 6
+        },
+        "price": 2
+      },
+      "3": {
+        "corrections": 7,
+        "covered": 3,
+        "independent": {
+          "best": 1,
+          "cap": 3,
+          "chosen": [
+            [
+              1,
+              0
+            ]
+          ],
+          "lines": 4
+        },
+        "price": 1
+      },
+      "e": 1
+    },
+    {
+      "2": {
+        "corrections": 61,
+        "covered": 9,
+        "independent": {
+          "best": 3,
+          "cap": 3,
+          "chosen": [
+            [
+              6,
+              0
+            ],
+            [
+              8,
+              2
+            ],
+            [
+              7,
+              8
+            ]
+          ],
+          "lines": 30
+        },
+        "price": 3
+      },
+      "3": {
+        "corrections": 61,
+        "covered": 9,
+        "independent": {
+          "best": 3,
+          "cap": 3,
+          "chosen": [
+            [
+              6,
+              0
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              6,
+              5
+            ]
+          ],
+          "lines": 21
+        },
+        "price": 3
+      },
+      "e": 2
+    },
+    {
+      "2": {
+        "corrections": 547,
+        "covered": 27,
+        "independent": {
+          "best": 6,
+          "cap": 6,
+          "chosen": [
+            [
+              18,
+              0
+            ],
+            [
+              20,
+              8
+            ],
+            [
+              19,
+              20
+            ],
+            [
+              18,
+              9
+            ],
+            [
+              20,
+              17
+            ],
+            [
+              19,
+              11
+            ]
+          ],
+          "lines": 261
+        },
+        "price": 6
+      },
+      "3": {
+        "corrections": 547,
+        "covered": 27,
+        "independent": {
+          "best": 3,
+          "cap": 9,
+          "chosen": [
+            [
+              18,
+              0
+            ],
+            [
+              21,
+              7
+            ],
+            [
+              21,
+              20
+            ]
+          ],
+          "lines": 120
+        },
+        "price": 3
+      },
+      "e": 3
+    },
+    {
+      "2": {
+        "corrections": 4921,
+        "covered": 81,
+        "price": 9
+      },
+      "3": {
+        "corrections": 4921,
+        "covered": 81,
+        "price": 5
+      },
+      "e": 4
+    },
+    {
+      "2": {
+        "covered": 243,
+        "price": 18
+      },
+      "3": {
+        "covered": 243,
+        "price": 9
+      },
+      "e": 5
+    },
+    {
+      "2": {
+        "covered": 729,
+        "price": 27
+      },
+      "3": {
+        "covered": 729,
+        "price": 15
+      },
+      "e": 6
+    },
+    {
+      "2": {
+        "price": 54
+      },
+      "3": {
+        "price": 23
+      },
+      "e": 7
+    },
+    {
+      "2": {
+        "price": 81
+      },
+      "3": {
+        "price": 45
+      },
+      "e": 8
+    },
+    {
+      "2": {
+        "price": 162
+      },
+      "3": {
+        "price": 69
+      },
+      "e": 9
+    }
+  ],
+  "populations": {
+    "fixed": {
+      "grid": {
+        "complete": 9,
+        "grid": [
+          0,
+          2,
+          5,
+          7,
+          6,
+          10,
+          35,
+          31,
+          30
+        ],
+        "laws": [
+          {
+            "changed": 0,
+            "joint": true
+          },
+          {
+            "changed": 9,
+            "joint": false
+          },
+          {
+            "changed": 9,
+            "joint": false
+          }
+        ],
+        "second_minus_third": 0,
+        "victim": 1
+      },
+      "swaps": {
+        "2/2": {
+          "counts": {
+            "changed": 16128,
+            "margins": 16128,
+            "outside": 990720,
+            "same": 7092
+          },
+          "examples": {
+            "margins": [
+              0,
+              1,
+              2,
+              1
+            ]
+          }
+        },
+        "2/3": {
+          "counts": {
+            "changed": 17496,
+            "joint": 1368,
+            "margins": 16128,
+            "outside": 696672,
+            "retained": 1368,
+            "same": 5724
+          },
+          "examples": {
+            "joint": [
+              0,
+              5,
+              1,
+              1
+            ],
+            "margins": [
+              0,
+              1,
+              2,
+              2
+            ]
+          }
+        },
+        "3/2": {
+          "counts": {
+            "changed": 19008,
+            "margins": 19008,
+            "outside": 539136,
+            "same": 4212
+          },
+          "examples": {
+            "margins": [
+              0,
+              1,
+              2,
+              1
+            ]
+          }
+        },
+        "3/3": {
+          "counts": {
+            "changed": 20088,
+            "joint": 1080,
+            "margins": 19008,
+            "outside": 244296,
+            "retained": 1080,
+            "same": 3132
+          },
+          "examples": {
+            "joint": [
+              0,
+              5,
+              1,
+              1
+            ],
+            "margins": [
+              0,
+              1,
+              5,
+              1
+            ]
+          }
+        }
+      }
+    },
+    "middle": {
+      "grid": {
+        "complete": 7,
+        "grid": [
+          0,
+          4,
+          2,
+          5,
+          13,
+          8,
+          7,
+          11,
+          6
+        ],
+        "laws": [
+          {
+            "changed": 0,
+            "joint": true
+          },
+          {
+            "changed": 9,
+            "joint": false
+          },
+          {
+            "changed": 9,
+            "joint": false
+          }
+        ],
+        "second_minus_third": 1,
+        "victim": 3
+      },
+      "swaps": {
+        "2/2": {
+          "counts": {
+            "changed": 144,
+            "margins": 144,
+            "outside": 480,
+            "same": 46
+          },
+          "examples": {
+            "margins": [
+              0,
+              4,
+              9,
+              1
+            ]
+          }
+        },
+        "2/3": {
+          "counts": {
+            "changed": 156,
+            "joint": 12,
+            "margins": 120,
+            "outside": 408,
+            "retained": 12,
+            "same": 34
+          },
+          "examples": {
+            "joint": [
+              4,
+              10,
+              15,
+              1
+            ],
+            "margins": [
+              0,
+              4,
+              10,
+              1
+            ]
+          }
+        },
+        "3/2": {
+          "counts": {
+            "changed": 168,
+            "margins": 144,
+            "outside": 320,
+            "same": 22
+          },
+          "examples": {
+            "margins": [
+              0,
+              2,
+              3,
+              1
+            ]
+          }
+        },
+        "3/3": {
+          "counts": {
+            "changed": 180,
+            "joint": 8,
+            "margins": 104,
+            "outside": 240,
+            "retained": 12,
+            "same": 10
+          },
+          "examples": {
+            "joint": [
+              2,
+              3,
+              17,
+              1
+            ],
+            "margins": [
+              0,
+              2,
+              3,
+              1
+            ]
+          }
+        },
+        "4/2": {
+          "counts": {
+            "changed": 180,
+            "margins": 108,
+            "outside": 180,
+            "same": 10
+          },
+          "examples": {
+            "margins": [
+              0,
+              1,
+              18,
+              1
+            ]
+          }
+        },
+        "4/3": {
+          "counts": {
+            "changed": 189,
+            "margins": 72,
+            "outside": 108,
+            "retained": 9,
+            "same": 1
+          },
+          "examples": {
+            "margins": [
+              0,
+              1,
+              18,
+              1
+            ]
+          }
+        },
+        "5/2": {
+          "counts": {
+            "changed": 180,
+            "outside": 0,
+            "same": 10
+          },
+          "examples": {}
+        },
+        "5/3": {
+          "counts": {
+            "changed": 190,
+            "outside": 0,
+            "retained": 10
+          },
+          "examples": {}
+        }
+      }
+    },
+    "planar": {
+      "grid": {
+        "complete": 9,
+        "grid": [
+          10,
+          16,
+          2,
+          0,
+          23,
+          9,
+          5,
+          7,
+          1
+        ],
+        "laws": [
+          {
+            "changed": 0,
+            "joint": true
+          },
+          {
+            "changed": 9,
+            "joint": false
+          },
+          {
+            "changed": 9,
+            "joint": false
+          }
+        ],
+        "second_minus_third": 0,
+        "victim": 3
+      },
+      "swaps": {
+        "2/2": {
+          "counts": {
+            "changed": 6457,
+            "joint": 694,
+            "margins": 5763,
+            "outside": 186698,
+            "retained": 694,
+            "same": 2189
+          },
+          "examples": {
+            "joint": [
+              0,
+              6,
+              9,
+              1
+            ],
+            "margins": [
+              0,
+              1,
+              16,
+              1
+            ]
+          }
+        },
+        "2/3": {
+          "counts": {
+            "changed": 7697,
+            "joint": 1934,
+            "margins": 5763,
+            "outside": 166309,
+            "retained": 1934,
+            "same": 949
+          },
+          "examples": {
+            "joint": [
+              0,
+              9,
+              3,
+              1
+            ],
+            "margins": [
+              0,
+              1,
+              22,
+              1
+            ]
+          }
+        },
+        "3/2": {
+          "counts": {
+            "changed": 7582,
+            "joint": 291,
+            "margins": 7291,
+            "outside": 119738,
+            "retained": 291,
+            "same": 1064
+          },
+          "examples": {
+            "joint": [
+              0,
+              36,
+              1,
+              1
+            ],
+            "margins": [
+              0,
+              1,
+              16,
+              1
+            ]
+          }
+        },
+        "3/3": {
+          "counts": {
+            "changed": 8323,
+            "joint": 1032,
+            "margins": 7291,
+            "outside": 70225,
+            "retained": 1032,
+            "same": 323
+          },
+          "examples": {
+            "joint": [
+              0,
+              9,
+              3,
+              1
+            ],
+            "margins": [
+              0,
+              1,
+              7,
+              1
+            ]
+          }
+        },
+        "4/2": {
+          "counts": {
+            "changed": 8141,
+            "joint": 105,
+            "margins": 8036,
+            "outside": 66285,
+            "retained": 105,
+            "same": 505
+          },
+          "examples": {
+            "joint": [
+              0,
+              62,
+              43,
+              1
+            ],
+            "margins": [
+              0,
+              1,
+              16,
+              1
+            ]
+          }
+        },
+        "4/3": {
+          "counts": {
+            "changed": 8536,
+            "joint": 500,
+            "margins": 8020,
+            "outside": 26265,
+            "retained": 500,
+            "same": 110
+          },
+          "examples": {
+            "joint": [
+              0,
+              30,
+              58,
+              1
+            ],
+            "margins": [
+              0,
+              1,
+              33,
+              2
+            ]
+          }
+        },
+        "5/2": {
+          "counts": {
+            "changed": 8415,
+            "joint": 39,
+            "margins": 8376,
+            "outside": 34518,
+            "retained": 39,
+            "same": 231
+          },
+          "examples": {
+            "joint": [
+              0,
+              63,
+              4,
+              1
+            ],
+            "margins": [
+              0,
+              1,
+              16,
+              1
+            ]
+          }
+        },
+        "5/3": {
+          "counts": {
+            "changed": 8606,
+            "joint": 141,
+            "margins": 5346,
+            "outside": 9089,
+            "retained": 230,
+            "same": 40
+          },
+          "examples": {
+            "joint": [
+              0,
+              30,
+              58,
+              1
+            ],
+            "margins": [
+              0,
+              2,
+              40,
+              2
+            ]
+          }
+        }
+      }
+    },
+    "tour": {
+      "grid": {
+        "complete": 9,
+        "grid": [
+          0,
+          2,
+          5,
+          7,
+          6,
+          10,
+          35,
+          31,
+          30
+        ],
+        "laws": [
+          {
+            "changed": 0,
+            "joint": true
+          },
+          {
+            "changed": 9,
+            "joint": false
+          },
+          {
+            "changed": 9,
+            "joint": false
+          }
+        ],
+        "second_minus_third": 0,
+        "victim": 1
+      },
+      "swaps": {
+        "2/2": {
+          "counts": {
+            "changed": 16128,
+            "margins": 16128,
+            "outside": 990720,
+            "same": 7092
+          },
+          "examples": {
+            "margins": [
+              0,
+              1,
+              2,
+              1
+            ]
+          }
+        },
+        "2/3": {
+          "counts": {
+            "changed": 17496,
+            "joint": 1368,
+            "margins": 16128,
+            "outside": 696672,
+            "retained": 1368,
+            "same": 5724
+          },
+          "examples": {
+            "joint": [
+              0,
+              5,
+              1,
+              1
+            ],
+            "margins": [
+              0,
+              1,
+              2,
+              2
+            ]
+          }
+        },
+        "3/2": {
+          "counts": {
+            "changed": 19328,
+            "margins": 19328,
+            "outside": 528768,
+            "same": 3892
+          },
+          "examples": {
+            "margins": [
+              0,
+              1,
+              2,
+              1
+            ]
+          }
+        },
+        "3/3": {
+          "counts": {
+            "changed": 20408,
+            "joint": 1080,
+            "margins": 19328,
+            "outside": 229704,
+            "retained": 1080,
+            "same": 2812
+          },
+          "examples": {
+            "joint": [
+              0,
+              5,
+              2,
+              1
+            ],
+            "margins": [
+              0,
+              1,
+              2,
+              2
+            ]
+          }
+        }
+      }
+    }
+  },
+  "prefix": {
+    "covers": {
+      "1": 48
+    },
+    "maximum": 8,
+    "need": 9,
+    "sets": 30,
+    "widths": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      5
+    ]
+  }
+}
