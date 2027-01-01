@@ -1,0 +1,152 @@
+[
+  {
+    "cosine": [
+      168,
+      16
+    ],
+    "degrees": "9.89609064",
+    "independent_zeroes": false,
+    "p": 13,
+    "q": 13,
+    "test": "pure",
+    "weights": [
+      "0",
+      "1"
+    ]
+  },
+  {
+    "cosine": [
+      14720,
+      10752
+    ],
+    "degrees": "9.89609064",
+    "independent_zeroes": true,
+    "p": 13,
+    "q": 13,
+    "test": "pure",
+    "weights": [
+      "0",
+      "1"
+    ]
+  },
+  {
+    "cosine": [
+      168,
+      16
+    ],
+    "degrees": "9.89609064",
+    "independent_zeroes": false,
+    "p": 13,
+    "q": 13,
+    "test": "change",
+    "weights": [
+      "0",
+      "1"
+    ]
+  },
+  {
+    "cosine": [
+      36608,
+      0
+    ],
+    "degrees": "8.05105688",
+    "independent_zeroes": true,
+    "p": 13,
+    "q": 13,
+    "test": "change",
+    "weights": [
+      "0",
+      "1/2"
+    ]
+  },
+  {
+    "cosine": [
+      80,
+      192
+    ],
+    "degrees": "22.91133692",
+    "independent_zeroes": false,
+    "p": 37,
+    "q": 37,
+    "test": "pure",
+    "weights": [
+      "0",
+      "1"
+    ]
+  },
+  {
+    "cosine": [
+      112128,
+      31360
+    ],
+    "degrees": "15.41133692",
+    "independent_zeroes": true,
+    "p": 37,
+    "q": 37,
+    "test": "pure",
+    "weights": [
+      "0",
+      "1"
+    ]
+  },
+  {
+    "cosine": [
+      80,
+      192
+    ],
+    "degrees": "22.91133692",
+    "independent_zeroes": false,
+    "p": 37,
+    "q": 37,
+    "test": "change",
+    "weights": [
+      "0",
+      "1"
+    ]
+  },
+  {
+    "cosine": [
+      47360,
+      113664
+    ],
+    "degrees": "11.45566846",
+    "independent_zeroes": true,
+    "p": 37,
+    "q": 37,
+    "test": "change",
+    "weights": [
+      "1/4",
+      "5/8"
+    ]
+  },
+  {
+    "cosine": [
+      344,
+      0
+    ],
+    "degrees": "5.69355490",
+    "independent_zeroes": false,
+    "p": 13,
+    "q": 37,
+    "test": "norm",
+    "weights": [
+      "0",
+      "0"
+    ]
+  },
+  {
+    "cosine": [
+      122880,
+      0
+    ],
+    "degrees": "0.92380513",
+    "independent_zeroes": true,
+    "p": 13,
+    "q": 37,
+    "test": "norm",
+    "weights": [
+      "1",
+      "1"
+    ]
+  }
+]
