@@ -27,18 +27,18 @@ Remove any common monomial from the $y$ terms, so that each $\lambda$ coordinate
         11 n+\sum_i r_i\le k .
 \]
 
-Here $r_5=0$ since $\min\lambda_5=0$, so we work on the first five slots. We have $rW\ge0$. Indeed $\lambda B+r$ is nonnegative for each term, so $33\lambda+rW\ge0$, with some $\lambda_i=0$ for every $i$. It would be unsafe to keep an upper bound of 32 on $(rW)_i$ after dividing out the common monomial. The initial pilot tried this extra cutoff. Removing it admits 115 more possible offsets in degree two and 25 more in degree three at the indicated step, without producing a new dependence.
+Here $r_5=0$ since $\min\lambda_5=0$, so we work on the first five slots. We have $rW\ge0$. Indeed $\lambda B+r$ is nonnegative for each term, so $33\lambda+rW\ge0$, with some $\lambda_i=0$ for every $i$. It would be unsafe to keep an upper bound of 32 on $(rW)_i$ after dividing out the common monomial. The pilot used both an unnecessary upper cutoff and the wrong cyclic neighbor. Removing only the upper bound did not repair the latter error. For example $(1,16,-8,4,-2)W$ on the first five entries is $(0,33,0,0,0)$ and using the next instead of previous coordinate would incorrectly drop this offset. The [regression test](../test_composition61_single.py) multiplies the actual matrix. The final search omits both filters entirely. It checks $2r_j+r_{j-1}\ge0$ only as a consequence after retaining a family.
 
 ## A finite search with a characteristic-zero conclusion
 
-Take all monomials of degree $n$ and last exponent at most two. Associate to each the first five entries of $-\lambda B$. Generate the closure under coordinatewise maximum by traversing the list once, retaining past maxima, adjoining the new vector and taking its maximum with each past maximum. Discard a maximum permanently if its sum exceeds $51-11n$, since further joins can only increase the sum. Do **not** prune by the sign of $rW$ until the list is complete. At the end retain $rW\ge0$. At each retained $r$ test the entire family with $-\lambda B\le r$. Drop singleton families and those with a common variable. If there was an actual common-free support in the family, the full family is common-free as well.
+Take all monomials of degree $n$ and last exponent at most two. Associate to each the first five entries of $-\lambda B$. Generate the closure under coordinatewise maximum by traversing the list once, retaining past maxima, adjoining the new vector and taking its maximum with each past maximum. Discard a maximum permanently if its sum exceeds $51-11n$, since further joins can only increase the sum. Use no sign pruning. At each retained $r$ test the entire family with $-\lambda B\le r$. Drop singleton families and those with a common variable. If there was an actual common-free support in the family, the full family is common-free as well.
 
-| Degree on the cubic | Maxima under cost cap | After sign test | Largest tested family | Dependent families per sign |
+| Degree on the cubic | Maxima under cost cap | Families tested | Largest tested family | Dependent families per sign |
 |---|---:|---:|---:|---:|
-| 1 | 52 | 47 | 6 | 1 |
-| 2 | 1,537 | 1,072 | 8 | 0 |
-| 3 | 10,586 | 1,796 | 11 | 0 |
-| 4 | 38,421 | 211 | 9 | 0 |
+| 1 | 52 | 46 | 6 | 1 |
+| 2 | 1,537 | 1,286 | 8 | 0 |
+| 3 | 10,586 | 3,701 | 11 | 0 |
+| 4 | 38,421 | 550 | 9 | 0 |
 
 Use the parametrization in the [scroll calculation](campaign61_scroll_surface.md). Set the first ruling coordinate and $g$ to one, let the other ruling coordinate run through $0,\ldots,8$, and $z$ through $0,\ldots,4$. Evaluate the listed monomials at all 45 points and reduce at $\xi\mapsto79$ in $\mathbf F_{331}$ and $C\mapsto80$. We divide the last coordinate by $\theta$ before evaluation. Column scaling cannot change rank. The [field calculation](campaign61_scroll_period.md) gives $C$ of degree two over the cyclotomic field, so the checked equation for its chosen reduction suffices. All denominators in the evaluation are units at this place. A full-column minor modulo 331 remains nonzero in characteristic zero and after any complex specialization by a field embedding. Thus these tests exclude **complex** relations, without inferring an exact dependence from a deficient modular rank. The lone exception is the six linear terms. Here the exact hyperplane $w=\theta x$ supplies the relation and the nonzero minor proves uniqueness. This test is performed separately at both values of $\epsilon$.
 

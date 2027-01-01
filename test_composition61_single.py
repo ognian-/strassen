@@ -32,20 +32,19 @@ class Single(unittest.TestCase):
 
     def test_offsets(self):
         cols = profiles(1)
-        _, eligible = chambers(1, cols)
+        eligible = chambers(1, cols)
         actual = {
             tuple(map(max, zip(*a, strict=True)))
             for k in range(1, 7)
             for a in itertools.combinations(cols.values(), k)
         }
-        self.assertEqual(
-            set(eligible),
-            {
-                t
-                for t in actual
-                if all(2 * t[j] + t[(j + 1) % 5] >= 0 for j in range(5))
-            },
-        )
+        self.assertEqual(set(eligible), actual)
+        t = (1, 16, -8, 4, -2)
+        self.assertIn(t, chambers(2, profiles(2)))
+        W = Matrix(5, 5, lambda i, j: 2 * int(i == j) + int(j == (i + 1) % 5))
+        self.assertEqual(list(Matrix([t]) * W), [0, 33, 0, 0, 0])
+        assert all(2 * t[j] + t[j - 1] >= 0 for j in range(5))
+        self.assertLess(2 * t[2] + t[3], 0)
         m = tuple(map(max, zip(*cols.values(), strict=True)))
         self.assertEqual(sum(m) + 11, 51)
         self.assertIn(
@@ -67,7 +66,7 @@ class Single(unittest.TestCase):
     def test_retained(self):
         p = Path(__file__).parent / "artifacts/campaign61/single.json"
         out = json.loads(p.read_bytes())
-        self.assertEqual([o["candidates"] for o in out.values()], [47, 1072, 1796, 211])
+        self.assertEqual([o["candidates"] for o in out.values()], [46, 1286, 3701, 550])
         self.assertEqual(
             [b[:3] for o in out.values() for b in o["loss"]], [[51, [8] * 5, [1, 1]]]
         )

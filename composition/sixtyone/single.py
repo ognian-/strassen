@@ -22,17 +22,13 @@ def profiles(n):
     }
 
 
-def box(t):
-    return all(0 <= 2 * a + b for a, b in zip(t, t[1:] + t[:1], strict=True))
-
-
 def chambers(n, cols, limit=51):
     s = set()
     for e in cols.values():
         new = {tuple(map(max, u, e)) for u in s}
         new.add(e)
         s.update(z for z in new if sum(z) <= limit - 11 * n)
-    return len(s), sorted(t for t in s if box(t))
+    return sorted(s)
 
 
 def points(sign):
@@ -73,7 +69,7 @@ def deficit(matrix):
 
 def check(n):
     columns = profiles(n)
-    size, tests = chambers(n, columns)
+    tests = chambers(n, columns)
     a = np.array(list(columns))
     u = np.array(list(columns.values()))
     M = [evaluation(columns, s) for s in [1, -1]]
@@ -83,11 +79,17 @@ def check(n):
         b = np.all(u <= t, axis=1)
         if b.sum() < 2 or a[b].min(axis=0).any():
             continue
+        assert all(2 * t[i] + t[i - 1] >= 0 for i in range(5))
         loss = [deficit(m[b]) for m in M]
         hist[int(b.sum())] += 1
         if any(loss):
             bad.append((11 * n + sum(t), t, loss, a[b].tolist()))
-    return {"size": size, "candidates": len(tests), "widths": hist, "loss": bad}
+    return {
+        "size": len(tests),
+        "candidates": sum(hist.values()),
+        "widths": hist,
+        "loss": bad,
+    }
 
 
 def run():
