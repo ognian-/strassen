@@ -1,0 +1,16 @@
+# LXIII · When one commitment has to cover the next two dates
+
+[LXII](campaign62_choices.md) · [Plan](campaign63_plan.md)
+
+1. Two invisible changes on disjoint intervals should behave as two erased bits on a graph whose vertices are intervals. I predict that a fixed pair of binary checksums fails on long paths. Test linear codes and arbitrary flags against the same ordered trees before buying information on a supplier.
+2. The six-change $(3,3,2)$ shape might still fail. Try to close the unrestricted bill by a smaller hard subproblem preserving the honest depth. Test the previous successful shape and do not infer a 16 from passing only an honest test. On calendars split an even run into two odd runs, keeping premium on every adjacency. I expect the sign rule to fail because one spare middle becomes mobile.
+3. Three replacement names should require the multiplicities of repeats at the cheap exposed tariff. Test order, multiset and support with the same initial list and the same final robust read. Compare compulsory change.
+4. For ternary offsets try a template linear in the number of copies. Look for an invariant schedule rather than using independent derivatives for repeated occurrences. Compare folded rank against unrestricted rank on one word with a common nonzero continuation.
+5. On 538 protect a physical prefix before either of two successive losses, using the same protection at both dates. I expect label 61 to remain preferable but one reservation may be insufficient. Preserve separate physical spellings and the date-43 price 58.
+6. On the signed instruments use the first sign to choose between different orders for later purchases. Test the same fixed loss and rent as LXII against the same held and exceptional charts, both orientations. I expect the blank signal to remain informative and a change of order to help only in the held population.
+7. Make one inverse free with the choice made before seeing the next bill. I expect an observation conflict even where every fully named word lifts. Test full resets, repeated words, legal visits and the two shortest deletions of 539.
+8. Repeat one marked date and price a fixed common unordered polarity for 506 and 538, then retain only the time class of the duplicate. I expect one copy to fail. Check the actual neighboring instructions and the first forced decision.
+9. Requiring all prefix charges to agree may cut off sharing before the old $L-23$ threshold. Test both neighboring and widely separated dispatch horizons, retaining cap, peak and each charge.
+10. On 538 the two cheapest prefixes may be forced through different signed payments after seven moves. Seek a short obstruction using one optimal graph at a time. Try two simultaneous old actions moved across touching calls. Preserve the overlap and disjoint filters, exact signed balances, and charge full execution for any claimed improvement.
+
+After the two ternary trials there are two remaining gaps among 2–15. At 12 and 14 the earlier search consumed most of its rank budget inside one template even though the same failing suffix could recur many times. I predict at least one gap closes if that budget is split across distinct templates. Spend at most 18 full rank tests on any template. Keep the failed results if this also misses.

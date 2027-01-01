@@ -1,0 +1,30 @@
+# A damaged command and a fully revealed price
+
+[Forecast](campaign63_rightsets_predictions.md) · [Earlier accepted receipts and exact history model](campaign62_rightsets_receipt.md) · [Channel and release replay](sixtythree/rightsets_signal.py) · [All words and receipts](../artifacts/campaign63/rightsets_signal.json)
+
+## The protected donor
+
+Keep all 110 advice placements, each granting two blind dates $i,j$ for the persistent inversions, the original consultations and either destination 17 or 18. After accepting a possibly damaged five-bit word the receiver orders an actuator to donate one of the nine protected dates in $6,\ldots,16$. The actuator has no access to the advice word. Require the selected date to work for **all** candidates of that receipt, preserving its original consultation schedule even in the shared-fault experiment. Only the return instruction is decoded here. With no damage to it, one bit suffices and is necessary by the [two-donor result](campaign62_rightsets_receipt.md#two-protected-sources-suffice-after-any-accepted-receipt).
+
+| Placements | Persistent consultations | One unknown command substitution | One announced command erasure | Erasure sharing one error with the advice |
+|---:|---|---:|---:|---:|
+|44|2|2|2|1|
+|66|3 to 5|3|2|2|
+
+The substitution column holds both for an independent command fault and for sharing one total bit fault across advice and command. Neither sharing convention changes the separate persistent inversions. The old transient shared-inversion experiment with fixed dates 11 and 18 is separate.
+
+For a receipt $r$ take all advice indices within distance one, in date order. All but the last form $F_r$, the compulsory consultation dates, so every donor outside $F_r$ is safe. For every placement the union of these sets covers all nine dates. Color each possible received command by its donor. A single substitution or none reaches both vertices when length one, three of four vertices when length two. For two bits a valid instruction exists precisely when at most one vertex color belongs to $F_r$, counting multiplicities. Indeed the three-point balls are the complements of individual vertices. Enumerate multisets of up to four labels, keeping actual multiplicities. For the shared budget a receipt outside the sent alphabet has spent the fault and need only leave one usable vertex. These conditions do not depend on vertex ordering, so sorted palettes suffice. Replay the chosen commands against every allowed corruption. Three copies of the old one-bit choice always suffice.
+
+When the return erasure is independent, a silent length-one command would need a universal donor. Repetition in two positions suffices. Under sharing, the compulsory sets from clean advice words cover eight of nine in the first group and all nine in the second. Use the extra donor as the erased output for the first group and either member of a covering pair for undamaged commands. A zero-length command still fails.
+
+**Withholding the destination from the actuator costs exactly five positions under an independent substitution.** A received word determines both the destination and a donor. With four bits, fix a transmission for destination 17. All transmissions for 18 are at distance at least three, hence in the radius-one ball about its complement. That complement would be a common received word needing a universal donor. Padding excludes shorter lengths. Assign the two donors at each destination to the four length-five words with decimal values $0,28,19,15$. They have mutual distance at least three. This lower bound does not require the actuator to choose a donor fixed in advance for either destination.
+
+## No quote partition can reduce eight to seven
+
+Replay both updates and loss handling on all 144 schedules of the [reactive service](campaign61_rightsets_service.md). Keep collateral four, fees $1,2,3,6$, and the compulsory final purchase before repayment when affordable. Disclose a predeclared partition cell on the fee *before* declaring release from the third paid validation onward. If the operator waits, follow the original history and allow the next quote to be fresh. For each of the fifteen partitions the minimum permanent grant remains **eight**. The first gross faces remain eight on actual validation promises and nine on the posted ceiling. Stride one and unit charges retain their zero-grant controls.
+
+Indeed the 72 edited histories have net $e=-1$ at the third opportunity counted from the start of validation, and all later paid validations have $e\le-9$. Reaching the third already requires at least face eight for a common face. Quote three forces the purchase and grant $4+3-e=8$ there. Waiting or increasing the face cannot help. This already holds for the constant quote three even with its entire future disclosed. Quiet paths at face nine with quote six would require nine at that date. Waiting once as in LXII works. The program enumerates partitions and releases at the first reached date where every quote in the current cell fits the eight-unit grant. Each rule uses only present information, and any histories still indistinguishable take the same action.
+
+If the supplier can instead **remove** exactly one fee in advance, the unique deletion giving a grant of seven is three, under either face convention. The edited path with fee two forces at least seven. The original quiet path works on the reduced alphabet with face eight, or by waiting once under posted nine. The archive prices all fifteen nonempty restrictions. The change in legality and the change in observation are independently testable.
+
+The hidden [walk inventory](campaign63_issued.md) suggested testing whole palettes of actions on overlapping possible states. Here the two-bit threshold is a ball of three possible outputs, whereas the edited quote already forbids every release date at grant seven even after full disclosure. A converse test would allow the actuator to observe the erasure flag *before* the sender commits, then carry that order to the quote service by allowing one cancellation of a named final purchase.

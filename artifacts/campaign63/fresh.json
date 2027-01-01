@@ -1,0 +1,21 @@
+{
+  "direct": {
+    "matching_rank": 14,
+    "ord7": 50,
+    "pairs": 28,
+    "transversals": 105,
+    "vertices": 7
+  },
+  "retire": [
+    [
+      1,
+      47,
+      "4137",
+      [
+        0,
+        6,
+        56
+      ]
+    ]
+  ]
+}

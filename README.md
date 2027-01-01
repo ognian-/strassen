@@ -14,6 +14,15 @@ Every campaign report from LII onward ends with a
 
 ## Read first
 
+- [Campaign LXIII](composition/campaign63.md) tests when local answers can share one
+  rule. Start with the [priced curve readings](composition/campaign63_marks.md),
+  [carry sections on several circles](composition/campaign63_sharedangle.md),
+  [eleven hyperplanes](composition/campaign63_quartic.md) or
+  [adaptive Pascal heights](composition/campaign63_pascal.md).
+  See the [59 results](composition/campaign63.md#recurring-results),
+  [study index](composition/campaign63_index.md), [replay guide](composition/sixtythree/protocol.md),
+  [omissions](composition/campaign63.md#research-omissions-and-constraints)
+  and [LXIV proposal](composition/campaign64_plan.md).
 - [Campaign LXII](composition/campaign62.md) asks when a single context can explain
   several observations. Start with the [arithmetic tensor curve assessment](composition/campaign62_atc.md),
   [Hodge detection and support](composition/campaign62_algebraic.md),

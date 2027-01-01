@@ -2,6 +2,12 @@
 
 **17 December 2026** · [Research overview](../README.md) · [Code and reproduction](#7-reproduce-the-campaign)
 
+[Campaign LXIII](campaign63.md) tests when one installation can serve every observation.
+See the [seven readings](campaign63_marks.md), [guarded Strassen products](campaign63_guards.md),
+[arithmetic and real measurements](campaign63_strata.md), [59 results](campaign63.md#recurring-results),
+[study index](campaign63_index.md), [checks](sixtythree/protocol.md),
+[open cases](campaign63.md#research-omissions-and-constraints) and [LXIV proposal](campaign64_plan.md).
+
 [Campaign LXII](campaign62.md) asks which observations require one shared frame.
 See the [arithmetic tensor curve assessment](campaign62_atc.md),
 [Hodge detectors](campaign62_algebraic.md), [physical inventories](campaign62_issued.md),

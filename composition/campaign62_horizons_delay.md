@@ -1,5 +1,7 @@
 # The exact deadline beyond four-column packing
 
+> **Proof update in LXIII, 1 January 2027.** The [revised variation argument](campaign63_horizons_delay.md#three-menus-at-every-later-delay) repairs the use of balanced prefix columns in the earlier bound. The four-menu prices here stand.
+
 [Predictions](campaign62_horizons_predictions.md) · [LXI lower bound](campaign61_horizons_delay.md) · [Constructor](sixtytwo/horizons_delay.py) · [Tests](../artifacts/campaign62/horizons_delay.json)
 
 ## Four menus, two chart bits, every delay

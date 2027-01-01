@@ -1,5 +1,7 @@
 # How far can one more column move the delivery price?
 
+> **Correction in LXIII, 1 January 2027.** The three-menu parity term below is false in general. At distance ten with delay two the optimum is four. See the [corrected formula and proof](campaign63_horizons_delay.md#three-menus-at-every-later-delay). The original argument assumed balanced cuts where a one-to-three split was possible.
+
 [Earliest-date calculation](campaign61_horizons_cyclic.md#the-earliest-menu-deadline) · [Predictions](sixtyone/horizons.md) · [Small exceptions](sixtyone/horizons_delay.py) · [Evidence](../artifacts/campaign61/horizons_delay.json) · [Array checks](../test_composition61_horizons.py)
 
 There are three or four installed menu indices and four chart values at each index. Damage requires distance $d$ between indices at the **prefix** and distance $d$ between charts inside each index on the **whole** record. Give the index deadline $h$ columns beyond its earliest possibility. Write
