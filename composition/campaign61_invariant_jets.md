@@ -28,7 +28,7 @@ Let $H_t=F+t f g$ be any allowed pencil of degree $d\ge3$ in the [moving-part ra
 \[
  \begin{split}
  N_j&=\dim S_{jd-n-2},\qquad
- r_j=[z^{jd-n-2}](1+z+\cdots+z^{d-2})^{n+2},\\
+ r_j=[z^{jd-n-2}]\,(1+z+\cdots+z^{d-2})^{n+2},\\
  C&=\sum_{j=1}^{n+2}(N_j-r_j),\qquad r=\sum r_j,\qquad
  h=\sum_{j\le p}r_j .
  \end{split}
