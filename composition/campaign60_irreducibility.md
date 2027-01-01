@@ -41,6 +41,8 @@ A continuously changing dimension can be realized without changing the underlyin
 \]
 Proper splitting has measure $R$ over the reals and $2C-R$ over the complex numbers. These formulas distinguish changing the base region, changing a fibre, and extending scalars. At half width the two clocks of splitting and hidden history cannot stay positive together beyond the first date. Narrowing the aperture can make them coexist. Requiring commutation with the motion changes the answer again.
 
+The [three-trace inverse](campaign60_aperture.md) recovers the inactive width and both splitting measures for one interval even with the angle hidden. Two readings can agree exactly at the Gaussian steps for 17 and 29 while only one law still allows a real splitting. With at most $k$ active intervals, the number of first-return times gives a uniform upper bound of $6k-1$ readings. Without a bound on the number of intervals there is no uniform finite deadline.
+
 The historic promise of a non-integer dimension thus survives a change of exposure. Which observation is charged matters. A smooth projection can preserve distinct-date measurements and fail the first repeated multiplication. A transported action can repair that failure but faces an explicit later arithmetic deadline. Equal edge spectra under all the tested weights can miss the sign of a product. In reverse, a heat integral measures the cost of a transverse period under an explicit two-edge law. The approach attaches a trace to a stated algebra and measure. It provides no general identification with a Hausdorff or spectral dimension.
 
 ## 4. Change the resolution or the date of installation

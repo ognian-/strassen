@@ -77,6 +77,8 @@ Collapsing to four tests changes the exponents back to 2 and 4. The commutant de
 
 Finally demand that a decomposable operator commute with the bare rotation as well. Its matrix entries are invariant measurable functions, hence constant for an irrational motion by the Fourier coefficients. If $w>0$ each generator is active somewhere on positive measure and the common constant commutant is scalar. For a finite rotation of order $d$, invariant scalars can vary across orbits. Exactly $(1-dw)_+$ of the base avoids activity forever, with the full permanent-axis commutant on those orbits. On the other orbits the common commutant is scalar. This holds for a Haar start, separately from conditioning on a single polygon.
 
+In the [inverse experiment](campaign60_aperture.md) the rotation and aperture are both hidden. The first three degree-zero readings recover $q$ and the real and complex splitting measures. Disconnected apertures lead to a different deadline governed by first returns.
+
 ## When ambiguity and splitting can coexist
 
 Each dated fibre dimension is 1, 2 or 8, revealing $s_j+s_{j+1}$. A single non-middle reading recovers the bits there and propagates both ways. A tie is possible only between $1010\ldots$ and $0101\ldots$. An initial bit before the history is erased, or any single labelled bit on that tied history, is necessary and sufficient on the ambiguous cell. If that bit is already needed at the first date, extending the horizon cannot repair a past action.
