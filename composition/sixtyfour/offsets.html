@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One zero for every station · Geometry of Context</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#142d32;background:#f7f6f1;font:16px/1.53 system-ui,sans-serif}
+main{width:min(1060px,94%);margin:2.4em auto}
+h1,h2,p{margin:0 0 .58em}
+h1{font:500 clamp(2.2rem,4.7vw,3.8rem)/1.04 Georgia,serif;letter-spacing:-.04em}
+h2{font-size:1.04em}
+.ink{color:#34565c;font-size:.81em;text-transform:uppercase;letter-spacing:.14em;font-weight:650}
+a{color:#176454}
+header p{max-width:77ch}
+hr{margin:1.6em 0;border:none;border-top:1px solid #acc1b9}
+.grid{display:grid;grid-template-columns:310px 1fr;gap:26px;margin:1.6em 0}
+figure{margin:0}
+form{display:flex;flex-direction:column;gap:1.4em}
+input{accent-color:#006c5f}
+input[type=range]{width:100%;margin:16px 0 0}
+label{display:block;cursor:pointer}
+output{float:right;font-weight:700;font-variant-numeric:tabular-nums}
+fieldset{border:0;padding:0;margin:0}
+legend{font-weight:680;margin-bottom:8px}
+fieldset label{display:flex;gap:.45em;padding:.35em;background:#fff;margin:3px 0;border-radius:4px}
+small,.small{font-size:.875em;color:#3e5a5b}
+.card{border:1px solid #bbcec5;padding:18px;border-radius:12px;background:white}
+svg{display:block;width:100%;max-height:300px}
+line{stroke-linecap:butt}
+text{font-family:system-ui,sans-serif;font-size:15px;fill:#17393b}
+.result{padding:1em;border-left:5px solid #006c5f;background:#eef7f1;border-radius:4px;margin-bottom:1em}
+.result.no{border-color:#bb552f;background:#fff2eb}
+#title{font:500 1.65rem Georgia,serif;margin-bottom:6px}
+#reason{min-height:3em;margin:0}
+details{margin-top:1.5em}
+summary{cursor:pointer;font-weight:650}
+details p{max-width:80ch;margin-top:1em}
+#menu h2{font:500 1.8rem Georgia,serif}
+#menu p{max-width:86ch}
+select{font:inherit;background:white;padding:.35em;border:1px solid #6c8882;border-radius:4px}
+.wrap{overflow-x:auto}
+table{width:100%;border-spacing:3px;font-size:.9em;font-variant-numeric:tabular-nums}
+th,td{text-align:center;padding:8px 3px;border-radius:3px}
+th:first-child{text-align:left;white-space:nowrap}
+td{background:#edf3f1;color:#264d49}
+td.miss{background:#ffe5d9;color:#863108}
+td.win{background:#006c5f;color:white;font-weight:700}
+#decision{padding:10px 0 0;margin:0}
+@media(max-width:770px){.grid{grid-template-columns:1fr}main{margin:1em auto}.card{padding:12px}form{gap:.9em}text{font-size:18px}}
+</style>
+<main>
+<header>
+<p class="ink">Geometry of Context &nbsp; / &nbsp; LXIV &nbsp; / &nbsp; Measured angles</p>
+<h1>One zero for every station</h1>
+<p>Two mixtures of square and hexagonal rays have Gaussian weights ¼ and ⅝ on norms 13 and 37. Each station rules out a short interval of reference angles. Can the two mixtures give the same observations at every station?</p>
+<a href="#menu">Try serving 300 channels with a single message ↓</a>
+</header>
+<hr>
+<div class="grid">
+<form id="settings">
+<label>Stations <output id="num" for="n"></output>
+<input id="n" type="range" min="250" max="800" value="300" step="1">
+<small>Equally spaced over 180°.</small></label>
+<label>Forbidden width <output id="ratio" for="width"></output>
+<input id="width" type="range" min="60" max="220" value="150" step="5">
+<small id="tolerance"></small></label>
+<fieldset>
+<legend>When is the reference chosen?</legend>
+<label><input name="case" type="radio" value="all" checked>One zero for all stations</label>
+<label><input name="case" type="radio" value="omit">Leave out station 0</label>
+<label><input name="case" type="radio" value="late">Choose between 0° and 90° after learning the station</label>
+</fieldset>
+</form>
+<section class="card">
+<div role="status" id="status" class="result">
+<h2 id="title"></h2>
+<p id="reason"></p>
+</div>
+<figure>
+<h2>Near the seam of the half-turn</h2>
+<svg viewBox="0 0 640 268" id="chart" role="img" aria-label="Five station exclusion intervals and their union near zero">
+</svg>
+<figcaption class="small">Hollow ends are allowed. The bottom strip shows the union of exclusions in rust and the remaining references in green. The pattern continues around the circle.</figcaption>
+</figure>
+</section>
+</div>
+<p id="insight"></p>
+<details open>
+<summary>Why the width matters</summary>
+<p>The local reference is an unoriented angle. Moving each ray by at most ε lets two rays separated by 2ε meet. After optimizing every coupling, a station near saturation forbids exactly one open interval of width 2a − 4ε, where a is about 45.82267°. Each station shifts that interval by one more spacing.</p>
+<p>When the width exceeds one spacing, the intervals overlap all the way around. Leaving out one station doubles a single gap. Try a width of exactly two spacings. The one point left by that gap still works. With a late choice, a single short interval can never rule out both 0° and 90°.</p>
+<p><a href="../campaign64_angles.md">Read the proof and exact angle calculation</a> · <a href="../../artifacts/campaign64/seams.json">Inspect the window certificate</a></p>
+</details>
+<hr>
+<section id="menu">
+<p class="ink">Fixed experiment &nbsp; / &nbsp; 300 stations &nbsp; / &nbsp; 0.9° forbidden</p>
+<h2>One message for 300 channels</h2>
+<p>Set aside 298 choices that each point every channel at the same station center, one choice per station from 2 through 299. If any of those stations goes unrequested, send its choice. That center passes everywhere.</p>
+<p>Try the hardest case. The other 298 channels have used up every one of those choices. Now two channels request stations 0 or 1. Each row below shows twelve more choices prepared in advance. The entries are station centers, with 0 at 0° and 1 at 0.6°. A match with the request fails.</p>
+<div class="grid">
+<form id="pair">
+<label>First channel <output id="one" for="first"></output>
+<input id="first" type="range" min="1" max="300" value="1"></label>
+<label>Steps to second channel <output id="two" for="step"></output>
+<input id="step" type="range" min="1" max="299" value="1"></label>
+<label>Requests
+<select id="requests">
+<option value="01">0 then 1</option><option value="10">1 then 0</option>
+<option value="00">Both 0</option><option value="11">Both 1</option>
+</select></label>
+</form>
+<div class="card">
+<div class="wrap"><table aria-label="The twelve shared choices"><thead id="entries"></thead><tbody id="matrix"></tbody></table></div>
+<p class="small">Rust cells fail. Green checks mark choices that survive both requests.</p>
+<p id="decision" role="status"></p>
+</div>
+</div>
+<p>Each channel splits the twelve columns into two groups of six in a different way. Two rejected groups could cover everything only if they were complementary, which would mean the same split. So at least one choice survives. With at most one request for station 0 or 1 there are at least six survivors.</p>
+<p>All 310 choices fit in a nine-bit message. Without assuming this particular design, at least 306 choices are necessary, so even the best fixed-length message still costs nine bits. <a href="../campaign64_angles.md#the-matching-lower-bound">See the lower bound</a>.</p>
+</section>
+</main>
+<script>
+const el = id => document.getElementById(id);
+const a = Math.atan2(480-32*Math.sqrt(3),80+192*Math.sqrt(3))*180/Math.PI;
+const color = "#006c5f", bad = "#bd552f";
+function draw(){
+ const n=Number(el("n").value), p=Number(el("width").value);
+ const mode=el("settings").elements.namedItem("case").value;
+ const ratio=p/100, spacing=180/n, width=ratio*spacing;
+ const late=mode==="late", omit=mode==="omit", fits=late||p<=(omit?200:100);
+ el("num").value=n;
+ el("ratio").value=ratio.toFixed(2)+" ×";
+ el("tolerance").textContent=width.toFixed(4)+"° forbidden per station. Motion limit "+(a/2-width/4).toFixed(5)+"° per draw.";
+ el("status").classList.toggle("no", !fits);
+ el("title").textContent=late?"Two presets always suffice":fits?"A shared zero works":"No shared zero works";
+ el("reason").textContent=late?"Use 0° whenever it passes. Switch to 90° for any station that rules out 0°.":
+  fits?(omit?"0° lies outside every remaining open interval.":(spacing/2).toFixed(5)+"° is halfway between stations 0 and 1 and passes every test."):
+  omit?"The double gap is narrower than one forbidden interval. More than one station would have to be removed.":
+  "Every reference is excluded by at least one of the "+n+" stations.";
+ el("insight").textContent=p>100&&p<=200?
+ "At this width every group of "+(n-1)+" stations can agree. Including the last station changes the answer.":"Set the width above one spacing and at most two to make every station essential.";
+ const X=i=>320+96*i;
+ let S="";
+ function line(x,y,r,z,c,w){
+   S+='<line x1="'+x+'" x2="'+r+'" y1="'+y+'" y2="'+z+'" stroke="'+c+'" stroke-width="'+w+'"/>';
+ }
+ function dot(x,y,c,size){
+   S+='<circle cx="'+x+'" cy="'+y+'" r="'+size+'" fill="#fff" stroke="'+c+'" stroke-width="2.5"/>';
+ }
+ for(let i=-2;i<=2;i++){
+   let x=X(i),y=100+31*i;
+   line(x,21,x,212,"#d1dcd6",1);
+   S+='<text x="'+x+'" y="16" text-anchor="middle">'+(i+n)%n+'</text>';
+   if(!omit||i!==0){
+    const l=X(i-ratio/2),r=X(i+ratio/2);
+    line(l,y,r,y,bad,7);
+    dot(l,y,bad,5);dot(r,y,bad,5);
+   }else S+='<text x="320" y="106" text-anchor="middle">removed</text>';
+ }
+ line(20,201,620,201,color,16);
+ for(let i=-4;i<=4;i++){
+   if(omit&&i===0)continue;
+   const l=Math.max(20,X(i-ratio/2)),r=Math.min(620,X(i+ratio/2));
+   if(l<r)line(l,201,r,201,bad,16);
+ }
+ if(p===100)for(let k=-2.5;k<3;k++)dot(X(k),201,color,4);
+ if(omit&&p===200)dot(320,201,color,5);
+ for(let i=-2;i<=2;i++){
+   S+='<text x="'+X(i)+'" y="239" text-anchor="middle">'+(spacing*i).toFixed(3)+'°</text>';
+ }
+ el("chart").innerHTML=S;
+}
+el("settings").addEventListener("input", draw);
+draw();
+
+// The same lexicographic 6-subsets as menus.py, each containing column 0.
+const rows=[];
+function halves(next,count,mask){
+ if(rows.length===300)return;
+ if(count===0){rows.push(mask);return;}
+ for(let i=next;i<=12-count;i++)halves(i+1,count-1,mask|(1<<i));
+}
+halves(1,5,1);
+const cols=Array.from({length:12},(_,i)=>i);
+el("entries").innerHTML="<tr><th>Choice</th>"+cols.map(i=>"<th>"+(i+1)+"</th>").join("")+"</tr>";
+function pairDraw(){
+ const first=Number(el("first").value)-1,step=Number(el("step").value),second=(first+step)%300;
+ el("one").value=first+1;
+ el("two").value=step;
+ const asks=el("requests").value;
+ let yes=4095;
+ const lines=[first,second].map((j,i)=>{
+   const fail=asks[i]==="0"?rows[j]:4095^rows[j];
+   yes&=~fail;
+   return "<tr><th>Ch. "+(j+1)+"</th>"+cols.map(k=>
+    '<td class="'+(fail&(1<<k)?"miss":"")+'">'+(1-((rows[j]>>k)&1))+'</td>').join("")+"</tr>";
+ });
+ el("matrix").innerHTML=lines.join("")+"<tr><th>Pass both</th>"+cols.map(k=>
+   yes&(1<<k)?'<td class="win">✓</td>':"<td>×</td>").join("")+"</tr>";
+ const wins=cols.filter(k=>yes&(1<<k));
+ el("decision").textContent="Send choice "+(wins[0]+1)+". "+(wins.length===1?"It is the only one that works.":wins.length+" choices work.");
+}
+el("pair").addEventListener("input",pairDraw);
+pairDraw();
+</script>
+</html>

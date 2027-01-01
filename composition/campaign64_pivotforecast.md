@@ -1,0 +1,7 @@
+# LXIV · Unlabelled operators and the first missing register
+
+[Earlier work](campaign63_pivot.md) · [Plan](campaign64_plan.md#1-can-an-early-measurement-replace-the-missing-input)
+
+* Keep the known complex unit and metric. First withhold the input lines of the first jets, then flip exactly one chart between left and right multiplication. I predict that the hard case is a pair of different pure null labels with $U h=0$ and that even there a complementary input diagnoses the flip. Compare with and without a trusted first orientation. Keep a response whose measured image is the zero subspace. Test a failing input plane with a nonzero null vector outside $P$ by retaining the individual projective responses and only their unordered set.
+* Before the second input, give the clock an unknown finite ramification order. Compare a paid truncation with the first nonzero jet coefficient and with declaring a coefficient in advance. Test anonymous labels in the original metric against three genuinely different transported products. Keep first- and higher-order questions distinct.
+* On the 28 two-pentagon groups retain both sparse targets under a positive integral multiplier. Lose a register after the order is committed. I expect an odd multiplier to expose new obstructions at the joint minimum even with every rational sign check still active. Compare the three exceptional boards, the old five-term re-cut and the two partial pivot rectangles. Test both arbitrary height and changing posted spare addresses. Price changes of frame separately from actual readings.

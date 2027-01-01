@@ -1,0 +1,30 @@
+{
+  "3": [
+    {
+      "lists": 270510,
+      "peak": 5,
+      "planes": 48,
+      "total": 35
+    },
+    {
+      "lists": 712176,
+      "peak": 15,
+      "planes": 83,
+      "total": 26
+    }
+  ],
+  "4": [
+    {
+      "lists": 266694,
+      "peak": 5,
+      "planes": 45,
+      "total": 35
+    },
+    {
+      "lists": 708912,
+      "peak": 15,
+      "planes": 79,
+      "total": 26
+    }
+  ]
+}

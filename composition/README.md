@@ -2,6 +2,13 @@
 
 **17 December 2026** · [Research overview](../README.md) · [Code and reproduction](#7-reproduce-the-campaign)
 
+[Campaign LXIV](campaign64.md) studies when agreement on smaller experiments extends to the whole family.
+Try the [interactive angle experiment](sixtyfour/offsets.html), [signed trades](campaign64_cuts.md),
+[clock with a wrong reading](campaign64_clock.md) and [moving period test](campaign64_motion.md).
+See the [59 results](campaign64.md#recurring-results), [study index](campaign64_index.md),
+[checks](sixtyfour/protocol.md), [open cases](campaign64.md#research-omissions-and-constraints)
+and [LXV proposal](campaign65_plan.md).
+
 [Campaign LXIII](campaign63.md) tests when one installation can serve every observation.
 See the [seven readings](campaign63_marks.md), [guarded Strassen products](campaign63_guards.md),
 [arithmetic and real measurements](campaign63_strata.md), [59 results](campaign63.md#recurring-results),

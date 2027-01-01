@@ -1,0 +1,15 @@
+# LXIV · Which extra check determines the implementation?
+
+[Earlier controls](campaign63_horizons.md) · [Plan](campaign64_plan.md)
+
+Before fresh computations, hold the old inputs, observation times and costs fixed except where a new tariff or failure is named.
+
+* In the veto game the same comparison at every vertex may force an effectively one-dimensional control. Try encoding two register tests using the two separate terms of the affine price. Compare both lanes and obligatory early expenditure.
+* I expect one fixed middle at seed one will miss some source or some initial private clause. Price the whole protected roster, with the old A withdrawal and replacement failure kept.
+* Try splitting the cycle of the desired last token when an ordinary preparation is due. My expectation is that some ordinary preparations still cost two, but a second one should need a different source of displacement. Retain the unrestricted launch and both chains at quota two.
+* For two fixed products I expect fewer ledgers, especially near repeated centres, but some simultaneous pairs may not obstruct the remaining labels. Require a common change before projection and retain the literal two-product test. I expect at least one further binary question is needed for full rank savings. Price its first gain at a positive later charge too.
+* Test a common modulus on both reached increments. I expect three to fail even after changing the ordinary and dry partitions. Keep both original services and all four ceilings.
+* For the Catalan boards I expect even a purchase sufficient against four losses to fail against two losses on the extra rows and three on the bank in some cases. Price against all placements and both fields. On shifted Walsh omissions a four-set outside a plane might require a second moment beyond the old test. Return to the signed controllers.
+* For ternary streams try a larger cap with the same final three writes. I expect losing few arbitrary positions to be tolerable if some early check has already stopped changing. For the heat comparison calibrated subtraction at the true date should reverse the displacement, while subtraction at the logged date may preserve the old term. Retain hidden permutation, one false scalar, one missing value and both gain models.
+* At an antipodal loss the marginal sum may give only the sum across two distinct outputs. Seek a physical collision. For five menus preserve general singleton splits before inferring an exact law. At three menus define the same unknown single deletion on each observed word with the deadline still indicated. Compare receiving all remaining columns with the deleted position disclosed. Also test a missing rectangle of cross comparisons, and the distance-six cases at three and four menus.
+* On the seven-vertex plate I expect another crossing to leave the unmarked price above the prefix bound. Test marked signs, the full histories and all marginalizations. On supplied axes the small prime gaps may require a new geometry. Use the actual connected matching restriction before guessing an extra axis. Keep the signed nonzero tests and old five gaps.

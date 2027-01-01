@@ -14,6 +14,16 @@ Every campaign report from LII onward ends with a
 
 ## Read first
 
+- [Campaign LXIV](composition/campaign64.md) asks how many observations must
+  agree before one rule works everywhere. Try the
+  [interactive reference experiment](composition/sixtyfour/offsets.html) or
+  start with [49 children](composition/campaign64_observations_joint.md),
+  [45 contacts on moving double planes](composition/campaign64_motion.md)
+  and [six primitive probes](composition/campaign64_guards.md).
+  See the [59 results](composition/campaign64.md#recurring-results),
+  [study index](composition/campaign64_index.md), [replay guide](composition/sixtyfour/protocol.md),
+  [omissions](composition/campaign64.md#research-omissions-and-constraints)
+  and [LXV proposal](composition/campaign65_plan.md).
 - [Campaign LXIII](composition/campaign63.md) tests when local answers can share one
   rule. Start with the [priced curve readings](composition/campaign63_marks.md),
   [carry sections on several circles](composition/campaign63_sharedangle.md),

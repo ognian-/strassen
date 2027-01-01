@@ -4,6 +4,8 @@
 
 ## Three menus at every later delay
 
+> **Correction in LXIV, 1 January 2027.** The odd-distance exclusion at $R=1$ below counts some distance twice. A cross pair of equal full weight parity can get its extra disagreement in the suffix itself. The [balanced-cut construction](campaign64_horizons_delay.md#one-suffix-bit-can-suffice) realizes one suffix bit at distance nine, prefix seventeen, and at every subsequent increment of six. In the displayed formula replace $[R=1]$ by $[R=1,\ d\text{ even}]$ on the stated range. The even-distance exclusion, including the distance-ten correction, is unchanged.
+
 Keep three indices with four chart values each, requiring binary distance at least $d$ between indices by the prefix deadline and within each index over the full word. Write $N=\lceil3d/2\rceil$, $m=\lfloor d/2\rfloor$, $h$ for delay after $N$ and $R=d+[d\text{ odd}]-3h$. For $d\ge7$ the **exact shortest suffix** is
 \[
  \max(0,R) + [R=1] + [h=0,\ d\equiv2\pmod4] + [h=1,\ d\in\{8,12\}] .

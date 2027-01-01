@@ -1,0 +1,42 @@
+# Can optimal four-circle covers occur in a five-circle winner?
+
+[The 24 and 64 lower bounds](campaign63_sharedangle.md#where-the-slice-bound-fails) · [Classification code](sixtyfour/tori.py) · [Lists and bounds](../artifacts/campaign64/tori.json) · [Forecast](campaign64_forecasts.md)
+
+The binary menu price remains **171–192** for five radius-one circles of size eight. But at 171 **none of the 35 compulsory optimal four-dimensional slices can be an affine subgroup translate**. In fact one such slice forces at least 176 choices. This includes every literal product of two optimal two-circle covers. Below are an exact parameterization for arbitrary equality cases and shorter lists under translation symmetry. A count of all arbitrary winners up to isometry remains open.
+
+## A parameterization without enumerating the centers
+
+Let $K$ sum the three adjacent positions in one coordinate, including the current position. Its inverse is
+\[
+  (K^{-1}f)_j=f_{j+1}+f_{j+4}+f_{j+7}-\frac13\sum_i f_i.
+\]
+Use the following recursion on **excess counts**. It works for all three- and four-circle optima, including those with no symmetry.
+
+1. For three circles choose eight nonnegative integers $g_i$ summing to eight. For each $i$ independently take a two-circle table with $8+g_i$ centers. Such tables themselves have a direct description. Choose nonempty subsets of third coordinates in each row of the **covered** second coordinate, allowing multiplicity. On each row require cyclic gaps at most three. The total multiplicity over all rows is $3(8+g_i)$. Apply $K^{-1}$ in the second coordinate, keeping only nonnegative integer results. These are precisely the allowed center tables. When $g_i=0$ use just the sixteen LXIII permutations.
+2. Apply $K^{-1}$ in the first coordinate to the stack. Again retain only nonnegative integer results. For four circles take eight three-circle winners and repeat the same step. No excess can be allocated there since $3\cdot64=8\cdot24$.
+3. These tests are columnwise. The total must be divisible by three and each step-three triple must reach its third. All the inequalities are necessary by the inverse, and sufficient since reapplying $K$ recovers every specified slice. The budget forces 24 or 64 and forbids duplicates by minimality. The description is bijective using labelled coordinates and multiplicities. It replaces a search over simultaneous placements by independent smaller covers and explicit congruences and inequalities for gluing.
+
+In three dimensions one can tabulate the complete subfamily invariant under an order-eight translation. Some coordinate of that translation is a unit. Scale the generator and permute the coordinates to get $(1,a,b)$ with $a\le b$. Recenter one of the three orbits at zero. At first coordinate zero each orbit with offset $(y,z)$ covers exactly the union of three squares at $(y,z)+i(a,b)$ for $i=-1,0,1$. This slice suffices by symmetry. Of the 36 directions only 15 occur. With one offset fixed to zero, the counts of unordered pairs of additional offsets are 192 for $(0,3),(0,5)$, twelve for seven directions and three for six directions. The archive gives each pair in radix eight. These are counts with a chosen generator and origin.
+
+## Classifying the affine equality cases at four
+
+Translate a coset to a subgroup. The quotient $Q$ has size 64 and exponent dividing eight. The four images of the coordinate steps must cover $Q$ by coefficients $-1,0,1$. Modulo $2Q$ each nonzero coefficient collapses to one bit.
+
+* Rank four modulo two fails because only the empty support maps to zero there and cannot cover four elements.
+* At rank three the unique binary dependence has weight $w$. Over the zero residue at least eight words are needed so $1+2^w\ge8$. If $w=3$, a singleton in that dependence and the complementary pair give only six. Thus $w=4$. For each of the three complementary pair partitions, all eight signed sums must be distinct. In $Q$ of type $(8,4,2)$ or $(4,4,4)$ try each of the seven possible sets of four nonzero parity vectors with sum zero, and $8^4$ lifts per set. **None** pass the three pair tests in either group. This is a finite test of all such quotients.
+* Rank two forces type $(8,8)$. Two step images independent modulo two are a basis. The subgroup is then the graph $(x,y,ax+by,cx+dy)$ in a suitable coordinate order. In one two-dimensional slice try the nine offsets $(ai+bj,ci+dj)$ with $i,j=-1,0,1$. Their radius-one squares cover in exactly **136 of 4096** cases. In every winner at least one of $a,b,c,d,ad-bc$ vanishes modulo eight. Since both output coordinates separately project onto the whole circle by equality in the slice bound, this implies two coordinates are related by a unit multiplier. For the determinant case complete the first primitive row to a basis. The second row then has zero transverse coefficient.
+
+Consequently some pair of axes lies on a graph $y=b\pm3x$. Indeed its projection covers the square with eight positions so the LXIII permutation result applies. Conversely, for a graph projection each of its eight positions has a private point, forcing an eight-center cover on the complementary axes there. Each fibre may choose its own optimal permutation, which also suffices. This last description extends beyond affine sets.
+
+## A test on every five-circle cover
+
+On any two axes cut at $y=3x+b$ for all eight $x$. Each cut requires a three-circle cover, hence at least 24 boxes. Every box contributes once except those centered on the parallel line with intercept $b+4$, which contribute twice. Indeed the nine residues $j-3i$ cover all eight with only four doubled. Thus **each parallel line** contains at least $192-N$ projected centers in an $N$-box solution. By subtracting the other seven it contains at most $8(N-168)$. The same holds for slope $-3$. This tests every size from 171 through the known 192 construction. A graph slice consumes 64 on one such line, forcing $N\ge176$.
+
+At 171 each axis has seven slices of size 64 and one of 65. Translate the exceptional slice to zero on every axis. The first inverse gives layer counts 22 at $1,4,7$ and 21 elsewhere. On any two axes the twice-cut counts are 24 except 27 at $(0,0)$, since every good slice forces equality on cutting again. A second inversion gives center multiplicities four on high-high positions, two on mixed, three on low-low. In particular no pair occurs more than four times. Every one of the 35 required 64-slices must be outside the affine classification. These restrictions on all projections still do not supply a contradiction for arbitrary nonlinear choices.
+
+## What changes with the observer?
+
+* If the eight counts are identical on every channel, three diagonal centers suffice and are necessary by projection, for every positive number of channels. More generally, if the disclosed counts are fixed isometric images of one count, transport those three centers. This is a common low part with aligned count maps. A shared untranslated integer reduced at different moduli need not have this property.
+* Give four binary positions masses $(1,1,2,2)/6$. At counts 0 through 3 the alternating sign section gives absolute numerators $(0,2,0,4)$. Prefix cancellations give $(6,4,2,2),(4,6,4,0),(2,4,6,2),(2,0,2,6)$. None dominates it. With thresholds two at count one and four at count three a single nonprefix section succeeds while prefixes require two. The continuous sign crossing still exists but its opposite need not be an accessible center.
+* Require **positive phase** as well as unit amplitude. Equality of convex combinations forces the unique prescribed cancellation, including its global sign. Counts zero and $N$ now differ. Exact cost becomes $N+1$ per binary tower and multiplies on independent towers, instead of $N$. Conversely, if only the high digit matters and the section label supplies the known sign, division restores the old decision.
+* In the [appointment setting](campaign63_rightsets_marks.md) an entry that can be removed without eliminating the last legal response anywhere cannot be compulsory for an optimum. Conversely a private obligation for each entry of a given menu proves only irredundancy. On eight positions, centers $0,2,4,6$ each own their center privately yet three suffice. To export the 24 obstruction, the private points would need to be private **among all permitted alternatives** after forcing the surrounding choices, as in the LXIII 16 cases. Disclosing a bin or changing the date of the address can change exactly that comparison.
