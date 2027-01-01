@@ -1,0 +1,425 @@
+{
+  "orbit33": {
+    "22": {
+      "rational": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "single": [
+        2,
+        1,
+        2,
+        1,
+        3,
+        3
+      ]
+    },
+    "29": {
+      "rational": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        3
+      ],
+      "single": [
+        5,
+        2,
+        4,
+        3,
+        8,
+        6
+      ]
+    },
+    "30": {
+      "rational": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        4
+      ],
+      "single": [
+        7,
+        3,
+        5,
+        4,
+        10,
+        8
+      ]
+    },
+    "31": {
+      "rational": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        6
+      ],
+      "single": [
+        10,
+        4,
+        7,
+        6,
+        15,
+        12
+      ]
+    },
+    "32": {
+      "rational": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        12
+      ],
+      "single": [
+        20,
+        8,
+        14,
+        11,
+        29,
+        23
+      ]
+    }
+  },
+  "powers": {
+    "2,4": {
+      "middle": 19,
+      "pure_max_complex_real_rational": {
+        "1": [
+          2,
+          1,
+          1
+        ],
+        "2": [
+          2,
+          2,
+          2
+        ],
+        "3": [
+          4,
+          3,
+          3
+        ]
+      },
+      "rational_orbits": 10
+    },
+    "2,5": {
+      "middle": 44,
+      "pure_max_complex_real_rational": {
+        "1": [
+          2,
+          1,
+          1
+        ],
+        "2": [
+          2,
+          1,
+          1
+        ],
+        "3": [
+          3,
+          2,
+          1
+        ],
+        "4": [
+          5,
+          3,
+          2
+        ]
+      },
+      "rational_orbits": 9
+    },
+    "2,6": {
+      "middle": 85,
+      "pure_max_complex_real_rational": {
+        "1": [
+          2,
+          1,
+          1
+        ],
+        "2": [
+          2,
+          1,
+          1
+        ],
+        "3": [
+          2,
+          2,
+          2
+        ],
+        "4": [
+          3,
+          2,
+          2
+        ],
+        "5": [
+          6,
+          4,
+          4
+        ]
+      },
+      "rational_orbits": 43
+    },
+    "4,3": {
+      "middle": 20,
+      "pure_max_complex_real_rational": {
+        "1": [
+          2,
+          1,
+          1
+        ],
+        "2": [
+          3,
+          2,
+          2
+        ]
+      },
+      "rational_orbits": 10
+    },
+    "4,4": {
+      "middle": 141,
+      "pure_max_complex_real_rational": {
+        "1": [
+          2,
+          1,
+          1
+        ],
+        "2": [
+          2,
+          2,
+          2
+        ],
+        "3": [
+          4,
+          3,
+          3
+        ]
+      },
+      "rational_orbits": 71
+    },
+    "6,4": {
+      "middle": 1107,
+      "pure_max_complex_real_rational": {
+        "1": [
+          2,
+          1,
+          1
+        ],
+        "2": [
+          2,
+          2,
+          2
+        ],
+        "3": [
+          4,
+          3,
+          3
+        ]
+      },
+      "rational_orbits": 554
+    }
+  },
+  "radix": {
+    "2^2": {
+      "character": [
+        2,
+        2,
+        1,
+        3
+      ],
+      "d": 4,
+      "dimension": 2,
+      "orbit_size": 2,
+      "orders_power_reduced": [
+        4,
+        1
+      ],
+      "powers": [
+        2,
+        1,
+        0,
+        0
+      ]
+    },
+    "2^3": {
+      "character": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "d": 8,
+      "dimension": 2,
+      "orbit_size": 1,
+      "orders_power_reduced": [
+        8,
+        1
+      ],
+      "powers": [
+        4,
+        2,
+        1,
+        0
+      ]
+    },
+    "2^5": {
+      "character": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "d": 32,
+      "dimension": 4,
+      "orbit_size": 1,
+      "orders_power_reduced": [
+        32,
+        1
+      ],
+      "powers": [
+        16,
+        8,
+        4,
+        2,
+        1,
+        0
+      ]
+    },
+    "3^2": {
+      "character": [
+        3,
+        6,
+        3,
+        6
+      ],
+      "d": 9,
+      "dimension": 2,
+      "orbit_size": 2,
+      "orders_power_reduced": [
+        9,
+        1
+      ],
+      "powers": [
+        3,
+        3,
+        1,
+        1
+      ]
+    },
+    "5^1": {
+      "character": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "d": 5,
+      "dimension": 2,
+      "orbit_size": 4,
+      "orders_power_reduced": [
+        5,
+        5
+      ],
+      "powers": [
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  "surfaces": {
+    "4": {
+      "complex": {
+        "1": 52,
+        "2": 96,
+        "3": 64,
+        "4": 168
+      },
+      "rational": {
+        "1": 52,
+        "2": 96,
+        "3": 16,
+        "4": 36
+      }
+    },
+    "5": {
+      "complex": {
+        "1": 238,
+        "2": 272,
+        "3": 300,
+        "4": 288,
+        "5": 442
+      },
+      "rational": {
+        "1": 177,
+        "2": 108,
+        "3": 24,
+        "5": 6
+      }
+    }
+  },
+  "uniform": {
+    "2,4": {
+      "columns": 635,
+      "loop_bound": 108,
+      "primitive": 21,
+      "test_rank": 1,
+      "upper_order": 133370
+    },
+    "2,5": {
+      "columns": 1369,
+      "loop_bound": 256,
+      "primitive": 52,
+      "test_rank": 4,
+      "upper_order": 1609992
+    },
+    "2,6": {
+      "columns": 2521,
+      "loop_bound": 500,
+      "primitive": 105,
+      "test_rank": 10,
+      "upper_order": 11495855
+    },
+    "4,3": {
+      "columns": 8687,
+      "loop_bound": 192,
+      "primitive": 22,
+      "test_rank": 1,
+      "upper_order": 2006718
+    },
+    "4,33": {
+      "columns": 3620348753,
+      "loop_bound": 201326592,
+      "primitive": 32537632,
+      "test_rank": 7037248,
+      "upper_order": 1177101385201177182072144
+    },
+    "4,4": {
+      "columns": 48580,
+      "loop_bound": 1458,
+      "primitive": 183,
+      "test_rank": 21,
+      "upper_order": 641401902
+    },
+    "6,4": {
+      "columns": 3818275,
+      "loop_bound": 17496,
+      "primitive": 1641,
+      "test_rank": 267,
+      "upper_order": 3606838023249
+    }
+  }
+}
