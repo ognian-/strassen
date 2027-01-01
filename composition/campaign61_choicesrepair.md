@@ -1,0 +1,31 @@
+# Can an overlapping repair improve 65 on Word 538?
+
+[Forecast](sixtyone/choices.md#a-fixed-date-overlapping-repair-before-looking-at-arbitrary-words) · [Local constraints and signed replay](sixtyone/choicesrepair.py) · [All pairs and 130 reverse steps](../artifacts/campaign61/choicesrepair.json) · [Two disjoint obligations](campaign60_choicesstock.md#two-outstanding-signed-labels)
+
+**No, on the following repair class.** Start with the [130 paid auxiliary occurrences](fiftysix/_paid538.json). Keep the compulsory first one. Delete an arbitrary subset of the rest, preserving the original fixed date of each retained occurrence. After deletion one may swap any disjoint adjacent pairs of retained occurrences on the same date, provided the two operations in a pair have disjoint signed term sets and the first opening stays fixed. Choose **any two** of the 320 exterior labels in the 630-label dictionary. Intersperse any number of their joins or payments in any order, with all sixteen fixed calls still advancing greedily. Each chosen label may be used repeatedly, including simultaneous unsettled balances on a common term. Require full physical legality, the actual final stock, empty loans and individual signed balance. The minimum is **65 joins**, attained by the original script. In particular 63 and 64 fail in this model.
+
+The new part is the overlap. In LX the unrestricted overlap search hit 2,200,000 vertices before proving an exclusion. The disjoint result there already permits arbitrary old actions. This repair test keeps all possible insertions on the chosen pair but restricts the old actions and their dates. Whether **arbitrary** overlapping repairs can beat 65 remains open.
+
+## Why this search is small
+
+Put a Boolean variable at each paid occurrence. For a signed term untouched by the two new labels, follow its own time-ordered stream of fixed calls and optional original occurrences. This stream is unchanged by the allowed swaps. Start it with the original presence flag and no outstanding loan. At each mandatory call or retained old step touching this term require presence for an input and absence for an output. Flip presence. At a join reject a borrowed operand, and increment the loan count on the result. At a payment require and consume a loan on the result. Finish at the required presence and no loan. The satisfying subsets on this one term form a table. Other signs sharing its unsigned column are ignored here. Enforce a second family of tables for each old label requiring the retained joins to count exactly the retained payments.
+
+With **no** term omitted, propagating from the first paid action forces **all 130**. With the new pair omit every table for a term in the pair. Filtering by a fixed occurrence value forces every remaining constant bit in the surviving rows of the affected tables. Repeat to stability. Branch both ways on an unfixed bit. If 129 or 130 steps would be needed the 64-join target has already failed. In fact one can stop above 124 old actions. Using both exterior labels even once needs four more actions by balance. Using one or neither is already excluded by the unrestricted disjoint test at 64.
+
+Each of the 320 labels has exactly one term outside the 129 old terms. The 623 unordered label pairs meeting there reduce to 335 candidates. On a nonrecurring common term, if the first use creates an owed result, it can only be paid as a result. If it creates a free operand on a split, it can only be consumed as an operand in a join. It cannot appear again as another output on the same live column. The common term is absent initially and from the fixed calls. A pair having it in opposite roles therefore cannot overlap. Include the one pair sharing the recurring 2164243 explicitly. All other pairs fall under the disjoint-while-active lower bound of LX.
+
+| Stage | Surviving pairs or records |
+|---|---:|
+| Same-role contacts including the recurring pair | 335 |
+| At most 124 retained actions after propagation from the opening | 130 |
+| At least one admissible complete Boolean record | 111 |
+| Pair and complete record together | 3,831 |
+| Physical states checked in original order, summed over those records | 45,710 |
+| Physical states checked with optional swaps | 49,647 |
+| Completions through 128 actions | 0 |
+
+## Returning a candidate to actual moves
+
+For a fixed Boolean record of length $n$, at most $128-n$ insertions fit. Start from the literal first stock after compulsory fixed progress. Keep the next retained occurrence, any pending swap, the fixed date, the live signed set, loan multiset and the two signed exterior balances. Old balances need no test in the state since the retained record already has them correct at the end. On a retained step check the date, either executing the next step or taking the second of a permitted swap and remembering its pending first. An insertion can occur between swapped steps. Try each exterior label in both directions. Check unsigned columns, stock, loans, fixed demand and opening restrictions on every transition and execute all now possible fixed calls. The cost in this search is **one per insertion**. A retained move costs zero. Keep the least arrival cost on each state by a double-ended queue. The remaining insertions must cover the absolute values of both residual balances. A 150,000-state guard per record never fires. The [archive](../artifacts/campaign61/choicesrepair.json) gives label numbers, initially forced count, number of complete records, two visited counts with the furthest unswapped progress between them, and individual reverse checks of the 130 paid actions including intervening fixed calls.
+
+The separation between forced incidence and chronological legality is substantial. The local tables alone admit thousands of candidates. In the other direction, forgetting the dates in the local test and permitting every term its own interleaving with fixed calls left just the compulsory first occurrence forced at each of the 335 pairs in a preliminary check. That relaxation is not used in the proof. A useful next test would share a single *unknown* ordered list of fixed times among all the term tables, allowing date changes while retaining the actual common schedule.
