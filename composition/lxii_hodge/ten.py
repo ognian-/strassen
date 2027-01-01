@@ -3,7 +3,10 @@
 from collections import Counter
 from itertools import combinations, permutations, product
 
-from verify import V, chi, code, parts, types
+if __package__:
+    from .verify import V, chi, code, parts, types
+else:
+    from verify import V, chi, code, parts, types
 
 
 def first_order(k, allowed):

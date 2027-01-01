@@ -26,7 +26,7 @@ Both actions take transpose to adjoint. Composition on the smooth total surfaces
 \[
  N_i(x)=m_i\langle x,v_i\rangle v_i
 \]
-for primitive vectors with a common sign convention. Allow the corresponding second turn to be trivial. If $Av_1\ne0$, intertwining gives $Av_1=c v_2$ with $c\in\mathbb Q^\times$ and $A^\dagger v_2=(m_1/m_2)c v_1$. Thus
+for primitive vectors with a common sign convention. Require each corresponding second turn to be either trivial or a positive rank-one transvection of the same form. This condition excludes general higher-rank unipotent turns. If $Av_1\ne0$, intertwining gives $Av_1=c v_2$ with $c\in\mathbb Q^\times$ and $A^\dagger v_2=(m_1/m_2)c v_1$. Thus
 \[
                    A^\dagger A v_1=(m_1/m_2)c^2 v_1 .
 \]
