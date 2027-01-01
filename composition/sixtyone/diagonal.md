@@ -29,3 +29,11 @@ Also close all the plane labels under transport by products of actual left and r
 ## On seeing the identity counts
 
 The computed 63 and 28 through the identity in the octaves give exactly $9/13$ square weight. I predict universal equality of angular distributions for two unlike laws at common split heights. One law samples a plane through one known unit uniformly. The other samples all plane-vector incidences uniformly. Try reversing it at the next simultaneous split and breaking it by disclosing the identity membership or by remembering a second shared unit. Keep the angles and order fixed.
+
+## Coming back from high noise
+
+The first stretch calculation followed rising noise. Now start at one with any number $N$ of available moments. By the two-point certificate I expect *no* extra height can help for $\delta\ge3/13$. When moving down the noise scale watch the two-height law's inactive-moment constraints. I predict the first profitable purchase is the **last** height $2N-1$ with a **positive** coefficient whatever its parity. A short exact regime with support $0,1,N-1$ should end when the right endpoint derivative of the residual vanishes. At three heights it ought to close the remaining gap between the two stretches. Compare permission to choose any three of $N$ against the full $N$; then allow the maximum height to grow and ask whether finite height is ever necessary to exhibit a strict benefit. Derive and certify this against the exact minimax lower bound before plotting.
+
+## Adaptive reverse test before constructing the witnesses
+
+For the proposed sparse interval take three supports $0,x,1$ with $x<1/2$. Every unused constraint should have slack. Removing $m_0$ or $m_1$ looks locally impossible even allowing adaptive measurements. Removing $m_{N-1}$ looks harder to force on exactly the same data. Try moving $x$ toward $1/2$ on the first two answers while keeping the latter address out of the test. I expect one common transcript forcing every optimal adaptive procedure to request *all three* in some execution, even when extra heights are free for probing. Require strictly feasible nearby observations on all retained coordinates in each omission model.
