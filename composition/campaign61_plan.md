@@ -1,10 +1,18 @@
-# Campaign LXI · Can the best decisions share a history?
+# Campaign LXI · Changing dimensions and successive decisions
 
 [Campaign LX](campaign60.md) · [Study index](campaign60_index.md) · [Unfinished investigations](campaign60.md#research-omissions-and-constraints) · [Geometry of Context](context/README.md) · [Study sheet](context/atlas/study-sheet.md) · [58 assignments](#recurring-assignments)
 
-**Find the least change needed to make separately optimal decisions possible in succession.** Begin with two decisions for which every individual optimum is known. Can one observer issue both answers without changing its earlier report? If an action has already been taken, can the second still begin at the resulting physical state? Seek a condition that predicts the exact point where the answers differ. Return an explicit witness to each original subject.
+**How does information change its geometric dimension when the context changes?** Give this question and **Can the best decisions share a history?** equal standing. Keep the underlying subject fixed. Distinguish what its symmetries require from anything selected by its observer. Start with two laws that agree on the available measurements. Before repricing, predict which new measurement, motion or legal intermediate will separate them. Test the prediction on a second subject and return a consequence to the first.
+
+Find the least change needed to make separately optimal decisions possible in succession. Begin with two decisions for which every individual optimum is known. Can one observer issue both answers without changing its earlier report? If an action has already been taken, can the second still begin at the resulting physical state? Seek a condition that predicts the exact point where the answers differ. Return an explicit witness to each original subject.
 
 Maintain all 58 questions. Preserve the [five parts of generalized irreducibility](context/irreducibility_scope.md), the [six integer questions](campaign58_plan.md#six-integer-questions), [tetrahedral comparisons](lix_pilot/tetrahedral.md), [GLₙ assignments](campaign57_gln.md#a-test-for-every-recurring-question) and every unresolved control in the [LX disclosure](campaign60.md#research-omissions-and-constraints). The register gives the next experiment on each line. The following joint experiments have separate obligations.
+
+## New comparisons for all six investigations
+
+The [steering note and assessment](lxi_pilot/README.md) belong to the baseline. In the [four-control experiment](lxi_pilot/assessment.md), ordinary inclusion kills the old loops. A chosen family of phases carries their additive readings to degrees three through five. Compare integral and equivariant transport, the effect of replacing a marked origin by a symmetric one, and survival after the next allowed singularity. Try an actual triality move and a rectangular gadget, including a failure to identify frames. Keep the previous ordered and reflection controls.
+
+Return to the [tetrahedral Pascal heights](lxi_pilot/tetrahedral.md). Compare convergence to π using the same raw heights, pricing rational operations, errors in the masses and information remaining in the phase. Test Gaussian directions at arbitrary heights, including the continuous failure at height two. Compare unit-plane and shell incidence weighting, with and without a marked ray. Make a prediction about whether the allowed pairings are forced by an order or chosen by the observer. Preserve the integer, chart and order distinctions of LX. See the [angular forecasts](sixtyone/diagonal.md) and [geometric forecasts](sixtyone/sweep.md).
 
 ## What are the new deep connections between the recurring lines that the past campaigns revealed?
 
