@@ -1,0 +1,33 @@
+{
+  "control": [
+    "15 linear sections give rank 1107 modulo 17",
+    "13 linear sections give rank 1107 modulo 17",
+    "Hyperplane dimension bounds [0, 141, 51, 57, 42, 45, 36, 91]",
+    "Branch 0 has 1 blocks [[-64]]",
+    "Branch 1 has 15 blocks [[-64]]",
+    "Branch 2 has 15 blocks [[-64, 32], [32, -64]]"
+  ],
+  "note_check": [
+    "1 [6, 0]",
+    "2 [21, 0]",
+    "3 [56, 0]",
+    "4 [126, 0]",
+    "5 [252, 6, 0]",
+    "6 [462, 92, 1, 0]",
+    "7 [792, 382, 132, 22, 0]",
+    "8 [1287, 917, 712, 577, 472, 372, 297, 182, 62, 1, 0]",
+    "9 [2002, 1732, 1647, 1612, 1587, 1567, 1552, 1542, 1537]"
+  ],
+  "ten": [
+    "Degree 10: no survivors in any of 1,170 affine planes.",
+    "Affine hyperplanes by multiplicities of normal entries and residual nonemptiness [(((1, 1, 4), False), 45), (((2, 2, 2), True), 45), (((3, 3), False), 5), (((3, 3), True), 25)]",
+    "Of 120 affine hyperplanes, 70 survive the relaxed test. Whole list: 2,798 survivors."
+  ],
+  "verify": [
+    "Eligible multisets 990 exceptional [(1, 4, 16, 22, 25, 31), (2, 8, 11, 17, 29, 32), (5, 11, 14, 20, 23, 26), (7, 10, 13, 19, 22, 28)]",
+    "Degree 18 by (initial, final, number of rounds) [((378, 0, 8), 5), ((378, 0, 9), 20), ((378, 0, 11), 5), ((434, 0, 12), 10), ((434, 0, 14), 5), ((434, 0, 15), 5), ((434, 0, 16), 10), ((434, 0, 17), 10), ((434, 0, 18), 5), ((434, 0, 21), 5), ((609, 604, 1), 1)]",
+    "Degree 18 trivial character [609, 604]",
+    "Degree 9, trivial character [62, 27, 0] allowed partners 13780",
+    "All 81 degree-9 sectors empty when tested separately."
+  ]
+}
