@@ -1,6 +1,6 @@
 # LXI · When the third Pascal purchase jumps to the last height
 
-[Forecast](sixtyone/diagonal.md#coming-back-from-high-noise) · [Convergence and minimax contract](campaign61_diagonal_pi.md) · [Calculations](sixtyone/diagonal_skip.py) · [Exact certificates](../artifacts/campaign61/diagonal_skip.json) · [Checks](../test_composition61_diagonal_skip.py)
+[Explore the measurements](context/pascal/index.html) · [Forecast](sixtyone/diagonal.md#coming-back-from-high-noise) · [Convergence and minimax contract](campaign61_diagonal_pi.md) · [Calculations](sixtyone/diagonal_skip.py) · [Exact certificates](../artifacts/campaign61/diagonal_skip.json) · [Checks](../test_composition61_diagonal_skip.py)
 
 **Give the reader access to 16 odd Pascal heights, with each moment perturbed by at most 13% of the hidden integral. Heights 1, 3 and 31 suffice for the best worst-case guarantee of all 16. Every optimal adaptive reader must request all three on some run.** In this example a context specifying the maximum height selects the first new height to buy, even when the cost of a probe is independent of its address.
 

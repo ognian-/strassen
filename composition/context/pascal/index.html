@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How much does the next height tell us? · Geometry of Context</title>
+<style>
+:root{color-scheme:light dark;--paper:#fbf9f2;--ink:#172929;--dim:#475956;--grid:#c9d1c9;--a:#006960;--b:#ae4216;--tint:#e7efe8;--base:#fffef9}
+@media(prefers-color-scheme:dark){:root{--paper:#10201f;--ink:#e7ece5;--dim:#b3c3c0;--grid:#41544f;--a:#79dccc;--b:#ffb58d;--tint:#1d3432;--base:#132624}}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font:16px/1.53 system-ui,sans-serif;margin:0 auto;width:min(93%,1040px);padding:26px 0 42px}
+a{color:var(--a);text-underline-offset:.2em}
+header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+header{border-top:3px solid var(--ink);border-bottom:1px solid var(--grid);padding:.8rem 0}
+h1,h2,.big{font:400 clamp(2.2rem,4.7vw,3.8rem)/1.07 Georgia,serif;letter-spacing:-.032em;margin:.55em 0 .28em}
+h2{font-size:clamp(1.7rem,3.2vw,2.4rem)}
+p{max-width:76ch;margin:.65em 0}
+h3,label,.kicker,header,footer{font:600 .79rem/1.45 system-ui,sans-serif;letter-spacing:.085em;text-transform:uppercase}
+h3,.kicker{color:var(--a)}
+section{border-top:1px solid var(--grid);margin-top:32px;padding:20px 0}
+.panels{display:grid;grid-template-columns:1.55fr 1fr;gap:clamp(16px,3vw,34px);align-items:start}
+.panels>*{min-width:0}
+form{display:flex;flex-wrap:wrap;gap:22px;align-items:center;margin:15px 0 22px}
+form>div{flex:1;min-width:min(100%,225px)}
+select,input{font:inherit;color:var(--ink);accent-color:var(--a);width:100%;margin:0;min-height:44px}
+select{background:var(--base);border:1px solid var(--grid);border-radius:5px;padding:0 10px}
+output,.amount,td,.big{font-variant-numeric:tabular-nums}
+output{color:var(--a);font-size:1.1rem;letter-spacing:0}
+em{color:var(--b);font-style:normal}
+figure{margin:0}
+.side{background:var(--tint);padding:17px 20px}
+.side h3{margin:0 0 .5rem}
+.big{font-size:2rem;color:var(--a);margin:7px 0 10px}
+.small,figcaption{font-size:.875rem;line-height:1.52;color:var(--dim)}
+svg{width:100%;display:block;overflow:visible}
+svg text{font:12px system-ui;fill:var(--dim);font-variant-numeric:tabular-nums}
+svg .ink{fill:var(--ink);font-weight:550}
+table{width:100%;border-collapse:collapse;font-size:.95rem;text-align:right}
+th{font-weight:550;color:var(--dim)}
+td,th{padding:.54rem .22rem;border-bottom:1px solid var(--grid)}
+tr>:first-child{text-align:left}
+details{margin-top:16px}
+summary{color:var(--a);font-size:.93rem}
+footer{padding-top:16px;border-top:1px solid var(--grid)}
+@media(max-width:745px){.panels{grid-template-columns:1fr}form{gap:9px}table{font-size:.85rem}}
+@media(max-width:430px){.side{padding:14px}}
+</style>
+</head>
+<body>
+<header><span>Geometry of Context &nbsp; / &nbsp; LXI</span><a href="../../campaign61_diagonal_pi.md">The proofs ↗</a></header>
+<main>
+<h1>How much does the next height tell us?</h1>
+<p>Read one diagonal of Pascal’s tetrahedron. First choose how to combine its odd heights to approach π. Then hide the law that produced the readings. With noisy measurements, the next useful height can be surprisingly far away.</p>
+
+<section>
+<div class="kicker">01 &nbsp;·&nbsp; The known sequence</div>
+<h2>Four routes from the same measurements to π</h2>
+<p>Every method takes a weighted average of the same alternating partial sums. The bars show how much weight each possible stopping depth receives, including stopping before the first term.</p>
+<form onsubmit="return false">
+<div><label for="depth">Number of odd heights</label><select id="depth"></select></div>
+<div><label for="method">Weighting law</label><select id="method">
+<option value="chebyshev">Equal oscillations</option><option value="centred">Centre at one half</option><option value="euler">Euler</option><option value="direct">Direct</option></select></div>
+</form>
+<div class="panels">
+<figure><svg id="pmf" role="img"></svg><figcaption id="caption"></figcaption></figure>
+<div class="side" aria-live="polite">
+<h3>Absolute error in <span style="text-transform:none">π</span></h3>
+<div id="error" class="big"></div>
+<table><thead><tr><th>Rule</th><th>Error</th><th>Gain</th></tr></thead><tbody id="results"></tbody></table>
+<p class="small">Gain is the sum of absolute coefficients. With errors bounded by ε on each individual moment, add up to twice this gain times ε to the error shown.</p>
+</div></div>
+<details><summary>What is a height reading?</summary><p>Height 2j + 1 gives mⱼ = 1 / [3 × binomial(2j + 4, 3)]. A partial sum at depth k is three plus twice the first k terms m₀ − m₁ + m₂ − … . The errors here come from exact fractions and bounds on π. Bars use rounded probabilities.</p></details>
+</section>
+<section>
+<div class="kicker">02 &nbsp;·&nbsp; A hidden distribution</div>
+<h2>Which height would you buy next?</h2>
+<p>Now the readings could come from any positive measure on [0, 1]. Choose the available heights and move the noise through the point where a third reading earns its place. Each reading costs one purchase. The curve shows the relative error for a point mass at each location before measurement error.</p>
+<form onsubmit="return false">
+<div><label for="menu">Available odd heights</label><select id="menu"></select></div>
+<div><div class="row"><label for="noise">Noise per moment</label><output id="current" for="noise"></output></div>
+<input type="range" min="0" max="10000" value="0" step="any" id="noise">
+<div class="row small"><span id="lo"></span><span id="hi"></span></div></div>
+</form>
+<div class="panels">
+<figure><svg id="curve" role="img"></svg>
+<figcaption><strong style="color:var(--a)">Solid</strong> · Optimal choice &nbsp; <em>Dashed</em> · Heights 1 and 3 alone. The three dots mark the support of the two laws that determine the bound.</figcaption>
+</figure>
+<div class="side" aria-live="polite">
+<h3>Buy heights</h3><div class="big" id="slots"></div><p class="small" id="when"></p>
+<table><thead><tr><th>Height</th><th>Coefficient</th></tr></thead><tbody id="coefs"></tbody></table>
+<p class="small">Guaranteed relative error in L including noise</p><div class="big" id="full"></div><div class="small" id="pair"></div>
+</div></div>
+
+<details><summary>What changes in the second experiment?</summary>
+<p>Read the integral of tʲ at height 2j + 1. Each reading can err by the noise fraction times the unknown integral L of 1 / (1 + t). The selected coefficients minimize the worst relative error in L over all positive measures of finite, nonzero mass. The guarantee adds the largest absolute residual to noise times gain. For the specific Pascal measure π = 3 + 2L.</p>
+<p>The slider stays within a proved range near the first purchase beyond two. Below that range other weights or additional heights can be necessary. Above the threshold for each menu the first two readings suffice, even if they are available alongside every intermediate height.</p></details>
+</section>
+</main>
+<footer><a href="../../campaign61_diagonal_skip.md">Three-height law ↗</a><a href="../../../artifacts/campaign61/diagonal_pi.json">Exact fractions ↗</a><a href="../../campaign61.md">Campaign LXI ↗</a></footer>
+<script>
+"use strict";
+const rows={
+  "2": [
+    "0.00825932025646",
+    "0.0249259869231",
+    "0.00825932025646",
+    "0.000416183001558"
+  ],
+  "4": [
+    "0.00191011390725",
+    "0.00488630438344",
+    "0.000655949690126",
+    "0.0000485667342694"
+  ],
+  "8": [
+    "0.000337829982028",
+    "0.000216857204806",
+    "0.00000529440109996",
+    "1.19149752801E-8"
+  ],
+  "16": [
+    "0.0000506675920106",
+    "5.47229093373E-7",
+    "4.87894364005E-10",
+    "2.21128214663E-15"
+  ],
+  "32": [
+    "0.00000694865567609",
+    "4.99046390318E-12",
+    "6.45018850579E-18",
+    "3.10799916818E-28"
+  ],
+  "64": [
+    "9.10063136371E-7",
+    "6.55666360492E-22",
+    "1.89785275741E-33",
+    "2.46864359952E-53"
+  ],
+  "128": [
+    "1.16449669478E-7",
+    "1.92760886230E-41",
+    "2.92781137056E-64",
+    "6.23779537120E-103"
+  ],
+  "256": [
+    "1.47276149056E-8",
+    "2.99151806331E-80",
+    "1.29063143947E-125",
+    "1.59358709207E-201"
+  ]
+};
+const el=id=>document.getElementById(id);
+const pct=(x,k=2)=>(100*x).toFixed(k)+"%";
+const sci=x=>Number(x).toExponential(3).replace("e-","e−");
+const order=["direct","euler","centred","chebyshev"];
+const names=["Direct","Euler","Half-centre","Equal peaks"];
+function weights(n,key){
+ const p=[1];
+ for(let k=0;k<n;++k){
+   const ratio=key==="chebyshev"?2*(n*n-k*k)/((k+1)*(2*k+1)):(n-k)/(k+1)*(key==="euler"?1:2);
+   p.push(p[k]*ratio);
+ }
+ const total=p.reduce((a,b)=>a+b);
+ return p.map((a,i)=>key==="direct"?Number(i===n):a/total)
+}
+function grid(svg,title,n,bottom,top,axis){
+ const w=svg.clientWidth, h=224, X=x=>50+(w-71)*x/n,Y=y=>36+(h-53)*(top-y)/(top-bottom);
+ svg.setAttribute("height",h+40);
+ svg.setAttribute("aria-label",title);
+ const label=(x,y,t,a="middle",p="")=>'<text x="'+x+'" y="'+y+'" text-anchor="'+a+'" class="'+p+'">'+t+'</text>';
+ let body=label(0,14,title,"start","ink")+label((w+30)/2,h+30,axis);
+ for(let i=0;i<5;i++){
+  const y=bottom+(top-bottom)*i/4;
+  body+=label(41,Y(y)+4,pct(y,1),"end")+'<path d="M50 '+Y(y)+'H'+(w-15)+'" stroke="var(--grid)"/>';
+ }
+ for(let i=0;i<=Math.min(4,n===1?4:n);i++){
+  const ticks=n===1?4:Math.min(4,n);
+  const x=i*n/ticks;
+  body+=label(X(x),h+3,x);
+ }
+ svg.innerHTML=body;
+ return {X,Y}
+}
+function plotA(){
+ const n=+el("depth").value, key=el("method").value, p=weights(n,key), mode=p.indexOf(Math.max(...p));
+ const svg=el("pmf"), axes=grid(svg,"Weight of each partial sum",n,0,p[mode]*1.05,"Stopping depth");
+ const {X,Y}=axes, b=Math.min(24,.81*(X(1)-X(0)));
+ svg.insertAdjacentHTML("beforeend",p.map((v,k)=>'<rect x="'+(X(k)-b/2)+'" y="'+Y(v)+'" width="'+b+'" height="'+(Y(0)-Y(v))+'" fill="var(--a)"/>').join(""));
+ el("error").textContent=sci(rows[n][order.indexOf(key)]);
+ el("results").innerHTML=order.map((v,i)=>{
+   const gain=weights(n,v).reduce((a,b,k)=>a+k*b,0);
+   return '<tr'+(key===v?' style="font-weight:650;color:var(--a)"':'')+'><td>'+names[i]+'</td><td>'+sci(rows[n][i])+'</td><td>'+gain.toFixed(2)+'</td></tr>';
+ }).join("");
+ el("caption").textContent="Most weight at depth "+mode+" ("+pct(p[mode])+"). The last available height is "+(2*n-1)+".";
+}
+
+function solve(n,d){
+ const root=fn=>{
+    let lo=0,hi=.5;
+    for(let i=0;i<60;i++){
+        const x=(lo+hi)/2;
+        if(fn(x)>0)lo=x;else hi=x
+    }
+    return hi
+ };
+ const slope=x=>x**(n-1)*(n+(n+1)*x);
+ const threshold=x=>1/(1.5+(2-x+2/(1+x))/(x-x**n));
+ const min=threshold(root(x=>(2*n-1)*(1-2*x)-2+slope(x)));
+ const cut=threshold(.5),max=cut+.55*(cut-min);
+ const delta=d===null ? .13 : min+(max-min)*d;
+ const x=delta>=cut ? .5 : root(u=>delta-threshold(u));
+ const l=(1-2*x)/(2-slope(x));
+ const F=x*(1-x)-l*(2*x-x**n*(1+x));
+ const B=2/(4*(1-l)+F);
+ const q=[2*B*(1-l),-B,l*B];
+ const cost=F*B/2+delta*B*(3-l);
+ return {x,q,cost,min,max,cut,delta};
+}
+function plotB(){
+ const n=+el("menu").value-1;
+ const {x,q,cost,min,max,cut,delta}=solve(n,el("noise").value/10000);
+ el("current").textContent=pct(delta,5);
+ el("noise").setAttribute("aria-valuetext",pct(delta,5));
+ el("lo").textContent=pct(min,4);
+ el("hi").textContent=pct(max,4);
+ const heights=q[2]===0?[1,3]:[1,3,2*n+1];
+ el("slots").textContent=heights.join(", ");
+ el("coefs").innerHTML=heights.map((h,k)=>'<tr><td>'+h+'</td><td>'+q[k].toFixed(7).replace("-","−")+'</td></tr>').join("");
+ el("when").textContent="As noise drops below "+pct(cut,5)+", height "+(2*n+1)+" becomes useful.";
+ el("full").textContent=pct(cost,6);
+ el("pair").textContent="With the first two alone, "+pct((1+24*delta)/17,6)+".";
+ const svg=el("curve"),{X,Y}=grid(svg,"Relative residual",1,-.068,.068,"Location t");
+ const newLaw=t=>1-(1+t)*(q[0]+t*q[1]+t**n*q[2]);
+ const line=(law,ink,style)=>'<path d="'+Array.from({length:601},(_,i)=>(i?"L":"M")+X(i/600)+" "+Y(law(i/600))).join("")+'" fill="none" stroke="var(--'+ink+')" stroke-width="2.5" '+style+'/>';
+ svg.insertAdjacentHTML("beforeend",line(newLaw,"a","")+line(t=>(1-8*t+8*t*t)/17,"b",'stroke-dasharray="4 5"')+[0,x,1].map(t=>'<circle cx="'+X(t)+'" cy="'+Y(newLaw(t))+'" r="4" fill="var(--a)"/>').join(""));
+}
+const list=(key,nums)=>{el(key).innerHTML=nums.map(n=>'<option value="'+n+'">'+n+' · heights 1 to '+(2*n-1)+'</option>').join("");el(key).value=16};
+list("depth",Object.keys(rows));
+list("menu",[3,4,5,6,8,10,16,32,64,128,256]);
+const first=solve(15,null);
+el("noise").value=10000*(first.delta-first.min)/(first.max-first.min);
+el("menu").onchange=()=>{el("noise").value=2200;plotB()};
+el("noise").oninput=plotB;
+el("depth").onchange=el("method").onchange=plotA;
+plotA();plotB();
+window.addEventListener("resize",()=>{plotA();plotB()});
+</script>
+</body>
+</html>
