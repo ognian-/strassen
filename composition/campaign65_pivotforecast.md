@@ -1,0 +1,6 @@
+# LXV · An erased address before the first law is known
+
+[Earlier comparisons](campaign64_pivot.md) · [Plan](campaign65_plan.md)
+
+* On 26 keep both positive odd targets, every old reading and the simultaneous crossing. Distinguish a missing register disclosed before choosing the surviving cuts, a silent register whose disappearance is never disclosed and a paid menu of responses with one late choice. I expect a common late choice to cost more than choosing two individually. Test the priced four-row reservation, the full spare columns, the smaller rectangles and a load carried on the original positions. Seek a short actual column reserve and a lower bound before asking whether the same decisions work at every multiplier.
+* In the three-law experiment couple the first nonzero transverse degree to a bad port. Keep a common clock, distinguish an operator report from a projective chart and fix a finite truncation bound before preinstalling anything. I expect early scalar purchases to do worse than a reusable choice of physical inputs. Reverse the measured quaternion comparison with identical pair traces, and test the zero image, an unknown erasure, a bounded delay and a flipped side separately.

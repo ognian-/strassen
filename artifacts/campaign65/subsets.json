@@ -1,0 +1,44 @@
+{
+  "names_by_degree": {
+    "2": 91,
+    "3": 220,
+    "4": 210
+  },
+  "nodes": [
+    "ck aej bgi dfh",
+    "bej cgi adfh",
+    "fi jk bdh aceg",
+    "cj adfh begi",
+    "fj ik beh acdg",
+    "acj bdi efgh",
+    "acj bei dfgh",
+    "gk adj bei cfh",
+    "gk afj bei cdh"
+  ],
+  "terminal_upper_bounds": [
+    280,
+    266,
+    267,
+    226,
+    259,
+    257,
+    294,
+    191,
+    233,
+    264,
+    243,
+    238,
+    242,
+    251,
+    298,
+    248,
+    250,
+    252,
+    228,
+    253,
+    279,
+    271,
+    247,
+    254
+  ]
+}

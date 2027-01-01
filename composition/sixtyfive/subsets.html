@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why 307 falls short · Angular menus · LXV</title>
+<style>
+:root{--ink:#173438;--teal:#08665f;--muted:#48635f;--copper:#9f4624;--rust:#bf623d;--rule:#c5cdc0;--cream:#fffdf7;--wash:#e3efea;--sand:#deded3}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:#f6f3ea;font:16px/1.53 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(1080px,93%);margin:2em auto}
+a{color:var(--teal);text-underline-offset:.18em}
+a:hover{color:var(--copper)}
+p,h1,h2,h3{margin:0}
+header{padding-bottom:1.55rem}
+header p{max-width:76ch}
+header nav,footer,.row,.controls,.legend{display:flex;align-items:center;justify-content:space-between;gap:.65rem;flex-wrap:wrap}
+nav,footer{font-size:.9em}
+.eyebrow{font-weight:730;font-size:.76rem;color:var(--teal);letter-spacing:.13em;text-transform:uppercase}
+h1,h2,.big{font:normal 2rem/1.1 Georgia,serif;letter-spacing:-.03em}
+h1{font-size:clamp(2.35rem,6.6vw,4.45rem);margin:.3em 0 .22em}
+h1 em{color:var(--copper);font-style:normal}
+h2{font-size:clamp(1.55rem,3.8vw,2rem)}
+h3{font-size:1em}
+.small,small{font-size:.875rem;color:var(--muted)}
+.board,.endings{background:var(--cream);border:1px solid var(--rule);border-radius:16px;box-shadow:0 6px 21px #39473408}
+.board{display:grid;grid-template-columns:1fr 1fr;overflow:hidden}
+article,aside,.endings{padding:clamp(1rem,3vw,1.8rem)}
+article{display:flex;flex-direction:column;gap:.95rem;min-width:0}
+aside{background:#f0f5ef;border-left:1px solid var(--rule)}
+button{cursor:pointer;color:var(--ink);font:inherit;font-weight:600;background:var(--cream);border:1px solid #96aba0;border-radius:.5rem;padding:.54em .86em}
+button:hover:enabled{color:var(--teal);border-color:var(--teal);background:var(--wash)}
+button:disabled{opacity:.55;cursor:default}
+button:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #c15227;outline-offset:3px}
+#near{background:var(--teal);color:white;border-color:transparent;margin-left:auto}
+#near:hover{background:#004d45;color:white}
+.controls{justify-content:flex-start;font-size:.9em;gap:.48em;padding-top:1rem;margin-top:auto;border-top:1px solid var(--rule)}
+#trail{display:flex;align-items:center;flex-wrap:wrap;gap:.36em;font-size:.88rem;color:var(--muted)}
+#trail b{background:#f5e7db;color:var(--copper);padding:.1em .36em;border-radius:4px;font:600 .98rem ui-monospace,monospace}
+#step{color:var(--copper)}
+#prompt:focus{outline:none}
+#choices{display:grid;grid-template-columns:1fr 1fr;gap:.6em}
+.choice{padding:.68rem .85rem;text-align:left;border-color:var(--rule)}
+.choice strong{display:block;color:var(--teal);font:600 1.48em/1.25 ui-monospace,monospace;letter-spacing:.025em}
+.choice span{display:block;font-weight:450;font-size:.85em;color:var(--muted)}
+.choice b{color:var(--copper)}
+#sum{font-weight:650;font-size:.9em}
+#sum:empty{display:none}
+#done{border-left:4px solid var(--copper);background:#f8eadd;padding:.9em;color:#733319}
+.big{font-size:3.3rem;color:var(--teal)}
+.big span{font-size:1.35rem;color:var(--muted)}
+#delta{font-weight:650;font-size:.93em}
+#delta.loss{color:var(--copper)}
+.track{position:relative;margin:1.1rem 0 2.2rem;background:var(--sand);height:12px;border-radius:3px}
+#bar{height:100%;background:var(--teal);border-radius:3px}
+.marker{position:absolute;height:23px;border-left:2px solid var(--ink);left:57.581574%;top:-5px}
+.marker span{position:absolute;top:21px;transform:translateX(-50%);white-space:nowrap;font-size:.8rem;font-weight:650}
+.legend{justify-content:flex-start;gap:1em;font-size:.8em;margin:.7rem 0}
+.legend i{display:inline-block;width:.73em;height:.73em;border-radius:2px;margin-right:.37em;background:var(--teal)}
+.legend .cut{background:var(--rust)}
+.legend .gone{background:var(--sand)}
+.counts{display:flex;justify-content:space-between;gap:.6em;font-size:.88em;margin-top:.78rem}
+.counts span{color:var(--muted)}
+#grids svg{display:block;width:100%;margin-top:.25em}
+#report{padding-top:.95em;margin-top:.95em;border-top:1px solid var(--rule)}
+.endings{margin-top:1.1em}
+#branches{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:5px;margin:1rem 0}
+#branches button{position:relative;display:flex;align-items:end;justify-content:center;isolation:isolate;height:52px;font-weight:600;font-size:.84em;border-color:#cdd5ca;padding:0 0 .12em}
+#branches i{position:absolute;z-index:-1;bottom:0;left:0;right:0;background:#cce3da;border-radius:0 0 5px 5px}
+#branches button[data-current="true"]{border:2px solid var(--teal)}
+#branches button[data-near="true"] i{background:#efbea6}
+#branches button[aria-pressed=true]{color:white}
+#branches button[aria-pressed=true] i{background:var(--teal)}
+details{margin-top:1em;border-bottom:1px solid var(--rule);padding:.5rem 0 1rem}
+summary{font-weight:650;cursor:pointer;color:var(--teal)}
+details p{max-width:86ch;margin:.75em 0}
+code{font:600 .99em ui-monospace,monospace;color:var(--copper)}
+footer{padding-top:1.2rem}
+@media(max-width:780px){main{margin:1rem auto}.board{grid-template-columns:1fr}aside{border-left:none;border-top:1px solid var(--rule)}#branches{grid-template-columns:repeat(6,minmax(0,1fr))}}
+@media(max-width:380px){.controls button{padding:.48em}.choice{padding:.5em}#near{margin-left:0}#choices{gap:.4em}.legend{gap:.55em}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<nav><span class="eyebrow">Geometry of Context &nbsp; / &nbsp; LXV &nbsp; / &nbsp; Angles</span><a href="../sixtyfour/offsets.html#menu">Try the original menu ↗</a></nav>
+<h1>Why <em>307</em> falls short</h1>
+<p>Can one menu of 307 settings serve 300 angular channels? A successful menu would require <strong>300 positions</strong> in a family of letter sets. Follow the nine tests below. Every possible route leaves at most <strong>298</strong>.</p>
+</header>
+<noscript>Enable JavaScript to step through the proof, or <a href="../campaign65_subsets.md">read the full argument</a>.</noscript>
+<section class="board" aria-label="Interactive exclusion proof">
+<article>
+<div class="row"><span id="step" class="eyebrow"></span><span id="depth" class="small"></span></div>
+<div id="trail" aria-label="Exclusions so far"></div>
+<h2 id="prompt" tabindex="-1"></h2>
+<p id="why"></p>
+<div id="choices" aria-label="Sets to exclude"></div>
+<p id="sum"></p>
+<p id="done" hidden></p>
+<div class="controls">
+<button id="back" type="button">← Back</button>
+<button id="reset" type="button">Restart</button>
+<button id="near" type="button">Closest case ↗</button>
+</div>
+</article>
+<aside aria-label="Remaining candidate positions">
+<div class="eyebrow">Positions still possible</div>
+<div class="row" role="status" aria-atomic="true"><div class="big"><strong id="remaining"></strong> <span>of 521</span></div><div id="delta"></div></div>
+<div class="track" aria-hidden="true"><div id="bar"></div><div class="marker"><span>300 needed</span></div></div>
+<div class="legend"><span><i></i>Possible</span><span><i class="cut"></i>Just removed</span><span><i class="gone"></i>Removed earlier</span></div>
+<div id="grids"></div>
+<p id="report" class="small"></p>
+</aside>
+</section>
+<section class="endings">
+<div class="row"><h2>All 24 endings</h2><span class="eyebrow" id="verified"></span></div>
+<p class="small">Each bar shows a final upper bound against 300. Select one to inspect its exclusions. The outlined endings are reachable from your current step.</p>
+<div id="branches"></div>
+<p class="small">The closest case falls short by two. This rules out 307 and every smaller menu. The remaining range is <strong>308–310 entries</strong>.</p>
+</section>
+<details>
+<summary>How do the letter sets represent the geometry?</summary>
+<p><strong>One common index.</strong> Each channel receives a station name. You must choose the same menu index for all 300 channels. For that channel, group the entries by the one station where their angle fails. Each group is a block. Splitting blocks into 300 groups only makes a defeating request harder to find.</p>
+<p><strong>Seven extra labels.</strong> Taking one block per channel can cover all 307 entries if disjoint blocks from distinct channels first cover seven more labels than the number of blocks taken. The remaining channels each cover one leftover label. A block of size three contributes two extra labels, its <em>excess</em>.</p>
+<p><strong>Positions.</strong> The <a href="../campaign65_subsets.md">linear algebra argument</a> turns a surviving menu into 300 distinct positions indexed by pairs, triples and quartets of letters. There are 14 letters for pairs, 12 for triples and 10 for quartets. Letters denote coordinates in that proof. A disjoint collection of positions of excess seven would give the forbidden covering request.</p>
+<p><strong>Why exclusions spread.</strong> The proof lets us assume that taking subsets down to pairs or replacing a letter by a smaller unused letter keeps a position in the family. For example, if <code>ck</code> is missing, then <code>dl</code> and <code>adl</code> must also be missing. More generally, compare the final letters of a sorted candidate with the missing set. If every corresponding letter is equal or later, remove that candidate.</p>
+<p><strong>Completeness.</strong> Each test lists disjoint sets with excess seven. At least one must be absent, perhaps several. Exploring each possible absence covers every case even when branches overlap. Each route uses only some of the nine tests. The diagram recomputes all branches locally. It verifies the finite counting step, while the reduction from angles is in the written proof.</p>
+</details>
+<footer><a href="../campaign65_subsets.md">Read the nine-test certificate →</a><a href="../sixtyfour/offsets.html#menu">Return to the 300-channel experiment →</a></footer>
+</main>
+<script>
+"use strict";
+const tests = [
+  "ck aej bgi dfh", "bej cgi adfh", "fi jk bdh aceg", "cj adfh begi",
+  "fj ik beh acdg", "acj bdi efgh", "acj bei dfgh", "gk adj bei cfh", "gk afj bei cdh"
+];
+const alphabet = "abcdefghijklmn", target = 300;
+function combinations(n, k, start = 0, prefix = "") {
+  if (k === 0) return [prefix];
+  const out = [];
+  for (let j = start; j <= n - k; j++)
+    out.push(...combinations(n, k - 1, j + 1, prefix + alphabet[j]));
+  return out;
+}
+const groups = [2,3,4].map(k => combinations(18 - 2*k, k));
+function forced(term, candidate) {
+  const offset = candidate.length - term.length;
+  return offset >= 0 && [...term].every((letter, i) => letter <= candidate[offset + i]);
+}
+const nodes = [], leaves = [];
+function visit(family, parent = null, cut = "") {
+  const node = {family, parent, cut, trail: parent ? parent.trail.concat(cut) : [], children: []};
+  if (family.size < target) {
+    node.leaf = leaves.push(node);
+    return node;
+  }
+  node.index = nodes.push(node);
+  const test = tests[node.index - 1].split(" ");
+  const letters = test.join("");
+  if (!test.every(t => family.has(t)) || new Set(letters).size !== letters.length ||
+      letters.length - test.length !== 7) throw Error("Invalid exclusion test");
+  node.children = test.map(term => visit(new Set([...family].filter(s => !forced(term, s))), node, term));
+  return node;
+}
+const root = visit(new Set(groups.flat()));
+const closest = leaves.reduce((a,b) => a.family.size >= b.family.size ? a : b);
+if (nodes.length !== tests.length || leaves.length !== 24 || closest.family.size !== 298)
+  throw Error("Unexpected proof tree");
+const el = id => document.getElementById(id);
+let current = root;
+function go(node, moveFocus = true) {
+  current = node;
+  const n = node.family.size, prev = node.parent, removed = prev ? prev.family.size - n : 0;
+  el("remaining").textContent = n;
+  el("delta").className = node.leaf ? "loss" : "";
+  el("delta").textContent = node.leaf ? (target-n)+" short" : (n-target)+" above target";
+  el("bar").style.width = (100*n/root.family.size)+"%";
+  el("step").textContent = node.leaf ? "Ending "+node.leaf+" / 24" : "Test "+node.index+" / 9";
+  el("depth").textContent = node.trail.length+" exclusions so far";
+  el("trail").innerHTML = ["Start",...node.trail.map(t => "<b>−"+t+"</b>")].join(" → ");
+  el("back").disabled = el("reset").disabled = !prev;
+  el("prompt").textContent = node.leaf ? "This branch is ruled out" : "Which set is missing?";
+  el("why").textContent = node.leaf ?
+    "Even keeping every remaining position leaves only "+n+". No further exclusions are needed." :
+    "These sets share no letters. Together they would defeat the menu. Choose one to exclude and see how many other positions must go with it.";
+  el("choices").replaceChildren();
+  for (const child of node.children) {
+    const b = document.createElement("button");
+    b.className = "choice";
+    b.type = "button";
+    b.innerHTML = "<strong>"+child.cut+"</strong><span>Excess "+(child.cut.length-1)+" · <b>−"+(n-child.family.size)+"</b></span>";
+    b.setAttribute("aria-label","Exclude "+child.cut+" with excess "+(child.cut.length-1)+". Remove "+(n-child.family.size)+" positions.");
+    b.onclick = () => go(child);
+    el("choices").append(b);
+  }
+  el("sum").textContent = node.leaf ? "" : "Excess (letters minus one per set)   "+node.children.map(c => c.cut.length-1).join(" + ")+" = 7";
+  el("done").hidden = !node.leaf;
+  el("done").textContent = node === closest ? "This is the closest case. Even here 298 < 300." :
+    "Every other branch also stops below 300. The largest upper bound is 298.";
+  el("grids").innerHTML = groups.map((group,i) => {
+    let count = 0;
+    const rects = group.map((s,k) => {
+      const live = node.family.has(s);
+      if (live) count++;
+      const fill = live ? "var(--teal)" : prev && prev.family.has(s) ? "var(--rust)" : "var(--sand)";
+      return '<rect width="6" height="6" rx="1" x="'+(k%46*9)+'" y="'+(Math.floor(k/46)*9)+'" fill="'+fill+'"><title>'+s+'</title></rect>';
+    }).join("");
+    return '<div class="counts"><strong>'+["Pairs","Triples","Quartets"][i]+'</strong><span>'+count+" / "+group.length+'</span></div><svg aria-hidden="true" viewBox="0 0 414 '+(9*Math.ceil(group.length/46))+'">'+rects+"</svg>";
+  }).join("");
+  el("report").textContent = prev ?
+    "Removing "+node.cut+" rules out "+(removed-1)+" other positions. Their last "+node.cut.length+" letters are each at least as late as the corresponding letter in "+node.cut+"." :
+    "Each square is one position. Pairs use letters a–n, triples a–l and quartets a–j. Hover over a square to read its set.";
+  for (const [j, b] of Array.from(el("branches").children).entries()) {
+    b.dataset.current = String(node.trail.every((t,k) => leaves[j].trail[k] === t));
+    b.setAttribute("aria-pressed", String(node === leaves[j]));
+  }
+  if (moveFocus) el("prompt").focus({preventScroll:true});
+}
+for (const leaf of leaves) {
+  const b = document.createElement("button");
+  b.type = "button";
+  b.title = "Exclude "+leaf.trail.join(" → ");
+  b.setAttribute("aria-label","Ending "+leaf.leaf+". "+b.title+". "+leaf.family.size+" positions.");
+  b.innerHTML = '<i style="height:'+(100*leaf.family.size/target)+'%"></i>'+leaf.family.size;
+  b.dataset.near = String(leaf === closest);
+  b.onclick = () => {go(leaf); el("prompt").scrollIntoView({block:"nearest"});};
+  el("branches").append(b);
+}
+el("back").onclick = () => go(current.parent || root);
+el("reset").onclick = () => go(root);
+el("near").onclick = () => go(closest);
+el("verified").textContent = nodes.length+" tests · "+leaves.length+" endings checked";
+go(root, false);
+</script>
+</body>
+</html>

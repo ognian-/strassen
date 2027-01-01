@@ -1,0 +1,24 @@
+{
+  "gaussian": {
+    "charges": [
+      1035,
+      1036,
+      1107,
+      1107
+    ],
+    "extra": "01510",
+    "neighbors": 103,
+    "tested": 9
+  },
+  "real": {
+    "charges": [
+      909,
+      910,
+      1099,
+      1107
+    ],
+    "extra": "01220",
+    "neighbors": 51,
+    "tested": 1
+  }
+}

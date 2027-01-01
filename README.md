@@ -14,6 +14,14 @@ Every campaign report from LII onward ends with a
 
 ## Read first
 
+- [Campaign LXV](composition/campaign65.md) measures how many choices must
+  be installed together. Start with the [angular proof viewer](composition/sixtyfive/subsets.html),
+  [matching periods](composition/campaign65_mirror.md), [geometric support](composition/campaign65_conormal.md)
+  or [braid decisions](composition/campaign65_guards.md).
+  See the [59 results](composition/campaign65.md#recurring-results),
+  [study index](composition/campaign65_index.md), [replay guide](composition/sixtyfive/protocol.md),
+  [omissions](composition/campaign65.md#research-omissions-and-constraints)
+  and [LXVI proposal](composition/campaign66_plan.md).
 - [Campaign LXIV](composition/campaign64.md) asks how many observations must
   agree before one rule works everywhere. Try the
   [interactive reference experiment](composition/sixtyfour/offsets.html) or

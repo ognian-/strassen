@@ -1,0 +1,33 @@
+{
+  "base": 10000000,
+  "panels": [
+    {
+      "cap": 5,
+      "lists": 252144,
+      "planes": 37,
+      "total": 35,
+      "vertical": false
+    },
+    {
+      "cap": 15,
+      "lists": 322776,
+      "planes": 54,
+      "total": 26,
+      "vertical": false
+    },
+    {
+      "cap": 5,
+      "lists": 14550,
+      "planes": 8,
+      "total": 35,
+      "vertical": true
+    },
+    {
+      "cap": 15,
+      "lists": 385182,
+      "planes": 14,
+      "total": 26,
+      "vertical": true
+    }
+  ]
+}

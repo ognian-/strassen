@@ -2,6 +2,13 @@
 
 **17 December 2026** · [Research overview](../README.md) · [Code and reproduction](#7-reproduce-the-campaign)
 
+[Campaign LXV](campaign65.md) measures what can be chosen after disclosure.
+See [angular menus](campaign65_angles.md), [three replacements at 388](campaign65_issued.md),
+[double-plane support](campaign65_conormal.md), [clock recovery](campaign65_clock.md),
+[59 results](campaign65.md#recurring-results), [study index](campaign65_index.md),
+[checks](sixtyfive/protocol.md), [open cases](campaign65.md#research-omissions-and-constraints)
+and [LXVI proposal](campaign66_plan.md).
+
 [Campaign LXIV](campaign64.md) studies when agreement on smaller experiments extends to the whole family.
 Try the [interactive angle experiment](sixtyfour/offsets.html), [signed trades](campaign64_cuts.md),
 [clock with a wrong reading](campaign64_clock.md) and [moving period test](campaign64_motion.md).

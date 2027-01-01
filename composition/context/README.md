@@ -1,6 +1,6 @@
 # Geometry of Context
 
-[Campaign LXIV](../campaign64.md) · [Studies](../campaign64_index.md) · [Interactive experiment](../sixtyfour/offsets.html) · [Study sheet](atlas/study-sheet.md) · [Original 57 lines](driver/frontier.md) · [Six investigations](../campaignR.md#six-investigations) · [59 recurring assignments for LXV](../campaign65_plan.md#recurring-assignments)
+[Campaign LXV](../campaign65.md) · [Studies](../campaign65_index.md) · [LXV proof viewer](../sixtyfive/subsets.html) · [LXIV interactive experiment](../sixtyfour/offsets.html) · [Study sheet](atlas/study-sheet.md) · [Original 57 lines](driver/frontier.md) · [Six investigations](../campaignR.md#six-investigations) · [59 recurring assignments for LXVI](../campaign66_plan.md#recurring-assignments)
 
 **What does a representation leave for its surroundings to supply, and how early is that information needed?** Use this question to choose joint discoveries across the six investigations. Each recurring line retains its own mathematical questions, evidence and standards. One subject may support many contexts. One context may be tested in several subjects. We leave the nature and existence of a single common object open.
 

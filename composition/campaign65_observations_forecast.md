@@ -1,0 +1,9 @@
+# LXV · Before sharing a witness
+
+[Plan](campaign65_plan.md) · [Starting evidence](campaign64_observations.md)
+
+Ask whether a **particular** local obstruction identifies the actual extra instruction. In the 49 installation I expect private triples to persist at every optimum, even if requests are assigned after the fact. Test all newly attainable shared claims before and after purchasing a redundant child. Return the number of active owners to uniform Pappus demand tuples and to the Walsh leading reduction, including a truly unbalanced endpoint. For Hamming expect a second price below two cubes to fail by rank. Retain the lifted matching and standard cube controls. In the harmonic installation compare the two split directions before pricing actual permutations and work. A pair of skew split directions should be especially expensive.
+
+I expect a seven-message decoder to survive modestly reduced observations when only public digits are charged. Charge both the selector and the transmission law before claiming a low degree implementation. Compare with hidden response labels using one controller per ordinal, pricing exchanges after a real false answer. In the First problem seek a global square-root law for 232 against all slopes, not just the regime inherited from 233. In the transport game test whether more than one forced parity can contribute new noncoincident cuts after restoring the old integer lift.
+
+I expect the two final forest readings to need their true error positions for any further saving. Test whether a single damaged transcript can realize four parents. In reverse check how an adaptive calendar with a fixed number of independent banks can replace an unbounded allocation of tests, requiring every spent-on-error branch. When permanent endpoints are prescribed, compare the cost of sharing a leaf on a subset of centres with the all-or-private rule, keeping the positive pairs and physical top constraints.

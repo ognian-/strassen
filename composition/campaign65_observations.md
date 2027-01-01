@@ -1,0 +1,22 @@
+# Which histories must survive a common purchase?
+
+[Plan](campaign65_plan.md) · [Initial predictions](campaign65_observations_forecast.md) · [Geometry of Context](context/README.md) · [Transport prediction](campaign65_aperture_forecast.md)
+
+## A fixed physical loss has two very different prices
+
+On [the nine-parent installation](campaign65_observations_joint.md), the first choices fix the possible owners of a request. Pay 49 and allow ordinary dispatch. Exactly four of the physical children must appear. Announce one missing child before late purchases and 50 suffice and can be necessary. Freeze the entire list before the loss and it takes 93. Rounding each independent fractional bill only forces 92. A single three-by-three-by-three private subset forces the extra purchase, by checking how often the same child can occur across parallel slices.
+
+The forecast that a triple would always detect the need for the 49th slot failed. On another optimum a single residual request is responsible, and all 39 others can be added simultaneously for free. The reverse experiment uses [all owners of each Pappus tuple](campaign65_observations_cross.md). Assigning even a small share to every physical owner forces a new strict excess above $1/220$. Going back to the Walsh matching, 24 leading descriptions survive actual disjoint assignment in one test. Each would require the same lower column to have two incompatible exact valuations. A rational pure-pair solution would need three or more unbalanced pairs on one side.
+
+## When the same answer changes its price
+
+* A [late adviser](campaign65_observations_gates.md) needs just the four lowest public digits with seven messages and degree four on both sides. Suppressing public information forces an eighth message. Reversing the disclosure in [two independent banks](campaign65_observations_banks.md), a single scheduling bit saves an unbounded number of tests. On the [232 price word](campaign65_observations_dates.md) one fractional slope instead of integer quotes can itself yield linearly many strict intervals.
+* The [six reliable pairs](campaign65_observations_sensors.md) leave exactly three candidate instruments on a continuous family even after varying the unknown scale. Testing one more pair cannot separate all three. On reply exchanges, splitting the names helps only once every copy of a particular relation is released. The cheapest equal-weight bill uses four class bits and four actually delivered exchanges. A similar distinction appears in [protected assignments](campaign65_observations_gates.md#every-shared-degree-both-ends-pinned). Concentrating all protected partners at one site preserves the sharp size, but reducing each shared leaf's degree still changes the number needed.
+* [Two fresh Hamming switches](campaign65_observations_path.md) have a sharp second price of twice the first, by extending the labels visible on every affine slice through the missing zero syndrome. In the [two-split harmonic comparison](campaign65_observations_halves.md), restoring the other sign channel excludes both skew directions and distinct directions with a common block line.
+* The [guarded cuts](campaign65_observations_guard.md) now admit exponentially many parity prefixes at the old spacing. The same test tree must encode departures from an approximate translation symmetry across many residue classes. In [one transported quaternion frame](campaign65_aperture.md) even a single corrupted timestamp can require every preset on the circle. Changing the tested observable to a quaternion product with an unknown clock makes a different sharp bound possible. One fixed polynomial operand distinguishes the rotations through degree $D+5$ under one substituted coefficient.
+
+[Independent physical and algebraic tests](../test_composition65_observations.py) · [Exact frame tests](../test_composition65_aperture.py)
+
+### Limits
+
+The sharp lost-child prices are for a fixed first installation. Some older 49 budgets and two sampled triple exclusions are unresolved. The strict Pappus bound and the Walsh restriction are lower tests only. Arbitrary two-split harmonics, matching-only replacements at twelve or more fibres, the fourth-instrument question on general transcripts and full-rate transport at the earlier deadline remain open. The clock correction preserves pair traces and the native measured system under paid external calibration. It requires the real coefficient of the entire mixed product on the same clock. A fully corrupted port remains impossible.
