@@ -1,0 +1,112 @@
+# One diagonal relation, two actual loops and a torsion section
+
+[Results](campaign61_collapse.md) · [Local geometry](campaign61_collapse_fibres.md) · [Rational bounds on every branch](campaign61_collapse_weights.md) · [Checks](sixtyone/collapse_ranks.py)
+
+Keep $s>0$ small. Let $S=D_{s,\epsilon}$ with $0<\epsilon<\sqrt{1+s^2}-1$ and let $D=D_{s,0}$. Write $r=m^7$. All homology here uses integral coefficients unless indicated. Three maps will exhibit different integral charges.
+
+## Spheres over a single tangency
+
+The power map $\phi:X\to Q^6$ has degree $r$. It is a base change of the finite flat map of projective spaces, and is étale at each of the $r$ preimages of the tangent point. For sufficiently small $\epsilon$ orient all vanishing spheres $\delta_b$ as lifts of a single real sphere in the smooth five-quadric section downstairs. Its $H_5$ vanishes by the cell decomposition. Pulling back the dual class, using transverse inverse image on the support of a Thom form, gives
+$$
+ \sum_{b\in(\mathbb Z/m)^7}\delta_b=0.
+$$
+This specifies the relation with its signs. It does not sum unrelated orientation conventions.
+
+An independent rational test uses the degree-$m$ sixfold $Y_\epsilon$ defined by the moving equation alone. In coordinates $w_i=x_i^m$ on $x_0=1$, the equation on this sixfold after translating to its critical center is $\sum_1^6 z_i^2-(2\epsilon+\epsilon^2)$. Take a tube of a form with pole three. By adjunction its numerator degree is $7m-8$. With $0\le e_i<m$ for $i=1,\ldots,7$, every exponent vector except the last $(m-1,\ldots,m-1)$ occurs after homogenization. For a simple pole displaced by $t$ the leading period is
+$$
+ c\,(2\epsilon+\epsilon^2+t)^2
+ \prod_{i=1}^7 x_i^{e_i+1-m}
+$$
+evaluated at the critical center, for common $c\ne0$. Indeed the six-dimensional radial volume scales by the third power and its derivative is a nonzero second power. The remaining factors are the power Jacobian and the monomial. Odd Taylor terms integrate to zero. Half the second derivative in $t$, at fixed $Y_\epsilon$, leaves the nonzero leading coefficient as $\epsilon\to0$. This gives exactly the nontrivial characters of the grid and rank $r-1$. The pole argument is developed further in [the graded test](campaign61_collapse_weights.md). A rational character table alone would not prove saturation.
+
+## Primitive integrality by a second set of spheres
+
+For any of the seven varying coordinates $k$ choose an auxiliary null normal with $c_0=1$ and $\beta=c_k>0$ very small. Choose one of the other entries imaginary balancing the remaining positive entries, which stay bounded away from zero. Let $R$ be the other six indices. Then $c_R^2=-1-\beta^2$. Substitute
+$$
+ w_R=\frac{1+\epsilon+\beta x_k^m}{1+\beta^2}\,c_R+V,\qquad V\perp c_R.
+$$
+In orthonormal complex coordinates on that complement the equation becomes
+$$
+ \sum_{i=1}^{5}z_i^2+\frac{(x_k^m-(1+\epsilon)\beta)^2}{1+\beta^2}=2\epsilon+\epsilon^2.
+$$
+At $0<\epsilon\ll\beta^2$ the two values for $x_k^m$ at $z=0$ are positive. Their roots are on common rays. The real five-sphere over each radial segment has real four-sphere slices, shrinking to a point at the two ends. These are precisely the individual lifts used above, for each of the $m^6$ choices of the other roots.
+
+Now join two consecutive **inner** roots by an arc staying inside the inner circle except at its endpoints, with tangent directions distinct from the departing radial segments. Along the arc take the real unit four-sphere times a continuous square root of the right side for $\sum z_i^2$, collapsing the ends. This is another five-sphere, smooth at the ends in the square-root coordinates (choose smooth arcs straight near the ends). All changes in $w_R$ are $O(\beta)$, so each prescribed choice of the other six roots extends throughout this construction without reaching zero. Its only intersections with the first spheres are the two endpoints. They are transverse. In the $z$ chart the real tangent planes differ by half the angle between the two departing rays at a simple root. Both intersection numbers have magnitude one and they are opposite by the diagonal relation. The case $m=1$ needs no arcs.
+
+Transport these tests back to the given normal along the complex open null quadric with $c_0=1$, all coordinates nonzero and no vanishing proper subsum of their squares. This nonempty Zariski open is path connected. Along each compact path one may choose a uniformly short transverse step and disjoint Milnor charts. The deck action commutes with transport. Its labels can undergo a common translation and the downstairs orientation a common reversal. Neither changes the available edge differences. Varying $k$ now realizes the edges of a connected seven-factor grid.
+
+Consequently the integral intersection readings against the $\delta_b$ fill the whole lattice $\{z\in\mathbb Z^r:\sum z_b=0\}$. This proves that the embedded lattice $V=\mathbb Z^r/\mathbb Z\mathbf1$ generated by the spheres is primitive. A dual basis in the ambient homology gives a retraction. The smooth middle homology is free by weak Lefschetz in degree four, universal coefficients and Poincaré duality.
+
+The simultaneous positive loop about zero has $N=T-I$ with $N^2=0$. By the [local Picard–Lefschetz formula](https://webhomes.maths.ed.ac.uk/~v1ranick/papers/nicolae2.pdf#page=192), disjoint spheres contribute their individual transvections with one common sign. Thus its image in $V$ is the sum-zero lattice modulo the diagonal, of cyclic cokernel $r$, via the sum of coefficients modulo $r$. Its nonzero Smith entries for $r>1$ are
+$$
+ 1^{[r-2]},\quad r.
+$$
+In particular at the quartic a single simultaneous difference has rank 127 over the rationals and 126 in characteristic two. The marked spheres themselves retain rank 127 in both. The least positive scalar putting every marked vector into the image is $r$, witnessed by a single vertex. The construction is $z\mapsto r z-\sum z_i\,\mathbf1$, realized by the edge tests. This is a cost for a specific integral response, separate from a wire model.
+
+## The supported lattice and the signed plane
+
+Write $H$ for the quadric hyperplane, $h$ for the one on $X$, $A=\phi^*[L_+]$, $\gamma=2A-m^3 h^3$. The two rulings sum to $H^3$ by a split codimension-three linear section. Same-ruling intersection on the six-quadric is zero and opposite rulings pair to one. In particular $A^2=0$, $A\cdot\gamma=-r$, and $\gamma^2=-2r$.
+
+A maximal plane through the tangency has local multiplicity **one in the link reading**. In the complex cone $\sum_1^6 z_i^2=0$ its three-dimensional isotropic tangent space is the graph of an orthogonal complex structure $y=Jx$ in $z=x+iy$. Indeed the real projection is injective by isotropy, hence bijective, and $|x|=|y|$, $x\perp y$. The link is the unit tangent bundle of $S^5$ up to scale. This graph gives a section of degree one under projection to $x/|x|$, the retraction of the nearby positive smoothing. The tangent plane computes the local class by linearization. Lifting through the étale charts gives a generator at every node. The exact sequence with the diagonal relation fixes their common sign.
+
+Thus $H_6(D)$ is generated by the specialization of $h^2\cap[S]$ and this lifted plane. Its image in $H_6(X)$, written dually, is exactly
+$$
+ \mathbb Z m h^3+\mathbb Z A.
+$$
+The primitive rational part is the ruling line. The saturation is $\mathbb Z h^3+\mathbb Z A$. To see this in the original coordinates take the affine simplex $x_i=e^{\pi i/(2m)}t_i$ with $t_i\ge0$, $\sum t_i^{2m}=1$, and apply $\prod_{i=1}^7(1-\tau_i)$, $\tau_i$ multiplying just $x_i$ by $e^{\pi i/m}$. Every face cancels. Its image on $Q$ is the real sphere $w_i=i u_i$ once, with sign chosen by orientation. For the all-positive plane $w_{2j}+i w_{2j+1}=0$ the equations give $u_1=1$, and the other three equations have real pairs $(-u_{2j+1},u_{2j})$ of determinant one in each ordered pair. With the sphere oriented by the outward normal first, the intersection is $+1$. The hyperplane is trivial there. The second row can be any degree-one three-plane of $X$, constructed by pairing coordinates with $2m$th power ratio $-1$. This gives an integral triangular minor of absolute determinant one. In particular $\gamma$ has Betti content $\gcd(2,m^3)$.
+
+The quotient in the saturation has order $m$. Already for smooth $S$, the Gysin image is $\mathbb Z m h^3$. Thus $h^3$ has order $m$ on either open complement. $X$ itself has constant monodromy throughout. Relative support and the loss of integral information cannot be deduced from that constant action. On the central cone union a single component cut by two more hyperplanes supplies $h^3$ integrally.
+
+To fix the moving choice explicitly let $p=e_0+i e_1$, $q=(e_0-i e_1)/2$, $\alpha=(1+\sqrt{1+6s^2})/2$, and $t=s\sum_{j=2}^7e_j/\alpha$. The isometry fixing $q$, carrying $p$ to $p+t-(t^2/2)q$ and $v\perp p,q$ to $v-(v\cdot t)q$ has determinant one and takes $[p]$ to $[c(s)]$. Apply it to a pair of ruling planes through $p$ and take scheme pullbacks. These flat algebraic families on the indicated square-root chart extend through zero and retain their sign. The square-root and ruling choices are part of the receiver. They give no automatic descent across an arbitrary unmarked frame change.
+
+## A singular normal function and its vanishing restriction
+
+There are three different receivers even for this one $\gamma$.
+
+1. On the smooth locus of the **full** system $|\mathcal O_X(m)|$, restrict the Deligne cycle class of the algebraic ruling difference. On a smooth member the ordinary cohomology class vanishes by primitivity and Lefschetz. The resulting section of the intermediate Jacobian with variation $H^5(3)$ is the algebraic admissible normal function of [Brosnan, Fang, Nie and Pearlstein, Corollary 5.15](https://arxiv.org/pdf/0711.0964#page=15). For $m>1$ the very ample system has nontrivial vanishing cycles. Indeed perturb the tangent equation by generic small sections so that all $r$ Morse values split. Evaluations separate each pair of points. Individual nonzero vanishing spheres persist by local trivializations with boundary. The corollary identifies the rational singularity in the local intersection cohomology summand with the restriction to $D$. This is nonzero, of value $-r$ on the lifted plane. The same test applies to the central union since it still contains a representative. On $D_j$ with $j>0$ the supported primitives have nontrivial deck colors, hence pair to zero with $\gamma$ by averaging. This particular rational singularity vanishes there. For $m=1$ the nontrivial-vanishing-cycle hypothesis fails.
+2. On the punctured **power-coordinate disk**, the actual normal function of $\gamma$ vanishes identically. It comes from the smooth five-quadric downstairs, where both the primitive restriction and the intermediate Jacobian vanish. This is an integral statement about the chosen cycle lift. The full-system singularity is invisible even to all these disk values.
+3. For even $m$ the **half** $\zeta=A-(m^3/2)h^3$ instead gives a nonzero two-torsion section on this disk. Its rational singularity there is zero. The following integral computation distinguishes them.
+
+Let $\mathcal D\to\Delta$ be this smoothing and $\mathcal D^*$ its punctured part. The total space is smooth and retracts up to homotopy to $D$ after shrinking. This also follows by triviality away from the balls and the local Morse cone replacements. The specialization sequence and saturation above give torsion-free $H_5(D)$. Hence $H^6(\mathcal D)$ is exactly the dual of $H_6(D)$. Use the two generators just exhibited. The kernel of restriction to $\mathcal D^*$ is the image of $H^6_D(\mathcal D)\simeq H_6(D)$, given by intersections in the smooth total space. The specialized generator from the smooth section has zero row since it is a hyperplane square times a fiber of a disk. The lifted plane has square $-r$. In fact downstairs the plane lies in the central fivefold inside the smooth total space $\mathcal Q$ of the moving hyperplane. Its normal bundle in $\mathcal Q$ has
+$$
+ c(N_{L/\mathcal Q})=\frac{(1+H)^3}{1+2H}.
+$$
+The exact normal sequence divides $c(N_{L/Q})=(1+H)^4/(1+2H)$ by $1+H$, since the extra disk direction is trivial and the moving equation is a submersion in the total space, including at the tangency. The degree-three coefficient is $-1$. Pullback through the finite flat degree-$r$ map of total spaces multiplies this compact intersection by $r$. This uses the plane's class with multiplicities and does not require the inverse image to be a smooth plane.
+
+Thus a primitive input with value $k$ on the lifted plane restricts with exact order $r/\gcd(k,r)$ on $\mathcal D^*$. Its smooth-fiber value is zero. By the sequence over the circle this is the class in
+$$
+ H^1(\Delta^*,R^5\pi_*\mathbb Z(3))\simeq{\rm coker}(T-I)
+$$
+of the normal function, up to the conventional sign. To check the integral identification, over contractible arcs choose integral primitives of the restricted ordinary cocycle on the total space over the arc. On an overlap their difference is a closed degree-five cocycle. These are precisely the integral jumps of the local Abel–Jacobi lifts obtained from the same Deligne representative. The curvature and complex comparison cochains are common, and the difference projects to the periods in $H^5(\mathbb C)/F^3$. For odd weight that projection is injective on the real lattice. The Čech difference therefore computes both the integral edge class and the lift obstruction. Compare [Kerr and Pearlstein on normal functions](https://library2.msri.org/books/Book58/files/41kerr.pdf). At $k=-r/2$ the order is two. Twice the section is zero by item 2, using the split ruling identity in Chow, so it is nonzero everywhere on the connected smooth disk. This obstruction would be killed by rationalizing first. It matches the independent Smith calculation.
+
+## Returning the marked measurement to a braid
+
+At $m=2$, let $T_0,T_1$ be positive meridians of the first two critical values, based between them on the positive real segment. Use $N_i=T_i-I$. The 384 spheres at the second value are naturally the **edges** joining the 128 first spheres in two six-cubes. The seventh bit, the sign of $x_1$ relative to one chosen square root, selects a cube.
+
+Here a check on the actual simultaneous family matters. Put $\beta=s$, $k\ge2$ in the completed square above. For the other five last coordinates put $V=(i s\sum v_i/a,v)$ in the remaining six slots. Then $V^2=\sum v_i^2-(s^2/a^2)(\sum v_i)^2$ is real positive definite on real $v$. The downstairs real sphere is the same ellipsoid for every choice of $k$, with the last six powers real and $w_1$ positive imaginary. Its last powers have positive minimum until $\epsilon_1=\sqrt{1+s^2}-1$. At this first collision join the two **inner** roots by the real interval through zero in $x_k$ and take $v$ purely imaginary, using the positive real form for $v/i$. It shrinks at $\epsilon_1$. The other five last powers have real part $s(1+\epsilon+s x_k^2)/(1+s^2)>0$ and $w_1$ has positive imaginary part. Thus all $2^6$ choices of their square roots persist. The new sphere meets the original family exactly at its endpoints with independent tangent planes. Different $k$ give disjoint new spheres. Indeed a simultaneous point would have both $w_k,w_l$ real, each equal to $s(1+\epsilon+s w_{\rm other})/(1+s^2)$, forcing $w_k=w_l=(1+\epsilon)s$, strictly above the inner endpoint. For fixed $k$ distinct lifts are disjoint.
+
+Orient edge spheres so that the two maps have opposite incidence signs, say $N_1 v=B^\top v$, $N_0 e=-Be$ on coefficients, with $B$ the oriented vertex-edge matrix. This is possible because of skew intersection and the common positive loop convention. Then
+$$
+ N_0N_1|_V=-BB^\top=-L .
+$$
+No linear independence of the 384 edge cycles was assumed. The actual relation count is 15. On the node coefficients $L$ has eigenvalue $2j$ with multiplicity $2\binom6j$ by the cube characters. Remove one zero for the diagonal relation. The product has rank 126. A receiver recording only the two sums sees zero. A rival using two disconnected **collections of isolated points** fits that record too.
+
+Choose the product $v$ of two distinct bit signs on one cube, extended by zero on the other. Then $Lv=4v$, $B^\top v$ is even entrywise and $w=-N_1v/2$ is integral. They pair with absolute value 128, hence span a genuine free rank-two sublattice. With column-vector actions on $(v,w)$,
+$$
+ T_0=\begin{pmatrix}1&2\\0&1\end{pmatrix}=X,\qquad
+ T_1=\begin{pmatrix}1&0\\-2&1\end{pmatrix}=Y.
+$$
+This is a marked invariant block for these two loops. No assertion about its saturation, or about the whole monodromy group, is needed. The [calculation](sixtyone/collapse_ranks.py) carries the 128 and 384 coefficients through the loop words before extracting the two columns.
+
+These are precisely the **squares** in the [historical pure receiver](campaign60_movement_phase.md). Words below are matrix products in written order, so the rightmost acts first. The absolute determinant of $I-M$ on this block gives the following continuation test.
+
+| Suffix | $XY$ | $YX$ |
+|---|---:|---:|
+| empty | 4 | 4 |
+| $X$ | 8 | 8 |
+| $Y$ | 8 | 8 |
+| $X^{-1}$ | 0 | 0 |
+| $Y^{-1}$ | 0 | 0 |
+| $XY$ | 0 | 16 |
+
+Thus a detector imported from the braid line needs exactly two more letters for these histories. Conversely the geometry predicts that a product of two bit signs isolates the two pure squares in a context that was originally missing a marked observer. The commutator has entries $(13,8,8,5)$ in row order, trivial modulo four and visible modulo eight on this basis. Neither $XYX=YXY$ nor a braid-group action on the entire degeneration is asserted. The equalities concern the historical square-word receiver. The parameter braid of seven critical **values** is another operation altogether.
