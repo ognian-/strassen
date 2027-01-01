@@ -2,6 +2,8 @@
 
 [Prediction](sixty/calibrations.md#before-the-seven-cell-graph-test) · [Earlier six-cell result](campaign59_seventh.md) · [Address computation](sixty/calibrationscells.py) · [New cut](sixty/calibrationscell.cpp)
 
+**Scope of the new cut.** This is an independent local test when the complementary reading has rank one. The [LIX elimination](campaign59_gridend.md) already excludes all minimal rational solutions at span sum sixteen. For the surviving sums fourteen and fifteen, use the [rank-three and rank-two tests](campaign60_batch.md). The rectangle law here also applies to restrictions where the complementary rank drops to one. No such drop is assumed in the full surviving problem.
+
 In the unmarked four-site Walsh problem a restriction to rational weights forces the **singular cells inside the support of the complementary pairing to form disjoint complete rectangles**. This criterion applies at any size. It uses both the direct scalar and the complementary relation. Dropping either loses the obstruction.
 
 Use the [pair conventions](campaign57_voidcells.md#two-equations-at-each-cell). On a singular cell with weights $p,q$, define the two channels $X_0=p_0+p_1,\ X_1=p_0-p_1$ and likewise $Y_0,Y_1$. The direct reading is one and
@@ -86,4 +88,4 @@ The [earlier elimination procedure](fiftynine/sixlift.py) works here without an 
 
 For the last equation set $z=g-1$. Four times the left side becomes $(2z^2-5/2)^2\cdot2+7/2$, strictly positive. Thus even over the reals none of the **remaining** scalar systems works. The singular-rectangle cut that led to them required rational coefficients throughout. It would be invalid to conclude a real seven-cell exclusion for lists discarded by that cut.
 
-**In consequence every minimal rational solution at dimension sum sixteen with neither side marked must have at least eight invertible cells on every selected five-by-three or four-by-four rectangle.** The proof uses the earlier exclusions for counts zero through six. It leaves larger cell counts open. On the next shell one must also test whether the active rectangle itself can be entirely invertible. Primality of the previous cell count was used exactly to rule that out. A useful reverse test is to mark one pair on the same address lists and locate precisely which common complementary equation is then lost.
+**The local test rules out exactly seven invertible cells on these rank-one complementary rectangles over the rationals.** With the earlier exclusions for counts zero through six, this gives a conditional lower bound of eight using only the listed tests. Whether this *test* alone excludes the next shell, including an entirely invertible active rectangle, is separate from the previously settled sum-sixteen question. Primality of the count seven was used to rule out such a rectangle. A useful reverse test is to mark one pair on the same address lists and locate precisely which common complementary equation is then lost.
