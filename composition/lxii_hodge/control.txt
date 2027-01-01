@@ -1,0 +1,6 @@
+15 linear sections give rank 1107 modulo 17
+13 linear sections give rank 1107 modulo 17
+Hyperplane dimension bounds [0, 141, 51, 57, 42, 45, 36, 91]
+Branch 0 has 1 blocks [[-64]]
+Branch 1 has 15 blocks [[-64]]
+Branch 2 has 15 blocks [[-64, 32], [32, -64]]

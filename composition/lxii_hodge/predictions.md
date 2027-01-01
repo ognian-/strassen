@@ -1,0 +1,9 @@
+Before the joint test. Predict that unit-orbit propagation forces degree 20 product characters into the 21 quadratic weights (pilot), and each surviving sector will need >1/2 of the other arithmetic orbits. Seek a common mandatory shift with no simultaneous solution. Test all conjugate products at once before intersecting with the mixed support. Return to the support of a quartic 3-plane with one disclosure. Generalize the detector relation beyond P^n by first moving through products and then trying a primitive class perpendicular to all tested cycles. Trace what is algebraic on that variety before pursuing a new pairing.
+
+## The first change of ambient geometry
+
+On a K3 surface squared, hold two maps to the base of a pencil fixed except for a projectivity. Prescribe a trace-zero real multiplication direction orthogonal to products and the diagonal. Predict that a simultaneous correspondence of curves with only simple nodal monodromy is too rigid. Transporting a rational intertwiner of local systems around one such point should force its length multiplier to be a square, even if the global lattices differ. Try to repair the defect by changing the local widths. On the elliptic example of van Geemen and Schütt, with the supplied correspondence withheld from the inversion rule, recover the base change from the discriminant and check the predicted multiplier against the reported action. Test the reverse implication with conflicting local choices. Keep existence on a general real multiplication locus open unless an actual family can be constructed.
+
+## Old settings and new incidents
+
+Two groups of four in the signed Jones trade have the same residual. First vary every free choice in those groups. Predict further binary survivors and try to avoid the integer failure by enforcing one common physical basis. If the trade family runs out, change which four rows may cancel and test whether charged retirement changes the answer.
