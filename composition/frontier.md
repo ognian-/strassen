@@ -60,6 +60,7 @@ I compared the plans, main reports, mathematical companions and executable panel
 | [LVIII](campaign58.md) → [LIX proposal](campaign59_plan.md) | [Acquisition and continuation](campaign58_acquisition.md), [formal support](campaign58_index.md) and the [six integer questions](campaign58_plan.md#six-integer-questions). |
 | [LIX](campaign59.md) → [LX proposal](campaign60_plan.md) | [Common calibrations](campaign59_leak.md), [local observations](campaign59_local.md), [rotations on actual products](campaign59_gocstep.md) and [all studies](campaign59_index.md). |
 | [LX](campaign60.md) → [LXI proposal](campaign61_plan.md) | [Generalized irreducibility](campaign60_irreducibility.md) adds the 58th line. [Warning edits](campaign60_rewriting.md), [continuous dimensions](campaign60_measured.md), [gadget prices](campaign60_turnprice.md), [index](campaign60_index.md), [checks](sixty/protocol.md) and [omissions](campaign60.md#research-omissions-and-constraints). |
+| [LXI](campaign61.md) → [LXII proposal](campaign62_plan.md) | [Algebraic realization](campaign61_algebraic.md) adds the 59th question beside the existing [integral Hodge tests](campaign61_horizons_integral.md). [Pascal heights](campaign61_diagonal_skip.md), [signed products](campaign61_spinor.md), [issued choices](campaign61_issued.md), [index](campaign61_index.md), [checks](sixtyone/protocol.md) and [omissions](campaign61.md#research-omissions-and-constraints). |
 
 ## Decisions by question
 

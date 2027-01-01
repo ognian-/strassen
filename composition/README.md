@@ -2,6 +2,13 @@
 
 **17 December 2026** · [Research overview](../README.md) · [Code and reproduction](#7-reproduce-the-campaign)
 
+[Campaign LXI](campaign61.md) studies when the context of a measurement can be recovered.
+See [the signed multiplication experiments](campaign61_spinor.md),
+[the rational Hodge program](campaign61_algebraic.md), [π and Pascal heights](context/pascal/index.html),
+[all 59 results](campaign61.md#recurring-results), [study index](campaign61_index.md),
+[checks](sixtyone/protocol.md), [open cases](campaign61.md#research-omissions-and-constraints)
+and [LXII plan](campaign62_plan.md).
+
 [LVI scope pilots](lvi_pilot/README.md) connect [arithmetic cohomology and the LV wave](campaign56_cohomology.md)
 to [octonion observations and Julia connectedness](campaign56_octonions.md).
 [Try two lags on the six prime records](campaign56_contacts.html) or open the [extended plan](campaign56_plan.md).

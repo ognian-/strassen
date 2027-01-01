@@ -14,6 +14,17 @@ Every campaign report from LII onward ends with a
 
 ## Read first
 
+- [Campaign LXI](composition/campaign61.md) asks what the context supplies.
+  Try [the Pascal height experiment](composition/context/pascal/index.html)
+  and compare [two quartics with identical moments](composition/campaign61_rulerinverse.md).
+  See [algebraic realization](composition/campaign61_algebraic.md),
+  [signed products and planes](composition/campaign61_spinor.md),
+  [irreducibility](composition/campaign61_irreducibility.md) and
+  [the cost of an early decision](composition/campaign61_issued.md).
+  The [study index](composition/campaign61_index.md), [replay guide](composition/sixtyone/protocol.md)
+  and [omissions](composition/campaign61.md#research-omissions-and-constraints)
+  accompany the [59 questions for LXII](composition/campaign62_plan.md).
+
 - [Campaign LX](composition/campaign60.md) asks when a calibration travels.
   Try [one spare for two holes](composition/context/driver/holes.html)
   and [the price of an early warning](composition/context/driver/warning.html).
@@ -24,7 +35,7 @@ Every campaign report from LII onward ends with a
   and [the Collatz stopping rule](composition/campaign60_movement_collatz.md).
   The [index](composition/campaign60_index.md), [checks](composition/sixty/protocol.md)
   and [omissions](composition/campaign60.md#research-omissions-and-constraints)
-  accompany the [58 questions for LXI](composition/campaign61_plan.md).
+  accompany the [extended LXI scope](composition/campaign61_plan.md).
 
 - [Campaign LIX](composition/campaign59.md) tests what must stay fixed between readings.
   Try [two curves with the same smooth counts](composition/context/driver/nodes.html),
@@ -468,6 +479,8 @@ Every campaign report from LII onward ends with a
 
 | command | purpose |
 |---|---|
+| `python -B -m composition.campaign61 --check` | verify the LXI table inventory and both comparison lists |
+| `python -B -m composition.campaign61 --list` | list the LXI experiments available for [independent replay](composition/sixtyone/protocol.md) |
 | `python -B -m composition.campaign60 --check` | check the LX inventory against the paired reconstruction record |
 | `python -B -m composition.campaign60 --list` | list the LX experiments available for [independent replay](composition/sixty/protocol.md) |
 | `python -B -m composition.campaign4b geometry` | check Pascal grafts, Work2 attachments and Gamma angle changes |
