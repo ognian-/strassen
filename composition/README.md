@@ -2,6 +2,13 @@
 
 **17 December 2026** · [Research overview](../README.md) · [Code and reproduction](#7-reproduce-the-campaign)
 
+[Campaign LXVI](campaign66.md) starts with the action required of a lift.
+See [contact pairings](campaign66_action.md), [the 54-contact stratum](campaign66_fiftyfour.md),
+[two Clifford outputs](campaign66_calibrationsedge.md), [angular bounds](campaign66_multisets.md),
+[59 results](campaign66.md#recurring-results), [study index](campaign66_index.md),
+[checks](sixtysix/protocol.md), [open cases](campaign66.md#research-omissions-and-constraints)
+and [LXVII proposal](campaign67_plan.md).
+
 [Campaign LXV](campaign65.md) measures what can be chosen after disclosure.
 See [angular menus](campaign65_angles.md), [three replacements at 388](campaign65_issued.md),
 [double-plane support](campaign65_conormal.md), [clock recovery](campaign65_clock.md),

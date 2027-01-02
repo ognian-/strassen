@@ -1,0 +1,44 @@
+# A change of gain can force a change of block length
+
+[Forecast](campaign66_movement_predictions.md) · [Gain tests](sixtysix/movement_gate.py) · [Transcripts and triples](../artifacts/campaign66/movement_gate.json) · [Original experiment](campaign64_movement_rounds.md#why-three-purchases-cannot-suffice)
+
+## Two incompatible deadlines on the same pair
+
+Take seven gain changes and four lies on each explanation. Keep nonzero gains and the fourteen physical settings over the field of thirteen. At the lower depth 25 with wait fourteen at least five purchases are needed. Here is a stronger constraint. **If five work, the first purchased block must have exactly two settings on one transcript and exactly three on another.** Both transcripts can be chosen on the same pair, agreeing through date ten. Thus the previous binary gate issuing pairs cannot extend at these prices, even with arbitrary new endings.
+
+Use any of the eight possible openings and the [designated pair](campaign64_movement_rounds.md#why-three-purchases-cannot-suffice) $a,b$ for that opening, with ratios $C_i=Q_a(p_i)/Q_b(p_i)$. These exhaust the candidate openings at 25 by truncation to nineteen, since six new changes can maintain any common reply until 25. For $J=10,11$ answer truthfully on $a$ with gain one through date $J$, then truthfully on $b$ with gain $C_J$ while play continues. The two realizations on $b$ up to $J$ have budgets
+$$
+ (J-4,2)\quad\text{or}\quad(J-5,3)
+$$
+in changes and lies. Skip the two intervening dates of the old equal pair (7,10 or 5,8), and optionally date one. Maintain the gain on skipped stretches.
+
+At $14+t$ the combined remaining resource needs to be at least $10-t$ to threaten the next block. This is one less than the number of questions left. Any saving of one on a committed prefix of that block lets the adversary answer every remaining adaptive question by one lie or one gain change on either side. Payments beyond the already realized prefix may be split freely subject to each of the two remaining budgets.
+
+For $J-10≤t≤J-3$ suppose the last five ratios are distinct. Every one of them can be the current ratio on the same transcript. Put $k=t-(J-10)$, so $0≤k≤7$. On $a$ among the $k+4$ dates after $J$, realize $k$ truths ending on the desired date, taking the earliest $k-1$ before it. This works even for the first of the last five. Use gain $C_J/C_i$ on each truth, holding between, and four lies elsewhere. For $k=0$ keep the original gain or take just one truth at the desired date. The total spent is at most $12+t$, with at least two lies left in the first realization on $b$, or a switch and a lie in the second.
+
+Thus the next block can contain **at most two** settings. A repeat of any of the five ratios within three places saves a unit by lying up to it. Among three outsiders there is a repeat since there are only seven ratios. Use one switch and at most one lie to cover the repeat, or a switch to pay an intervening distinct term after an adjacent repeat. Even a pair must be distinct outsiders. This preserves the distinctness hypothesis.
+
+At $J=11,t=0$ instead there are four available ratios from 11 to 14. For any one of these use the first realization on $b$, pay three lies or one change and two lies on $a$, and keep at least three lies and one change. Hence at most **three** distinct outsiders are allowed, by the same repeat argument on four. After any nonempty such purchase the last five are distinct.
+
+* At $J=10$ a singleton start makes the fifth purchase begin by $t=7$, still subject to the two-probe barrier. This cannot cover eleven probes. Exactly two are necessary at the start.
+* At $J=11$ starting with at most two makes the fifth purchase begin by $t=8$, also impossible. Exactly three are necessary.
+
+The test at date fourteen independently minimizes lies at each exact gain and change count. It rejects every triple on the first transcripts and leaves **48** ordered physical triples per opening on the second at the top reserve screen. These surviving triples have no completion guarantee. In particular a shorter wait $h≤10$ cannot save five purchases **with the same preassigned fourteen probes**, counting the remaining fixed part in the first paid block. If the first purchase does not extend beyond fourteen, only four remain. Otherwise it cannot choose these two distinct lengths before seeing the divergent replies. This conclusion allows the first purchase to depend on the whole available transcript. A separately declared erasure can still be handled by repeating a setting, preserving delivered dates.
+
+## Fixed and paid controls
+
+The fixed-list minima at zero, one through four, five through eight and nine calibrated directions are respectively **26,25,24,9**. As in the [six-change comparison](campaign65_movement_knot.md#price-of-a-calibrated-observation-at-six-changes) repeat $0,1,2,4,11$ on the ordinary positions and use calibrated 4. A common response leaves at least 18,17,16 joint ordinary truths with at most two, one, zero successive equalities respectively, so needs at least fifteen switches. For the converse use the fixed impossibility at 23 for six changes then two more changes. At 24 with at most four calibrated keep a repeated ratio among six ordinary sites, paying all intervening ordinary positions by lies. At 23 with five through eight calibrated keep fifteen ordinary truths. Each fit uses at most fourteen changes and eight lies. Nine calibrated votes suffice. The fixed envelope with surcharge $b≥0$ is $\min(26,9+9b)$. This gives the uncalibrated depth interval 25–26 including dependence on delivered data. It does not settle adaptive mixing of calibrated and ordinary purchases.
+
+## A dictionary reduction independent of the gain split
+
+[Menus](sixtysix/movement_book.py) · [Replacement maps](../artifacts/campaign66/movement_book.json) · [Earlier binary tariff](campaign65_movement_knot.md#buying-the-block-over-a-binary-channel)
+
+For each [published guarded pair history](campaign65_movement_knot.md#sharp-depth-and-block-count) at six changes keep every earlier instruction. Compare existing fixed endings by inclusion of their possible failure sets over an enlarged family of histories. For each pair and $e≤8$ total prior lies, compute the minimum number of ratio changes ending at each nonzero ratio with exactly $e$ unrestricted dates. At a constrained date only the true ratio can occur. When both sides lie together, relaxing an additional date covers that history too. Use every total prior change count $b$ from this lower bound through twelve subject to $b+e≥n-2$ at issued length $n$, the last reserve guard. This includes simultaneous gain changes.
+
+For residual changes $12-b$ and lies $8-e$, mark an ending unsafe if deleting at most that many positions leaves a ratio subsequence within that many changes, counting entry from the current ratio. This is exact for each realizable prior state since each required change or deletion can still be assigned to any side with unused credit. Replace an ending by another used at that node if its unsafe mask is a subset, breaking ties by mask size and index. No new history is then lost. The first side drops from 66 to 64 fixed choices, the $0,1$ then $13,8$ menu from 13 to 11, and $0,8$ from 11 to 9. The second side keeps 28. With residual communication depths $d_i$ the current minimax bit count is $\lceil\log_2\sum_i 2^{d_i}\rceil$. These changes **still cost nine bits**. Keeping the 64 and four nonterminal alternatives already forces seven bits on that side and another before it. The unrestricted price at six remains 5–9. No merging of conditional instructions solely because their projections agree was used.
+
+## The next two short paths
+
+[Distance check](sixtysix/movement_gap.py) · [Cap and physical controls](../artifacts/campaign66/movement_gap.json)
+
+After the exclusion of $4,4,17$, generate $3,5,17$ on 572 positions. Include both orientations up to the smaller-endpoint-first convention. Check distinct inner gaps, adjacent sums and all cross distances of the two chosen short paths. The 128-bit internal ledger is sufficient since the three largest interior labels sum to at most 96 and the endpoint sum is below 32 on every palette. Retain the [two four-letter start checks and full forest recursion](campaign64_movement_rounds.md#a-complete-palette-on-the-572-position-circle) on the last path, bounded to 350,000 expanded recursive nodes per palette. All nine budgets bound the experiment (one additional call registers exhaustion). No distance-valid core reached the combined 285 terminal and 286 antipode test. The archive retains the prior passing and failing physical controls separately. Unfinished roots and any further path partitions remain open. The first local build used a shadowed name in the longer generator and failed before producing results.

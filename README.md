@@ -14,6 +14,16 @@ Every campaign report from LII onward ends with a
 
 ## Read first
 
+- [Campaign LXVI](composition/campaign66.md) starts with the required action.
+  The [54-contact family](composition/campaign66_fiftyfour.md) supports a
+  primitive class while excluding the transcendental action sought in the
+  [January handoff](composition/lxvi_hodge/invert-hodge-startegy.md).
+  See [two simultaneous products](composition/campaign66_calibrationsedge.md),
+  [309 or 310 angular settings](composition/campaign66_multisets.md),
+  [59 results](composition/campaign66.md#recurring-results),
+  [studies](composition/campaign66_index.md), [checks](composition/sixtysix/protocol.md),
+  [omissions](composition/campaign66.md#research-omissions-and-constraints)
+  and the [LXVII proposal](composition/campaign67_plan.md).
 - [Campaign LXV](composition/campaign65.md) measures how many choices must
   be installed together. Start with the [angular proof viewer](composition/sixtyfive/subsets.html),
   [matching periods](composition/campaign65_mirror.md), [geometric support](composition/campaign65_conormal.md)

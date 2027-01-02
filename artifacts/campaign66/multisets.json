@@ -1,0 +1,1961 @@
+{
+  "eight": {
+    "bounds": [
+      [
+        217,
+        1
+      ],
+      [
+        230,
+        2
+      ],
+      [
+        236,
+        1
+      ],
+      [
+        237,
+        2
+      ],
+      [
+        239,
+        1
+      ],
+      [
+        242,
+        1
+      ],
+      [
+        244,
+        1
+      ],
+      [
+        246,
+        2
+      ],
+      [
+        250,
+        2
+      ],
+      [
+        252,
+        1
+      ],
+      [
+        255,
+        2
+      ],
+      [
+        257,
+        1
+      ],
+      [
+        260,
+        2
+      ],
+      [
+        262,
+        1
+      ],
+      [
+        263,
+        1
+      ],
+      [
+        264,
+        2
+      ],
+      [
+        276,
+        1
+      ],
+      [
+        278,
+        2
+      ],
+      [
+        281,
+        1
+      ],
+      [
+        282,
+        1
+      ],
+      [
+        287,
+        1
+      ]
+    ],
+    "records": [
+      [
+        710,
+        "abfi cgk dhj el"
+      ],
+      [
+        407,
+        "aek bhi cfj dm gl"
+      ],
+      [
+        395,
+        "acgj bdhi el fk"
+      ],
+      [
+        310,
+        "ack bn dei fm gl hj"
+      ],
+      [
+        305,
+        "ack bn dei fm gl hj"
+      ],
+      [
+        306,
+        "acegi bdfhj"
+      ],
+      [
+        302,
+        "acegi bdfhj"
+      ],
+      [
+        362,
+        "adl bfk cgi em hj"
+      ],
+      [
+        398,
+        "afgj bdk cehi"
+      ]
+    ]
+  },
+  "nine_other": 330,
+  "pure": {
+    "bounds": [
+      [
+        279,
+        1
+      ],
+      [
+        284,
+        1
+      ],
+      [
+        286,
+        2
+      ],
+      [
+        287,
+        1
+      ],
+      [
+        288,
+        4
+      ],
+      [
+        289,
+        2
+      ],
+      [
+        290,
+        13
+      ],
+      [
+        291,
+        26
+      ],
+      [
+        292,
+        38
+      ],
+      [
+        293,
+        44
+      ],
+      [
+        294,
+        111
+      ],
+      [
+        295,
+        102
+      ],
+      [
+        296,
+        132
+      ],
+      [
+        297,
+        85
+      ],
+      [
+        298,
+        58
+      ],
+      [
+        299,
+        47
+      ]
+    ],
+    "records": [
+      [
+        495,
+        "adgl beik cfhj"
+      ],
+      [
+        365,
+        "abel cfik dghj"
+      ],
+      [
+        334,
+        "abcl defj ghik"
+      ],
+      [
+        330,
+        "abcl degk fhij"
+      ],
+      [
+        300,
+        "abdl cehk fgij"
+      ],
+      [
+        325,
+        "abcl deik fghj"
+      ],
+      [
+        307,
+        "abcl dfhk egij"
+      ],
+      [
+        302,
+        "abdl cejk fghi"
+      ],
+      [
+        304,
+        "abdl cejk fghi"
+      ],
+      [
+        301,
+        "abdl cfjk eghi"
+      ],
+      [
+        320,
+        "abcl dfgk ehij"
+      ],
+      [
+        300,
+        "abdl cfik eghj"
+      ],
+      [
+        316,
+        "abcl dfik eghj"
+      ],
+      [
+        305,
+        "abdl cfik eghj"
+      ],
+      [
+        302,
+        "abdl cgik efhj"
+      ],
+      [
+        311,
+        "abcl dgik efhj"
+      ],
+      [
+        306,
+        "abdl cghk efij"
+      ],
+      [
+        303,
+        "abdl cgjk efhi"
+      ],
+      [
+        300,
+        "abdl cfjk eghi"
+      ],
+      [
+        306,
+        "abcl dgjk efhi"
+      ],
+      [
+        303,
+        "abdl cgjk efhi"
+      ],
+      [
+        300,
+        "abdl cfjk eghi"
+      ],
+      [
+        300,
+        "abdl chik efgj"
+      ],
+      [
+        303,
+        "abdl chjk efgi"
+      ],
+      [
+        300,
+        "abcl dijk efgh"
+      ],
+      [
+        335,
+        "acfl beik dghj"
+      ],
+      [
+        316,
+        "abel cfhk dgij"
+      ],
+      [
+        304,
+        "abcl dfhk egij"
+      ],
+      [
+        309,
+        "acdl bfik eghj"
+      ],
+      [
+        302,
+        "abfl cdik eghj"
+      ],
+      [
+        302,
+        "abfl cdik eghj"
+      ],
+      [
+        302,
+        "acel bgik dfhj"
+      ],
+      [
+        309,
+        "abgl cdik efhj"
+      ],
+      [
+        304,
+        "acdl bgik efhj"
+      ],
+      [
+        303,
+        "abgl ceij dfhk"
+      ],
+      [
+        302,
+        "acel bgik dfhj"
+      ],
+      [
+        322,
+        "abhl cfgk deij"
+      ],
+      [
+        310,
+        "adel bfhk cgij"
+      ],
+      [
+        300,
+        "abel cfhk dgij"
+      ],
+      [
+        301,
+        "adik bcfl eghj"
+      ],
+      [
+        301,
+        "afik bdel cghj"
+      ],
+      [
+        312,
+        "aeik bcfl dghj"
+      ],
+      [
+        303,
+        "abil cdgk efhj"
+      ],
+      [
+        301,
+        "abhl cdgk efij"
+      ],
+      [
+        302,
+        "abjl cdgk efhi"
+      ],
+      [
+        312,
+        "abil cegk dfhj"
+      ],
+      [
+        303,
+        "afik bdel cghj"
+      ],
+      [
+        302,
+        "abjl cdhk efgi"
+      ],
+      [
+        322,
+        "agik bcfl dehj"
+      ],
+      [
+        312,
+        "abil cehk dfgj"
+      ],
+      [
+        303,
+        "abgl cfij dehk"
+      ],
+      [
+        302,
+        "acil behk dfgj"
+      ],
+      [
+        302,
+        "abjl cehk dfgi"
+      ],
+      [
+        311,
+        "abil cegk dfhj"
+      ],
+      [
+        305,
+        "acel bgik dfhj"
+      ],
+      [
+        300,
+        "abgl ceik dfhj"
+      ],
+      [
+        305,
+        "abil cfhj degk"
+      ],
+      [
+        311,
+        "afjk bdel cghi"
+      ],
+      [
+        303,
+        "abjl cdhk efgi"
+      ],
+      [
+        304,
+        "abjl cdhk efgi"
+      ],
+      [
+        303,
+        "achl bejk dfgi"
+      ],
+      [
+        333,
+        "abhl ceik dfgj"
+      ],
+      [
+        321,
+        "acel bgik dfhj"
+      ],
+      [
+        305,
+        "abdl cgik efhj"
+      ],
+      [
+        300,
+        "abel cfjk dghi"
+      ],
+      [
+        300,
+        "abdl cgjk efhi"
+      ],
+      [
+        311,
+        "adfl bejk cghi"
+      ],
+      [
+        304,
+        "aghk bcel dfij"
+      ],
+      [
+        304,
+        "aghk bdel cfij"
+      ],
+      [
+        303,
+        "aghk bcfl deij"
+      ],
+      [
+        311,
+        "adel bghk cfij"
+      ],
+      [
+        301,
+        "abfl cgik dehj"
+      ],
+      [
+        301,
+        "adfl bgij cehk"
+      ],
+      [
+        318,
+        "agik bcfl dehj"
+      ],
+      [
+        308,
+        "abil cfgk dehj"
+      ],
+      [
+        301,
+        "acil behk dfgj"
+      ],
+      [
+        307,
+        "abil cegk dfhj"
+      ],
+      [
+        301,
+        "acel bgik dfhj"
+      ],
+      [
+        301,
+        "acgl bejk dfhi"
+      ],
+      [
+        309,
+        "afjk bdel cghi"
+      ],
+      [
+        301,
+        "abjl cdhk efgi"
+      ],
+      [
+        302,
+        "abjl cdhk efgi"
+      ],
+      [
+        301,
+        "achl bfik degj"
+      ],
+      [
+        319,
+        "adel bghk cfij"
+      ],
+      [
+        309,
+        "acgl bfjk dehi"
+      ],
+      [
+        301,
+        "abjl cehk dfgi"
+      ],
+      [
+        307,
+        "abjl cehk dfgi"
+      ],
+      [
+        301,
+        "adfl bghj ceik"
+      ],
+      [
+        300,
+        "acil bfhk degj"
+      ],
+      [
+        309,
+        "achl bejk dfgi"
+      ],
+      [
+        301,
+        "adfl bgij cehk"
+      ],
+      [
+        302,
+        "abjl cehk dfgi"
+      ],
+      [
+        302,
+        "achl bfik degj"
+      ],
+      [
+        376,
+        "acil bfgk dehj"
+      ],
+      [
+        346,
+        "acik begl dfhj"
+      ],
+      [
+        327,
+        "adhl beij cfgk"
+      ],
+      [
+        309,
+        "adgl behk cfij"
+      ],
+      [
+        309,
+        "abij cegl dfhk"
+      ],
+      [
+        307,
+        "aegl bdhk cfij"
+      ],
+      [
+        327,
+        "adgl behk cfij"
+      ],
+      [
+        316,
+        "abgl cehk dfij"
+      ],
+      [
+        307,
+        "adel bfhk cgij"
+      ],
+      [
+        307,
+        "adjk bcfl eghi"
+      ],
+      [
+        307,
+        "afik bdel cghj"
+      ],
+      [
+        300,
+        "agij bcfl dehk"
+      ],
+      [
+        300,
+        "abgl ceij dfhk"
+      ],
+      [
+        315,
+        "acjk bdfl eghi"
+      ],
+      [
+        305,
+        "aehk bdfl cgij"
+      ],
+      [
+        306,
+        "abhl cefk dgij"
+      ],
+      [
+        306,
+        "aghk bdel cfij"
+      ],
+      [
+        315,
+        "agij bdfl cehk"
+      ],
+      [
+        306,
+        "acjk bdfl eghi"
+      ],
+      [
+        300,
+        "aegl bcik dfhj"
+      ],
+      [
+        306,
+        "achl beij dfgk"
+      ],
+      [
+        300,
+        "acgl beij dfhk"
+      ],
+      [
+        300,
+        "adgl bcik efhj"
+      ],
+      [
+        306,
+        "adjk bcgl efhi"
+      ],
+      [
+        300,
+        "aegl bcik dfhj"
+      ],
+      [
+        300,
+        "afik bghj cdel"
+      ],
+      [
+        322,
+        "afij begl cdhk"
+      ],
+      [
+        306,
+        "aehl bdij cfgk"
+      ],
+      [
+        308,
+        "adhl bfij cegk"
+      ],
+      [
+        302,
+        "ahij bdfl cegk"
+      ],
+      [
+        302,
+        "aejk bcgl dfhi"
+      ],
+      [
+        310,
+        "aghk beij cdfl"
+      ],
+      [
+        301,
+        "achl bfij degk"
+      ],
+      [
+        301,
+        "adjk begl cfhi"
+      ],
+      [
+        301,
+        "afik bdgl cehj"
+      ],
+      [
+        350,
+        "afik bcgl dehj"
+      ],
+      [
+        331,
+        "aegl bcik dfhj"
+      ],
+      [
+        317,
+        "abjl cdgk efhi"
+      ],
+      [
+        305,
+        "adgl bcik efhj"
+      ],
+      [
+        304,
+        "acil bdgk efhj"
+      ],
+      [
+        305,
+        "adil bghj cefk"
+      ],
+      [
+        316,
+        "adhl begk cfij"
+      ],
+      [
+        301,
+        "aehk bdfl cgij"
+      ],
+      [
+        304,
+        "acjk bdfl eghi"
+      ],
+      [
+        304,
+        "abjl cegk dfhi"
+      ],
+      [
+        317,
+        "aehl bcjk dfgi"
+      ],
+      [
+        308,
+        "abkl cdij efgh"
+      ],
+      [
+        302,
+        "adhl bfij cegk"
+      ],
+      [
+        302,
+        "abkl cfgj dehi"
+      ],
+      [
+        308,
+        "adil bfhj cegk"
+      ],
+      [
+        300,
+        "adhl bfij cegk"
+      ],
+      [
+        300,
+        "aehl bfij cdgk"
+      ],
+      [
+        308,
+        "adil bfhj cegk"
+      ],
+      [
+        300,
+        "ackl bfij degh"
+      ],
+      [
+        329,
+        "aeil bcgk dfhj"
+      ],
+      [
+        314,
+        "aefl bdhk cgij"
+      ],
+      [
+        305,
+        "abil cdgk efhj"
+      ],
+      [
+        305,
+        "abil cdfk eghj"
+      ],
+      [
+        305,
+        "abjl cdgk efhi"
+      ],
+      [
+        311,
+        "afil bdek cghj"
+      ],
+      [
+        315,
+        "aejl bdgk cfhi"
+      ],
+      [
+        304,
+        "adil bghj cefk"
+      ],
+      [
+        301,
+        "abkl cehj dfgi"
+      ],
+      [
+        303,
+        "afil bdhk cegj"
+      ],
+      [
+        332,
+        "afjk bchl degi"
+      ],
+      [
+        319,
+        "agij bdhl cefk"
+      ],
+      [
+        309,
+        "aehl bcjk dfgi"
+      ],
+      [
+        300,
+        "abkl cdij efgh"
+      ],
+      [
+        300,
+        "adil bfhj cegk"
+      ],
+      [
+        300,
+        "adil bfhj cegk"
+      ],
+      [
+        309,
+        "adil bghj cefk"
+      ],
+      [
+        300,
+        "abjl cegk dfhi"
+      ],
+      [
+        303,
+        "abjl cegk dfhi"
+      ],
+      [
+        300,
+        "aeil bdhk cfgj"
+      ],
+      [
+        309,
+        "aehl bcjk dfgi"
+      ],
+      [
+        300,
+        "aehl bfij cdgk"
+      ],
+      [
+        300,
+        "ackl bfij degh"
+      ],
+      [
+        318,
+        "aejl bdgk cfhi"
+      ],
+      [
+        307,
+        "agik bdfl cehj"
+      ],
+      [
+        300,
+        "adjk befl cghi"
+      ],
+      [
+        300,
+        "ackl behj dfgi"
+      ],
+      [
+        306,
+        "afil behj cdgk"
+      ],
+      [
+        318,
+        "afil bdhk cegj"
+      ],
+      [
+        306,
+        "adjl bghi cefk"
+      ],
+      [
+        300,
+        "agil befk cdhj"
+      ],
+      [
+        305,
+        "aejl bfhi cdgk"
+      ],
+      [
+        348,
+        "adil bfhj cegk"
+      ],
+      [
+        324,
+        "agij behk cdfl"
+      ],
+      [
+        313,
+        "aehl bdij cfgk"
+      ],
+      [
+        304,
+        "abjl cdhk efgi"
+      ],
+      [
+        303,
+        "adij bfhk cegl"
+      ],
+      [
+        303,
+        "abjl cdhk efgi"
+      ],
+      [
+        312,
+        "adjk befl cghi"
+      ],
+      [
+        304,
+        "afhk beij cdgl"
+      ],
+      [
+        302,
+        "adjk bchl efgi"
+      ],
+      [
+        305,
+        "aeik bfhj cdgl"
+      ],
+      [
+        311,
+        "aeik bdgl cfhj"
+      ],
+      [
+        302,
+        "abjl cdhk efgi"
+      ],
+      [
+        304,
+        "abjl cdhk efgi"
+      ],
+      [
+        304,
+        "adjk bchl efgi"
+      ],
+      [
+        330,
+        "aejk bchl dfgi"
+      ],
+      [
+        314,
+        "aehl bcjk dfgi"
+      ],
+      [
+        305,
+        "acjl bdik efgh"
+      ],
+      [
+        305,
+        "abjl cdhk efgi"
+      ],
+      [
+        301,
+        "afij bdhl cegk"
+      ],
+      [
+        316,
+        "aejl bchk dfgi"
+      ],
+      [
+        305,
+        "adjk begl cfhi"
+      ],
+      [
+        305,
+        "agjk bdfl cehi"
+      ],
+      [
+        303,
+        "afjl begk cdhi"
+      ],
+      [
+        317,
+        "afil bdhk cegj"
+      ],
+      [
+        305,
+        "afij bdhl cegk"
+      ],
+      [
+        304,
+        "afjl bdik cegh"
+      ],
+      [
+        332,
+        "afjk bdgl cehi"
+      ],
+      [
+        319,
+        "aehl bcjk dfgi"
+      ],
+      [
+        307,
+        "abkl cdij efgh"
+      ],
+      [
+        301,
+        "adil bcjk efgh"
+      ],
+      [
+        301,
+        "adjl begk cfhi"
+      ],
+      [
+        310,
+        "aeik bdhl cfgj"
+      ],
+      [
+        303,
+        "aeil bdhk cfgj"
+      ],
+      [
+        302,
+        "acjl behk dfgi"
+      ],
+      [
+        310,
+        "aeik bghj cdfl"
+      ],
+      [
+        302,
+        "aehl bdjk cfgi"
+      ],
+      [
+        302,
+        "afgl bdik cehj"
+      ],
+      [
+        317,
+        "aejl bdgk cfhi"
+      ],
+      [
+        306,
+        "acjl bdhk efgi"
+      ],
+      [
+        300,
+        "adil begk cfhj"
+      ],
+      [
+        301,
+        "adil begk cfhj"
+      ],
+      [
+        304,
+        "ackl behj dfgi"
+      ],
+      [
+        305,
+        "afjl bcik degh"
+      ],
+      [
+        316,
+        "agik bdhl cefj"
+      ],
+      [
+        302,
+        "ackl bfhj degi"
+      ],
+      [
+        305,
+        "afjl bcik degh"
+      ],
+      [
+        305,
+        "aeil bfhj cdgk"
+      ],
+      [
+        377,
+        "afik bdhl cegj"
+      ],
+      [
+        339,
+        "acjl beik dfgh"
+      ],
+      [
+        321,
+        "aehl bfgk cdij"
+      ],
+      [
+        309,
+        "adjk begl cfhi"
+      ],
+      [
+        302,
+        "aghj bdik cefl"
+      ],
+      [
+        302,
+        "adhl bcjk efgi"
+      ],
+      [
+        302,
+        "aegl bfhj cdik"
+      ],
+      [
+        309,
+        "aehl bfgj cdik"
+      ],
+      [
+        300,
+        "afhj begl cdik"
+      ],
+      [
+        300,
+        "afij bdhl cegk"
+      ],
+      [
+        309,
+        "adik bfhj cegl"
+      ],
+      [
+        300,
+        "acil behk dfgj"
+      ],
+      [
+        302,
+        "acjk bdhl efgi"
+      ],
+      [
+        324,
+        "acjl behk dfgi"
+      ],
+      [
+        312,
+        "adik bfhj cegl"
+      ],
+      [
+        300,
+        "afhk bdij cegl"
+      ],
+      [
+        303,
+        "acil behk dfgj"
+      ],
+      [
+        305,
+        "acjk bdhl efgi"
+      ],
+      [
+        314,
+        "acjl bdik efgh"
+      ],
+      [
+        302,
+        "adhl beij cfgk"
+      ],
+      [
+        304,
+        "acjl bfgk dehi"
+      ],
+      [
+        306,
+        "adjl bfhi cegk"
+      ],
+      [
+        311,
+        "adil bfhj cegk"
+      ],
+      [
+        302,
+        "adjl behk cfgi"
+      ],
+      [
+        301,
+        "ackl bghi defj"
+      ],
+      [
+        324,
+        "aehl bfgj cdik"
+      ],
+      [
+        304,
+        "aghj befl cdik"
+      ],
+      [
+        309,
+        "afgj bdil cehk"
+      ],
+      [
+        309,
+        "adil bfhj cegk"
+      ],
+      [
+        300,
+        "adjk behl cfgi"
+      ],
+      [
+        343,
+        "aeil bfgk cdhj"
+      ],
+      [
+        328,
+        "aghk bfij cdel"
+      ],
+      [
+        315,
+        "acil bfhj degk"
+      ],
+      [
+        306,
+        "adjk begl cfhi"
+      ],
+      [
+        307,
+        "abjl cdhk efgi"
+      ],
+      [
+        300,
+        "abjl cehk dfgi"
+      ],
+      [
+        306,
+        "acjl bdik efgh"
+      ],
+      [
+        300,
+        "aghj beik cdfl"
+      ],
+      [
+        300,
+        "aghj beik cdfl"
+      ],
+      [
+        318,
+        "aghk befl cdij"
+      ],
+      [
+        310,
+        "abjl cdhk efgi"
+      ],
+      [
+        302,
+        "adjk begl cfhi"
+      ],
+      [
+        301,
+        "adjk begl cfhi"
+      ],
+      [
+        303,
+        "abjl cehk dfgi"
+      ],
+      [
+        308,
+        "abjl cdhk efgi"
+      ],
+      [
+        300,
+        "achl bdjk efgi"
+      ],
+      [
+        302,
+        "acjl beik dfgh"
+      ],
+      [
+        309,
+        "abjl cfhi degk"
+      ],
+      [
+        301,
+        "adjk begl cfhi"
+      ],
+      [
+        302,
+        "agij bdhk cefl"
+      ],
+      [
+        302,
+        "acjl behk dfgi"
+      ],
+      [
+        318,
+        "acil bfhk degj"
+      ],
+      [
+        309,
+        "adgl bejk cfhi"
+      ],
+      [
+        302,
+        "aegl bfij cdhk"
+      ],
+      [
+        302,
+        "adgl bfik cehj"
+      ],
+      [
+        309,
+        "abjl cdhk efgi"
+      ],
+      [
+        301,
+        "achl bdjk efgi"
+      ],
+      [
+        300,
+        "acjl bdhk efgi"
+      ],
+      [
+        303,
+        "acjl beik dfgh"
+      ],
+      [
+        307,
+        "adhl bfik cegj"
+      ],
+      [
+        300,
+        "achl bejk dfgi"
+      ],
+      [
+        300,
+        "acjl behk dfgi"
+      ],
+      [
+        326,
+        "afhl beij cdgk"
+      ],
+      [
+        312,
+        "acjl behk dfgi"
+      ],
+      [
+        304,
+        "aejk bghi cdfl"
+      ],
+      [
+        303,
+        "aejk bghi cdfl"
+      ],
+      [
+        303,
+        "adil bfgj cehk"
+      ],
+      [
+        314,
+        "aejl bfhi cdgk"
+      ],
+      [
+        303,
+        "agik befl cdhj"
+      ],
+      [
+        303,
+        "afil bdhk cegj"
+      ],
+      [
+        303,
+        "aejl bchk dfgi"
+      ],
+      [
+        311,
+        "ackl behj dfgi"
+      ],
+      [
+        302,
+        "adjl bcik efgh"
+      ],
+      [
+        302,
+        "afjl bcik degh"
+      ],
+      [
+        328,
+        "adjl bghi cefk"
+      ],
+      [
+        315,
+        "aghk bfij cdel"
+      ],
+      [
+        300,
+        "abjl cfgk dehi"
+      ],
+      [
+        305,
+        "adjk begl cfhi"
+      ],
+      [
+        305,
+        "adhl bfik cegj"
+      ],
+      [
+        314,
+        "aejl bcik dfgh"
+      ],
+      [
+        303,
+        "aghk bdij cefl"
+      ],
+      [
+        303,
+        "ahij bdfl cegk"
+      ],
+      [
+        302,
+        "afil bdhk cegj"
+      ],
+      [
+        314,
+        "adjl behk cfgi"
+      ],
+      [
+        301,
+        "aehl bcjk dfgi"
+      ],
+      [
+        302,
+        "aejl bchk dfgi"
+      ],
+      [
+        301,
+        "aejl bfhk cdgi"
+      ],
+      [
+        344,
+        "aejl bfhk cdgi"
+      ],
+      [
+        322,
+        "acjl bfik degh"
+      ],
+      [
+        312,
+        "aehl bfik cdgj"
+      ],
+      [
+        302,
+        "afhl beij cdgk"
+      ],
+      [
+        302,
+        "aejk bdhl cfgi"
+      ],
+      [
+        312,
+        "agij behk cdfl"
+      ],
+      [
+        301,
+        "acjl behk dfgi"
+      ],
+      [
+        303,
+        "aehl bcjk dfgi"
+      ],
+      [
+        304,
+        "acjl behk dfgi"
+      ],
+      [
+        310,
+        "aehl bfik cdgj"
+      ],
+      [
+        300,
+        "agij behk cdfl"
+      ],
+      [
+        321,
+        "aejl bdik cfgh"
+      ],
+      [
+        308,
+        "aegl bdjk cfhi"
+      ],
+      [
+        301,
+        "aghk beij cdfl"
+      ],
+      [
+        301,
+        "afgl beij cdhk"
+      ],
+      [
+        306,
+        "afjl bchk degi"
+      ],
+      [
+        308,
+        "agjk bdhl cefi"
+      ],
+      [
+        316,
+        "afjl bghk cdei"
+      ],
+      [
+        300,
+        "aghl beik cdfj"
+      ],
+      [
+        300,
+        "ahil bejk cdfg"
+      ]
+    ]
+  },
+  "reverse": [
+    [
+      9,
+      372,
+      70,
+      126
+    ],
+    [
+      10,
+      627,
+      135,
+      252
+    ]
+  ],
+  "small": {
+    "bounds": [
+      [
+        221,
+        1
+      ],
+      [
+        245,
+        1
+      ],
+      [
+        253,
+        1
+      ],
+      [
+        263,
+        1
+      ],
+      [
+        264,
+        1
+      ],
+      [
+        265,
+        1
+      ],
+      [
+        266,
+        1
+      ],
+      [
+        268,
+        1
+      ],
+      [
+        270,
+        2
+      ],
+      [
+        273,
+        3
+      ],
+      [
+        274,
+        1
+      ],
+      [
+        277,
+        2
+      ],
+      [
+        280,
+        1
+      ],
+      [
+        282,
+        2
+      ],
+      [
+        284,
+        1
+      ],
+      [
+        285,
+        3
+      ],
+      [
+        286,
+        1
+      ],
+      [
+        288,
+        1
+      ],
+      [
+        291,
+        2
+      ],
+      [
+        295,
+        1
+      ],
+      [
+        296,
+        2
+      ]
+    ],
+    "records": [
+      [
+        593,
+        "ahl bij cem dfk gn"
+      ],
+      [
+        333,
+        "adm bel cp fo gn hj ik"
+      ],
+      [
+        341,
+        "abk cem dfl gn ho ij"
+      ],
+      [
+        353,
+        "afl bij cdk eo gn hm"
+      ],
+      [
+        348,
+        "ael bgk cdj fo hn im"
+      ],
+      [
+        343,
+        "aem bn chl dik fgj"
+      ]
+    ]
+  },
+  "surviving": [
+    "abcde",
+    "abcdf",
+    "abcdg",
+    "abcdh",
+    "abcdi",
+    "abcdj",
+    "abcdk",
+    "abcef",
+    "abceg",
+    "abceh",
+    "abcei",
+    "abcej",
+    "abcek",
+    "abcfg",
+    "abcfh",
+    "abcfi",
+    "abcfj",
+    "abcfk",
+    "abcgh",
+    "abcgi",
+    "abcgj",
+    "abcgk",
+    "abchi",
+    "abchj",
+    "abchk",
+    "abcij",
+    "abcik",
+    "abcjk",
+    "abdef",
+    "abdeg",
+    "abdeh",
+    "abdei",
+    "abdej",
+    "abdek",
+    "abdfg",
+    "abdfh",
+    "abdfi",
+    "abdfj",
+    "abdfk",
+    "abdgh",
+    "abdgi",
+    "abdgj",
+    "abdgk",
+    "abdhi",
+    "abdhj",
+    "abdhk",
+    "abdij",
+    "abdik",
+    "abdjk",
+    "abefg",
+    "abefh",
+    "abefi",
+    "abefj",
+    "abefk",
+    "abegh",
+    "abegi",
+    "abegj",
+    "abegk",
+    "abehi",
+    "abehj",
+    "abehk",
+    "abeij",
+    "abeik",
+    "abejk",
+    "abfgh",
+    "abfgi",
+    "abfgj",
+    "abfgk",
+    "abfhi",
+    "abfhj",
+    "abfhk",
+    "abfij",
+    "abfik",
+    "abfjk",
+    "abghi",
+    "abghj",
+    "abghk",
+    "abgij",
+    "abgik",
+    "abgjk",
+    "abhij",
+    "abhik",
+    "abhjk",
+    "abijk",
+    "acdef",
+    "acdeg",
+    "acdeh",
+    "acdei",
+    "acdej",
+    "acdek",
+    "acdfg",
+    "acdfh",
+    "acdfi",
+    "acdfj",
+    "acdfk",
+    "acdgh",
+    "acdgi",
+    "acdgj",
+    "acdgk",
+    "acdhi",
+    "acdhj",
+    "acdhk",
+    "acdij",
+    "acdik",
+    "acdjk",
+    "acefg",
+    "acefh",
+    "acefi",
+    "acefj",
+    "acefk",
+    "acegh",
+    "acegi",
+    "acegj",
+    "acegk",
+    "acehi",
+    "acehj",
+    "acehk",
+    "aceij",
+    "aceik",
+    "acejk",
+    "acfgh",
+    "acfgi",
+    "acfgj",
+    "acfgk",
+    "acfhi",
+    "acfhj",
+    "acfhk",
+    "acfij",
+    "acfik",
+    "acfjk",
+    "acghi",
+    "acghj",
+    "acghk",
+    "acgij",
+    "acgik",
+    "acgjk",
+    "achij",
+    "achik",
+    "achjk",
+    "acijk",
+    "adefg",
+    "adefh",
+    "adefi",
+    "adefj",
+    "adefk",
+    "adegh",
+    "adegi",
+    "adegj",
+    "adegk",
+    "adehi",
+    "adehj",
+    "adehk",
+    "adeij",
+    "adeik",
+    "adejk",
+    "adfgh",
+    "adfgi",
+    "adfgj",
+    "adfgk",
+    "adfhi",
+    "adfhj",
+    "adfhk",
+    "adfij",
+    "adfik",
+    "adfjk",
+    "adghi",
+    "adghj",
+    "adghk",
+    "adgij",
+    "adgik",
+    "adgjk",
+    "adhij",
+    "adhik",
+    "adhjk",
+    "adijk",
+    "aefgh",
+    "aefgi",
+    "aefgj",
+    "aefgk",
+    "aefhi",
+    "aefhj",
+    "aefhk",
+    "aefij",
+    "aefik",
+    "aefjk",
+    "aeghi",
+    "aeghj",
+    "aeghk",
+    "aegij",
+    "aegik",
+    "aegjk",
+    "aehij",
+    "aehik",
+    "aehjk",
+    "aeijk",
+    "afghi",
+    "afghj",
+    "afghk",
+    "afgij",
+    "afgik",
+    "afgjk",
+    "afhij",
+    "afhik",
+    "afhjk",
+    "afijk",
+    "aghij",
+    "aghik",
+    "aghjk",
+    "agijk",
+    "ahijk",
+    "bcdef",
+    "bcdeg",
+    "bcdeh",
+    "bcdei",
+    "bcdej",
+    "bcdek",
+    "bcdfg",
+    "bcdfh",
+    "bcdfi",
+    "bcdfj",
+    "bcdfk",
+    "bcdgh",
+    "bcdgi",
+    "bcdgj",
+    "bcdgk",
+    "bcdhi",
+    "bcdhj",
+    "bcdhk",
+    "bcdij",
+    "bcdik",
+    "bcdjk",
+    "bcefg",
+    "bcefh",
+    "bcefi",
+    "bcefj",
+    "bcefk",
+    "bcegh",
+    "bcegi",
+    "bcegj",
+    "bcegk",
+    "bcehi",
+    "bcehj",
+    "bcehk",
+    "bceij",
+    "bceik",
+    "bcejk",
+    "bcfgh",
+    "bcfgi",
+    "bcfgj",
+    "bcfgk",
+    "bcfhi",
+    "bcfhj",
+    "bcfhk",
+    "bcfij",
+    "bcfik",
+    "bcfjk",
+    "bcghi",
+    "bcghj",
+    "bcghk",
+    "bcgij",
+    "bcgik",
+    "bcgjk",
+    "bchij",
+    "bchik",
+    "bchjk",
+    "bcijk",
+    "bdefg",
+    "bdefh",
+    "bdefi",
+    "bdefj",
+    "bdefk",
+    "bdegh",
+    "bdegi",
+    "bdegj",
+    "bdegk",
+    "bdehi",
+    "bdehj",
+    "bdehk",
+    "bdeij",
+    "bdeik",
+    "bdejk",
+    "bdfgh",
+    "bdfgi",
+    "bdfgj",
+    "bdfgk",
+    "bdfhi",
+    "bdfhj",
+    "bdfhk",
+    "bdfij",
+    "bdfik",
+    "bdfjk",
+    "bdghi",
+    "bdghj",
+    "bdghk",
+    "bdgij",
+    "bdgik",
+    "bdgjk",
+    "bdhij",
+    "bdhik",
+    "bdhjk"
+  ]
+}

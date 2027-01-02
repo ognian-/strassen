@@ -1,0 +1,5 @@
+# Forecast · Partial overlap and hidden ends
+
+Tightening the intervals of the [blind trace experiment](campaign65_guards.md) by one letter should make fourteen fixed suffixes possible. For the adaptive rule I predict that the previous lower test using two equal traces will fail because the first truthful trace leaves only finitely many possible words. Try separating these by subsequent probes while controlling proper powers. Count suffixes separately from appended length and specify how losses and powers interact.
+
+For the rank experiment distinguish a shared damage label from an actual identification of product registers. I expect the local simultaneous loss bound to fail on a cycle of overlaps. Return cumulative parity tests to calendars. On the first connected Coxeter example compare legal reduced words with walks. Reverse the sign transport at a marked reflection while keeping the final action and measuring the retained intermediate subspace, a finite comparison for §8 of the Hodge steering note.
